@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj" />
+    <Project Path="src/ManagedCode.Vizerunok.Cli/ManagedCode.Vizerunok.Cli.csproj" />
   </Folder>
 </Solution>

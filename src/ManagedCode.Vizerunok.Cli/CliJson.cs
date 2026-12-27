@@ -1,0 +1,32 @@
+using System.Text.Encodings.Web;
+using System.Text.Json;
+using System.Text.Json.Serialization;
+
+namespace ManagedCode.Vizerunok.Cli;
+
+internal sealed record BatchItem(string? Name, string? School, string? Shape, string? Theme,
+    string? Color, string? CssClass, JsonElement? Id);
+
+internal sealed record BatchResult(JsonElement? Id, string Name, string School, string Svg,
+    LocalizedText Explanation, AccessibilitySummary Accessibility);
+
+internal sealed record AccessibilitySummary(bool Passes);
+
+internal sealed record SchoolRow(string Key, string Title, string Place);
+
+internal sealed record CheckRow(string School, string Theme, Dictionary<string, double?> Contrast, bool Passes);
+
+[JsonSourceGenerationOptions(PropertyNamingPolicy = JsonKnownNamingPolicy.CamelCase)]
+[JsonSerializable(typeof(BatchItem))]
+[JsonSerializable(typeof(BatchResult))]
+[JsonSerializable(typeof(SchoolRow[]))]
+[JsonSerializable(typeof(CheckRow[]))]
+internal sealed partial class CliJson : JsonSerializerContext
+{
+    internal static CliJson Context { get; } = new(new JsonSerializerOptions
+    {
+        PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
+        UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow,
+        Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+    });
+}

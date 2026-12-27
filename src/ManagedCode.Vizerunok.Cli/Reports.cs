@@ -1,0 +1,66 @@
+using System.Globalization;
+using System.Text.Json;
+
+namespace ManagedCode.Vizerunok.Cli;
+
+internal static class Reports
+{
+    internal static void ListSchools(TextWriter output, PatternLanguage language, bool json)
+    {
+        string Localize(LocalizedText text) => language == PatternLanguage.Both
+            ? $"{text.English} / {text.Ukrainian}"
+            : text.In(language);
+
+        var rows = Schools.All.Select(s => new SchoolRow(s.Key, Localize(s.Title), Localize(s.Place))).ToArray();
+        if (json)
+        {
+            output.WriteLine(JsonSerializer.Serialize(rows, CliJson.Context.SchoolRowArray));
+            return;
+        }
+
+        foreach (var row in rows)
+        {
+            output.WriteLine($"{row.Key}\t{row.Title}\t{row.Place}");
+        }
+    }
+
+    internal static int Check(TextWriter output, string? key, bool json)
+    {
+        var schools = key is null ? Schools.All : [Schools.Get(key)];
+        var visions = Enum.GetValues<ColorVision>();
+        var rows = (from school in schools
+                    from theme in Enum.GetValues<PatternTheme>()
+                    select Measure(school.Key, theme, visions)).ToArray();
+        if (json)
+        {
+            output.WriteLine(JsonSerializer.Serialize(rows, CliJson.Context.CheckRowArray));
+        }
+        else
+        {
+            output.WriteLine($"School\tTheme\t{string.Join('\t', visions)}\tResult");
+            foreach (var row in rows)
+            {
+                var values = row.Contrast.Values.Select(ratio => ratio?.ToString("F2", CultureInfo.InvariantCulture) ?? "n/a");
+                output.WriteLine($"{row.School}\t{row.Theme}\t{string.Join('\t', values)}\t{(row.Passes ? "pass" : "fail")}");
+            }
+        }
+
+        return rows.All(row => row.Passes) ? 0 : 1;
+    }
+
+    private static CheckRow Measure(string school, PatternTheme theme, ColorVision[] visions)
+    {
+        var options = new PatternOptions { School = school, Theme = theme };
+        string[] names = ["Олена", "Київ", "ManagedCode", "Vizerunok", "dotnet"];
+        var reports = names.Select(name => PatternGenerator.Generate(name, options).Accessibility).ToArray();
+        var contrast = new Dictionary<string, double?>();
+        foreach (var vision in visions)
+        {
+            var samples = reports.Select(report => report.Results.SingleOrDefault(r => r.Vision == vision)).ToArray();
+            contrast[vision.ToString()] = samples.Any(sample => sample is null) ? null : samples.Min(sample => sample!.ShapeContrast);
+        }
+
+        var passes = reports.All(report => report.Passes) && contrast.Values.All(ratio => ratio.HasValue);
+        return new CheckRow(school, theme.ToString().ToLowerInvariant(), contrast, passes);
+    }
+}

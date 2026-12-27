@@ -1,0 +1,134 @@
+using System.CommandLine;
+using System.CommandLine.Help;
+using System.CommandLine.Parsing;
+using System.Text;
+
+namespace ManagedCode.Vizerunok.Cli;
+
+internal static class Program
+{
+    private static Task<int> Main(string[] args)
+    {
+        Console.OutputEncoding = new UTF8Encoding(false);
+        return RunAsync(args, Console.OpenStandardInput(), Console.Out, Console.Error);
+    }
+
+    internal static async Task<int> RunAsync(string[] args, Stream stdin, TextWriter stdout, TextWriter stderr)
+    {
+        var names = new Argument<string[]>("name") { Arity = ArgumentArity.OneOrMore };
+        var label = new Argument<string>("label");
+        var value = new Argument<string?>("value") { Arity = ArgumentArity.ZeroOrOne };
+        var input = new Argument<string>("input.json|-");
+        var school = new Option<string>("--school") { Description = "School key (see 'schools')" };
+        var shape = new Option<string>("--shape").AcceptOnlyFromAmong("tile", "card", "cover", "strip");
+        var theme = new Option<string>("--theme").AcceptOnlyFromAmong("traditional", "managedcode", "mono");
+        var color = new Option<string>("--color") { HelpName = "#RRGGBB" };
+        var language = new Option<PatternLanguage>("--language").AcceptOnlyFromAmong("both", "english", "ukrainian");
+        var output = new Option<string>("--output") { HelpName = "dir" };
+        var json = new Option<bool>("--json") { Description = "Write JSON to standard output" };
+
+        var generate = new Command("generate", "Draw a pattern for each name")
+            { names, school, shape, theme, color, language, output };
+        var badge = new Command("badge", "Draw a badge with an optional value")
+            { label, value, school, shape, theme, color, language, output };
+        var batch = new Command("batch", "Read a JSON array from a file or stdin (-)")
+            { input, output, json };
+        var schools = new Command("schools", "List regional traditions") { json, language };
+        var check = new Command("check", "Check palette contrast for every theme") { school, json };
+        var root = new Command("vizerunok", "Give a name its own Ukrainian folk pattern.")
+            { new HelpOption { Recursive = true }, new VersionOption(), generate, badge, batch, schools, check };
+
+        PatternOptions Style(ParseResult result) => Options(result.GetValue(school), result.GetValue(shape),
+            result.GetValue(theme), result.GetValue(color));
+
+        generate.SetAction(result =>
+        {
+            var files = new PictureFiles(result.GetValue(output) ?? ".");
+            var options = Style(result);
+            foreach (var name in result.GetRequiredValue(names))
+            {
+                files.Write(PatternGenerator.Generate(name, options), result.GetValue(language));
+            }
+        });
+        badge.SetAction(result =>
+        {
+            var name = result.GetRequiredValue(label);
+            var options = Style(result);
+            var pattern = PatternGenerator.Generate(name, options);
+            var svg = PatternGenerator.GenerateBadge(name, result.GetValue(value), options);
+            new PictureFiles(result.GetValue(output) ?? ".").Write(pattern, result.GetValue(language), svg);
+        });
+        batch.SetAction((result, token) =>
+        {
+            var directory = result.GetValue(output);
+            if (result.GetValue(json) == (directory is not null))
+            {
+                throw new ArgumentException("Choose exactly one of --output or --json");
+            }
+
+            return Batch.RunAsync(result.GetRequiredValue(input), directory, stdin, stdout, token);
+        });
+        schools.SetAction(result => Reports.ListSchools(stdout, result.GetValue(language), result.GetValue(json)));
+        check.SetAction(result => Reports.Check(stdout, result.GetValue(school), result.GetValue(json)));
+
+        try
+        {
+            var parsed = root.Parse(args, new ParserConfiguration { ResponseFileTokenReplacer = null });
+            if (parsed.Errors.Count > 0)
+            {
+                return Error(stderr, parsed.Errors[0].Message, 2);
+            }
+
+            // Variadic arguments can otherwise consume misspelled options as names.
+            foreach (var token in parsed.Tokens.TakeWhile(t => t.Type != TokenType.DoubleDash))
+            {
+                if (token.Type == TokenType.Argument && token.Value.StartsWith("--", StringComparison.Ordinal))
+                {
+                    return Error(stderr, $"Unknown option '{token.Value}'", 2);
+                }
+            }
+
+            return await parsed.InvokeAsync(new InvocationConfiguration
+            {
+                Output = stdout,
+                Error = stderr,
+                EnableDefaultExceptionHandler = false,
+            });
+        }
+        catch (Exception ex) when (ex is ArgumentException or IOException or UnauthorizedAccessException or InvalidDataException)
+        {
+            return Error(stderr, ex.Message, ex is ArgumentException ? 2 : 1);
+        }
+    }
+
+    internal static PatternOptions Options(string? school, string? shape, string? theme, string? color, string? cssClass = null)
+    {
+        if (color is not null && (color.Length != 7 || color[0] != '#' || !color.Skip(1).All(char.IsAsciiHexDigit)))
+        {
+            throw new ArgumentException("Use a color in #RRGGBB format");
+        }
+
+        return new PatternOptions
+        {
+            School = school,
+            Shape = Choice<PatternShape>(shape, "shape"),
+            Theme = Choice<PatternTheme>(theme, "theme"),
+            Color = color,
+            CssClass = cssClass,
+        };
+    }
+
+    private static T Choice<T>(string? text, string field) where T : struct, Enum =>
+        text is null ? default :
+        Enum.TryParse<T>(text, true, out var choice) && text.Equals(choice.ToString(), StringComparison.OrdinalIgnoreCase)
+            ? choice
+            : throw new ArgumentException($"Unknown {field} '{text}'");
+
+    private static int Error(TextWriter writer, string message, int code)
+    {
+        var end = message.IndexOf(". ", StringComparison.Ordinal);
+        var sentence = end < 0 ? message : message[..end];
+        writer.WriteLine(sentence.ReplaceLineEndings(" ").Replace('\t', ' ').TrimEnd('.', ' ') + ".");
+        return code;
+    }
+}

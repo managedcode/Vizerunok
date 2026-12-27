@@ -1,0 +1,106 @@
+using System.Buffers;
+using System.Globalization;
+using System.IO.Pipelines;
+using System.Text;
+using System.Text.Json;
+
+namespace ManagedCode.Vizerunok.Cli;
+
+internal static class Batch
+{
+    internal static async Task RunAsync(string input, string? directory, Stream stdin, TextWriter output, CancellationToken token)
+    {
+        using var file = input == "-" ? null : File.OpenRead(input);
+        var files = directory is null ? null : new PictureFiles(directory);
+        var reader = PipeReader.Create(file ?? stdin, new StreamPipeReaderOptions(leaveOpen: true));
+        var index = 0;
+        if (files is null)
+        {
+            output.Write('[');
+        }
+
+        try
+        {
+            await RequireArrayAsync(reader, token);
+            await foreach (var item in JsonSerializer.DeserializeAsyncEnumerable(reader, CliJson.Context.BatchItem, token))
+            {
+                if (string.IsNullOrWhiteSpace(item?.Name))
+                {
+                    throw new ArgumentException("A name is required");
+                }
+
+                var options = Program.Options(item.School, item.Shape, item.Theme, item.Color, item.CssClass);
+                var pattern = PatternGenerator.Generate(item.Name, options);
+                if (files is not null)
+                {
+                    files.Write(pattern, PatternLanguage.Both);
+                }
+                else
+                {
+                    var explanation = new LocalizedText(pattern.Explain(PatternLanguage.English), pattern.Explain(PatternLanguage.Ukrainian));
+                    var result = new BatchResult(item.Id, item.Name, pattern.School.Key, pattern.Svg, explanation, new(pattern.Accessibility.Passes));
+                    if (index > 0)
+                    {
+                        output.Write(',');
+                    }
+
+                    output.Write(JsonSerializer.Serialize(result, CliJson.Context.BatchResult));
+                }
+
+                index++;
+            }
+        }
+        catch (JsonException ex)
+        {
+            // The serializer reads ahead and reports paths relative to the current buffer.
+            var path = ex.Path ?? "";
+            var end = path.IndexOf(']');
+            if (end > 2 && path.StartsWith("$[", StringComparison.Ordinal)
+                && int.TryParse(path.AsSpan(2, end - 2), CultureInfo.InvariantCulture, out var offset))
+            {
+                index += offset;
+                path = path[(end + 1)..];
+            }
+
+            throw new InvalidDataException($"Invalid JSON at batch index {index}{path}", ex);
+        }
+        catch (Exception ex) when (ex is ArgumentException or IOException or UnauthorizedAccessException)
+        {
+            throw new InvalidDataException($"Batch index {index}: {ex.Message}", ex);
+        }
+        finally
+        {
+            await reader.CompleteAsync();
+            if (files is null)
+            {
+                output.WriteLine(']');
+            }
+        }
+    }
+
+    // DeserializeAsyncEnumerable treats a top-level null like an empty array.
+    private static async Task RequireArrayAsync(PipeReader reader, CancellationToken token)
+    {
+        var read = await reader.ReadAtLeastAsync(3, token);
+        var cursor = new SequenceReader<byte>(read.Buffer);
+        cursor.IsNext(Encoding.UTF8.Preamble, advancePast: true);
+        while (true)
+        {
+            cursor.AdvancePastAny(" \t\n\r"u8);
+            var found = cursor.TryPeek(out var first);
+            reader.AdvanceTo(cursor.Position);
+            if (found || read.IsCompleted)
+            {
+                if (first != '[')
+                {
+                    throw new InvalidDataException("Expected a JSON array");
+                }
+
+                return;
+            }
+
+            read = await reader.ReadAsync(token);
+            cursor = new SequenceReader<byte>(read.Buffer);
+        }
+    }
+}
