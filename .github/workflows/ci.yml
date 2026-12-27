@@ -1,0 +1,44 @@
+name: Build and Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-test-pack:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7.0.0
+      - uses: actions/setup-dotnet@v5.4.0
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet restore Vizerunok.slnx
+      - run: dotnet format Vizerunok.slnx --verify-no-changes --no-restore
+      - run: dotnet build Vizerunok.slnx -c Release --no-restore
+      - run: dotnet test --solution Vizerunok.slnx -c Release --no-build
+      - name: Pack library and tool
+        run: |
+          for project in src/ManagedCode.Vizerunok{,.Cli}/*.csproj; do
+            dotnet pack "$project" -c Release --no-build -o artifacts/packages
+          done
+      - name: Install and run the packed tool
+        run: |
+          temp=$(mktemp -d)
+          dotnet tool install vizerunok --source "$PWD/artifacts/packages" --tool-path "$temp/tools"
+          "$temp/tools/vizerunok" generate Vizerunok --output "$temp/pictures"
+          test -s "$temp/pictures/Vizerunok.svg"
+          test -s "$temp/pictures/Vizerunok.txt"
+      - uses: actions/upload-artifact@v7.0.1
+        with:
+          name: packages
+          path: artifacts/packages/*.nupkg
+          if-no-files-found: error
