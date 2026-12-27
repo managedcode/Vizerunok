@@ -1,0 +1,287 @@
+using System.Globalization;
+using System.Text;
+using System.Text.Json;
+
+namespace ManagedCode.Vizerunok.Tests;
+
+public sealed class CliTests : IDisposable
+{
+    private readonly DirectoryInfo _directory = Directory.CreateTempSubdirectory("vizerunok-");
+
+    private string Output => _directory.FullName;
+
+    public void Dispose() => _directory.Delete(recursive: true);
+
+    private static async Task<(int Code, string Output, string Error)> RunAsync(string[] args, string input = "")
+    {
+        using var stdin = new MemoryStream(Encoding.UTF8.GetBytes(input));
+        using var stdout = new StringWriter(CultureInfo.InvariantCulture);
+        using var stderr = new StringWriter(CultureInfo.InvariantCulture);
+        var code = await Cli.Program.RunAsync(args, stdin, stdout, stderr);
+        return (code, stdout.ToString(), stderr.ToString());
+    }
+
+    [Test]
+    public async Task GenerateWritesEachPictureWithItsLocalizedStory()
+    {
+        var result = await RunAsync(["generate", "Олена", "ManagedCode.Core", "--output", Output, "--shape", "card",
+            "--school", "krolevets", "--language", "ukrainian", "--theme", "managedcode", "--color", "#512bd4"]);
+        await Assert.That(result.Code).IsEqualTo(0);
+        await Assert.That(result.Error).IsEmpty();
+        await Assert.That(_directory.GetFiles().Length).IsEqualTo(4);
+
+        foreach (var name in new[] { "Олена", "ManagedCode.Core" })
+        {
+            var pattern = PatternGenerator.Generate(name, new PatternOptions
+            {
+                School = "krolevets",
+                Shape = PatternShape.Card,
+                Theme = PatternTheme.ManagedCode,
+                Color = "#512bd4",
+            });
+            var stem = Path.Combine(Output, name + "-card");
+            await Assert.That(File.ReadAllText(stem + ".svg")).IsEqualTo(pattern.Svg);
+            await Assert.That(File.ReadAllText(stem + ".txt")).IsEqualTo(pattern.Explain(PatternLanguage.Ukrainian));
+        }
+    }
+
+    [Test]
+    [Arguments(null)]
+    [Arguments("v1 & v2")]
+    public async Task BadgePairsLabelStoryWithBadgeSvg(string? value)
+    {
+        var options = new PatternOptions { Theme = PatternTheme.Mono, Shape = PatternShape.Strip };
+        string[] args = ["badge", "Release", "--theme", "mono", "--shape", "strip", "--output", Output];
+        var result = await RunAsync(value is null ? args : [.. args, value]);
+        await Assert.That(result.Code).IsEqualTo(0);
+
+        var stem = Path.Combine(Output, "Release-strip");
+        await Assert.That(File.ReadAllText(stem + ".svg")).IsEqualTo(PatternGenerator.GenerateBadge("Release", value, options));
+        await Assert.That(File.ReadAllText(stem + ".txt")).IsEqualTo(PatternGenerator.Generate("Release", options).Explain());
+    }
+
+    [Test]
+    public async Task FileNamesAreSafeAndCollisionSuffixesAreStable()
+    {
+        string[] names = ["../../outside", "..", @"C:\folder\name", "CON", "nuL.txt", "aUX", "PRN", "COM1.doc",
+            "lpt9", "Мрія_2.test", "МРІЯ_2.test", "a/b", "a:b", "a-b", "@бот", "𐐀", new string('я', 300)];
+        string[] args = ["generate", .. names, "--output", Output];
+        var result = await RunAsync(args);
+        await Assert.That(result.Code).IsEqualTo(0);
+        var stems = _directory.GetFiles("*.svg").Select(f => Path.GetFileNameWithoutExtension(f.Name)).ToArray();
+        await Assert.That(stems.Distinct(StringComparer.OrdinalIgnoreCase).Count()).IsEqualTo(names.Length);
+        await Assert.That(stems).Contains("Мрія_2.test");
+        await Assert.That(stems).Contains("бот");
+        await Assert.That(stems).Contains("𐐀");
+        await Assert.That(stems.Any(s => s.StartsWith("a-b-", StringComparison.Ordinal) && s.Length == 14)).IsTrue();
+        foreach (var stem in stems)
+        {
+            await Assert.That(stem).DoesNotStartWith(".");
+            await Assert.That(stem.EnumerateRunes().All(r => Rune.IsLetterOrDigit(r) || r.Value is '.' or '-' or '_')).IsTrue();
+            await Assert.That(stem.Split('.')[0].ToUpperInvariant() is "CON" or "NUL" or "AUX" or "PRN" or "COM1" or "LPT9").IsFalse();
+            await Assert.That(File.Exists(Path.Combine(Output, stem + ".txt"))).IsTrue();
+        }
+
+        await Assert.That((await RunAsync(args)).Code).IsEqualTo(0);
+        await Assert.That(_directory.GetFiles().Length).IsEqualTo(names.Length * 2);
+    }
+
+    [Test]
+    [Arguments("generate")]
+    [Arguments("badge")]
+    public async Task StoryWriteFailureNeverLeavesAPicture(string command)
+    {
+        Directory.CreateDirectory(Path.Combine(Output, "blocked.txt"));
+        var result = await RunAsync([command, "blocked", "--output", Output]);
+        await Assert.That(result.Code).IsEqualTo(1);
+        await Assert.That(result.Error.Trim().ReplaceLineEndings()).DoesNotContain(Environment.NewLine);
+        await Assert.That(_directory.GetFiles()).IsEmpty();
+    }
+
+    [Test]
+    public async Task FailedPictureReplacementRestoresTheStory()
+    {
+        var text = Path.Combine(Output, "blocked.txt");
+        File.WriteAllText(text, "original");
+        Directory.CreateDirectory(Path.Combine(Output, "blocked.svg"));
+        var result = await RunAsync(["batch", "-", "--output", Output], """[{"name":"blocked"}]""");
+        await Assert.That(result.Code).IsEqualTo(1);
+        await Assert.That(File.ReadAllText(text)).IsEqualTo("original");
+        await Assert.That(_directory.GetFiles().Length).IsEqualTo(1);
+    }
+
+    [Test]
+    public async Task BatchReadsFileAndKeepsCollidingPicturesPaired()
+    {
+        var input = Path.Combine(Output, "input.json");
+        File.WriteAllText(input, """[{"name":"A","shape":"cover"},{"name":"a-cover"},{"name":"A","shape":"cover","theme":"mono"}]""");
+        var result = await RunAsync(["batch", input, "--output", Output]);
+        await Assert.That(result.Code).IsEqualTo(0);
+        await Assert.That(result.Output).IsEmpty();
+        await Assert.That(_directory.GetFiles("*.svg").Length).IsEqualTo(3);
+        foreach (var file in _directory.GetFiles("*.svg"))
+        {
+            await Assert.That(File.Exists(Path.ChangeExtension(file.FullName, ".txt"))).IsTrue();
+        }
+    }
+
+    [Test]
+    public async Task JsonBatchPreservesIdsCyrillicAndStyles()
+    {
+        const string input = """
+            [{"id":"ключ","name":"Київ","school":"petrykivka","cssClass":"logo","theme":"mono","color":"#512bd4","shape":"strip"},
+             {"id":2,"name":"Alpha"},{"name":"Beta"}]
+            """;
+        var result = await RunAsync(["batch", "-", "--json"], input);
+        await Assert.That(result.Code).IsEqualTo(0);
+        await Assert.That(result.Output).Contains("Київ");
+        using var json = JsonDocument.Parse(result.Output);
+        var item = json.RootElement[0];
+        var expected = PatternGenerator.Generate("Київ", new PatternOptions
+        {
+            School = "petrykivka",
+            CssClass = "logo",
+            Theme = PatternTheme.Mono,
+            Shape = PatternShape.Strip,
+            Color = "#512bd4",
+        });
+        await Assert.That(item.GetProperty("id").GetString()).IsEqualTo("ключ");
+        await Assert.That(item.GetProperty("name").GetString()).IsEqualTo("Київ");
+        await Assert.That(item.GetProperty("school").GetString()).IsEqualTo(expected.School.Key);
+        await Assert.That(item.GetProperty("svg").GetString()).IsEqualTo(expected.Svg);
+        await Assert.That(item.GetProperty("explanation").GetProperty("english").GetString()).IsEqualTo(expected.Explain(PatternLanguage.English));
+        await Assert.That(item.GetProperty("explanation").GetProperty("ukrainian").GetString()).IsEqualTo(expected.Explain(PatternLanguage.Ukrainian));
+        await Assert.That(item.GetProperty("accessibility").GetProperty("passes").GetBoolean()).IsEqualTo(expected.Accessibility.Passes);
+        await Assert.That(json.RootElement[1].GetProperty("id").GetInt32()).IsEqualTo(2);
+        await Assert.That(json.RootElement[2].GetProperty("id").ValueKind).IsEqualTo(JsonValueKind.Null);
+    }
+
+    [Test]
+    public async Task BatchProcessesTwoThousandItemsInOrder()
+    {
+        var input = "[" + string.Join(',', Enumerable.Range(0, 2000).Select(i => $$"""{"name":"item-{{i}}"}""")) + "]";
+        var result = await RunAsync(["batch", "-", "--json"], input);
+        await Assert.That(result.Code).IsEqualTo(0);
+        using var json = JsonDocument.Parse(result.Output);
+        await Assert.That(json.RootElement.GetArrayLength()).IsEqualTo(2000);
+        await Assert.That(json.RootElement[1999].GetProperty("name").GetString()).IsEqualTo("item-1999");
+    }
+
+    [Test]
+    [Arguments("null")]
+    [Arguments("{}")]
+    [Arguments("42")]
+    [Arguments("""{"name":false}""")]
+    [Arguments("""{"name":"x","shape":"disc"}""")]
+    [Arguments("""{"name":"x","theme":"7"}""")]
+    [Arguments("""{"name":"x","school":"missing"}""")]
+    [Arguments("""{"name":"x","color":"invalid"}""")]
+    [Arguments("broken")]
+    public async Task BadBatchItemReportsItsZeroBasedIndex(string item)
+    {
+        var result = await RunAsync(["batch", "-", "--json"], """[{"name":"first"},""" + item + "]");
+        await Assert.That(result.Code).IsEqualTo(1);
+        await Assert.That(result.Error).Contains("index 1");
+        await Assert.That(result.Error.Trim()).DoesNotContain(Environment.NewLine);
+    }
+
+    [Test]
+    public async Task JsonErrorsAfterSeveralBuffersReportTheAbsoluteIndex()
+    {
+        var input = "[" + string.Concat(Enumerable.Repeat("""{"name":"test"},""", 2000)) + """{"name":2}]""";
+        var result = await RunAsync(["batch", "-", "--json"], input);
+        await Assert.That(result.Code).IsEqualTo(1);
+        await Assert.That(result.Error).Contains("index 2000");
+    }
+
+    [Test]
+    [Arguments("null")]
+    [Arguments("{}")]
+    [Arguments("")]
+    public async Task BatchRequiresAnArray(string input)
+    {
+        var result = await RunAsync(["batch", "-", "--json"], input);
+        await Assert.That(result.Code).IsEqualTo(1);
+        await Assert.That(result.Error).Contains("array");
+    }
+
+    [Test]
+    [Arguments("generate")]
+    [Arguments("generate A --unknown")]
+    [Arguments("generate A --shape circle")]
+    [Arguments("badge A --color violet")]
+    [Arguments("schools --language other")]
+    [Arguments("check --school missing")]
+    [Arguments("batch -")]
+    [Arguments("batch - --json --output out")]
+    public async Task UsageErrorsAreOneLineOnStderr(string command)
+    {
+        var result = await RunAsync(command.Split(' '));
+        await Assert.That(result.Code).IsEqualTo(2);
+        await Assert.That(result.Output).IsEmpty();
+        await Assert.That(result.Error.Trim()).IsNotEmpty();
+        await Assert.That(result.Error.Trim()).DoesNotContain(Environment.NewLine);
+    }
+
+    [Test]
+    public async Task SchoolsListsTitlesAndPlacesInTheRequestedLanguage()
+    {
+        var result = await RunAsync(["schools", "--json", "--language", "ukrainian"]);
+        await Assert.That(result.Code).IsEqualTo(0);
+        await Assert.That(result.Output).Contains(Schools.All[0].Title.Ukrainian);
+        using var json = JsonDocument.Parse(result.Output);
+        await Assert.That(json.RootElement.GetArrayLength()).IsEqualTo(Schools.All.Count);
+        foreach (var row in json.RootElement.EnumerateArray())
+        {
+            var school = Schools.Get(row.GetProperty("key").GetString()!);
+            await Assert.That(row.GetProperty("title").GetString()).IsEqualTo(school.Title.Ukrainian);
+            await Assert.That(row.GetProperty("place").GetString()).IsEqualTo(school.Place.Ukrainian);
+        }
+
+        var table = await RunAsync(["schools"]);
+        await Assert.That(table.Output).Contains(Schools.All[0].Title.English);
+        await Assert.That(table.Output).Contains(Schools.All[0].Title.Ukrainian);
+    }
+
+    [Test]
+    public async Task CheckIncludesEachVisionAndReportsFailureForIncompleteOrFailingPalettes()
+    {
+        var result = await RunAsync(["check", "--school", "petrykivka", "--json"]);
+        using var json = JsonDocument.Parse(result.Output);
+        await Assert.That(json.RootElement.GetArrayLength()).IsEqualTo(Enum.GetValues<PatternTheme>().Length);
+        var passes = true;
+        foreach (var row in json.RootElement.EnumerateArray())
+        {
+            await Assert.That(row.GetProperty("school").GetString()).IsEqualTo("petrykivka");
+            var theme = Enum.Parse<PatternTheme>(row.GetProperty("theme").GetString()!, true);
+            var options = new PatternOptions { School = "petrykivka", Theme = theme };
+            string[] names = ["Олена", "Київ", "ManagedCode", "Vizerunok", "dotnet"];
+            var reports = names.Select(n => PatternGenerator.Generate(n, options).Accessibility).ToArray();
+            var valid = reports.All(r => r.Passes);
+            foreach (var vision in Enum.GetValues<ColorVision>())
+            {
+                var values = reports.SelectMany(r => r.Results).Where(r => r.Vision == vision).ToArray();
+                var actual = row.GetProperty("contrast").GetProperty(vision.ToString());
+                if (values.Length != names.Length)
+                {
+                    valid = false;
+                    await Assert.That(actual.ValueKind).IsEqualTo(JsonValueKind.Null);
+                }
+                else
+                {
+                    await Assert.That(actual.GetDouble()).IsEqualTo(values.Min(v => v.ShapeContrast));
+                }
+            }
+
+            await Assert.That(row.GetProperty("passes").GetBoolean()).IsEqualTo(valid);
+            passes &= valid;
+        }
+
+        await Assert.That(result.Code).IsEqualTo(passes ? 0 : 1);
+        var table = await RunAsync(["check"]);
+        foreach (var school in Schools.All)
+        {
+            await Assert.That(table.Output).Contains(school.Key);
+        }
+    }
+}

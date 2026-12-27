@@ -120,7 +120,7 @@ internal static class Program
 
     private static T Choice<T>(string? text, string field) where T : struct, Enum =>
         text is null ? default :
-        Enum.TryParse<T>(text, true, out var choice) && text.Equals(choice.ToString(), StringComparison.OrdinalIgnoreCase)
+        Enum.TryParse<T>(text, true, out var choice) && text.Equals(Enum.GetName(choice), StringComparison.OrdinalIgnoreCase)
             ? choice
             : throw new ArgumentException($"Unknown {field} '{text}'");
 
