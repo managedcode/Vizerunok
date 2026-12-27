@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>ManagedCode.Vizerunok</PackageId>
+    <Description>Give any name its own Ukrainian folk pattern. The same name always gets the same SVG, drawn in the style of a real regional school of embroidery, weaving, painting, ceramics, or Easter eggs, with a plain-text story that explains why.</Description>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsAotCompatible>true</IsAotCompatible>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" Visible="false" />
+  </ItemGroup>
+</Project>
