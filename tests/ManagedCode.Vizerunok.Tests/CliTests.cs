@@ -172,6 +172,7 @@ public sealed class CliTests : IDisposable
     [Arguments("{}")]
     [Arguments("42")]
     [Arguments("""{"name":false}""")]
+    [Arguments("""{"name":"x","id":"\uD800"}""")]
     [Arguments("""{"name":"x","shape":"disc"}""")]
     [Arguments("""{"name":"x","theme":"7"}""")]
     [Arguments("""{"name":"x","school":"missing"}""")]
@@ -183,6 +184,8 @@ public sealed class CliTests : IDisposable
         await Assert.That(result.Code).IsEqualTo(1);
         await Assert.That(result.Error).Contains("index 1");
         await Assert.That(result.Error.Trim()).DoesNotContain(Environment.NewLine);
+        using var output = JsonDocument.Parse(result.Output);
+        await Assert.That(output.RootElement.ValueKind).IsEqualTo(JsonValueKind.Array);
     }
 
     [Test]
@@ -220,6 +223,15 @@ public sealed class CliTests : IDisposable
         await Assert.That(result.Code).IsEqualTo(2);
         await Assert.That(result.Output).IsEmpty();
         await Assert.That(result.Error.Trim()).IsNotEmpty();
+        await Assert.That(result.Error.Trim()).DoesNotContain(Environment.NewLine);
+    }
+
+    [Test]
+    public async Task DiagnosticKeepsTheWholeOptionOnOneLine()
+    {
+        var result = await RunAsync(["generate", "A", "--St. Test\nSchool", "--output", Output]);
+        await Assert.That(result.Code).IsEqualTo(2);
+        await Assert.That(result.Error).Contains("St. Test School");
         await Assert.That(result.Error.Trim()).DoesNotContain(Environment.NewLine);
     }
 

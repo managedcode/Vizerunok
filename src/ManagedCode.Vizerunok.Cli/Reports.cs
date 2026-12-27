@@ -7,7 +7,7 @@ internal static class Reports
 {
     internal static void ListSchools(TextWriter output, PatternLanguage language, bool json)
     {
-        string Localize(LocalizedText text) => language == PatternLanguage.Both
+        string Localize(LocalizedText text) => language == PatternLanguage.Both && text.English != text.Ukrainian
             ? $"{text.English} / {text.Ukrainian}"
             : text.In(language);
 

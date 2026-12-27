@@ -39,12 +39,13 @@ internal static class Batch
                 {
                     var explanation = new LocalizedText(pattern.Explain(PatternLanguage.English), pattern.Explain(PatternLanguage.Ukrainian));
                     var result = new BatchResult(item.Id, item.Name, pattern.School.Key, pattern.Svg, explanation, new(pattern.Accessibility.Passes));
+                    var json = JsonSerializer.Serialize(result, CliJson.Context.BatchResult);
                     if (index > 0)
                     {
                         output.Write(',');
                     }
 
-                    output.Write(JsonSerializer.Serialize(result, CliJson.Context.BatchResult));
+                    output.Write(json);
                 }
 
                 index++;
@@ -62,7 +63,9 @@ internal static class Batch
                 path = path[(end + 1)..];
             }
 
-            throw new InvalidDataException($"Invalid JSON at batch index {index}{path}", ex);
+            var field = path.TrimStart('$', '.');
+            var detail = field.Length == 0 ? "" : $" in '{field}'";
+            throw new InvalidDataException($"Invalid JSON at batch index {index}{detail}", ex);
         }
         catch (Exception ex) when (ex is ArgumentException or IOException or UnauthorizedAccessException)
         {

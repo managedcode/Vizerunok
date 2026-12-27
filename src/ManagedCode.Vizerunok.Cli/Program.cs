@@ -126,9 +126,23 @@ internal static class Program
 
     private static int Error(TextWriter writer, string message, int code)
     {
-        var end = message.IndexOf(". ", StringComparison.Ordinal);
-        var sentence = end < 0 ? message : message[..end];
-        writer.WriteLine(sentence.ReplaceLineEndings(" ").Replace('\t', ' ').TrimEnd('.', ' ') + ".");
+        // Keep punctuation inside quoted values, but omit extra advice and parameter names.
+        var sentence = message.ReplaceLineEndings(" ").Replace('\t', ' ');
+        var quoted = false;
+        for (var i = 0; i + 1 < sentence.Length; i++)
+        {
+            if (sentence[i] == '\'')
+            {
+                quoted = !quoted;
+            }
+            else if (!quoted && sentence[i] == '.' && sentence[i + 1] == ' ')
+            {
+                sentence = sentence[..i];
+                break;
+            }
+        }
+
+        writer.WriteLine(sentence.TrimEnd('.', ' ') + ".");
         return code;
     }
 }
