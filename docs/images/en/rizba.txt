@@ -6,18 +6,19 @@ Carvers cut triangular notches and fill the spaces between them with close paral
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Ilchaste pysmo (fine hatching). Short parallel cuts follow one edge of each tooth.
+Ruzha (rosette). Petals drawn with a compass form a net of small rosettes inside two circles.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #cd814a, the main colours are #411807 and #793614, with #ffda91 for accents and #411807 for outlines.
-Traditional palette · Inlay contrasts woods of different colours.
-Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.136.
+On #3a1a0e, the main colours are #efcf9b and #120703, with #d98f3a for accents and #120703 for outlines.
+Traditional palette · The red-brown wood and dark cuts follow a chest in the Ivan Honchar Museum. Inlay contrasts woods of different colours. The yellow is our choice.
+Colour check in five views passed. Minimum contrast 10.49∶1, minimum OKLab distance 0.103.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school rizba --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://nz.lviv.ua/archiv/2012-1/13.pdf
+https://honchar.org.ua/collections/detail/2334
 https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy
 https://nz.lviv.ua/archiv/2018-5/13.pdf
 https://kolomyya.org/museum/wood.htm

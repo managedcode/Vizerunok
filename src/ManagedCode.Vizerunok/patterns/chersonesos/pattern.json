@@ -1,0 +1,192 @@
+{
+  "key": "chersonesos",
+  "lat": 44.611,
+  "lon": 33.491,
+  "pen": "print",
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "unesco",
+    "zhukova"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1,
+    "focus": {
+      "Repeat": [
+        0,
+        2
+      ]
+    }
+  },
+  "palettes": [
+    {
+      "ground": "#fbf4e4",
+      "main": "#c4482a",
+      "second": "#0c5a43",
+      "accent": "#5a1038",
+      "line": "#9fc02c"
+    }
+  ],
+  "acceptance": {
+    "status": "modern",
+    "object": "cloth",
+    "repeatable": true,
+    "author": {
+      "en": "Vizerunok",
+      "uk": "Візерунок",
+      "sources": [
+        "unesco"
+      ]
+    },
+    "year": 2026,
+    "basis": {
+      "en": "Grows from the ancient vineyards of Chersonesos, where vines stood in rows along low stone walls.",
+      "uk": "Виростає з античних виноградників Херсонеса, де лоза росла рядами вздовж низьких кам’яних стін.",
+      "sources": [
+        "unesco",
+        "zhukova"
+      ]
+    },
+    "rights": {
+      "en": "Vizerunok drew this ornament for the atlas from written descriptions. It copies no mosaic, vessel or map.",
+      "uk": "Візерунок намалював цей орнамент для атласу за писемними описами. Він не повторює мозаїк, посудин чи карт."
+    }
+  },
+  "title": {
+    "en": "Vineyards of Chersonesos",
+    "uk": "Виноградники Херсонеса",
+    "sources": [
+      "unesco"
+    ]
+  },
+  "label": {
+    "en": "Chersonesos",
+    "uk": "Херсонес",
+    "sources": [
+      "unesco"
+    ]
+  },
+  "region": {
+    "en": "Crimea",
+    "uk": "Крим",
+    "sources": [
+      "unesco"
+    ]
+  },
+  "oblast": {
+    "en": "Sevastopol",
+    "uk": "Севастополь",
+    "sources": [
+      "unesco"
+    ]
+  },
+  "place": {
+    "en": "Tauric Chersonese and its chora, Sevastopol",
+    "uk": "Херсонес Таврійський і його хора, Севастополь",
+    "sources": [
+      "unesco"
+    ]
+  },
+  "craft": {
+    "en": "Modern ornament",
+    "uk": "Сучасний орнамент",
+    "sources": [
+      "unesco"
+    ]
+  },
+  "description": {
+    "en": "Vine leaves, bunches of grapes and winding stems on limestone white.",
+    "uk": "Виноградне листя, грона й звивиста лоза на білому, мов вапняк, тлі.",
+    "sources": [
+      "unesco",
+      "zhukova"
+    ]
+  },
+  "technique": {
+    "en": "Leaves built from petals, full circles for grapes.",
+    "uk": "Листки складено з пелюсток, ягоди з повних кіл.",
+    "sources": [
+      "zhukova"
+    ]
+  },
+  "usage": {
+    "en": "Drawn as a repeat for cloth and tiles.",
+    "uk": "Намальовано як рапорт для тканини й кахлів.",
+    "sources": [
+      "unesco"
+    ]
+  },
+  "colors": {
+    "en": "White for limestone, terracotta for soil, green for vines and dark purple for wine. The sources name no colours, so the choice is ours.",
+    "uk": "Білий означає вапняк, теракотовий землю, зелений лозу, темно-пурпуровий вино. Кольорів джерела не називають, тож вибір наш.",
+    "sources": [
+      "unesco",
+      "zhukova"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Dorian Greeks founded Chersonesos in the 5th century BC.",
+      "uk": "Херсонес заснували греки-дорійці у п’ятому столітті до нашої ери.",
+      "sources": [
+        "unesco"
+      ]
+    },
+    {
+      "year": null,
+      "en": "In the second half of the 4th century BC the land around the city was divided into more than 400 equal plots. Vines grew along low stone walls.",
+      "uk": "У другій половині четвертого століття до нашої ери землі навколо міста поділили на понад 400 рівних ділянок. Лоза росла вздовж низьких кам’яних стін.",
+      "sources": [
+        "unesco",
+        "zhukova"
+      ]
+    },
+    {
+      "year": 2013,
+      "en": "UNESCO inscribed the ancient city and its chora on the World Heritage List.",
+      "uk": "ЮНЕСКО внесла античне місто та його хору до Списку світової спадщини.",
+      "sources": [
+        "unesco"
+      ]
+    },
+    {
+      "year": 2026,
+      "en": "Vizerunok drew this ornament. It is not an ancient pattern.",
+      "uk": "Візерунок намалював цей орнамент. Це не античний узор.",
+      "sources": [
+        "unesco"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "unesco",
+      "kind": "Register",
+      "title": "UNESCO World Heritage List · 1411",
+      "author": null,
+      "year": 2013,
+      "url": "https://whc.unesco.org/en/list/1411/",
+      "supports": {
+        "en": "Plots, walls, vineyards and dates",
+        "uk": "Ділянки, стіни, виноградники й дати"
+      }
+    },
+    {
+      "id": "zhukova",
+      "kind": "Article",
+      "title": "Сільськогосподарське використання ландшафтів Гераклійського півострова у період античності",
+      "author": "Г. Е. Жукова",
+      "year": 2004,
+      "url": "https://dspace.vspu.edu.ua/bitstreams/31048770-57f9-4b8c-8cfa-2cb74bf27302/download",
+      "supports": {
+        "en": "Size of plots and planting along walls",
+        "uk": "Розмір ділянок і посадка вздовж стін"
+      }
+    }
+  ]
+}

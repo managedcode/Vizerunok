@@ -6,9 +6,9 @@ Cutwork with windows, satin stitch, retiaz and cross-stitch.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Triangle above the openwork.
-Small cross between the fans.
-Leaf fan along the outer edge.
+Lozenge ring between two fans of red and black wedges, with small two-coloured squares at the sides.
+Red squares with a black cross inside take turns with black branching figures.
+Fans of four red and black leaves above and below a row of crossed checkered bands.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

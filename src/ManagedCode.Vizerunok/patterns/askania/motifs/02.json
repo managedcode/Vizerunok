@@ -1,0 +1,54 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Open tulip from above, six petals around a yellow and dark blue star.",
+    "uk": "Розкритий тюльпан згори, шість пелюсток навколо жовто-синьої зірки."
+  },
+  "figure": "Round",
+  "sources": ["wiki", "tulip"],
+  "provenance": {
+    "kind": "original",
+    "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD_%D0%A8%D1%80%D0%B5%D0%BD%D0%BA%D0%B0"
+  },
+  "drawing": {
+    "parts": [
+      { "shape": "petal", "role": 2, "args": [36, 9.4, 15.6, 2.4, 1, 0, 0] },
+      { "shape": "petal", "role": 2, "args": [54, 9.4, 15.6, 2.4, 1, 0, 0] },
+      { "shape": "petal", "role": 2, "args": [126, 9.4, 15.6, 2.4, 1, 0, 0] },
+      { "shape": "petal", "role": 2, "args": [144, 9.4, 15.6, 2.4, 1, 0, 0] },
+      { "shape": "petal", "role": 2, "args": [216, 9.4, 15.6, 2.4, 1, 0, 0] },
+      { "shape": "petal", "role": 2, "args": [234, 9.4, 15.6, 2.4, 1, 0, 0] },
+      { "shape": "petal", "role": 2, "args": [306, 9.4, 15.6, 2.4, 1, 0, 0] },
+      { "shape": "petal", "role": 2, "args": [324, 9.4, 15.6, 2.4, 1, 0, 0] },
+      { "shape": "petal", "role": 1, "args": [60, 0, 11.6, 8.4, 1, 0, 0] },
+      { "shape": "petal", "role": 1, "args": [180, 0, 11.6, 8.4, 1, 0, 0] },
+      { "shape": "petal", "role": 1, "args": [300, 0, 11.6, 8.4, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [0, 0, 12.2, 9.8, 1, 0, 0] },
+      { "shape": "petal", "role": 1, "args": [0, 0.4, 11.7, 8.2, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [120, 0, 12.2, 9.8, 1, 0, 0] },
+      { "shape": "petal", "role": 1, "args": [120, 0.4, 11.7, 8.2, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [240, 0, 12.2, 9.8, 1, 0, 0] },
+      { "shape": "petal", "role": 1, "args": [240, 0.4, 11.7, 8.2, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [0, 0, 6.8, 3, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [60, 0, 6.8, 3, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [120, 0, 6.8, 3, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [180, 0, 6.8, 3, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [240, 0, 6.8, 3, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [300, 0, 6.8, 3, 1, 0, 0] },
+      { "shape": "petal", "role": 4, "args": [0, 0, 4.9, 2, 1, 0, 0] },
+      { "shape": "petal", "role": 4, "args": [60, 0, 4.9, 2, 1, 0, 0] },
+      { "shape": "petal", "role": 4, "args": [120, 0, 4.9, 2, 1, 0, 0] },
+      { "shape": "petal", "role": 4, "args": [180, 0, 4.9, 2, 1, 0, 0] },
+      { "shape": "petal", "role": 4, "args": [240, 0, 4.9, 2, 1, 0, 0] },
+      { "shape": "petal", "role": 4, "args": [300, 0, 4.9, 2, 1, 0, 0] },
+      { "shape": "dot", "role": 3, "args": [1.55, -2.68, 0.75] },
+      { "shape": "dot", "role": 3, "args": [3.1, 0, 0.75] },
+      { "shape": "dot", "role": 3, "args": [1.55, 2.68, 0.75] },
+      { "shape": "dot", "role": 3, "args": [-1.55, 2.68, 0.75] },
+      { "shape": "dot", "role": 3, "args": [-3.1, 0, 0.75] },
+      { "shape": "dot", "role": 3, "args": [-1.55, -2.68, 0.75] },
+      { "shape": "dot", "role": 0, "args": [0, 0, 1.1] }
+    ]
+  },
+  "_comment": "New drawing. The star stands for the yellow or dark spot at the base of the petals."
+}

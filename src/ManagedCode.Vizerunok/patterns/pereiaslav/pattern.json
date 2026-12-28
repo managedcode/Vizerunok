@@ -1,0 +1,187 @@
+{
+  "key": "pereiaslav",
+  "lat": 50.06611,
+  "lon": 31.44222,
+  "pen": "weave",
+  "schemes": [
+    "Bands",
+    "Axis"
+  ],
+  "schemeSources": [
+    "item"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#f6e8cd",
+      "main": "#c9301c",
+      "second": "#c9301c",
+      "accent": "#c9301c",
+      "line": "#8f1a12"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "rushnyky",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The museum dates the rushnyk to the second half of the 19th century.",
+      "uk": "Музей датує рушник другою половиною ХІХ століття.",
+      "sources": [
+        "item"
+      ]
+    }
+  },
+  "title": {
+    "en": "Red woven rushnyky of Pereiaslav",
+    "uk": "Червоні ткані рушники Переяслава",
+    "sources": [
+      "item"
+    ]
+  },
+  "label": {
+    "en": "Pereiaslav area",
+    "uk": "Переяславщина",
+    "sources": [
+      "item"
+    ]
+  },
+  "region": {
+    "en": "Middle Dnipro",
+    "uk": "Середня Наддніпрянщина",
+    "sources": [
+      "item"
+    ]
+  },
+  "oblast": {
+    "en": "Kyiv",
+    "uk": "Київська",
+    "sources": [
+      "item",
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Pereiaslav, Boryspil raion, Kyiv oblast",
+    "uk": "Переяслав, Бориспільський район, Київська область",
+    "sources": [
+      "item",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Weaving",
+    "uk": "Ткацтво",
+    "sources": [
+      "item",
+      "second"
+    ]
+  },
+  "description": {
+    "en": "Red thread on pale cotton. A tree with branches and small flowers rises from the edge. Around it stand an eight-petal rosette, lozenges and zigzags.",
+    "uk": "Червона нитка на світлій бавовні. Від краю росте дерево з гілками й дрібними квітками. Довкола восьмипелюсткова розетка, ромби та зигзаги.",
+    "sources": [
+      "item"
+    ]
+  },
+  "technique": {
+    "en": "Plain weave with a pattern picked up by hand. In Pereiaslav people said the cloth was woven “pereborom”.",
+    "uk": "Полотняне й перебірне ткання. У Переяславі казали, що рушник тканий «перебором».",
+    "sources": [
+      "item"
+    ]
+  },
+  "usage": {
+    "en": "A long towel for the home. This one stayed in use from 1880 to 1961.",
+    "uk": "Довгий домашній рушник. Цей був в ужитку з 1880 до 1961 року.",
+    "sources": [
+      "item"
+    ]
+  },
+  "colors": {
+    "en": "One red on cream cloth. Where the threads lie densely, it looks darker.",
+    "uk": "Один червоний колір на кремовому тлі. Де нитки лежать щільно, він здається темнішим.",
+    "sources": [
+      "item"
+    ]
+  },
+  "history": [
+    {
+      "year": 1880,
+      "en": "The museum counts the years of use from 1880. The rushnyk was woven at home.",
+      "uk": "Від 1880 року музей відлічує час побутування рушника. Виткали його вдома.",
+      "sources": [
+        "item"
+      ]
+    },
+    {
+      "year": 1961,
+      "en": "The rushnyk was found in Pereiaslav. In 2001 Petro Honchar gave it to the museum in Kyiv.",
+      "uk": "Рушник знайшли в Переяславі. 2001 року Петро Гончар подарував його музею в Києві.",
+      "sources": [
+        "item"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Home-woven rushnyky of the area date from the second half of the 19th to the early 20th century. Weavers had names for the shapes: zigzags were kryvulky, lozenges bubny, rosettes rozha.",
+      "uk": "Домоткані рушники Переяславщини датують другою половиною ХІХ – початком ХХ століття. Ткалі мали назви для фігур: зигзаги звали «кривульками», ромби «бубнами», розетки «рожею».",
+      "sources": [
+        "article"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Переяслав (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D1%8F%D1%81%D0%BB%D0%B0%D0%B2",
+      "supports": {
+        "en": "The town and its location",
+        "uk": "Місто та його розташування"
+      }
+    },
+    {
+      "id": "item",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · Рушник тканий · КН-3070",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/1864",
+      "supports": {
+        "en": "Date, place, technique and pictures of the rushnyk",
+        "uk": "Дата, місце, техніка й фото рушника"
+      }
+    },
+    {
+      "id": "article",
+      "kind": "Article",
+      "title": "Research of the towel collection of NHER Pereyaslav (historiographical aspect)",
+      "author": "Наталія Заїка",
+      "year": 2021,
+      "url": "https://ukr-selianyn-ejournal.cdu.edu.ua/article/view/4449",
+      "supports": {
+        "en": "Dates and local names of the shapes",
+        "uk": "Датування й місцеві назви фігур"
+      }
+    },
+    {
+      "id": "second",
+      "kind": "Museum",
+      "title": "museum-digital · Відкрита скриня · КВС0247",
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/1719",
+      "supports": {
+        "en": "Another woven rushnyk from Pereiaslav povit, early 20th century",
+        "uk": "Ще один тканий рушник із Переяславського повіту, початок ХХ століття"
+      }
+    }
+  ]
+}

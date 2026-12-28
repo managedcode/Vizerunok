@@ -1,0 +1,26 @@
+“Lviv” · Steppe peony of the Luhansk region
+Modern pattern · Striltsivskyi Steppe and Provallia Steppe, Luhansk oblast
+Designed by Vizerunok in 2026.
+Inspiration — Grows from the fine-leaved peony of the Luhansk steppe.
+
+The Striltsivskyi Steppe reserve was founded. The peony is in the Red Book of Ukraine. It flowers in April and May and is protected in the Striltsivskyi and Provallia steppes. Vizerunok drew this ornament. It is not a historical pattern of the area.
+Petals with thin veins against sheaves of narrow leaves.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square.
+Peonies in staggered rows, with green sprigs between them.
+
+The style is natural, with roundness 0 and calm 0. The palette is the designer’s own.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fbf3e2, the main colours are #b3122f and #00331b, with #f2b51d for accents and #5e0a1e for outlines.
+Lightness adjusted for visibility #1d5b3a → #00331b.
+Designer’s palette · Red petals, yellow stamens and green leaves come from the plant. The cream ground is our choice.
+Colour check in five views passed. Minimum contrast 5.30∶1, minimum OKLab distance 0.089.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school pivoniia --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://redbook-ua.org/item/paeonia-tenuifolia-l/
+https://www.encyclopediaofukraine.com/pages%5CL%5CU%5CLuhanskNatureReserve.htm
+https://en.wikipedia.org/wiki/Paeonia_tenuifolia

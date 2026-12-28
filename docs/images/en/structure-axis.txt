@@ -8,7 +8,7 @@ You chose the school. The name determines the details of the design.
 The design takes the form of an upright centre flanked by mirrored pairs. The drawing is a free modern interpretation of the tradition.
 Rozetka (rosette). A round openwork star or flower.
 Ptashky (birds). Birds, alone or on the branches of a tree.
-Vazon (potted plant). A vessel and stem cut along the fold.
+Vazon (potted plant). Our vase, cut along one fold: three round flowers, slit leaves and a toothed rim.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #ffc72e, the main colours are #15100f and #15100f, with #d9102b for accents and #15100f for outlines.

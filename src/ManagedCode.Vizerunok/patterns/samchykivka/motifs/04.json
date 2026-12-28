@@ -1,0 +1,61 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Cluster of red rowan berries under two feathered leaves.",
+    "uk": "Гроно червоної горобини під двома перистими листками."
+  },
+  "figure": "Triangular",
+  "sources": ["ukrinform"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://www.ukrinform.ua/rubric-tourism/2599174-levi-i-kviti-samcikiv.html"
+  },
+  "drawing": {
+    "parts": [
+      { "shape": "line", "role": 4, "args": [1.4, 0, -12, 0, -2] },
+      { "shape": "petal", "role": 4, "args": [78, 7.4, 12.56, 2.84, 1, 0, -7.4] },
+      { "shape": "petal", "role": 4, "args": [20, 0, 4.82, 2.49, 1, 2.18, -7.86] },
+      { "shape": "petal", "role": 4, "args": [136, 0, 4.82, 2.49, 1, 2.18, -7.86] },
+      { "shape": "petal", "role": 4, "args": [20, 0, 4.56, 2.49, 1, 4.71, -8.4] },
+      { "shape": "petal", "role": 4, "args": [136, 0, 4.56, 2.49, 1, 4.71, -8.4] },
+      { "shape": "petal", "role": 4, "args": [20, 0, 4.3, 2.49, 1, 7.23, -8.94] },
+      { "shape": "petal", "role": 4, "args": [136, 0, 4.3, 2.49, 1, 7.23, -8.94] },
+      { "shape": "line", "role": 4, "args": [0.86, 0, -7.4, 8.41, -9.19] },
+      { "shape": "petal", "role": 3, "args": [78, 8.43, 11.18, 1.03, 1, 0, -7.4] },
+      { "shape": "petal", "role": 4, "args": [282, 7.4, 12.56, 2.84, 1, 0, -7.4] },
+      { "shape": "petal", "role": 4, "args": [340, 0, 4.82, 2.49, 1, -2.18, -7.86] },
+      { "shape": "petal", "role": 4, "args": [224, 0, 4.82, 2.49, 1, -2.18, -7.86] },
+      { "shape": "petal", "role": 4, "args": [340, 0, 4.56, 2.49, 1, -4.71, -8.4] },
+      { "shape": "petal", "role": 4, "args": [224, 0, 4.56, 2.49, 1, -4.71, -8.4] },
+      { "shape": "petal", "role": 4, "args": [340, 0, 4.3, 2.49, 1, -7.23, -8.94] },
+      { "shape": "petal", "role": 4, "args": [224, 0, 4.3, 2.49, 1, -7.23, -8.94] },
+      { "shape": "line", "role": 4, "args": [0.86, 0, -7.4, -8.41, -9.19] },
+      { "shape": "petal", "role": 3, "args": [282, 8.43, 11.18, 1.03, 1, 0, -7.4] },
+      { "shape": "dot", "role": 1, "args": [-8.6, 1, 2.3] },
+      { "shape": "dot", "role": 3, "args": [-8.6, 1.7, 0.75] },
+      { "shape": "dot", "role": 1, "args": [-4.3, -0.6, 2.3] },
+      { "shape": "dot", "role": 3, "args": [-4.3, 0.1, 0.75] },
+      { "shape": "dot", "role": 1, "args": [0, -1.4, 2.3] },
+      { "shape": "dot", "role": 3, "args": [0, -0.7, 0.75] },
+      { "shape": "dot", "role": 1, "args": [4.3, -0.6, 2.3] },
+      { "shape": "dot", "role": 3, "args": [4.3, 0.1, 0.75] },
+      { "shape": "dot", "role": 1, "args": [8.6, 1, 2.3] },
+      { "shape": "dot", "role": 3, "args": [8.6, 1.7, 0.75] },
+      { "shape": "dot", "role": 1, "args": [-6.4, 5, 2.3] },
+      { "shape": "dot", "role": 3, "args": [-6.4, 5.7, 0.75] },
+      { "shape": "dot", "role": 1, "args": [-2.15, 3.6, 2.3] },
+      { "shape": "dot", "role": 3, "args": [-2.15, 4.3, 0.75] },
+      { "shape": "dot", "role": 1, "args": [2.15, 3.6, 2.3] },
+      { "shape": "dot", "role": 3, "args": [2.15, 4.3, 0.75] },
+      { "shape": "dot", "role": 1, "args": [6.4, 5, 2.3] },
+      { "shape": "dot", "role": 3, "args": [6.4, 5.7, 0.75] },
+      { "shape": "dot", "role": 1, "args": [-4.1, 8.8, 2.3] },
+      { "shape": "dot", "role": 3, "args": [-4.1, 9.5, 0.75] },
+      { "shape": "dot", "role": 1, "args": [0, 8, 2.3] },
+      { "shape": "dot", "role": 3, "args": [0, 8.7, 0.75] },
+      { "shape": "dot", "role": 1, "args": [4.1, 8.8, 2.3] },
+      { "shape": "dot", "role": 3, "args": [4.1, 9.5, 0.75] }
+    ]
+  },
+  "_comment": "Rowan is named among the motifs. The construction of the cluster is ours."
+}

@@ -1,0 +1,34 @@
+«Lviv» · Путильські уставки
+Історичний візерунок · Путила й навколишні села, Чернівецька область
+
+Еріх Кольбенгаєр зібрав і замалював вишивку в селах Буковини. Його 75 таблиць надрукувала державна друкарня у Відні. Путильські села тоді належали до Вижницького повіту. Жіноча сорочка з Путильського району, датована 1940–1960 роками, має геометричну вишивку на плечових вставках, манжетах і навколо пазухи. Нитки сині, червоні, зелені, жовті та фіолетові. В альбомі селище назване Сторонцем-Путиловом. Нині це Путила.
+Узори лягають по рахунку ниток домотканого полотна. В альбомі їх розкреслено по клітинках. Пізнішу сорочку з району вишито вручну фабричними нитками.
+
+Школу обрано вручну. Від імені залежать деталі композиції.
+Композиція — сітка з 4 × 4 клітинок, сусідні клітинки попарно віддзеркалено. Це вільна сучасна інтерпретація традиції.
+«Ружі бойківські». Широкі чотиридільні ружі стоять між чорними полями з дрібними жовтими хрестиками.
+«Гвоздички». Жовті й червоні гвоздички чергуються, мов на шахівниці, а на стиках сидять синьо-зелені фігурки.
+
+Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
+Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
+Тло #f8f2e4, основні барви #ad1f2d і #1c1a1e, акцент #e3b32a, контур #2b7c7d.
+Традиційні барви · Червоний і жовтогарячий займають більшу частину смуги. Чорний їх обводить. Жовтим і синьо-зеленим позначено середини.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,36∶1, найменша відстань в OKLab — 0,175.
+
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+vizerunok generate --school putyla --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
+
+Джерела
+https://uk.wikipedia.org/wiki/%D0%9F%D1%83%D1%82%D0%B8%D0%BB%D0%B0_(%D1%81%D0%BC%D1%82)
+https://antiquepatternlibrary.org/html/warm/H-IB003-121.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003-122.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003-124.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003-125.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003-027.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003-028.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003-029.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003-036.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003.htm
+https://marktplaza.nl/designs-of-the-home-industry-embroderies-in-bukovina-published-in-august-1912-94209346
+https://kyiv.ua.museum-digital.org/object/2702
+https://nz.lviv.ua/archiv/2018-5/10.pdf

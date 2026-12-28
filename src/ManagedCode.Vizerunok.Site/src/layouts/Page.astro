@@ -1,0 +1,60 @@
+---
+import "../styles/site.css";
+import display from "../fonts/FixelDisplay-Black.woff2?url";
+import { base, edition, json, repository } from "../lib/site.js";
+import Star from "../components/Star.astro";
+import Note from "../components/Note.astro";
+
+const { lang, path, title, description, keywords, social, schema, type = "website", school } = Astro.props;
+const { t, home, brand } = edition(lang);
+const address = (folder: string) => new URL(base + folder + path, Astro.site).href;
+const canonical = address(t("", "uk/"));
+const other = base + t("uk/", "") + path;
+const tabs = [[home + "#map", t("Map", "Мапа")], [home + "schools/", t("Ornaments", "Орнаменти")], [home + "about/", t("How we check", "Як перевіряємо")]];
+const picture = { "og:image": social.url, "og:image:alt": social.alt, "og:image:type": "image/png", "og:image:width": "1200", "og:image:height": "630" };
+const graph = { "og:url": canonical, "og:locale": t("en_US", "uk_UA"), "og:site_name": brand, "og:type": type, "og:title": title, "og:description": description, ...picture };
+const card = { "twitter:card": "summary_large_image", "twitter:title": title, "twitter:description": description, "twitter:image": social.url, "twitter:image:alt": social.alt };
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  {keywords && <meta name="keywords" content={keywords}>}
+  <link rel="canonical" href={canonical}>
+  <link rel="alternate" hreflang="en" href={address("")}>
+  <link rel="alternate" hreflang="uk" href={address("uk/")}>
+  <link rel="alternate" hreflang="x-default" href={address("")}>
+  <link rel="alternate" type="text/plain" href={home + "llms.txt"} title={brand}>
+  <link rel="alternate" type="text/plain" href={home + "llms-full.txt"} title={t("All ornaments as text", "Усі орнаменти текстом")}>
+  {Object.entries(graph).map(([property, content]) => <meta property={property} content={content}>)}
+  {Object.entries(card).map(([name, content]) => <meta name={name} content={content}>)}
+  <link rel="icon" type="image/svg+xml" href={base + "favicon.svg"}>
+  <link rel="apple-touch-icon" sizes="180x180" href={base + "apple-touch-icon.png"}>
+  <link rel="preload" as="font" type="font/woff2" crossorigin href={display}>
+  <script is:inline type="application/ld+json" set:html={json({ "@context": "https://schema.org", ...schema(canonical, social.url) })} />
+</head>
+<body>
+  <header>
+    <a class="brand" href={home}><Star />{brand}</a>
+    <nav>
+      {tabs.map(([href, label]) => <a href={href} aria-current={href === home + path ? "page" : undefined}>{label}</a>)}
+      <a class="construct" href={home + "#editor"}>{t("Constructor", "Конструктор")}</a>
+      <a id="language" hreflang={t("uk", "en")} href={other}>{t("УКР", "ENG")}</a>
+    </nav>
+  </header>
+  <main data-school={school?.key} data-land={school?.land}><slot /></main>
+  <button id="music" type="button" aria-pressed="false" data-stop={t("Stop", "Вимкнути")} title={t("Play or stop the tune of this pattern", "Увімкнути або вимкнути мелодію візерунка")}><Note /><span>{t("Music", "Музика")}</span></button>
+  <footer>
+    <a class="wordmark" href={home}>{brand}</a>
+    <a href={home + "about/"}>{t("How we check ornaments", "Як ми перевіряємо орнаменти")}</a>
+    <a href={home + "sources/"}>{t("All sources", "Усі джерела")}</a>
+    <a href={repository}>GitHub</a>
+    <a href="https://managed-code.com">© 2026 Managed Code</a>
+  </footer>
+  <script>import "../scripts/site.js";</script>
+</body>
+</html>

@@ -6,7 +6,7 @@ A pin draws short drops of wax before dyeing. This technique also occurs in the 
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Pysanka, cross.
+Pysanka, cross of broad drops.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #895221, the main colours are #fff2ca and #fff2ca, with #fff2ca for accents and #fff2ca for outlines.

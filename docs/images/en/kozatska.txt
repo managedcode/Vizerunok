@@ -6,7 +6,7 @@ The caption lists nyzynka, counted satin stitch and shtapivka for the shirt.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-One turned unit of the cuff border.
+Cuff border: triangles between slanting combs, mirrored on both sides of a black toothed line.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #fffaf2, the main colours are #ae142f and #191621, with #ae142f for accents and #191621 for outlines.

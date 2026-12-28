@@ -1,0 +1,52 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Cherry blossom with five white petals and red stamens.",
+    "uk": "Цвіт черешні з п’ятьма білими пелюстками й червоними тичинками."
+  },
+  "figure": "Round",
+  "sources": ["wiki"],
+  "provenance": {
+    "kind": "original",
+    "url": "https://en.wikipedia.org/wiki/Prunus_avium"
+  },
+  "drawing": {
+    "parts": [
+      { "shape": "petal", "role": 2, "args": [45, 3, 15.6, 6.6, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [45, 8.6, 13.6, 0.9, 1, 0, 0] },
+      { "shape": "petal", "role": 2, "args": [135, 3, 15.6, 6.6, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [135, 8.6, 13.6, 0.9, 1, 0, 0] },
+      { "shape": "petal", "role": 2, "args": [225, 3, 15.6, 6.6, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [225, 8.6, 13.6, 0.9, 1, 0, 0] },
+      { "shape": "petal", "role": 2, "args": [315, 3, 15.6, 6.6, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [315, 8.6, 13.6, 0.9, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [0, 0, 10.9, 7.9, 0, 0, 0] },
+      { "shape": "petal", "role": 4, "args": [0, 0.6, 10.4, 6.9, 0, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [72, 0, 10.9, 7.9, 0, 0, 0] },
+      { "shape": "petal", "role": 4, "args": [72, 0.6, 10.4, 6.9, 0, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [144, 0, 10.9, 7.9, 0, 0, 0] },
+      { "shape": "petal", "role": 4, "args": [144, 0.6, 10.4, 6.9, 0, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [216, 0, 10.9, 7.9, 0, 0, 0] },
+      { "shape": "petal", "role": 4, "args": [216, 0.6, 10.4, 6.9, 0, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [288, 0, 10.9, 7.9, 0, 0, 0] },
+      { "shape": "petal", "role": 4, "args": [288, 0.6, 10.4, 6.9, 0, 0, 0] },
+      { "shape": "petal", "role": 3, "args": [0, 1.4, 5.6, 1.7, 1, 0, 0] },
+      { "shape": "petal", "role": 3, "args": [72, 1.4, 5.6, 1.7, 1, 0, 0] },
+      { "shape": "petal", "role": 3, "args": [144, 1.4, 5.6, 1.7, 1, 0, 0] },
+      { "shape": "petal", "role": 3, "args": [216, 1.4, 5.6, 1.7, 1, 0, 0] },
+      { "shape": "petal", "role": 3, "args": [288, 1.4, 5.6, 1.7, 1, 0, 0] },
+      { "shape": "line", "role": 1, "args": [0.6, 0, 0, 2.7, -3.72] },
+      { "shape": "dot", "role": 1, "args": [2.94, -4.05, 0.85] },
+      { "shape": "line", "role": 1, "args": [0.6, 0, 0, 4.37, 1.42] },
+      { "shape": "dot", "role": 1, "args": [4.76, 1.55, 0.85] },
+      { "shape": "line", "role": 1, "args": [0.6, 0, 0, 0, 4.6] },
+      { "shape": "dot", "role": 1, "args": [0, 5, 0.85] },
+      { "shape": "line", "role": 1, "args": [0.6, 0, 0, -4.37, 1.42] },
+      { "shape": "dot", "role": 1, "args": [-4.76, 1.55, 0.85] },
+      { "shape": "line", "role": 1, "args": [0.6, 0, 0, -2.7, -3.72] },
+      { "shape": "dot", "role": 1, "args": [-2.94, -4.05, 0.85] },
+      { "shape": "dot", "role": 2, "args": [0, 0, 1.9] }
+    ]
+  },
+  "_comment": "New drawing. In nature the stamens are yellowish. We drew them in the reds of the fruit."
+}

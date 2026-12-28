@@ -7,8 +7,8 @@ Local grey clay is covered with white clay, the drawing is scratched through it 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
 Dark lines trace pairs of waves.
-Bowl, three-part sprig.
-Bowl, semicircle on rim.
+A round bud between two leaves, with green teeth on either side.
+A dotted green arch with leaves inside, set between pointed teeth.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

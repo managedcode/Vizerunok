@@ -1,0 +1,201 @@
+{
+  "key": "soledar",
+  "lat": 48.697,
+  "lon": 38.071,
+  "pen": "print",
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "esu",
+    "galleries"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "palettes": [
+    {
+      "ground": "#0f1318",
+      "main": "#ffffff",
+      "second": "#a9c6e0",
+      "accent": "#ff9d1c",
+      "line": "#51708c"
+    }
+  ],
+  "acceptance": {
+    "status": "modern",
+    "object": "cloth",
+    "repeatable": true,
+    "author": {
+      "en": "Vizerunok",
+      "uk": "Візерунок",
+      "sources": [
+        "esu"
+      ]
+    },
+    "year": 2026,
+    "basis": {
+      "en": "Grows from the rock salt of Soledar: white grains, layers of the seam and a lamp in the dark.",
+      "uk": "Виростає з кам’яної солі Соледара: білих зернят, шарів пласта й лампи в темряві.",
+      "sources": [
+        "esu",
+        "galleries"
+      ]
+    },
+    "rights": {
+      "en": "Vizerunok drew this ornament for the atlas. It copies no earlier work.",
+      "uk": "Візерунок намалював цей орнамент для атласу. Він не повторює жодного чужого твору."
+    }
+  },
+  "title": {
+    "en": "Salt of Soledar",
+    "uk": "Сіль Соледара",
+    "sources": [
+      "esu"
+    ]
+  },
+  "label": {
+    "en": "Soledar",
+    "uk": "Соледар",
+    "sources": [
+      "esu"
+    ]
+  },
+  "region": {
+    "en": "Donbas",
+    "uk": "Донбас",
+    "sources": [
+      "esu"
+    ]
+  },
+  "oblast": {
+    "en": "Donetsk",
+    "uk": "Донецька",
+    "sources": [
+      "esu"
+    ]
+  },
+  "place": {
+    "en": "Soledar, Donetsk oblast",
+    "uk": "Соледар, Донецька область",
+    "sources": [
+      "esu"
+    ]
+  },
+  "craft": {
+    "en": "Modern ornament",
+    "uk": "Сучасний орнамент",
+    "sources": [
+      "esu"
+    ]
+  },
+  "description": {
+    "en": "White and icy flowers, grains and waves on near black, with an amber light inside.",
+    "uk": "Білі й крижані квітки, зернята й хвилі на майже чорному, з бурштиновим світлом усередині.",
+    "sources": [
+      "galleries"
+    ]
+  },
+  "technique": {
+    "en": "Thin petals and rows of dots, drawn like frost.",
+    "uk": "Тонкі пелюстки й рядки крапок, намальовані мов паморозь.",
+    "sources": [
+      "galleries"
+    ]
+  },
+  "usage": {
+    "en": "Drawn as a repeat for cloth, tiles and paper.",
+    "uk": "Намальовано як рапорт для тканини, кахлів і паперу.",
+    "sources": [
+      "esu"
+    ]
+  },
+  "colors": {
+    "en": "White and ice blue stand for salt, black for the depth of the mine. Amber is the lamp. The choice is ours.",
+    "uk": "Білий і крижаний блакитний означають сіль, чорний означає глибину шахти. Бурштиновий означає лампу. Вибір наш.",
+    "sources": [
+      "galleries",
+      "mine"
+    ]
+  },
+  "history": [
+    {
+      "year": 1881,
+      "en": "Salt mining began at the Briantsivka mine.",
+      "uk": "На Брянцівській шахті почали видобувати сіль.",
+      "sources": [
+        "esu",
+        "mine"
+      ]
+    },
+    {
+      "year": 2022,
+      "en": "The mine closed because of the Russian invasion.",
+      "uk": "Шахта закрилася через російське вторгнення.",
+      "sources": [
+        "mine"
+      ]
+    },
+    {
+      "year": 2026,
+      "en": "Vizerunok drew this ornament. It is not a historical pattern of the area.",
+      "uk": "Візерунок намалював цей орнамент. Це не історичний узор краю.",
+      "sources": [
+        "esu"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Енциклопедія Сучасної України · Артемсіль",
+      "author": null,
+      "year": 2001,
+      "url": "https://esu.com.ua/article-43379",
+      "supports": {
+        "en": "Salt works of Soledar",
+        "uk": "Соляний промисел Соледара"
+      }
+    },
+    {
+      "id": "mine",
+      "kind": "Website",
+      "title": "Show Caves of the World · Soledar",
+      "author": null,
+      "year": null,
+      "url": "https://www.showcaves.com/english/ua/mines/Soledar.html",
+      "supports": {
+        "en": "History and depth of the mine",
+        "uk": "Історія й глибина шахти"
+      }
+    },
+    {
+      "id": "galleries",
+      "kind": "Website",
+      "title": "Amethyst Galleries · Halite",
+      "author": null,
+      "year": null,
+      "url": "https://galleries.com/minerals/halides/halite/halite.htm",
+      "supports": {
+        "en": "Cubes and stepped hollow crystals",
+        "uk": "Куби й східчасті порожнисті кристали"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Halite (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Halite",
+      "supports": {
+        "en": "Rock salt as a mineral",
+        "uk": "Кам’яна сіль як мінерал"
+      }
+    }
+  ]
+}

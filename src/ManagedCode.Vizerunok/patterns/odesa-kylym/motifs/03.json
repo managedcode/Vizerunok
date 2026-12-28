@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Square with a stepped rosette, four small crosses and four stepped corners.",
+    "uk": "Квадрат зі східчастою розеткою, чотирма хрестиками та чотирма східчастими кутами."
+  },
+  "figure": "Square",
+  "sources": ["mykolaivka"],
+  "provenance": {
+    "kind": "transcription",
+    "publication": "Музейний фонд України · портал",
+    "plate": "Килимок український",
+    "date": {
+      "en": "late 19th century",
+      "uk": "кінець ХІХ ст."
+    },
+    "place": {
+      "en": "Mykolaivka-Novorosiiska, Odesa oblast",
+      "uk": "Миколаївка-Новоросійська, Одеська область"
+    },
+    "url": "https://museum.mincult.gov.ua/collections/kylymok-ukrayinskyy-74447"
+  },
+  "drawing": {
+    "grid": ["2222222222222", "2223220223222", "2233200023322", "2333220223332", "2222331332222", "2202314132022", "2000144410002", "2202314132022", "2222331332222", "2333220223332", "2233200023322", "2223220223222", "2222222222222"]
+  },
+  "_comment": "Counted 13 × 13 from the third square of the column. Orange is shown as red, sage as olive, blue as teal."
+}

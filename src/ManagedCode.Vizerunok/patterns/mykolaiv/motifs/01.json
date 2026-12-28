@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Cross of double lines with a jagged half star in each quarter. Red and black quarters take turns.",
+    "uk": "Хрест із подвійних ліній, у кожній чверті зубчаста півзірка. Червоні й чорні чверті чергуються."
+  },
+  "figure": "Square",
+  "sources": ["details"],
+  "provenance": {
+    "kind": "transcription",
+    "publication": "НМНАПУ · Вишиваний оберіг",
+    "plate": "PDF 29",
+    "date": {
+      "en": "early 20th century",
+      "uk": "початок ХХ ст."
+    },
+    "place": {
+      "en": "Mykolaiv oblast, village not given",
+      "uk": "Миколаївська область, село не вказано"
+    },
+    "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=29"
+  },
+  "drawing": {
+    "grid": ["00100010000000002000200", "00100110000000002200200", "11101110012012002220222", "00001110112012202220000", "00110001112012220002200", "01110001112012220002220", "11110001112012220002222", "00001110002010002220000", "00011110002010002222000", "00111110002010002222200", "00222222222011111111100", "00000000000200000000000", "00111111111022222222200", "00222220001020001111100", "00022220001020001111000", "00002220001020001110000", "22220002221021110001111", "02220002221021110001110", "00220002221021110001100", "00002220221021101110000", "22202220021021001110111", "00200220000000001100100", "00200020000000001000100"]
+  },
+  "_comment": "One cell stands for about two stitches. Uneven teeth are made equal. The page does not say which of the three shirts the detail shows."
+}

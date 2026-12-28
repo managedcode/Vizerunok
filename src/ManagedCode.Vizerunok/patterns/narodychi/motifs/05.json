@@ -1,13 +1,13 @@
 {
   "unnamed": true,
   "description": {
-    "en": "Alternating dark and light steps above the lozenge.",
-    "uk": "Темні й світлі сходинки над ромбом."
+    "en": "Dark and pale stepped triangles taking turns on red, point up and point down.",
+    "uk": "Темні та світлі східчасті трикутники чергуються на червоному, вершинами вгору й униз."
   },
   "figure": "Square",
   "sources": ["item"],
   "provenance": {
-    "kind": "transcription",
+    "kind": "interpretation",
     "date": {
       "en": "Second half of the 19th century",
       "uk": "Друга половина ХІХ століття"
@@ -21,7 +21,7 @@
     "url": "https://honchar.org.ua/collections/detail/1950"
   },
   "drawing": {
-    "grid": ["0000000000", "0000000000", "0000000000", "1111111111", "1222110001", "2222210000", "1111111111", "0000000000", "0000000000", "0000000000"]
+    "grid": ["111111111111111111111111", "112111110111112111110111", "122211100011122211100011", "222221000001222221000001", "111111111111111111111111", "000001222221000001222221", "100011122211100011122211", "110111112111110111112111", "111111111111111111111111", "110111112111110111112111", "100011122211100011122211", "000001222221000001222221", "111111111111111111111111", "222221000001222221000001", "122211100011122211100011", "112111110111112111110111", "111111111111111111111111", "112111110111112111110111", "122211100011122211100011", "222221000001222221000001", "111111111111111111111111", "000001222221000001222221", "100011122211100011122211", "110111112111110111112111"]
   },
-  "_comment": "Detail 8. Read at the scale of the visible blocks. Thread counts and exact joins are uncertain."
+  "_comment": "Detail 8, rows of steps above the lozenge. The change of colour follows the photograph. All steps are made equal and the rows are repeated to fill the square."
 }

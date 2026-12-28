@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Two rows of slanting stepped shapes with a diagonal bar inside and small triangles between them.",
+    "uk": "Два ряди скісних східчастих фігур із діагональною смугою всередині, між ними трикутники."
+  },
+  "figure": "Any",
+  "sources": ["mykolaivka"],
+  "provenance": {
+    "kind": "interpretation",
+    "publication": "Музейний фонд України · портал",
+    "plate": "Килимок український",
+    "date": {
+      "en": "late 19th century",
+      "uk": "кінець ХІХ ст."
+    },
+    "place": {
+      "en": "Mykolaivka-Novorosiiska, Odesa oblast",
+      "uk": "Миколаївка-Новоросійська, Одеська область"
+    },
+    "url": "https://museum.mincult.gov.ua/collections/kylymok-ukrayinskyy-74447"
+  },
+  "drawing": {
+    "grid": ["3444333311114443", "3443311312211443", "4331111312222114", "3311113311222211", "3111133441122221", "3113344224411221", "3333444224441111", "0000000000000000", "1444222233334441", "1442200231133441", "4220000231111334", "2200002233111133", "2000022443311113", "2002244334433113", "2222444334443333", "0000000000000000"]
+  },
+  "_comment": "Border of the small carpet. The shapes are one cell wider, and the strip is repeated in two rows with other colours."
+}

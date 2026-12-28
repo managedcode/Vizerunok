@@ -1,0 +1,16 @@
+{
+  "name": "vizerunok-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "atlas": "dotnet run --project Atlas -c Release -- public src/data https://vizerunok.managed-code.com/",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "7.5.3",
+    "three": "0.169.0",
+    "tone": "15.1.22"
+  }
+}

@@ -1,13 +1,13 @@
 {
   "unnamed": true,
   "description": {
-    "en": "Sleeve, three red petals.",
-    "uk": "Рукав, трійка червоних пелюсток."
+    "en": "Rows of red teeth with black stepped tips on both sides of a red line.",
+    "uk": "Ряди червоних зубців із чорними східчастими кінчиками обабіч червоної лінії."
   },
-  "figure": "Triangular",
+  "figure": "Square",
   "sources": ["detail", "item"],
   "provenance": {
-    "kind": "transcription",
+    "kind": "interpretation",
     "date": {
       "en": "late 19th to early 20th century, group",
       "uk": "кінець ХІХ – початок ХХ ст., група"
@@ -21,7 +21,7 @@
     "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21"
   },
   "drawing": {
-    "grid": ["010000", "011010", "111110", "001010", "011000", "001000"]
+    "grid": ["000220000002200000022000", "002112000021120000211200", "021111200211112002111120", "111111111111111111111111", "111111111111111111111111", "021111200211112002111120", "002112000021120000211200", "000220000002200000022000", "000220000002200000022000", "002112000021120000211200", "021111200211112002111120", "111111111111111111111111", "111111111111111111111111", "021111200211112002111120", "002112000021120000211200", "000220000002200000022000", "000220000002200000022000", "002112000021120000211200", "021111200211112002111120", "111111111111111111111111", "111111111111111111111111", "021111200211112002111120", "002112000021120000211200", "000220000002200000022000"]
   },
-  "_comment": "НМНАПУ · Оксана Гордієць (кураторка). Museum exhibition, no open image licence identified. Small element in the left-hand detail. Foreshortening and blur limit the count. Village association follows visual matching only. Source detail (pixels): [748, 1214, 799, 1273]."
+  "_comment": "НМНАПУ · Оксана Гордієць (кураторка). Museum exhibition, no open image licence identified. Photo 20, edging of the upper band of the sleeve. There the teeth stand on one side of the line. Here two edgings are set back to back and repeated. Village association follows visual matching only."
 }

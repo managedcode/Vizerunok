@@ -1,0 +1,28 @@
+“Lviv” · Black pendant embroidery of Kucha
+Historical pattern · Kucha, former Nova Ushytsia district, Khmelnytskyi oblast
+
+Three more women’s shirts from Kucha are dated 1901–1915. Two have flowers, leaves and running scrolls, the third has black flowers with violet centres. The five shirts were found in the village in 2018 and 2019. At the time they were made, Kucha belonged to Ushytsia district of Podillia governorate. Embroidery notes for a shirt from Khreptiiv, a village in the same community, also describe a black pattern filled with other colours.
+The shirts are hemp or mixed hemp and cotton homespun, embroidered by hand in black wool and cotton. The black thread stands in thick relief on the cloth.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Ropes, dots and three-knot clusters of black thread, with knotted chains and small cones below.
+Flowers sit inside curved stalks, turned up and down in turn, with three red-veined leaves beside each.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #ebe2cf, the main colours are #1c1a20 and #a8242c, with #dc4a78 for accents and #6a4a9c for outlines.
+Traditional palette · Black dominates. Red, pink, violet, blue and green appear only as small touches.
+Colour check in five views passed. Minimum contrast 13.21∶1, minimum OKLab distance 0.179.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kucha --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D1%87%D0%B0
+https://kyiv.ua.museum-digital.org/object/2683
+https://kyiv.ua.museum-digital.org/object/2687
+https://kyiv.ua.museum-digital.org/object/1737
+https://kyiv.ua.museum-digital.org/object/2561
+https://kyiv.ua.museum-digital.org/object/2685
+https://xoxm.art/wp-content/uploads/2025/11/poyasnennya-do-shem-3.pdf

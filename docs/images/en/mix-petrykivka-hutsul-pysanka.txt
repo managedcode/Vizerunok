@@ -7,13 +7,13 @@ Painters work freehand without a preliminary outline. A fine brush draws the ste
 
 You asked for a mix of schools. The lead school is Petrykivka painting. It sets the composition, rhythm and colours. Partner — Hutsul pysanky of the Kosiv area.
 The design takes the form of a central medallion with four matching corners inside a patterned frame. The drawing is a free modern interpretation of the tradition.
-Petrykivka painting — Tsybulka (little onion). Flower from a running border.
-Hutsul pysanky of the Kosiv area — Pysanka, field between bands.
+Petrykivka painting — Tsybulka (little onion). A red flower rests in the bend of a green stem with yellow buds.
+Hutsul pysanky of the Kosiv area — Double lines cross corner to corner and leave four yellow triangles with a lattice.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #fffdf7, the main colours are #2456c7 and #80acee, with #ffb81c for accents and #005328 for outlines.
-Lightness adjusted for visibility #8fbcff → #80acee, #1d6b3c → #005328.
+On #fffdf7, the main colours are #2456c7 and #8fbcff, with #ffce7c for accents and #005328 for outlines.
+Lightness adjusted for visibility #ffb81c → #ffce7c, #1d6b3c → #005328.
 Traditional palette · The 1913 copies show red and yellow flowers against a light ground.
 Colour check in five views passed. Minimum contrast 5.46∶1, minimum OKLab distance 0.083.
 

@@ -86,7 +86,8 @@
   "schemeSources": ["s1"],
   "schemes": ["Bands"],
   "layout": {
-    "central": [0, 2]
+    "central": [0, 3],
+    "edgeToEdge": true
   },
   "acceptance": {
     "status": "documented",
@@ -148,8 +149,32 @@
       "year": null,
       "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf#page=6",
       "supports": {
-        "en": "Woman’s shoulder inset, small flower beside the wavy stem",
-        "uk": "Уставка жіночої сорочки, мала квітка при хвилястій гілці"
+        "en": "Woman’s shoulder inset, bouquets and a wavy vine",
+        "uk": "Уставка жіночої сорочки, букети й хвиляста гілка"
+      }
+    },
+    {
+      "id": "object2",
+      "kind": "Article",
+      "title": "Львівський історичний музей · Т. Куцир (2020) · ТК 3090 · іл. 5 · с. 801",
+      "author": null,
+      "year": null,
+      "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf#page=5",
+      "supports": {
+        "en": "Woman’s shoulder inset with rosettes, half moons and palmettes",
+        "uk": "Уставка жіночої сорочки з розетками, половинками «місячиків» і пальметками"
+      }
+    },
+    {
+      "id": "object3",
+      "kind": "Article",
+      "title": "Городоцький історико-краєзнавчий музей · Т. Куцир (2020) · іл. 3 · с. 800",
+      "author": null,
+      "year": null,
+      "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf#page=4",
+      "supports": {
+        "en": "Woman’s shoulder inset with half moons along the edge",
+        "uk": "Уставка жіночої сорочки з половинками «місячиків» по краю"
       }
     }
   ]

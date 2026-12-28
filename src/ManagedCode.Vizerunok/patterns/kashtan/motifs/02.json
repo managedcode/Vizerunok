@@ -1,0 +1,39 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Chestnut flower with five white petals, yellow and red inside, with a green centre.",
+    "uk": "Квітка каштана з п’ятьма білими пелюстками, жовта й червона всередині, із зеленим осердям."
+  },
+  "figure": "Round",
+  "sources": ["uconn", "wiki"],
+  "provenance": {
+    "kind": "original",
+    "url": "https://plantdatabase.uconn.edu/detail.php?pid=37"
+  },
+  "drawing": {
+    "parts": [
+      { "shape": "petal", "role": 0, "args": [0, 0.19, 11.97, 7.69, 0, 0, 0.9] },
+      { "shape": "petal", "role": 2, "args": [0, 0.76, 11.59, 6.74, 0, 0, 0.9] },
+      { "shape": "petal", "role": 0, "args": [72, 0.19, 11.97, 7.69, 0, 0, 0.9] },
+      { "shape": "petal", "role": 2, "args": [72, 0.76, 11.59, 6.74, 0, 0, 0.9] },
+      { "shape": "petal", "role": 0, "args": [144, 0.19, 11.97, 7.69, 0, 0, 0.9] },
+      { "shape": "petal", "role": 2, "args": [144, 0.76, 11.59, 6.74, 0, 0, 0.9] },
+      { "shape": "petal", "role": 0, "args": [216, 0.19, 11.97, 7.69, 0, 0, 0.9] },
+      { "shape": "petal", "role": 2, "args": [216, 0.76, 11.59, 6.74, 0, 0, 0.9] },
+      { "shape": "petal", "role": 0, "args": [288, 0.19, 11.97, 7.69, 0, 0, 0.9] },
+      { "shape": "petal", "role": 2, "args": [288, 0.76, 11.59, 6.74, 0, 0, 0.9] },
+      { "shape": "petal", "role": 3, "args": [0, 1.33, 6.65, 3.04, 0, 0, 0.9] },
+      { "shape": "petal", "role": 4, "args": [0, 1.33, 4.56, 1.8, 0, 0, 0.9] },
+      { "shape": "petal", "role": 3, "args": [72, 1.33, 6.65, 3.04, 0, 0, 0.9] },
+      { "shape": "petal", "role": 4, "args": [72, 1.33, 4.56, 1.8, 0, 0, 0.9] },
+      { "shape": "petal", "role": 3, "args": [144, 1.33, 6.65, 3.04, 0, 0, 0.9] },
+      { "shape": "petal", "role": 4, "args": [144, 1.33, 4.56, 1.8, 0, 0, 0.9] },
+      { "shape": "petal", "role": 3, "args": [216, 1.33, 6.65, 3.04, 0, 0, 0.9] },
+      { "shape": "petal", "role": 4, "args": [216, 1.33, 4.56, 1.8, 0, 0, 0.9] },
+      { "shape": "petal", "role": 3, "args": [288, 1.33, 6.65, 3.04, 0, 0, 0.9] },
+      { "shape": "petal", "role": 4, "args": [288, 1.33, 4.56, 1.8, 0, 0, 0.9] },
+      { "shape": "dot", "role": 1, "args": [0, 0.9, 1.8] }
+    ]
+  },
+  "_comment": "New drawing of one flower, seen from the front and made regular."
+}

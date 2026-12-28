@@ -6,14 +6,14 @@ Makers shape soft wood and paint the toy by hand.
 
 Each historical school gets a score based on its key and the name. The highest score wins.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Toy cart, two-tone strip.
+Strokes in two colours line a diagonal stem, with dabs at the sides.
 Sonechko (little sun). Radio Svoboda describes little suns on the toys.
 Kolko (ring). The ZAXID report uses this word for a ring with short strokes around its edge.
 
 The style is abstract, with roundness 0 and calm 0. The palette is Soft tones.
 On #c2e5ff, the main colours are #512bd4 and #56b1f2, with #c5a5ff for accents and #512bd4 for outlines.
 Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
-Colour check in five views passed. Minimum contrast 4.96∶1, minimum OKLab distance 0.167.
+Colour check in five views passed. Minimum contrast 4.96∶1, minimum OKLab distance 0.136.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --scheme bands --grid 1 --variety 3 --shape card --style abstract --roundness 0 --calm 0 --theme managed-code-soft --language english -- 'Lviv'

@@ -6,14 +6,14 @@ Painters work freehand without a preliminary outline. A fine brush draws the ste
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Flower from a running border.
+A red flower rests in the bend of a green stem with yellow buds.
 Paporot (fern). A long feathery leaf, close to an acanthus leaf.
 Kucheriavka (curly flower). An invented flower; the name means "curly one".
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #fffdf7, the main colours are #2456c7 and #8fbcff, with #ffb81c for accents and #005328 for outlines.
-Lightness adjusted for visibility #1d6b3c → #005328.
+On #fffdf7, the main colours are #2456c7 and #8fbcff, with #ffce7c for accents and #005328 for outlines.
+Lightness adjusted for visibility #ffb81c → #ffce7c, #1d6b3c → #005328.
 Traditional palette · The 1913 copies show red and yellow flowers against a light ground.
 Colour check in five views passed. Minimum contrast 5.46∶1, minimum OKLab distance 0.083.
 

@@ -1,0 +1,227 @@
+{
+  "key": "nova-kakhovka",
+  "lat": 46.751,
+  "lon": 33.361,
+  "pen": "print",
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "zaxid",
+    "ukrainer"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "palettes": [
+    {
+      "ground": "#1d6b46",
+      "main": "#ffffff",
+      "second": "#ffffff",
+      "accent": "#a3182f",
+      "line": "#ffffff"
+    },
+    {
+      "ground": "#8f1d30",
+      "main": "#ffffff",
+      "second": "#ffffff",
+      "accent": "#2f7a54",
+      "line": "#ffffff"
+    }
+  ],
+  "acceptance": {
+    "status": "modern",
+    "object": "facades",
+    "repeatable": true,
+    "author": {
+      "en": "Vizerunok",
+      "uk": "Візерунок",
+      "sources": [
+        "zaxid"
+      ]
+    },
+    "year": 2026,
+    "basis": {
+      "en": "Grows from the plaster ornaments that Hryhorii Dovzhenko cut on the houses of Nova Kakhovka in the 1950s, and from the folk embroidery behind them.",
+      "uk": "Виростає з орнаментів, які Григорій Довженко вирізав по тиньку на будинках Нової Каховки в 1950-х, і з народної вишивки, що була їм за взірець.",
+      "sources": [
+        "zaxid",
+        "museum"
+      ]
+    },
+    "rights": {
+      "en": "Dovzhenko’s panels are an author’s work, so none was copied. We drew a new ornament from shared folk forms: a flowerpot, a vine, a sunflower and wheat.",
+      "uk": "Панно Довженка є авторським твором, тому жодного ми не копіювали. Новий орнамент складено зі спільних народних форм: вазона, гілки, соняшника й колосків."
+    }
+  },
+  "title": {
+    "en": "Stone vyshyvanka, for Nova Kakhovka",
+    "uk": "Кам’яна вишиванка, для Нової Каховки",
+    "sources": [
+      "ukrainer",
+      "zaxid"
+    ]
+  },
+  "label": {
+    "en": "Nova Kakhovka",
+    "uk": "Нова Каховка",
+    "sources": [
+      "zaxid"
+    ]
+  },
+  "region": {
+    "en": "Lower Dnipro",
+    "uk": "Нижня Наддніпрянщина",
+    "sources": [
+      "zaxid"
+    ]
+  },
+  "oblast": {
+    "en": "Kherson",
+    "uk": "Херсонська",
+    "sources": [
+      "zaxid"
+    ]
+  },
+  "place": {
+    "en": "Nova Kakhovka, Kherson oblast",
+    "uk": "Нова Каховка, Херсонська область",
+    "sources": [
+      "zaxid"
+    ]
+  },
+  "craft": {
+    "en": "Modern ornament after plaster relief",
+    "uk": "Сучасний орнамент за рельєфом по тиньку",
+    "sources": [
+      "museum"
+    ]
+  },
+  "description": {
+    "en": "A flowerpot, vines, sunflowers and wheat ears, white on dark green or dark red.",
+    "uk": "Вазон, гілки, соняшники й колоски, білі на темно-зеленому або темно-червоному.",
+    "sources": [
+      "zaxid",
+      "ukrainer"
+    ]
+  },
+  "technique": {
+    "en": "Two flat levels, white figure and coloured ground, as in a relief cut through wet plaster.",
+    "uk": "Два пласкі рівні, біла фігура й кольорове тло, як у рельєфі, прорізаному по вогкому тиньку.",
+    "sources": [
+      "museum",
+      "ukrainer"
+    ]
+  },
+  "usage": {
+    "en": "Drawn as a repeat for facades, tiles and cloth.",
+    "uk": "Намальовано як рапорт для фасадів, кахлів і тканини.",
+    "sources": [
+      "zaxid"
+    ]
+  },
+  "colors": {
+    "en": "White on green with red centres, or white on red with green ones. The houses carry white relief on green, purple and lilac. The dark red is our choice.",
+    "uk": "Біле на зеленому з червоними осердями або біле на червоному із зеленими. На будинках білий рельєф лежить на зеленому, пурпуровому й бузковому. Темно-червоний ми вибрали самі.",
+    "sources": [
+      "ukrainer"
+    ]
+  },
+  "history": [
+    {
+      "year": 1952,
+      "en": "Hryhorii Dovzhenko, a follower of Mykhailo Boichuk, began to ornament the new town. Sources end the work in 1953, 1954 or 1955 and count about 180 buildings.",
+      "uk": "Григорій Довженко, послідовник Михайла Бойчука, почав оздоблювати нове місто. Кінець робіт джерела відносять до 1953, 1954 або 1955 року й налічують близько 180 будівель.",
+      "sources": [
+        "zaxid",
+        "ukrainer",
+        "ukrinform"
+      ]
+    },
+    {
+      "year": null,
+      "en": "After 1955 many of the ornaments were painted over.",
+      "uk": "Після 1955 року багато орнаментів зафарбували.",
+      "sources": [
+        "zaxid"
+      ]
+    },
+    {
+      "year": 2015,
+      "en": "The name “stone vyshyvankas” has been in use since this year.",
+      "uk": "Відтоді побутує назва «кам’яні вишиванки».",
+      "sources": [
+        "ukrainer"
+      ]
+    },
+    {
+      "year": 2022,
+      "en": "The city has been under Russian occupation since February.",
+      "uk": "Від лютого місто під російською окупацією.",
+      "sources": [
+        "zaxid"
+      ]
+    },
+    {
+      "year": 2026,
+      "en": "Vizerunok drew this new ornament.",
+      "uk": "Візерунок намалював цей новий орнамент.",
+      "sources": [
+        "zaxid"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zaxid",
+      "kind": "Article",
+      "title": "Zaxid.net · Нова Каховка – кам’яні вишиванки міста: історія, фото",
+      "author": "Орися Шиян",
+      "year": 2022,
+      "url": "https://zaxid.net/nova_kahovka_kamyani_vishivanki_mista_istoriya_foto_n1545830",
+      "supports": {
+        "en": "Author, dates, motifs and models",
+        "uk": "Автор, дати, мотиви та взірці"
+      }
+    },
+    {
+      "id": "museum",
+      "kind": "Museum",
+      "title": "НМІУ · Бойчукіст, який вижив: історія Григорія Довженка, автора «кам’яних вишиванок»",
+      "author": null,
+      "year": null,
+      "url": "https://old.nmiu.org/bloh/item/90-boichukist-iakyi-vyzhyv-istoriia-hryhoriia-dovzhenka-avtora-kamianykh-vyshyvanok-u-novii-kakhovtsi",
+      "supports": {
+        "en": "Carving in wet plaster",
+        "uk": "Різьблення по вогкому тиньку"
+      }
+    },
+    {
+      "id": "ukrainer",
+      "kind": "Article",
+      "title": "Ukraїner · Stone Vyshyvankas of Tavria",
+      "author": "Василина Гаран",
+      "year": null,
+      "url": "https://www.ukrainer.net/?p=8769",
+      "supports": {
+        "en": "Colours, number of buildings, the name",
+        "uk": "Кольори, кількість будівель, назва"
+      }
+    },
+    {
+      "id": "ukrinform",
+      "kind": "News",
+      "title": "Укрінформ · Новокаховські «кам’яні вишиванки» створили у текстилі",
+      "author": null,
+      "year": 2022,
+      "url": "https://www.ukrinform.ua/rubric-culture/3572341-novokahovski-kamani-visivanki-stvorili-u-tekstili.html",
+      "supports": {
+        "en": "Other dates of the work",
+        "uk": "Інші дати робіт"
+      }
+    }
+  ]
+}

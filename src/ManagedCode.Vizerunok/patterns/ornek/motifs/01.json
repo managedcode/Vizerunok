@@ -27,45 +27,5 @@
     "Any": [0],
     "Side": 1
   },
-  "variants": [
-    {
-      "parts": [
-        {"shape":"petal","role":1,"args":[-34,0,16,3.4,1,0,7]},
-        {"shape":"petal","role":1,"args":[34,0,16,3.4,1,0,7]},
-        {"shape":"petal","role":2,"args":[0,0,15,3.4,1,0,7]},
-        {"shape":"petal","role":3,"args":[0,2,11,1.5,1,0,7]},
-        {"shape":"curve","role":4,"args":[1.1,0,4,5,4,9,2,9.6,-3.4],"at":[0,6,1,0,-1]},
-        {"shape":"petal","role":4,"args":[96,1,9,1.8,1,0,1.6],"at":[0,6,1,0,-1]},
-        {"shape":"curve","role":4,"args":[1.1,0,4,5,4,9,2,9.6,-3.4],"at":[0,6,1,0,1]},
-        {"shape":"petal","role":4,"args":[96,1,9,1.8,1,0,1.6],"at":[0,6,1,0,1]}
-      ],
-      "notes": [
-        {
-          "en": "A tall flower with pointed petals. It is often read as a sign of a young man. A tulip inside a rose is often read as a sign of love or marriage.",
-          "uk": "Високу квітку з гострими пелюстками часто пов’язують із юнаком, а тюльпан усередині троянди — з коханням або шлюбом."
-        }
-      ]
-    },
-    {
-      "parts": [
-        {"shape":"curve","role":4,"args":[0.9,0,2,5,-9,13,10,20,-3],"at":[-11.5,0,1,0,1]},
-        {"shape":"petal","role":1,"args":[0,0,9,3.4,0,0,0],"at":[-5.1,-3.6,1,28,1]},
-        {"shape":"petal","role":0,"args":[0,1.6,7.6,2,0,0,0],"at":[-5.1,-3.6,1,28,1]},
-        {"shape":"petal","role":3,"args":[0,2.6,6.8,1.1,0,0,0],"at":[-5.1,-3.6,1,28,1]},
-        {"shape":"petal","role":1,"args":[0,0,9,3.4,0,0,0],"at":[3.0999999999999996,3.2,1,200,1]},
-        {"shape":"petal","role":0,"args":[0,1.6,7.6,2,0,0,0],"at":[3.0999999999999996,3.2,1,200,1]},
-        {"shape":"petal","role":3,"args":[0,2.6,6.8,1.1,0,0,0],"at":[3.0999999999999996,3.2,1,200,1]},
-        {"shape":"petal","role":2,"args":[200,0,5.4,1.5,1,3,-2.4],"at":[-11.5,0,1,0,1]},
-        {"shape":"petal","role":2,"args":[20,0,5.4,1.5,1,10,0.4],"at":[-11.5,0,1,0,1]},
-        {"shape":"petal","role":2,"args":[215,0,5.4,1.5,1,10.6,1],"at":[-11.5,0,1,0,1]},
-        {"shape":"petal","role":2,"args":[100,0,5.4,1.5,1,18,0.4],"at":[-11.5,0,1,0,1]}
-      ],
-      "notes": [
-        {
-          "en": "A tall flower with pointed petals. It is often read as a sign of a young man. A tulip inside a rose is often read as a sign of love or marriage.",
-          "uk": "Високу квітку з гострими пелюстками часто пов’язують із юнаком, а тюльпан усередині троянди — з коханням або шлюбом."
-        }
-      ]
-    }
-  ]
+  "variants": [{"parts": [{"shape": "line", "role": 4, "args": [1.1, 0, 6, 0, 9.6]}, {"shape": "petal", "role": 1, "args": [-34, 0, 16, 3.4, 1, 0, 7]}, {"shape": "petal", "role": 1, "args": [34, 0, 16, 3.4, 1, 0, 7]}, {"shape": "petal", "role": 2, "args": [0, 0, 15, 3.4, 1, 0, 7]}, {"shape": "petal", "role": 3, "args": [0, 2, 11, 1.5, 1, 0, 7]}, {"shape": "curve", "role": 4, "args": [1.1, 0, 4, 5, 4, 9, 2, 9.6, -3.4], "at": [0, 6, 1, 0, -1]}, {"shape": "petal", "role": 4, "args": [96, 1, 9, 1.8, 1, 0, 1.6], "at": [0, 6, 1, 0, -1]}, {"shape": "curve", "role": 4, "args": [1.1, 0, 4, 5, 4, 9, 2, 9.6, -3.4], "at": [0, 6, 1, 0, 1]}, {"shape": "petal", "role": 4, "args": [96, 1, 9, 1.8, 1, 0, 1.6], "at": [0, 6, 1, 0, 1]}, {"shape": "dot", "role": 4, "args": [0, 6.8, 1.7]}], "notes": [{"en": "A tall flower with pointed petals. It is often read as a sign of a young man. A tulip inside a rose is often read as a sign of love or marriage.", "uk": "Високу квітку з гострими пелюстками часто пов’язують із юнаком, а тюльпан усередині троянди — з коханням або шлюбом."}]}, {"parts": [{"shape": "curve", "role": 4, "args": [0.9, 0, 2, 5, -9, 13, 10, 20, -3], "at": [-11.5, 0, 1, 0, 1]}, {"shape": "petal", "role": 1, "args": [0, 0, 9, 3.4, 0, 0, 0], "at": [-5.1, -3.6, 1, 28, 1]}, {"shape": "petal", "role": 0, "args": [0, 1.6, 7.6, 2, 0, 0, 0], "at": [-5.1, -3.6, 1, 28, 1]}, {"shape": "petal", "role": 3, "args": [0, 2.6, 6.8, 1.1, 0, 0, 0], "at": [-5.1, -3.6, 1, 28, 1]}, {"shape": "petal", "role": 1, "args": [0, 0, 9, 3.4, 0, 0, 0], "at": [3.0999999999999996, 3.2, 1, 200, 1]}, {"shape": "petal", "role": 0, "args": [0, 1.6, 7.6, 2, 0, 0, 0], "at": [3.0999999999999996, 3.2, 1, 200, 1]}, {"shape": "petal", "role": 3, "args": [0, 2.6, 6.8, 1.1, 0, 0, 0], "at": [3.0999999999999996, 3.2, 1, 200, 1]}, {"shape": "petal", "role": 2, "args": [200, 0, 5.4, 1.5, 1, 3, -2.4], "at": [-11.5, 0, 1, 0, 1]}, {"shape": "petal", "role": 2, "args": [20, 0, 5.4, 1.5, 1, 10, 0.4], "at": [-11.5, 0, 1, 0, 1]}, {"shape": "petal", "role": 2, "args": [215, 0, 5.4, 1.5, 1, 10.6, 1], "at": [-11.5, 0, 1, 0, 1]}, {"shape": "petal", "role": 2, "args": [100, 0, 5.4, 1.5, 1, 18, 0.4], "at": [-11.5, 0, 1, 0, 1]}], "notes": [{"en": "A tall flower with pointed petals. It is often read as a sign of a young man. A tulip inside a rose is often read as a sign of love or marriage.", "uk": "Високу квітку з гострими пелюстками часто пов’язують із юнаком, а тюльпан усередині троянди — з коханням або шлюбом."}]}]
 }

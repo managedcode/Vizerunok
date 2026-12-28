@@ -4,67 +4,91 @@
   "title": {
     "en": "Vybiika block printing",
     "uk": "Вибійка",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "label": {
     "uk": "Вибійка",
     "en": "Vybiika",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "craft": {
     "en": "Block printing",
     "uk": "Вибійка",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "region": {
     "en": "Eastern Galicia",
     "uk": "Східна Галичина",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "oblast": {
     "en": "Lviv",
     "uk": "Львівська",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "place": {
     "en": "Boiko region and foothills, around Staryi Sambir, Sambir and Drohobych, Lviv oblast",
     "uk": "Бойківщина й Підгір’я, Старосамбірщина, Самбір і Дрогобич, Львівська область",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "lat": 49.52,
   "lon": 23.2,
   "description": {
     "en": "Tiny nails in a wooden block printed dots on cloth.",
     "uk": "Дрібними цвяшками в дерев’яній дошці вибивали цятки на полотні.",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "history": [
     {
       "year": 1904,
       "en": "Ivan Franko recorded the names of the designs in 1904.",
       "uk": "Іван Франко записав назви узорів 1904 року.",
-      "sources": ["s1"]
+      "sources": [
+        "s1"
+      ]
     },
     {
       "en": "A museum collection also documents printed skirts in the early 20th century.",
       "uk": "Музейна збірка також засвідчує вибійчані спідниці на початку ХХ століття.",
-      "sources": ["early"]
+      "sources": [
+        "early"
+      ]
     }
   ],
   "technique": {
     "en": "Carved blocks transfer a repeating pattern to cloth. The motif names here come from western Ukraine. The Chernihiv collection offers a comparison.",
     "uk": "Різьбленою дошкою на полотно наносять повторюваний узор. Назви мотивів походять із заходу України. Для порівняння наводимо й чернігівську збірку.",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "usage": {
     "en": "Printers repeat a block across cloth for garments.",
     "uk": "Для оздоблення тканини на одяг багато разів відтискають різьблену дошку.",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "colors": {
     "en": "Dark blue or black paint on linen, sometimes both.",
     "uk": "Темно-синя чи чорна фарба на полотні, іноді обидві.",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "pen": "print",
   "palettes": [
@@ -83,13 +107,16 @@
       "line": "#201e2e"
     }
   ],
-  "schemeSources": ["s1"],
-  "schemes": ["Repeat"],
+  "schemeSources": [
+    "s1"
+  ],
+  "schemes": [
+    "Repeat"
+  ],
   "layout": {
-    "focus": {
-      "Repeat": [0, 4]
-    },
-    "arrangement": "Brick"
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight"
   },
   "acceptance": {
     "status": "documented",
@@ -101,7 +128,9 @@
       "year": 1900,
       "en": "Boliuk describes late 19th-century printing blocks from Halivka.",
       "uk": "Болюк описує вибійчані дошки кінця ХІХ століття з Галівки.",
-      "sources": ["s1"]
+      "sources": [
+        "s1"
+      ]
     }
   },
   "sources": [

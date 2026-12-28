@@ -1,0 +1,9 @@
+---
+import { edition } from "../lib/site.js";
+const { lang } = Astro.props;
+const { t, tile, plural, historical, modern } = edition(lang);
+---
+<ul class="legend">
+  <li><a href="#schools"><img src={tile("petrykivka")} alt="" width="44" height="44"><span><b>{historical.length} {plural(historical.length, "historical", "історичний", "історичні", "історичних")}</b> {t("with evidence from before 1950", "з доказами до 1950 року")}</span></a></li>
+  <li><a href="#modern"><img class="stud" src={tile("kashtan")} alt="" width="44" height="44"><span><b>{modern.length} {plural(modern.length, "modern", "сучасний", "сучасні", "сучасних")}</b> {t("with author and year", "з автором і роком")}</span></a></li>
+</ul>

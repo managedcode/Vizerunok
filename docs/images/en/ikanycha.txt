@@ -6,12 +6,12 @@ Wax covers the lines that should stay white as the egg goes into successively da
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Lozenge between opposed flowers on the fourth card.
+A red rhombus on a light line, with yellow and red leaves bending around it.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #19131c, the main colours are #f6d391 and #c52d23, with #e5a026 for accents and #c52d23 for outlines.
 Traditional palette · The cards show pale outlines, red and yellow against a dark ground.
-Colour check in five views passed. Minimum contrast 12.09∶1, minimum OKLab distance 0.333.
+Colour check in five views passed. Minimum contrast 12.09∶1, minimum OKLab distance 0.132.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school ikanycha --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

@@ -1,13 +1,13 @@
 {
   "unnamed": true,
   "description": {
-    "en": "Man’s wedding shirt, central chest strip, yellow bridge.",
-    "uk": "Чоловіча весільна сорочка, середина пазухи, жовта перемичка."
+    "en": "Upright strip of dark and red stepped lozenges on yellow, with dotted lines and feathery edges.",
+    "uk": "Поздовжня смуга з темних і червоних східчастих ромбів на жовтому, обабіч цятки та пірчасті краї."
   },
   "figure": "Square",
   "sources": ["object1"],
   "provenance": {
-    "kind": "transcription",
+    "kind": "interpretation",
     "date": {
       "en": "first half of the 20th century",
       "uk": "перша половина ХХ ст."
@@ -21,7 +21,7 @@
     "url": "https://honchar.org.ua/collections/detail/2488"
   },
   "drawing": {
-    "grid": ["0322230", "0332330", "0333330", "0003000", "0333330", "0332330", "0322230"]
+    "grid": ["111111104033344333443330401111111", "000011100033333333333330001110000", "000110104033333333333330401011000", "001100100033333111333330001001100", "000000104033332211133330401000000", "001100100033111221111330001001100", "000110104031111122111130401011000", "000011100011221112211110001110000", "111111104011122111221110401111111", "000011100011112211122110001110000", "000110104031111221111130401011000", "001100100033111122111330001001100", "000000104033331112233330401000000", "001100100033333111333330001001100", "000110104033333333333330401011000", "000011100033333333333330001110000", "111111104033344333443330401111111", "000011100033333333333330001110000", "000110104033333333333330401011000", "001100100033333222333330001001100", "000000104033331122233330401000000", "001100100033222112222330001001100", "000110104032222211222230401011000", "000011100022112221122220001110000", "111111104022211222112220401111111", "000011100022221122211220001110000", "000110104032222112222230401011000", "001100100033222211222330001001100", "000000104033332221133330401000000", "001100100033333222333330001001100", "000110104033333333333330401011000", "000011100033333333333330001110000", "111111104033344333443330401111111"]
   },
-  "_comment": "Музей Івана Гончара · Ivan Honchar Museum. Museum link CC BY-NC 4.0, also displays ND icon. No publication clearance assumed. Five bundles across the open join. Colour boundaries read at bundle scale. Fine individual wraps vary in tension. The ground symbol denotes a gap through the join. Source detail (pixels): [2550, 3105, 2844, 3377]."
+  "_comment": "Музей Івана Гончара · Ivan Honchar Museum. Museum link CC BY-NC 4.0, also displays ND icon. No publication clearance assumed. Shirt KN-199, middle strip of the shirtfront, photograph 0016. The two colourings take turns as on the shirt. There every third lozenge is blue and pink, the edges are green and the dots blue. The strip is widened to fill the square."
 }

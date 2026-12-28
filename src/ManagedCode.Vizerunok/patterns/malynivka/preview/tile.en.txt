@@ -6,7 +6,7 @@ Cross-stitch on homespun cloth.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Hanging bouquet on the left sleeve.
+Upright bouquet with a large bud, two side flowers with curls and two leaves.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

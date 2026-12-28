@@ -1,0 +1,33 @@
+{
+  "name": {
+    "en": "Khrestati (with crosses)",
+    "uk": "Хрестаті"
+  },
+  "description": {
+    "en": "Crosses with a blue-green outline sit in a net of thin yellow diagonals.",
+    "uk": "Хрести з синьо-зеленим обрисом лежать у сітці тонких жовтих скісних ліній."
+  },
+  "figure": "Square",
+  "sources": [
+    "p65",
+    "names65"
+  ],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "album printed in 1912–1913",
+      "uk": "альбом, надрукований у 1912–1913 роках"
+    },
+    "place": {
+      "en": "Uste-Putyliv, Vyzhnytsia district, Bukovyna",
+      "uk": "Устє-Путилів, Вижницький повіт, Буковина"
+    },
+    "publication": "E. Kolbenheyer · Motive der hausindustriellen Stickerei in der Bukowina",
+    "plate": "Nr. 65, 2",
+    "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-121.htm"
+  },
+  "drawing": {
+    "grid": ["33111411103011141113", "33111411030301141113", "11444410301030144441", "11411103011103011141", "11411030111110301141", "44410301444441030144", "11103011411141103011", "11030111411141110301", "10301444411144441030", "03011411133311141103", "30111411133311141110", "03011411133311141103", "10301444411144441030", "11030111411141110301", "11103011411141103011", "44410301444441030144", "11411030111110301141", "11411103011103011141", "11444410301030144441", "33111411030301141113"]
+  },
+  "_comment": "Repeat of 20 by 20 squares counted on the plate. Colours follow one palette for the whole group: the reds and oranges of the plate share one red. The scan is CC BY-NC-SA, so the picture is not used; this is a new drawing of the folk motif."
+}

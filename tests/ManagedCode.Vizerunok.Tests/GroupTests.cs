@@ -39,7 +39,7 @@ public sealed class GroupTests
             await Assert.That(previous.Contains(patterns[i].School)).IsFalse();
         }
         await Assert.That(patterns[0].School.Key).IsEqualTo("vybiika");
-        await Assert.That(patterns[Schools.Matching(PatternFigure.Any).Count].School.Key).IsEqualTo("podillia");
+        await Assert.That(patterns[Schools.Matching(PatternFigure.Any).Count].School.Key).IsEqualTo("polissia");
     }
 
     [Test]

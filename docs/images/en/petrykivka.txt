@@ -6,12 +6,13 @@ Painters work freehand without a preliminary outline. A fine brush draws the ste
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Flower from a running border.
+A red flower rests in the bend of a green stem with yellow buds.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #fff4d6, the main colours are #d9102b and #ffb600, with #ffd84d for accents and #0a7a43 for outlines.
+On #fff4d6, the main colours are #d9102b and #ffb600, with #ffdc65 for accents and #43a268 for outlines.
+Lightness adjusted for visibility #ffd84d → #ffdc65, #0a7a43 → #43a268.
 Traditional palette · The 1913 copies show red and yellow flowers against a light ground.
-Colour check in five views passed. Minimum contrast 3.91∶1, minimum OKLab distance 0.150.
+Colour check in five views passed. Minimum contrast 3.91∶1, minimum OKLab distance 0.080.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school petrykivka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

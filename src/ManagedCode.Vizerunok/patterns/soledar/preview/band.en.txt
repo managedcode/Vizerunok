@@ -1,0 +1,29 @@
+“Lviv” · Salt of Soledar
+Modern pattern · Soledar, Donetsk oblast
+Designed by Vizerunok in 2026.
+Inspiration — Grows from the rock salt of Soledar: white grains, layers of the seam and a lamp in the dark.
+
+Salt mining began at the Briantsivka mine. The mine closed because of the Russian invasion. Vizerunok drew this ornament. It is not a historical pattern of the area.
+Thin petals and rows of dots, drawn like frost.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders.
+A scatter of white and icy flowers, like frost on glass.
+A round of thin rays inside a ring of grains.
+Layers of a salt seam run in soft waves, with grains and small flowers between them.
+
+The style is natural, with roundness 0 and calm 0. The palette is the designer’s own.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #0f1318, the main colours are #ffffff and #a9c6e0, with #f09100 for accents and #51708c for outlines.
+Lightness adjusted for visibility #ff9d1c → #f09100.
+Designer’s palette · White and ice blue stand for salt, black for the depth of the mine. Amber is the lamp. The choice is ours.
+Colour check in five views passed. Minimum contrast 18.56∶1, minimum OKLab distance 0.086.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school soledar --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://esu.com.ua/article-43379
+https://www.showcaves.com/english/ua/mines/Soledar.html
+https://galleries.com/minerals/halides/halite/halite.htm
+https://en.wikipedia.org/wiki/Halite

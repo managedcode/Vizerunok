@@ -1,0 +1,269 @@
+{
+  "key": "kucha",
+  "lat": 48.7619,
+  "lon": 27.2742,
+  "pen": "stitch",
+  "schemes": [
+    "Bands"
+  ],
+  "schemeSources": [
+    "k1043",
+    "k1249",
+    "k0942",
+    "k0941",
+    "k1161"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#ebe2cf",
+      "main": "#1c1a20",
+      "second": "#a8242c",
+      "accent": "#dc4a78",
+      "line": "#6a4a9c"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1915,
+      "en": "The collection dates shirts KVS1043 and KVS1249 from Kucha to the late 19th or early 20th century.",
+      "uk": "Колекція датує сорочки КВС1043 і КВС1249 із села Куча кінцем ХІХ або початком ХХ століття.",
+      "sources": [
+        "k1043",
+        "k1249"
+      ]
+    }
+  },
+  "title": {
+    "en": "Black pendant embroidery of Kucha",
+    "uk": "Чорна вишивка з підвісками із села Куча",
+    "sources": [
+      "k1043",
+      "k1249",
+      "k0942",
+      "k0941",
+      "k1161"
+    ]
+  },
+  "label": {
+    "en": "Kucha",
+    "uk": "Куча",
+    "sources": [
+      "k1043",
+      "k1249",
+      "k0942",
+      "k0941",
+      "k1161"
+    ]
+  },
+  "region": {
+    "en": "Eastern Podillia",
+    "uk": "Східне Поділля",
+    "sources": [
+      "k1043",
+      "k1249",
+      "k0942",
+      "k0941",
+      "k1161"
+    ]
+  },
+  "oblast": {
+    "en": "Khmelnytskyi",
+    "uk": "Хмельницька",
+    "sources": [
+      "k1043",
+      "k1249",
+      "k0942",
+      "k0941",
+      "k1161",
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Kucha, former Nova Ushytsia district, Khmelnytskyi oblast",
+    "uk": "Куча, колишній Новоушицький район, Хмельницька область",
+    "sources": [
+      "k1043",
+      "k1249",
+      "k0942",
+      "k0941",
+      "k1161",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "k1043",
+      "k1249",
+      "k0942",
+      "k0941",
+      "k1161"
+    ]
+  },
+  "description": {
+    "en": "A heavy black band crosses the top of the sleeve. Columns of lozenges, chains of knots or single sprigs hang below it on plain cloth.",
+    "uk": "Верх рукава перетинає важка чорна смуга. Під нею на чистому полотні звисають стовпчики з ромбів, ланцюжки вузликів або окремі гілочки.",
+    "sources": [
+      "k1043",
+      "k1249",
+      "k0942",
+      "k0941"
+    ]
+  },
+  "technique": {
+    "en": "The shirts are hemp or mixed hemp and cotton homespun, embroidered by hand in black wool and cotton. The black thread stands in thick relief on the cloth.",
+    "uk": "Сорочки пошито з домотканого конопляного або бавовняно-конопляного полотна й вишито вручну чорною вовною та бавовною. Чорна нитка лежить на полотні товстим рельєфом.",
+    "sources": [
+      "k1043",
+      "k1249",
+      "k0942",
+      "k0941",
+      "k1161"
+    ]
+  },
+  "usage": {
+    "en": "Embroidery covers the shoulder insets, the cuffs and the upper part of the sleeves. Narrow stripes run down the front and the back.",
+    "uk": "Вишивкою вкрито плечові вставки, манжети й верх рукавів. Вузькі смуги спускаються по грудях і спині.",
+    "sources": [
+      "k1043",
+      "k1249",
+      "k1161"
+    ]
+  },
+  "colors": {
+    "en": "Black dominates. Red, pink, violet, blue and green appear only as small touches.",
+    "uk": "Переважає чорний. Червоний, рожевий, фіолетовий, синій і зелений з’являються лише дрібними цятками.",
+    "sources": [
+      "k1043",
+      "k1249",
+      "k0942",
+      "k0941",
+      "k1161"
+    ]
+  },
+  "history": [
+    {
+      "year": 1915,
+      "en": "Three more women’s shirts from Kucha are dated 1901–1915. Two have flowers, leaves and running scrolls, the third has black flowers with violet centres.",
+      "uk": "Ще три жіночі сорочки з Кучі датовано 1901–1915 роками. На двох вишито квіти, листя й «безконечники», на третій чорні квіти з фіолетовими серединками.",
+      "sources": [
+        "k0942",
+        "k0941",
+        "k1161"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The five shirts were found in the village in 2018 and 2019. At the time they were made, Kucha belonged to Ushytsia district of Podillia governorate.",
+      "uk": "П’ять сорочок знайдено в селі у 2018 і 2019 роках. Коли їх шили, Куча належала до Ушицького повіту Подільської губернії.",
+      "sources": [
+        "k1043",
+        "k1249",
+        "k0942",
+        "k0941",
+        "k1161"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Embroidery notes for a shirt from Khreptiiv, a village in the same community, also describe a black pattern filled with other colours.",
+      "uk": "Пояснення до схеми сорочки з Хребтієва, села тієї ж громади, теж описують чорний узір, заповнений іншими кольорами.",
+      "sources": [
+        "khreptiiv"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Куча (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D1%87%D0%B0",
+      "supports": {
+        "en": "Location of the village",
+        "uk": "Розташування села"
+      }
+    },
+    {
+      "id": "k1043",
+      "kind": "Museum",
+      "title": "Сорочка жіноча КВС1043 · Колекція «Відкрита скриня»",
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2683",
+      "supports": {
+        "en": "Shirt KVS1043 with hanging columns; photographs of the sleeve",
+        "uk": "Сорочка КВС1043 зі стовпчиками; світлини рукава"
+      }
+    },
+    {
+      "id": "k1249",
+      "kind": "Museum",
+      "title": "Сорочка жіноча КВС1249 · Колекція «Відкрита скриня»",
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2687",
+      "supports": {
+        "en": "Shirt KVS1249 with chains of knots",
+        "uk": "Сорочка КВС1249 з ланцюжками вузликів"
+      }
+    },
+    {
+      "id": "k0942",
+      "kind": "Museum",
+      "title": "Сорочка жіноча КВС0942 · Колекція «Відкрита скриня»",
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/1737",
+      "supports": {
+        "en": "Shirt KVS0942 with a flowering vine",
+        "uk": "Сорочка КВС0942 з квітковою гілкою"
+      }
+    },
+    {
+      "id": "k0941",
+      "kind": "Museum",
+      "title": "Сорочка жіноча КВС0941 · Колекція «Відкрита скриня»",
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2561",
+      "supports": {
+        "en": "Shirt KVS0941 with roses, leaves and sprigs",
+        "uk": "Сорочка КВС0941 з ружами, листям і гілочками"
+      }
+    },
+    {
+      "id": "k1161",
+      "kind": "Museum",
+      "title": "Сорочка жіноча КВС1161 · Колекція «Відкрита скриня»",
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2685",
+      "supports": {
+        "en": "Shirt KVS1161 with violet-centred flowers on the cuff",
+        "uk": "Сорочка КВС1161 з фіолетовими серединками квітів на манжеті"
+      }
+    },
+    {
+      "id": "khreptiiv",
+      "kind": "Article",
+      "title": "Пояснення до схем вишивки жіночої сорочки із с. Хребтіїв · Хмельницький обласний художній музей",
+      "author": "Наталія Григораш",
+      "year": null,
+      "url": "https://xoxm.art/wp-content/uploads/2025/11/poyasnennya-do-shem-3.pdf",
+      "supports": {
+        "en": "Black embroidery filled with colour on a shirt from the neighbourhood of Nova Ushytsia, p. 1",
+        "uk": "Чорна вишивка з кольоровим заповненням на сорочці з околиць Нової Ушиці, с. 1"
+      }
+    }
+  ]
+}

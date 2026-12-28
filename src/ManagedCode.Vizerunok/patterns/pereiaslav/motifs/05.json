@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Four stepped petals set crosswise with a small square in the middle.",
+    "uk": "Чотири східчасті пелюстки навхрест, посередині малий квадрат."
+  },
+  "figure": "Round",
+  "sources": ["item"],
+  "provenance": {
+    "kind": "interpretation",
+    "museum": "Національний центр народної культури «Музей Івана Гончара»",
+    "inventory": "КН-3070",
+    "date": {
+      "en": "second half of the 19th century",
+      "uk": "друга половина ХІХ ст."
+    },
+    "place": {
+      "en": "Pereiaslav, Boryspil raion, Kyiv oblast",
+      "uk": "Переяслав, Бориспільський район, Київська область"
+    },
+    "url": "https://honchar.org.ua/collections/detail/1864"
+  },
+  "drawing": {
+    "grid": ["000010000010000", "000011000110000", "000111101111000", "001111101111100", "111111101111111", "011111101111110", "001111111111100", "000000111000000", "001111111111100", "011111101111110", "111111101111111", "001111101111100", "000111101111000", "000011000110000", "000010000010000"]
+  },
+  "_comment": "A small filler star of the rushnyk, drawn larger and made symmetrical."
+}

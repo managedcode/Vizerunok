@@ -6,13 +6,13 @@ The Honchar Museum identifies slip painting on the bowls.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Bowl, central flower.
+A flower in the middle of a bowl: pairs of orange petals with a green one between them.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #0f7a3c, the main colours are #ffbf24 and #fff0d2, with #ee7333 for accents and #3a1608 for outlines.
-Lightness adjusted for visibility #d9601a → #ee7333.
+On #0f7a3c, the main colours are #ffbf24 and #fff0d2, with #d9601a for accents and #2f0c01 for outlines.
+Lightness adjusted for visibility #3a1608 → #2f0c01.
 Traditional palette · The Wikipedia overview describes yellow ornament on red-brown, white or green grounds. The colours here are screen approximations.
-Colour check in five views passed. Minimum contrast 4.40∶1, minimum OKLab distance 0.084.
+Colour check in five views passed. Minimum contrast 3.04∶1, minimum OKLab distance 0.211.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school opishnia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

@@ -1,0 +1,23 @@
+“Lviv” · Red woven rushnyky of Pereiaslav
+Historical pattern · Pereiaslav, Boryspil raion, Kyiv oblast
+
+The museum counts the years of use from 1880. The rushnyk was woven at home. The rushnyk was found in Pereiaslav. In 2001 Petro Honchar gave it to the museum in Kyiv. Home-woven rushnyky of the area date from the second half of the 19th to the early 20th century. Weavers had names for the shapes: zigzags were kryvulky, lozenges bubny, rosettes rozha.
+Plain weave with a pattern picked up by hand. In Pereiaslav people said the cloth was woven “pereborom”.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Four stepped petals set crosswise with a small square in the middle.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #f6e8cd, the main colours are #c9301c and #c9301c, with #c9301c for accents and #8f1a12 for outlines.
+Traditional palette · One red on cream cloth. Where the threads lie densely, it looks darker.
+Colour check in five views passed. Minimum contrast 3.78∶1, minimum OKLab distance 0.380.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school pereiaslav --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D1%8F%D1%81%D0%BB%D0%B0%D0%B2
+https://honchar.org.ua/collections/detail/1864
+https://ukr-selianyn-ejournal.cdu.edu.ua/article/view/4449
+https://kyiv.ua.museum-digital.org/object/1719

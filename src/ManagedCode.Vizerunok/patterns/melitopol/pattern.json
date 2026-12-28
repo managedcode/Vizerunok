@@ -1,0 +1,175 @@
+{
+  "key": "melitopol",
+  "lat": 46.84,
+  "lon": 35.359,
+  "pen": "print",
+  "schemes": ["Repeat"],
+  "schemeSources": ["register", "zn"],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "palettes": [
+    {
+      "ground": "#8fd3f7",
+      "main": "#850a2a",
+      "second": "#35a863",
+      "accent": "#d91225",
+      "line": "#ffffff"
+    }
+  ],
+  "acceptance": {
+    "status": "modern",
+    "object": "cloth",
+    "repeatable": true,
+    "author": {
+      "en": "Vizerunok",
+      "uk": "Візерунок",
+      "sources": ["register"]
+    },
+    "year": 2026,
+    "basis": {
+      "en": "Grows from the sweet cherry of the Melitopol orchards.",
+      "uk": "Виростає з черешні мелітопольських садів.",
+      "sources": ["register", "zn"]
+    },
+    "rights": {
+      "en": "Vizerunok drew this ornament for the atlas. It does not use the mark of the growers’ association.",
+      "uk": "Візерунок намалював цей орнамент для атласу. Знака об’єднання садівників у ньому немає."
+    }
+  },
+  "title": {
+    "en": "Cherry from Melitopol",
+    "uk": "Черешня з Мелітополя",
+    "sources": ["register"]
+  },
+  "label": {
+    "en": "Melitopol",
+    "uk": "Мелітополь",
+    "sources": ["register"]
+  },
+  "region": {
+    "en": "Azov steppe",
+    "uk": "Приазовський степ",
+    "sources": ["register"]
+  },
+  "oblast": {
+    "en": "Zaporizhzhia",
+    "uk": "Запорізька",
+    "sources": ["register"]
+  },
+  "place": {
+    "en": "Melitopol, Zaporizhzhia oblast",
+    "uk": "Мелітополь, Запорізька область",
+    "sources": ["register"]
+  },
+  "craft": {
+    "en": "Modern ornament",
+    "uk": "Сучасний орнамент",
+    "sources": ["register"]
+  },
+  "description": {
+    "en": "Large glossy cherries, red and dark red, with green leaves and white blossom on sky blue.",
+    "uk": "Великі блискучі черешні, червоні й темно-червоні, із зеленим листям і білим цвітом на небесно-блакитному.",
+    "sources": ["register", "wiki"]
+  },
+  "technique": {
+    "en": "Full circles, thick stalks and one white highlight on each berry.",
+    "uk": "Повні кола, товсті хвостики й один білий відблиск на кожній ягоді.",
+    "sources": ["register"]
+  },
+  "usage": {
+    "en": "Drawn as a repeat for cloth and paper.",
+    "uk": "Намальовано як рапорт для тканини й паперу.",
+    "sources": ["register"]
+  },
+  "colors": {
+    "en": "Two reds follow the skin of the fruit, from red to dark red. The sky blue ground is our choice.",
+    "uk": "Два червоні йдуть від шкірки плодів, від червоної до темно-червоної. Небесне тло ми вибрали самі.",
+    "sources": ["register"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Orchards have grown around Melitopol since the early 19th century.",
+      "uk": "Сади навколо Мелітополя ростуть від початку ХІХ століття.",
+      "sources": ["zn"]
+    },
+    {
+      "year": 1930,
+      "en": "A horticulture station was founded under Mykhailo Sydorenko. Local cherry varieties were later bred there.",
+      "uk": "Під керівництвом Михайла Сидоренка заснували садівничу станцію. Згодом там вивели місцеві сорти черешні.",
+      "sources": ["zn", "register"]
+    },
+    {
+      "year": 2019,
+      "en": "The Melitopol area gave about a quarter of Ukraine’s sweet cherries, 70 to 80 thousand tonnes a year in all.",
+      "uk": "Мелітопольщина давала близько чверті української черешні, якої загалом збирали 70–80 тисяч тонн на рік.",
+      "sources": ["epravda"]
+    },
+    {
+      "year": 2020,
+      "en": "The cherry of Melitopol was registered as a designation of origin on 12 October.",
+      "uk": "12 жовтня мелітопольську черешню зареєстрували як назву місця походження.",
+      "sources": ["register"]
+    },
+    {
+      "year": 2026,
+      "en": "Vizerunok drew this ornament. It is not a historical pattern of the area.",
+      "uk": "Візерунок намалював цей орнамент. Це не історичний узор краю.",
+      "sources": ["register"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "register",
+      "kind": "Register",
+      "title": "Укрпатент · географічне зазначення № 3119",
+      "author": null,
+      "year": 2020,
+      "url": "https://ukrpatent.org/atachs/3119.pdf",
+      "supports": {
+        "en": "Colour, size and place of the fruit",
+        "uk": "Колір, розмір і місце походження плодів"
+      }
+    },
+    {
+      "id": "zn",
+      "kind": "News",
+      "title": "ZN.ua · Черешневый сад",
+      "author": "Володимир Пісковий",
+      "year": 2006,
+      "url": "https://zn.ua/economics_of_regions/chereshnevyy_sad.html",
+      "supports": {
+        "en": "History of the orchards",
+        "uk": "Історія садів"
+      }
+    },
+    {
+      "id": "epravda",
+      "kind": "News",
+      "title": "Економічна правда · Черешнева столиця України",
+      "author": null,
+      "year": 2019,
+      "url": "https://epravda.com.ua/publications/2019/06/26/649017/",
+      "supports": {
+        "en": "Harvest and the cherry festival",
+        "uk": "Урожай і свято черешні"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Prunus avium (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Prunus_avium",
+      "supports": {
+        "en": "Blossom with five white petals",
+        "uk": "Цвіт із п’ятьма білими пелюстками"
+      }
+    }
+  ]
+}

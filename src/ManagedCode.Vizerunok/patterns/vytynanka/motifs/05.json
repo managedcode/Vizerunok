@@ -4,8 +4,8 @@
     "uk": "Стрічка"
   },
   "description": {
-    "en": "Our folded strip repeats one cut along the edge.",
-    "uk": "У нашій стрічці вздовж краю повторюється один виріз."
+    "en": "Our folded border: a stepped tooth with a cut flower above rows of small windows.",
+    "uk": "Наша складена стрічка: східчастий зубець із прорізаною квіткою, під ним ряди дрібних віконець."
   },
   "figure": "Triangular",
   "sources": ["esu", "s2"],
@@ -15,7 +15,29 @@
   },
   "drawing": {
     "parts": [
-      {"shape":"polygon","role":1,"args":[-11,5,-11,-4,-5,2,0,-4,5,2,11,-4,11,5]}
+      {"shape": "polygon", "role": 1, "args": [12, -0.4, 9.2, -1.6, 9.8, -4.2, 6.2, -5, 6.8, -7.6, 3.2, -8.4, 0, -12, -3.2, -8.4, -6.8, -7.6, -6.2, -5, -9.8, -4.2, -9.2, -1.6, -12, -0.4, -12, 12, 12, 12]},
+      {"shape": "petal", "role": 0, "args": [0, 1.6, 9, 1.85, 1, 0, 2.4]},
+      {"shape": "petal", "role": 0, "args": [318, 1.6, 8, 1.85, 1, 0, 2.4]},
+      {"shape": "petal", "role": 0, "args": [42, 1.6, 8, 1.85, 1, 0, 2.4]},
+      {"shape": "petal", "role": 0, "args": [276, 1.6, 7.6, 1.85, 1, 0, 2.4]},
+      {"shape": "petal", "role": 0, "args": [84, 1.6, 7.6, 1.85, 1, 0, 2.4]},
+      {"shape": "dot", "role": 0, "args": [12, 4.2, 2]},
+      {"shape": "dot", "role": 0, "args": [-12, 4.2, 2]},
+      {"shape": "polygon", "role": 0, "args": [-9.7, 12, -8, 8.9, -6.3, 12]},
+      {"shape": "polygon", "role": 0, "args": [-5.7, 12, -4, 8.9, -2.3, 12]},
+      {"shape": "polygon", "role": 0, "args": [-1.7, 12, 0, 8.9, 1.7, 12]},
+      {"shape": "polygon", "role": 0, "args": [2.3, 12, 4, 8.9, 5.7, 12]},
+      {"shape": "polygon", "role": 0, "args": [6.3, 12, 8, 8.9, 9.7, 12]},
+      {"shape": "polygon", "role": 0, "args": [10.3, 12, 12, 8.9, 12, 12]},
+      {"shape": "polygon", "role": 0, "args": [-10.3, 12, -12, 8.9, -12, 12]},
+      {"shape": "polygon", "role": 0, "args": [-9.45, 6.6, -8, 5.2, -6.55, 6.6, -8, 8]},
+      {"shape": "polygon", "role": 0, "args": [-5.45, 6.6, -4, 5.2, -2.55, 6.6, -4, 8]},
+      {"shape": "polygon", "role": 0, "args": [-1.45, 6.6, 0, 5.2, 1.45, 6.6, 0, 8]},
+      {"shape": "polygon", "role": 0, "args": [2.55, 6.6, 4, 5.2, 5.45, 6.6, 4, 8]},
+      {"shape": "polygon", "role": 0, "args": [6.55, 6.6, 8, 5.2, 9.45, 6.6, 8, 8]},
+      {"shape": "polygon", "role": 0, "args": [12, 5.9, 10.9, 6.6, 12, 8]},
+      {"shape": "polygon", "role": 0, "args": [-12, 5.9, -10.9, 6.6, -12, 8]},
+      {"shape": "dot", "role": 3, "args": [0, 2.2, 1.35]}
     ]
   }
 }

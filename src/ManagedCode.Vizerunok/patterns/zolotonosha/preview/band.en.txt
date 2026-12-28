@@ -6,9 +6,9 @@ Cotton thread fills the shapes with rushnyk stitches on hemp cloth.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Ritual towel, leaf and cluster.
-Four petals along the left edge.
-Ritual towel, upper flower with open centre.
+Tall tree in a brick-patterned pot, with a big flower on top, paired side flowers and hanging berries.
+Winding vine with three-lobed leaves and grapes between two stepped lines.
+Flower with twelve round petals and a square middle pierced by columns of openings.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

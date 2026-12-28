@@ -7,15 +7,15 @@ A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wo
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
 A round many-petalled flower. In Ornek it is often read as a sign of a married woman.
-Nişan kisesi pouch, left radiating figure.
+Star flower of eight long pointed petals with small rounded ones between them.
 A tall flower with pointed petals. It is often read as a sign of a young man. A tulip inside a rose is often read as a sign of love or marriage.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #0f4c81, the main colours are #ffffff and #47adcd, with #f2b01e for accents and #afe3c6 for outlines.
-Lightness adjusted for visibility #5fc3e4 → #47adcd, #a9dcc0 → #afe3c6.
+On #0f4c81, the main colours are #ffffff and #5fc3e4, with #cc9200 for accents and #a9dcc0 for outlines.
+Lightness adjusted for visibility #f2b01e → #cc9200.
 Traditional palette · Colour helps distinguish the plant signs. The museum pouch has metallic embroidery on dark velvet.
-Colour check in five views passed. Minimum contrast 8.09∶1, minimum OKLab distance 0.085.
+Colour check in five views passed. Minimum contrast 8.09∶1, minimum OKLab distance 0.081.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school ornek --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

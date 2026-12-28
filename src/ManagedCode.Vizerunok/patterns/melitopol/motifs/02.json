@@ -1,0 +1,36 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Four cherries and four leaves around a white dot.",
+    "uk": "Чотири черешні й чотири листки навколо білої крапки."
+  },
+  "figure": "Square",
+  "sources": ["register"],
+  "provenance": {
+    "kind": "original",
+    "url": "https://ukrpatent.org/atachs/3119.pdf"
+  },
+  "drawing": {
+    "parts": [
+      { "shape": "petal", "role": 2, "args": [45, 1, 16.2, 6.8, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [45, 5, 13.4, 0.9, 1, 0, 0] },
+      { "shape": "petal", "role": 2, "args": [135, 1, 16.2, 6.8, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [135, 5, 13.4, 0.9, 1, 0, 0] },
+      { "shape": "petal", "role": 2, "args": [225, 1, 16.2, 6.8, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [225, 5, 13.4, 0.9, 1, 0, 0] },
+      { "shape": "petal", "role": 2, "args": [315, 1, 16.2, 6.8, 1, 0, 0] },
+      { "shape": "petal", "role": 0, "args": [315, 5, 13.4, 0.9, 1, 0, 0] },
+      { "shape": "dot", "role": 2, "args": [0, 0, 3.4] },
+      { "shape": "dot", "role": 1, "args": [0, -7.2, 4.6] },
+      { "shape": "curve", "role": 4, "args": [0.92, -2.82, -7.6, -2.76, -8.67, -2.09, -9.52, -0.98, -9.88] },
+      { "shape": "dot", "role": 3, "args": [7.2, 0, 4.6] },
+      { "shape": "curve", "role": 4, "args": [0.92, 4.38, -0.4, 4.44, -1.47, 5.11, -2.32, 6.22, -2.68] },
+      { "shape": "dot", "role": 1, "args": [0, 7.2, 4.6] },
+      { "shape": "curve", "role": 4, "args": [0.92, -2.82, 6.8, -2.76, 5.73, -2.09, 4.88, -0.98, 4.52] },
+      { "shape": "dot", "role": 3, "args": [-7.2, 0, 4.6] },
+      { "shape": "curve", "role": 4, "args": [0.92, -10.02, -0.4, -9.96, -1.47, -9.29, -2.32, -8.18, -2.68] },
+      { "shape": "dot", "role": 4, "args": [0, 0, 1.5] }
+    ]
+  },
+  "_comment": "New drawing, mirrored on both axes."
+}

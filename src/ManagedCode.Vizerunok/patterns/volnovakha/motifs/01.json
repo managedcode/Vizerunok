@@ -1,8 +1,8 @@
 {
   "unnamed": true,
   "description": {
-    "en": "Sleeve, flower on narrow edging.",
-    "uk": "Рукав, квітка на вузькому краї."
+    "en": "Large rose with black petal lines and a dark heart ringed in white.",
+    "uk": "Велика троянда з чорними лініями пелюсток і темною серединою в білому обідку."
   },
   "figure": "Round",
   "sources": ["detail", "item"],
@@ -21,7 +21,7 @@
     "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19"
   },
   "drawing": {
-    "grid": ["001000", "011100", "112110", "122210", "112110", "010100"]
+    "grid": ["00000011000011100000000", "00000111000111110000000", "00001111001111111000000", "00011111011222111100000", "00011111222111222110000", "00111112211112200110000", "00111112111111100000000", "00111122111111022111100", "00111121011110222200110", "00011211011102222220110", "00012211101102211220110", "00112211110102212222010", "00112211111022112222010", "01111211111102112220110", "01111211111102212200110", "01111211111102221201110", "01111221111102222011100", "01111212211110220111100", "00111211221111001111000", "00111201122222111110000", "00011101111111211100000", "00000000111111100000000", "00000000001111000000000"]
   },
-  "_comment": "НМНАПУ · Оксана Гордієць (кураторка). Museum exhibition, no open image licence identified. Isolated flower. Dark thread at the centre merges with the red. Source detail (pixels): [795, 408, 855, 481]."
+  "_comment": "НМНАПУ · Оксана Гордієць (кураторка). Museum exhibition, no open image licence identified. Photo 18, sleeve band, rose nearest the right edge. Counted from the photograph, 21 by 23 stitches. Colours of the darkest threads merge in the shadow lines, so a few single stitches are uncertain."
 }

@@ -7,7 +7,7 @@ Paper is folded in two, four or eight and cut with scissors or a knife, so the p
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
 Derevo (tree). A plant built round a vertical line, often with birds on the branches.
-Vazon (potted plant). A vessel and stem cut along the fold.
+Vazon (potted plant). Our vase, cut along one fold: three round flowers, slit leaves and a toothed rim.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

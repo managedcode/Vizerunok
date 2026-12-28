@@ -1,0 +1,73 @@
+{
+  "name": {
+    "en": "Endless wave",
+    "uk": "Безкінечник"
+  },
+  "description": {
+    "en": "Thick blue wave with a yellow core and a red flower in every bend.",
+    "uk": "Товста синя хвиля з жовтою серединою й червоною квіткою в кожному вигині."
+  },
+  "figure": "Any",
+  "sources": ["pravda"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://life.pravda.com.ua/culture/2017/07/27/225543/"
+  },
+  "drawing": {
+    "parts": [
+      { "shape": "curve", "role": 2, "args": [5, -24, 0, -20, 11, -16, 11, -12, 0, -8, -11, -4, -11, 0, 0, 4, 11, 8, 11, 12, 0, 16, -11, 20, -11, 24, 0] },
+      { "shape": "curve", "role": 3, "args": [1.1, -24, 0, -20, 11, -16, 11, -12, 0, -8, -11, -4, -11, 0, 0, 4, 11, 8, 11, 12, 0, 16, -11, 20, -11, 24, 0] },
+      { "shape": "petal", "role": 1, "args": [0, 0.5, 4.79, 3.4, 0, 6, -5.6] },
+      { "shape": "dot", "role": 1, "args": [4.37, -9.16, 1.35] },
+      { "shape": "dot", "role": 1, "args": [7.63, -9.16, 1.35] },
+      { "shape": "dot", "role": 1, "args": [6, -9.85, 1.35] },
+      { "shape": "petal", "role": 1, "args": [72, 0.5, 4.79, 3.4, 0, 6, -5.6] },
+      { "shape": "dot", "role": 1, "args": [8.88, -8.25, 1.35] },
+      { "shape": "dot", "role": 1, "args": [9.89, -5.15, 1.35] },
+      { "shape": "dot", "role": 1, "args": [10.04, -6.91, 1.35] },
+      { "shape": "petal", "role": 1, "args": [144, 0.5, 4.79, 3.4, 0, 6, -5.6] },
+      { "shape": "dot", "role": 1, "args": [9.41, -3.68, 1.35] },
+      { "shape": "dot", "role": 1, "args": [6.77, -1.76, 1.35] },
+      { "shape": "dot", "role": 1, "args": [8.5, -2.16, 1.35] },
+      { "shape": "petal", "role": 1, "args": [216, 0.5, 4.79, 3.4, 0, 6, -5.6] },
+      { "shape": "dot", "role": 1, "args": [5.23, -1.76, 1.35] },
+      { "shape": "dot", "role": 1, "args": [2.59, -3.68, 1.35] },
+      { "shape": "dot", "role": 1, "args": [3.5, -2.16, 1.35] },
+      { "shape": "petal", "role": 1, "args": [288, 0.5, 4.79, 3.4, 0, 6, -5.6] },
+      { "shape": "dot", "role": 1, "args": [2.11, -5.15, 1.35] },
+      { "shape": "dot", "role": 1, "args": [3.12, -8.25, 1.35] },
+      { "shape": "dot", "role": 1, "args": [1.96, -6.91, 1.35] },
+      { "shape": "dot", "role": 3, "args": [6, -5.6, 2] },
+      { "shape": "dot", "role": 4, "args": [6, -5.6, 0.95] },
+      { "shape": "petal", "role": 1, "args": [180, 0.5, 4.79, 3.4, 0, -6, 5.6] },
+      { "shape": "dot", "role": 1, "args": [-4.37, 9.16, 1.35] },
+      { "shape": "dot", "role": 1, "args": [-7.63, 9.16, 1.35] },
+      { "shape": "dot", "role": 1, "args": [-6, 9.85, 1.35] },
+      { "shape": "petal", "role": 1, "args": [252, 0.5, 4.79, 3.4, 0, -6, 5.6] },
+      { "shape": "dot", "role": 1, "args": [-8.88, 8.25, 1.35] },
+      { "shape": "dot", "role": 1, "args": [-9.89, 5.15, 1.35] },
+      { "shape": "dot", "role": 1, "args": [-10.04, 6.91, 1.35] },
+      { "shape": "petal", "role": 1, "args": [324, 0.5, 4.79, 3.4, 0, -6, 5.6] },
+      { "shape": "dot", "role": 1, "args": [-9.41, 3.68, 1.35] },
+      { "shape": "dot", "role": 1, "args": [-6.77, 1.76, 1.35] },
+      { "shape": "dot", "role": 1, "args": [-8.5, 2.16, 1.35] },
+      { "shape": "petal", "role": 1, "args": [36, 0.5, 4.79, 3.4, 0, -6, 5.6] },
+      { "shape": "dot", "role": 1, "args": [-5.23, 1.76, 1.35] },
+      { "shape": "dot", "role": 1, "args": [-2.59, 3.68, 1.35] },
+      { "shape": "dot", "role": 1, "args": [-3.5, 2.16, 1.35] },
+      { "shape": "petal", "role": 1, "args": [108, 0.5, 4.79, 3.4, 0, -6, 5.6] },
+      { "shape": "dot", "role": 1, "args": [-2.11, 5.15, 1.35] },
+      { "shape": "dot", "role": 1, "args": [-3.12, 8.25, 1.35] },
+      { "shape": "dot", "role": 1, "args": [-1.96, 6.91, 1.35] },
+      { "shape": "dot", "role": 3, "args": [-6, 5.6, 2] },
+      { "shape": "dot", "role": 4, "args": [-6, 5.6, 0.95] },
+      { "shape": "petal", "role": 4, "args": [0, 0, 4, 2.4, 1, -6, -8.6] },
+      { "shape": "petal", "role": 4, "args": [-24, 0, 4, 2.4, 1, -9.2, -7.6] },
+      { "shape": "petal", "role": 4, "args": [24, 0, 4, 2.4, 1, -2.8, -7.6] },
+      { "shape": "petal", "role": 4, "args": [180, 0, 4, 2.4, 1, 6, 8.6] },
+      { "shape": "petal", "role": 4, "args": [156, 0, 4, 2.4, 1, 9.2, 7.6] },
+      { "shape": "petal", "role": 4, "args": [204, 0, 4, 2.4, 1, 2.8, 7.6] }
+    ]
+  },
+  "_comment": "The article names the running wave as an obligatory element. The flowers in the bends are our addition."
+}

@@ -1,0 +1,42 @@
+---
+import { edition, json } from "../lib/site.js";
+
+const { lang } = Astro.props;
+const { t, map, find, page, tile } = edition(lang);
+const cloth = 78, button = 21;
+const disc = (x: number, y: number) => `M${x - button} ${y}a${button} ${button} 0 1 1 ${2 * button} 0a${button} ${button} 0 1 1 ${-2 * button} 0Z`;
+const words = {
+  what: t("What it is", "Що це"), where: t("Where from", "Звідки"), when: t("Since when", "Відколи"),
+  author: t("Author and year", "Автор і рік"), open: t("Read the story", "Читати історію"), close: t("Close", "Закрити"),
+  none: t("Still plain canvas", "Поки чиста канва"),
+  why: t("We are looking for ornaments from here. A new one appears only when a museum object or a publication confirms it.",
+    "Шукаємо орнаменти звідси. Новий з’явиться тут, щойно його підтвердить музейна річ або публікація."),
+};
+const cards = Object.fromEntries([...map.patches, ...map.buttons].map(({ key }) => {
+  const s = find(key);
+  return [key, {
+    kind: s.modern ? t("Modern ornament", "Сучасний орнамент") : t("Historical ornament", "Історичний орнамент"),
+    title: s.title, place: s.place.text, tile: tile(key),
+    what: s.modern ? s.description.text : s.usage.text || s.description.text,
+    when: s.earliest?.text, author: s.author && `${s.author.text}, ${s.created}`,
+  }];
+}));
+---
+<div id="map">
+  <svg viewBox="112 84 1136 752" role="group" aria-label={t("Map of Ukraine sewn from ornaments", "Мапа України, зшита з орнаментів")}>
+    <defs>
+      <pattern id="canvas" patternUnits="userSpaceOnUse" width="7" height="7"><path d="M0 0H7V7H0Z" class="linen-ground"/><path d="M2 3.5H5M3.5 2V5" class="linen-thread"/></pattern>
+      {map.patches.map(p => <pattern id={"cloth-" + p.key} patternUnits="userSpaceOnUse" width={cloth} height={cloth} x={p.x - cloth / 2} y={p.y - cloth / 2}><image href={tile(p.key)} width={cloth + .4} height={cloth + .4}/></pattern>)}
+      {map.buttons.map(b => <pattern id={"cloth-" + b.key} patternUnits="userSpaceOnUse" width={2 * button} height={2 * button} x={b.x - button} y={b.y - button}><image href={tile(b.key)} width={2 * button} height={2 * button}/></pattern>)}
+    </defs>
+    <path class="shadow" d={map.shore}/>
+    <path class="shore" d={map.shore}/>
+    <g class="linen">{map.canvas.map(o => <path data-oblast={o.code} data-name={o.name} tabindex="0" role="button" aria-label={o.name} d={o.path}/>)}</g>
+    <g class="patches">{map.patches.map((p, i) => <a class="patch" style={`--i:${i}`} href={page(p.key)} data-school={p.key} aria-label={find(p.key).title}><path fill={`url(#cloth-${p.key})`} d={p.path}/></a>)}</g>
+    <path class="seam" d={map.seams}/>
+    <g class="buttons">{map.buttons.map((b, i) => <a class="button" style={`--i:${i + map.patches.length}`} href={page(b.key)} data-school={b.key} aria-label={find(b.key).title}><path fill={`url(#cloth-${b.key})`} d={disc(b.x, b.y)}/><circle cx={b.x} cy={b.y} r={button - 1}/></a>)}</g>
+    <g class="lift" aria-hidden="true"></g>
+    <g class="tags" aria-hidden="true">{map.tags.map(o => <text x={o.x} y={o.y}>{o.name}</text>)}</g>
+  </svg>
+  <script is:inline id="map-data" type="application/json" set:html={json({ words, cards })} />
+</div>

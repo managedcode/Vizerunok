@@ -1,0 +1,257 @@
+{
+  "key": "smotrych",
+  "lat": 48.9469,
+  "lon": 26.5603,
+  "pen": "glaze",
+  "schemes": [
+    "Radial",
+    "Medallion",
+    "Bands"
+  ],
+  "schemeSources": [
+    "b2560",
+    "b8287",
+    "b2491",
+    "b9246"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#2b1813",
+      "main": "#f3e7c8",
+      "second": "#2e7a46",
+      "accent": "#cf6a38",
+      "line": "#3a1d14"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "pottery",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1889,
+      "en": "A large Smotrych bowl of the 1880s with wide white, brown and green stripes is kept in the National Museum of Decorative Art, no. K-1019.",
+      "uk": "У Національному музеї декоративного мистецтва зберігається велика смотрицька миска 1880-х років із широкими білими, брунатними й зеленими смугами, № К-1019.",
+      "sources": [
+        "klymenko"
+      ]
+    }
+  },
+  "title": {
+    "en": "Painted bowls of Smotrych",
+    "uk": "Мальовані миски Смотрича",
+    "sources": [
+      "b2560",
+      "b8287",
+      "b2491",
+      "b9246"
+    ]
+  },
+  "label": {
+    "en": "Smotrych",
+    "uk": "Смотрич",
+    "sources": [
+      "b2560",
+      "b8287",
+      "b2491",
+      "b9246"
+    ]
+  },
+  "region": {
+    "en": "Podillia",
+    "uk": "Поділля",
+    "sources": [
+      "b2560",
+      "b8287",
+      "b2491",
+      "b9246"
+    ]
+  },
+  "oblast": {
+    "en": "Khmelnytskyi",
+    "uk": "Хмельницька",
+    "sources": [
+      "b2560",
+      "b8287",
+      "b2491",
+      "b9246",
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Smotrych, Kamianets-Podilskyi district, Khmelnytskyi oblast",
+    "uk": "Смотрич, Кам’янець-Подільський район, Хмельницька область",
+    "sources": [
+      "b2560",
+      "b8287",
+      "b2491",
+      "b9246",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Pottery",
+    "uk": "Кераміка",
+    "sources": [
+      "b2560",
+      "b8287",
+      "b2491",
+      "b9246"
+    ]
+  },
+  "description": {
+    "en": "Bowls have a dark brown or cream ground with green and orange rings. Birds, leaves, triangles and rosettes are filled with rows of dots.",
+    "uk": "Миски мають темно-коричневе або кремове тло із зеленими й помаранчевими колами. Птахів, листя, трикутники й розетки заповнюють ряди крапок.",
+    "sources": [
+      "b2560",
+      "b8287",
+      "b2491",
+      "b9246"
+    ]
+  },
+  "technique": {
+    "en": "Potters threw the bowls on a wheel, painted them with liquid clay and covered them with glaze. On one bowl the wet colours were combed into scallops.",
+    "uk": "Гончарі точили миски на крузі, розписували рідкою глиною й вкривали поливою. На одній мисці вологі фарби розтягнуто гребінчастими лусочками.",
+    "sources": [
+      "b2560",
+      "b8287",
+      "b2491",
+      "b9246"
+    ]
+  },
+  "usage": {
+    "en": "The painting covers the inside of bowls. Smotrych potters also made toys, candlesticks and duck-shaped butter dishes.",
+    "uk": "Розпис укриває миски зсередини. Смотрицькі гончарі робили також іграшки, підсвічники й маслянки у вигляді качки.",
+    "sources": [
+      "b2560",
+      "b8287",
+      "prusevych"
+    ]
+  },
+  "colors": {
+    "en": "Cream, green, orange-red and dark brown.",
+    "uk": "Кремовий, зелений, помаранчево-червоний і темно-коричневий.",
+    "sources": [
+      "b2560",
+      "b8287",
+      "b2491",
+      "b9246"
+    ]
+  },
+  "history": [
+    {
+      "year": 1913,
+      "en": "Oleksandr Prusevych’s survey counted 36 pottery households with 37 potters in Smotrych. They made bowls with a white ground, birds on leaves and bunches of grapes.",
+      "uk": "Обстеження Олександра Прусевича нарахувало у Смотричі 36 гончарських господарств і 37 гончарів. Вони робили миски з білим тлом, пташками на листі та гронами винограду.",
+      "sources": [
+        "prusevych"
+      ]
+    },
+    {
+      "year": 1939,
+      "en": "The Ivan Honchar Museum dates its Smotrych bowls with a bird and with a flowering stem to the 1920s and 1930s.",
+      "uk": "Музей Івана Гончара датує смотрицькі миски з птахом і зі стеблом у круглому листі 1920-ми – 1930-ми роками.",
+      "sources": [
+        "b8287",
+        "b2491"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Tax lists of the 16th century already name one potter in the town. Smotrych had a potters’ guild, and its statute of 1812 survives.",
+      "uk": "Податкові списки шістнадцятого століття вже згадують у містечку одного гончаря. У Смотричі діяв гончарний цех, його статут 1812 року зберігся.",
+      "sources": [
+        "klymenko",
+        "prusevych"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Смотрич (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%87_(%D1%81%D0%B5%D0%BB%D0%B8%D1%89%D0%B5)",
+      "supports": {
+        "en": "Location and the local pottery",
+        "uk": "Розташування й місцеве гончарство"
+      }
+    },
+    {
+      "id": "b2560",
+      "kind": "Museum",
+      "title": "Миска КН-2560 · Музей Івана Гончара",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/1934",
+      "supports": {
+        "en": "Ringed bowl with three triangles",
+        "uk": "Миска з колами й трьома трикутниками"
+      }
+    },
+    {
+      "id": "b8287",
+      "kind": "Museum",
+      "title": "Миска КН-8287 · Музей Івана Гончара",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2234",
+      "supports": {
+        "en": "Bowl with a stem, scalloped leaves and rosettes",
+        "uk": "Миска зі стеблом, хвилястими листками й розетками"
+      }
+    },
+    {
+      "id": "b2491",
+      "kind": "Museum",
+      "title": "Миска КН-2491 · Музей Івана Гончара",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2236",
+      "supports": {
+        "en": "Bowl with a bird",
+        "uk": "Миска з птахом"
+      }
+    },
+    {
+      "id": "b9246",
+      "kind": "Museum",
+      "title": "Миска КН-9246 · Музей Івана Гончара",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2265",
+      "supports": {
+        "en": "Combed bowl of the 1920s",
+        "uk": "Миска 1920-х років із гребінчастим візерунком"
+      }
+    },
+    {
+      "id": "klymenko",
+      "kind": "Book",
+      "title": "Гончарне мистецтво України ІХ–ХХІ століть, у книзі «Декоративне мистецтво України ІХ–ХХІ століть»",
+      "author": "Олена Клименко",
+      "year": 2019,
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2019/dekor.pdf",
+      "supports": {
+        "en": "Smotrych guild pottery and bowls of the 1860s–1890s, pp. 385–386",
+        "uk": "Цехове гончарство Смотрича й миски 1860–1890-х років, с. 385–386"
+      }
+    },
+    {
+      "id": "prusevych",
+      "kind": "Article",
+      "title": "Гончарство Поділля початку ХХ ст. у дослідженнях О. Прусевича",
+      "author": "Віктор Косаківський, Валентина Гребеньова, Ольга Романишена",
+      "year": null,
+      "url": "https://dspace.vspu.edu.ua/bitstreams/12965107-3c88-4673-a509-6be59a947b11/download",
+      "supports": {
+        "en": "Potters and wares of Smotrych in 1913, pp. 102–103",
+        "uk": "Гончарі й вироби Смотрича 1913 року, с. 102–103"
+      }
+    }
+  ]
+}

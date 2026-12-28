@@ -1,0 +1,187 @@
+{
+  "key": "pivoniia",
+  "lat": 49.3,
+  "lon": 40.096,
+  "pen": "print",
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "redbook"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "palettes": [
+    {
+      "ground": "#fbf3e2",
+      "main": "#b3122f",
+      "second": "#1d5b3a",
+      "accent": "#f2b51d",
+      "line": "#5e0a1e"
+    }
+  ],
+  "acceptance": {
+    "status": "modern",
+    "object": "kerchiefs",
+    "repeatable": true,
+    "author": {
+      "en": "Vizerunok",
+      "uk": "Візерунок",
+      "sources": [
+        "redbook"
+      ]
+    },
+    "year": 2026,
+    "basis": {
+      "en": "Grows from the fine-leaved peony of the Luhansk steppe.",
+      "uk": "Виростає з вузьколистої півонії луганського степу.",
+      "sources": [
+        "redbook"
+      ]
+    },
+    "rights": {
+      "en": "Vizerunok drew this ornament for the atlas. It copies no earlier work.",
+      "uk": "Візерунок намалював цей орнамент для атласу. Він не повторює жодного чужого твору."
+    }
+  },
+  "title": {
+    "en": "Steppe peony of the Luhansk region",
+    "uk": "Степова півонія Луганщини",
+    "sources": [
+      "redbook"
+    ]
+  },
+  "label": {
+    "en": "Steppe peony",
+    "uk": "Степова півонія",
+    "sources": [
+      "redbook"
+    ]
+  },
+  "region": {
+    "en": "Luhansk steppe",
+    "uk": "Луганський степ",
+    "sources": [
+      "redbook"
+    ]
+  },
+  "oblast": {
+    "en": "Luhansk",
+    "uk": "Луганська",
+    "sources": [
+      "redbook"
+    ]
+  },
+  "place": {
+    "en": "Striltsivskyi Steppe and Provallia Steppe, Luhansk oblast",
+    "uk": "Стрільцівський степ і Провальський степ, Луганська область",
+    "sources": [
+      "redbook"
+    ]
+  },
+  "craft": {
+    "en": "Modern ornament",
+    "uk": "Сучасний орнамент",
+    "sources": [
+      "redbook"
+    ]
+  },
+  "description": {
+    "en": "Deep red peonies with golden stamens and leaves as fine as threads, on cream.",
+    "uk": "Темно-червоні півонії із золотими тичинками й тонким, мов нитки, листям на кремовому тлі.",
+    "sources": [
+      "redbook",
+      "wiki"
+    ]
+  },
+  "technique": {
+    "en": "Petals with thin veins against sheaves of narrow leaves.",
+    "uk": "Пелюстки з тонкими жилками проти пучків вузького листя.",
+    "sources": [
+      "redbook"
+    ]
+  },
+  "usage": {
+    "en": "Drawn as a repeat for kerchiefs and cloth.",
+    "uk": "Намальовано як рапорт для хусток і тканини.",
+    "sources": [
+      "redbook"
+    ]
+  },
+  "colors": {
+    "en": "Red petals, yellow stamens and green leaves come from the plant. The cream ground is our choice.",
+    "uk": "Червоні пелюстки, жовті тичинки й зелене листя взяті від рослини. Кремове тло ми вибрали самі.",
+    "sources": [
+      "redbook",
+      "wiki"
+    ]
+  },
+  "history": [
+    {
+      "year": 1936,
+      "en": "The Striltsivskyi Steppe reserve was founded.",
+      "uk": "Засновано заповідник «Стрільцівський степ».",
+      "sources": [
+        "reserve"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The peony is in the Red Book of Ukraine. It flowers in April and May and is protected in the Striltsivskyi and Provallia steppes.",
+      "uk": "Півонію внесено до Червоної книги України. Вона цвіте у квітні й травні, її охороняють у Стрільцівському та Провальському степах.",
+      "sources": [
+        "redbook"
+      ]
+    },
+    {
+      "year": 2026,
+      "en": "Vizerunok drew this ornament. It is not a historical pattern of the area.",
+      "uk": "Візерунок намалював цей орнамент. Це не історичний узор краю.",
+      "sources": [
+        "redbook"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "redbook",
+      "kind": "Register",
+      "title": "Червона книга України · Півонія тонколиста",
+      "author": null,
+      "year": null,
+      "url": "https://redbook-ua.org/item/paeonia-tenuifolia-l/",
+      "supports": {
+        "en": "Flower, leaves, places and protection",
+        "uk": "Квітка, листя, місця й охорона"
+      }
+    },
+    {
+      "id": "reserve",
+      "kind": "Encyclopedia",
+      "title": "Encyclopedia of Ukraine · Luhansk Nature Reserve",
+      "author": null,
+      "year": null,
+      "url": "https://www.encyclopediaofukraine.com/pages%5CL%5CU%5CLuhanskNatureReserve.htm",
+      "supports": {
+        "en": "Date of the reserve",
+        "uk": "Дата заснування заповідника"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Paeonia tenuifolia (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Paeonia_tenuifolia",
+      "supports": {
+        "en": "Yellow stamens",
+        "uk": "Жовті тичинки"
+      }
+    }
+  ]
+}

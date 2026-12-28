@@ -1,0 +1,29 @@
+---
+import { edition, kindName, languages, sourceTitle } from "../../lib/site.js";
+import Page from "../../layouts/Page.astro";
+
+export const getStaticPaths = languages;
+const { lang } = Astro.props;
+const { t, brand, social, schools, page, home, plural, tile } = edition(lang);
+const name = t("Sources of the atlas", "Джерела атласу");
+const urls = new Map(schools.flatMap(s => s.sources).map(s => [s.url, s.kind]));
+const order = ["Museum", "Book", "Article", "Register", "Encyclopedia", "Wikipedia", "News", "Website"];
+const counts = order.map(kind => [kindName(kind, t), [...urls.values()].filter(k => k === kind).length]).filter(([, n]) => n);
+const lead = t(`Everything the atlas says rests on these ${urls.size} publications, museum records and web pages. Each opens with a click.`,
+  `Усе, що сказано в атласі, спирається на ${urls.size} ${plural(urls.size, "", "публікацію, музейний запис чи сторінку", "публікації, музейні записи й сторінки", "публікацій, музейних записів і сторінок")}. Кожне джерело відкривається одним дотиком.`);
+const schema = (url: string, image: string) => ({ "@type": "CollectionPage", name, url, inLanguage: lang, image });
+---
+<Page {lang} path="sources/" title={`${name} | ${brand}`} description={lead} social={social["sources/"]} {schema}>
+  <section class="page-top wrap"><h1>{name}</h1>
+    <div><p class="lead">{lead}</p><p><a href={home + "about/"}>{t("How we check ornaments", "Як ми перевіряємо орнаменти")}</a></p></div>
+  </section>
+  <dl class="tally wrap">{counts.map(([kind, n]) => <div><dt>{kind}</dt><dd>{n}</dd></div>)}</dl>
+  <div class="library wrap">
+    {schools.map(s => (
+      <section id={s.key}>
+        <a class="to" href={page(s.key)}><img loading="lazy" src={tile(s.key)} alt="" width="89" height="89"><h2>{s.title}</h2></a>
+        <ol class="sources">{s.sources.map(x => <li><a href={x.url}>{sourceTitle(x)} ↗</a><span>{kindName(x.kind, t)}{x.supports && `. ${x.supports}`}</span></li>)}</ol>
+      </section>
+    ))}
+  </div>
+</Page>

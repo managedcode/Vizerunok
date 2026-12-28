@@ -1,0 +1,154 @@
+{
+  "key": "kashtan",
+  "lat": 50.4475,
+  "lon": 30.5215,
+  "pen": "print",
+  "schemes": ["Repeat"],
+  "schemeSources": ["uconn", "telegraf"],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1,
+    "focus": {
+      "Repeat": [4]
+    }
+  },
+  "palettes": [
+    {
+      "ground": "#1a38c4",
+      "main": "#5fcb4a",
+      "second": "#ffffff",
+      "accent": "#ffdc6b",
+      "line": "#d5381f"
+    }
+  ],
+  "acceptance": {
+    "status": "modern",
+    "object": "paper",
+    "repeatable": true,
+    "author": {
+      "en": "Vizerunok",
+      "uk": "Візерунок",
+      "sources": ["telegraf"]
+    },
+    "year": 2026,
+    "basis": {
+      "en": "Grows from the horse chestnut, the street tree that became a sign of Kyiv.",
+      "uk": "Виростає з гіркокаштана, вуличного дерева, яке стало знаком Києва.",
+      "sources": ["telegraf", "uconn"]
+    },
+    "rights": {
+      "en": "Vizerunok drew this ornament for the atlas. It is not the city logo and does not repeat the coat of arms of 1969.",
+      "uk": "Візерунок намалював цей орнамент для атласу. Це не логотип міста, і герба 1969 року він не повторює."
+    }
+  },
+  "title": {
+    "en": "Kyiv chestnut",
+    "uk": "Київський каштан",
+    "sources": ["telegraf"]
+  },
+  "label": {
+    "en": "Kyiv chestnut",
+    "uk": "Київський каштан",
+    "sources": ["telegraf"]
+  },
+  "region": {
+    "en": "Kyiv",
+    "uk": "Київ",
+    "sources": ["telegraf"]
+  },
+  "oblast": {
+    "en": "Kyiv city",
+    "uk": "місто Київ",
+    "sources": ["telegraf"]
+  },
+  "place": {
+    "en": "Khreshchatyk, Kyiv",
+    "uk": "Хрещатик, Київ",
+    "sources": ["telegraf"]
+  },
+  "craft": {
+    "en": "Modern ornament",
+    "uk": "Сучасний орнамент",
+    "sources": ["telegraf"]
+  },
+  "description": {
+    "en": "Light green leaves, white flowers with yellow and red spots and a glossy nut on cobalt blue.",
+    "uk": "Світло-зелене листя, білі квіти з жовтими й червоними плямами та блискучий каштан на кобальтовому.",
+    "sources": ["uconn"]
+  },
+  "technique": {
+    "en": "Large flat leaflets and petals, separated by a thin gap of the ground.",
+    "uk": "Великі пласкі листочки й пелюстки, розділені тонким просвітом тла.",
+    "sources": ["uconn"]
+  },
+  "usage": {
+    "en": "Drawn as a repeat for paper and cloth.",
+    "uk": "Намальовано як рапорт для паперу й тканини.",
+    "sources": ["telegraf"]
+  },
+  "colors": {
+    "en": "White petals with yellow and red spots and green leaves come from the tree. The cobalt ground is our choice.",
+    "uk": "Білі пелюстки з жовтими й червоними плямами та зелене листя взяті від дерева. Кобальтове тло ми вибрали самі.",
+    "sources": ["uconn"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The first mention of chestnuts in Kyiv dates from 1798–1799 and concerns gardens in Podil.",
+      "uk": "Перша згадка про каштани в Києві датується 1798–1799 роками й стосується садів на Подолі.",
+      "sources": ["telegraf"]
+    },
+    {
+      "year": 1969,
+      "en": "A chestnut branch entered the city’s coat of arms by Florian Yuriev and Borys Dovhan. It stayed there until 1995.",
+      "uk": "Гілка каштана з’явилася на гербі міста роботи Флоріана Юр’єва й Бориса Довганя. Герб діяв до 1995 року.",
+      "sources": ["telegraf", "wiki"]
+    },
+    {
+      "year": 2026,
+      "en": "Vizerunok drew this ornament.",
+      "uk": "Візерунок намалював цей орнамент.",
+      "sources": ["telegraf"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "uconn",
+      "kind": "Website",
+      "title": "University of Connecticut Plant Database · Aesculus hippocastanum",
+      "author": null,
+      "year": null,
+      "url": "https://plantdatabase.uconn.edu/detail.php?pid=37",
+      "supports": {
+        "en": "Leaf, flower and fruit",
+        "uk": "Листок, квітка й плід"
+      }
+    },
+    {
+      "id": "telegraf",
+      "kind": "News",
+      "title": "Телеграф · Чому в Києві багато каштанів",
+      "author": "Кароліна Терещенко",
+      "year": 2025,
+      "url": "https://news.telegraf.com.ua/ukr/kiev/2025-06-13/5911887-chomu-kiiv-stav-mistom-kashtaniv-istoriya-legendi-ta-fakti",
+      "supports": {
+        "en": "Chestnuts in the history of Kyiv",
+        "uk": "Каштани в історії Києва"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Гіркокаштан звичайний (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D1%80%D0%BA%D0%BE%D0%BA%D0%B0%D1%88%D1%82%D0%B0%D0%BD_%D0%B7%D0%B2%D0%B8%D1%87%D0%B0%D0%B9%D0%BD%D0%B8%D0%B9",
+      "supports": {
+        "en": "Petals, stamens, coat of arms",
+        "uk": "Пелюстки, тичинки, герб"
+      }
+    }
+  ]
+}

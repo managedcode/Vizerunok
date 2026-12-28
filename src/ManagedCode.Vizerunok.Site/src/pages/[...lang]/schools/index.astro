@@ -1,0 +1,24 @@
+---
+import { edition, languages } from "../../../lib/site.js";
+import Page from "../../../layouts/Page.astro";
+import Map from "../../../components/Map.astro";
+import Legend from "../../../components/Legend.astro";
+import Atlas from "../../../components/Atlas.astro";
+import Authors from "../../../components/Authors.astro";
+
+export const getStaticPaths = languages;
+const { lang } = Astro.props;
+const { t, brand, social } = edition(lang);
+const lines = t(["Ornaments", "by region"], ["Орнаменти", "за регіонами"]);
+const name = t("Ukrainian folk patterns by region", "Українські орнаменти за регіонами");
+const lead = t("Explore the places, crafts and motifs behind each ornament. Open a pattern to see its colours, history and sources.",
+  "Знайди орнамент на карті або за регіоном. Відкрий його, щоб роздивитися мотиви й барви, прочитати історію та переглянути джерела.");
+const schema = (url: string, image: string) => ({ "@type": "CollectionPage", name, url, inLanguage: lang, image });
+---
+<Page {lang} path="schools/" title={`${name} | ${brand}`} description={lead} social={social["schools/"]} {schema}>
+  <section class="hero">
+    <div class="hero-text"><h1>{lines.map(line => <span>{line} </span>)}</h1><p>{lead}</p><Legend {lang} /></div>
+    <Map {lang} />
+  </section>
+  <Atlas {lang}><Authors {lang} /></Atlas>
+</Page>

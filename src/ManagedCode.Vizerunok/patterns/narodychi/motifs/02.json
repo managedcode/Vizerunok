@@ -1,10 +1,10 @@
 {
   "unnamed": true,
   "description": {
-    "en": "Pale triangles against red.",
-    "uk": "Світлі трикутники на червоному."
+    "en": "Rows of pale stepped triangles on red, set base to base, with dark lines between.",
+    "uk": "Ряди світлих східчастих трикутників на червоному, основа до основи, між ними темні лінії."
   },
-  "figure": "Triangular",
+  "figure": "Square",
   "sources": ["item"],
   "provenance": {
     "kind": "transcription",
@@ -21,7 +21,7 @@
     "url": "https://honchar.org.ua/collections/detail/1950"
   },
   "drawing": {
-    "grid": ["0000000000", "0000000000", "0000000000", "1111111111", "1000010000", "1100111001", "1111111111", "0000000000", "0000000000", "0000000000"]
+    "grid": ["11111111111111111111", "10000100001000010000", "11001110011100111001", "11111111111111111111", "22222222222222222222", "00000000000000000000", "22222222222222222222", "11111111111111111111", "11001110011100111001", "10000100001000010000", "11111111111111111111", "10000100001000010000", "11001110011100111001", "11111111111111111111", "22222222222222222222", "00000000000000000000", "22222222222222222222", "11111111111111111111", "11001110011100111001", "10000100001000010000"]
   },
-  "_comment": "Detail 6. Read at the scale of the visible blocks. Thread counts and exact joins are uncertain."
+  "_comment": "Detail 6. The triangle is read at the scale of the visible blocks: four and two wide, repeated every five. The rows are set out as a full repeat. Thread counts are uncertain."
 }

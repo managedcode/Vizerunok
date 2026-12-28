@@ -1,0 +1,26 @@
+“Lviv” · Stone vyshyvanka, for Nova Kakhovka
+Modern pattern · Nova Kakhovka, Kherson oblast
+Designed by Vizerunok in 2026.
+Inspiration — Grows from the plaster ornaments that Hryhorii Dovzhenko cut on the houses of Nova Kakhovka in the 1950s, and from the folk embroidery behind them.
+
+Hryhorii Dovzhenko, a follower of Mykhailo Boichuk, began to ornament the new town. Sources end the work in 1953, 1954 or 1955 and count about 180 buildings. After 1955 many of the ornaments were painted over. The name “stone vyshyvankas” has been in use since this year. The city has been under Russian occupation since February. Vizerunok drew this new ornament.
+Two flat levels, white figure and coloured ground, as in a relief cut through wet plaster.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square.
+A frieze of flowers and sprigs between two twisted cords.
+
+The style is natural, with roundness 0 and calm 0. The palette is the designer’s own.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #8f1d30, the main colours are #ffffff and #ffffff, with #2f7a54 for accents and #ffffff for outlines.
+Designer’s palette · White on green with red centres, or white on red with green ones. The houses carry white relief on green, purple and lilac. The dark red is our choice.
+Colour check in five views passed. Minimum contrast 7.72∶1, minimum OKLab distance 0.086.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school nova-kakhovka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://zaxid.net/nova_kahovka_kamyani_vishivanki_mista_istoriya_foto_n1545830
+https://old.nmiu.org/bloh/item/90-boichukist-iakyi-vyzhyv-istoriia-hryhoriia-dovzhenka-avtora-kamianykh-vyshyvanok-u-novii-kakhovtsi
+https://www.ukrainer.net/?p=8769
+https://www.ukrinform.ua/rubric-culture/3572341-novokahovski-kamani-visivanki-stvorili-u-tekstili.html

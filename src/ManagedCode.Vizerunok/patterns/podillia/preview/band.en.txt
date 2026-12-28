@@ -7,14 +7,14 @@ The account of the Klembivka shirt on Wikipedia describes nyz, a counted stitch 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
 The shoulder inset bears a geometric motif called a flower.
-Man’s wedding shirt, central chest strip, yellow bridge.
+Upright strip of dark and red stepped lozenges on yellow, with dotted lines and feathery edges.
 The article on Podillia embroidery lists combs among the geometric motifs.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #c8102e, the main colours are #fffaf0 and #17151a, with #f2b01e for accents and #fffaf0 for outlines.
 Traditional palette · The museum shirt combines black, red, blue and yellow. Wikipedia also describes white wedding embroidery.
-Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.225.
+Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.192.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school podillia --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

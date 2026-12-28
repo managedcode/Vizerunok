@@ -4,91 +4,120 @@
   "title": {
     "en": "Plakhty of Chernihiv region",
     "uk": "Плахти Чернігівщини",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "label": {
     "uk": "Плахта",
     "en": "Plakhta",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "craft": {
     "en": "Weaving",
     "uk": "Ткацтво",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "region": {
     "en": "Chernihiv region",
     "uk": "Чернігівщина",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "oblast": {
     "en": "Chernihiv",
     "uk": "Чернігівська",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "place": {
     "en": "Chernihiv oblast, Left Bank Ukraine",
     "uk": "Чернігівщина, Лівобережна Україна",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "lat": 50.581,
   "lon": 32.77,
   "description": {
     "en": "Weavers made checked plakhtas for choirs and dance groups.",
     "uk": "Картаті плахти ткали для хорів і танцювальних колективів.",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "history": [
     {
       "en": "The oldest example in the Chernihiv collection dates to the late 18th century.",
       "uk": "Найдавніша плахта в чернігівській збірці походить з кінця 18 століття.",
-      "sources": ["s1"]
+      "sources": [
+        "s1"
+      ]
     },
     {
       "year": null,
       "en": "Women wore plakhty throughout Chernihiv region. In the 20th century the Dihtiari cooperative wove them for choirs and dance groups.",
       "uk": "Плахти носили по всій Чернігівщині. У ХХ столітті артіль у Дігтярях ткала їх для хорів і танцювальних колективів.",
-      "sources": ["s1", "s2"]
+      "sources": [
+        "s1",
+        "s2"
+      ]
     }
   ],
   "technique": {
     "en": "Coloured warp and weft bands cross to form checks. Weavers fill the checks with small geometric motifs.",
     "uk": "Кольорові смуги основи й піткання перетинаються, утворюючи клітинки. У кожній виткано дрібний геометричний узор.",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "usage": {
     "en": "Weavers fill checks with motifs on a wrap worn at the waist.",
     "uk": "На поясному вбранні, плахті, ткалі заповнюють клітинки узорами.",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "colors": {
     "en": "On I-122 white cotton, mustard silk and red wool stand out against blue.",
     "uk": "На плахті И-122 на синьому тлі видно білу бавовну, гірчичний шовк і червону вовну.",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "pen": "weave",
   "palettes": [
     {
-      "ground": "#241449",
-      "main": "#d71c57",
-      "second": "#e99221",
-      "accent": "#ffe7a4",
-      "line": "#291854"
+      "ground": "#1c2a5e",
+      "main": "#fbf1dc",
+      "second": "#e0a02c",
+      "accent": "#d42a32",
+      "line": "#131c42"
     },
     {
-      "ground": "#231747",
-      "main": "#d61c58",
-      "second": "#ffa62b",
-      "accent": "#ffeed0",
-      "line": "#231747"
+      "ground": "#7d1426",
+      "main": "#fbf1dc",
+      "second": "#e8ad3a",
+      "accent": "#1c2a5e",
+      "line": "#4e0b17"
     }
   ],
-  "schemeSources": ["s1"],
-  "schemes": ["Repeat"],
+  "schemeSources": [
+    "s1"
+  ],
+  "schemes": [
+    "Repeat"
+  ],
   "layout": {
     "close": true,
-    "checks": true,
-    "arrangement": "Checkerboard"
+    "edgeToEdge": true,
+    "arrangement": "Straight"
   },
   "acceptance": {
     "status": "documented",
@@ -100,7 +129,9 @@
       "year": 1800,
       "en": "The Chernihiv Historical Museum holds a late 18th-century plakhta from the Tarnovsky collection, I-122.",
       "uk": "Чернігівський історичний музей зберігає плахту кінця 18 століття зі збірки Тарновського, И-122.",
-      "sources": ["s1"]
+      "sources": [
+        "s1"
+      ]
     }
   },
   "sources": [

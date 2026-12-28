@@ -1,13 +1,13 @@
 {
   "unnamed": true,
   "description": {
-    "en": "Toy horse, row of strokes.",
-    "uk": "Коник, ряд мазків."
+    "en": "Rows of slanted strokes, each row in its own colour.",
+    "uk": "Ряди скісних мазків, кожен свого кольору."
   },
   "figure": "Any",
   "sources": ["object1"],
   "provenance": {
-    "kind": "transcription",
+    "kind": "interpretation",
     "date": {
       "en": "first third of 20th century",
       "uk": "перша третина ХХ ст."
@@ -22,17 +22,29 @@
   },
   "drawing": {
     "parts": [
-      {"shape":"polygon","role":1,"args":[6.19,-0.03,8.07,-0.13,6.34,-0.23]},
-      {"shape":"polygon","role":1,"args":[-6.34,-0.28,-6.8,-0.33,-8.12,0.79,-9.69,1.5,-7.05,0.48]},
-      {"shape":"polygon","role":1,"args":[-1.98,-0.68,-2.33,-0.68,-3.75,0.58,-2.28,-0.13]},
-      {"shape":"polygon","role":1,"args":[-4.11,-0.68,-4.41,-0.84,-5.43,0.33,-6.44,1.04,-5.78,0.84,-4.36,-0.08]},
-      {"shape":"polygon","role":1,"args":[0.66,-1.39,0.36,-1.39,0.05,-0.89,-1.62,0.58,0.0,-0.23,0.66,-0.89]},
-      {"shape":"polygon","role":1,"args":[9.49,-1.39,9.38,-1.55,7.1,-0.43,8.98,-0.84]},
-      {"shape":"polygon","role":1,"args":[9.84,-1.6,9.84,-1.24,10.45,-0.94,10.45,-1.24]},
-      {"shape":"polygon","role":1,"args":[7.2,-1.45,6.95,-1.65,5.07,-0.48,6.49,-0.58,6.9,-0.84]},
-      {"shape":"polygon","role":1,"args":[5.22,-1.6,4.72,-1.65,3.96,-0.89,2.79,-0.18,4.67,-0.79]},
-      {"shape":"polygon","role":1,"args":[3.25,-1.75,2.89,-1.85,2.54,-1.29,1.07,-0.03,2.79,-0.89]}
+      {"shape": "petal", "role": 1, "args": [26, 0, 7.6, 1.8, 0, -10.75, -4.6]},
+      {"shape": "petal", "role": 1, "args": [26, 0, 7.6, 1.8, 0, -7.07, -4.6]},
+      {"shape": "petal", "role": 1, "args": [26, 0, 7.6, 1.8, 0, -3.39, -4.6]},
+      {"shape": "petal", "role": 1, "args": [26, 0, 7.6, 1.8, 0, 0.29, -4.6]},
+      {"shape": "petal", "role": 1, "args": [26, 0, 7.6, 1.8, 0, 3.97, -4.6]},
+      {"shape": "petal", "role": 1, "args": [26, 0, 7.6, 1.8, 0, 7.65, -4.6]},
+      {"shape": "petal", "role": 2, "args": [334, 0, 7.6, 1.8, 0, 10.75, 3.4]},
+      {"shape": "petal", "role": 2, "args": [334, 0, 7.6, 1.8, 0, 7.07, 3.4]},
+      {"shape": "petal", "role": 2, "args": [334, 0, 7.6, 1.8, 0, 3.39, 3.4]},
+      {"shape": "petal", "role": 2, "args": [334, 0, 7.6, 1.8, 0, -0.29, 3.4]},
+      {"shape": "petal", "role": 2, "args": [334, 0, 7.6, 1.8, 0, -3.97, 3.4]},
+      {"shape": "petal", "role": 2, "args": [334, 0, 7.6, 1.8, 0, -7.65, 3.4]},
+      {"shape": "petal", "role": 3, "args": [26, 0, 7.6, 1.8, 0, -10.75, 11.4]},
+      {"shape": "petal", "role": 3, "args": [26, 0, 7.6, 1.8, 0, -7.07, 11.4]},
+      {"shape": "petal", "role": 3, "args": [26, 0, 7.6, 1.8, 0, -3.39, 11.4]},
+      {"shape": "petal", "role": 3, "args": [26, 0, 7.6, 1.8, 0, 0.29, 11.4]},
+      {"shape": "petal", "role": 3, "args": [26, 0, 7.6, 1.8, 0, 3.97, 11.4]},
+      {"shape": "petal", "role": 3, "args": [26, 0, 7.6, 1.8, 0, 7.65, 11.4]},
+      {"shape": "line", "role": 4, "args": [0.9, -12, -3.9, 12, -3.9]},
+      {"shape": "line", "role": 4, "args": [0.9, -12, 4.1, 12, 4.1]},
+      {"shape": "line", "role": 4, "args": [0.9, -12, 12.1, 12, 12.1]},
+      {"shape": "line", "role": 4, "args": [0.9, -12, -11.9, 12, -11.9]}
     ]
   },
-  "_comment": "Людмила Герус · Народознавчі зошити 3/2022. © Л. Герус 2022. No separate open photo licence identified. Monochrome plate only. Shading may merge the ends of the strokes. Only the visible paint sequence is represented. Source detail (pixels): [1473, 2458, 1887, 2549]."
+  "_comment": "Constructed by hand, not traced. The single row on the horse is repeated three times and the middle one leans the other way. © Л. Герус 2022, no open photo licence identified. The plate is monochrome, the colours are our choice."
 }

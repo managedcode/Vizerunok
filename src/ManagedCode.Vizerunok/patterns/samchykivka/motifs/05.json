@@ -1,0 +1,51 @@
+{
+  "name": {
+    "en": "Prickles",
+    "uk": "Колючки"
+  },
+  "description": {
+    "en": "Pointed red and green petals standing on both sides of a blue band with white dots.",
+    "uk": "Гострі червоні й зелені пелюстки обабіч синьої смуги з білими крапками."
+  },
+  "figure": "Any",
+  "sources": ["pravda", "plate"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://life.pravda.com.ua/culture/2017/07/27/225543/"
+  },
+  "drawing": {
+    "parts": [
+      { "shape": "petal", "role": 4, "args": [0, 0, 7.4, 4.2, 1, -4, -1] },
+      { "shape": "petal", "role": 1, "args": [0, 0, 11, 6, 1, -8, -1] },
+      { "shape": "petal", "role": 3, "args": [0, 0.8, 7.6, 2.6, 1, -8, -1] },
+      { "shape": "petal", "role": 4, "args": [0, 0, 7.4, 4.2, 1, 4, -1] },
+      { "shape": "petal", "role": 1, "args": [0, 0, 11, 6, 1, 0, -1] },
+      { "shape": "petal", "role": 3, "args": [0, 0.8, 7.6, 2.6, 1, 0, -1] },
+      { "shape": "petal", "role": 4, "args": [0, 0, 7.4, 4.2, 1, 12, -1] },
+      { "shape": "petal", "role": 1, "args": [0, 0, 11, 6, 1, 8, -1] },
+      { "shape": "petal", "role": 3, "args": [0, 0.8, 7.6, 2.6, 1, 8, -1] },
+      { "shape": "petal", "role": 4, "args": [0, 0, 7.4, 4.2, 1, -12, -1] },
+      { "shape": "petal", "role": 4, "args": [180, 0, 7.4, 4.2, 1, -4, 1] },
+      { "shape": "petal", "role": 1, "args": [180, 0, 11, 6, 1, -8, 1] },
+      { "shape": "petal", "role": 3, "args": [180, 0.8, 7.6, 2.6, 1, -8, 1] },
+      { "shape": "petal", "role": 4, "args": [180, 0, 7.4, 4.2, 1, 4, 1] },
+      { "shape": "petal", "role": 1, "args": [180, 0, 11, 6, 1, 0, 1] },
+      { "shape": "petal", "role": 3, "args": [180, 0.8, 7.6, 2.6, 1, 0, 1] },
+      { "shape": "petal", "role": 4, "args": [180, 0, 7.4, 4.2, 1, 12, 1] },
+      { "shape": "petal", "role": 1, "args": [180, 0, 11, 6, 1, 8, 1] },
+      { "shape": "petal", "role": 3, "args": [180, 0.8, 7.6, 2.6, 1, 8, 1] },
+      { "shape": "petal", "role": 4, "args": [180, 0, 7.4, 4.2, 1, -12, 1] },
+      { "shape": "line", "role": 2, "args": [3.4, -12, 0, 12, 0] },
+      { "shape": "dot", "role": 0, "args": [-9.7, 0, 0.6] },
+      { "shape": "dot", "role": 0, "args": [-8, 0, 0.6] },
+      { "shape": "dot", "role": 0, "args": [-6.3, 0, 0.6] },
+      { "shape": "dot", "role": 0, "args": [-1.7, 0, 0.6] },
+      { "shape": "dot", "role": 0, "args": [0, 0, 0.6] },
+      { "shape": "dot", "role": 0, "args": [1.7, 0, 0.6] },
+      { "shape": "dot", "role": 0, "args": [6.3, 0, 0.6] },
+      { "shape": "dot", "role": 0, "args": [8, 0, 0.6] },
+      { "shape": "dot", "role": 0, "args": [9.7, 0, 0.6] }
+    ]
+  },
+  "_comment": "The article names the prickles. Their size, order and the band are ours."
+}

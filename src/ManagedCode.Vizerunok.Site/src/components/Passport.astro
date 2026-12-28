@@ -1,0 +1,26 @@
+---
+import { edition } from "../lib/site.js";
+import filters from "./filters.svg?raw";
+const { lang } = Astro.props;
+const { t, home } = edition(lang);
+const views = [["Full", t("Full color", "Повний спектр")], ["Protanopia", t("Protanopia", "Протанопія")], ["Deuteranopia", t("Deuteranopia", "Дейтеранопія")],
+  ["Tritanopia", t("Tritanopia", "Тританопія")], ["Grayscale", t("Grayscale", "Відтінки сірого")]];
+---
+<section id="passport" class="wrap" hidden>
+  <div>
+    <h2>{t("Why this one", "Чому саме такий")}</h2>
+    <p class="big" id="reason"></p>
+    <p id="composition"></p>
+    <div id="traditions"></div>
+  </div>
+  <details><summary>{t("How people with different colour vision see it", "Як його бачать люди з різним зором")}</summary>
+    <p id="contrast"></p>
+    <p>{t("Compare five views of your pattern. We check the outline against the background (at least 3∶1) and the difference between adjacent colors (at least 0.08).",
+      "Поглянь на візерунок у п’яти варіантах. Перевіряємо контраст контуру з тлом (від 3∶1) і різницю між сусідніми кольорами (від 0,08).")}</p>
+    <Fragment set:html={filters} />
+    <div id="visions">{views.map(([id, label]) => <figure id={"view-" + id}><img alt="" loading="lazy" src={home + "cover.svg"}><b>{label}</b><div></div><strong>{t("Pass", "Пройдено")}</strong><strong hidden>{t("Fail", "Не пройдено")}</strong></figure>)}</div>
+  </details>
+  <details><summary>{t("Sources", "Джерела")}</summary><div id="citations"></div>
+    <a id="txt" href={home + "cover.txt"} download>{t("Save this explanation as text", "Зберегти це пояснення текстом")}</a>
+  </details>
+</section>

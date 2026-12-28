@@ -1,13 +1,13 @@
 {
   "unnamed": true,
   "description": {
-    "en": "Crossing of the yellow stripes above the dragon.",
-    "uk": "Перетин жовтих смуг над драконом."
+    "en": "Yellow stripes crossing in a check, with a dark lozenge in each window.",
+    "uk": "Жовті смуги перетинаються клітинкою, у кожному віконці темний ромб."
   },
   "figure": "Square",
   "sources": ["item"],
   "provenance": {
-    "kind": "transcription",
+    "kind": "interpretation",
     "date": {
       "en": "Late 19th to early 20th century",
       "uk": "Кінець ХІХ — початок ХХ століття"
@@ -21,7 +21,7 @@
     "url": "https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18"
   },
   "drawing": {
-    "grid": ["000330000", "000330000", "000330000", "111111111", "000330000", "000330000", "000330000", "000330000", "000330000"]
+    "grid": ["333030303030333030303030", "333333333333333333333333", "333030303030333030303030", "030200000002030200000002", "333000010000333000010000", "030000111000030000111000", "333001111100333001111100", "030011101110030011101110", "333001111100333001111100", "030000111000030000111000", "333000010000333000010000", "030200000002030200000002", "333030303030333030303030", "333333333333333333333333", "333030303030333030303030", "030200000002030200000002", "333000010000333000010000", "030000111000030000111000", "333001111100333001111100", "030011101110030011101110", "333001111100333001111100", "030000111000030000111000", "333000010000333000010000", "030200000002030200000002"]
   },
-  "_comment": "Small group photograph. Approximate outlines, not a stitch count. Individual numbers follow the catalogue descriptions on p. 20 where identifiable."
+  "_comment": "The photograph shows the towels very small. The check follows towel Etn-461. The small dark lozenge appears there once, below the dragon, and is repeated here."
 }

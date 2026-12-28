@@ -6,8 +6,8 @@ Homespun silk with drawn threads, embroidery and handmade lace.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Dragon in the centre of the towel.
-Crossing of the yellow stripes above the dragon.
+Large lozenge with a toothed dark edge and a small two-coloured lozenge at each corner.
+Yellow stripes crossing in a check, with a dark lozenge in each window.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

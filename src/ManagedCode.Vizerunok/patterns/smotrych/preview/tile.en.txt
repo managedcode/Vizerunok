@@ -1,0 +1,28 @@
+“Lviv” · Painted bowls of Smotrych
+Historical pattern · Smotrych, Kamianets-Podilskyi district, Khmelnytskyi oblast
+
+Oleksandr Prusevych’s survey counted 36 pottery households with 37 potters in Smotrych. They made bowls with a white ground, birds on leaves and bunches of grapes. The Ivan Honchar Museum dates its Smotrych bowls with a bird and with a flowering stem to the 1920s and 1930s. Tax lists of the 16th century already name one potter in the town. Smotrych had a potters’ guild, and its statute of 1812 survives.
+Potters threw the bowls on a wheel, painted them with liquid clay and covered them with glaze. On one bowl the wet colours were combed into scallops.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Rows of green and orange dots widen upwards inside a triangle. Two three-leaf branches rise from its point.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #2b1813, the main colours are #f3e7c8 and #2e7a46, with #cf6a38 for accents and #4a2c22 for outlines.
+Lightness adjusted for visibility #3a1d14 → #4a2c22.
+Traditional palette · Cream, green, orange-red and dark brown.
+Colour check in five views passed. Minimum contrast 13.68∶1, minimum OKLab distance 0.089.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school smotrych --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%87_(%D1%81%D0%B5%D0%BB%D0%B8%D1%89%D0%B5)
+https://honchar.org.ua/collections/detail/1934
+https://honchar.org.ua/collections/detail/2234
+https://honchar.org.ua/collections/detail/2236
+https://honchar.org.ua/collections/detail/2265
+https://www.etnolog.org.ua/pdf/stories/monografiji/2019/dekor.pdf
+https://dspace.vspu.edu.ua/bitstreams/12965107-3c88-4673-a509-6be59a947b11/download

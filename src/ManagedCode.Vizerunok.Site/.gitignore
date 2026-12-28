@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+# Written by Atlas before every build
+src/data/
+public/*
+!public/worker.js
+!public/apple-touch-icon.*
+!public/favicon.txt
+!public/fonts/
+!public/shirt/

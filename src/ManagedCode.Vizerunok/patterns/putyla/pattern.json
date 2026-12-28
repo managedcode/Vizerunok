@@ -1,0 +1,324 @@
+{
+  "key": "putyla",
+  "lat": 47.9919,
+  "lon": 25.0908,
+  "pen": "stitch",
+  "schemes": [
+    "Bands",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "p66",
+    "p68",
+    "use"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#f8f2e4",
+      "main": "#ad1f2d",
+      "second": "#1c1a1e",
+      "accent": "#e3b32a",
+      "line": "#2b7c7d"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1913,
+      "en": "Kolbenheyer’s album, printed in Vienna in 1912–1913, has a plate of shirt embroidery from Storonets-Putyliv, today’s Putyla, and Serhii.",
+      "uk": "В альбомі Кольбенгаєра, надрукованому у Відні в 1912–1913 роках, є таблиця вишивок із Сторонця-Путилова, нинішньої Путили, та Сергіїв.",
+      "sources": [
+        "p68",
+        "apl",
+        "date"
+      ]
+    }
+  },
+  "title": {
+    "en": "Shoulder bands of Putyla",
+    "uk": "Путильські уставки",
+    "sources": [
+      "p65",
+      "p66",
+      "p68",
+      "p69"
+    ]
+  },
+  "label": {
+    "en": "Putyla",
+    "uk": "Путила",
+    "sources": [
+      "wiki",
+      "p68"
+    ]
+  },
+  "region": {
+    "en": "Bukovynian Hutsul region",
+    "uk": "Буковинська Гуцульщина",
+    "sources": [
+      "context"
+    ]
+  },
+  "oblast": {
+    "en": "Chernivtsi",
+    "uk": "Чернівецька",
+    "sources": [
+      "wiki",
+      "context"
+    ]
+  },
+  "place": {
+    "en": "Putyla and villages around it, Chernivtsi oblast",
+    "uk": "Путила й навколишні села, Чернівецька область",
+    "sources": [
+      "wiki",
+      "p65",
+      "p66",
+      "p68",
+      "p69"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "p65",
+      "p66",
+      "p68",
+      "p69"
+    ]
+  },
+  "description": {
+    "en": "Stars, roses, plum shapes and toothed diamonds sit so close together that little cloth shows between them.",
+    "uk": "Зірки, ружі, «сливи» й зубчасті ромби стоять так щільно, що полотна між ними майже не видно.",
+    "sources": [
+      "p65",
+      "p66",
+      "p68",
+      "p69"
+    ]
+  },
+  "technique": {
+    "en": "The motifs follow the thread count of homespun cloth. The album draws them square by square. A later shirt from the district is embroidered by hand with factory-made thread.",
+    "uk": "Узори лягають по рахунку ниток домотканого полотна. В альбомі їх розкреслено по клітинках. Пізнішу сорочку з району вишито вручну фабричними нитками.",
+    "sources": [
+      "p65",
+      "p66",
+      "p68",
+      "p69",
+      "shirt"
+    ]
+  },
+  "usage": {
+    "en": "The album’s table assigns most of these designs to the shoulder of the shirt. Toothed diamonds from Storonets-Putyliv belong to the sleeve.",
+    "uk": "За таблицею в альбомі більшість цих узорів вишивали на плечиках сорочки. Зубчасті ромби із Сторонця-Путилова призначено для рукава.",
+    "sources": [
+      "use"
+    ]
+  },
+  "colors": {
+    "en": "Red and orange cover most of the band. Black outlines them. Yellow and blue-green mark the centres.",
+    "uk": "Червоний і жовтогарячий займають більшу частину смуги. Чорний їх обводить. Жовтим і синьо-зеленим позначено середини.",
+    "sources": [
+      "p65",
+      "p66",
+      "p68",
+      "p69"
+    ]
+  },
+  "history": [
+    {
+      "year": 1913,
+      "en": "Erich Kolbenheyer collected and drew embroidery in the villages of Bukovyna. The 75 plates were printed at the state printing house in Vienna. The Putyla villages then belonged to Vyzhnytsia district.",
+      "uk": "Еріх Кольбенгаєр зібрав і замалював вишивку в селах Буковини. Його 75 таблиць надрукувала державна друкарня у Відні. Путильські села тоді належали до Вижницького повіту.",
+      "sources": [
+        "apl",
+        "date",
+        "p65",
+        "p66",
+        "p68",
+        "p69"
+      ]
+    },
+    {
+      "year": 1960,
+      "en": "A woman’s shirt from Putyla district, dated 1940–1960, carries geometric embroidery on the shoulder insets, the cuffs and around the neck opening. Its colours are blue, red, green, yellow and violet.",
+      "uk": "Жіноча сорочка з Путильського району, датована 1940–1960 роками, має геометричну вишивку на плечових вставках, манжетах і навколо пазухи. Нитки сині, червоні, зелені, жовті та фіолетові.",
+      "sources": [
+        "shirt"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The album uses the name Storonets-Putyliv. The settlement is now called Putyla.",
+      "uk": "В альбомі селище назване Сторонцем-Путиловом. Нині це Путила.",
+      "sources": [
+        "p68",
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Путила (селище) (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%83%D1%82%D0%B8%D0%BB%D0%B0_(%D1%81%D0%BC%D1%82)",
+      "supports": {
+        "en": "Location and former names of Putyla",
+        "uk": "Розташування й давні назви Путили"
+      }
+    },
+    {
+      "id": "p65",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Nr. 65",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-121.htm",
+      "supports": {
+        "en": "Plate 65, Uste-Putyliv",
+        "uk": "Таблиця 65, Устє-Путилів"
+      }
+    },
+    {
+      "id": "p66",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Nr. 66",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-122.htm",
+      "supports": {
+        "en": "Plate 66, Stebni",
+        "uk": "Таблиця 66, Стебні"
+      }
+    },
+    {
+      "id": "p68",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Nr. 68",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-124.htm",
+      "supports": {
+        "en": "Plate 68, Storonets-Putyliv and Serhii",
+        "uk": "Таблиця 68, Сторонець-Путилів і Сергії"
+      }
+    },
+    {
+      "id": "p69",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Nr. 69",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-125.htm",
+      "supports": {
+        "en": "Plate 69, Ploska",
+        "uk": "Таблиця 69, Плоска"
+      }
+    },
+    {
+      "id": "names65",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Namen der Muster, Nr. 65–66",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-027.htm",
+      "supports": {
+        "en": "Local names of the designs on plates 65 and 66",
+        "uk": "Місцеві назви узорів на таблицях 65 і 66"
+      }
+    },
+    {
+      "id": "names68",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Namen der Muster, Nr. 68",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-028.htm",
+      "supports": {
+        "en": "Local names of the designs on plate 68",
+        "uk": "Місцеві назви узорів на таблиці 68"
+      }
+    },
+    {
+      "id": "names69",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Namen der Muster, Nr. 69",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-029.htm",
+      "supports": {
+        "en": "Local names of the designs on plate 69",
+        "uk": "Місцеві назви узорів на таблиці 69"
+      }
+    },
+    {
+      "id": "use",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Verwendung der Muster",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-036.htm",
+      "supports": {
+        "en": "Table showing which part of the shirt each design was used on, plates 57–75",
+        "uk": "Таблиця, що показує, на якій частині сорочки вишивали кожен узор, таблиці 57–75"
+      }
+    },
+    {
+      "id": "apl",
+      "kind": "Website",
+      "title": "Antique Pattern Library · H-IB003",
+      "author": null,
+      "year": null,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003.htm",
+      "supports": {
+        "en": "Overview of the scanned album: title, printer, date [1913], 75 plates",
+        "uk": "Огляд відсканованого альбому: назва, друкарня, дата [1913], 75 таблиць"
+      }
+    },
+    {
+      "id": "date",
+      "kind": "Website",
+      "title": "Designs of the home-industry embroideries in Bukovina, August 1912 (Marktplaza)",
+      "author": null,
+      "year": null,
+      "url": "https://marktplaza.nl/designs-of-the-home-industry-embroderies-in-bukovina-published-in-august-1912-94209346",
+      "supports": {
+        "en": "Bookseller’s description of a copy, with the date August 1912",
+        "uk": "Опис примірника від продавця з датою: серпень 1912 року"
+      }
+    },
+    {
+      "id": "shirt",
+      "kind": "Museum",
+      "title": "Сорочка жіноча КВС0226 · Колекція «Відкрита скриня»",
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2702",
+      "supports": {
+        "en": "Shirt KVS0226 from Putyla district, 1940–1960",
+        "uk": "Сорочка КВС0226 з Путильського району, 1940–1960 роки"
+      }
+    },
+    {
+      "id": "context",
+      "kind": "Article",
+      "title": "Мереживо та в’язання у народному вбранні гуцулів Рахівщини кінця ХІХ — початку ХХІ століття: локальні особливості",
+      "author": "Олена Козакевич",
+      "year": 2018,
+      "url": "https://nz.lviv.ua/archiv/2018-5/10.pdf",
+      "supports": {
+        "en": "Putyla district as part of the Bukovynian Hutsul region, p. 1132",
+        "uk": "Путильський район як частина Буковинської Гуцульщини, с. 1132"
+      }
+    }
+  ]
+}

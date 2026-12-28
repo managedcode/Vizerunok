@@ -1,0 +1,28 @@
+“Lviv” · Carpets with roses from Odesa oblast
+Historical pattern · Vypasne, Levadivka and Mykolaivka-Novorosiiska, Odesa oblast
+
+P. Sharandachenko wove a carpet with roses in Vypasne. It measures 84 × 164 cm and has a red border. The small carpet from Mykolaivka-Novorosiiska dates from the late 19th century. The one from Levadivka, with two bouquets and birds, is dated to the late 19th or early 20th century. Viacheslav Kushnir studied weaving in the north of the oblast. There, from the late 19th century, lifelike roses gradually replaced the geometric tree and vase.
+Woven by hand on a loom from wool. The Vypasne carpet also has linen. Every curve is made of small steps.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+Square with a stepped rosette, four small crosses and four stepped corners.
+One big rose with a heart in the middle and four leaves behind it.
+Two rows of slanting stepped shapes with a diagonal bar inside and small triangles between them.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #1d181a, the main colours are #dd4540 and #ea7092, with #d2af54 for accents and #005b55 for outlines.
+Lightness adjusted for visibility #c42b2b → #dd4540, #c8a64a → #d2af54, #2f8f88 → #005b55.
+Traditional palette · Black, red, pink, olive and teal. The carpets have more shades, we kept five.
+Colour check in five views passed. Minimum contrast 3.09∶1, minimum OKLab distance 0.085.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school odesa-kylym --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D0%BF%D0%B0%D1%81%D0%BD%D0%B5_(%D0%91%D1%96%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4-%D0%94%D0%BD%D1%96%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)
+https://museum.mincult.gov.ua/collections/kylym-vertykalnyy
+https://museum.mincult.gov.ua/collections/kylym-nastinnyy-pryamokutnyy
+https://museum.mincult.gov.ua/collections/kylymok-ukrayinskyy-74447
+https://doi.org/10.18524/2312-6825.2018.29.153347

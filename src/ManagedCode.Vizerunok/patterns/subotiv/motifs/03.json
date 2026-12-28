@@ -1,8 +1,8 @@
 {
   "unnamed": true,
   "description": {
-    "en": "Small cross between the fans.",
-    "uk": "Хрестик між віялами."
+    "en": "Red squares with a black cross inside take turns with black branching figures.",
+    "uk": "Червоні квадрати з чорним хрестиком усередині чергуються з чорними розгалуженими фігурами."
   },
   "figure": "Square",
   "sources": ["item"],
@@ -21,7 +21,7 @@
     "url": "https://honchar.org.ua/collections/detail/1193"
   },
   "drawing": {
-    "grid": ["102", "010", "201"]
+    "grid": ["011011022022011011022022", "111111102220111111102220", "111211100200111211100200", "012221022222012221022222", "111211100200111211100200", "111111102220111111102220", "011011022022011011022022", "000000000000000000000000", "011011022022011011022022", "111111102220111111102220", "111211100200111211100200", "012221022222012221022222", "111211100200111211100200", "111111102220111111102220", "011011022022011011022022", "000000000000000000000000", "011011022022011011022022", "111111102220111111102220", "111211100200111211100200", "012221022222012221022222", "111211100200111211100200", "111111102220111111102220", "011011022022011011022022", "000000000000000000000000"]
   },
-  "_comment": "Detail 5. Read at the scale of the visible blocks. Thread counts and exact joins are uncertain."
+  "_comment": "Photograph 9836, narrow cross-stitch strip, counted stitch by stitch: seven and five crosses wide, seven high. On the towel it is a single row. Three rows are set here to fill the square."
 }

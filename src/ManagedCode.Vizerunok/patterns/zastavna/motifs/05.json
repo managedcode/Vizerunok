@@ -1,0 +1,33 @@
+{
+  "name": {
+    "en": "Palanychky (small flat loaves)",
+    "uk": "Паланички"
+  },
+  "description": {
+    "en": "A disc divided by dotted diagonals into black and red quarters, with nested coloured bands at the edge.",
+    "uk": "Коло поділене крапчастими навскісними лініями на чорні й червоні чверті. Біля краю вкладені одна в одну кольорові смуги."
+  },
+  "figure": "Round",
+  "sources": [
+    "p53",
+    "names53"
+  ],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "album printed in 1912–1913",
+      "uk": "альбом, надрукований у 1912–1913 роках"
+    },
+    "place": {
+      "en": "Bridok, Zastavna district, Bukovyna",
+      "uk": "Брідок, Заставнівський повіт, Буковина"
+    },
+    "publication": "E. Kolbenheyer · Motive der hausindustriellen Stickerei in der Bukowina",
+    "plate": "Nr. 53, 6",
+    "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-108.htm"
+  },
+  "drawing": {
+    "grid": ["00000000224313331342200000000", "00000002224313331342220000000", "00000022224313331342222000000", "00000222243311111334222200000", "00000022443333333334422000000", "00010202444444444444420201000", "00111020222222022222202011100", "01111102022000000022020111110", "11114410202000000020201441111", "41144411020222022202011444114", "44433411102022022020111433444", "33113410010202020201001431133", "11113410011020002011001431111", "44413410011102020111001431444", "44413400000010201000000431444", "44413410011102020111001431444", "11113410011020002011001431111", "33113410010202020201001431133", "44433411102022022020111433444", "41144411020222022202011444114", "11114410202000000020201441111", "01111102022000000022020111110", "00111020222222022222202011100", "00010202444444444444420201000", "00000022443333333334422000000", "00000222243311111334222200000", "00000022224313331342222000000", "00000002224313331342220000000", "00000000224313331342200000000"]
+  },
+  "_comment": "Disc of 29 by 29 squares counted on the plate. The curved coloured bands are drawn in steps. Five colours stand for the seven or eight of the plate: orange joins red or gold, violet and green join blue. The scan is CC BY-NC-SA, so the picture is not used; this is a new drawing of the folk motif."
+}

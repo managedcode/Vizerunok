@@ -1,13 +1,13 @@
 {
   "unnamed": true,
   "description": {
-    "en": "Lozenge between opposed flowers on the fourth card.",
-    "uk": "Ромб між зустрічними квітами на четвертій картці."
+    "en": "A red rhombus on a light line, with yellow and red leaves bending around it.",
+    "uk": "Червоний ромб на світлій лінії, довкола вигинаються жовті й червоні листки."
   },
   "figure": "Square",
   "sources": ["card2", "s2"],
   "provenance": {
-    "kind": "transcription",
+    "kind": "interpretation",
     "date": {
       "en": "1928, record card",
       "uk": "1928, картка"
@@ -22,10 +22,30 @@
   },
   "drawing": {
     "parts": [
-      {"shape":"polygon","role":1,"args":[-11,-0.8,-6,-0.8,0,-9,6,-0.8,11,-0.8,11,0.8,6,0.8,0,9,-6,0.8,-11,0.8]},
-      {"shape":"polygon","role":2,"args":[-4.7,-0.85,0,-7.3,4.7,-0.85]},
-      {"shape":"polygon","role":2,"args":[-4.7,0.85,0,7.3,4.7,0.85]}
+      {"shape": "petal", "role": 1, "args": [89, 0, 9.8, 2.1, 1, 1.8, -10.2]},
+      {"shape": "petal", "role": 2, "args": [89, 0.98, 8.98, 1.24, 1, 1.8, -10.2]},
+      {"shape": "petal", "role": 1, "args": [128, 0, 13.4, 3, 1, 0.6, -10]},
+      {"shape": "petal", "role": 3, "args": [128, 1.1, 12.46, 2.02, 1, 0.6, -10]},
+      {"shape": "petal", "role": 1, "args": [271, 0, 9.8, 2.1, 1, -1.8, -10.2]},
+      {"shape": "petal", "role": 2, "args": [271, 0.98, 8.98, 1.24, 1, -1.8, -10.2]},
+      {"shape": "petal", "role": 1, "args": [232, 0, 13.4, 3, 1, -0.6, -10]},
+      {"shape": "petal", "role": 3, "args": [232, 1.1, 12.46, 2.02, 1, -0.6, -10]},
+      {"shape": "petal", "role": 1, "args": [91, 0, 9.8, 2.1, 1, 1.8, 10.2]},
+      {"shape": "petal", "role": 2, "args": [91, 0.98, 8.98, 1.24, 1, 1.8, 10.2]},
+      {"shape": "petal", "role": 1, "args": [52, 0, 13.4, 3, 1, 0.6, 10]},
+      {"shape": "petal", "role": 3, "args": [52, 1.1, 12.46, 2.02, 1, 0.6, 10]},
+      {"shape": "petal", "role": 1, "args": [269, 0, 9.8, 2.1, 1, -1.8, 10.2]},
+      {"shape": "petal", "role": 2, "args": [269, 0.98, 8.98, 1.24, 1, -1.8, 10.2]},
+      {"shape": "petal", "role": 1, "args": [308, 0, 13.4, 3, 1, -0.6, 10]},
+      {"shape": "petal", "role": 3, "args": [308, 1.1, 12.46, 2.02, 1, -0.6, 10]},
+      {"shape": "polygon", "role": 1, "args": [0, -7.9, 7.9, 0, 0, 7.9, -7.9, 0]},
+      {"shape": "polygon", "role": 2, "args": [0, -6.6, 6.6, 0, 0, 6.6, -6.6, 0]},
+      {"shape": "polygon", "role": 0, "args": [0, -3.9, 3.9, 0, 0, 3.9, -3.9, 0]},
+      {"shape": "polygon", "role": 3, "args": [0, -2.8, 2.8, 0, 0, 2.8, -2.8, 0]},
+      {"shape": "line", "role": 1, "args": [1.2, -12, 0, 12, 0]},
+      {"shape": "dot", "role": 1, "args": [0, -10.3, 1.25]},
+      {"shape": "dot", "role": 1, "args": [0, 10.3, 1.25]}
     ]
   },
-  "_comment": "Small group photograph. Contours approximate. No village assignment."
+  "_comment": "Constructed by hand after the middle of the fourth card. The rhombus is enlarged, the yellow and red leaves come from the two flowers above and below it on the same egg. The small inner rhombus and the light dots are ours. Card photograph: Маріупольський краєзнавчий музей · Укрінформ, no open licence verified."
 }

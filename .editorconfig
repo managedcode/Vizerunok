@@ -128,8 +128,8 @@ dotnet_diagnostic.IDE0062.severity = warning
 [*.{g.cs,g.i.cs,Designer.cs}]
 generated_code = true
 
-# Prerender uses unprefixed instance fields.
-[src/ManagedCode.Vizerunok.Site/Prerender/*.cs]
+# Atlas uses unprefixed instance fields.
+[src/ManagedCode.Vizerunok.Site/Atlas/*.cs]
 dotnet_naming_rule.private_fields.style = camel
 
 # The drawing key uses the literal role letters g, a, b, c and k.
@@ -152,7 +152,7 @@ dotnet_diagnostic.CA1515.severity = suggestion
 dotnet_diagnostic.CS1591.severity = suggestion
 
 # Sample palettes and site examples use non-security randomness.
-[{src/ManagedCode.Vizerunok.Site/Prerender/Edition,tests/ManagedCode.Vizerunok.Tests/PaletteTests}.cs]
+[{src/ManagedCode.Vizerunok.Site/Atlas/Edition,tests/ManagedCode.Vizerunok.Tests/PaletteTests}.cs]
 dotnet_diagnostic.CA5394.severity = suggestion
 
 # No exception may escape the unmanaged entry point.
@@ -163,5 +163,5 @@ dotnet_diagnostic.CA1031.severity = suggestion
 [src/ManagedCode.Vizerunok/Drawing/{Centres,Friezes}.cs]
 dotnet_diagnostic.CA1861.severity = suggestion
 
-[{src/ManagedCode.Vizerunok.Site/Prerender/Schools,tests/ManagedCode.Vizerunok.Tests/DesignTests}.cs]
+[{src/ManagedCode.Vizerunok.Site/Atlas/Schools,tests/ManagedCode.Vizerunok.Tests/DesignTests}.cs]
 dotnet_diagnostic.CA1861.severity = suggestion

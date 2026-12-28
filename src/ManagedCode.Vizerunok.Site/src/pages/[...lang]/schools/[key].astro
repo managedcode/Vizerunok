@@ -1,0 +1,118 @@
+---
+import { base, composition, edition, kindName, languages, sourceTitle } from "../../../lib/site.js";
+import Page from "../../../layouts/Page.astro";
+import Card from "../../../components/Card.astro";
+import Refs from "../../../components/Refs.astro";
+
+export const getStaticPaths = () => languages().flatMap(({ params, props }) =>
+  edition(props.lang).schools.map(school => ({ params: { ...params, key: school.key }, props: { ...props, school } })));
+
+const { lang, school } = Astro.props;
+const { t, home, page, brand, year, schools, map } = edition(lang);
+const index = schools.indexOf(school);
+const previous = schools[(index + schools.length - 1) % schools.length], next = schools[(index + 1) % schools.length];
+const folder = `${home}pictures/${school.key}/`;
+const far = (s: any) => ((s.at[0] - school.at[0]) * .66) ** 2 + (s.at[1] - school.at[1]) ** 2;
+const neighbours = schools.filter(s => s !== school && s.modern === school.modern).sort((a, b) => far(a) - far(b)).slice(0, school.modern ? 4 : 6);
+// A thing dated 1940–1960 says so: its year alone is only the end of the span.
+const span = (fact: any) => fact.text.match(new RegExp(`\\b\\d{4}[–-]${fact.year}\\b`))?.[0].replace("-", "–") ?? year(fact.year);
+const outline = Object.values(map.small).join("");
+
+const facts = [
+  [t("Where from", "Звідки"), school.place.text, school.place.refs],
+  [school.modern ? t("Where to use it", "Де застосувати") : t("What it adorned", "Що прикрашали"), school.usage.text, school.usage.refs],
+  school.earliest && [t("Oldest evidence", "Найдавніший доказ"), school.earliest.text, school.earliest.refs],
+  school.author && [t("Author and year", "Автор і рік"), `${school.author.text}, ${school.created}`, school.author.refs],
+  school.basis && [t("What it grew from", "З чого виріс"), school.basis.text, school.basis.refs],
+].filter(Boolean);
+
+/** The object behind a drawing, or an honest word that the drawing is ours. */
+const kinds = {
+  transcription: t("Copied from an object", "Перемальовано з речі"),
+  interpretation: t("Our drawing after a description", "Наш малюнок за описом"),
+  original: t("Drawn for Vizerunok", "Намальовано для Візерунка"),
+};
+const origin = (m: any) => [m.origin, m.place, m.date].filter(Boolean).join(". ") || t("What it shows", "Що тут зображено");
+
+const heading = t(`${school.title}: motifs, colors, history`, `${school.title}: мотиви, кольори, історія`);
+const schema = (url: string, image: string) => ({ "@graph": [
+  { "@type": "Article", headline: school.title, url, inLanguage: lang, image, description: school.summary, citation: school.sources.map(s => s.url) },
+  { "@type": "BreadcrumbList", itemListElement: [[brand, home], [t("Ornaments", "Орнаменти"), home + "schools/"], [school.title, page(school.key)]].map(([name, path], i) =>
+    ({ "@type": "ListItem", position: i + 1, name, item: new URL(path, Astro.site).href })) },
+] });
+---
+<Page {lang} path={`schools/${school.key}/`} type="article" title={`${heading} | ${brand}`} description={school.summary}
+  keywords={`${school.title}, ${school.place.text}, ${school.motifNames}`} social={school.social} {schema} {school}>
+  <article>
+    <section class:list={["story-top", { new: school.modern }]}>
+      <div>
+        <p class="where"><b>{school.modern ? t("Modern ornament", "Сучасний орнамент") : t("Historical ornament", "Історичний орнамент")}</b> {school.craft}, {school.region}</p>
+        <h1>{school.title}</h1>
+        <p class="lead">{school.description.text}<Refs refs={school.description.refs} /></p>
+      </div>
+      <div class="big-cloth"><img src={folder + "cover.svg"} alt={school.title} width="760" height="760"></div>
+    </section>
+    <section class="facts">
+      {facts.map(([name, text, refs]) => <div><h2>{name}</h2><p>{text}<Refs {refs} /></p></div>)}
+    </section>
+    <section class="story">
+      <div>
+        <h2>{t("History", "Історія")}</h2>
+        <ol class:list={["years", { plain: school.history.every(fact => !fact.year) }]}>
+          {school.history.map(fact => <li>{fact.year && <b>{span(fact)}</b>}<p>{fact.text}<Refs refs={fact.refs} /></p></li>)}
+        </ol>
+      </div>
+      <div>
+        <h2>{t("How it is made", "Як це роблять")}</h2>
+        <p>{school.technique.text}<Refs refs={school.technique.refs} /></p>
+        <div class="locator">
+          <svg viewBox="130 60 1100 760" aria-hidden="true"><path class="shore" d={outline}/><path class="plain" d={outline}/><path class="here" d={map.small[school.code]}/></svg>
+          <p>{map.full[school.code]}</p>
+        </div>
+      </div>
+    </section>
+    <section class="colours wrap">
+      <div class="swatches">{school.palette.map(c => <i style={`background:${c}`}></i>)}</div>
+      <div class="words"><h2>{school.modern ? t("Colours", "Барви") : t("Traditional colours", "Традиційні барви")}</h2><p>{school.colors.text}<Refs refs={school.colors.refs} /></p></div>
+    </section>
+    <section class="motifs wrap">
+      <h2>{t("What is in the pattern", "Що у візерунку")}</h2>
+      <ol>
+        {school.motifs.map((m, i) => (
+          <li>
+            <img loading="lazy" src={`${folder}${i + 1}.svg`} alt="" width="300" height="300">
+            {m.name && <h3>{m.name}</h3>}
+            <p>{m.description}{m.meaning && ` ${m.meaning}`}<Refs refs={m.refs} /></p>
+            <p class="origin"><b>{kinds[m.kind]}</b><a href={m.url}>{origin(m)} ↗</a></p>
+          </li>
+        ))}
+      </ol>
+      <div class="words composition"><h2>{t("How we compose it", "Як ми його складаємо")}</h2>
+      <p>{t(`Our constructor lays these motifs ${composition(school.schemes, t)}. This arrangement and the exact screen colours are ours and modern.`,
+        `Конструктор викладає ці мотиви ${composition(school.schemes, t)}. Така побудова й точні екранні барви наші, сучасні.`)}</p></div>
+    </section>
+    <section class="try">
+      <h2>{t("Make your own from this ornament", "Збери свій візерунок із цього орнаменту")}</h2>
+      <a class="solid" href={`${home}#school=${school.key}`}>{t("Open the constructor", "Відкрити конструктор")} →</a>
+    </section>
+    <section class="proof wrap">
+      <div><h2>{t("Sources", "Джерела")}</h2>
+      <p>{school.rights ?? t("The sources describe the craft, its motifs and colours. The drawing is ours: we compose it from those motifs.",
+        "Джерела описують ремесло, його мотиви й барви. Малюнок наш: ми складаємо його з цих мотивів.")}</p>
+      {school.reason && <p>{school.reason}</p>}
+      <p><a href={home + "about/"}>{t("How we check ornaments", "Як ми перевіряємо орнаменти")}</a>
+      <a href={folder + "cover.svg"} download>{t("Download the picture", "Завантажити малюнок")}</a> <a href={folder + "cover.txt"} download>{t("Text about it", "Текст про нього")}</a></p></div>
+      <ol class="sources">
+        {school.sources.map((s, i) => <li id={`ref-${i + 1}`}><a href={s.url}>{sourceTitle(s)} ↗</a><span>{kindName(s.kind, t)}{s.supports && `. ${s.supports}`}</span></li>)}
+      </ol>
+    </section>
+  </article>
+  <section class="near-by wrap">
+    <h2>{t("Look at these too", "Поглянь і на ці")}</h2>
+    <div class:list={["cards", { round: school.modern }]}>{neighbours.map(s => <Card {lang} school={s} />)}</div>
+  </section>
+  <nav class="turn">
+    <a rel="prev" href={page(previous.key)}>← {previous.title}</a>
+    <a rel="next" href={page(next.key)}>{next.title} →</a>
+  </nav>
+</Page>

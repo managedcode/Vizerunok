@@ -1,0 +1,29 @@
+“Lviv” · Wall towels of the Azov Greeks
+Historical pattern · Ihnatiivka and other Greek villages of the former Mariupol povit, Donetsk oblast
+
+The resettlement of Greeks from Crimea began. They founded Mariupol and 19 villages. Mykola Repnikov collected 73 objects in Mariupol povit, of which 69 survive. They are kept in a state museum in St Petersburg, Russia. Ihnatiivka is most likely today’s Starohnativka. Settlers from Crimea founded that village in 1782.
+Some towels have a woven pattern. Others are linen embroidered with wool, silk and metal thread.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Small house of dots with a gold square inside, a stepped roof and a lozenge on top.
+Flower with four forked petals that make eight points, and a gold square in the middle.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f4ead6, the main colours are #c4343a and #25305e, with #3f7fb0 for accents and #b98a35 for outlines.
+Traditional palette · Red, two blues and cream come from the woven towels, ochre stands for gold thread. The houses and the flower were green, orange and red. We recoloured them to match.
+Colour check in five views passed. Minimum contrast 3.88∶1, minimum OKLab distance 0.081.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school azov-greek --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B4%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D1%96_%D0%B3%D1%80%D0%B5%D0%BA%D0%B8
+https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%BE%D0%B3%D0%BD%D0%B0%D1%82%D1%96%D0%B2%D0%BA%D0%B0
+https://ethnomuseum.ru/collections/collectors/repnikov-nikolaj-ivanovich/
+https://collection.ethnomuseum.ru/entity/OBJECT/365257
+https://collection.ethnomuseum.ru/entity/OBJECT/365225
+https://collection.ethnomuseum.ru/entity/OBJECT/365246
+https://collection.ethnomuseum.ru/entity/ARTICLE/2142058
+https://ponomaryova.org/wp-content/uploads/2022/10/dysertacziya.-greky-pryazovya.pdf

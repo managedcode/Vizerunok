@@ -1,0 +1,39 @@
+---
+import { edition, languages } from "../../lib/site.js";
+import Page from "../../layouts/Page.astro";
+import Map from "../../components/Map.astro";
+import Legend from "../../components/Legend.astro";
+import Maker from "../../components/Maker.astro";
+import Shirt from "../../components/Shirt.astro";
+import Passport from "../../components/Passport.astro";
+import Atlas from "../../components/Atlas.astro";
+import Questions from "../../components/Questions.astro";
+
+export const getStaticPaths = languages;
+const { lang } = Astro.props;
+const { t, brand, social } = edition(lang);
+const lines = t(["Ornaments", "of Ukraine"], ["Орнаменти", "України"]);
+const description = t("Browse Ukrainian ornaments by region, read their stories and make a pattern from a name. Save the drawing and its story.",
+  "Досліджуй українські орнаменти за регіонами, читай їхні історії та створи візерунок з імені. Збережи малюнок разом із поясненням.");
+const keywords = t("Ukrainian pattern generator, Ukrainian embroidery pattern, vyshyvanka pattern, Ukrainian folk art, name pattern, Petrykivka painting, pysanka pattern, Ukrainian ornament SVG",
+  "український візерунок, український орнамент, генератор орнаменту, генератор візерунка, вишиванка, ім’я у вишивці, орнамент за іменем, петриківський розпис, писанка, вишивка, орнамент svg");
+const schema = (url: string, image: string) => ({ "@type": "WebApplication", name: brand, url, image, applicationCategory: "DesignApplication", operatingSystem: "Any",
+  inLanguage: lang, author: { "@type": "Organization", name: "Managed Code", url: "https://managed-code.com" }, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } });
+---
+<Page {lang} path="" title={t("Atlas of Ukrainian Ornaments and Pattern Constructor | Vizerunok", "Атлас українських орнаментів і конструктор | Візерунок")} {description} {keywords} social={social[""]} {schema}>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>{lines.map(line => <span>{line} </span>)}</h1>
+      <p>{t("People embroidered them, wove, painted and carved them. Choose a piece of the map and read where the ornament comes from.",
+        "Їх вишивали, ткали, малювали й різьбили. Обери клапоть на мапі та прочитай, звідки взявся орнамент.")}</p>
+      <a class="solid construct" href="#editor">{t("Make your own", "Зібрати свій")} <span aria-hidden="true">↓</span></a>
+      <Legend {lang} />
+    </div>
+    <Map {lang} />
+  </section>
+  <Atlas {lang} />
+  <Maker {lang} />
+  <Shirt {lang} />
+  <Passport {lang} />
+  <Questions {lang} />
+</Page>

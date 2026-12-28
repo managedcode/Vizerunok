@@ -1,0 +1,29 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "A single sprig with a four-lobed flower, three leaves and a pink centre.",
+    "uk": "Окрема гілочка з чотирипелюстковою квіткою, трьома листками й рожевою серединкою."
+  },
+  "figure": "Any",
+  "sources": [
+    "k0941"
+  ],
+  "provenance": {
+    "kind": "interpretation",
+    "date": {
+      "en": "early 20th century, 1901–1915",
+      "uk": "початок ХХ ст., 1901–1915"
+    },
+    "place": {
+      "en": "Kucha, Ushytsia district, Podillia governorate, now Khmelnytskyi oblast",
+      "uk": "Куча, Ушицький повіт, Подільська губернія, нині Хмельницька область"
+    },
+    "museum": "Колекція «Відкрита скриня» · Vidkryta Skrynia Collection",
+    "inventory": "КВС0941",
+    "url": "https://kyiv.ua.museum-digital.org/object/2561"
+  },
+  "drawing": {
+    "grid": ["000000000000000000", "000111000011001100", "000111100111001110", "000011110111221110", "000001111012332100", "000000111012332100", "000110011111221110", "001111001111001110", "011121101111001100", "001112111000000000", "000111211000111000", "000011111001111100", "000000011011121110", "000110011011211110", "000011111112111100", "000111111121111000", "000100110111110000", "000000000000000000"]
+  },
+  "_comment": "Constructed after the sprigs that stand in a row under the sleeve band. The flower was made regular. The museum photograph is CC BY-NC-SA, so it is not used; this is a new drawing of the folk motif."
+}

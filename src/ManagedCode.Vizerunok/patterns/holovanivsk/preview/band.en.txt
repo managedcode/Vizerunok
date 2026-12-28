@@ -6,9 +6,9 @@ The record lists cross-stitch, verkhoplut and embroidery over gathers.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Red wing within the dark outline.
-Bird facing right.
-Sloping tail feathers.
+Rose seen from above, with two circles of petals and four black leaves.
+Bird in profile with a white loop on its wing, a striped tail and a bud above its back.
+Small bird between the roses, facing right.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

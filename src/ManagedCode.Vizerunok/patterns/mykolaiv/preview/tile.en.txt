@@ -1,0 +1,29 @@
+“Lviv” · Shirts and a white rushnyk from Mykolaiv oblast
+Historical pattern · Veselynove, Pidhorodnia station and the former Voznesensk povit, Mykolaiv oblast
+
+The Pyrohiv museum shows shirts of the early 20th century from Veselynove and Pidhorodnia station. Some are of homespun linen, others of factory cloth. The white rushnyk of the late 19th century was found in Yuzhnoukrainsk. It comes from the former Voznesensk povit. Vases of flowers cross-stitched in two or three colours are found in central Odesa oblast. The researcher Viacheslav Kushnir points to many similar pieces in Mykolaiv oblast.
+The shirts have cross-stitch, cutwork and counted satin stitch. The rushnyk is worked with white homespun thread on homespun linen.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Straight stem with slanting branches and curled hooks below them. Two brown stars with eight petals sit beside the stem.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fbf8f1, the main colours are #b8182e and #1e1a20, with #96673c for accents and #92897b for outlines.
+Lightness adjusted for visibility #8f8678 → #92897b.
+Traditional palette · Red and black on white, light brown on the man’s shirt. The rushnyk is white on white. We darkened its ground so that the thread can be seen.
+Colour check in five views passed. Minimum contrast 4.36∶1, minimum OKLab distance 0.085.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school mykolaiv --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D1%81%D0%B5%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D0%B5
+https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=28
+https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=29
+https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=30
+https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=31
+https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=32
+https://kyiv.ua.museum-digital.org/object/1588
+https://doi.org/10.18524/2312-6825.2018.29.153347

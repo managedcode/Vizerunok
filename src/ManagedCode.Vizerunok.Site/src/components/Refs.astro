@@ -1,0 +1,5 @@
+---
+// Numbers that lead to the list of sources at the end of the page.
+const { refs = [] } = Astro.props;
+---
+{refs.map((n: number) => <sup><a href={`#ref-${n}`}>{n}</a></sup>)}

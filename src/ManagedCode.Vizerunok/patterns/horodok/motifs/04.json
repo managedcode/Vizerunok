@@ -1,64 +1,81 @@
 {
-  "name": {
-    "en": "Kryvulka (zigzag)",
-    "uk": "Кривулька"
-  },
+  "unnamed": true,
   "description": {
-    "en": "A wavy or broken line, also called \"vuzhyk\" (little grass snake).",
-    "uk": "Хвиляста або ламана лінія, яку ще називають «вужиком»."
+    "en": "A bouquet with a three-leaf top. Two bent branches carry leaves outside and a square bud inside; a third bud holds the stem.",
+    "uk": "Букет із трилистою верхівкою. Дві зігнуті гілки мають листки зовні та квадратний бутон усередині, третій бутон тримає стебло."
   },
-  "figure": "Triangular",
-  "sources": ["s1"],
+  "figure": "Any",
+  "sources": [
+    "object1"
+  ],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf"
+    "date": {
+      "en": "19th century",
+      "uk": "ХІХ ст."
+    },
+    "place": {
+      "en": "Horodok, Lviv oblast, Galicia",
+      "uk": "Городок, Львівська область, Галичина"
+    },
+    "publication": "Т. Куцир · Народознавчі зошити (2020)",
+    "plate": "ЕП 2566 · іл. 7 · с. 802",
+    "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf#page=6"
   },
   "drawing": {
     "parts": [
-      {"shape":"flat","role":1,"args":[-12,-3,-6,3,0,-3,6,3,12,-3,12,1.4,6,7.4,0,1.4,-6,7.4,-12,1.4]},
-      {"shape":"half","role":2,"args":[5.4,180,-6,-12,0]},
-      {"shape":"half","role":2,"args":[5.4,180,6,-12,0]},
-      {"shape":"half","role":2,"args":[5.4,0,-12,12,0]},
-      {"shape":"half","role":3,"args":[2.2,0,-12,12,0]},
-      {"shape":"half","role":2,"args":[5.4,0,0,12,0]},
-      {"shape":"half","role":3,"args":[2.2,0,0,12,0]},
-      {"shape":"half","role":2,"args":[5.4,0,12,12,0]},
-      {"shape":"half","role":3,"args":[2.2,0,12,12,0]},
-      {"shape":"half","role":3,"args":[2.2,180,-6,-12,0]},
-      {"shape":"half","role":3,"args":[2.2,180,6,-12,0]}
+      {"shape":"line","role":1,"args":[0.42,0,7,0,-7.2]},
+      {"shape":"curve","role":1,"args":[0.42,0,8,-0.6,2.4,-1.9,-2,-4.5,-2]},
+      {"shape":"curve","role":1,"args":[0.42,-4.5,-2,-7,-2,-7.8,0.4,-7.7,2.3]},
+      {"shape":"curve","role":1,"args":[0.42,-7.7,2.3,-7.6,4.4,-6.2,5.6,-4.5,5]},
+      {"shape":"polygon","role":2,"args":[-4.3,-0.4,-2.15,1.75,-4.3,3.9,-6.45,1.75]},
+      {"shape":"polygon","role":1,"args":[-4.3,-0.44,-2.58,1.32,-4.3,3.08,-6.02,1.32]},
+      {"shape":"polygon","role":0,"args":[-4.3,0.5,-3.48,1.32,-4.3,2.14,-5.12,1.32]},
+      {"shape":"dot","role":2,"args":[-4.3,1.32,0.34]},
+      {"shape":"petal","role":1,"args":[2,0,4.3,1.2,0,-1.15,2.2]},
+      {"shape":"line","role":0,"args":[0.15,-1.12,1.25,-1.03,-1.15]},
+      {"shape":"petal","role":1,"args":[20,0,4.2,1.25,0,-3,-1.5]},
+      {"shape":"line","role":0,"args":[0.15,-2.68,-2.37,-1.88,-4.58]},
+      {"shape":"petal","role":1,"args":[-32,0,4.2,1.25,0,-5.4,-1.8]},
+      {"shape":"line","role":0,"args":[0.15,-5.89,-2.58,-7.14,-4.58]},
+      {"shape":"petal","role":1,"args":[-58,0,3.6,1.15,0,-7.2,-0.1]},
+      {"shape":"line","role":0,"args":[0.15,-7.87,-0.52,-9.58,-1.59]},
+      {"shape":"petal","role":1,"args":[-146,0,4.2,1.25,0,-7.4,3.5]},
+      {"shape":"line","role":0,"args":[0.15,-7.92,4.27,-9.23,6.22]},
+      {"shape":"petal","role":1,"args":[-72,0,3.7,1.15,0,0,-6.2]},
+      {"shape":"line","role":0,"args":[0.15,-0.77,-6.45,-2.74,-7.09]},
+      {"shape":"curve","role":1,"args":[0.42,0,8,0.6,2.4,1.9,-2,4.5,-2]},
+      {"shape":"curve","role":1,"args":[0.42,4.5,-2,7,-2,7.8,0.4,7.7,2.3]},
+      {"shape":"curve","role":1,"args":[0.42,7.7,2.3,7.6,4.4,6.2,5.6,4.5,5]},
+      {"shape":"polygon","role":2,"args":[4.3,-0.4,6.45,1.75,4.3,3.9,2.15,1.75]},
+      {"shape":"polygon","role":1,"args":[4.3,-0.44,6.02,1.32,4.3,3.08,2.58,1.32]},
+      {"shape":"polygon","role":0,"args":[4.3,0.5,5.12,1.32,4.3,2.14,3.48,1.32]},
+      {"shape":"dot","role":2,"args":[4.3,1.32,0.34]},
+      {"shape":"petal","role":1,"args":[-2,0,4.3,1.2,0,1.15,2.2]},
+      {"shape":"line","role":0,"args":[0.15,1.12,1.25,1.03,-1.15]},
+      {"shape":"petal","role":1,"args":[-20,0,4.2,1.25,0,3,-1.5]},
+      {"shape":"line","role":0,"args":[0.15,2.68,-2.37,1.88,-4.58]},
+      {"shape":"petal","role":1,"args":[32,0,4.2,1.25,0,5.4,-1.8]},
+      {"shape":"line","role":0,"args":[0.15,5.89,-2.58,7.14,-4.58]},
+      {"shape":"petal","role":1,"args":[58,0,3.6,1.15,0,7.2,-0.1]},
+      {"shape":"line","role":0,"args":[0.15,7.87,-0.52,9.58,-1.59]},
+      {"shape":"petal","role":1,"args":[146,0,4.2,1.25,0,7.4,3.5]},
+      {"shape":"line","role":0,"args":[0.15,7.92,4.27,9.23,6.22]},
+      {"shape":"petal","role":1,"args":[72,0,3.7,1.15,0,0,-6.2]},
+      {"shape":"line","role":0,"args":[0.15,0.77,-6.45,2.74,-7.09]},
+      {"shape":"petal","role":1,"args":[0,0,4.6,1.35,0,0,-7]},
+      {"shape":"line","role":0,"args":[0.15,0,-8.01,0,-10.59]},
+      {"shape":"polygon","role":2,"args":[0,6.4,2.5,8.9,0,11.4,-2.5,8.9]},
+      {"shape":"polygon","role":1,"args":[0,6.35,2,8.4,0,10.45,-2,8.4]},
+      {"shape":"polygon","role":0,"args":[0,7.45,0.95,8.4,0,9.35,-0.95,8.4]},
+      {"shape":"dot","role":2,"args":[0,8.4,0.4]},
+      {"shape":"line","role":2,"args":[0.2,-10.35,-13,-10.35,13]},
+      {"shape":"line","role":1,"args":[0.3,-10.95,-12,-12,-10.5,-10.95,-9,-12,-7.5,-10.95,-6,-12,-4.5,-10.95,-3,-12,-1.5,-10.95,0,-12,1.5,-10.95,3,-12,4.5,-10.95,6,-12,7.5,-10.95,9,-12,10.5,-10.95,12]},
+      {"shape":"line","role":1,"args":[0.3,-12,-12,-10.95,-10.5,-12,-9,-10.95,-7.5,-12,-6,-10.95,-4.5,-12,-3,-10.95,-1.5,-12,0,-10.95,1.5,-12,3,-10.95,4.5,-12,6,-10.95,7.5,-12,9,-10.95,10.5,-12,12]},
+      {"shape":"line","role":2,"args":[0.2,10.35,-13,10.35,13]},
+      {"shape":"line","role":1,"args":[0.3,10.95,-12,12,-10.5,10.95,-9,12,-7.5,10.95,-6,12,-4.5,10.95,-3,12,-1.5,10.95,0,12,1.5,10.95,3,12,4.5,10.95,6,12,7.5,10.95,9,12,10.5,10.95,12]},
+      {"shape":"line","role":1,"args":[0.3,12,-12,10.95,-10.5,12,-9,10.95,-7.5,12,-6,10.95,-4.5,12,-3,10.95,-1.5,12,0,10.95,1.5,12,3,10.95,4.5,12,6,10.95,7.5,12,9,10.95,10.5,12,12]}
     ]
   },
-  "choices": {
-    "Any": [0],
-    "Side": [0]
-  },
-  "variants": [
-    {
-      "parts": [
-        {"shape":"crescent","role":2,"args":[0,0,3.8,0.42],"at":[-8,-6.4,1,0,1]},
-        {"shape":"crescent","role":2,"args":[180,0,3.8,0.42],"at":[-8,6.4,1,0,1]},
-        {"shape":"crescent","role":2,"args":[0,0,3.8,0.42],"at":[0,-6.4,1,0,1]},
-        {"shape":"crescent","role":2,"args":[180,0,3.8,0.42],"at":[0,6.4,1,0,1]},
-        {"shape":"crescent","role":2,"args":[0,0,3.8,0.42],"at":[8,-6.4,1,0,1]},
-        {"shape":"crescent","role":2,"args":[180,0,3.8,0.42],"at":[8,6.4,1,0,1]},
-        {"shape":"line","role":1,"args":[2,-12,-2.6,-8,2.6,-4,-2.6,0,2.6,4,-2.6,8,2.6,12,-2.6]},
-        {"shape":"polygon","role":3,"args":[-8,-3.5,-6.5,-2,-8,-0.5,-9.5,-2]},
-        {"shape":"polygon","role":3,"args":[0,-3.5,1.5,-2,0,-0.5,-1.5,-2]},
-        {"shape":"polygon","role":3,"args":[8,-3.5,9.5,-2,8,-0.5,6.5,-2]},
-        {"shape":"polygon","role":3,"args":[-4,0.5,-2.5,2,-4,3.5,-5.5,2]},
-        {"shape":"polygon","role":3,"args":[4,0.5,5.5,2,4,3.5,2.5,2]}
-      ],
-      "notes": [
-        {
-          "en": "a snake chain between half-moons",
-          "uk": "«вужик» між півмісяцями"
-        },
-        {
-          "en": "Misiachyky (little moons). Round raised rosettes worked very densely.",
-          "uk": "«Місячики». Круглі рельєфні розетки, вишиті дуже густо."
-        }
-      ]
-    }
-  ],
-  "term": 2
+  "_comment": "Built after the printed chart of the inset. The band between the bouquets is reduced to a cross-stitch line; the light veins and the middles of the buds are ours."
 }

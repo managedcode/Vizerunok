@@ -1,0 +1,33 @@
+“Lviv” · Three-part sleeve of Zastavna
+Historical pattern · Zastavna and villages around it, Chernivtsi oblast
+
+Erich Kolbenheyer collected and drew embroidery in the villages of Bukovyna. The 75 plates were printed at the state printing house in Vienna. Plates 52, 53 and 55 come from Zastavna district. The Vidkryta Skrynia collection keeps two women’s shirts from Zastavna district, dated to the late 19th or early 20th century. One has red and black sleeves with metal thread. The other has a dark blue sleeve, a red band and woven shoulder insets.
+Shirts were embroidered by hand on homespun hemp or cotton cloth. One of them has metal thread. In the album the metal thread is drawn as chains and loops.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Tserkvy (little churches). A diamond stands in a black square frame. Pairs of loops with red veins leave it on all four sides.
+Notched leaves in pairs form an eight-pointed wreath around a diamond of red and gold leaves.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f8f3e6, the main colours are #c92c2a and #1b1a20, with #e0a022 for accents and #2f7f96 for outlines.
+Traditional palette · Red and black lead. Gold, blue and green mark the centres. The puckered band is usually one colour: blue-green or green in the album, red on a surviving shirt.
+Colour check in five views passed. Minimum contrast 4.14∶1, minimum OKLab distance 0.201.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school zastavna --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BD%D0%B0
+https://antiquepatternlibrary.org/html/warm/H-IB003-107.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003-108.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003-110.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003-023.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003-024.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003-025.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003-035.htm
+https://antiquepatternlibrary.org/html/warm/H-IB003.htm
+https://marktplaza.nl/designs-of-the-home-industry-embroderies-in-bukovina-published-in-august-1912-94209346
+https://kyiv.ua.museum-digital.org/object/3000
+https://kyiv.ua.museum-digital.org/object/2698

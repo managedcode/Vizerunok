@@ -1,14 +1,12 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <IsPackable>false</IsPackable>
-    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <DefaultItemExcludes>$(DefaultItemExcludes);Prerender/**</DefaultItemExcludes>
+    <EnableDefaultItems>false</EnableDefaultItems>
     <ShouldUnsetParentConfigurationAndPlatform>false</ShouldUnsetParentConfigurationAndPlatform>
     <SiteUrl>https://vizerunok.managed-code.com/</SiteUrl>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="Prerender/Prerender.csproj" ReferenceOutputAssembly="false" Private="false" />
-    <Content Include="wwwroot/**" CopyToPublishDirectory="PreserveNewest" />
+    <ProjectReference Include="Atlas/Atlas.csproj" ReferenceOutputAssembly="false" Private="false" />
   </ItemGroup>
 
   <Target Name="BuildGenerator" Condition="'$(WasmModuleDir)' == ''">
@@ -18,18 +16,23 @@
     <Exec Command="docker buildx build --platform linux/amd64 -f ../ManagedCode.Vizerunok.Wasm/Dockerfile --output &quot;type=local,dest=$(WasmModuleDir)&quot; ../.." />
   </Target>
 
+  <!-- Atlas writes the pictures and the texts of every ornament, Astro lays the pages out, and the generator goes next to them. -->
   <Target Name="RenderSite" AfterTargets="Publish" DependsOnTargets="BuildGenerator">
     <PropertyGroup>
       <WebRoot>$(PublishDir)wwwroot</WebRoot>
     </PropertyGroup>
-    <!-- Remove the old runtime and compressed worker when republishing in place. -->
-    <RemoveDir Directories="$(WebRoot)/_framework" />
-    <Delete Files="$(WebRoot)/worker.js.br;$(WebRoot)/worker.js.gz" />
+    <Exec Command="dotnet &quot;Atlas/bin/$(Configuration)/$(TargetFramework)/Atlas.dll&quot; public src/data &quot;$(SiteUrl)&quot;" />
+    <Exec Command="npm ci --no-audit --no-fund" />
+    <Exec Command="npm run build" EnvironmentVariables="SITE_URL=$(SiteUrl);ASTRO_TELEMETRY_DISABLED=1" />
+    <RemoveDir Directories="$(WebRoot)" />
+    <ItemGroup>
+      <SitePage Include="dist/**" />
+    </ItemGroup>
+    <Copy SourceFiles="@(SitePage)" DestinationFolder="$(WebRoot)/%(RecursiveDir)" />
     <Copy SourceFiles="$(WasmModuleDir)/vizerunok.js;$(WasmModuleDir)/vizerunok.wasm" DestinationFolder="$(WebRoot)" />
     <GetFileHash Files="$(WebRoot)/vizerunok.wasm" Algorithm="SHA256" HashEncoding="base64">
       <Output TaskParameter="Hash" PropertyName="ModuleHash" />
     </GetFileHash>
     <WriteLinesToFile File="$(WebRoot)/vizerunok.js" Lines="export const integrity = 'sha256-$(ModuleHash)'%3B" />
-    <Exec Command="dotnet &quot;Prerender/bin/$(Configuration)/$(TargetFramework)/Prerender.dll&quot; &quot;$(WebRoot)&quot; &quot;$(SiteUrl)&quot;" />
   </Target>
 </Project>

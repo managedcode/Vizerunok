@@ -1,0 +1,163 @@
+{
+  "key": "askania",
+  "lat": 46.452,
+  "lon": 33.881,
+  "pen": "print",
+  "schemes": ["Repeat"],
+  "schemeSources": ["tulip", "stipa"],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "palettes": [
+    {
+      "ground": "#ffca1f",
+      "main": "#c5001f",
+      "second": "#3a869f",
+      "accent": "#fffaf0",
+      "line": "#152a4a"
+    }
+  ],
+  "acceptance": {
+    "status": "modern",
+    "object": "cloth",
+    "repeatable": true,
+    "author": {
+      "en": "Vizerunok",
+      "uk": "Візерунок",
+      "sources": ["tulip"]
+    },
+    "year": 2026,
+    "basis": {
+      "en": "Grows from two plants of the Askania-Nova steppe: Schrenk’s tulip and feather grass.",
+      "uk": "Виростає з двох рослин асканійського степу: тюльпана Шренка й ковили.",
+      "sources": ["tulip", "stipa"]
+    },
+    "rights": {
+      "en": "Vizerunok drew this ornament for the atlas. It copies no earlier work.",
+      "uk": "Візерунок намалював цей орнамент для атласу. Він не повторює жодного чужого твору."
+    }
+  },
+  "title": {
+    "en": "Tulip and feather grass of Askania-Nova",
+    "uk": "Тюльпан і ковила Асканії-Нової",
+    "sources": ["tulip", "stipa"]
+  },
+  "label": {
+    "en": "Askania-Nova",
+    "uk": "Асканія-Нова",
+    "sources": ["esu"]
+  },
+  "region": {
+    "en": "Kherson steppe",
+    "uk": "Херсонський степ",
+    "sources": ["esu"]
+  },
+  "oblast": {
+    "en": "Kherson",
+    "uk": "Херсонська",
+    "sources": ["esu"]
+  },
+  "place": {
+    "en": "Askania-Nova Biosphere Reserve, Kherson oblast",
+    "uk": "Біосферний заповідник «Асканія-Нова», Херсонська область",
+    "sources": ["esu"]
+  },
+  "craft": {
+    "en": "Modern ornament",
+    "uk": "Сучасний орнамент",
+    "sources": ["tulip"]
+  },
+  "description": {
+    "en": "Red tulips with blue-grey leaves on bright yellow, and feather grass bent by the wind.",
+    "uk": "Червоні тюльпани із сизим листям на яскраво-жовтому й ковила, яку хилить вітер.",
+    "sources": ["tulip", "stipa"]
+  },
+  "technique": {
+    "en": "Large flat shapes. A thin gap of the ground separates the petals.",
+    "uk": "Великі пласкі форми. Пелюстки розділяє тонкий просвіт тла.",
+    "sources": ["tulip"]
+  },
+  "usage": {
+    "en": "Drawn as a repeat for cloth and paper.",
+    "uk": "Намальовано як рапорт для тканини й паперу.",
+    "sources": ["tulip"]
+  },
+  "colors": {
+    "en": "Red flowers, blue-grey leaves and white grass come from the plants. The yellow ground and dark blue are our choice.",
+    "uk": "Червоні квіти, сизе листя й біла ковила взяті від рослин. Жовте тло й темно-синій ми вибрали самі.",
+    "sources": ["tulip", "stipa"]
+  },
+  "history": [
+    {
+      "year": 1898,
+      "en": "Friedrich Falz-Fein set aside a private reserve in the virgin steppe.",
+      "uk": "Фрідріх Фальц-Фейн відвів під приватний заповідник ділянку цілинного степу.",
+      "sources": ["esu"]
+    },
+    {
+      "year": null,
+      "en": "The Red Book of Ukraine lists Schrenk’s tulip and Ukrainian feather grass. Both are protected in Askania-Nova.",
+      "uk": "Тюльпан Шренка й ковилу українську внесено до Червоної книги України. Обидві рослини охороняють в Асканії-Новій.",
+      "sources": ["tulip", "stipa"]
+    },
+    {
+      "year": 2026,
+      "en": "Vizerunok drew this ornament. It is not a historical pattern of the area.",
+      "uk": "Візерунок намалював цей орнамент. Це не історичний узор краю.",
+      "sources": ["tulip"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tulip",
+      "kind": "Register",
+      "title": "Червона книга України · Тюльпан Шренка",
+      "author": null,
+      "year": null,
+      "url": "https://redbook-ua.org/item/tulipa-schrenkii-regel/",
+      "supports": {
+        "en": "Flower, leaves, range and protection",
+        "uk": "Квітка, листя, поширення й охорона"
+      }
+    },
+    {
+      "id": "stipa",
+      "kind": "Register",
+      "title": "Червона книга України · Ковила українська",
+      "author": null,
+      "year": null,
+      "url": "https://redbook-ua.org/item/stipa-ucrainica-p-smirn/",
+      "supports": {
+        "en": "Long feathered awns",
+        "uk": "Довгі перисті ості"
+      }
+    },
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Енциклопедія Сучасної України · Асканія-Нова",
+      "author": "В. С. Гавриленко, Н. Ю. Дрогобич",
+      "year": 2001,
+      "url": "https://esu.com.ua/article-44449",
+      "supports": {
+        "en": "History of the reserve",
+        "uk": "Історія заповідника"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Тюльпан Шренка (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD_%D0%A8%D1%80%D0%B5%D0%BD%D0%BA%D0%B0",
+      "supports": {
+        "en": "Spot at the base of the petals",
+        "uk": "Пляма при основі пелюсток"
+      }
+    }
+  ]
+}

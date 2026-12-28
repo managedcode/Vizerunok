@@ -4,87 +4,116 @@
   "title": {
     "en": "Hutsul wood carving",
     "uk": "Гуцульське різьблення",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "label": {
     "uk": "Різьба",
     "en": "Wood carving",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "craft": {
     "en": "Carving",
     "uk": "Різьблення",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "region": {
     "en": "Hutsul region",
     "uk": "Гуцульщина",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "oblast": {
     "en": "Ivano-Frankivsk",
     "uk": "Івано-Франківська",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "place": {
     "en": "Hutsul region. Yavoriv in Kosiv district was home to the Shkribliak family of carvers.",
     "uk": "Гуцульщина. З Яворова Косівського району походить родина різьбярів Шкрібляків.",
-    "sources": ["wood", "s2"]
+    "sources": [
+      "wood",
+      "s2"
+    ]
   },
   "lat": 48.221,
   "lon": 25.021,
   "description": {
     "en": "The carver starts a rosette with a compass.",
     "uk": "Ружу розмічають циркулем.",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "history": [
     {
       "year": null,
       "en": "To lay out a ruzha, a carver draws a circle with a compass and divides it into five, six or eight parts.",
       "uk": "Щоб розмітити ружу, різьбяр креслить циркулем коло й ділить його на п’ять, шість або вісім частин.",
-      "sources": ["s1"]
+      "sources": [
+        "s1"
+      ]
     }
   ],
   "technique": {
     "en": "Carvers cut triangular notches and fill the spaces between them with close parallel strokes.",
     "uk": "Майстри вирізають трикутні заглибини, а проміжки між ними заповнюють густими паралельними штрихами.",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "usage": {
     "en": "Carvers cut geometric ornaments into wooden utensils.",
     "uk": "Геометричні орнаменти вирізьблюють на дерев’яному начинні.",
-    "sources": ["s1"]
+    "sources": [
+      "s1"
+    ]
   },
   "colors": {
-    "en": "Inlay contrasts woods of different colours.",
-    "uk": "Для інкрустації поєднують деревину різних кольорів.",
-    "sources": ["s1", "wood"]
+    "en": "The red-brown wood and dark cuts follow a chest in the Ivan Honchar Museum. Inlay contrasts woods of different colours. The yellow is our choice.",
+    "uk": "Червоно-брунатне дерево й темні заглибини взято зі скрині Музею Івана Гончара. Для інкрустації поєднують деревину різних кольорів. Жовтий ми вибрали самі.",
+    "sources": [
+      "s1",
+      "object",
+      "wood"
+    ]
   },
   "pen": "carve",
   "palettes": [
     {
-      "ground": "#e5a060",
-      "main": "#4b2111",
-      "second": "#99471f",
-      "accent": "#ffe3a1",
-      "line": "#4b2111"
+      "ground": "#6e2f17",
+      "main": "#f4dcae",
+      "second": "#260f07",
+      "accent": "#e3a83a",
+      "line": "#260f07"
     },
     {
-      "ground": "#cd814a",
-      "main": "#411807",
-      "second": "#793614",
-      "accent": "#ffda91",
-      "line": "#411807"
+      "ground": "#3a1a0e",
+      "main": "#efcf9b",
+      "second": "#120703",
+      "accent": "#d98f3a",
+      "line": "#120703"
     }
   ],
-  "schemeSources": ["s1", "paper"],
-  "schemes": ["Radial"],
+  "schemeSources": [
+    "s1",
+    "paper"
+  ],
+  "schemes": [
+    "Radial"
+  ],
   "layout": {
-    "focus": {
-      "Radial": [1, 2]
-    },
-    "rays": "carved"
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight"
   },
   "acceptance": {
     "status": "documented",
@@ -96,7 +125,10 @@
       "year": 1800,
       "en": "The museum records 18th-century carved wood from the Kosiv area.",
       "uk": "Музей описує різьблені дерев’яні речі з Косівщини 18 століття.",
-      "sources": ["wood", "paper"]
+      "sources": [
+        "wood",
+        "paper"
+      ]
     }
   },
   "sources": [
@@ -110,6 +142,18 @@
       "supports": {
         "en": "Regional history and technique",
         "uk": "Історія й техніка в регіоні"
+      }
+    },
+    {
+      "id": "object",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · Скриня · КН-22078",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2334",
+      "supports": {
+        "en": "Carved objects from the Kosiv area",
+        "uk": "Різьблені речі з Косівщини"
       }
     },
     {

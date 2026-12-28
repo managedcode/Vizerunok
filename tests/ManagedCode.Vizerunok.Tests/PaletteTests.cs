@@ -21,7 +21,7 @@ public sealed class PaletteTests
             foreach (var paint in Palettes.For("kosiv", new() { Color = $"#{(i * 7919 + 195855):x6}" }))
                 colors.AppendJoin("", paint.Colors);
         var hash = Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(colors.ToString())));
-        await Assert.That(hash).IsEqualTo("0d717df8c90921be14fde598dbd14895f2d5a6fac0666d0a76e5943e47486795");
+        await Assert.That(hash).IsEqualTo("e551a7ec7178296d7197687d11b168ec956abf60a25a515c051089351a136755");
     }
 
     [Test]

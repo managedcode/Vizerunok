@@ -1,0 +1,19 @@
+---
+import { edition } from "../lib/site.js";
+import Card from "./Card.astro";
+const { lang } = Astro.props;
+const { t, historical, modern } = edition(lang);
+---
+<section id="schools" class="wrap">
+  <div class="group-top"><h2>{t("Historical", "Історичні")}</h2>
+  <p>{t("People made them on shirts, towels, carpets, bowls and eggs, and there is evidence from before 1950. Each page names the museum or the book.",
+    "Їх робили на сорочках, рушниках, килимах, мисках і писанках, і на це є докази до 1950 року. Музей або книжку вказано на сторінці кожного.")}</p></div>
+  <div class="cards">{historical.map(school => <Card {lang} {school} />)}</div>
+</section>
+<section id="modern" class="wrap">
+  <div class="group-top"><h2>{t("Modern", "Сучасні")}</h2>
+  <p>{t("New drawings that grow from Ukrainian places, plants and painting schools. Each has an author, a year and a reason.",
+    "Нові малюнки, що виросли з українських місць, рослин і шкіл розпису. Кожен має автора, рік і пояснення.")}</p></div>
+  <div class="cards round">{modern.map(school => <Card {lang} {school} />)}</div>
+  <slot />
+</section>

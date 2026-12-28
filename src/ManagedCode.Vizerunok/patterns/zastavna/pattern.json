@@ -1,0 +1,307 @@
+{
+  "key": "zastavna",
+  "lat": 48.5203,
+  "lon": 25.845,
+  "pen": "stitch",
+  "schemes": [
+    "Medallion",
+    "Bands",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "p52",
+    "p53",
+    "p55",
+    "use"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#f8f3e6",
+      "main": "#c92c2a",
+      "second": "#1b1a20",
+      "accent": "#e0a022",
+      "line": "#2f7f96"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1913,
+      "en": "Kolbenheyer’s album, printed in Vienna in 1912–1913, has plates of shirt embroidery from Mytkiv, Bridok and Tovtry in Zastavna district.",
+      "uk": "В альбомі Кольбенгаєра, надрукованому у Відні в 1912–1913 роках, є таблиці вишивок із Миткова, Брідка й Товтрів Заставнівського повіту.",
+      "sources": [
+        "p52",
+        "p53",
+        "p55",
+        "apl",
+        "date"
+      ]
+    }
+  },
+  "title": {
+    "en": "Three-part sleeve of Zastavna",
+    "uk": "Тридільний рукав Заставнівщини",
+    "sources": [
+      "use",
+      "shirt1",
+      "shirt2",
+      "p52",
+      "p53",
+      "p55"
+    ]
+  },
+  "label": {
+    "en": "Zastavna",
+    "uk": "Заставна",
+    "sources": [
+      "wiki",
+      "shirt1"
+    ]
+  },
+  "region": {
+    "en": "Bukovyna",
+    "uk": "Буковина",
+    "sources": [
+      "shirt1",
+      "shirt2"
+    ]
+  },
+  "oblast": {
+    "en": "Chernivtsi",
+    "uk": "Чернівецька",
+    "sources": [
+      "wiki",
+      "shirt2"
+    ]
+  },
+  "place": {
+    "en": "Zastavna and villages around it, Chernivtsi oblast",
+    "uk": "Заставна й навколишні села, Чернівецька область",
+    "sources": [
+      "wiki",
+      "p52",
+      "p53",
+      "p55"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "p52",
+      "p53",
+      "p55",
+      "shirt1"
+    ]
+  },
+  "description": {
+    "en": "The sleeve has three zones: a dense shoulder, a puckered band in one colour and a long sleeve with medallions or slanting branches.",
+    "uk": "Рукав має три зони: щільно вишиті плечика, однобарвну морщинку та довгий рукав із медальйонами або скісними гілками.",
+    "sources": [
+      "use",
+      "p52",
+      "p55",
+      "shirt2"
+    ]
+  },
+  "technique": {
+    "en": "Shirts were embroidered by hand on homespun hemp or cotton cloth. One of them has metal thread. In the album the metal thread is drawn as chains and loops.",
+    "uk": "Сорочки вишивали вручну на домотканому конопляному чи бавовняному полотні. На одній є металізована нитка. В альбомі таку нитку показано ланцюжками й петлями.",
+    "sources": [
+      "shirt1",
+      "shirt2",
+      "p55"
+    ]
+  },
+  "usage": {
+    "en": "The album’s table sorts the designs by the part of the shirt: shoulder, puckered band, sleeve, chest and back. The little churches belong to the shoulder, the spiders to the band, the medallion to the sleeve.",
+    "uk": "Таблиця в альбомі розподіляє узори за частинами сорочки: плечика, морщинка, рукав, груди й спина. «Церкви» вишивали на плечиках, «павуків» на морщинці, медальйон на рукаві.",
+    "sources": [
+      "use"
+    ]
+  },
+  "colors": {
+    "en": "Red and black lead. Gold, blue and green mark the centres. The puckered band is usually one colour: blue-green or green in the album, red on a surviving shirt.",
+    "uk": "Провідні кольори червоний і чорний. Золотим, синім і зеленим позначено середини. Морщинка зазвичай однобарвна: в альбомі синьо-зелена або зелена, на збереженій сорочці червона.",
+    "sources": [
+      "p52",
+      "p53",
+      "p55",
+      "shirt2"
+    ]
+  },
+  "history": [
+    {
+      "year": 1913,
+      "en": "Erich Kolbenheyer collected and drew embroidery in the villages of Bukovyna. The 75 plates were printed at the state printing house in Vienna. Plates 52, 53 and 55 come from Zastavna district.",
+      "uk": "Еріх Кольбенгаєр зібрав і замалював вишивку в селах Буковини. Його 75 таблиць надрукувала державна друкарня у Відні. Таблиці 52, 53 і 55 походять із Заставнівського повіту.",
+      "sources": [
+        "apl",
+        "date",
+        "p52",
+        "p53",
+        "p55"
+      ]
+    },
+    {
+      "year": 1915,
+      "en": "The Vidkryta Skrynia collection keeps two women’s shirts from Zastavna district, dated to the late 19th or early 20th century. One has red and black sleeves with metal thread. The other has a dark blue sleeve, a red band and woven shoulder insets.",
+      "uk": "У колекції «Відкрита скриня» є дві жіночі сорочки із Заставнівського повіту кінця ХІХ або початку ХХ століття. В однієї рукави червоно-чорні з металізованою ниткою. В іншої рукав темно-синій, морщинка червона, а плечові вставки ткані.",
+      "sources": [
+        "shirt1",
+        "shirt2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Заставна (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BD%D0%B0",
+      "supports": {
+        "en": "Location of Zastavna",
+        "uk": "Розташування Заставни"
+      }
+    },
+    {
+      "id": "p52",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Nr. 52",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-107.htm",
+      "supports": {
+        "en": "Plate 52, Mytkiv",
+        "uk": "Таблиця 52, Митків"
+      }
+    },
+    {
+      "id": "p53",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Nr. 53",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-108.htm",
+      "supports": {
+        "en": "Plate 53, Bridok",
+        "uk": "Таблиця 53, Брідок"
+      }
+    },
+    {
+      "id": "p55",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Nr. 55",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-110.htm",
+      "supports": {
+        "en": "Plate 55, Tovtry",
+        "uk": "Таблиця 55, Товтри"
+      }
+    },
+    {
+      "id": "names52",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Namen der Muster, Nr. 52",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-023.htm",
+      "supports": {
+        "en": "Local names of the designs on plate 52",
+        "uk": "Місцеві назви узорів на таблиці 52"
+      }
+    },
+    {
+      "id": "names53",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Namen der Muster, Nr. 53",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-024.htm",
+      "supports": {
+        "en": "Local names of the designs on plate 53",
+        "uk": "Місцеві назви узорів на таблиці 53"
+      }
+    },
+    {
+      "id": "names55",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Namen der Muster, Nr. 55",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-025.htm",
+      "supports": {
+        "en": "Local names of the designs on plate 55",
+        "uk": "Місцеві назви узорів на таблиці 55"
+      }
+    },
+    {
+      "id": "use",
+      "kind": "Book",
+      "title": "Motive der hausindustriellen Stickerei in der Bukowina · Взори вишивок домашного промислу на Буковинї · Verwendung der Muster",
+      "author": "Erich Kolbenheyer",
+      "year": 1913,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003-035.htm",
+      "supports": {
+        "en": "Table showing which part of the shirt each design was used on, plates 37–56",
+        "uk": "Таблиця, що показує, на якій частині сорочки вишивали кожен узор, таблиці 37–56"
+      }
+    },
+    {
+      "id": "apl",
+      "kind": "Website",
+      "title": "Antique Pattern Library · H-IB003",
+      "author": null,
+      "year": null,
+      "url": "https://antiquepatternlibrary.org/html/warm/H-IB003.htm",
+      "supports": {
+        "en": "Overview of the scanned album: title, printer, date [1913], 75 plates",
+        "uk": "Огляд відсканованого альбому: назва, друкарня, дата [1913], 75 таблиць"
+      }
+    },
+    {
+      "id": "date",
+      "kind": "Website",
+      "title": "Designs of the home-industry embroideries in Bukovina, August 1912 (Marktplaza)",
+      "author": null,
+      "year": null,
+      "url": "https://marktplaza.nl/designs-of-the-home-industry-embroderies-in-bukovina-published-in-august-1912-94209346",
+      "supports": {
+        "en": "Bookseller’s description of a copy, with the date August 1912",
+        "uk": "Опис примірника від продавця з датою: серпень 1912 року"
+      }
+    },
+    {
+      "id": "shirt1",
+      "kind": "Museum",
+      "title": "Сорочка жіноча КВС0052 · Колекція «Відкрита скриня»",
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/3000",
+      "supports": {
+        "en": "Shirt KVS0052 from Zastavna district with red and black sleeves",
+        "uk": "Сорочка КВС0052 із Заставнівського повіту з червоно-чорними рукавами"
+      }
+    },
+    {
+      "id": "shirt2",
+      "kind": "Museum",
+      "title": "Сорочка жіноча КВС0059 · Колекція «Відкрита скриня»",
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2698",
+      "supports": {
+        "en": "Shirt KVS0059 from Zastavna district with a red puckered band",
+        "uk": "Сорочка КВС0059 із Заставнівського повіту з червоною морщинкою"
+      }
+    }
+  ]
+}

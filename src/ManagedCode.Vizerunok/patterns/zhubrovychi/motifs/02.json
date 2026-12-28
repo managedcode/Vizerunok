@@ -1,10 +1,10 @@
 {
   "unnamed": true,
   "description": {
-    "en": "Woman’s shirt hem, three projections on band edge.",
-    "uk": "Поділ жіночої сорочки, три виступи на краї смуги."
+    "en": "Full hem band: toothed edges, two-coloured lines and a row of figures like an hourglass.",
+    "uk": "Повна смуга подолу: зубчасті краї, двоколірні лінії та ряд фігур, схожих на піскові годинники."
   },
-  "figure": "Triangular",
+  "figure": "Square",
   "sources": ["other"],
   "provenance": {
     "kind": "transcription",
@@ -21,7 +21,7 @@
     "url": "https://kyiv.ua.museum-digital.org/object/2597"
   },
   "drawing": {
-    "grid": ["000000000000", "000000000000", "000000000000", "000000000000", "000000000000", "011001100110", "010101010101", "000000000000", "000000000000", "000000000000", "000000000000", "000000000000"]
+    "grid": ["11001100110011001100", "10101010101010101010", "11111111111111111111", "00000000000000000000", "22112211221122112211", "00000000000000000000", "10101010101010101010", "11010101101101010110", "11101011101110101110", "11110111101111011110", "11101011101110101110", "11010101101101010110", "10101010101010101010", "00000000000000000000", "22112211221122112211", "00000000000000000000", "11111111111111111111", "10101010101010101010", "11001100110011001100", "00000000000000000000"]
   },
-  "_comment": "Колекція «Відкрита скриня» / Олег Мітюхін. CC BY-NC-SA per object record. The three edge projections are read as stepped blocks. Excludes the continuous tie line. Source detail (pixels): [452, 266, 617, 294]."
+  "_comment": "Колекція «Відкрита скриня» / Олег Мітюхін. CC BY-NC-SA per object record. Shirt KVS1189, hem. The order of the rows and the main unit are read from the photograph. The number of fine lines beside the main row is approximate. The grey-black thread is given as black."
 }

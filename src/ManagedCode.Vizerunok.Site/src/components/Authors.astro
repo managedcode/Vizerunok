@@ -1,0 +1,13 @@
+---
+import { edition } from "../lib/site.js";
+import people from "../lib/authors.json";
+const { lang } = Astro.props;
+const { t, uk } = edition(lang);
+const of = (pair: string[]) => pair[uk ? 1 : 0];
+---
+<div class="authors">
+  <h3>{t("Authors worth knowing", "Автори, яких варто знати")}</h3>
+  <p>{t("Their ornaments are protected by copyright, so we do not redraw them. Follow the links to see the works.",
+    "Їхні орнаменти захищає авторське право, тож ми їх не перемальовуємо. Роботи дивися за посиланнями.")}</p>
+  <ul>{people.map(a => <li><a href={a.url}>{of(a.name)} ↗</a><span>{of(a.place)}</span><p>{of(a.work)}</p></li>)}</ul>
+</div>

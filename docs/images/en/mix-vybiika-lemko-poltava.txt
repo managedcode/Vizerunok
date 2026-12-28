@@ -7,9 +7,9 @@ Ivan Franko recorded the names of the designs in 1904. A museum collection also 
 Carved blocks transfer a repeating pattern to cloth. The motif names here come from western Ukraine. The Chernihiv collection offers a comparison.
 
 You asked for a mix of schools. The lead school is Vybiika block printing. It sets the composition, rhythm and colours. Partners — Lemko pysanka and Poltava embroidery.
-The design takes the form of a repeating grid of 4 × 4 cells with alternate rows shifted by half a cell. The drawing is a free modern interpretation of the tradition.
+The design takes the form of a repeating grid of 4 × 4 cells with straight rows. The drawing is a free modern interpretation of the tradition.
 Vybiika block printing — Ustrikania (small motifs in strips).
-Lemko pysanka — Pysanka, cross.
+Lemko pysanka — Pysanka, cross of broad drops.
 Poltava embroidery — a star flower.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
@@ -19,7 +19,7 @@ Traditional palette · Dark blue or black paint on linen, sometimes both.
 Colour check in five views passed. Minimum contrast 8.64∶1, minimum OKLab distance 0.580.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school vybiika+lemko+poltava --scheme repeat --grid 4 --variety 3 --arrangement brick --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school vybiika+lemko+poltava --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://nz.lviv.ua/archiv/2020-4/11.pdf

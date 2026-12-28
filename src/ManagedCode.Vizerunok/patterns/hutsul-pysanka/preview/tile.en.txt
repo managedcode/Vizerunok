@@ -6,7 +6,7 @@ Wax lines made with a stylus reserve successive colours.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Pysanka, field between bands.
+Double lines cross corner to corner and leave four yellow triangles with a lattice.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
