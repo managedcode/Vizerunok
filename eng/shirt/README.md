@@ -58,9 +58,12 @@ The same with `women`. `./run2.sh men 4` restarts at stage 4 (1 sew, 2 sew2, 3 h
 
 ## For the website
 
-    python3 pack.py out/men.glb ../../src/ManagedCode.Vizerunok.Site/public/shirt/men.glb
+    python3 cuffs.py out/men.glb out/men.lifted.glb
+    python3 pack.py out/men.lifted.glb ../../src/ManagedCode.Vizerunok.Site/public/shirt/men.glb
+    python3 pack.py out/women.glb ../../src/ManagedCode.Vizerunok.Site/public/shirt/women.glb
     python3 linen.py "$LINEN/rough_linen_diff_2k.jpg" linen.png
 
+`cuffs.py` brings the gathers of the men's sleeves back outside the cuffs; the women's shirt does not need it.
 `pack.py` stores the numbers as short integers, which makes the files a third smaller, and lightens the deepest folds.
 `linen.png` and the relief picture are then reduced to 1024 px and saved as `linen.webp` and `linen-relief.webp`.
 `src/scripts/shirt.js` knows where the embroidery lies: its `CUTS` repeat the numbers of `out/*.zones.json` in centimetres.
