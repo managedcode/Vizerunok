@@ -27,11 +27,37 @@ public sealed record PatternSource(string Id, string Title, string? Author, int?
 /// <summary>One historical statement. Year is optional for undated accounts and ranges.</summary>
 public sealed record PatternFact(LocalizedText Text, int? Year, IReadOnlyList<string> Sources);
 
-/// <summary>Earliest evidence recorded here, with the original date precision in its text.
-/// The year is the inclusive upper bound for a period. A negative year means BCE.</summary>
-public sealed record PatternEvidence(string Status, string ObjectType, PatternFact? Earliest, LocalizedText? Reason);
+/// <summary>How a pattern entered the catalogue.</summary>
+public enum PatternGroup
+{
+    /// <summary>A community tradition documented before 1950.</summary>
+    Historical,
+    /// <summary>A new or modernised design credited to its author.</summary>
+    Modern,
+}
 
-/// <summary>How the drawing relates to a source. Transcriptions identify an object or a plate.</summary>
+/// <summary>Evidence for a historical tradition or a credited modern design.</summary>
+/// <param name="Status">The folder status, <c>documented</c> or <c>modern</c>.</param>
+/// <param name="ObjectType">The kind of object that carries the ornament.</param>
+/// <param name="Earliest">Historical evidence, or null for modern designs. The year bounds a period inclusively. Negative years mean BCE.</param>
+/// <param name="Reason">Optional review note.</param>
+public sealed record PatternEvidence(string Status, string ObjectType, PatternFact? Earliest, LocalizedText? Reason)
+{
+    /// <summary>Creator of the modern design. See <see cref="School.Citations"/> under <c>author</c>.</summary>
+    public LocalizedText? Author { get; init; }
+
+    /// <summary>Year the modern design was created.</summary>
+    public int? Created { get; init; }
+
+    /// <summary>Inspiration for the modern design. See <see cref="School.Citations"/> under <c>basis</c>.</summary>
+    public LocalizedText? Basis { get; init; }
+
+    /// <summary>Why the modern drawing may be published.</summary>
+    public LocalizedText? Rights { get; init; }
+}
+
+/// <summary>How the drawing relates to a source. Transcriptions identify an object or plate.
+/// For an original modern drawing the URL documents its subject.</summary>
 public sealed record MotifProvenance(string Kind, Uri Url, string? Museum, string? Inventory, string? Publication,
     string? Plate, LocalizedText? Date, LocalizedText? Place);
 

@@ -62,8 +62,16 @@ internal readonly record struct Field(JsonElement Value, string Path)
         foreach (var prop in Value.EnumerateObject()) yield return prop.Name;
     }
 
-    internal LocalizedText Bilingual()
+    internal void Only(params ReadOnlySpan<string> allowed)
     {
+        foreach (var key in Keys())
+            if (!allowed.Contains(key)) throw this[key].Error("unknown field");
+    }
+
+    internal LocalizedText Bilingual(params ReadOnlySpan<string> extra)
+    {
+        foreach (var key in Keys())
+            if (key is not ("en" or "uk") && !extra.Contains(key)) throw this[key].Error("unknown field");
         var en = this["en"].Text();
         var uk = this["uk"].Text();
         static bool Ukrainian(char c) => "АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯабвгґдеєжзиіїйклмнопрстуфхцчшщьюя".Contains(c);

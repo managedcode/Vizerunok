@@ -10,10 +10,10 @@ public sealed class ContributionTests : IDisposable
     private static string Catalogue() =>
         Path.GetFullPath("../../../../../src/ManagedCode.Vizerunok/patterns", AppContext.BaseDirectory);
 
-    private string Example()
+    private string Example(bool modern = false)
     {
-        var path = _temp.CreateSubdirectory("test-pattern").FullName;
-        var template = Path.Combine(Catalogue(), "_template");
+        var path = _temp.CreateSubdirectory(modern ? "test-modern" : "test-pattern").FullName;
+        var template = modern ? Path.Combine(AppContext.BaseDirectory, "Fixtures", "test-modern") : Path.Combine(Catalogue(), "_template");
         var dir = Directory.CreateDirectory(Path.Combine(path, "motifs"));
         foreach (var motif in Directory.GetFiles(Path.Combine(template, "motifs")))
             File.Copy(motif, Path.Combine(dir.FullName, Path.GetFileName(motif)));
@@ -48,8 +48,16 @@ public sealed class ContributionTests : IDisposable
             await Assert.That(school.History.All(f => f.Sources.Count > 0 && f.Sources.All(ids.Contains))).IsTrue();
             await Assert.That(school.Motifs.All(m => m.Sources.Count > 0 && m.Sources.All(ids.Contains))).IsTrue();
             await Assert.That(school.Citations["usage"].All(ids.Contains)).IsTrue();
-            await Assert.That(school.Evidence.Status).IsEqualTo("documented");
-            await Assert.That(school.Evidence.Earliest is { Year: < 1950 }).IsTrue();
+            if (school.Group == PatternGroup.Historical)
+            {
+                await Assert.That(school.Evidence.Status).IsEqualTo("documented");
+                await Assert.That(school.Evidence.Earliest is { Year: < 1950 }).IsTrue();
+                await Assert.That(school.Evidence is { Author: null, Created: null, Basis: null, Rights: null }).IsTrue();
+            }
+            else
+            {
+                await Assert.That(school.Evidence is { Status: "modern", Earliest: null, Author: not null, Created: not null, Basis: not null, Rights: not null }).IsTrue();
+            }
             await Assert.That(school.Motifs.Count).IsGreaterThanOrEqualTo(5);
             await Assert.That(school.Bibliography.Where(s => s.Kind != SourceKind.Wikipedia)
                 .Select(s => s.Url).Distinct().Count()).IsGreaterThanOrEqualTo(2);
@@ -151,6 +159,7 @@ public sealed class ContributionTests : IDisposable
     [Arguments("mismatch", "URL")]
     [Arguments("palette", "ground")]
     [Arguments("provenance", "provenance")]
+    [Arguments("extra", "unknown field")]
     [Arguments("transcription", "inventory")]
     [Arguments("motif", "unknown source")]
     [Arguments("grid", "cell")]
@@ -160,7 +169,7 @@ public sealed class ContributionTests : IDisposable
         var folder = Example();
         var pattern = Path.Combine(folder, "pattern.json");
         var motif = Path.Combine(folder, "motifs", "01.json");
-        var file = problem is "mismatch" or "provenance" or "transcription" or "motif" or "grid" or "vector" ? motif : pattern;
+        var file = problem is "mismatch" or "provenance" or "extra" or "transcription" or "motif" or "grid" or "vector" ? motif : pattern;
         if (problem == "missing") File.Delete(motif);
         else Edit(file, node =>
         {
@@ -190,6 +199,7 @@ public sealed class ContributionTests : IDisposable
                 case "mismatch": node["provenance"]!["url"] = node["provenance"]!["url"]!.GetValue<string>() + "#page=99"; break;
                 case "palette": node["palettes"]![0]!["main"] = "#ffffff"; break;
                 case "provenance": node.AsObject().Remove("provenance"); break;
+                case "extra": node["provenance"]!["extra"] = true; break;
                 case "transcription": node["provenance"]!["kind"] = "transcription"; break;
                 case "motif": node["sources"]![0] = "unknown"; break;
                 case "grid": node["drawing"]!["grid"]![0] = "000090000"; break;
@@ -200,6 +210,198 @@ public sealed class ContributionTests : IDisposable
         await Assert.That(result.Exit).IsEqualTo(1);
         await Assert.That(result.Error).Contains(Path.GetFileName(file));
         await Assert.That(result.Error).Contains(expected);
+    }
+
+    [Test]
+    public async Task ModernDesignCarriesItsCreditIntoBothStoriesAndMixes()
+    {
+        var path = Example(modern: true);
+        var school = PatternReader.Folder(path);
+        await Assert.That(school.Group).IsEqualTo(PatternGroup.Modern);
+        await Assert.That(school.Evidence.Earliest).IsNull();
+        await Assert.That(school.Evidence.Author!.English).IsEqualTo("Test Studio");
+        await Assert.That(school.Evidence.Created).IsEqualTo(2023);
+        await Assert.That(school.Evidence.Basis!.Ukrainian).IsEqualTo("Вишневий цвіт.");
+        await Assert.That(school.Evidence.Rights!.English).Contains("permits publication");
+        await Assert.That(school.Citations["author"].Single()).IsEqualTo("design");
+        await Assert.That(school.Citations["basis"].Single()).IsEqualTo("plant");
+        await Assert.That(school.Motifs.All(m => m.Provenance.Kind == "original")).IsTrue();
+        await Assert.That((await RunAsync("validate", path)).Exit).IsEqualTo(0);
+        await Assert.That((await RunAsync("preview", path)).Exit).IsEqualTo(0);
+        var preview = Path.Combine(path, "preview", "tile");
+        var english = File.ReadAllText(preview + ".en.txt");
+        var ukrainian = File.ReadAllText(preview + ".txt");
+        await Assert.That(english).Contains("Modern pattern · Test courtyard");
+        await Assert.That(english).Contains("Test Studio in 2023");
+        await Assert.That(english).Contains("Cherry blossom");
+        await Assert.That(english).Contains("--school test-modern");
+        await Assert.That(english).DoesNotContain("interpretation of the tradition");
+        await Assert.That(ukrainian).Contains("Сучасний візерунок · Пробне подвір’я");
+        await Assert.That(ukrainian).Contains("Пробна майстерня, 2023");
+        await Assert.That(ukrainian).Contains("Вишневий цвіт");
+        await Assert.That(ukrainian).DoesNotContain("інтерпретація традиції");
+
+        var historical = PatternReader.Folder(Example());
+        var mix = PatternGenerator.Draw("Lada", "lada", [historical, school],
+            new() { Schools = [historical.Key, school.Key], Shape = PatternShape.Cover }, grouped: false);
+        var story = mix.Explain();
+        await Assert.That(story).Contains("Historical pattern");
+        await Assert.That(story).Contains("Test Studio in 2023");
+        await Assert.That(story).Contains("Cherry blossom");
+        await Assert.That(story).Contains("https://example.org/cherry");
+        await Assert.That(mix.Explain(PatternLanguage.Ukrainian)).Contains("Історичний візерунок");
+        await Assert.That(mix.Explain(PatternLanguage.Ukrainian)).Contains("Пробна майстерня");
+    }
+
+    [Test]
+    public async Task AddingAModernSchoolDoesNotChangeNameOrFigureSelection()
+    {
+        var modern = PatternReader.Folder(Example(modern: true));
+        var school = PatternReader.Folder(Example());
+        School[] historical = [school, school with { Key = "another-school" }];
+        School[] expanded = [modern, .. historical];
+        foreach (var figure in Enum.GetValues<PatternFigure>())
+        {
+            var before = Schools.Candidates(historical, figure);
+            await Assert.That(Schools.Candidates(expanded, figure).SequenceEqual(before)).IsTrue();
+        }
+        foreach (var name in new[] { "lada", "київ", "garden", "test", "example", "ruta" })
+        {
+            await Assert.That(Schools.Choose(name, expanded)).IsEqualTo(Schools.Choose(name, historical));
+        }
+        using var output = new StringWriter(CultureInfo.InvariantCulture);
+        Cli.Reports.ListSchools(output, expanded, PatternLanguage.English, json: true, PatternGroup.Modern);
+        var row = JsonNode.Parse(output.ToString())!.AsArray().Single()!;
+        await Assert.That(row["group"]!.GetValue<string>()).IsEqualTo("modern");
+        await Assert.That(row["key"]!.GetValue<string>()).IsEqualTo(modern.Key);
+    }
+
+    [Test]
+    [Arguments("acceptance.author", null)]
+    [Arguments("acceptance.author.en", "\"  \"")]
+    [Arguments("acceptance.author.sources", "[]")]
+    [Arguments("acceptance.author.year", "2020")]
+    [Arguments("acceptance.year", null)]
+    [Arguments("acceptance.year", "2022.5")]
+    [Arguments("acceptance.year", "0")]
+    [Arguments("acceptance.year", "9999")]
+    [Arguments("acceptance.basis", null)]
+    [Arguments("acceptance.basis.uk", null)]
+    [Arguments("acceptance.basis.sources", """["unknown"]""")]
+    [Arguments("acceptance.rights", null)]
+    [Arguments("acceptance.rights.uk", "\" \"")]
+    [Arguments("acceptance.rights.sources", """["design"]""")]
+    [Arguments("acceptance.earliest", "{}")]
+    [Arguments("acceptance.singleAuthor", "false")]
+    [Arguments("acceptance._comment", "null")]
+    [Arguments("acceptance.repeatable", "false")]
+    [Arguments("acceptance.object", "\"unknown\"")]
+    [Arguments("acceptance.other", "true")]
+    [Arguments("other", "true")]
+    [Arguments("place", null)]
+    public async Task ModernFileRequiresExactlyTheCreditedFields(string field, string? value)
+    {
+        var folder = Example(modern: true);
+        Edit(Path.Combine(folder, "pattern.json"), root =>
+        {
+            var keys = field.Split('.');
+            var parent = keys[..^1].Aggregate(root, (node, key) => node[key]!);
+            if (value is null) parent.AsObject().Remove(keys[^1]);
+            else parent[keys[^1]] = JsonNode.Parse(value);
+        });
+        var result = await RunAsync("validate", folder);
+        await Assert.That(result.Exit).IsEqualTo(1);
+        await Assert.That(result.Error).Contains(field.Split('.')[^1]);
+    }
+
+    [Test]
+    public async Task ModernRequiresTwoNonWikipediaPagesAndAnExactOriginalSource()
+    {
+        var folder = Example(modern: true);
+        Edit(Path.Combine(folder, "motifs", "01.json"), motif => motif["provenance"]!["url"] = "https://example.org/other");
+        await Assert.That((await RunAsync("validate", folder)).Error).Contains("cite this URL");
+        Edit(Path.Combine(folder, "pattern.json"), root =>
+        {
+            var source = root["sources"]![0]!;
+            source["kind"] = "Wikipedia";
+            source["url"] = "https://en.wikipedia.org/wiki/Garden";
+        });
+        await Assert.That((await RunAsync("validate", folder)).Error).Contains("besides Wikipedia");
+    }
+
+    [Test]
+    [Arguments("original", "original")]
+    [Arguments("facades", "object")]
+    [Arguments("author", "unknown field")]
+    public async Task HistoricalEntriesCannotUseModernExceptions(string issue, string error)
+    {
+        var path = Example();
+        if (issue == "original")
+            Edit(Path.Combine(path, "motifs", "01.json"), motif => motif["provenance"]!["kind"] = "original");
+        else
+            Edit(Path.Combine(path, "pattern.json"), p => p["acceptance"]![issue == "facades" ? "object" : "author"] = issue);
+        await Assert.That((await RunAsync("validate", path)).Error).Contains(error);
+    }
+
+    [Test]
+    [Arguments(48, 48, 48, 16, true)]
+    [Arguments(49, 3, 3, 3, false)]
+    [Arguments(48, 48, 48, 17, false)]
+    public async Task PolygonLimitsCoverAllVersionsAndVariants(int first, int second, int third, int last, bool valid)
+    {
+        var path = Example(modern: true);
+        static JsonObject Polygon(int count)
+        {
+            var args = new JsonArray();
+            for (var i = 0; i < count; i++)
+            {
+                var angle = 2 * Math.PI * i / count;
+                args.Add(8 * Math.Cos(angle));
+                args.Add(8 * Math.Sin(angle));
+            }
+            return new JsonObject { ["shape"] = "polygon", ["role"] = 1, ["args"] = args };
+        }
+        Edit(Path.Combine(path, "motifs", "01.json"), motif =>
+        {
+            motif["drawing"] = new JsonObject { ["parts"] = new JsonArray(Polygon(first), Polygon(second)) };
+            motif["versions"] = new JsonObject { ["small"] = new JsonObject { ["parts"] = new JsonArray(Polygon(third)) } };
+            motif["variants"] = new JsonArray(new JsonObject { ["parts"] = new JsonArray(Polygon(last)), ["notes"] = new JsonArray() });
+            motif["choices"] = JsonNode.Parse("""{"Side":0,"Any":0}""");
+        });
+        var result = await RunAsync("validate", path);
+        await Assert.That(result.Exit).IsEqualTo(valid ? 0 : 1).Because(result.Error);
+        if (!valid)
+        {
+            await Assert.That(result.Error).Contains("01.json");
+            await Assert.That(result.Error).Contains("construct the motif instead of tracing a photograph");
+        }
+    }
+
+    [Test]
+    [Arguments("grid", "10111/10100/11111/00101/11101", true)]
+    [Arguments("blocks", "11101/00101/11111/10100/10111", true)]
+    [Arguments("weave", "20222/20200/22222/00202/22202", true)]
+    [Arguments("grid", "1100111111/1100111111/1100110000/1100110000/1111111111/1111111111/0000110011/0000110011/1111110011/1111110011", true)]
+    [Arguments("grid", "12111/12122/11111/22121/11121", true)]
+    [Arguments("grid", "0010000/0100010/0010101/0001000/1010100/0100010/0000100", true)]
+    [Arguments("grid", "00100/00100/11111/00100/00100", false)]
+    [Arguments("grid", "10001/01010/00100/01010/10001", false)]
+    [Arguments("grid", "10111/10100/11111/00101/01101", false)]
+    [Arguments("grid", "0001000/0001100/0101000/1111111/0001010/0011000/0001000", false)]
+    public async Task OnlyChiralQuarterTurnsWithHookedArmsAreRejected(string shape, string rows, bool hooked)
+    {
+        var path = Example(modern: true);
+        Edit(Path.Combine(path, "motifs", "01.json"), motif =>
+        {
+            var grid = new JsonArray();
+            foreach (var row in rows.Split('/')) grid.Add(row);
+            motif["drawing"] = shape == "grid" ? new JsonObject { ["grid"] = grid }
+                : new JsonObject { ["parts"] = new JsonArray(new JsonObject { ["shape"] = shape, ["rows"] = grid }) };
+        });
+        if (hooked)
+            await Assert.That(() => PatternReader.Folder(path)).Throws<InvalidDataException>().WithMessageContaining("swastika");
+        else
+            await Assert.That(PatternReader.Folder(path).Motifs.Count).IsEqualTo(5);
     }
 
     public void Dispose() => _temp.Delete(recursive: true);

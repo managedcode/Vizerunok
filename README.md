@@ -21,7 +21,7 @@ Vizerunok turns a person’s name, a city or a project into a piece of folk art.
 ## How it works
 
 1. **Type a name.** Capitalization and spaces at either end make no difference.
-2. **See which school it picks.** You can also choose any of the traditions on the map.
+2. **See which historical school it picks.** You can also choose any school by key.
 3. **Adjust the shapes and colors.** With a pinned version, the same name and settings always give you the same picture.
 
 **0.8.0 changes which pattern a name can get.** The catalogue now has 40 entries. We removed seven keys, added eleven and revised existing drawings and colours. Even a name with a fixed school can look different. Pin the earlier version to reproduce a saved picture. See the [evidence and changes](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#changes).
@@ -39,7 +39,7 @@ dotnet tool install --global Vizerunok
 vizerunok generate Lviv --shape cover
 ```
 
-Look for `Lviv-cover.svg` and `Lviv-cover.txt` in the current folder. Run `vizerunok schools` to see the school keys.
+Look for `Lviv-cover.svg` and `Lviv-cover.txt` in the current folder. Run `vizerunok schools` to see the school keys. Filter with `vizerunok schools --group historical` or `vizerunok schools --group modern`. The JSON list includes `group`, also available as `School.Group` in C#.
 
 ### C# · .NET 10 and 11
 
@@ -157,18 +157,20 @@ You can also repeat the option with `--school hutsul --school kosiv`. In C#, use
 ## Add a pattern
 
 1. Copy `patterns/_template` and give the copy a short lowercase key.
-2. In `pattern.json`, describe the tradition in both languages and cite local evidence from before 1950.
+2. Cite the place and two non-Wikipedia pages. For `documented` show local use before 1950. For `modern` give the author, year, basis and publication rights.
 3. Put at least five drawings in `motifs/`, one file per motif, each with a source and provenance.
-4. Run `vizerunok validate patterns/my-key`, then `vizerunok preview patterns/my-key` and `vizerunok tables`.
+4. Run `vizerunok validate patterns/my-key` and `./eng/regenerate.sh`.
 5. Review the pictures and stories. Open a pull request with the folder and updated tables.
 
 [Step-by-step guide with examples](https://github.com/managedcode/Vizerunok/blob/main/docs/AddPattern.md)
 
 ## Schools of ornament
 
-Select a picture to read the story or a name to open the sources. The [guide](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md) gives the earliest evidence, the source of each drawing and its relationship to the original. Trypillia is listed separately as archaeological ornament.
+A name picks a historical pattern. Choose a new or modernised design by its key with `--school KEY`. Select a picture to read the story or a name to open the sources. The [guide](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md) gives the earliest evidence, the source of each drawing and its relationship to the original. Trypillia is listed separately as archaeological ornament.
 
 <!-- patterns:start -->
+
+### Historical patterns
 
 | Pattern | School | Region | Use |
 | --- | --- | --- | --- |
@@ -213,11 +215,15 @@ Select a picture to read the story or a name to open the sources. The [guide](ht
 | [<img width="80" alt="Zhubrovychi shirts with woven hems" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/src/ManagedCode.Vizerunok/patterns/zhubrovychi/preview/tile.svg">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/src/ManagedCode.Vizerunok/patterns/zhubrovychi/preview/tile.en.txt) | [Zhubrovychi shirts with woven hems](https://github.com/managedcode/Vizerunok/blob/main/src/ManagedCode.Vizerunok/patterns/zhubrovychi/pattern.json) | Central Polissia | A broad sleeve field contrasts with the narrow band at the hem. |
 | [<img width="80" alt="Red tree rushnyky of Zolotonosha" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/src/ManagedCode.Vizerunok/patterns/zolotonosha/preview/tile.svg">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/src/ManagedCode.Vizerunok/patterns/zolotonosha/preview/tile.en.txt) | [Red tree rushnyky of Zolotonosha](https://github.com/managedcode/Vizerunok/blob/main/src/ManagedCode.Vizerunok/patterns/zolotonosha/pattern.json) | Middle Dnipro | The central stem rises between two narrow flowering borders. |
 
+### Modern patterns
+
+No entries yet.
+
 <!-- patterns:end -->
 
 ## Why this pattern?
 
-Vizerunok gives each school a score based on its key and the name. The highest score wins. For **Lviv** it is [Yavoriv toy painting](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#yavoriv), a craft from the Lviv region, as it happens. The TXT beside each picture explains the selection and describes the motifs.
+Vizerunok gives each historical school a score based on its key and the name. The highest score wins. For **Lviv** it is [Yavoriv toy painting](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#yavoriv), a craft from the Lviv region, as it happens. The TXT beside each picture explains the selection and describes the motifs.
 
 The link between a name and a tradition is our invention. [See what is documented and what we interpret](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#interpretation).
 
@@ -245,9 +251,11 @@ dotnet publish src/ManagedCode.Vizerunok.Site -c Release -warnaserror
 
 Serve `src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot` on localhost or HTTPS. Serve the module as `application/wasm` so the worker can compile it while downloading and verify its SHA-256 digest before use.
 
+Send `{"schools":true}` to the WebAssembly module for a single JSON string containing an array of `{key, en, uk, group}` entries. An empty request still returns `key, en, uk` triples for the editor.
+
 ## Regenerate the examples
 
-From the repository root, run `dotnet run --file docs/DrawExamples.cs -c Release` with the .NET 11 SDK. It draws both sets of SVG and TXT files in `docs/images/en` and `docs/images/uk`, including the four covers in each banner.
+With the .NET 10 and 11 SDKs installed, run `./eng/regenerate.sh` from the repository root. It updates both README tables, every preview, the SVG golden hashes and both sets of documentation pictures and stories.
 
 ## Sources
 

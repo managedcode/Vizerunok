@@ -1,6 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Cited ornament motif",
+  "description": "Use validate to check the school group and the limit of 160 polygon points across drawing, versions and variants.",
+  "additionalProperties": false,
   "type": "object",
   "required": ["description", "figure", "sources", "provenance", "drawing"],
   "oneOf": [
@@ -8,15 +10,29 @@
     { "required": ["unnamed"], "properties": { "unnamed": { "const": true } }, "not": { "required": ["name"] } }
   ],
   "properties": {
+    "$schema": { "type": "string" },
+    "_comment": { "type": "string" },
+    "term": { "type": "integer", "minimum": 0, "maximum": 9999 },
+    "unnamed": { "type": "boolean" },
+    "cutout": { "enum": ["always", "calm"] },
+    "flatSmall": { "type": "boolean" },
+    "choices": {
+      "type": "object", "required": ["Any", "Side"],
+      "propertyNames": { "enum": ["Any", "Side", "Round", "Square", "Triangular"] },
+      "additionalProperties": { "$ref": "#/$defs/choice" }
+    },
     "name": { "$ref": "pattern.schema.json#/$defs/bilingual" },
     "description": { "$ref": "pattern.schema.json#/$defs/bilingual" },
     "meaning": { "$ref": "pattern.schema.json#/$defs/bilingual" },
     "figure": { "enum": ["Round", "Square", "Triangular", "Any"] },
     "sources": { "$ref": "pattern.schema.json#/$defs/ids" },
     "provenance": {
-      "type": "object", "required": ["kind", "url"],
+      "type": "object", "additionalProperties": false, "required": ["kind", "url"],
       "properties": {
-        "kind": { "enum": ["interpretation", "transcription"] },
+        "kind": {
+          "enum": ["interpretation", "transcription", "original"],
+          "description": "Only modern schools may use original for a drawing made for Vizerunok. Cite the page documenting its subject."
+        },
         "url": { "$ref": "pattern.schema.json#/$defs/url" },
         "museum": { "$ref": "pattern.schema.json#/$defs/text" },
         "inventory": { "$ref": "pattern.schema.json#/$defs/text" },
@@ -32,16 +48,34 @@
       }
     },
     "drawing": { "$ref": "#/$defs/picture" },
-    "versions": { "type": "object", "additionalProperties": { "$ref": "#/$defs/picture" } },
-    "variants": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/picture" } }
+    "versions": {
+      "type": "object",
+      "propertyNames": { "pattern": "^(tile|small|even|odd|coast)(Natural)?(Medium|Calm)?$", "not": { "const": "tile" } },
+      "additionalProperties": { "$ref": "#/$defs/picture" }
+    },
+    "variants": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/geometry", "unevaluatedProperties": false, "required": ["notes"],
+        "properties": { "notes": { "type": "array", "items": { "$ref": "pattern.schema.json#/$defs/bilingual" } } }
+      }
+    }
   },
+  "dependentRequired": { "variants": ["choices"] },
   "$defs": {
+    "choice": {
+      "oneOf": [
+        { "type": "integer", "minimum": 0 },
+        { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/choice" } }
+      ]
+    },
     "grid": {
-      "description": "Use a square of up to 96 rows. Each digit selects a palette role.",
+      "description": "Use a square of up to 96 rows. Each digit selects a palette role. Avoid hooked arms with quarter-turn symmetry and no mirror symmetry.",
       "type": "array", "minItems": 1, "maxItems": 96,
       "items": { "type": "string", "pattern": "^[0-4]{1,96}$" }
     },
-    "picture": {
+    "picture": { "$ref": "#/$defs/geometry", "unevaluatedProperties": false },
+    "geometry": {
       "type": "object",
       "oneOf": [{ "required": ["grid"] }, { "required": ["parts"] }],
       "properties": {
@@ -49,8 +83,9 @@
         "parts": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/part" } }
       }
     },
+    "coordinates": { "type": "array", "items": { "type": "number", "minimum": -1000, "maximum": 1000 } },
     "part": {
-      "type": "object", "required": ["shape"],
+      "type": "object", "required": ["shape"], "unevaluatedProperties": false,
       "oneOf": [
         {
           "required": ["rows"],
@@ -64,8 +99,15 @@
               "path", "star", "bar", "disc", "lens", "drop", "half", "beads", "wedges"
             ] },
             "role": { "type": "integer", "minimum": 0, "maximum": 4 },
-            "args": { "type": "array", "items": { "type": "number", "minimum": -1000, "maximum": 1000 } }
-          }
+            "args": { "$ref": "#/$defs/coordinates" },
+            "rounded": { "$ref": "#/$defs/coordinates" },
+            "at": { "type": "array", "minItems": 5, "maxItems": 5, "items": { "type": "number" } },
+            "width": { "type": "number", "minimum": 0, "maximum": 24 },
+            "stroke": { "type": "integer", "minimum": 0, "maximum": 4 },
+            "path": { "type": "string" }
+          },
+          "if": { "properties": { "shape": { "enum": ["polygon", "flat", "eye"] } } },
+          "then": { "properties": { "args": { "minItems": 6, "maxItems": 96 }, "rounded": { "maxItems": 96 } } }
         }
       ]
     }

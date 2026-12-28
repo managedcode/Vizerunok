@@ -29,7 +29,10 @@ const lines = createInterface({ input: process.stdin, crlfDelay: Infinity });
 let catalog;
 for await (const line of lines) {
   if (!catalog) {
-    catalog = JSON.parse(line);
+    const schools = JSON.parse(line);
+    const [json] = call("Generate", { schools: true });
+    assert.deepEqual(JSON.parse(json), schools);
+    catalog = schools.flatMap(({ key, en, uk }) => [key, en, uk]);
     assert.deepEqual(call("ListSchools", []), catalog);
     continue;
   }

@@ -16,7 +16,7 @@ internal sealed record BatchResult(JsonElement? Id, string Name, string School, 
 
 internal sealed record AccessibilitySummary(bool Passes);
 
-internal sealed record SchoolRow(string Key, string Title, string Place);
+internal sealed record SchoolRow(string Key, string Title, string Place, string Group);
 
 internal sealed record PaletteRow(string Primary, string Harmony, string Ground, string Background, string Main,
     string Second, string Accent, string Outline, bool Adjusted, string Description);

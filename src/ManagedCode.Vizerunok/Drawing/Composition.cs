@@ -125,7 +125,7 @@ internal sealed partial class Composition
             if (schools.Count == 1) piece._scene.Notes.AddRange(piece._notes[i]);
             else piece._scene.Notes.Add(Labels.Credit(schools[i], piece._notes[i]));
         }
-        return piece._scene.Finish(layout);
+        return piece._scene.Finish(layout, schools);
     }
 
     private string Body(int role)

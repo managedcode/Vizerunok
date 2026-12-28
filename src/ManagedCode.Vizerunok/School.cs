@@ -1,10 +1,13 @@
 namespace ManagedCode.Vizerunok;
 
-/// <summary>One regional tradition: where it comes from, how it is made, and its story.</summary>
+/// <summary>A historical tradition or modern design, its place, technique and story.</summary>
 public sealed record School
 {
     /// <summary>A stable key such as <c>petrykivka</c>.</summary>
     public required string Key { get; init; }
+
+    /// <summary>Only historical schools participate in automatic name selection.</summary>
+    public PatternGroup Group => Evidence?.Status == "modern" ? PatternGroup.Modern : PatternGroup.Historical;
 
     /// <summary>The schemes used for automatic covers from this school.</summary>
     public IReadOnlyList<PatternScheme> Schemes { get; init; } = [];
@@ -36,7 +39,7 @@ public sealed record School
     public IReadOnlyDictionary<string, IReadOnlyList<string>> Citations { get; init; } =
         new Dictionary<string, IReadOnlyList<string>>(StringComparer.Ordinal);
 
-    /// <summary>Evidence for acceptance as a historical tradition.</summary>
+    /// <summary>Historical evidence or the modern design's credit, basis and publication rights.</summary>
     public PatternEvidence Evidence { get; init; } = null!;
 
     /// <summary>Bibliography with stable IDs for footnotes.</summary>

@@ -1,0 +1,42 @@
+{
+  "_comment": "Fictional test data only. The names, permissions and example URLs are placeholders.",
+  "key": "test-modern",
+  "title": { "en": "Test garden", "uk": "Пробний сад", "sources": ["design"] },
+  "label": { "en": "Garden", "uk": "Сад", "sources": ["design"] },
+  "craft": { "en": "Painting", "uk": "Розпис", "sources": ["design"] },
+  "region": { "en": "Sample region", "uk": "Умовний край", "sources": ["design"] },
+  "oblast": { "en": "Sample area", "uk": "Умовна область", "sources": ["design"] },
+  "place": { "en": "Test courtyard", "uk": "Пробне подвір’я", "sources": ["design"] },
+  "lat": 49,
+  "lon": 30,
+  "description": { "en": "A painted garden.", "uk": "Мальований сад.", "sources": ["design"] },
+  "history": [{ "en": "A study of blossoms.", "uk": "Етюд квітів.", "sources": ["plant"] }],
+  "technique": { "en": "Painted by hand.", "uk": "Розписано вручну.", "sources": ["design"] },
+  "usage": { "en": "Around windows.", "uk": "Навколо вікон.", "sources": ["design"] },
+  "colors": { "en": "Red on white.", "uk": "Червоне на білому.", "sources": ["design"] },
+  "pen": "brush",
+  "palettes": [{ "ground": "#ffffff", "main": "#b21026", "second": "#171512", "accent": "#b21026", "line": "#171512" }],
+  "schemes": ["Repeat", "Bands"],
+  "schemeSources": ["design"],
+  "acceptance": {
+    "status": "modern",
+    "object": "facades",
+    "repeatable": true,
+    "author": { "en": "Test Studio", "uk": "Пробна майстерня", "sources": ["design"] },
+    "year": 2023,
+    "basis": { "en": "Cherry blossom.", "uk": "Вишневий цвіт.", "sources": ["plant"] },
+    "rights": { "en": "The studio permits publication.", "uk": "Майстерня дозволила публікацію." }
+  },
+  "sources": [
+    {
+      "id": "design", "kind": "Website", "title": "Design notes", "author": "Test Studio", "year": 2023,
+      "url": "https://example.org/design",
+      "supports": { "en": "Credit and location", "uk": "Авторство й місце" }
+    },
+    {
+      "id": "plant", "kind": "Website", "title": "Cherry tree", "author": null, "year": null,
+      "url": "https://example.org/cherry",
+      "supports": { "en": "Shape of the flower", "uk": "Форма квітки" }
+    }
+  ]
+}

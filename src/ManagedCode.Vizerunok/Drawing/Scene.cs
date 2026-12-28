@@ -58,15 +58,14 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
         _placements.Add(new(body, transform, clip && contacts.Overflow, trim));
     }
 
-    internal DrawingResult Finish(LocalizedText layout)
+    internal DrawingResult Finish(LocalizedText layout, IReadOnlyList<School>? schools = null)
     {
         var palette = Palette.Resolve(Paints[_paint], _contacts!, Outlined(key));
 
         // All internal references are scoped by the normalized request. Single-school
         // tiles contain no IDs. The ground is uninterrupted under all cut edges.
         var identity = Mixed ? string.Join('+', options.Schools!) : key.Key;
-        var guided = key.Art.Count(options.Figure) > 0 ||
-            (Mixed && options.Schools!.Skip(1).Any(k => Schools.Get(k).Art.Count(options.Figure) > 0));
+        var guided = schools?.Any(s => s.Art.Count(options.Figure) > 0) ?? key.Art.Count(options.Figure) > 0;
         var figure = guided ? "/" + options.Figure : "";
         if (options.Scheme.HasValue)
             identity += FormattableString.Invariant($"/{options.Scheme}/{options.Grid}/{options.Variety}/{options.Arrangement}");

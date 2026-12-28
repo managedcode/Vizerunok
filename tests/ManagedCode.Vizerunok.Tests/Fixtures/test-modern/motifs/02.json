@@ -1,0 +1,8 @@
+{
+  "unnamed": true,
+  "description": { "en": "Bloom.", "uk": "Квітка." },
+  "figure": "Round",
+  "sources": ["plant"],
+  "provenance": { "kind": "original", "url": "https://example.org/cherry" },
+  "drawing": { "grid": ["00100", "01110", "11211", "01110", "00100"] }
+}

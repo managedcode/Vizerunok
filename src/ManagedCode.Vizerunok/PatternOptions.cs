@@ -121,7 +121,7 @@ public enum PatternTheme
 /// <summary>Settings of one pattern. The defaults draw a tile in the traditional colors of the school that the name leads to.</summary>
 public sealed record PatternOptions
 {
-    /// <summary>One key from <see cref="Vizerunok.Schools.All"/>. Omit both school settings to let the name decide.</summary>
+    /// <summary>One key from <see cref="Vizerunok.Schools.All"/>. Omit both school settings to select a historical school by name.</summary>
     public string? School { get; init; }
 
     /// <summary>

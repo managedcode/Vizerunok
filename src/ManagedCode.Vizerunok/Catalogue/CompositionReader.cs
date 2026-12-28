@@ -8,6 +8,9 @@ internal sealed partial class PatternReader
     private Alphabet Alphabet(Field root, Motif[] motifs)
     {
         var settings = root.Optional("layout") ?? default;
+        if (root.Has("layout"))
+            root["layout"].Only("arrangement", "repeatVariety", "bandVariety", "band", "rays", "close", "edgeToEdge",
+                "checks", "pairs", "pairFirst", "focus", "calm", "central", "sharp", "side", "woven", "outlined");
         var all = Enumerable.Range(0, motifs.Length).ToArray();
         int[] Indices(Field f)
         {
@@ -59,6 +62,7 @@ internal sealed partial class PatternReader
 
     private static Paint[] Paints(Field field, bool counted) => field.Items(1).Select(p =>
     {
+        p.Only("ground", "main", "second", "accent", "line", "_comment");
         string Color(string role)
         {
             var hex = p[role].Text();

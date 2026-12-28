@@ -1,28 +1,45 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Regional ornament tradition",
+  "title": "Historical or modern ornament",
   "description": "Use validate to check source IDs, evidence, palette contrast, folder name and the five required motif files together.",
   "type": "object",
+  "additionalProperties": false,
   "required": [
     "key", "title", "label", "craft", "region", "oblast", "place", "lat", "lon",
     "description", "history", "technique", "usage", "colors", "pen", "palettes",
     "schemes", "schemeSources", "acceptance", "sources"
   ],
   "properties": {
+    "$schema": { "type": "string" },
+    "_comment": { "type": "string" },
+    "order": { "type": "integer", "minimum": 0, "maximum": 2147483647 },
+    "layout": { "$ref": "#/$defs/layout" },
+    "terms": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["name", "description", "sources"],
+        "properties": {
+          "term": { "type": "integer", "minimum": 0, "maximum": 9999 },
+          "name": { "$ref": "#/$defs/bilingual" },
+          "description": { "$ref": "#/$defs/bilingual" },
+          "sources": { "$ref": "#/$defs/ids" }
+        }
+      }
+    },
     "key": { "$ref": "#/$defs/key" },
-    "title": { "$ref": "#/$defs/fact" },
-    "label": { "$ref": "#/$defs/fact" },
-    "craft": { "$ref": "#/$defs/fact" },
-    "region": { "$ref": "#/$defs/fact" },
-    "oblast": { "$ref": "#/$defs/fact" },
-    "place": { "$ref": "#/$defs/fact" },
+    "title": { "$ref": "#/$defs/cited" },
+    "label": { "$ref": "#/$defs/cited" },
+    "craft": { "$ref": "#/$defs/cited" },
+    "region": { "$ref": "#/$defs/cited" },
+    "oblast": { "$ref": "#/$defs/cited" },
+    "place": { "$ref": "#/$defs/cited" },
     "lat": { "type": "number", "minimum": -90, "maximum": 90 },
     "lon": { "type": "number", "minimum": -180, "maximum": 180 },
-    "description": { "$ref": "#/$defs/fact" },
-    "history": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/fact" } },
-    "technique": { "$ref": "#/$defs/fact" },
-    "usage": { "$ref": "#/$defs/fact" },
-    "colors": { "$ref": "#/$defs/fact" },
+    "description": { "$ref": "#/$defs/cited" },
+    "history": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/dated" } },
+    "technique": { "$ref": "#/$defs/cited" },
+    "usage": { "$ref": "#/$defs/cited" },
+    "colors": { "$ref": "#/$defs/cited" },
     "pen": { "enum": ["stitch", "weave", "bead", "brush", "glaze", "carve", "print", "cut", "wax"] },
     "palettes": { "$ref": "#/$defs/paints" },
     "naturalPalettes": { "$ref": "#/$defs/paints" },
@@ -33,30 +50,14 @@
     },
     "schemeSources": { "$ref": "#/$defs/ids" },
     "acceptance": {
-      "type": "object",
-      "required": ["status", "object", "repeatable", "singleAuthor", "recentInvention", "earliest"],
-      "properties": {
-        "status": { "const": "documented" },
-        "object": { "$ref": "#/$defs/object" },
-        "repeatable": { "const": true },
-        "singleAuthor": { "const": false },
-        "recentInvention": { "const": false },
-        "revival": { "type": "boolean" },
-        "continuesHistoricalObjects": { "type": "boolean" },
-        "earliest": {
-          "$ref": "#/$defs/fact",
-          "required": ["year"],
-          "properties": { "year": { "type": "integer", "minimum": -10000, "maximum": 1949, "not": { "const": 0 } } }
-        }
-      },
-      "if": { "required": ["revival"], "properties": { "revival": { "const": true } } },
-      "then": { "required": ["continuesHistoricalObjects"], "properties": { "continuesHistoricalObjects": { "const": true } } }
+      "oneOf": [{ "$ref": "#/$defs/historical" }, { "$ref": "#/$defs/modern" }]
     },
     "sources": {
       "type": "array", "minItems": 2,
-      "contains": { "properties": { "kind": { "enum": ["Museum", "Article", "Book"] } } },
+      "minContains": 2,
+      "contains": { "properties": { "kind": { "not": { "const": "Wikipedia" } } } },
       "items": {
-        "type": "object",
+        "type": "object", "additionalProperties": false,
         "required": ["id", "title", "author", "year", "kind", "url", "supports"],
         "properties": {
           "id": { "$ref": "#/$defs/key" },
@@ -70,12 +71,52 @@
       }
     }
   },
+  "if": { "properties": { "acceptance": { "properties": { "status": { "const": "documented" } } } } },
+  "then": {
+    "properties": {
+      "sources": { "contains": { "properties": { "kind": { "enum": ["Museum", "Article", "Book"] } } } }
+    }
+  },
   "$defs": {
+    "historical": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "object", "repeatable", "singleAuthor", "recentInvention", "earliest"],
+      "properties": {
+        "_comment": { "type": "string" },
+        "status": { "const": "documented" },
+        "object": { "$ref": "#/$defs/object" },
+        "repeatable": { "const": true },
+        "singleAuthor": { "const": false },
+        "recentInvention": { "const": false },
+        "revival": { "type": "boolean" },
+        "continuesHistoricalObjects": { "type": "boolean" },
+        "earliest": {
+          "$ref": "#/$defs/dated",
+          "required": ["year"],
+          "properties": { "year": { "type": "integer", "minimum": -10000, "maximum": 1949, "not": { "const": 0 } } }
+        }
+      },
+      "if": { "required": ["revival"], "properties": { "revival": { "const": true } } },
+      "then": { "required": ["continuesHistoricalObjects"], "properties": { "continuesHistoricalObjects": { "const": true } } }
+    },
+    "modern": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "object", "repeatable", "author", "year", "basis", "rights"],
+      "properties": {
+        "status": { "const": "modern" },
+        "object": { "anyOf": [{ "$ref": "#/$defs/object" }, { "const": "facades" }] },
+        "repeatable": { "const": true },
+        "author": { "$ref": "#/$defs/cited" },
+        "year": { "type": "integer", "minimum": 1, "description": "Year of creation, no later than the current year." },
+        "basis": { "$ref": "#/$defs/cited" },
+        "rights": { "$ref": "#/$defs/bilingual" }
+      }
+    },
     "object": { "enum": ["shirts", "rushnyky", "carpets", "runners", "kerchiefs", "belts", "cloth", "blankets", "collars", "pottery", "wood", "metal", "eggs", "walls", "stoves", "paper"] },
     "text": { "type": "string", "pattern": "\\S" },
     "key": { "type": "string", "pattern": "^[a-z][a-z0-9-]{0,63}$" },
     "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
-    "bilingual": {
+    "languages": {
       "type": "object", "required": ["en", "uk"],
       "properties": {
         "en": { "type": "string", "pattern": "[a-zA-Z]", "not": { "pattern": "[\\u0400-\\u052f]" } },
@@ -83,17 +124,53 @@
       }
     },
     "ids": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/key" } },
-    "fact": {
-      "$ref": "#/$defs/bilingual",
+    "bilingual": { "$ref": "#/$defs/languages", "unevaluatedProperties": false },
+    "cited": {
+      "$ref": "#/$defs/languages", "unevaluatedProperties": false,
+      "required": ["sources"], "properties": { "sources": { "$ref": "#/$defs/ids" } }
+    },
+    "dated": {
+      "$ref": "#/$defs/languages", "unevaluatedProperties": false,
       "required": ["sources"],
       "properties": { "sources": { "$ref": "#/$defs/ids" }, "year": { "type": ["integer", "null"] } }
+    },
+    "indices": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": { "type": "integer", "minimum": 0 }
+    },
+    "layout": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "focus": {
+          "type": "object",
+          "propertyNames": { "enum": ["Bands", "Repeat", "Medallion", "Radial", "Axis"] },
+          "additionalProperties": { "$ref": "#/$defs/indices" }
+        },
+        "central": { "$ref": "#/$defs/indices" },
+        "calm": { "$ref": "#/$defs/indices" },
+        "sharp": { "type": "integer", "minimum": 1 },
+        "arrangement": { "enum": ["Straight", "Checkerboard", "Brick", "Mirror"] },
+        "repeatVariety": { "type": "integer", "minimum": 1, "maximum": 4 },
+        "bandVariety": { "type": "integer", "minimum": 1, "maximum": 4 },
+        "band": { "enum": ["chevrons", "collar", "sea"] },
+        "rays": { "enum": ["carved", "wedges"] },
+        "close": { "type": "boolean" },
+        "edgeToEdge": { "type": "boolean" },
+        "checks": { "type": "boolean" },
+        "pairs": { "type": "boolean" },
+        "pairFirst": { "type": "boolean" },
+        "side": { "type": "boolean" },
+        "woven": { "type": "boolean" },
+        "outlined": { "type": "boolean" }
+      }
     },
     "color": { "type": "string", "pattern": "^#[a-fA-F0-9]{6}$" },
     "paints": {
       "type": "array", "minItems": 1,
       "items": {
-        "type": "object", "required": ["ground", "main", "second", "accent", "line"],
+        "type": "object", "additionalProperties": false, "required": ["ground", "main", "second", "accent", "line"],
         "properties": {
+          "_comment": { "type": "string" },
           "ground": { "$ref": "#/$defs/color" },
           "main": { "$ref": "#/$defs/color" },
           "second": { "$ref": "#/$defs/color" },

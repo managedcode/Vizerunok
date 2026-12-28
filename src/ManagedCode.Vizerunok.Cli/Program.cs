@@ -65,7 +65,9 @@ internal static class Program
             { label, value, school, shape, scheme, grid, variety, arrangement, figure, style, roundness, calm, theme, color, harmony, ground, css, language, output };
         var batch = new Command("batch", "Read a JSON array from a file or stdin (-). Each item needs a name and accepts scheme, grid, variety and arrangement. Optional figure selects any, round, square or triangular motifs. Give neighbours the same group string to spread schools across names.")
             { input, output, json, language };
-        var schools = new Command("schools", "List schools with their keys and places") { json, language };
+        var group = new Option<PatternGroup?>("--group") { Description = "List just one pattern group." }
+            .AcceptOnlyFromAmong("historical", "modern");
+        var schools = new Command("schools", "List historical and modern schools with their keys and places") { json, language, group };
         var palettes = new Command("palettes", "List checked palettes for one primary color")
             { color, json, language };
         var check = new Command("check", "Check palette contrast for every theme") { school, json };
@@ -117,7 +119,8 @@ internal static class Program
 
             return Batch.RunAsync(result.GetRequiredValue(input), directory, result.GetValue(language), stdin, stdout, token);
         });
-        schools.SetAction(result => Reports.ListSchools(stdout, result.GetValue(language) ?? PatternLanguage.English, result.GetValue(json)));
+        schools.SetAction(result => Reports.ListSchools(stdout, Schools.All, result.GetValue(language) ?? PatternLanguage.English,
+            result.GetValue(json), result.GetValue(group)));
         palettes.SetAction(result => Reports.ListPalettes(stdout,
             result.GetValue(color) ?? throw new ArgumentException("Specify --color '#RRGGBB'"),
             result.GetValue(language) ?? PatternLanguage.English, result.GetValue(json)));

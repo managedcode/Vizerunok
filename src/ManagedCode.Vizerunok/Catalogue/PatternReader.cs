@@ -21,14 +21,16 @@ internal sealed partial class PatternReader
         return schools.AsReadOnly();
     }
 
-    internal static School Folder(string folder)
+    internal static School Folder(string folder, bool validateConstruction = true)
     {
         var dir = new DirectoryInfo(folder);
         var path = Path.Combine(dir.FullName, "pattern.json");
         var motifs = Path.Combine(dir.FullName, "motifs");
         if (!File.Exists(path)) throw new InvalidDataException($"{path}: missing pattern.json");
         if (!Directory.Exists(motifs)) throw new InvalidDataException($"{motifs}: missing motifs directory");
-        return new PatternReader().Read(dir.Name, Directory.EnumerateFiles(motifs, "*.json").Prepend(path), File.OpenRead);
+        var school = new PatternReader().Read(dir.Name, Directory.EnumerateFiles(motifs, "*.json").Prepend(path), File.OpenRead);
+        if (validateConstruction) GeometryReader.ValidateConstruction(motifs, school.Art.Draw);
+        return school;
     }
 
     private static T Parse<T>(string file, Func<string, Stream> open, Func<Field, T> read)
@@ -55,15 +57,20 @@ internal sealed partial class PatternReader
             ?? throw new InvalidDataException($"{folder}/pattern.json: missing pattern.json");
         return Parse(pattern, open, root =>
         {
+            root.Only("$schema", "_comment", "key", "order", "title", "label", "craft", "region", "oblast", "place",
+                "lat", "lon", "description", "history", "technique", "usage", "colors", "pen", "palettes", "naturalPalettes",
+                "managedPalettes", "layout", "schemes", "schemeSources", "terms", "acceptance", "sources");
             var key = root["key"].Key();
             if (key == "volyn-example" && folder != "_template") throw root["key"].Error("replace the template key");
             if (key != folder && folder != "_template") throw root["key"].Error($"must match folder '{folder}'");
             foreach (var source in root["sources"].Items(2))
             {
+                source.Only("id", "kind", "url", "author", "year", "title", "supports");
                 var id = source["id"].Key();
                 var kind = source["kind"].EnumValue<SourceKind>();
                 var url = source["url"].Link();
-                var wikipedia = url.Host.EndsWith(".wikipedia.org", StringComparison.OrdinalIgnoreCase);
+                var host = url.Host.TrimEnd('.');
+                var wikipedia = host == "wikipedia.org" || host.EndsWith(".wikipedia.org", StringComparison.OrdinalIgnoreCase);
                 if (wikipedia != (kind == SourceKind.Wikipedia)) throw source.Error("Wikipedia URL and source kind disagree");
                 var author = source["author"];
                 var year = source["year"];
@@ -73,12 +80,7 @@ internal sealed partial class PatternReader
             }
             if (_sources.Values.Where(s => s.Kind != SourceKind.Wikipedia).Select(s => s.Url).Distinct().Count() < 2)
                 throw root["sources"].Error("supply at least two distinct sources besides Wikipedia");
-            LocalizedText Fact(string name)
-            {
-                var field = root[name];
-                _citations.Add(name, Cite(field));
-                return field.Bilingual();
-            }
+            LocalizedText Fact(string name) => CitedText(root, name);
 
             var evidence = Evidence(root["acceptance"]);
             var history = root["history"].Items(1).Select(Dated).ToArray();
@@ -87,13 +89,14 @@ internal sealed partial class PatternReader
             {
                 foreach (var term in terms.Items())
                 {
+                    term.Only("term", "sources", "name", "description");
                     Cite(term);
                     AddTerm(term, term["name"].Bilingual(), term["description"].Bilingual());
                 }
             }
 
             var motifs = names.Where(n => n != pattern).Order(StringComparer.Ordinal)
-                .Select(file => Parse(file, open, node => ReadMotif(node, Path.GetFileNameWithoutExtension(file)))).ToArray();
+                .Select(file => Parse(file, open, node => ReadMotif(node, Path.GetFileNameWithoutExtension(file), evidence))).ToArray();
             if (motifs.Length < 5) throw root.Error($"motifs/ needs at least 5 motifs, found {motifs.Length}");
             var schemes = root["schemes"].Items(1).Select(s => s.EnumValue<PatternScheme>()).ToArray();
             if (schemes.Distinct().Count() != schemes.Length) throw root["schemes"].Error("duplicate scheme");
@@ -139,14 +142,37 @@ internal sealed partial class PatternReader
         return Array.AsReadOnly(ids);
     }
 
-    private PatternFact Dated(Field field) => new(field.Bilingual(), field.Optional("year")?.Int(-10000, DateTime.UtcNow.Year), Cite(field));
+    private LocalizedText CitedText(Field parent, string name)
+    {
+        var field = parent[name];
+        _citations.Add(name, Cite(field));
+        return field.Bilingual("sources");
+    }
+
+    private PatternFact Dated(Field field) => new(field.Bilingual("year", "sources"), field.Optional("year")?.Int(-10000, DateTime.UtcNow.Year), Cite(field));
 
     private PatternEvidence Evidence(Field f)
     {
         var status = f["status"].Text();
-        if (status != "documented") throw f.Error("requires documented regional evidence before 1950");
-        var material = f["object"].OneOf("shirts", "rushnyky", "carpets", "runners", "kerchiefs", "belts", "cloth", "blankets",
-            "collars", "pottery", "wood", "metal", "eggs", "walls", "stoves", "paper");
+        if (status is not ("documented" or "modern")) throw f["status"].Error("choose documented for evidence before 1950 or modern");
+        var material = f["object"].Text();
+        if (status != "modern" || material != "facades")
+            f["object"].OneOf("shirts", "rushnyky", "carpets", "runners", "kerchiefs", "belts", "cloth", "blankets",
+                "collars", "pottery", "wood", "metal", "eggs", "walls", "stoves", "paper");
+        if (status == "modern")
+        {
+            f.Only("status", "object", "repeatable", "author", "year", "basis", "rights");
+            if (!f["repeatable"].Boolean()) throw f["repeatable"].Error("a modern ornament must be repeatable");
+            return new(status, material, null, null)
+            {
+                Author = CitedText(f, "author"),
+                Created = f["year"].Int(1, DateTime.UtcNow.Year),
+                Basis = CitedText(f, "basis"),
+                Rights = f["rights"].Bilingual(),
+            };
+        }
+
+        f.Only("status", "object", "repeatable", "singleAuthor", "recentInvention", "earliest", "revival", "continuesHistoricalObjects", "_comment");
         if (!f["repeatable"].Boolean() || f["singleAuthor"].Boolean() || f["recentInvention"].Boolean())
             throw f.Error("requires repeatable ornament from a community tradition, excluding single artists and recent inventions");
         var earliest = Dated(f["earliest"]);
@@ -167,11 +193,16 @@ internal sealed partial class PatternReader
         return label;
     }
 
-    private Motif ReadMotif(Field f, string id)
+    private Motif ReadMotif(Field f, string id, PatternEvidence evidence)
     {
+        f.Only("$schema", "_comment", "term", "name", "unnamed", "description", "meaning", "figure", "sources",
+            "provenance", "drawing", "versions", "variants", "choices", "cutout", "flatSmall");
         var refs = Cite(f);
         var source = f["provenance"];
-        var kind = source["kind"].OneOf("interpretation", "transcription");
+        source.Only("kind", "url", "museum", "inventory", "publication", "plate", "date", "place");
+        var kind = source["kind"].OneOf("interpretation", "transcription", "original");
+        if (kind == "original" && evidence.Status != "modern")
+            throw source["kind"].Error("original drawings require a modern pattern");
         var link = source["url"].Link();
         if (!refs.Any(r => _sources[r].Url.AbsoluteUri == link.AbsoluteUri)) throw source["url"].Error("cite this URL in the motif's source IDs");
         var provenance = new MotifProvenance(kind, link, source.Optional("museum")?.Text(), source.Optional("inventory")?.Text(),
