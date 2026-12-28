@@ -1,23 +1,21 @@
 <svg viewBox="0 0 640 565" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   <defs>
-    <pattern id="cloth" patternUnits="userSpaceOnUse" width="38" height="38">
-      <image id="tile-print" width="38" height="38"/>
+    <pattern id="cloth" patternUnits="userSpaceOnUse" width="24" height="24">
+      <image id="tile-print" width="24" height="24"/>
     </pattern>
     <pattern id="trim" patternUnits="userSpaceOnUse" width="324" height="18">
       <image id="strip-print" width="324" height="18" preserveAspectRatio="none"/>
     </pattern>
-    <pattern id="vertical" patternUnits="userSpaceOnUse" width="18" height="324" x="277">
-      <rect width="324" height="18" fill="url(#trim)" transform="translate(18) rotate(90)"/>
-    </pattern>
     <g id="sleeve">
       <path d="M259 46L163 76Q119 90 106 124L20 364Q13 391 34 396L110 423Q135 430 153 382L222 235Z"/>
       <g transform="translate(117 104) rotate(19)">
-        <path d="M-1 0H107M-2 137H108M-5 277H104" stroke="#adaaa6" stroke-dasharray="3 4"/>
-        <path d="M6 38H100V114H6Z" fill="url(#cloth)" stroke="none"/>
-        <path d="M7 13H99V31H7ZM5 121H101V139H5Z" fill="url(#trim)" stroke="none"/>
-        <path d="M11 151L9 217M22 146L20 192M92 146L90 217M74 151L77 201M18 248L15 295M26 271L29 298M87 231L81 296M63 253L62 297M48 274L49 297" stroke="#cbc8c4"/>
+        <path d="M-1 0H107M-3 158H108M-5 277H104" stroke="#adaaa6" stroke-dasharray="3 4"/>
+        <rect width="72" height="72" transform="translate(1 50)" fill="url(#cloth)" stroke="none"/>
+        <rect width="90" height="18" transform="translate(1 30) scale(0.8)" fill="url(#trim)" stroke="none"/>
+        <rect width="90" height="18" transform="translate(1 127.6) scale(0.8)" fill="url(#trim)" stroke="none"/>
+        <path d="M11 170L9 224M22 166L20 205M92 166L90 224M74 170L77 212M18 248L15 295M26 271L29 298M87 231L81 296M63 253L62 297M48 274L49 297" stroke="#cbc8c4"/>
         <path d="M13 302H98V333H13Z"/>
-        <path d="M15 310H96V328H15Z" fill="url(#trim)" stroke="none"/>
+        <rect width="90" height="18" transform="translate(15.5 309.5) scale(0.8889)" fill="url(#trim)" stroke="none"/>
       </g>
     </g>
   </defs>
@@ -27,11 +25,42 @@
     <path d="M257 46L177 72C165 123 192 172 183 264L173 510Q320 536 467 510L457 264C448 172 475 123 463 72L383 46Z"/>
     <path d="M175 500Q320 526 465 500M185 79Q178 124 194 193M455 79Q462 124 446 193" stroke="#adaaa6" stroke-dasharray="4 5"/>
     <path d="M182 486Q320 503 458 486M198 494L201 353M223 482L221 282M244 460L240 381M442 494L439 366M417 482L419 286M396 460L400 381M257 69Q233 86 228 121M250 65L213 88M383 69Q407 86 412 121M390 65L427 88" stroke="#dedbd8"/>
-    <path d="M178 474Q320 498 462 474V492Q320 516 178 492Z" fill="url(#trim)" stroke="none"/>
-    <path d="M277 79H313V282H277ZM331 79H367V282H331Z" fill="url(#vertical)" stroke="none"/>
+    <g fill="url(#trim)" stroke="none">
+      <rect x="0" width="18.3" height="18" transform="matrix(0.9314 0.1476 0 0.9314 177.5 472)"/>
+      <rect x="18" width="18.3" height="18" transform="matrix(0.9314 0.1292 0 0.9314 177.5 472.33)"/>
+      <rect x="36" width="18.3" height="18" transform="matrix(0.9314 0.1107 0 0.9314 177.5 473)"/>
+      <rect x="54" width="18.3" height="18" transform="matrix(0.9314 0.0923 0 0.9314 177.5 473.99)"/>
+      <rect x="72" width="18.3" height="18" transform="matrix(0.9314 0.0738 0 0.9314 177.5 475.32)"/>
+      <rect x="90" width="18.3" height="18" transform="matrix(0.9314 0.0554 0 0.9314 177.5 476.98)"/>
+      <rect x="108" width="18.3" height="18" transform="matrix(0.9314 0.0369 0 0.9314 177.5 478.98)"/>
+      <rect x="126" width="18.3" height="18" transform="matrix(0.9314 0.0185 0 0.9314 177.5 481.3)"/>
+      <rect x="144" width="18.3" height="18" transform="matrix(0.9314 0.0000 0 0.9314 177.5 483.96)"/>
+      <rect x="162" width="18.3" height="18" transform="matrix(0.9314 -0.0185 0 0.9314 177.5 486.95)"/>
+      <rect x="180" width="18.3" height="18" transform="matrix(0.9314 -0.0369 0 0.9314 177.5 490.27)"/>
+      <rect x="198" width="18.3" height="18" transform="matrix(0.9314 -0.0554 0 0.9314 177.5 493.92)"/>
+      <rect x="216" width="18.3" height="18" transform="matrix(0.9314 -0.0738 0 0.9314 177.5 497.91)"/>
+      <rect x="234" width="18.3" height="18" transform="matrix(0.9314 -0.0923 0 0.9314 177.5 502.23)"/>
+      <rect x="252" width="18.3" height="18" transform="matrix(0.9314 -0.1107 0 0.9314 177.5 506.88)"/>
+      <rect x="270" width="18.3" height="18" transform="matrix(0.9314 -0.1292 0 0.9314 177.5 511.86)"/>
+      <rect x="288" width="18" height="18" transform="matrix(0.9314 -0.1476 0 0.9314 177.5 517.18)"/>
+    </g>
+    <g id="shirt-front" fill="url(#trim)" stroke="none">
+      <rect x="0" width="18" height="18.25" transform="translate(279 103) scale(1.8333)"/>
+      <rect x="18" width="18" height="18.25" transform="translate(246 136) scale(1.8333)"/>
+      <rect x="36" width="18" height="18.25" transform="translate(213 169) scale(1.8333)"/>
+      <rect x="54" width="18" height="18.25" transform="translate(180 202) scale(1.8333)"/>
+      <rect x="72" width="18" height="18" transform="translate(147 235) scale(1.8333)"/>
+    </g>
+    <use href="#shirt-front" transform="translate(640) scale(-1 1)"/>
     <path d="M256 49L259 28Q320 5 381 28L384 49Q320 86 256 49Z" fill="#eceae8"/>
     <path d="M258 29Q267 61 317 68V99Q260 88 256 49ZM382 29Q373 61 323 68V99Q380 88 384 49Z"/>
-    <path d="M261 50Q286 69 313 71V91Q283 83 261 61ZM379 50Q354 69 327 71V91Q357 83 379 61Z" fill="url(#trim)" stroke="none"/>
+    <g id="shirt-collar" fill="url(#trim)" stroke="none">
+      <rect x="0" width="18.3" height="18" transform="matrix(0.6667 0.5285 0 0.6667 265 52)"/>
+      <rect x="18" width="18.3" height="18" transform="matrix(0.6667 0.4026 0 0.6667 265 54.27)"/>
+      <rect x="36" width="18.3" height="18" transform="matrix(0.6667 0.2845 0 0.6667 265 58.52)"/>
+      <rect x="54" width="18" height="18" transform="matrix(0.6667 0.1734 0 0.6667 265 64.52)"/>
+    </g>
+    <use href="#shirt-collar" transform="translate(640) scale(-1 1)"/>
     <path d="M320 99V266" stroke="#c6c1bc"/>
     <g stroke="var(--ink)" fill="none" stroke-width="3">
       <path d="M320 86Q293 65 298 90Q305 99 320 86Q345 68 342 91Q336 100 320 86C339 140 291 127 309 182M320 86C295 124 351 132 333 167"/>
