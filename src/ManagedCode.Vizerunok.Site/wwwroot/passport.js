@@ -1,4 +1,3 @@
-import { initial } from "./card.js";
 import { svgUrl } from "./render.js";
 
 const $ = id => document.getElementById(id);
@@ -10,38 +9,17 @@ function link(url, label) {
   return a;
 }
 
-function command(line) {
-  const parts = [];
-  const end = line.indexOf(" -- ");
-  const prefix = line.slice(0, end).split(/ (?=--)/);
-  for (const option of [...prefix, line.slice(end + 1)]) {
-    const span = document.createElement("span");
-    span.textContent = option;
-    if (parts.length) parts.push(" ");
-    parts.push(span);
-  }
-  $("command").replaceChildren(...parts);
-}
-
 export function passport(drawing, schools, uk) {
-  const { options, story, keys, tile, strip, results } = drawing;
-  const { name } = options;
+  const { options, story, keys, results } = drawing;
   const sections = story.split("\n\n");
-  const [why, ...composition] = sections[2].split("\n");
+  const composition = sections[2].split("\n").slice(1);
   const style = sections[3].split("\n");
-  const [version, line] = sections[4].split("\n");
-  $("owner").textContent = uk ? "«" + name + "»" : "“" + name + "”";
-  const stamp = document.querySelector(".initial");
-  stamp.style.backgroundImage = 'url("' + tile.src + '")';
-  stamp.firstElementChild.textContent = initial(name);
-  document.querySelector(".band").style.backgroundImage = 'url("' + strip.src + '")';
   $("traditions").replaceChildren(...keys.map(k => link("schools/" + k + "/", schools[k].title)));
-  $("reason").textContent = why;
+  $("reason").textContent = options.schools.length
+    ? uk ? "Орнамент обрано вручну, а ім’я «" + options.name + "» розставляє його мотиви." : "You picked the ornament, and the name “" + options.name + "” arranges its motifs."
+    : uk ? "Ім’я «" + options.name + "» завжди дає цей візерунок: завтра, через рік і на іншому пристрої." : "The name “" + options.name + "” always gives this pattern: tomorrow, next year and on any device.";
   $("composition").textContent = composition.join(" ");
-  $("style-note").textContent = style.slice(0, options.harmony ? 2 : 1).join(" ");
   $("contrast").textContent = style.at(-1);
-  $("version").textContent = version;
-  command(line);
   const sources = new Map(keys.flatMap(k => schools[k].sources.map(s => [s.url, s.name])));
   $("citations").replaceChildren(...Array.from(sources, ([url, label]) => link(url, label + " ↗")));
   if ($("txt").href.startsWith("blob:")) URL.revokeObjectURL($("txt").href);

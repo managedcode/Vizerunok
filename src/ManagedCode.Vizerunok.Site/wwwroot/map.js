@@ -1,87 +1,125 @@
-export function connectMap(map) {
-  const pins = [...map.querySelectorAll(".pin")];
-  const links = [...map.querySelectorAll("a[data-school]")];
-  const label = map.querySelector("#map-label");
-  const hint = label.textContent;
-  const dialog = map.querySelector("dialog");
-  let hovered, focused;
-  let region = "", regionLabel = "";
-  const oblasts = [...map.querySelectorAll(".oblasts path")];
+const SVG = "http://www.w3.org/2000/svg";
 
-  // A small card with the ornament's tile stands by the pin that is pointed at.
-  const land = map.querySelector(".land");
-  const card = document.createElement("div");
+function element(tag, className, ...content) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  node.append(...content);
+  return node;
+}
+
+/** The patchwork map: a patch rises under the pointer and its swatch says what, where from and since when. */
+export function connectMap(map) {
+  const svg = map.querySelector("svg");
+  const lift = svg.querySelector(".lift");
+  const tags = [...svg.querySelectorAll(".tags text")];
+  const { words, cards } = JSON.parse(map.querySelector("#map-data").textContent);
+  const card = element("aside", "swatch");
   card.id = "map-card";
   card.hidden = true;
-  land.append(card);
-  function show(current) {
-    const pin = current && pins.find(item => item.dataset.school === current.dataset.school);
-    card.hidden = !pin;
-    if (!pin) return;
-    const tile = map.querySelector('.map-tile[data-school="' + pin.dataset.school + '"]');
-    const image = new Image();
-    image.src = tile.querySelector("img").src;
-    image.alt = "";
-    const text = document.createElement("span");
-    const region = oblasts.find(shape => shape.id === pin.dataset.oblast)?.querySelector("title").textContent || "";
-    const small = document.createElement("small");
-    small.textContent = region;
-    text.append(pin.ariaLabel, small);
-    card.replaceChildren(image, text);
-    card.style.left = pin.style.left;
-    card.style.top = pin.style.top;
-    card.classList.toggle("below", parseFloat(pin.style.top) < 30);
+  map.append(card);
+  let shown = null, pinned = false, timer = 0, touch = false;
+
+  const narrow = () => getComputedStyle(card).position === "fixed";
+
+  function raise(shape) {
+    lift.replaceChildren();
+    if (!shape) return;
+    const shadow = document.createElementNS(SVG, "path");
+    shadow.setAttribute("class", "fall");
+    shadow.setAttribute("d", shape.getAttribute("d"));
+    const piece = shape.cloneNode();
+    for (const name of ["tabindex", "role", "aria-label", "data-oblast", "data-name"]) piece.removeAttribute(name);
+    piece.setAttribute("class", "piece");
+    lift.append(shadow, piece);
   }
 
-  function mark() {
-    const current = hovered || focused;
-    show(current);
-    for (const link of links) {
-      link.classList.toggle("marked", current?.dataset.school === link.dataset.school);
-    }
-    for (const shape of oblasts) shape.classList.toggle("marked", shape.id === (current?.dataset.oblast || region));
-    label.textContent = current?.ariaLabel || regionLabel || hint;
+  function row(name, text) {
+    return element("div", "row", element("b", "", name), element("p", "", text));
   }
 
-  // An oblast lights up with every ornament that belongs to it.
-  for (const shape of oblasts) {
-    const own = links.filter(link => link.dataset.oblast === shape.id);
-    shape.onpointerenter = () => {
-      region = shape.id;
-      const names = [...new Set(own.map(link => link.ariaLabel))];
-      regionLabel = shape.querySelector("title").textContent + (names.length ? ": " + names.join(", ") : "");
-      mark();
-      for (const link of own) link.classList.add("marked");
+  function closeButton() {
+    const button = element("button", "close", "×");
+    button.type = "button";
+    button.ariaLabel = words.close;
+    button.onclick = () => hide(true);
+    return button;
+  }
+
+  function ornament(key, href) {
+    const data = cards[key];
+    const cloth = element("div", "cloth", element("span", "number", "№ " + data.number));
+    cloth.style.backgroundImage = 'url("' + data.tile + '")';
+    const link = element("a", "go", words.open, element("span", "", "→"));
+    link.href = href;
+    const text = element("div", "text", element("h3", "", data.title), row(words.what, data.what), row(words.where, data.place));
+    if (data.old) text.append(row(words.old, data.old));
+    text.append(link);
+    return [cloth, text];
+  }
+
+  function place(shape) {
+    card.style.left = card.style.top = "";
+    if (narrow()) return;
+    const box = map.getBoundingClientRect(), at = shape.getBoundingClientRect();
+    const width = card.offsetWidth, height = card.offsetHeight, gap = 14;
+    const room = innerWidth - at.right > width + gap * 2;
+    const left = room ? at.right + gap : Math.max(gap, at.left - gap - width);
+    const top = Math.max(gap, Math.min(at.top + at.height / 2 - height / 2, innerHeight - height - gap));
+    card.style.left = left - box.left + "px";
+    card.style.top = top - box.top + "px";
+  }
+
+  function show(target, keep = false) {
+    clearTimeout(timer);
+    pinned = keep;
+    card.classList.toggle("pinned", keep);
+    if (shown === target) return;
+    shown = target;
+    const shape = target.matches("a") ? target.firstElementChild : target;
+    const key = target.dataset.school;
+    card.replaceChildren(element("div", "paper", ...(key ? ornament(key, target.getAttribute("href"))
+      : [element("div", "text", element("small", "", target.dataset.name), element("h3", "", words.none), element("p", "", words.why))])),
+      closeButton());
+    card.classList.toggle("plain", !key);
+    card.hidden = false;
+    raise(shape);
+    for (const tag of tags) tag.classList.toggle("off", true);
+    place(shape);
+  }
+
+  function hide(now = false) {
+    clearTimeout(timer);
+    const close = () => {
+      shown = null;
+      pinned = false;
+      card.hidden = true;
+      raise(null);
+      for (const tag of tags) tag.classList.remove("off");
     };
-    shape.onpointerleave = () => { region = regionLabel = ""; mark(); };
+    if (now) close(); else timer = setTimeout(close, 260);
   }
 
-  for (const link of links) {
-    link.onpointerenter = () => { hovered = link; mark(); };
-    link.onpointerleave = () => { hovered = null; mark(); };
-    link.onfocus = () => { focused = link; mark(); };
-    link.onblur = () => { focused = hovered = null; mark(); };
-  }
-
-  // Let a single tap reach every overlapping target, including co-located traditions.
-  for (const pin of pins) {
-    pin.onclick = event => {
-      if (!event.detail || event.metaKey || event.ctrlKey || event.shiftKey) return;
-      const origin = pin.getBoundingClientRect();
-      const close = pins.filter(other => {
-        const rect = other.getBoundingClientRect();
-        return Math.abs(origin.left - rect.left) < rect.width && Math.abs(origin.top - rect.top) < rect.height;
-      });
-      if (close.length < 2) return;
+  for (const target of svg.querySelectorAll(".patch, .linen path")) {
+    target.addEventListener("pointerdown", event => { touch = event.pointerType !== "mouse"; });
+    target.addEventListener("pointerenter", event => { if (event.pointerType === "mouse" && !pinned) show(target); });
+    target.addEventListener("pointerleave", event => { if (event.pointerType === "mouse" && !pinned) hide(); });
+    target.addEventListener("focus", () => { if (!touch) show(target); });
+    target.addEventListener("blur", () => { if (!pinned) hide(); });
+    // A finger first opens the swatch: the second tap, or its button, opens the page.
+    target.addEventListener("click", event => {
+      if (target.dataset.school && (!touch || (shown === target && pinned))) return;
       event.preventDefault();
-      const options = close.map(item => {
-        const tile = map.querySelector('.map-tile[data-school="' + item.dataset.school + '"]').cloneNode(true);
-        tile.classList.remove("marked");
-        tile.lastChild.textContent = item.ariaLabel;
-        return tile;
-      });
-      dialog.querySelector(".near-list").replaceChildren(...options);
-      dialog.showModal();
-    };
+      show(target, true);
+    });
   }
+  card.onpointerenter = () => clearTimeout(timer);
+  card.onpointerleave = event => { if (event.pointerType === "mouse" && !pinned) hide(); };
+  document.addEventListener("pointerdown", event => {
+    if (shown && !card.contains(event.target) && !event.target.closest?.(".patch, .linen path")) hide(true);
+  });
+  document.addEventListener("keydown", event => {
+    touch = false;
+    if (event.key === "Escape" && shown) hide(true);
+  }, true);
+  addEventListener("scroll", () => { if (shown && !narrow()) hide(true); }, { passive: true });
 }

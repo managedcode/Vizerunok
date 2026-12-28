@@ -8,7 +8,7 @@ namespace Prerender;
 
 internal sealed record Motif(string Name, string Description, string Symbol, int[] References);
 internal sealed record Tradition(School Data, string Label, Motif[] Motifs, string[] Palette,
-    string Region, string Oblast, string Craft, string? Usage, Uri[] Sources, Dictionary<string, int[]> References)
+    string Region, string Oblast, string Craft, string? Usage, Uri[] Sources, Dictionary<string, int[]> References, string Land)
 {
     internal string Key => Data.Key;
     internal bool Located => Oblast.Length > 0;
@@ -32,6 +32,10 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
 
     private string T(string en, string uk) => language == PatternLanguage.English ? en : uk;
     private static string H(string text) => WebUtility.HtmlEncode(text);
+
+    // The ornament for a name whose own one is not in the atlas. The same sum is in editor.js.
+    private string Shown(string name) =>
+        schools[(int)(name.EnumerateRunes().Aggregate(7u, (sum, letter) => unchecked(sum * 31 + (uint)letter.Value)) % (uint)schools.Count)].Key;
     private static string Json<TValue>(TValue value) =>
         JsonSerializer.Serialize(value, JsonOptions).Replace("<", "\\u003c", StringComparison.Ordinal);
 
@@ -46,6 +50,8 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
         PatternTheme theme = PatternTheme.Traditional)
     {
         var art = Artwork.Draw(name, new() { School = school, Shape = shape, Theme = theme }, language, badge);
+        if (school is null && schools.All(s => s.Key != art.Pattern.School.Key))
+            art = Artwork.Draw(name, new() { School = Shown(name), Shape = shape, Theme = theme }, language, badge);
         Write(path + ".svg", art.Svg);
         Write(path + ".txt", art.Text);
         return art;
@@ -55,10 +61,10 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
     {
         using var samples = JsonDocument.Parse(File.ReadAllText("Prerender/names.json"));
         names = samples.RootElement.GetProperty(Lang).EnumerateArray().Select(n => n.GetString()!).ToArray();
+        ReadSchools();
         for (var i = 0; i < names.Length; i++)
             Picture(i == 0 ? "cover" : $"names/{i}", names[i], PatternShape.Cover);
 
-        ReadSchools();
         foreach (var theme in Enum.GetValues<PatternTheme>())
         {
             var sample = PatternGenerator.Generate("Stryi", new PatternOptions { School = "volyn", Shape = PatternShape.Cover, Theme = theme });
@@ -93,7 +99,8 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
         using var regions = JsonDocument.Parse(File.ReadAllText("Prerender/regions.json"));
         var index = new Dictionary<string, int>(StringComparer.Ordinal);
         foreach (var entry in regions.RootElement.EnumerateObject()) index.Add(entry.Name, index.Count);
-        foreach (var data in Schools.All.OrderBy(s => index[s.Key]))
+        // The atlas shows only ornaments whose age and origin are documented.
+        foreach (var data in Schools.All.Where(s => s.Evidence.Status == "documented").OrderBy(s => index[s.Key]))
         {
             var key = data.Key;
             var region = regions.RootElement.GetProperty(key);
@@ -119,8 +126,7 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
                 new Motif(data.MotifNames[i].In(language), m.GetProperty("description").GetProperty(Lang).GetString()!,
                     m.GetProperty("en").GetString()!, m.TryGetProperty("references", out var refs) ? Numbers(refs) : [])).ToArray();
 
-            // The approved border uses the same seed in both languages.
-            Picture($"schools/{key}", "Леся", PatternShape.Tile, key);
+            Picture($"schools/{key}", label, PatternShape.Tile, key);
             var path = $"pictures/{key}/";
             var cover = Picture(path + "cover", label, PatternShape.Cover, key);
             Picture(path + "tile", label, PatternShape.Tile, key);
@@ -129,7 +135,7 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
             Write(path + "repeat.svg", repeat.Svg);
             Write(path + "repeat.txt", repeat.Text);
             schools.Add(new(data, label, motifs, Inks(cover.Pattern), Local("region"), Local("oblast"), Local("craft"),
-                usage, [.. sources], references));
+                usage, [.. sources], references, Land(region.GetProperty("region")[0].GetString()!)));
         }
     }
 
