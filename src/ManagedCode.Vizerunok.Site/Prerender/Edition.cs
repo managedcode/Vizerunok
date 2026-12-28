@@ -126,8 +126,7 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
                 new Motif(data.MotifNames[i].In(language), m.GetProperty("description").GetProperty(Lang).GetString()!,
                     m.GetProperty("en").GetString()!, m.TryGetProperty("references", out var refs) ? Numbers(refs) : [])).ToArray();
 
-            // The approved border uses the same seed in both languages.
-            Picture($"schools/{key}", "Леся", PatternShape.Tile, key);
+            Picture($"schools/{key}", label, PatternShape.Tile, key);
             var path = $"pictures/{key}/";
             var cover = Picture(path + "cover", label, PatternShape.Cover, key);
             Picture(path + "tile", label, PatternShape.Tile, key);

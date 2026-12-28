@@ -46,9 +46,9 @@ internal sealed partial class Edition
         }
         card.Border(Svg($"schools/{school.Key}"));
         card.Cover(cover.Svg, RingSide + 1);
-        card.Headline(HomeLines, $"{name} · {title}");
-        var alt = T($"A pattern for {name} ({title}) framed by tiles from all {schools.Count} schools. A tile from the chosen school repeats on the left.",
-            $"Візерунок для імені «{name}» ({title}) у рамці з орнаментів усіх шкіл. Ліворуч повторюється плитка обраної школи.");
+        card.Headline(HomeLines, $"{name}, {title}");
+        var alt = T($"A pattern for {name} ({title}) framed by all {schools.Count} ornaments. The ornament of this name repeats on the left.",
+            $"Візерунок для імені «{name}» ({title}) у рамці з усіх орнаментів атласу. Ліворуч повторюється орнамент, який випав цьому імені.");
         return (alt, Pair("social-cover") + "\n\n" + Tiles(ring));
     }
 
@@ -58,8 +58,8 @@ internal sealed partial class Edition
         for (var i = 0; i < schools.Count; i++)
             card.GridTile(Svg($"schools/{schools[i].Key}"), i % side, i / side, side);
         card.Headline(HubLines, Count, grid: true);
-        var alt = T($"{HubTitle}. A mosaic of {schools.Count} pattern tiles on either side of the title, one for each school.",
-            $"{HubTitle}. Обабіч заголовка — мозаїка з орнаментів усіх шкіл, по плитці від кожної.");
+        var alt = T($"{HubTitle}. A mosaic of {schools.Count} ornaments on either side of the title.",
+            $"{HubTitle}. Обабіч заголовка — мозаїка з усіх орнаментів атласу.");
         return (alt, Tiles(schools.Select(s => s.Data)));
     }
 

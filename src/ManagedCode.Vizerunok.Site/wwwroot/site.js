@@ -25,87 +25,56 @@ language.addEventListener("click", () => {
 
 function home() {
   const names = JSON.parse($("names").textContent);
-  const motion = matchMedia("(prefers-reduced-motion: reduce)");
-  let timer, revision = 0, editor;
-  const stop = () => { clearTimeout(timer); revision++; };
-  function random() {
-    const last = history.state?.example;
+  const section = $("editor");
+  let editor, last = -1;
+  function another() {
     let index = Math.floor(Math.random() * names.length);
     if (index === last) index = (index + 1) % names.length;
-    return index;
-  }
-  async function example(rotate) {
-    const id = ++revision;
-    const index = random();
-    const image = new Image();
-    image.alt = names[index];
-    image.src = index ? "names/" + index + ".svg" : "cover.svg";
-    try { await image.decode(); } catch { return; }
-    if (id !== revision || field.value) return;
-    field.placeholder = image.alt;
-    $("art").replaceChildren(image);
-    history.replaceState({ example: index }, "");
-    if (rotate && !motion.matches) timer = setTimeout(() => example(true), 5000);
+    last = index;
+    return names[index];
   }
   const fail = () => {
     $("status").textContent = $("status").dataset.unavailable;
-    document.body.classList.remove("active");
-    $("passport").hidden = true;
-    field.disabled = true;
-    $("shuffle").disabled = true;
-    document.querySelector(".construct").href = "schools/";
+    for (const control of section.querySelectorAll("button, input")) control.disabled = true;
   };
 
   function load() {
-    stop();
     return editor ??= Promise.all([import("./editor.js"), fetch("catalog.json").then(r => r.json())])
-      .then(([module, schools]) => module.start(lang, schools, syncLanguage, fail, () => example(false)))
+      .then(([module, schools]) => module.start(lang, schools, syncLanguage, fail))
       .catch(fail);
   }
 
   function draw(params) {
-    stop();
     if (params?.has("name")) field.value = params.get("name");
-    load().then(ui => ui?.open(params));
+    return load().then(ui => ui?.open(params));
   }
 
-  function shared(initial) {
+  // A shared link opens its own pattern. Otherwise every visit starts with another name.
+  function shared() {
     const params = new URLSearchParams(location.hash.slice(1));
-    const linked = params.has("name") || params.has("school") || location.hash === "#editor";
-    if (linked) history.replaceState(history.state, "", location.href.split("#")[0]);
-    if (linked && !(initial && performance.getEntriesByType("navigation")[0]?.type === "reload")) {
-      if (location.hash === "" && !params.has("school") && !params.has("name")) field.value = field.placeholder;
-      draw(params);
-      $("editor").scrollIntoView();
-    } else if (initial) {
-      field.value = "";
-      example(true);
-    }
+    if (!params.has("name") && !params.has("school")) return false;
+    history.replaceState(history.state, "", location.href.split("#")[0]);
+    draw(params);
+    section.scrollIntoView();
+    return true;
   }
 
-  field.disabled = false;
-  field.onfocus = load;
+  field.placeholder = another();
   field.oninput = () => draw();
-  $("shuffle").onclick = () => {
-    field.value = names[random()];
-    draw();
-    field.focus({ preventScroll: true });
-  };
-  document.querySelector(".construct").onclick = event => {
-    event.preventDefault();
-    if (!document.body.classList.contains("active")) {
-      field.value ||= field.placeholder;
+  $("shuffle").onclick = () => { field.value = another(); draw(); };
+  for (const link of document.querySelectorAll(".construct")) {
+    link.addEventListener("click", () => { load(); setTimeout(() => field.focus({ preventScroll: true }), 500); });
+  }
+  window.addEventListener("hashchange", shared);
+  if (!shared()) {
+    // The drawing engine loads when the constructor comes near the screen.
+    const watch = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      watch.disconnect();
       draw();
-    }
-    field.focus({ preventScroll: true });
-    field.select();
-    $("editor").scrollIntoView();
-  };
-  for (const event of ["pointerdown", "keydown", "wheel"]) window.addEventListener(event, stop, { once: true });
-  motion.addEventListener("change", stop, { once: true });
-  document.addEventListener("visibilitychange", stop, { once: true });
-  window.addEventListener("hashchange", () => shared(false));
-  shared(true);
+    }, { rootMargin: "500px" });
+    watch.observe(section);
+  }
   if (navigator.modelContext || document.modelContext || window.toolManager) {
     import("./tools.js").then(({ registerTools }) => registerTools(
       [...document.querySelectorAll(".card")].map(link => link.dataset.school),

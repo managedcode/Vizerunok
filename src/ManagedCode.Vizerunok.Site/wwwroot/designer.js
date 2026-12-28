@@ -1,4 +1,4 @@
-import { render, preview } from "./render.js";
+import { picture, preview, svgUrl } from "./render.js";
 
 const $ = id => document.getElementById(id);
 export const automatic = { scheme: "", grid: null, variety: null, arrangement: "" };
@@ -15,7 +15,6 @@ function valid(o) {
 }
 
 export function normalize(o) {
-  if (o.shape === "badge") return Object.assign(o, automatic);
   for (const key of Object.keys(automatic)) {
     if (!allowed(key, o[key])) o[key] = automatic[key];
   }
@@ -26,28 +25,22 @@ export function normalize(o) {
   return o;
 }
 
-function motif(canvas, key, value, inks) {
-  const ctx = canvas.getContext("2d");
-  const grid = key === "grid" ? value : 4;
-  const step = canvas.width / grid;
-  ctx.fillStyle = inks[0];
-  ctx.fillRect(0, 0, canvas.width, canvas.height);
-  for (let y = 0; y < grid; y++) {
-    for (let x = -1; x <= grid; x++) {
-      const index = key === "variety" ? (grid * y + x + 4) % value : 0;
-      ctx.save();
-      ctx.translate((x + .5 + (value === "brick" && y % 2 ? .5 : 0)) * step, (y + .5) * step);
-      const size = value === "checkerboard" && (x + y) % 2 ? .25 : .44;
-      ctx.scale(step * size * (value === "mirror" && x % 2 ? -1 : 1), step * size);
-      ctx.fillStyle = inks[1];
-      ctx.fill(new Path2D(["M-1 -1L1 0L-1 1L-.5 0Z", "M0 -1L1 0L0 1L-1 0Z",
-        "M-1 -.4H-.4V-1H.4V-.4H1V.4H.4V1H-.4V.4H-1Z", "M-.85 -.85H.85V.85H-.85Z"][index]));
-      ctx.restore();
-    }
+async function sample(canvas, svg) {
+  const url = svgUrl(svg);
+  try {
+    const image = await picture(url, "");
+    const size = canvas.width, scale = Math.min(size / image.naturalWidth, size / image.naturalHeight);
+    const width = image.naturalWidth * scale, height = image.naturalHeight * scale;
+    const ctx = canvas.getContext("2d");
+    ctx.clearRect(0, 0, size, size);
+    ctx.drawImage(image, (size - width) / 2, (size - height) / 2, width, height);
+  } finally {
+    URL.revokeObjectURL(url);
   }
 }
 
-export function designer(generate, schools, change) {
+/** Every choice in this window is a picture of the same pattern, built in that way. */
+export function designer(generate, change, open) {
   const dialog = $("designer");
   let drawing, version = 0;
   function selection(key, value) {
@@ -62,43 +55,34 @@ export function designer(generate, schools, change) {
   async function show() {
     const id = ++version;
     if (!drawing || !dialog.open) return;
-    const { options, canvas, key: lead } = drawing;
-    const typical = schools[lead].schemes;
-    const inks = [...new Set(drawing.svg.match(/#[a-f0-9]{6}/gi))];
-    preview(dialog.querySelector("canvas"), canvas);
-    const labels = [];
+    const { options } = drawing;
+    const jobs = [];
     for (const key of Object.keys(automatic)) {
       $(key).hidden = key === "arrangement" && drawing.scheme !== "repeat";
       for (const input of radios(key)) {
-        const { value } = input;
-        const label = input.parentElement;
-        const sample = label.querySelector("canvas");
-        const next = { ...options, ...selection(key, value) };
-        input.checked = value === String(options[key] || "");
-        input.disabled = label.hidden = !valid(next);
-        if (input.disabled || $(key).hidden) continue;
-        if (value && value === String(drawing[key])) labels.push(label.textContent.trim());
-        if (key === "scheme") {
-          label.classList.toggle("typical-choice", typical.includes(value));
-          const art = await generate(next);
-          if (id !== version) return;
-          const unit = await render(art.svg, "");
-          if (id !== version) return;
-          preview(sample, unit);
-        } else if (value) motif(sample, key, value, inks);
-        else preview(sample, canvas);
+        const next = { ...options, ...selection(key, input.value) };
+        input.checked = input.value === String(options[key] || "");
+        input.disabled = input.parentElement.hidden = !valid(next);
+        if (!input.disabled && !$(key).hidden) jobs.push([input.parentElement.querySelector("canvas"), next]);
       }
     }
-    $("resolved").textContent = labels.join(" · ") || document.querySelector('[name="shape"]:checked').ariaLabel;
+    for (const [canvas, next] of jobs) {
+      const { svg } = await generate(next);
+      if (id !== version || !dialog.open) return;
+      await sample(canvas, svg);
+      if (id !== version) return;
+    }
   }
-  $("design").onclick = () => { dialog.showModal(); show(); };
+  $("design").onclick = () => { open(dialog); show(); };
   dialog.onchange = event => {
     const { name, value } = event.target;
     change(selection(name, value));
   };
   return result => {
     drawing = result;
-    $("design").hidden = result.options.shape === "badge";
+    const label = radios("scheme").find(input => input.value === result.scheme)?.parentElement.textContent.trim();
+    $("design-name").textContent = label || "";
+    preview($("design-face"), result.canvas);
     show();
   };
 }

@@ -27,8 +27,8 @@ internal sealed partial class Edition
     }
 
     private string[] HomeLines => language == PatternLanguage.English
-        ? ["A Ukrainian", "pattern from", "your name"]
-        : ["Український", "візерунок", "з твого імені"];
+        ? ["Ornaments", "of Ukraine"]
+        : ["Орнаменти", "України"];
     private string[] HubLines => language == PatternLanguage.English
         ? ["Ukrainian", "folk patterns", "by region"]
         : ["Українські", "орнаменти", "за регіонами"];
@@ -56,9 +56,10 @@ internal sealed partial class Edition
             <header>
               <a class="brand" href="{home}">{Star}{Brand}</a>
               <nav>
+                <a href="{home}#map">{T("Map", "Мапа")}</a>
                 <a href="{home}schools/">{T("Ornaments", "Орнаменти")}</a>
                 <a class="construct" href="{home}#editor">{T("Constructor", "Конструктор")}</a>
-                <a id="language" hreflang="{T("uk", "en")}" href="{other}">{T("Українською", "English")}</a>
+                <a id="language" hreflang="{T("uk", "en")}" href="{other}">{T("УКР", "ENG")}</a>
               </nav>
             </header>
             """;
@@ -110,14 +111,16 @@ internal sealed partial class Edition
               <meta name="twitter:image:alt" content="{H(alt)}">
               <link rel="icon" type="image/svg+xml" href="{assets}favicon.svg">
               <link rel="apple-touch-icon" sizes="180x180" href="{assets}apple-touch-icon.png">
-              <link rel="preload" as="font" type="font/woff2" crossorigin href="{assets}fonts/Arsenal-Bold.woff2">
+              <link rel="preload" as="font" type="font/woff2" crossorigin href="{assets}fonts/FixelDisplay-Black.woff2">
               <link rel="stylesheet" href="{assets}site.css">
               <script type="application/ld+json">{schema}</script>
               <script type="module" src="{assets}site.js"></script>
             </head>
             <body>
+              {Header(path)}
               <main>{content}</main>
               <footer>
+                <a class="wordmark" href="{home}">{Brand}</a>
                 <a href="https://managed-code.com">© 2026 Managed Code</a>
                 <a href="{Sources}">{T("Sources", "Джерела")}</a>
                 <a href="{Sources}#interpretation">{T("Tradition and interpretation", "Традиція й авторська інтерпретація")}</a>

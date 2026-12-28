@@ -18,17 +18,17 @@ internal sealed class ShareCard : IDisposable
 
     private static readonly XNamespace Svg = "http://www.w3.org/2000/svg";
     private readonly XElement canvas = new(Svg + "svg", new XAttribute("width", Width), new XAttribute("height", Height),
-        new XElement(Svg + "rect", new XAttribute("width", Width), new XAttribute("height", Height), new XAttribute("fill", "white")));
+        new XElement(Svg + "rect", new XAttribute("width", Width), new XAttribute("height", Height), new XAttribute("fill", "#ffb1cb")));
     private readonly ResvgFontDatabase fonts = new();
     private readonly ResvgOptions options;
 
     internal ShareCard(string brand)
     {
-        fonts.AddFontFile("Prerender/Fonts/Arsenal-Bold.ttf");
+        fonts.AddFontFile("Prerender/Fonts/FixelDisplay-Black.otf");
         fonts.AddFontFile("Prerender/Fonts/FixelText-Medium.ttf");
         options = new ResvgOptions { FontDatabase = fonts };
         Draw(Edition.Icon, TextLeft - 4, Top - 4, 52);
-        canvas.Add(Text(brand, TextLeft + 57, Top + 37, 37, 700));
+        canvas.Add(Text(brand, TextLeft + 57, Top + 37, 37, 900));
     }
 
     internal void Border(string svg)
@@ -55,6 +55,8 @@ internal sealed class ShareCard : IDisposable
     internal void Cover(string svg, int cells = 0)
     {
         var inset = cells == 0 ? 0 : Size / (double)cells;
+        canvas.Add(new XElement(Svg + "rect", new XAttribute("x", Left - 12), new XAttribute("y", Top + 12),
+            new XAttribute("width", Size), new XAttribute("height", Size), new XAttribute("fill", "#15100e")));
         Draw(svg, Left + inset, Top + inset, Size - 2 * inset);
     }
 
@@ -80,8 +82,8 @@ internal sealed class ShareCard : IDisposable
         // Balance the title across two lines. Use a third if the type would be too small.
         var lines = Enumerable.Range(1, words.Length - 1)
             .Select(i => new[] { string.Join(' ', words[..i]), string.Join(' ', words[i..]) })
-            .MinBy(pair => pair.Max(line => TextWidth(line, 700)))!;
-        if (words.Length >= 3 && lines.Any(line => TextWidth(line, 700) * 56 > Measure))
+            .MinBy(pair => pair.Max(line => TextWidth(line, 900)))!;
+        if (words.Length >= 3 && lines.Any(line => TextWidth(line, 900) * 56 > Measure))
             lines = [string.Join(' ', words[..^2]), words[^2], words[^1]];
         Headline(lines, place);
     }
@@ -89,11 +91,11 @@ internal sealed class ShareCard : IDisposable
     internal void Headline(string[] lines, string caption, bool grid = false)
     {
         var width = grid ? 430 : Measure;
-        var size = Math.Min(90, width / lines.Max(line => TextWidth(line, 700)));
+        var size = Math.Min(90, width / lines.Max(line => TextWidth(line, 900)));
         var baseline = 341 - (lines.Length - 1) * size / 2;
         foreach (var line in lines)
         {
-            canvas.Add(Text(line, TextLeft, baseline, size, 700));
+            canvas.Add(Text(line, TextLeft, baseline, size, 900));
             baseline += size;
         }
         var small = Math.Min(36, width / TextWidth(caption, 500));
@@ -101,9 +103,9 @@ internal sealed class ShareCard : IDisposable
     }
 
     private static XElement Text(string text, int x, double y, double size, int weight) =>
-        new(Svg + "text", new XAttribute("x", x), new XAttribute("y", y), new XAttribute("fill", "#17120f"),
-            new XAttribute("font-family", weight >= 600 ? "Arsenal" : "Fixel Text"), new XAttribute("font-weight", weight), new XAttribute("font-size", size),
-            new XAttribute("letter-spacing", size * (weight >= 600 ? -.012 : -.015)), text);
+        new(Svg + "text", new XAttribute("x", x), new XAttribute("y", y), new XAttribute("fill", "#15100e"),
+            new XAttribute("font-family", weight >= 600 ? "Fixel Display" : "Fixel Text"), new XAttribute("font-weight", weight), new XAttribute("font-size", size),
+            new XAttribute("letter-spacing", size * (weight >= 600 ? -.045 : -.015)), text);
 
     private double TextWidth(string text, int weight)
     {
