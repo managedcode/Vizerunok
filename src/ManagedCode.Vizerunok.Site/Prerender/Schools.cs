@@ -15,28 +15,44 @@ internal sealed partial class Edition
 
     private string Map(string home)
     {
+        var located = schools.Where(s => s.Located).ToList();
         var pins = new StringBuilder();
-        var tiles = new StringBuilder();
-        foreach (var school in schools.Where(s => s.Located))
+        var cards = new Dictionary<string, object>(StringComparer.Ordinal);
+        foreach (var school in located)
         {
             var key = school.Key;
-            var title = H(school.Data.Title.In(language));
-            var target = $"href=\"{home}schools/{key}/\" data-school=\"{key}\" data-oblast=\"{Oblast(school.Data)}\" aria-label=\"{title}\"";
-            pins.Append($"<a class=\"pin\" {target} style=\"{Position(school.Data)}\"></a>");
-            tiles.Append($"<a class=\"map-tile\" {target}><img loading=\"lazy\" src=\"{home}schools/{key}.svg\" alt=\"\">{H(school.Label)}</a>");
+            var data = school.Data;
+            var craft = data.Craft.In(language);
+            var place = data.Place.In(language);
+            if (!place.Contains(school.Region, StringComparison.OrdinalIgnoreCase)) place += " · " + school.Region;
+            pins.Append($"<a class=\"pin\" href=\"{home}schools/{key}/\" data-school=\"{key}\" data-oblast=\"{Oblast(data)}\" " +
+                $"aria-label=\"{H(data.Title.In(language))}\" style=\"{Position(data)}\"></a>");
+            cards.Add(key, new
+            {
+                craft,
+                label = school.Label,
+                place,
+                what = data.Usage.In(language) is { Length: > 0 } usage ? usage : data.Description.In(language),
+                old = data.Evidence.Earliest?.Text.In(language),
+                inks = school.Palette.Distinct(StringComparer.OrdinalIgnoreCase),
+            });
         }
+        var words = new
+        {
+            what = T("What it is", "Що це"),
+            where = T("Where", "Де"),
+            old = T("Earliest evidence", "Найдавніше свідчення"),
+            open = T("Full description", "Повний опис"),
+            near = T("Nearby", "Поруч"),
+            close = T("Close", "Закрити"),
+            none = T("The atlas has no ornament from this oblast yet. We add only those with historical evidence.",
+                "З цієї області в атласі ще немає орнаменту. Додаємо лише ті, що мають історичні свідчення."),
+        };
         return $"""
             <div id="map">
-              <div>
-                <div class="land">{Ukraine.Map(language, T("Map of Ukraine with its oblasts", "Мапа України з областями"))}{pins}</div>
-                <p id="map-label">{T("Select a point or a tile to explore its ornament.", "Обери точку на карті або плитку, щоб роздивитися орнамент.")}</p>
-              </div>
-              <div class="map-key">{tiles}</div>
-              <dialog id="near" aria-labelledby="near-title">
-                <div class="dialog-head"><h2 id="near-title">{T("Ornaments nearby", "Орнаменти поруч")}</h2>
-                  <form method="dialog"><button aria-label="{T("Close", "Закрити")}">×</button></form></div>
-                <div class="near-list"></div>
-              </dialog>
+              <div class="land">{Ukraine.Map(language, T("Map of Ukraine with its oblasts", "Мапа України з областями"))}{pins}</div>
+              <p id="map-label">{T("Pick a diamond: the card says what the ornament is, where it comes from and what the earliest evidence of it is.", "Обери ромб: картка скаже, що це за орнамент, звідки він і яке найдавніше свідчення про нього.")}</p>
+              <script id="map-data" type="application/json">{Json(new { words, cards })}</script>
             </div>
             """;
     }

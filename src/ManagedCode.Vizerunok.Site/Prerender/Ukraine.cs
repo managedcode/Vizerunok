@@ -59,7 +59,7 @@ internal static class Ukraine
 
             // The two cities are too small for a name of their own.
             if (o.Code is not ("UA-30" or "UA-40"))
-                names.Append($"<text x=\"{o.X:0.#}\" y=\"{o.Y + 3:0.#}\">{o.Short}</text>");
+                names.Append($"<text data-for=\"{o.Code}\" x=\"{o.X:0.#}\" y=\"{o.Y + 3:0.#}\">{o.Short}</text>");
         }
 
         var river = "M" + string.Join("L", Dnipro.Select(p => Project(p.Longitude, p.Latitude)).Select(p => $"{p.X:0.#} {p.Y:0.#}"));

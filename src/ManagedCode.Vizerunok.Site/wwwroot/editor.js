@@ -117,8 +117,15 @@ export async function start(lang, schools, syncLanguage, fail, resetExample) {
   async function generate(o) {
     const { name, schools: keys, shape, style, figure, roundness, calm, theme, color,
       scheme, grid, variety, arrangement, harmony, ground } = o;
-    const fields = await call("Generate", name, keys, shape, style, figure, roundness, calm, theme, color, uk,
+    const create = chosen => call("Generate", name, chosen, shape, style, figure, roundness, calm, theme, color, uk,
       { scheme, grid, variety, arrangement, harmony, ground });
+    let fields = await create(keys);
+    // A name may lead to an ornament that the atlas does not show: the name then picks one that it does.
+    if (!Object.hasOwn(schools, fields[1])) {
+      const shown = Object.keys(schools);
+      const sum = [...name].reduce((hash, letter) => (hash * 31 + letter.codePointAt(0)) >>> 0, 7);
+      fields = await create([shown[sum % shown.length]]);
+    }
     const [svg, key, story] = fields;
     return { svg, key, story, results: fields.slice(3, 8), scheme: fields[8], grid: fields[9],
       variety: fields[10], arrangement: fields[11], keys: fields.slice(12) };

@@ -34,7 +34,7 @@ jobs:
           grep -Fq "sha256-$(openssl dgst -sha256 -binary vizerunok.wasm | openssl base64 -A)" vizerunok.js
           if grep -Eq 'eval\(|new Function\(' worker.js vizerunok.js; then exit 1; fi
           count="$(find schools -maxdepth 1 -name '*.svg' | wc -l)"
-          test "$count" -ge 36
+          test "$count" -ge 24
           test "$((count % 4))" -eq 0
           test "$count" -eq "$(find schools -mindepth 2 -maxdepth 2 -name index.html | wc -l)"
           for image in schools/*.svg; do

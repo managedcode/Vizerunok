@@ -114,6 +114,17 @@ function home() {
   }
 }
 
+// A click beside a dialog closes it.
+for (const dialog of document.querySelectorAll("dialog")) {
+  const outside = ({ clientX: x, clientY: y, target }) => {
+    const box = dialog.getBoundingClientRect();
+    return target === dialog && (x < box.left || x > box.right || y < box.top || y > box.bottom);
+  };
+  let started = false;
+  dialog.addEventListener("pointerdown", event => { started = outside(event); });
+  dialog.addEventListener("click", event => { if (started && outside(event)) dialog.close(); });
+}
+
 if (!redirect()) {
   if ($("map")) connectMap($("map"));
   if (field) home();

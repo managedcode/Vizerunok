@@ -93,7 +93,8 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
         using var regions = JsonDocument.Parse(File.ReadAllText("Prerender/regions.json"));
         var index = new Dictionary<string, int>(StringComparer.Ordinal);
         foreach (var entry in regions.RootElement.EnumerateObject()) index.Add(entry.Name, index.Count);
-        foreach (var data in Schools.All.OrderBy(s => index[s.Key]))
+        // The atlas shows only ornaments whose age and origin are documented.
+        foreach (var data in Schools.All.Where(s => s.Evidence.Status == "documented").OrderBy(s => index[s.Key]))
         {
             var key = data.Key;
             var region = regions.RootElement.GetProperty(key);
