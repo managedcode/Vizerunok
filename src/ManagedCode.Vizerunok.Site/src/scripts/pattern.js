@@ -16,6 +16,18 @@ export async function generate(call, uk, options) {
     motifs: motifs.split(" "), seamless: seamless === "true", keys };
 }
 
+/** The last pattern of this visit goes from page to page. A reload starts with a new name. */
+export function remember(options) {
+  try { sessionStorage.setItem("pattern", fragment(options)); } catch { /* Storage is optional. */ }
+}
+export function recall() {
+  try {
+    if (performance.getEntriesByType("navigation")[0]?.type === "reload") sessionStorage.removeItem("pattern");
+    const kept = sessionStorage.getItem("pattern");
+    return kept ? new URLSearchParams(kept.slice(1)) : null;
+  } catch { return null; }
+}
+
 /** The address of a pattern: only what differs from the usual. */
 export function fragment({ schools = [], ...options }) {
   const params = new URLSearchParams();

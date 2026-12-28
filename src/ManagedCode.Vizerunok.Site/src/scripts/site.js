@@ -1,4 +1,5 @@
 import { connectMap } from "./map.js";
+import { recall } from "./pattern.js";
 import { home } from "./place.js";
 
 const $ = id => document.getElementById(id);
@@ -50,7 +51,7 @@ function constructor(section) {
   field.oninput = () => draw();
   $("shuffle").onclick = () => { field.value = another(); draw(); };
   window.addEventListener("hashchange", shared);
-  if (!shared()) draw();
+  if (!shared()) draw(recall());
   dress($("shirt"), load);
   if (navigator.modelContext || document.modelContext || window.toolManager) {
     Promise.all([import("./tools.js"), catalog]).then(([{ registerTools }, schools]) => registerTools(
@@ -60,25 +61,35 @@ function constructor(section) {
   }
 }
 
-/** Brings a 3D shirt to life when it is about to be seen. */
+/** Brings a 3D shirt to life when it is about to be seen, or as soon as the visitor makes a pattern. */
 function dress(shirt, wardrobe) {
-  const near = new IntersectionObserver(([entry]) => {
-    if (!entry.isIntersecting) return;
+  let begun = false;
+  const start = () => {
+    if (begun) return;
+    begun = true;
     near.disconnect();
+    document.removeEventListener("pattern", start);
     Promise.all([wardrobe(), import("./shirt.js")]).then(([ui, module]) => module.mount(shirt, ui))
       .catch(() => { shirt.dataset.failed = ""; });
-  }, { rootMargin: "600px" });
+  };
+  const near = new IntersectionObserver(entries => { if (entries.at(-1).isIntersecting) start(); }, { rootMargin: "600px" });
   near.observe(shirt);
+  document.addEventListener("pattern", start);
 }
 
-/** The shirt of the first page first wears a real ornament, then the pattern of the visitor. */
+/** The shirt of the first page wears what lies on the cloth. Without the generator it shows a real ornament. */
 function model(shirt, maker) {
-  const [link] = shuffled([...shirt.querySelectorAll(".worn a")]);
-  link.hidden = false;
-  document.addEventListener("pattern", () => { link.hidden = true; }, { once: true });
   dress(shirt, async () => {
-    const [ui, svg] = await Promise.all([maker, fetch(link.dataset.strip).then(r => r.ok ? r.text() : Promise.reject(new Error(link.dataset.strip)))]);
-    return { drawing: () => ui.drawing() ?? { options: {} }, repeat: async options => ui.drawing() ? ui.make(options) : { svg } };
+    try {
+      const ui = await maker;
+      await ui.finished();
+      return ui;
+    } catch {
+      const [link] = shuffled([...shirt.querySelectorAll(".worn a")]);
+      link.hidden = false;
+      const svg = await (await fetch(link.dataset.strip)).text();
+      return { drawing: () => ({ svg }) };
+    }
   });
 }
 

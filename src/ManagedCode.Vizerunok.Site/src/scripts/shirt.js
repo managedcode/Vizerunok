@@ -3,7 +3,6 @@ import {
   InterleavedBufferAttribute, Mesh, MeshDepthMaterial, MeshPhysicalMaterial, PCFSoftShadowMap, PerspectiveCamera,
   RepeatWrapping, RGBADepthPacking, Scene, SRGBColorSpace, TextureLoader, Vector2, WebGLRenderer
 } from "three";
-import { automatic } from "./designer.js";
 import { picture, svgUrl } from "./render.js";
 
 // Where the embroidery lies in the 200 × 200 cm cutting sheet: left, top, width, height, size of one motif (cm), which motif.
@@ -60,15 +59,16 @@ const near = (color, other, much) => Math.abs(luminance(color) - luminance(other
 async function thread(svg, linen) {
   const root = new DOMParser().parseFromString(svg, "image/svg+xml").documentElement;
   const paper = root.querySelector(":scope > path"), ground = paper.getAttribute("fill");
-  paper.remove();
-  const uses = [...root.querySelectorAll(":scope > use")], motifs = [...new Set(uses.map(use => use.getAttribute("href")))];
-  uses.forEach((use, i) => {
-    if (i >= motifs.length) return use.remove();
-    use.setAttribute("href", motifs[i]);
-    use.setAttribute("transform", "translate(" + (12 + 24 * i) + " 12)");
+  // The motifs of the very pattern on the cloth, each once. A pattern of one motif has no list of them.
+  const uses = new Map([...root.querySelectorAll("use")].map(use => [use.getAttribute("href"), use]).filter(([id]) => /m\d+$/.test(id)));
+  const pieces = uses.size ? [...uses.keys()].sort().map(id => uses.get(id)) : [root.querySelector(":scope > g")];
+  for (const node of [...root.children]) if (node.tagName !== "defs") node.remove();
+  pieces.forEach((piece, i) => {
+    piece.setAttribute("transform", "translate(" + (12 + 24 * i) + " 12)");
+    root.append(piece);
   });
-  root.setAttribute("viewBox", "0 0 " + 24 * motifs.length + " 24");
-  root.setAttribute("width", CELL * motifs.length);
+  root.setAttribute("viewBox", "0 0 " + 24 * pieces.length + " 24");
+  root.setAttribute("width", CELL * pieces.length);
   root.setAttribute("height", CELL);
   const painted = [...root.querySelectorAll("[fill^='#'],[stroke^='#']")];
   const inks = [ground, ...painted.map(node => node.getAttribute("fill"))].filter(c => c?.startsWith("#"));
@@ -84,7 +84,26 @@ async function thread(svg, linen) {
     }
   }
   const url = svgUrl(new XMLSerializer().serializeToString(root));
-  try { return { image: await picture(url, ""), motifs: motifs.length, spare }; } finally { URL.revokeObjectURL(url); }
+  try {
+    const image = await picture(url, "");
+    return { image, motifs: rich(image, pieces.length, linen), spare };
+  } finally { URL.revokeObjectURL(url); }
+}
+
+/** The motifs with enough thread in them. One of thin lines alone would look like a ladder on a sleeve. */
+function rich(image, count, linen) {
+  const size = 60, small = sheet(size), ctx = small.getContext("2d", { willReadFrequently: true });
+  const bare = [1, 3, 5].map(at => parseInt(linen.slice(at, at + 2), 16));
+  const thread = Array.from({ length: count }, (_, motif) => {
+    ctx.clearRect(0, 0, size, size);
+    ctx.drawImage(image, motif * CELL, 0, CELL, CELL, 0, 0, size, size);
+    const { data } = ctx.getImageData(0, 0, size, size);
+    let sewn = 0;
+    for (let i = 0; i < data.length; i += 4) sewn += data[i + 3] > 128 && bare.some((c, j) => Math.abs(data[i + j] - c) > 40);
+    return sewn / size / size;
+  });
+  const enough = Math.min(.22, Math.max(...thread) * .6);
+  return thread.flatMap((share, motif) => share >= enough ? [motif] : []);
 }
 
 function sheet(size) {
@@ -99,7 +118,7 @@ function embroider(canvas, cut, art, linen) {
   ctx.scale(k, k);
   const { image, motifs, spare } = art;
   const edge = (x, y, width, height) => { ctx.fillStyle = spare; ctx.fillRect(x, y, width, height); };
-  const tile = (motif, x, y, size) => ctx.drawImage(image, motif % motifs * CELL, 0, CELL, CELL, x, y, size, size);
+  const tile = (motif, x, y, size) => ctx.drawImage(image, motifs[motif % motifs.length] * CELL, 0, CELL, CELL, x, y, size, size);
   function inside(x, y, width, height, draw) {
     ctx.save();
     ctx.beginPath();
@@ -262,9 +281,7 @@ export function mount(section, ui) {
     if (!drawing) return;
     const wear = chosen("garment"), linen = chosen("linen");
     models[wear] ??= model(wear);
-    const [{ geometry, scale }, { svg }, [flax, relief]] = await Promise.all([models[wear],
-      ui.repeat({ ...drawing.options, ...automatic, shape: "strip", scheme: "repeat", grid: 1, variety: 3 }), scans]);
-    const art = await thread(svg, linen);
+    const [{ geometry, scale }, art, [flax, relief]] = await Promise.all([models[wear], thread(drawing.svg, linen), scans]);
     if (id !== version) return;
     if (!uniforms.flax.value) { uniforms.flax.value = flax; cloth.normalMap = relief; cloth.needsUpdate = true; }
     const other = kind !== wear;
@@ -368,6 +385,6 @@ export function mount(section, ui) {
   section.addEventListener("change", sew);
   document.addEventListener("pattern", sew);
   new ResizeObserver(fit).observe(canvas);
-  new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; run(); }).observe(canvas);
+  new IntersectionObserver(entries => { visible = entries.at(-1).isIntersecting; run(); }).observe(canvas);
   return sew();
 }

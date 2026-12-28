@@ -24,16 +24,3 @@ export function engine(onReady, onFailure) {
   });
 }
 
-
-export async function download(drawing, call, png) {
-  const { options, svg, story, canvas } = drawing;
-  const stem = Array.from(options.name.replace(/[^\p{L}\p{N}_-]/gu, "-")).slice(0, 48).join("") + "-" + options.shape;
-  const file = png
-    ? await new Promise(resolve => canvas.toBlob(resolve))
-    : new Blob([await call("Bundle", stem, svg, story)], { type: "application/zip" });
-  const link = document.createElement("a");
-  link.href = URL.createObjectURL(file);
-  link.download = stem + (png ? ".png" : ".zip");
-  link.click();
-  setTimeout(() => URL.revokeObjectURL(link.href), 30000);
-}

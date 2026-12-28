@@ -92,6 +92,9 @@ export async function connectMap(map) {
 
   function fill(content) {
     card.replaceChildren(element("div", "paper", ...content), closeButton());
+    // On a phone the shelf is one long row: the chosen piece comes to its middle.
+    const chosen = card.querySelector('.shelf-of [aria-pressed="true"]'), shelf = chosen?.parentElement;
+    if (shelf) shelf.scrollLeft = chosen.offsetLeft - shelf.offsetLeft - (shelf.clientWidth - chosen.offsetWidth) / 2;
   }
 
   function show(target, keep = false) {

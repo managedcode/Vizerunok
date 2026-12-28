@@ -1,6 +1,7 @@
 import { shareCards } from "./card.js";
-import { download, engine } from "./engine.js";
-import { fragment, generate, lot, surprise, defaults } from "./pattern.js";
+import { engine } from "./engine.js";
+import { download } from "./files.js";
+import { defaults, fragment, generate, lot, recall, remember, surprise } from "./pattern.js";
 import { home } from "./place.js";
 import { latest, preview, render } from "./render.js";
 
@@ -14,13 +15,13 @@ export function studio(section) {
   const chosen = group => section.querySelector(`[name=${group}]:checked`).value;
   const error = () => { status.textContent = status.dataset.error; };
   const share = shareCards();
-  let turn = Number(section.dataset.first), number = lot(), module, drawing, timer;
+  let turn = Number(section.dataset.first), number = lot(), kept = null, module, drawing, timer;
 
   const wake = () => module ??= new Promise((resolve, reject) => {
     const call = engine(() => resolve(call), () => reject(new Error("WebAssembly")));
   });
   const make = async options => generate(await wake(), uk, options);
-  const request = () => chosen("way") === "name"
+  const request = () => kept ? kept : chosen("way") === "name"
     ? { ...defaults, schools: [], name: field.value.trim() || names[turn][0] }
     : surprise(number, chosen("mix"), chosen("subject"));
 
@@ -44,6 +45,16 @@ export function studio(section) {
       link.append(picture, (own ? $("parts").dataset.own + " " : "") + places[key][0]);
       item.append(link);
       return item;
+    }));
+  }
+
+  /** Why it is so, in plain words. The full text with the sources goes into the archive. */
+  function explain(story) {
+    const [, about, layout] = story.split("\n\n");
+    $("why").replaceChildren(...[about, layout].map(text => {
+      const paragraph = document.createElement("p");
+      paragraph.textContent = text.replaceAll("\n", " ");
+      return paragraph;
     }));
   }
 
@@ -79,6 +90,8 @@ export function studio(section) {
     show(now);
     origins(now.keys);
     parts(now.motifs);
+    explain(now.story);
+    remember(now.options);
     $("customise").href = home + "create/" + fragment(now.options);
     section.dataset.ready = "";
     document.dispatchEvent(new CustomEvent("pattern", { detail: { name: now.options.name, key: now.key, land: places[now.key][2] } }));
@@ -98,7 +111,9 @@ export function studio(section) {
     if (!drawing) update();
   });
 
-  field.oninput = update;
+  const changed = () => { kept = null; update(); };
+
+  field.oninput = changed;
   field.onfocus = () => {
     wake().catch(error);
     // On a phone the field and the cloth stay together above the keyboard.
@@ -108,28 +123,26 @@ export function studio(section) {
   $("shuffle").onclick = () => {
     turn = (turn + 1 + Math.floor(Math.random() * (names.length - 1))) % names.length;
     field.value = names[turn][0];
-    update();
+    changed();
   };
   const again = () => {
     number = lot();
     section.querySelector("[name=way][value=chance]").checked = true;
-    update();
+    changed();
   };
   for (const button of section.querySelectorAll(".again")) button.onclick = again;
-  section.addEventListener("change", ({ target }) => { if (target.type === "radio") update(); });
-  for (const button of section.querySelectorAll(".save")) button.onclick = async () => download(await finished(), null, true).catch(error);
-  $("with-story").onclick = async () => download(await finished(), await wake(), false).catch(error);
+  section.addEventListener("change", ({ target }) => { if (target.type === "radio") changed(); });
+  for (const button of section.querySelectorAll("[data-save]")) button.onclick = async () => download(await finished(), button.dataset.save).catch(error);
   $("share-button").onclick = async () => {
     const { options, title, canvas } = await finished();
     share({ name: options.name, title, picture: canvas });
   };
-  $("try-on").onclick = () => { if (!drawing) update(); };
 
   // The module comes when half of the cloth has been in sight for a moment.
   let pause;
-  const seen = new IntersectionObserver(([entry]) => {
+  const seen = new IntersectionObserver(entries => {
     clearTimeout(pause);
-    if (entry.isIntersecting) pause = setTimeout(() => { seen.disconnect(); wake().catch(() => { module = undefined; }); }, 700);
+    if (entries.at(-1).isIntersecting) pause = setTimeout(() => { seen.disconnect(); wake().catch(() => { module = undefined; }); }, 700);
   }, { threshold: .5 });
   if (!navigator.connection?.saveData) seen.observe(stage);
 
@@ -142,5 +155,20 @@ export function studio(section) {
   watch.observe(stage);
   watch.observe($("deeds"));
 
-  return { make, drawing: () => drawing };
+  // The pattern made a page ago is still on the cloth.
+  const last = recall();
+  if (last) {
+    const { school, ...options } = Object.fromEntries(last), surprising = /^№ (\d+)$/.exec(options.name);
+    for (const key of ["grid", "variety", "roundness", "calm"]) if (key in options) options[key] = Number(options[key]);
+    if ("invent" in options) options.invent = options.invent === "true";
+    kept = { ...defaults, ...options, shape: "cover", schools: school?.split(/[ +]/) ?? [] };
+    if (surprising) {
+      number = Number(surprising[1]);
+      section.querySelector("[name=way][value=chance]").checked = true;
+      for (const group of ["mix", "subject"]) section.querySelector(`[name=${group}][value=${kept[group]}]`).checked = true;
+    } else field.value = kept.name;
+    update();
+  }
+
+  return { finished, drawing: () => drawing };
 }

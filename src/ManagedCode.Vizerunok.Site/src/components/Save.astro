@@ -1,0 +1,12 @@
+---
+// The pattern as a picture, as a drawing, or both with the explanation.
+import { edition } from "../lib/site.js";
+const { lang } = Astro.props;
+const { t } = edition(lang);
+---
+<div class="save" role="group" aria-label={t("Download", "Завантажити")}>
+  <b aria-hidden="true">{t("Download", "Завантажити")}</b>
+  <button type="button" data-save="png">PNG</button>
+  <button type="button" data-save="svg">SVG</button>
+  <button type="button" data-save="zip" title={t("PNG, SVG and the explanation in one archive", "PNG, SVG і пояснення в одному архіві")}>{t("All in ZIP", "Усе в ZIP")}</button>
+</div>

@@ -1,6 +1,7 @@
 ---
 import { edition, json } from "../lib/site.js";
 import Chances from "./Chances.astro";
+import Save from "./Save.astro";
 import ShareCard from "./ShareCard.astro";
 const { lang } = Astro.props;
 const { t, home, names, samples, schools, find, lands } = edition(lang);
@@ -35,17 +36,20 @@ const first = find(samples[0]);
   <div class="about-it">
     <p class="origins">{t("Ornament", "Орнамент")}: <span id="origins"><a href={`${home}schools/${first.key}/`}>{first.title}</a>, {homeOf(first.key)}</span></p>
     <div id="deeds" class="deeds">
-      <button type="button" class="save solid">{t("Download", "Завантажити")}</button>
+      <Save {lang} />
       <button type="button" id="share-button" class="quiet">{t("Card to share", "Картка для друзів")}</button>
       <a id="try-on" href="#model" class="quiet">{t("Try it on", "Приміряти")}</a>
     </div>
     <details>
+      <summary>{t("Read why it is so", "Прочитати пояснення")}</summary>
+      <div id="why" class="why"></div>
+    </details>
+    <details>
       <summary>{t("What it is made of", "З чого складено")}</summary>
       <ul id="parts" data-own={t("After:", "За мотивом:")}></ul>
-      <button type="button" id="with-story" class="plain">{t("Download SVG with the explanation", "Завантажити SVG з поясненням")}</button>
     </details>
   </div>
-  <div id="handy" class="handy"><button type="button" class="save solid">{t("Download", "Завантажити")}</button><button type="button" class="again quiet" aria-label={t("A surprise", "Навмання")}>↻</button></div>
+  <div id="handy" class="handy"><button type="button" data-save="png" class="solid">{t("Download", "Завантажити")}</button><button type="button" class="again quiet" aria-label={t("A surprise", "Навмання")}>↻</button></div>
   <ShareCard {lang} />
   <script is:inline id="names" type="application/json" set:html={json({ names: people, places })} />
   <script is:inline define:vars={{ home }}>

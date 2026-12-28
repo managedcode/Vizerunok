@@ -1,18 +1,17 @@
 ---
-// A window of the constructor: the pattern itself on one side, the choice on the other, the buttons below.
+// A choice of the constructor: a tab beside the cloth on a wide screen, a sheet under it on a phone.
 import { edition } from "../lib/site.js";
 const { lang, id, title, lead } = Astro.props;
 const { t } = edition(lang);
 ---
-<dialog id={id} class="bench" aria-labelledby={id + "-title"}>
-  <div class="bench-view"><canvas class="live" width="900" height="900" aria-hidden="true"></canvas></div>
+<section id={id} class="bench by-hand" aria-labelledby={id + "-title"} hidden>
   <div class="bench-body">
     <h2 id={id + "-title"} tabindex="-1">{title}</h2>
     {lead && <p>{lead}</p>}
     <slot />
   </div>
-  <form method="dialog" class="bench-foot">
-    <button class="quiet" value="cancel">{t("Cancel", "Скасувати")}</button>
-    <button class="solid" value="done">{t("Done", "Готово")}</button>
-  </form>
-</dialog>
+  <div class="bench-foot">
+    <button type="button" class="quiet" data-end="cancel">{t("Cancel", "Скасувати")}</button>
+    <button type="button" class="solid" data-end="done">{t("Done", "Готово")}</button>
+  </div>
+</section>

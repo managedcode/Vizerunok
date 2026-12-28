@@ -1,9 +1,14 @@
 ---
 import { edition, json } from "../lib/site.js";
 import Bench from "./Bench.astro";
+import Chances from "./Chances.astro";
+import Save from "./Save.astro";
 import ShareCard from "./ShareCard.astro";
 const { lang } = Astro.props;
 const { t, names, palettes, home } = edition(lang);
+// Palettes with pink in them wait at the end.
+const last = ["managedcode", "managedcodesoft", "carpathianforest", "cherryorchard", "kyivneon", "saltlakes"];
+const themes = [...palettes.filter(p => !last.includes(p.key)), ...palettes.filter(p => last.includes(p.key))];
 
 const square = "M5 5H23V23H5Z";
 const figures = [
@@ -18,8 +23,9 @@ const shapes = [
   ["strip", t("Strip", "Смуга"), "M2 11H26V17H2Z", t("A long band: for a towel, a ribbon or the top of a page.", "Довга смуга: на рушник, стрічку чи верх сторінки.")],
   ["tile", t("Tile", "Плитка"), "M4 4H24V24H4ZM14 4V24M4 14H24", t("One piece that repeats without seams: for cloth, paper or a background.", "Шматок, що повторюється без швів: на тканину, папір чи тло.")],
 ];
+const figure = { label: t("Figures in the pattern", "Фігури у візерунку") }, format = t("Format of the picture", "Формат картинки");
 const steps = [
-  ["choose", t("Ornament", "Орнамент"), "chosen-name"], ["palette", t("Colours", "Барви"), "palette-name"], ["design", t("Tile", "Плитка"), "design-name"],
+  ["choose", t("Ornament", "Орнамент"), "chosen-name", "ornaments"], ["palette", t("Colours", "Барви"), "palette-name", "palettes"], ["design", t("Layout", "Розклад"), "design-name", "designer"],
 ];
 // Where the colours lie on the wheel: the picture of each harmony.
 const harmonies = [
@@ -28,7 +34,7 @@ const harmonies = [
 ];
 const spot = (angle: number) => ({ cx: 17 + 13 * Math.sin(angle * Math.PI / 180), cy: 17 - 13 * Math.cos(angle * Math.PI / 180) });
 const moods = [["light", t("Major", "Мажор")], ["dark", t("Minor", "Мінор")], ["primary", t("Loud", "Гучно")]];
-const usual = ["", t("As usual", "Як заведено")];
+const usual = ["", t("As it is", "Як є")];
 const designs = [
   ["scheme", t("How to build it", "Як його скласти"), [["repeat", t("Same motif in a grid", "Однакові в сітці")], ["bands", t("In bands, like a towel", "Смугами, як на рушнику")],
     ["medallion", t("One large in the middle", "Один великий посередині")], ["radial", t("Rays from the middle", "Променями від середини")], ["axis", t("Like a tree, in two halves", "Деревом, на дві половини")]]],
@@ -56,77 +62,78 @@ const designs = [
         <label><input type="radio" name="way" value="hand"><span>{t("Customise", "Кастомізувати")}</span></label>
       </div>
       <p class="by-name">{t("The name itself picks the ornament and its layout. The same name always gives the same pattern:", "Ім’я саме добирає орнамент і його побудову. Те саме ім’я завжди дає той самий візерунок:")} <b id="by-name"></b></p>
-      {steps.map(([id, label, value]) => (
-        <button type="button" id={id} class="step by-hand" aria-haspopup="dialog">
+      <div class="steps by-hand">{steps.map(([id, label, value, panel]) => (
+        <button type="button" id={id} class="step" aria-expanded="false" aria-controls={panel}>
           {id === "choose" && <span id="chosen" class="face"></span>}
           {id === "palette" && <span id="colors-row" class="face inks"></span>}
           {id === "design" && <canvas id="design-face" class="face" width="144" height="144"></canvas>}
-          <span class="step-text"><small>{label}</small><b id={value}></b></span><em>{t("Change", "Змінити")}</em>
+          <span>{label}</span><b id={value}></b>
         </button>
-      ))}
-      <div class="sliders by-hand">
-        <label><span>{t("Sharper", "Гостріше")}</span><span>{t("Rounder", "Округліше")}</span><input id="roundness" type="range" min="0" max="100" value="0"></label>
-        <label><span>{t("Simpler", "Простіше")}</span><span>{t("Richer", "Багатше")}</span><input id="richness" type="range" min="0" max="100" value="100"></label>
-      </div>
-      <div class="pickers">
-        {[["figure", t("Figures in the pattern", "Фігури у візерунку"), figures], ["shape", t("Format of the picture", "Формат картинки"), shapes]].map(([group, label, items]) => (
-          <div role="radiogroup" aria-label={label} class:list={["icons", { "by-hand": group === "figure" }]}><b aria-hidden="true">{label}</b>
-            {items.map(([key, title, path, use]) => <label><input type="radio" name={group} value={key} data-use={use} checked={key === "any" || key === "cover"}><span><svg viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg>{title}</span></label>)}
+      ))}</div>
+      <Bench {lang} id="ornaments" title={t("Choose an ornament", "Обери орнамент")} lead={t("The name can choose, or take up to three yourself.", "Хай обере ім’я або візьми сам до трьох.")}>
+        <button type="button" id="auto" class="auto" aria-pressed="true"><b>{t("Let the name choose", "Нехай обере ім’я")}</b><span>{t("Every name leads to its own ornament", "Кожне ім’я веде до свого орнаменту")}</span></button>
+        <Chances {lang} usual={["one", "any"]} />
+        <div id="picker" data-historical={t("Historical", "Історичні")} data-modern={t("Modern", "Сучасні")}></div>
+      </Bench>
+
+      <Bench {lang} id="palettes" title={t("Choose the colours", "Обери барви")}>
+        <div class="tabs">
+          <button type="button" aria-pressed="true" id="named">{t("Ready palettes", "Готові палітри")}</button>
+          <button type="button" aria-pressed="false" id="custom">{t("My own colour", "Мій колір")}</button>
+        </div>
+        <div id="themes">{themes.map(p => <button type="button" value={p.key} aria-pressed={String(p.key === "traditional")} data-inks={p.inks.join(" ")}><span class="inks"></span>{p.name}</button>)}</div>
+        <div id="generate" hidden>
+          <div class="wheel">
+            <div class="disc"><canvas id="wheel" width="560" height="560"></canvas><i class="knob side" hidden></i><i class="knob side" hidden></i>
+              <button type="button" class="knob" id="knob" role="slider" aria-valuemin="0" aria-valuemax="359" aria-label={t("Colour: arrow keys turn it", "Колір: крути стрілками")}></button></div>
+            <div class="wheel-side">
+              <label class="hex"><span>{t("Paste a colour", "Встав колір")}</span><input id="hex" maxlength="7" value="#195bbb" spellcheck="false" autocomplete="off"></label>
+              <label class="turn-light"><span>{t("Darker", "Темніше")}</span><span>{t("Lighter", "Світліше")}</span><input id="light" type="range" min="22" max="78" value="42"></label>
+              <span id="own-inks" class="inks"></span>
+            </div>
           </div>
+          <fieldset class="choice"><legend>{t("How many colours", "Скільки кольорів")}</legend>
+            {harmonies.map(([value, label, angles]) => <label><input type="radio" name="count" value={value} checked={value === "monochrome"}><span>
+              <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="13"/>{angles.map((a, i) => <circle class="dot" {...spot(a)} r={i ? 3.6 : 5}/>)}</svg>{label}</span></label>)}
+          </fieldset>
+          <fieldset class="choice moods"><legend>{t("Mood", "Настрій")}</legend>
+            {moods.map(([value, label]) => <label><input type="radio" name="mood" value={value} checked={value === "light"}><span><i class={value}></i>{label}</span></label>)}
+          </fieldset>
+          <p id="adjustment" role="status"></p>
+        </div>
+      </Bench>
+
+      <Bench {lang} id="designer" title={t("Lay it out", "Розклади мотиви")}>
+        {designs.map(([key, heading, items]) => (
+          <fieldset id={key} class="samples-row"><legend>{heading}</legend>
+            <div class:list={[{ chips: key === "grid" || key === "variety" }]}>
+              {[usual, ...items].map(([value, label]) => <label><input name={key} value={value} type="radio" checked={!value}><span>{!["grid", "variety"].includes(key) && <canvas width="240" height="240" aria-hidden="true"></canvas>}{label}</span></label>)}
+            </div></fieldset>
         ))}
+        <div class="sliders">
+          <label><span>{t("Sharper", "Гостріше")}</span><span>{t("Rounder", "Округліше")}</span><input id="roundness" type="range" min="0" max="100" value="0"></label>
+          <label><span>{t("Simpler", "Простіше")}</span><span>{t("Richer", "Багатше")}</span><input id="richness" type="range" min="0" max="100" value="100"></label>
+        </div>
+        <div role="radiogroup" aria-label={figure.label} class="icons"><b aria-hidden="true">{figure.label}</b>
+          {figures.map(([key, title, path]) => <label><input type="radio" name="figure" value={key} checked={key === "any"}><span><svg viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg>{title}</span></label>)}
+        </div>
+        <label class="natural"><input type="checkbox" id="natural">{t("Show stitches and brush strokes", "Показати стібки й мазки")}</label>
+      </Bench>
+      <div class="pickers">
+        <div role="radiogroup" aria-label={format} class="icons"><b aria-hidden="true">{format}</b>
+          {shapes.map(([key, title, path, use]) => <label><input type="radio" name="shape" value={key} data-use={use} checked={key === "cover"}><span><svg viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg>{title}</span></label>)}
+        </div>
         <p id="use" aria-live="polite">{shapes[0][3]}</p>
-        <label class="natural by-hand"><input type="checkbox" id="natural">{t("Show stitches and brush strokes", "Показати стібки й мазки")}</label>
       </div>
       <fieldset id="actions" disabled>
-        <button type="button" id="download" class="solid">{t("Download", "Завантажити")}</button>
+        <Save {lang} />
         <button type="button" id="share-button" class="quiet">{t("Card to share", "Картка для друзів")}</button>
-        <button type="button" id="png" class="plain">PNG</button>
-        <button type="button" id="link" class="plain">{t("Copy link", "Копіювати посилання")}</button>
+        <button type="button" id="link" class="quiet">{t("Copy link", "Посилання")}</button>
         <label id="tiling" hidden><input type="checkbox" id="repeat">{t("Show it repeated", "Показати повтор")}</label>
       </fieldset>
     </form>
   </div>
   <div class="maker-view"><div id="result"><img src={home + "cover.svg"} alt={names[0]}></div></div>
-
-  <Bench {lang} id="ornaments" title={t("Choose an ornament", "Обери орнамент")} lead={t("One, or a mix of up to three. The first one sets the layout and the colours.", "Один або суміш до трьох. Перший задає побудову й барви.")}>
-    <button type="button" id="auto" class="auto" aria-pressed="true"><b>{t("Let the name choose", "Нехай обере ім’я")}</b><span>{t("Every name leads to its own ornament", "Кожне ім’я веде до свого орнаменту")}</span></button>
-    <div id="picker" data-historical={t("Historical", "Історичні")} data-modern={t("Modern", "Сучасні")}></div>
-  </Bench>
-
-  <Bench {lang} id="palettes" title={t("Choose the colours", "Обери барви")}>
-    <div class="tabs">
-      <button type="button" aria-pressed="true" id="named">{t("Ready palettes", "Готові палітри")}</button>
-      <button type="button" aria-pressed="false" id="custom">{t("My own colour", "Мій колір")}</button>
-    </div>
-    <div id="themes">{palettes.map(p => <button type="button" value={p.key} aria-pressed={String(p.key === "traditional")} data-inks={p.inks.join(" ")}><span class="inks"></span>{p.name}</button>)}</div>
-    <div id="generate" hidden>
-      <div class="wheel">
-        <div class="disc"><canvas id="wheel" width="560" height="560"></canvas><i class="knob side" hidden></i><i class="knob side" hidden></i>
-          <button type="button" class="knob" id="knob" role="slider" aria-valuemin="0" aria-valuemax="359" aria-label={t("Colour: arrow keys turn it", "Колір: крути стрілками")}></button></div>
-        <div class="wheel-side">
-          <label class="hex"><span>{t("Paste a colour", "Встав колір")}</span><input id="hex" maxlength="7" value="#195bbb" spellcheck="false" autocomplete="off"></label>
-          <label class="turn-light"><span>{t("Darker", "Темніше")}</span><span>{t("Lighter", "Світліше")}</span><input id="light" type="range" min="22" max="78" value="42"></label>
-          <span id="own-inks" class="inks"></span>
-        </div>
-      </div>
-      <fieldset class="choice"><legend>{t("How many colours", "Скільки кольорів")}</legend>
-        {harmonies.map(([value, label, angles]) => <label><input type="radio" name="count" value={value} checked={value === "monochrome"}><span>
-          <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="13"/>{angles.map((a, i) => <circle class="dot" {...spot(a)} r={i ? 3.6 : 5}/>)}</svg>{label}</span></label>)}
-      </fieldset>
-      <fieldset class="choice moods"><legend>{t("Mood", "Настрій")}</legend>
-        {moods.map(([value, label]) => <label><input type="radio" name="mood" value={value} checked={value === "light"}><span><i class={value}></i>{label}</span></label>)}
-      </fieldset>
-      <p id="adjustment" role="status"></p>
-    </div>
-  </Bench>
-
-  <Bench {lang} id="designer" title={t("Build the tile", "Склади плитку")} lead={t("Every picture below is your pattern built another way.", "Кожна картинка нижче — твій візерунок, складений інакше.")}>
-    {designs.map(([key, heading, items]) => (
-      <fieldset id={key} class="samples-row"><legend>{heading}</legend><div>
-        {[usual, ...items].map(([value, label]) => <label><input name={key} value={value} type="radio" checked={!value}><span><canvas width="240" height="240" aria-hidden="true"></canvas>{label}</span></label>)}
-      </div></fieldset>
-    ))}
-  </Bench>
 
   <ShareCard {lang} />
   <script is:inline id="names" type="application/json" set:html={json(names)} />

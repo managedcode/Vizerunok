@@ -1,14 +1,13 @@
 ---
 // What a surprise is made of: one style or several, and what is drawn.
 import { edition } from "../lib/site.js";
-const { lang } = Astro.props;
+const { lang, usual = ["blend", "any"] } = Astro.props;
 const { t } = edition(lang);
 const rows = [
   ["mix", t("Styles", "Стилі"), [["one", t("One style", "Один стиль")], ["blend", t("A blend", "Суміш")], ["free", t("Invented", "Вільно")]]],
   ["subject", t("What is drawn", "Що намальовано"), [["any", t("Anything", "Усе")], ["geometric", t("Geometry", "Геометрія")], ["plants", t("Plants", "Рослини")], ["animals", t("Animals", "Тварини")], ["things", t("Things", "Речі")]]],
 ];
-const usual = ["blend", "any"];
 ---
-{rows.map(([group, label, items]) => <div class="chips" role="radiogroup" aria-label={label}>
+{rows.map(([group, label, items]) => <div class={"chips " + group} role="radiogroup" aria-label={label}>
   {items.map(([value, title]) => <label><input type="radio" name={group} value={value} checked={usual.includes(value)}><span>{title}</span></label>)}
 </div>)}

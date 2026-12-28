@@ -42,13 +42,13 @@ function stripes(host, inks) {
   });
 }
 
-export function palettePicker(call, uk, change, open) {
-  const dialog = $("palettes"), disc = dialog.querySelector(".disc"), wheel = $("wheel");
+export function palettePicker(call, uk, change) {
+  const panel = $("palettes"), disc = panel.querySelector(".disc"), wheel = $("wheel");
   const knob = $("knob"), sides = [...disc.querySelectorAll(".side")], hex = $("hex"), light = $("light");
   let current, inks = null, colour = fromHex("#195bbb"), painted;
-  const radio = name => dialog.querySelector('[name="' + name + '"]:checked').value;
+  const radio = name => panel.querySelector('[name="' + name + '"]:checked').value;
   const pick = (name, value) => {
-    const input = dialog.querySelector('[name="' + name + '"][value="' + value + '"]');
+    const input = panel.querySelector('[name="' + name + '"][value="' + value + '"]');
     if (input) input.checked = true;
   };
 
@@ -99,7 +99,7 @@ export function palettePicker(call, uk, change, open) {
 
   const mix = latest(async primary => {
     const best = await choose(primary, radio("count"), radio("mood"));
-    if (!best || !dialog.open) return;
+    if (!best || panel.hidden) return;
     inks = best.inks;
     stripes($("own-inks"), inks);
     $("adjustment").textContent = best.caption;
@@ -121,7 +121,7 @@ export function palettePicker(call, uk, change, open) {
   }
   $("custom").onclick = () => { tab(true); apply(); };
   $("named").onclick = () => tab(false);
-  $("palette").onclick = () => {
+  panel.addEventListener("open", () => {
     if (current?.color) {
       colour = fromHex(current.color);
       hex.value = current.color;
@@ -131,8 +131,7 @@ export function palettePicker(call, uk, change, open) {
       if (inks) stripes($("own-inks"), inks);
     }
     tab(!!current?.color);
-    open(dialog);
-  };
+  });
   for (const button of buttons) {
     button.onclick = () => { inks = null; change({ theme: button.value, color: "", harmony: "", ground: "" }); };
   }
@@ -165,7 +164,7 @@ export function palettePicker(call, uk, change, open) {
     colour = fromHex("#" + full.toLowerCase());
     apply(true);
   };
-  for (const input of dialog.querySelectorAll('[name="count"],[name="mood"]')) input.onchange = () => apply();
+  for (const input of panel.querySelectorAll('[name="count"],[name="mood"]')) input.onchange = () => apply();
 
   function update(options, traditional) {
     current = options;

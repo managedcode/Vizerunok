@@ -37,9 +37,9 @@ async function sample(canvas, svg) {
   }
 }
 
-/** Every choice in this window is a picture of the same pattern, built in that way. */
-export function designer(generate, change, open) {
-  const dialog = $("designer");
+/** Every choice of the layout is a picture of the same pattern, built in that way. */
+export function designer(generate, change) {
+  const panel = $("designer");
   let drawing, version = 0;
   function selection(key, value) {
     const { options, scheme } = drawing;
@@ -52,7 +52,7 @@ export function designer(generate, change, open) {
   }
   async function show() {
     const id = ++version;
-    if (!drawing || !dialog.open) return;
+    if (!drawing || panel.hidden) return;
     const { options } = drawing;
     const jobs = [];
     for (const key of Object.keys(automatic)) {
@@ -61,20 +61,21 @@ export function designer(generate, change, open) {
         const next = { ...options, ...selection(key, input.value) };
         input.checked = input.value === String(options[key] || "");
         input.disabled = input.parentElement.hidden = !valid(next);
-        if (!input.disabled && !$(key).hidden) jobs.push([input.parentElement.querySelector("canvas"), next]);
+        const canvas = input.parentElement.querySelector("canvas");
+        if (canvas && !input.disabled && !$(key).hidden) jobs.push([canvas, next]);
       }
     }
     for (const [canvas, next] of jobs) {
       const { svg } = await generate(next);
-      if (id !== version || !dialog.open) return;
+      if (id !== version || panel.hidden) return;
       await sample(canvas, svg);
       if (id !== version) return;
     }
   }
-  $("design").onclick = () => { open(dialog); show(); };
-  dialog.onchange = event => {
+  panel.addEventListener("open", show);
+  panel.onchange = event => {
     const { name, value } = event.target;
-    change(selection(name, value));
+    if (Object.hasOwn(automatic, name)) change(selection(name, value));
   };
   return result => {
     drawing = result;
