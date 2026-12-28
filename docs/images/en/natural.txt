@@ -5,9 +5,10 @@ Local people call these toys "zabavka", from the word for amusing a child, not "
 Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
-The design takes the form of a painted border with four corner motifs. The drawing is a free modern interpretation of the tradition.
+The design takes the form of a central disc encircled by 12 rays and a rim. The drawing is a free modern interpretation of the tradition.
 Kolko (ring). Several circles one inside another, edged with short red and green dashes.
 Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
+Kvitochka (little flower). A circle or star with dots round it and a ring outside.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -15,8 +16,8 @@ On #d3202f, the main colours are #ffd23f and #fffaf0, with #fffaf0 for accents a
 Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
 Colour check in five views passed. Minimum contrast 3.01∶1, minimum OKLab distance 0.264.
 
-To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+To draw this again, use Vizerunok 0.7.0.
+vizerunok generate --scheme radial --grid 3 --variety 3 --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727

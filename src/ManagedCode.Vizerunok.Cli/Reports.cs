@@ -78,7 +78,15 @@ internal static class Reports
         {
             PatternGenerator.Generate(name, options).Accessibility,
             PatternGenerator.Generate(name, calm).Accessibility,
-        }).ToArray();
+        }).Concat(Enum.GetValues<PatternScheme>().Select((scheme, i) =>
+            PatternGenerator.Generate(names[i], options with
+            {
+                Shape = PatternShape.Cover,
+                Scheme = scheme,
+                Grid = i == 0 ? 8 : 3,
+                Variety = 4,
+                Arrangement = scheme == PatternScheme.Repeat ? PatternArrangement.Brick : null,
+            }).Accessibility)).ToArray();
         var difference = new Dictionary<string, double>();
         var contrast = new Dictionary<string, double?>();
         foreach (var vision in visions)

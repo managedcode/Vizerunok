@@ -14,7 +14,7 @@ Lightness adjusted for visibility #d7222c → #e63539.
 Traditional palette · White outlines, red and sometimes yellow on black.
 Colour check in five views passed. Minimum contrast 3.13∶1, minimum OKLab distance 0.121.
 
-To draw this again, use Vizerunok 0.5.0.
+To draw this again, use Vizerunok 0.7.0.
 vizerunok generate --school ikanycha --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

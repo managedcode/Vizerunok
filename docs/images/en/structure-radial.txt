@@ -1,0 +1,25 @@
+“Lviv” · Hutsul brasswork
+Brustury, Kosiv district, Ivano-Frankivsk region
+
+Some clasps on Hutsul necklaces measure seven centimetres across.
+Metalworkers ornament the two plates of a clasp by chasing or cutting openwork into the metal.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a central disc encircled by 12 rays and a rim. The drawing is a free modern interpretation of the tradition.
+Promeni (rays). Tiny rakes radiate from a central ring.
+Hrabelky (little rakes). Three short teeth rise from a crossbar.
+Ochkate (ringed dots). A ring surrounds each raised dot.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #221513, the main colours are #f6ac2a and #ba6922, with #fff2ae for accents and #ffd05b for outlines.
+Lightness adjusted for visibility #ffcc46 → #ffd05b.
+Traditional palette · Bright brass against a dark ground in this drawing.
+Colour check in five views passed. Minimum contrast 8.23∶1, minimum OKLab distance 0.080.
+
+To draw this again, use Vizerunok 0.7.0.
+vizerunok generate --school mosiazh --scheme radial --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://ntp.kolomyya.org/museum/publications/05.htm
+https://zaxid.net/traditsiyu_mosyazhnitstva_gutsulshhini_vnesli_do_nematerialnoyi_kulturnoyi_spadshhini_n1613629
+https://esu.com.ua/article-69400

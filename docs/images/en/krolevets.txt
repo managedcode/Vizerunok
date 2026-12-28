@@ -13,7 +13,7 @@ On #ffffff, the main colours are #e0102a and #e0102a, with #e0102a for accents a
 Traditional palette · Red and white.
 Colour check in five views passed. Minimum contrast 4.01∶1, minimum OKLab distance 0.421.
 
-To draw this again, use Vizerunok 0.5.0.
+To draw this again, use Vizerunok 0.7.0.
 vizerunok generate --school krolevets --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

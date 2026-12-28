@@ -35,6 +35,8 @@ Village women once repainted their house walls every spring. Tetiana Pata taught
 
 **Colors.** Many bright colours on a white ground, because the first paintings were made on whitewashed walls and white paper. Black and other dark grounds came later.
 
+**Our composition.** We set a large bloom or a cluster of berries in a frame, or pair brushstrokes on either side of a stem. [Design reference](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>)
+
 ### Motifs
 
 - **Tsybulka (little onion).** An invented flower that does not grow in nature. The name means "little onion".
@@ -60,6 +62,8 @@ Weaving in Krolevets is first mentioned in a survey of 1765-1769. At the Paris W
 **Technique.** Woven on a hand loom with four treadles and a shuttle. The weaver builds the red pattern directly into the cloth.
 
 **Colors.** Red and white.
+
+**Our composition.** We take the diamonds and birds of woven towels and arrange them in bands or in pairs along the vertical axis. [Design reference](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>)
 
 ### Motifs
 
@@ -87,6 +91,8 @@ In the kiln the green paint runs a little, and potters call these marks "tears".
 **Technique.** Local grey clay is covered with white clay, the drawing is scratched through it with a metal point, then the piece is fired, coloured with metal oxides, glazed and fired again.
 
 **Colors.** Green, yellow and brown on a white or cream ground. Sometimes a little blue.
+
+**Our composition.** We give the flower a circular rim for a bowl or four matching corners for a stove tile. [Design reference](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>)
 
 ### Motifs
 
@@ -116,6 +122,8 @@ Hutsul embroidery varies by village. Orange and red dominate in Kosmach, while V
 
 **Colors.** Kosmach is known for orange and red, with yellow, black, green and a little blue. Other Hutsul villages use other colours.
 
+**Our composition.** We repeat the diamonds in a field or set a broad row between two narrow sleeve bands. [Design reference](<https://kyiv.ua.museum-digital.org/object/3073>)
+
 ### Motifs
 
 - **Kryvulka (zigzag).** A broken zigzag line.
@@ -144,6 +152,8 @@ Painted houses could still be seen in Samchyky in the 1950s, then the custom alm
 
 **Colors.** Mainly yellow, green, blue and red, with violet, brown and black as extra colours. The ground is most often white.
 
+**Our composition.** We pair the large serrated leaves along a stem or gather them around a central flower. [Design reference](<https://er.knutd.edu.ua/bitstream/123456789/11200/1/NRMSE2018_V1_P107-108.pdf>)
+
 ### Motifs
 
 - **Kosytsi (stylised flowers).** Stylised flower elements.
@@ -170,6 +180,8 @@ This is an archaeological culture of about 5000-3000 BC, named after a village n
 **Technique.** Pots were built by hand, covered with a thin layer of liquid clay, painted with one, two or three paints and fired in two-level kilns.
 
 **Colors.** White, red, light to dark brown and black, on an orange, reddish or white ground.
+
+**Our composition.** We carry the spiral along a band or wind a ring of smaller marks around it. [Design reference](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>)
 
 ### Motifs
 
@@ -198,6 +210,8 @@ In 1892 the writer Mykhailo Kotsiubynskyi wrote about the gifted embroiderers of
 
 **Colors.** Mainly black or red, with some yellow. Wedding shirts could be white on white.
 
+**Our composition.** We line up hooked diamonds and combs in sleeve bands or repeat them in a field of reflected pairs. [Design reference](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0>)
+
 ### Motifs
 
 - **Romb (rhombus).** A diamond, often with long sides or lines that run past its corners.
@@ -224,6 +238,8 @@ After the deportation of the Crimean Tatars in 1944 the craft went into decline.
 **Technique.** A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wood carving and painting on glass and walls. Plant shapes dominate, while in weaving they become geometric.
 
 **Colors.** Flowers and trees are most often shown in shades of pink, green, yellow and blue.
+
+**Our composition.** We set plant forms on either side of a stem or let smaller flowers frame a single bloom. [Design reference](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>)
 
 ### Motifs
 
@@ -253,6 +269,8 @@ Boiko embroiderers leave part of the sleeve bare. Until the 1930s it was mostly 
 
 **Colors.** Mostly red, often with blue or black.
 
+**Our composition.** We run the pleated zigzags in opposite bands with a narrow row of diamonds between them. [Design reference](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
+
 ### Motifs
 
 - **Kryvulka (zigzag).** A broken zigzag line, the base of most patterns on pleats.
@@ -277,6 +295,8 @@ Local people call these toys "zabavka", from the word for amusing a child, not "
 **Technique.** Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.
 
 **Colors.** Red and green patterns, often on a yellow ground, with small white, brown or black details.
+
+**Our composition.** We fan the strokes out from a centre like the spokes of a toy wheel or use twigs to frame the field. [Design reference](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>)
 
 ### Motifs
 
@@ -305,6 +325,8 @@ The eight-pointed star was so common on women's shirts here that it got a local 
 
 **Colors.** Mainly red, often with black.
 
+**Our composition.** We alternate stars in mirrored rows or give a broad band of stars two fine borders. [Design reference](<https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf>)
+
 ### Motifs
 
 - **Volynska zvizda, the Volyn star.** An eight-pointed star, also called "vitriak" (windmill).
@@ -331,6 +353,8 @@ The name means "forty wedges", but the usual pattern has 48 triangles. The old m
 
 **Colors.** Hutsul eggs feature bright yellow, orange and red with a little green on a black ground.
 
+**Our composition.** We take the triangular divisions of the egg and arrange the wedges around a single centre. [Design reference](<https://pysanky.info/Sorokoklyn/40_Triangles.html>)
+
 ### Motifs
 
 - **Sorokoklyn (forty wedges).** A net of lines that divides the whole egg into small triangles.
@@ -356,6 +380,8 @@ A local legend links the black thread to mourning for men killed in raids. Wool 
 **Technique.** Very dense embroidery in wool thread on white hemp cloth. The sleeve is worked in three tiers with several stitches, including a raised one called verkhoplut.
 
 **Colors.** Mostly black, with small amounts of brown, dark red, blue, violet or yellow. Red shirts were also made.
+
+**Our composition.** We echo the three tiers of a sleeve with a dense middle band and two rows of smaller stitches. [Design reference](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>)
 
 ### Motifs
 
@@ -385,6 +411,8 @@ In 1893 there were 288 potters working in Opishnia. A pottery museum opened here
 
 **Colors.** A light yellow pattern on a red-brown, white or green ground, with blue, dark brown, bright green or black accents.
 
+**Our composition.** We surround the main flower or bunch of grapes with a round rim or a square frame of smaller motifs. [Design reference](<https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics>)
+
 ### Motifs
 
 - **Kvity (flowers).** Large simple flowers without sharp angles.
@@ -411,6 +439,8 @@ Counted stitches give this embroidery the look of woven cloth. A neighbouring tr
 **Technique.** In zavolikannia, the embroiderer counts the threads of the linen and draws a red thread through them with a needle.
 
 **Colors.** Red on white, sometimes with a thin black or blue stripe.
+
+**Our composition.** We set stepped diamonds in even bands or repeat them in facing pairs across the cloth. [Design reference](<https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F>)
 
 ### Motifs
 
@@ -442,6 +472,8 @@ From the mid-19th century, cut paper decorated the walls, beams, windows and sto
 
 **Colors.** White or one-colour paper. Podillia pieces were usually cut from a single sheet, so they have one colour.
 
+**Our composition.** We use the fold as an upright axis and mirror birds or rosettes across it. [Design reference](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
+
 ### Motifs
 
 - **Derevo (tree).** A plant built round a vertical line, often with birds on the branches.
@@ -467,6 +499,8 @@ The holes of the cutwork make the cloth look light and airy. Plant patterns beca
 **Technique.** Embroiderers combine counted satin stitch in white thread with cutwork. They stitch around tiny squares and cut out the cloth inside.
 
 **Colors.** White on white is most common. The thread could have a grey, bluish or brown tint, and white was also combined with red.
+
+**Our composition.** We space diamonds and stars in bands or mirrored rows so that the open ground shows between them. [Design reference](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>)
 
 ### Motifs
 
@@ -494,6 +528,8 @@ Ruzha can mean a rose or a mallow. Here the flower has eight points. The star is
 
 **Colors.** Yellow or gold, red and black.
 
+**Our composition.** We place a star at the centre and divide the rim into equal sectors for the smaller marks. [Design reference](<https://pysanky.info/Podillia/Pattern_Star.html>)
+
 ### Motifs
 
 - **Ruzha (eight-pointed star).** A large eight-pointed star set in a circle, close to a flower with eight petals.
@@ -519,6 +555,8 @@ As the light changes, the raised white pattern shines from one side and almost d
 **Technique.** Embroiderers work in white thread on white cloth. A piece can combine five to seven techniques, including satin stitch, drawn-thread work, cutwork and small eyelets.
 
 **Colors.** White on white, sometimes with unbleached or ash-grey thread for contrast.
+
+**Our composition.** We pair the branches across a vertical stem or give the light stitches a darker border above and below. [Design reference](<https://pednauki.pnpu.edu.ua/article/download/289406/282963/668010>)
 
 ### Motifs
 
@@ -547,6 +585,8 @@ Brothers Yakym and Yakiv Herasymenko made Bubnivka bowls famous far beyond the v
 
 **Colors.** White, black and green on a red-brown ground.
 
+**Our composition.** We give the painted flower a wreath of radiating strokes or a frame with matching corners. [Design reference](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>)
+
 ### Motifs
 
 - **Vylohy (lyre-shaped flowers).** A lyre-shaped flower, similar to a tulip.
@@ -572,6 +612,8 @@ Reshetylivka carpets with plant motifs joined the national heritage list in 2018
 **Technique.** Wool is woven by hand on a loom. For plant patterns Poltava weavers use "kruhliannia", in which the thread follows the curved outline of the drawing.
 
 **Colors.** Soft tones of golden yellow, grey-green, pale blue and pink in Poltava carpets. Dyers used onion skins, cochineal, oak galls and alder bark.
+
+**Our composition.** We interpret the carpet field as a stepped medallion enclosed by a border on all four sides. [Design reference](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>)
 
 ### Motifs
 
@@ -601,6 +643,8 @@ The tool is an ordinary pin, often stuck into a pencil or a wooden handle. The L
 
 **Colors.** The palette includes bright red, orange, green, blue and violet. Older eggs usually had one colour.
 
+**Our composition.** We gather the short wax strokes into a central rosette and repeat smaller marks around its rim. [Design reference](<https://pysanky.info/Lemko/Pysanky.html>)
+
 ### Motifs
 
 - **Koma (comma).** A drop with a thin curved tail, the basic stroke.
@@ -628,6 +672,8 @@ Rows of "moons" can be seen on shirts in photographs from a Ternopil exhibition 
 **Technique.** The technique combines several stitches. Chain and buttonhole stitches make openwork "ladders", and dense satin stitch makes raised shapes between them.
 
 **Colors.** Mostly red, with white lines and a little black or blue.
+
+**Our composition.** We give the little moons and zigzags a broad central row with two finer bands alongside it. [Design reference](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
 
 ### Motifs
 
@@ -657,6 +703,8 @@ Washing in falling water takes from 4 hours in summer to 10 hours in winter, and
 
 **Colors.** The wool comes in white, gray, brown and black. Patterned blankets add bright dyed colours.
 
+**Our composition.** We repeat the stepped wool shapes in a field or set them in a wide band between smaller repeats. [Design reference](<https://nz.lviv.ua/archiv/2018-5/6.pdf>)
+
 ### Motifs
 
 - **Kryvuli (zigzags).** Wide zigzag bands in several colours.
@@ -683,6 +731,8 @@ In Kutsurub, Liubov Paraniuk painted a bus shelter in the colours of the coast.
 **Technique.** On pale walls, painters used brushstrokes to suggest waves, sails and the mesh of a fishing net.
 
 **Colors.** White and misty blue, with a touch of orange in this drawing.
+
+**Our composition.** We build a seascape in bands, with the main figure above three rows of waves. [Design reference](<https://ocnt.com.ua/tavrijskij-rozpis-divo-prichornomorya/>)
 
 ### Motifs
 
@@ -711,6 +761,8 @@ Mariupol is under Russian occupation. Makers used surviving photographs to recre
 
 **Colors.** White outlines, red and sometimes yellow on black.
 
+**Our composition.** We use chains of ovals to divide the field into bands or to circle a flower. [Design reference](<https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515>)
+
 ### Motifs
 
 - **Kvitka (flower).** Petals of unequal length fan out above a chain.
@@ -737,6 +789,8 @@ Lemkos were deported from their homeland. The Lemko Village museum in Monastyrys
 **Technique.** Small beads strung in three bands of different widths form a broad, rounded collar.
 
 **Colors.** Red stands out against contrasting beads. This drawing pairs it with turquoise and gold.
+
+**Our composition.** We follow the curve of the collar with successive arcs of beads between two fine strings. [Design reference](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>)
 
 ### Motifs
 
@@ -766,6 +820,8 @@ To lay out a ruzha, a carver draws a circle with a compass and divides it into f
 
 **Colors.** Honey and chestnut tones suggest the lit and shaded faces of a cut.
 
+**Our composition.** We carry the divisions of the compass rosette out into a ring of smaller carved marks. [Design reference](<https://nz.lviv.ua/archiv/2012-1/13.pdf>)
+
 ### Motifs
 
 - **Ilchaste pysmo (fine hatching).** Short parallel cuts follow one edge of each tooth.
@@ -792,6 +848,8 @@ Some clasps on Hutsul necklaces measure seven centimetres across.
 **Technique.** Metalworkers ornament the two plates of a clasp by chasing or cutting openwork into the metal.
 
 **Colors.** Bright brass against a dark ground in this drawing.
+
+**Our composition.** We set the brass disc at the centre and space the smaller punched motifs evenly around it. [Design reference](<https://ntp.kolomyya.org/museum/publications/05.htm>)
 
 ### Motifs
 
@@ -820,6 +878,8 @@ Weavers in Dihtiari made checked plakhtas for choirs and dance groups.
 
 **Colors.** Raspberry grounds occur in central Chernihiv region. Here they alternate with indigo and ochre.
 
+**Our composition.** We turn each woven check into one cell and alternate the grounds in a checkerboard. [Design reference](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>)
+
 ### Motifs
 
 - **Rozetka (rosette).** A flower fits inside a single check.
@@ -847,6 +907,8 @@ On a horse blanket in the Kharkiv History Museum, the weaver formed part of the 
 
 **Colors.** Blue, red and green against cream in this drawing.
 
+**Our composition.** We repeat a diamond at a fixed interval so neighbouring corners form a second lattice. [Design reference](<https://museum.kh.ua/academic/publications.html?n=481>)
+
 ### Motifs
 
 - **Sitka (lattice).** Wide diagonal bands frame a circle.
@@ -872,6 +934,8 @@ In Kotelva, bakers tint Christmas gingerbread pink with beet juice.
 **Technique.** Bakers cut out figures with tin cutters and pipe curls of icing. The rooster and star come from the Kharkiv region.
 
 **Colors.** Pink dough and white icing, with touches of yellow and blue in this drawing.
+
+**Our composition.** We give one iced figure the centre and repeat smaller figures around it as a frame. [Design reference](<https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/>)
 
 ### Motifs
 
@@ -900,6 +964,8 @@ A weaving museum opened inside the school in Velyki Berehy in 1992.
 
 **Colors.** Red and blue on white in this design.
 
+**Our composition.** We arrange the woven plants in bands or pair them on either side of a central stem. [Design reference](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>)
+
 ### Motifs
 
 - **Tiulpan (tulip).** Three stepped petals rise above two leaves.
@@ -927,6 +993,8 @@ In the Gagauz tradition of the Budjak, a dowry carpet could bear the names of th
 
 **Colors.** This drawing sets pink and red roses against a black ground.
 
+**Our composition.** We draw a medallion in the carpet field and repeat small motifs along all four edges. [Design reference](<https://dspace.onu.edu.ua/server/api/core/bitstreams/378621ba-8a80-471f-abd7-b8a786dba36d/content>)
+
 ### Motifs
 
 - **Buket (bouquet).** Three roses share a branching stem.
@@ -953,6 +1021,8 @@ Printers added tiny nails and pieces of wire to wooden blocks to make dots.
 
 **Colors.** This design uses indigo or black ink on linen, sometimes both.
 
+**Our composition.** We shift every other row of block prints by half a cell to carry the pattern across the cloth. [Design reference](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
+
 ### Motifs
 
 - **Barvinkania (flower).** Eight petals surround the centre.
@@ -978,6 +1048,8 @@ Potters rolled a tiny toothed wheel inside mixing bowls to draw fine spirals.
 **Technique.** One smoked jug in the Lviv collection has crossed four-row bands, circles in the gaps and a zigzag above them.
 
 **Colors.** Silvery grey marks on near-black clay in this drawing.
+
+**Our composition.** We bring the impressed marks of a smoked vessel onto a flat disc in concentric rings. [Design reference](<https://irbis-nbuv.gov.ua/cgi-bin/irbis_nbuv/cgiirbis_64.exe?C21COM=2&I21DBN=UJRN&IMAGE_FILE_DOWNLOAD=1&Image_file_name=PDF%2Fhjyfcnui_2018_1.pdf&P21DBN=UJRN&Z21ID=#page=58>)
 
 ### Motifs
 

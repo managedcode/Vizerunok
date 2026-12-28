@@ -115,41 +115,34 @@ public sealed class DesignTests
     }
 
     [Test]
-    public async Task LatticeCornersAreReflectionsAndCannotBeRotationOnly()
+    public async Task MedallionCornersAreReflectionsAndCannotBeRotationOnly()
     {
-        var sharpSchools = new HashSet<string>(StringComparer.Ordinal);
-        var calmSchools = new HashSet<string>(StringComparer.Ordinal);
-        foreach (var s in Schools.All)
+        foreach (var school in Schools.All)
         {
             foreach (var calm in new[] { 0, 0.6 })
             {
-                for (var i = 0; i < 80; i++)
+                var pattern = PatternGenerator.Generate("Лада", new()
                 {
-                    var name = FormattableString.Invariant($"sample-{i}");
-                    var plan = Design.Choose(s.Key, name, calm >= 0.5);
-                    if (plan.Layout != 0 && !(plan.Layout == 4 && Motifs.Schools[s.Key].Woven)) continue;
-                    var svg = PatternGenerator.Generate(name, new PatternOptions { School = s.Key, Shape = PatternShape.Cover, Calm = calm }).Svg;
-                    var uses = XElement.Parse(svg).Elements().Where(e => e.Name.LocalName == "use").ToArray();
-                    if (uses.Length != 9) continue;
-                    // The four visible quarter crops come from the same drawing.
-                    // Reflecting both right corners rules out a chiral four-arm join.
-                    var corners = new[] { uses[0], uses[2], uses[6], uses[8] };
-                    await Assert.That(corners.Select(x => x.Attribute("href")!.Value).Distinct().Count()).IsEqualTo(1);
-                    var transforms = corners.Select(x => x.Attribute("transform")!.Value).ToArray();
-                    await Assert.That(transforms.SequenceEqual(new[]
-                    {
-                        "translate(0 0) scale(1.5)", "translate(0 72) scale(1.5)",
-                        "translate(72 0) scale(-1.5 1.5)", "translate(72 72) scale(-1.5 1.5)",
-                    })).IsTrue();
-                    (calm < 0.5 ? sharpSchools : calmSchools).Add(s.Key);
-                    break;
+                    School = school.Key,
+                    Shape = PatternShape.Cover,
+                    Scheme = PatternScheme.Medallion,
+                    Calm = calm,
+                });
+                var root = XElement.Parse(pattern.Svg);
+                var corners = root.Elements(root.Name.Namespace + "use").Where(use =>
+                    new[] { "12 12", "60 12", "12 60", "60 60" }.Any(x =>
+                        use.Attribute("transform")!.Value.StartsWith($"translate({x})", StringComparison.Ordinal))).ToArray();
+                await Assert.That(corners.Length).IsEqualTo(4);
+                await Assert.That(corners.Select(x => x.Attribute("href")!.Value).Distinct().Count()).IsEqualTo(1);
+                foreach (var corner in corners)
+                {
+                    var transform = corner.Attribute("transform")!.Value;
+                    await Assert.That(transform).DoesNotContain("rotate");
+                    await Assert.That(transform.Contains("scale(-", StringComparison.Ordinal))
+                        .IsEqualTo(transform.StartsWith("translate(60 ", StringComparison.Ordinal));
                 }
             }
         }
-        await Assert.That(sharpSchools.SetEquals(Schools.All.Select(s => s.Key).Where(k => k != "vytynanka" && !Motifs.Schools[k].Whole))).IsTrue();
-        // A calm lattice needs a safe corner and a second motif that can be split along the edges.
-        await Assert.That(calmSchools.SetEquals(["hutsul", "trypillia", "podillia", "polissia",
-            "chernihiv", "kylym", "lizhnyk", "horodok"])).IsTrue();
     }
 
     [Test]

@@ -40,6 +40,18 @@ void Draw(string folder, PatternLanguage language, string[] names)
     Example("natural", cover with { Style = PatternStyle.Natural });
     Example("round", cover with { Roundness = 1 });
     Example("calm", cover with { Calm = 1 });
+    Example("structure-repeat", cover with
+    {
+        School = "plakhta",
+        Scheme = PatternScheme.Repeat,
+        Grid = 4,
+        Variety = 2,
+        Arrangement = PatternArrangement.Checkerboard,
+    });
+    Example("structure-bands", cover with { School = "hutsul", Scheme = PatternScheme.Bands });
+    Example("structure-medallion", cover with { School = "gagauz", Scheme = PatternScheme.Medallion });
+    Example("structure-radial", cover with { School = "mosiazh", Scheme = PatternScheme.Radial });
+    Example("structure-axis", cover with { School = "vytynanka", Scheme = PatternScheme.Axis });
     Example("mix-hutsul-kosiv", cover with { Schools = ["hutsul", "kosiv"] });
     var natural = cover with { Style = PatternStyle.Natural };
     Example("mix-petrykivka-ruzha", natural with { Schools = ["petrykivka", "ruzha"] });

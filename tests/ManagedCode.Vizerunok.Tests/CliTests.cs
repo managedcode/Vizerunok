@@ -79,6 +79,38 @@ public sealed class CliTests : IDisposable
     }
 
     [Test]
+    public async Task DesignerOptionsRoundTripBetweenBatchLibraryAndStoryCommand()
+    {
+        var help = await RunAsync(["--help"]);
+        await Assert.That(help.Output).Contains("--arrangement brick");
+        var result = await RunAsync(["batch", "-", "--json"], """
+            [{"name":"Лада","schools":["vybiika","volyn"],"shape":"cover","scheme":"repeat","grid":6,"variety":3,"arrangement":"brick"}]
+            """);
+        await Assert.That(result.Code).IsEqualTo(0);
+        using var data = JsonDocument.Parse(result.Output);
+        var row = data.RootElement[0];
+        await Assert.That(row.GetProperty("arrangement").GetString()).IsEqualTo("brick");
+        await Assert.That(row.GetProperty("grid").GetInt32()).IsEqualTo(6);
+        var pattern = PatternGenerator.Generate("Лада", new()
+        {
+            Schools = ["vybiika", "volyn"],
+            Shape = PatternShape.Cover,
+            Scheme = PatternScheme.Repeat,
+            Grid = 6,
+            Variety = 3,
+            Arrangement = PatternArrangement.Brick,
+        });
+        await Assert.That(row.GetProperty("svg").GetString()).IsEqualTo(pattern.Svg);
+        var command = pattern.Explain().Split('\n').Single(line => line.StartsWith("vizerunok ", StringComparison.Ordinal));
+        await Assert.That(command).Contains("--scheme repeat --grid 6 --variety 3 --arrangement brick");
+        var args = command.Split(' ').Skip(2).Select(a => a.Trim('\''));
+        var replay = await RunAsync(["generate", "--output", Output, .. args]);
+        await Assert.That(replay.Code).IsEqualTo(0);
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Лада-cover.svg"))).IsEqualTo(pattern.Svg);
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Лада-cover.txt"))).IsEqualTo(pattern.Explain());
+    }
+
+    [Test]
     public async Task RepeatedSchoolOptionsAndPrintedMixCommandReproduceTheSameFiles()
     {
         var help = await RunAsync(["generate", "--help"]);
@@ -158,7 +190,10 @@ public sealed class CliTests : IDisposable
 
         var stem = Path.Combine(Output, "Release-strip");
         await Assert.That(File.ReadAllText(stem + ".svg")).IsEqualTo(PatternGenerator.GenerateBadge("Release", value, options));
-        await Assert.That(File.ReadAllText(stem + ".txt")).IsEqualTo(PatternGenerator.Generate("Release", options).Explain());
+        var story = File.ReadAllText(stem + ".txt");
+        await Assert.That(story).Contains("a single square");
+        await Assert.That(story).Contains("vizerunok badge --shape strip");
+        await Assert.That(story).Contains(value is null ? "-- 'Release'\n" : "-- 'Release' 'v1 & v2'\n");
     }
 
     [Test]
@@ -367,6 +402,8 @@ public sealed class CliTests : IDisposable
     [Arguments("42")]
     [Arguments("""{"name":false}""")]
     [Arguments("""{"name":"x","id":"\uD800"}""")]
+    [Arguments("""{"name":"x","arrangement":"diagonal"}""")]
+    [Arguments("""{"name":"x","grid":7}""")]
     [Arguments("""{"name":"x","shape":"disc"}""")]
     [Arguments("""{"name":"x","figure":"circle"}""")]
     [Arguments("""{"name":"x","group":123}""")]
@@ -418,6 +455,10 @@ public sealed class CliTests : IDisposable
     [Arguments("generate A --school kosiv --school volyn+rizba+kylym")]
     [Arguments("generate A --school kosiv+")]
     [Arguments("generate A --unknown")]
+    [Arguments("generate A --scheme rows")]
+    [Arguments("generate A --grid 5")]
+    [Arguments("generate A --variety 0")]
+    [Arguments("generate A --grid 3 --arrangement brick")]
     [Arguments("generate A --shape circle")]
     [Arguments("badge A --color violet")]
     [Arguments("palettes")]
@@ -495,13 +536,22 @@ public sealed class CliTests : IDisposable
                     Shape = PatternShape.Card,
                     Calm = 0.6,
                     Roundness = 1,
-                }).Accessibility)).ToArray();
+                }).Accessibility))
+                .Concat(Enum.GetValues<PatternScheme>().Select((scheme, i) =>
+                    PatternGenerator.Generate(names[i], options with
+                    {
+                        Shape = PatternShape.Cover,
+                        Scheme = scheme,
+                        Grid = i == 0 ? 8 : 3,
+                        Variety = 4,
+                        Arrangement = scheme == PatternScheme.Repeat ? PatternArrangement.Brick : null,
+                    }).Accessibility)).ToArray();
             var valid = reports.All(r => r.Passes);
             foreach (var vision in Enum.GetValues<ColorVision>())
             {
                 var values = reports.SelectMany(r => r.Results).Where(r => r.Vision == vision).ToArray();
                 var actual = row.GetProperty("contrast").GetProperty(vision.ToString());
-                if (values.Length != 2 * names.Length)
+                if (values.Length != 2 * names.Length + 5)
                 {
                     valid = false;
                     await Assert.That(actual.ValueKind).IsEqualTo(JsonValueKind.Null);

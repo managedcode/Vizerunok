@@ -130,6 +130,21 @@ public sealed record PatternOptions
     /// </summary>
     public IReadOnlyList<string>? Schools { get; init; }
 
+    /// <summary>The structure of a square. Cards and strips default to bands and also accept a repeat.
+    /// Omit all designer settings to keep a single tile or let the lead school compose a cover.</summary>
+    public PatternScheme? Scheme { get; init; }
+
+    /// <summary>Cells across the short side (1, 2, 3, 4, 6 or 8). In a centred design this sets the spacing of the frame.
+    /// Specifying a grid alone selects a repeat on a square.</summary>
+    public int? Grid { get; init; }
+
+    /// <summary>Use up to this many distinct motifs (1–4), at least one per selected school.
+    /// A restricted figure or small grid may offer fewer.</summary>
+    public int? Variety { get; init; }
+
+    /// <summary>How cells repeat. Setting this selects Repeat. Only straight rows fit an odd grid.</summary>
+    public PatternArrangement? Arrangement { get; init; }
+
     /// <summary>The composition to draw.</summary>
     public PatternShape Shape { get; init; } = PatternShape.Tile;
 

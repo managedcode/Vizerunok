@@ -93,6 +93,39 @@ internal sealed class Pen(Canvas canvas, double x, double y, double scale = 1, d
     public void Line(string color, double width, params ReadOnlySpan<(double X, double Y)> points) =>
         canvas.Add(Stroke(color, width, canvas.Roundness > 0 ? "round" : "square"), $"M{Points(points)}");
 
+    // Let the two edges of the ribbon meet the next unit exactly. Rounding
+    // affects the peaks, never the seam. A stroked line would add end caps.
+    public void Ribbon(string color, double y, double thickness, int peaks = 0, double rise = 0)
+    {
+        var path = new StringBuilder("M").Append(Points((0, y)));
+        if (peaks == 0)
+        {
+            path.Append('L').Append(Points((24, y), (24, y + thickness), (0, y + thickness)));
+        }
+        else
+        {
+            var step = 12d / peaks;
+            var handle = step * canvas.Roundness * 0.53;
+            Edge(0, y, 1);
+            path.Append('L').Append(Points((24, y + thickness)));
+            Edge(24, y + thickness, -1);
+
+            void Edge(double x, double start, int direction)
+            {
+                for (var i = 0; i < peaks * 2; i++)
+                {
+                    var end = x + step * direction;
+                    var from = start + (i % 2 == 0 ? 0 : rise);
+                    var to = start + (i % 2 == 0 ? rise : 0);
+                    if (handle == 0) path.Append('L').Append(Points((end, to)));
+                    else path.Append('C').Append(Points((x + direction * handle, from), (end - direction * handle, to), (end, to)));
+                    x = end;
+                }
+            }
+        }
+        canvas.Add(Fill(color), path.Append('z').ToString());
+    }
+
     /// <summary>A smooth line: a start point and any number of cubic segments.</summary>
     public void Curve(string color, double width, params ReadOnlySpan<(double X, double Y)> points) =>
         canvas.Add(Stroke(color, width, "round"), $"M{Points(points[..1])}C{Points(points[1..])}");

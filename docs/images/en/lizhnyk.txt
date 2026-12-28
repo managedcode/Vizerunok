@@ -13,7 +13,7 @@ On #1c1614, the main colours are #f6eedf and #9b8f82, with #d9102b for accents a
 Traditional palette · Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours.
 Colour check in five views passed. Minimum contrast 15.44∶1, minimum OKLab distance 0.382.
 
-To draw this again, use Vizerunok 0.5.0.
+To draw this again, use Vizerunok 0.7.0.
 vizerunok generate --school lizhnyk --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -5,7 +5,7 @@ namespace ManagedCode.Vizerunok;
 
 internal static class Story
 {
-    internal static string Write(Pattern pattern, PatternLanguage language)
+    internal static string Write(Pattern pattern, PatternLanguage language, (PatternShape Shape, string? Value)? badge = null)
     {
         var uk = language == PatternLanguage.Ukrainian;
         string Number(string value) => uk ? value.Replace('.', ',') : value;
@@ -129,7 +129,15 @@ internal static class Story
         var selected = options.School is null && options.Schools is null
             ? "" : " --school " + string.Join('+', pattern.Schools.Select(s => s.Key));
         if (options.Figure != PatternFigure.Any) selected += " --figure " + options.Figure.ToString().ToLowerInvariant();
-        Line($"vizerunok generate{selected} --shape {options.Shape.ToString().ToLowerInvariant()} --style {(natural ? "natural" : "abstract")} --roundness {round} --calm {calm} --theme {theme}{color}{css} --language {language.ToString().ToLowerInvariant()} -- {Quote(pattern.Name)}");
+        if (options.Scheme is { } scheme)
+        {
+            selected += FormattableString.Invariant($" --scheme {scheme.ToString().ToLowerInvariant()} --grid {options.Grid} --variety {options.Variety}");
+            if (options.Arrangement is { } arrangement) selected += " --arrangement " + arrangement.ToString().ToLowerInvariant();
+        }
+        var command = badge is null ? "generate" : "badge";
+        var shape = badge?.Shape ?? options.Shape;
+        var value = badge?.Value is { } badgeValue ? " " + Quote(badgeValue) : "";
+        Line($"vizerunok {command}{selected} --shape {shape.ToString().ToLowerInvariant()} --style {(natural ? "natural" : "abstract")} --roundness {round} --calm {calm} --theme {theme}{color}{css} --language {language.ToString().ToLowerInvariant()} -- {Quote(pattern.Name)}{value}");
         Line();
         Line(uk ? "Джерела" : "Sources");
         foreach (var source in pattern.Schools.SelectMany(s => s.Sources).Select(s => s.OriginalString).Distinct(StringComparer.Ordinal))

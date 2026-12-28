@@ -11,7 +11,7 @@ internal static class MixInk
         var shape = Scene.Outlined(school) ? 4 : 1;
         var ink = Scene.Outlined(lead) ? 4 : 1;
         var colors = paint.Colors;
-        var mask = Scene.Mask(body, Window.Full);
+        var mask = Scene.Mask(body);
         if (mask.Area[shape] == 0) shape = Enumerable.Range(1, 4).MaxBy(i => mask.Area[i]);
 
         Span<char> roles = ['0', '1', '2', '3', '4'];

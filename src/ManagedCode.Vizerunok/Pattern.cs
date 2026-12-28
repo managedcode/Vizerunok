@@ -29,7 +29,7 @@ public sealed class Pattern
     /// <summary>The lead followed by any partners in stable key order.</summary>
     public IReadOnlyList<School> Schools { get; }
 
-    /// <summary>The settings used to draw the picture, including the resolved roundness and any school assigned by a group.</summary>
+    /// <summary>The settings used to draw the picture, including the resolved structure, roundness and any school assigned by a group.</summary>
     public PatternOptions Options { get; }
 
     /// <summary>The picture, a complete SVG document.</summary>

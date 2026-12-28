@@ -56,8 +56,10 @@ public static class PatternGenerator
                 Roundness = options.EffectiveRoundness,
             };
         }
+        options = Composition.Resolve(schools, normalized, options);
         var drawing = options.Style switch
         {
+            _ when options.Scheme.HasValue => Composition.Draw(schools, normalized, options),
             _ when schools.Count > 1 => Mix.Draw(schools, normalized, options),
             PatternStyle.Abstract => Abstract.Draw(school.Key, normalized, options),
             _ => Painted.Draw(school.Key, normalized, options),
@@ -84,6 +86,13 @@ public static class PatternGenerator
 
     private static void Validate(PatternOptions options)
     {
+        if (options.Grid is not (null or 1 or 2 or 3 or 4 or 6 or 8))
+            throw new ArgumentOutOfRangeException(nameof(options), "Grid must be 1, 2, 3, 4, 6 or 8.");
+        if (options.Variety is < 1 or > 4)
+            throw new ArgumentOutOfRangeException(nameof(options), "Variety must be between 1 and 4.");
+        if (options.Scheme is { } scheme && !Enum.IsDefined(scheme) ||
+            options.Arrangement is { } arrangement && !Enum.IsDefined(arrangement))
+            throw new ArgumentOutOfRangeException(nameof(options));
         if (options.EffectiveRoundness is not (>= 0 and <= 1)) throw new ArgumentOutOfRangeException(nameof(options), "Roundness must be between 0 and 1.");
         if (options.Calm is not (>= 0 and <= 1)) throw new ArgumentOutOfRangeException(nameof(options), "Calm must be between 0 and 1.");
         if (!Enum.IsDefined(options.Figure) || !Enum.IsDefined(options.Style) || !Enum.IsDefined(options.Theme) || !Enum.IsDefined(options.Shape))
@@ -118,10 +127,12 @@ public static class PatternGenerator
     }
 
     /// <summary>Draws a badge: the pattern of the label, the label itself, and an optional value.</summary>
-    public static string GenerateBadge(string label, string? value = null, PatternOptions? options = null)
+    public static string GenerateBadge(string label, string? value = null, PatternOptions? options = null) =>
+        GenerateBadge(label, value, options ?? new(), out _);
+
+    internal static string GenerateBadge(string label, string? value, PatternOptions options, out Pattern tile)
     {
-        options ??= new();
-        var tile = Generate(label, options with { Shape = PatternShape.Tile });
+        tile = Generate(label, options with { Shape = PatternShape.Tile });
         var colors = tile.Drawing.Palettes[0].Colors;
         var left = colors[0];
         var right = colors[1];

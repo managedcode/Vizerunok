@@ -159,30 +159,25 @@ public sealed class FigureTests
     }
 
     [Test]
-    public async Task CalmCardsShowThreeDifferentMotifsWhenAvailableAndOnlySafeQuarters()
+    public async Task CalmCardsShowThreeDifferentMotifsWhenAvailableWithoutQuarterCrops()
     {
         foreach (var school in Schools.All)
         {
             var key = school.Key;
             var alphabet = Motifs.Schools[key];
-            var layouts = new HashSet<int>();
-            for (var i = 0; i < 100 && layouts.Count < 5; i++)
+            foreach (var name in new[] { "Ія", "Bo", "Лада", "Alexandra", "Максиміліан" })
             {
-                var name = FormattableString.Invariant($"layout-{i}");
-                var plan = Design.Choose(key, name, true);
-                if (!layouts.Add(plan.Layout)) continue;
                 var options = new PatternOptions { School = key, Shape = PatternShape.Card, Calm = 0.6, Roundness = 1 };
                 var card = PatternGenerator.Generate(name, options);
                 var drawn = ReadMotifs(card);
-                await Assert.That(drawn.Distinct().Count()).IsEqualTo(Math.Min(3, alphabet.Calm.Length)).Because($"{key} layout {plan.Layout}");
+                await Assert.That(drawn.Distinct().Count()).IsEqualTo(Math.Min(3, alphabet.Calm.Length)).Because($"{key} card for {name}");
                 await Assert.That(drawn.All(alphabet.Calm.Contains)).IsTrue();
                 ReadMotifs(PatternGenerator.Generate(name, options with { Shape = PatternShape.Cover }));
             }
-            await Assert.That(layouts.Count).IsEqualTo(5);
         }
     }
 
-    // Match actual SVG paths, including random patchwork tiles, independently of colour and story labels.
+    // Match indexed motif paths independently of colour, border strokes and story labels.
     private static int[] ReadMotifs(Pattern pattern)
     {
         var key = pattern.School.Key;
@@ -191,18 +186,31 @@ public sealed class FigureTests
         var root = XElement.Parse(pattern.Svg);
         var ns = root.Name.Namespace;
         static string Paths(XElement group) => string.Join('|', group.Elements().Attributes("d").Select(a => a.Value));
-        var paths = Enumerable.Range(0, alphabet.Draw.Length).ToDictionary(i =>
-            Paths(XElement.Parse($"<g>{Abstract.Tile(key, i, options.EffectiveRoundness, options.Calm)}</g>")), StringComparer.Ordinal);
-        var groups = root.Descendants(ns + "g").ToDictionary(g => "#" + g.Attribute("id")?.Value, g => paths[Paths(g)], StringComparer.Ordinal);
-        var quarters = root.Descendants(ns + "clipPath").Where(c => Paths(c).EndsWith("h12v12h-12z", StringComparison.Ordinal))
-            .Select(c => $"url(#{c.Attribute("id")!.Value})").ToHashSet(StringComparer.Ordinal);
-        foreach (var use in root.Elements(ns + "use"))
+        var paths = new Dictionary<string, int>(StringComparer.Ordinal);
+        for (var i = 0; i < alphabet.Draw.Length; i++)
         {
-            var index = groups[use.Attribute("href")!.Value];
-            if (quarters.Contains(use.Attribute("clip-path")?.Value ?? "") && !alphabet.Quarter.Contains(index))
-                throw new InvalidOperationException($"Unexpected quarter of {key} motif {index}.");
+            var calm = options.Grid == 4 ? Math.Max(0.55, options.Calm) : options.Calm;
+            var body = Abstract.Tile(key, i, options.EffectiveRoundness, calm);
+            if (key == "plakhta" && options.Scheme.HasValue)
+                body = Stamp.Check(i, options.EffectiveRoundness, calm, false, false);
+            if (key == "tavriia" && options.Shape == PatternShape.Cover)
+            {
+                var canvas = new Canvas(options.EffectiveRoundness);
+                new Stamp(new Pen(canvas, 0, 0), false, calm, options.EffectiveRoundness).Tavriia(i, waves: false);
+                body = canvas.Body();
+            }
+            paths.TryAdd(Paths(XElement.Parse($"<g>{body}</g>")), i);
         }
-        return [.. groups.Values];
+        foreach (var clip in root.Descendants(ns + "clipPath"))
+            if (Paths(clip) != "M-12 -12h24v24h-24z") throw new InvalidOperationException($"Unexpected crop in {key}.");
+        if (key == "boiko" && options.Shape == PatternShape.Cover)
+        {
+            // The continuous chevrons are all triangular and have no separate stamps.
+            if (root.Descendants(ns + "path").Count() < 3 || Figures[key].Any(c => c != 'T'))
+                throw new InvalidOperationException("Missing Boiko zigzag bands.");
+            return [pattern.Drawing.Design.Main];
+        }
+        return [.. root.Descendants(ns + "g").Where(g => g.Attribute("data-trim") is null).Select(g => paths[Paths(g)])];
     }
 
     [Test]

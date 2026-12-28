@@ -27,6 +27,12 @@ internal static class Program
             Description = "Mix 1–3 keys (a+b or repeat --school). First leads.",
         };
         var shape = new Option<string>("--shape").AcceptOnlyFromAmong("tile", "card", "cover", "strip");
+        var scheme = new Option<string>("--scheme") { Description = "Square structure (cards and strips use bands or repeat)." }
+            .AcceptOnlyFromAmong("repeat", "bands", "medallion", "radial", "axis");
+        var grid = new Option<int?>("--grid") { HelpName = "1|2|3|4|6|8", Description = "Cells on the short side. A grid alone repeats a square." };
+        var variety = new Option<int?>("--variety") { HelpName = "1..4", Description = "Maximum motifs, at least one per school." };
+        var arrangement = new Option<string>("--arrangement") { Description = "Repeat only. Use straight on odd grids." }
+            .AcceptOnlyFromAmong("straight", "checkerboard", "brick", "mirror");
         var figure = new Option<string>("--figure")
         {
             Description = "Match the motifs to a figure (default any). A named school with no match keeps its own motifs.",
@@ -52,17 +58,18 @@ internal static class Program
         var output = new Option<string>("--output") { HelpName = "dir" };
         var json = new Option<bool>("--json") { Description = "Write JSON to standard output" };
 
-        var generate = new Command("generate", "Draw a pattern for each name")
-            { names, school, shape, figure, style, roundness, calm, theme, color, harmony, ground, css, language, output };
+        const string Example = "vizerunok generate Lviv --shape cover --scheme repeat --grid 4 --variety 2 --arrangement brick";
+        var generate = new Command("generate", "Draw a pattern for each name. Example: " + Example)
+            { names, school, shape, scheme, grid, variety, arrangement, figure, style, roundness, calm, theme, color, harmony, ground, css, language, output };
         var badge = new Command("badge", "Draw a badge with an optional value")
-            { label, value, school, shape, figure, style, roundness, calm, theme, color, harmony, ground, css, language, output };
-        var batch = new Command("batch", "Read a JSON array from a file or stdin (-). Each item needs a name. Optional figure selects any, round, square or triangular motifs. Give neighbours the same group string to spread schools across names.")
+            { label, value, school, shape, scheme, grid, variety, arrangement, figure, style, roundness, calm, theme, color, harmony, ground, css, language, output };
+        var batch = new Command("batch", "Read a JSON array from a file or stdin (-). Each item needs a name and accepts scheme, grid, variety and arrangement. Optional figure selects any, round, square or triangular motifs. Give neighbours the same group string to spread schools across names.")
             { input, output, json, language };
         var schools = new Command("schools", $"List all {Schools.All.Count} schools with their keys and places") { json, language };
         var palettes = new Command("palettes", "List checked palettes for one primary color")
             { color, json, language };
         var check = new Command("check", "Check palette contrast for every theme") { school, json };
-        var root = new Command("vizerunok", "Give a name its own Ukrainian folk pattern.")
+        var root = new Command("vizerunok", "Give a name its own Ukrainian folk pattern. Example: " + Example)
             { new HelpOption { Recursive = true }, new VersionOption(), generate, badge, batch, schools, palettes, check };
 
         string? SchoolKeys(ParseResult result) =>
@@ -71,7 +78,8 @@ internal static class Program
         PatternOptions Style(ParseResult result) => Options(SchoolKeys(result), result.GetValue(shape),
             result.GetValue(theme), result.GetValue(color), result.GetValue(css), result.GetValue(style),
             Number(result.GetValue(roundness), "roundness"), Number(result.GetValue(calm), "calm") ?? 0, result.GetValue(figure),
-            harmony: result.GetValue(harmony), ground: result.GetValue(ground));
+            harmony: result.GetValue(harmony), ground: result.GetValue(ground),
+            scheme: result.GetValue(scheme), grid: result.GetValue(grid), variety: result.GetValue(variety), arrangement: result.GetValue(arrangement));
 
         generate.SetAction(result =>
         {
@@ -86,9 +94,10 @@ internal static class Program
         {
             var name = result.GetRequiredValue(label);
             var options = Style(result);
-            var pattern = PatternGenerator.Generate(name, options);
-            var svg = PatternGenerator.GenerateBadge(name, result.GetValue(value), options);
-            new PictureFiles(result.GetValue(output) ?? ".").Write(pattern, result.GetValue(language), svg);
+            var badgeValue = result.GetValue(value);
+            var svg = PatternGenerator.GenerateBadge(name, badgeValue, options, out var tile);
+            var story = Story.Write(tile, result.GetValue(language) ?? tile.DefaultLanguage, (options.Shape, badgeValue));
+            new PictureFiles(result.GetValue(output) ?? ".").Write(name, options.Shape, svg, story);
         });
         batch.SetAction((result, token) =>
         {
@@ -143,7 +152,8 @@ internal static class Program
 
     internal static PatternOptions Options(string? school, string? shape, string? theme, string? color, string? cssClass = null,
         string? style = null, double? roundness = null, double calm = 0, string? figure = null, string[]? schools = null,
-        string? harmony = null, string? ground = null)
+        string? harmony = null, string? ground = null,
+        string? scheme = null, int? grid = null, int? variety = null, string? arrangement = null)
     {
         if (color is not null && (color.Length != 7 || color[0] != '#' || !color.Skip(1).All(char.IsAsciiHexDigit)))
         {
@@ -160,6 +170,10 @@ internal static class Program
         {
             School = school,
             Schools = schools,
+            Scheme = scheme is null ? null : Choice<PatternScheme>(scheme, "scheme"),
+            Grid = grid,
+            Variety = variety,
+            Arrangement = arrangement is null ? null : Choice<PatternArrangement>(arrangement, "arrangement"),
             Figure = Choice<PatternFigure>(figure, "figure"),
             Shape = Choice<PatternShape>(shape, "shape"),
             Theme = PaletteChoice<PatternTheme>(theme, "theme"),

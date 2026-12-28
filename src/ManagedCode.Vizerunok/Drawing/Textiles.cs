@@ -64,37 +64,50 @@ internal sealed partial class Stamp
             {
                 var p = _p.At((i + 0.5) * width - 12, (j + 0.5) * width - 12, width / 24);
                 var odd = (i + j) % 2 == 1;
-                var ink = odd ? Ground : Main;
-                var field = odd ? Main : Ground;
-                Box(p, field, 11.86);
-                var color = odd ? Light : Second;
-                var kind = i == j ? motif : (motif + i + j * 2) % 6;
-                for (var k = 0; k < 4; k++)
-                {
-                    var q = p.At(0, 0, 1, k * 90);
-                    q.Line(Second, 0.68, (-12, -10.65), (12, -10.65));
-                    if (_natural) q.Line(Light, 0.3, (-12, -9.6), (12, -9.6));
-                    if (_fine)
-                        for (var t = -4; t <= 4; t++) q.Line(ink, 0.47, (2 * t, -9), (2 * t + 0.33, -8.25));
-                }
-                if (kind is 0 or 5)
-                {
-                    for (var k = 0; k < 8; k++) p.Petal(color, k * 45, 1.2, 8.94, 3.01);
-                }
-                else if (kind is 1 or 3)
-                {
-                    for (var k = 0; k < 4; k++)
-                    {
-                        var q = p.At(0, 0, 1, k * 90);
-                        q.Rhombus(color, 4.14, 0, -4.65);
-                        if (kind == 3) q.Rhombus(ink, 1.47, 0, -4.65);
-                    }
-                }
-                else Star(p, color, kind == 2 ? 8 : 6, 9, 4.32);
-                p.Rhombus(ink, 2.95);
-                p.Rhombus(color, 1.45);
+                DrawCheck(p, i == j ? motif : (motif + i + j * 2) % 6, odd);
             }
         }
+    }
+
+    internal static string Check(int motif, double roundness, double calm, bool natural, bool odd)
+    {
+        var canvas = new Canvas(roundness);
+        var pen = new Pen(canvas, 0, 0);
+        new Stamp(pen, natural, calm, roundness).DrawCheck(pen, motif, odd, single: true);
+        return canvas.Body();
+    }
+
+    private void DrawCheck(Pen p, int kind, bool odd, bool single = false)
+    {
+        var ink = odd ? Ground : Main;
+        var field = odd ? Main : Ground;
+        Box(p, field, 11.86);
+        var color = odd ? Light : Second;
+        for (var k = 0; k < 4; k++)
+        {
+            var q = p.At(0, 0, 1, k * 90);
+            q.Line(Second, 0.68, (-12, -10.65), (12, -10.65));
+            if (_natural) q.Line(Light, 0.3, (-12, -9.6), (12, -9.6));
+            if (_fine)
+                for (var t = -4; t <= 4; t++) q.Line(ink, 0.47, (2 * t, -9), (2 * t + 0.33, -8.25));
+        }
+        if (kind is 0 or 5)
+        {
+            var petals = single && kind == 5 ? 6 : 8;
+            for (var k = 0; k < petals; k++) p.Petal(color, k * (360 / petals), 1.2, 8.94, 3.01);
+        }
+        else if (kind is 1 or 3)
+        {
+            for (var k = 0; k < 4; k++)
+            {
+                var q = p.At(0, 0, 1, k * 90);
+                q.Rhombus(color, 4.14, 0, -4.65);
+                if (kind == 3) q.Rhombus(ink, 1.47, 0, -4.65);
+            }
+        }
+        else Star(p, color, kind == 2 ? 8 : 6, 9, 4.32);
+        p.Rhombus(ink, 2.95);
+        p.Rhombus(color, 1.45);
     }
 
     internal void Kots(int motif)

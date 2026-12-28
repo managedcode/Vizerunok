@@ -26,6 +26,8 @@
 
 До виходу 1.0 у нових версіях можуть з’являтися школи. У версії 0.4.0 приблизно кожне третє ім’я отримало одну з нових шкіл. Щоб закріпити за іменем волинську вишивку, задай `School = "volyn"`. У палітрі `managed-code-soft` замість сірого тепер світло-бузковий.
 
+**У версії 0.7.0 змінилася типова композиція.** Ми порівняли її з версією 0.5.0 на 2 000 іменах. Усі обкладинки змінилися. Кожне ім’я зберегло свою школу, а окремі плитки збіглися байт у байт. До виходу 1.0 для відтворення давнішої обкладинки фіксуй і школу, і версію.
+
 ## Швидкий старт
 
 ### У терміналі
@@ -63,6 +65,25 @@ File.WriteAllText("Київ-cover.txt", pattern.Explain());
 | --- | --- | --- |
 | [ManagedCode.Vizerunok](https://www.nuget.org/packages/ManagedCode.Vizerunok) | [![NuGet ManagedCode.Vizerunok](https://img.shields.io/nuget/v/ManagedCode.Vizerunok.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/ManagedCode.Vizerunok) | Бібліотека .NET для малюнків, пояснень і перевірки кольорів. |
 | [Vizerunok](https://www.nuget.org/packages/Vizerunok) | [![NuGet Vizerunok](https://img.shields.io/nuget/v/Vizerunok.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/Vizerunok) | Інструмент .NET для створення візерунків і значків у терміналі. |
+
+## Композиція й конструктор плиток
+
+Для обкладинки ім’я добирає схему провідної школи, головний мотив і мотиви, що його доповнюють. На картці й стрічці візерунок зазвичай іде смугами. Повтори та смуги можна стикувати без швів. Натисни на малюнок, щоб прочитати історію й побачити команду.
+
+| Повтор | Смуги | Медальйон | По колу | Вісь |
+| --- | --- | --- | --- | --- |
+| [![Повтор](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/structure-repeat.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/structure-repeat.txt) | [![Смуги](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/structure-bands.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/structure-bands.txt) | [![Медальйон](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/structure-medallion.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/structure-medallion.txt) | [![По колу](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/structure-radial.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/structure-radial.txt) | [![Вісь](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/structure-axis.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/structure-axis.txt) |
+
+```sh
+vizerunok generate --shape cover --school plakhta --scheme repeat --grid 4 --variety 2 --arrangement checkerboard Київ
+```
+
+- **Схема** визначає будову візерунка. Для квадрата підійде будь-яка з п’яти схем вище. Для картки й стрічки доступні смуги (`bands`) і повтор (`repeat`). Залиш усі чотири параметри порожніми, щоб отримати звичну окрему плитку або автоматичну композицію.
+- **Сітка** задає кількість клітинок уздовж короткого боку повтору (1, 2, 3, 4, 6 чи 8), кількість рядів у смугах або крок обрамлення навколо центру. Якщо для квадрата задати лише сітку, вийде повтор. На сітках 6 і 8 дрібні деталі зникають, лишаються дві або три барви.
+- **Кількість мотивів** можна обмежити від 1 до 4. Скільки їх поміститься, залежить від школи, фігури й вільного місця. Кожній школі в поєднанні потрібен хоча б один мотив, а в повторі ще й окрема клітинка.
+- **Розташування** стосується повтору. Мотиви можна викласти рівними рядами (`straight`), у шаховому порядку (`checkerboard`), зі зсувом на пів клітинки (`brick`) або дзеркальними парами (`mirror`). На непарній сітці без шва стикуються лише рівні ряди.
+
+У C# додай до `PatternOptions` параметри `Scheme = PatternScheme.Repeat, Grid = 4, Variety = 2, Arrangement = PatternArrangement.Checkerboard`. Для команди `batch` використовуй поля `scheme`, `grid`, `variety` та `arrangement` з тими самими значеннями, що й у терміналі.
 
 ## Стиль і барви
 
@@ -123,7 +144,7 @@ var card = PatternGenerator.Generate("Київ", new()
 | [![Вишивка й кераміка](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-hutsul-kosiv.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-hutsul-kosiv.txt) | [![Розпис і писанка](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-petrykivka-ruzha.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-petrykivka-ruzha.txt) | [![Бісер і різьблення](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-kryvulka-rizba.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-kryvulka-rizba.txt) | [![Вибійка, писанка й вишивка](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-vybiika-lemko-poltava.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-vybiika-lemko-poltava.txt) |
 | `hutsul+kosiv` | `petrykivka+ruzha` | `kryvulka+rizba` | `vybiika+lemko+poltava` |
 
-У версії 0.5.0 можна поєднати дві або три різні школи. Перша задає композицію, ритм і традиційні барви. Решту можна міняти місцями. Вибрана палітра чи власний колір діє на весь візерунок. Натисни на обкладинку, щоб прочитати історію.
+Починаючи з версії 0.5.0 можна поєднати дві або три різні школи. Перша задає композицію, ритм і традиційні барви. Решту можна міняти місцями. Вибрана палітра чи власний колір діє на весь візерунок. Натисни на обкладинку, щоб прочитати історію.
 
 ```sh
 vizerunok generate Київ --school hutsul+kosiv --shape cover

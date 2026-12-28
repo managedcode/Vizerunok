@@ -5,23 +5,18 @@ Local people call these toys "zabavka", from the word for amusing a child, not "
 Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
-The design takes the form of a patchwork of enlarged details. The drawing is a free modern interpretation of the tradition.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
 Kolko (ring). Several circles one inside another, edged with short red and green dashes.
-Sonechko (little sun). A filled circle in the middle of the rings.
 Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
+Sonechko (little sun). A filled circle in the middle of the rings.
 
 The style is abstract, with roundness 0 and calm 0. The palette is Kupala Night.
-On #0d1147, the main colours are #ff3d8b and #ffd52e, with #03d3bb for accents and #ffd52e for outlines.
-Lightness adjusted for visibility #2de0c8 → #03d3bb.
-On #e0126b, the main colours are #ffe9f2 and #f8ce21, with #2de0c8 for accents and #0d1147 for outlines.
-Lightness adjusted for visibility #ffd52e → #f8ce21.
 On #2de0c8, the main colours are #0d1147 and #c20f5c, with #ffffff for accents and #0d1147 for outlines.
-On #ffd52e, the main colours are #0d1147 and #e0126b, with #ffffff for accents and #0d1147 for outlines.
 Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
-Colour check in five views passed. Minimum contrast 3.42∶1, minimum OKLab distance 0.084.
+Colour check in five views passed. Minimum contrast 9.77∶1, minimum OKLab distance 0.199.
 
-To draw this again, use Vizerunok 0.6.0.
-vizerunok generate --shape card --style abstract --roundness 0 --calm 0 --theme kupala-night --language english -- 'Lviv'
+To draw this again, use Vizerunok 0.7.0.
+vizerunok generate --scheme bands --grid 1 --variety 3 --shape card --style abstract --roundness 0 --calm 0 --theme kupala-night --language english -- 'Lviv'
 
 Sources
 https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727

@@ -6,6 +6,9 @@ public sealed record School
     /// <summary>A stable key such as <c>petrykivka</c>.</summary>
     public required string Key { get; init; }
 
+    /// <summary>The schemes used for automatic covers from this school.</summary>
+    public IReadOnlyList<PatternScheme> Schemes => Drawing.Composition.Schemes(Key);
+
     /// <summary>The name of the tradition.</summary>
     public required LocalizedText Title { get; init; }
 

@@ -38,6 +38,17 @@ public sealed class GoldenTests
                 yield return ("Леся", new PatternOptions { School = school.Key, Style = style, Shape = PatternShape.Cover });
         }
 
+        foreach (var arrangement in Enum.GetValues<PatternArrangement>())
+            yield return ("Ruta", new()
+            {
+                School = "petrykivka",
+                Shape = PatternShape.Cover,
+                Scheme = PatternScheme.Repeat,
+                Grid = 4,
+                Arrangement = arrangement,
+                Variety = (int)arrangement + 1,
+            });
+        yield return ("Лада", new() { Schools = ["kryvulka", "vybiika"], Grid = 8, Scheme = PatternScheme.Bands });
         yield return ("Lesia", new() { Schools = ["kryvulka", "rizba"] });
         yield return ("Леся", new() { Schools = ["krolevets", "vytynanka"], Shape = PatternShape.Card, Theme = PatternTheme.Mono });
         yield return ("Lesia", new() { Schools = ["petrykivka", "volyn", "rizba"], Shape = PatternShape.Cover, Style = PatternStyle.Natural });
@@ -53,7 +64,8 @@ public sealed class GoldenTests
             var pattern = PatternGenerator.Generate(name, options);
             var hash = Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(pattern.Svg)));
             var selection = options.Schools is null ? options.School ?? "auto" : string.Join('+', options.Schools);
-            return FormattableString.Invariant($"{hash}  {name} | {selection} {options.Style} {options.Shape} {options.Theme} {options.Color ?? "-"} {options.Roundness} {options.Calm}");
+            var structure = options.Scheme is null ? "" : FormattableString.Invariant($" {options.Scheme} {options.Grid} {options.Variety} {options.Arrangement}").TrimEnd();
+            return FormattableString.Invariant($"{hash}  {name} | {selection} {options.Style} {options.Shape} {options.Theme} {options.Color ?? "-"} {options.Roundness} {options.Calm}{structure}");
         }).ToArray();
 
         var path = Path.Combine(AppContext.BaseDirectory, "golden-sha256.txt");

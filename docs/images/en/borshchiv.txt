@@ -14,7 +14,7 @@ Lightness adjusted for visibility #d9102b → #eb2e3b.
 Traditional palette · Mostly black, with small amounts of brown, dark red, blue, violet or yellow. Red shirts were also made.
 Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.323.
 
-To draw this again, use Vizerunok 0.5.0.
+To draw this again, use Vizerunok 0.7.0.
 vizerunok generate --school borshchiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

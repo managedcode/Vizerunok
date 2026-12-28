@@ -58,6 +58,8 @@ Use `.codex/skills` for the work in hand. Use `modern-csharp` for C#, `tunit` fo
 - Keep the school count divisible by four so the site can frame all four sides equally.
 - A pinned version always gives a name the same pattern. Before 1.0, adding schools may change the automatic choice. Changing an existing name’s output requires new golden files and a major version after 1.0.
 - In a mix of two or three schools, the first sets the composition, rhythm and traditional palette. Treat partners as a set, draw each school with its own pen and credit every motif and source.
+- Compose every multi-cell picture as one ornament. Start with a scheme from the lead school, give the main motif room, keep accents rhythmic on one ground and finish the edges. Describe the composition in the story and document each school's choices in both guides.
+- Review every school in both styles. Simplify small cells, keep dense grids to two or three colors and verify repeats and bands in a seamless 2 × 2 tiling.
 - Every picture has a matching TXT. Keep the SVG and its story together.
 - Always run the color check. Every named palette and generated harmony must pass in all five views. Keep `Color` alone stable and report primary ink adjustments in both story languages.
 - Prerender a distinct 1200 × 630 PNG and TXT for every page from the engine artwork and bundled Onest. Keep each PNG at most 300 KB. Use the same hashed image URL in Open Graph, Twitter and JSON-LD. Check readability at 300 px and keep the logo and pattern visible in a centered square crop.

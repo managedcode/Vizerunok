@@ -14,7 +14,7 @@ Lightness adjusted for visibility #ffc72e → #ffd87e, #fff6df → #fffaeb.
 Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
 Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.089.
 
-To draw this again, use Vizerunok 0.5.0.
+To draw this again, use Vizerunok 0.7.0.
 vizerunok generate --school yavoriv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

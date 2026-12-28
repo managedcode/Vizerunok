@@ -26,6 +26,8 @@ Vizerunok turns a person’s name, a city or a project into a piece of folk art.
 
 Before 1.0, new versions may add schools. In 0.4.0 about one name in three moved to a new school. Set `School = "volyn"` to keep a name in Volyn embroidery. The `managed-code-soft` palette now uses light lilac in place of grey.
 
+**0.7.0 changes the default composition.** In a comparison with 0.5.0, all 2,000 sample names got a new cover. Every name kept its school and its single tile, byte for byte. Before 1.0, pin the version as well as the school to reproduce an older cover.
+
 ## Quick start
 
 ### From the terminal
@@ -63,6 +65,25 @@ File.WriteAllText("Lviv-cover.txt", pattern.Explain());
 | --- | --- | --- |
 | [ManagedCode.Vizerunok](https://www.nuget.org/packages/ManagedCode.Vizerunok) | [![NuGet ManagedCode.Vizerunok](https://img.shields.io/nuget/v/ManagedCode.Vizerunok.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/ManagedCode.Vizerunok) | .NET library for SVG, stories and color checks. |
 | [Vizerunok](https://www.nuget.org/packages/Vizerunok) | [![NuGet Vizerunok](https://img.shields.io/nuget/v/Vizerunok.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/Vizerunok) | .NET tool for generating patterns and badges from the command line. |
+
+## Structure and the tile designer
+
+On a cover, the name picks a scheme from the lead school, then the main motif and its companions. Cards and strips start with bands. Repeats and bands join edge to edge. Open any example for its story and command.
+
+| Repeat | Bands | Medallion | Radial | Axis |
+| --- | --- | --- | --- | --- |
+| [![Repeat](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/structure-repeat.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/structure-repeat.txt) | [![Bands](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/structure-bands.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/structure-bands.txt) | [![Medallion](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/structure-medallion.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/structure-medallion.txt) | [![Radial](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/structure-radial.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/structure-radial.txt) | [![Axis](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/structure-axis.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/structure-axis.txt) |
+
+```sh
+vizerunok generate --shape cover --school plakhta --scheme repeat --grid 4 --variety 2 --arrangement checkerboard Lviv
+```
+
+- **Scheme** sets the structure. Squares accept all five schemes above. Cards and strips accept `bands` or `repeat`. Leave all four settings unset for the original single tile or an automatic composition.
+- **Grid** sets the number of cells across the short side of a repeat (1, 2, 3, 4, 6 or 8), the rows of a band or the spacing around a centre. On a square, a grid alone selects a repeat. At 6 and 8, details fall away and only two or three colors remain.
+- **Variety** allows 1 to 4 motifs, limited by the school, figure and space. A mix needs at least one motif per school and a repeat needs at least one cell per school.
+- **Arrangement** applies to repeats. Choose `straight`, `checkerboard`, `brick` or `mirror`. Only straight rows close on an odd grid.
+
+In C#, add `Scheme = PatternScheme.Repeat, Grid = 4, Variety = 2, Arrangement = PatternArrangement.Checkerboard` to your `PatternOptions`. Batch items use `scheme`, `grid`, `variety` and `arrangement` with the same values as the command line.
 
 ## Style and color
 
@@ -123,7 +144,7 @@ Use the same fields in a batch `[{"name":"Lviv","color":"#195bbb","harmony":"tri
 | [![Embroidery and ceramics](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-hutsul-kosiv.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-hutsul-kosiv.txt) | [![Painting and pysanka](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-petrykivka-ruzha.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-petrykivka-ruzha.txt) | [![Beads and wood carving](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-kryvulka-rizba.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-kryvulka-rizba.txt) | [![Block printing, pysanka and embroidery](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-vybiika-lemko-poltava.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-vybiika-lemko-poltava.txt) |
 | `hutsul+kosiv` | `petrykivka+ruzha` | `kryvulka+rizba` | `vybiika+lemko+poltava` |
 
-In 0.5.0 you can mix two or three different schools. The first sets the composition, rhythm and traditional colors. Swap the other two and the picture stays the same. A theme or custom color applies to the whole pattern. Open a cover to read its story.
+Since 0.5.0 you can mix two or three different schools. The first sets the composition, rhythm and traditional colors. Swap the other two and the picture stays the same. A theme or custom color applies to the whole pattern. Open a cover to read its story.
 
 ```sh
 vizerunok generate Lviv --school hutsul+kosiv --shape cover

@@ -13,7 +13,7 @@ On #ffb81c, the main colours are #15100f and #d9102b, with #fff3da for accents a
 Traditional palette · Yellow or gold, red and black.
 Colour check in five views passed. Minimum contrast 9.77∶1, minimum OKLab distance 0.247.
 
-To draw this again, use Vizerunok 0.5.0.
+To draw this again, use Vizerunok 0.7.0.
 vizerunok generate --school ruzha --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

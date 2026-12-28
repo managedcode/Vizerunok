@@ -5,21 +5,18 @@ Local people call these toys "zabavka", from the word for amusing a child, not "
 Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
-The design takes the form of a patchwork of enlarged details. The drawing is a free modern interpretation of the tradition.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
 Kolko (ring). Several circles one inside another, edged with short red and green dashes.
-Sonechko (little sun). A filled circle in the middle of the rings.
 Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
+Sonechko (little sun). A filled circle in the middle of the rings.
 
 The style is abstract, with roundness 0 and calm 0. The palette is Managed Code.
-On #512bd4, the main colours are #ffd93b and #ff9ede, with #ffffff for accents and #1d0a5c for outlines.
-On #ffe04a, the main colours are #512bd4 and #d1118a, with #ffffff for accents and #1d0a5c for outlines.
 On #93d5ff, the main colours are #1d0a5c and #512bd4, with #ffe04a for accents and #1d0a5c for outlines.
-On #ffb3e6, the main colours are #512bd4 and #c4127f, with #ffffff for accents and #1d0a5c for outlines.
 Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
-Colour check in five views passed. Minimum contrast 3.59∶1, minimum OKLab distance 0.081.
+Colour check in five views passed. Minimum contrast 9.69∶1, minimum OKLab distance 0.203.
 
-To draw this again, use Vizerunok 0.6.0.
-vizerunok generate --shape card --style abstract --roundness 0 --calm 0 --theme managed-code --language english -- 'Lviv'
+To draw this again, use Vizerunok 0.7.0.
+vizerunok generate --scheme bands --grid 1 --variety 3 --shape card --style abstract --roundness 0 --calm 0 --theme managed-code --language english -- 'Lviv'
 
 Sources
 https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727

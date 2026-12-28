@@ -1,6 +1,5 @@
 using System.Globalization;
 using System.Runtime.InteropServices;
-using ManagedCode.Vizerunok.Drawing;
 using Point = (double X, double Y);
 
 namespace ManagedCode.Vizerunok.Color;
@@ -15,9 +14,11 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
     internal Contacts Union(Contacts other) =>
         new(Pairs | other.Pairs, Area.Zip(other.Area, (a, b) => a + b).ToArray(), Overflow || other.Overflow, EdgePairs | other.EdgePairs);
 
-    internal static Contacts Measure(string paths, Window? view = null, int size = 24)
+    internal static Contacts Measure(string paths) => Rasterize(paths).Read();
+
+    internal static Mask Rasterize(string paths)
     {
-        var mask = new Mask(size);
+        var mask = new Mask();
         var remaining = paths.AsSpan();
         while (!remaining.IsEmpty)
         {
@@ -30,12 +31,14 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
             remaining = remaining[(end + 3)..];
         }
 
-        return mask.Read(view ?? Window.Full);
+        return mask;
     }
 
-    private sealed class Mask(int size)
+    internal sealed class Mask
     {
-        private const int N = 192;
+        private const int Size = 24;
+        internal const int N = 192;
+        internal byte this[int x, int y] => _image[y * N + x];
         private readonly byte[] _image = new byte[N * N];
         private readonly List<(double X, int Sign)>?[] _rows = new List<(double, int)>[N];
         private bool _overflow;
@@ -43,8 +46,8 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
 
         internal Point Map(Point p, double radius = 0)
         {
-            _overflow |= Math.Max(Math.Abs(p.X), Math.Abs(p.Y)) + radius > size * 0.5;
-            return (N / 2 + p.X * N / size, N / 2 + p.Y * N / size);
+            _overflow |= Math.Max(Math.Abs(p.X), Math.Abs(p.Y)) + radius > Size * 0.5;
+            return (N / 2 + p.X * N / Size, N / 2 + p.Y * N / Size);
         }
 
         private static int Pixel(double value) => Math.Clamp((int)Math.Ceiling(value - 0.5), 0, N);
@@ -87,7 +90,7 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
         // A round stroke is the union of the capsules along its centreline.
         internal void Stroke(Point a, Point b, byte role, double width)
         {
-            var r = width * N / (2 * size);
+            var r = width * N / (2 * Size);
             var dx = b.X - a.X;
             var dy = b.Y - a.Y;
             var len = dx * dx + dy * dy;
@@ -108,31 +111,27 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
             }
         }
 
-        internal Contacts Read(Window view)
+        internal Contacts Read()
         {
             var pairs = 0;
             var area = new int[5];
-            var left = (view.X + 12) * N / 24;
-            var top = (view.Y + 12) * N / 24;
-            var right = left + view.Width * N / 24;
-            var bottom = top + view.Height * N / 24;
-            for (var y = top; y < bottom; y++)
+            for (var y = 0; y < N; y++)
             {
-                for (var x = left; x < right; x++)
+                for (var x = 0; x < N; x++)
                 {
                     var index = y * N + x;
                     var role = _image[index];
                     area[role]++;
-                    if (x != left) pairs |= Bit(role, _image[index - 1]);
-                    if (y != top) pairs |= Bit(role, _image[index - N]);
+                    if (x != 0) pairs |= Bit(role, _image[index - 1]);
+                    if (y != 0) pairs |= Bit(role, _image[index - N]);
                 }
             }
 
             var edgePairs = 0;
-            for (var y = top; y < bottom; y++)
-                edgePairs |= Bit(0, _image[y * N + left]) | Bit(0, _image[y * N + right - 1]);
-            for (var x = left; x < right; x++)
-                edgePairs |= Bit(0, _image[top * N + x]) | Bit(0, _image[(bottom - 1) * N + x]);
+            for (var y = 0; y < N; y++)
+                edgePairs |= Bit(0, _image[y * N]) | Bit(0, _image[y * N + N - 1]);
+            for (var x = 0; x < N; x++)
+                edgePairs |= Bit(0, _image[x]) | Bit(0, _image[(N - 1) * N + x]);
             return new(pairs, area, _overflow, edgePairs);
         }
     }

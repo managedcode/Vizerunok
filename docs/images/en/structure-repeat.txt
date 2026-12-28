@@ -1,0 +1,24 @@
+“Lviv” · Plakhta weaving
+Dihtiari, Chernihiv region
+
+Weavers in Dihtiari made checked plakhtas for choirs and dance groups.
+Coloured warp and weft bands cross to form checks. Weavers fill the checks with small geometric motifs.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with a checkerboard rhythm. The drawing is a free modern interpretation of the tradition.
+Kartky (checks). Thin stripes divide the cloth into squares.
+Chotyrychastynnyi romb (four-part diamond). Four small diamonds make a larger one.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #231747, the main colours are #f03d6c and #ffa62b, with #ffeed0 for accents and #231747 for outlines.
+Lightness adjusted for visibility #d61c58 → #f03d6c.
+Traditional palette · Raspberry grounds occur in central Chernihiv region. Here they alternate with indigo and ochre.
+Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.175.
+
+To draw this again, use Vizerunok 0.7.0.
+vizerunok generate --school plakhta --scheme repeat --grid 4 --variety 2 --arrangement checkerboard --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13
+https://www.museum-ukraine.info/?p=11557
+https://kc.cnu.edu.ua/wp-content/uploads/sites/18/2018/04/%D1%81%D0%BF%D0%B5%D1%86%D1%96%D0%B0%D0%BB%D1%96%D0%B7%D0%B0%D1%86%D1%96%D1%8F-1-%D0%BA%D1%83%D1%80%D1%81-%D0%A1%D0%95%D0%9D%D0%98%D0%9A.pdf#page=23

@@ -13,7 +13,7 @@ On #d8102a, the main colours are #ffffff and #ffc72e, with #ffffff for accents a
 Traditional palette · Bright single colours: red, orange, green, blue, violet. Older eggs usually had one colour.
 Colour check in five views passed. Minimum contrast 4.28∶1, minimum OKLab distance 0.146.
 
-To draw this again, use Vizerunok 0.5.0.
+To draw this again, use Vizerunok 0.7.0.
 vizerunok generate --school lemko --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

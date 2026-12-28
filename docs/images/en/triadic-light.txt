@@ -5,21 +5,19 @@ Village women once repainted their house walls every spring. Tetiana Pata taught
 Free brush painting without a stencil, built from a few basic strokes; the traditional thin brush is made of cat hair, and berries can be dabbed with a fingertip.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a patchwork of enlarged details. The drawing is a free modern interpretation of the tradition.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
 Kucheriavka (curly flower). An invented flower; the name means "curly one".
-Tsybulka (little onion). An invented flower that does not grow in nature; the name means "little onion".
 Paporot (fern). A long feathery leaf, close to an acanthus leaf.
-Kalyna (guelder rose). Clusters of round berries.
+Tsybulka (little onion). An invented flower that does not grow in nature; the name means "little onion".
 
 The style is abstract, with roundness 0 and calm 0. The palette is based on #195bbb.
 Triadic hues on a light ground.
 On #f2f7ff, the main colours are #195bbb and #850021, with #7dd064 for accents and #01102e for outlines.
-On #f2f7ff, the main colours are #195bbb and #7dd064, with #850021 for accents and #01102e for outlines.
 Traditional palette · Many bright colours on a white ground, because the first paintings were made on whitewashed walls and white paper. Black and other dark grounds came later.
 Colour check in five views passed. Minimum contrast 5.21∶1, minimum OKLab distance 0.112.
 
-To draw this again, use Vizerunok 0.6.0.
-vizerunok generate --school petrykivka --shape card --style abstract --roundness 0 --calm 0 --theme traditional --color '#195bbb' --harmony triadic --ground light --language english -- 'Lviv'
+To draw this again, use Vizerunok 0.7.0.
+vizerunok generate --school petrykivka --scheme bands --grid 1 --variety 3 --shape card --style abstract --roundness 0 --calm 0 --theme traditional --color '#195bbb' --harmony triadic --ground light --language english -- 'Lviv'
 
 Sources
 https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893

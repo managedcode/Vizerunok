@@ -13,7 +13,7 @@ On #136b45, the main colours are #ffc02e and #ff8fa0, with #fff0d2 for accents a
 Traditional palette · Soft tones of golden yellow, grey-green, pale blue and pink in Poltava carpets. Old dyes were natural: onion skins, cochineal, oak galls, alder bark.
 Colour check in five views passed. Minimum contrast 3.37∶1, minimum OKLab distance 0.120.
 
-To draw this again, use Vizerunok 0.5.0.
+To draw this again, use Vizerunok 0.7.0.
 vizerunok generate --school kylym --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

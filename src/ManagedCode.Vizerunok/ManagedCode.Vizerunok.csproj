@@ -8,6 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <InternalsVisibleTo Include="ManagedCode.Vizerunok.Cli" />
     <InternalsVisibleTo Include="ManagedCode.Vizerunok.Tests" />
     <EmbeddedResource Include="Data/Facts.json;Data/Unicode.bin" />
     <None Include="../../README.md" Pack="true" PackagePath="/" Visible="false" />

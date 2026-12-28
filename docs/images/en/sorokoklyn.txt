@@ -13,7 +13,7 @@ On #fff3da, the main colours are #15100f and #ff9d00, with #d9102b for accents a
 Traditional palette · Hutsul eggs: bright yellow, orange and red with a little green on a black ground.
 Colour check in five views passed. Minimum contrast 16.85∶1, minimum OKLab distance 0.182.
 
-To draw this again, use Vizerunok 0.5.0.
+To draw this again, use Vizerunok 0.7.0.
 vizerunok generate --school sorokoklyn --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

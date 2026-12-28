@@ -14,7 +14,7 @@ Lightness adjusted for visibility #ffcc46 → #ffd05b.
 Traditional palette · Bright brass against a dark ground in this drawing.
 Colour check in five views passed. Minimum contrast 8.23∶1, minimum OKLab distance 0.080.
 
-To draw this again, use Vizerunok 0.5.0.
+To draw this again, use Vizerunok 0.7.0.
 vizerunok generate --school mosiazh --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

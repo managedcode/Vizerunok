@@ -7,10 +7,12 @@ internal sealed class PictureFiles(string directory)
 {
     private readonly HashSet<string> _stems = new(StringComparer.OrdinalIgnoreCase);
 
-    internal void Write(Pattern pattern, PatternLanguage? language, string? badgeSvg = null)
+    internal void Write(Pattern pattern, PatternLanguage? language) =>
+        Write(pattern.Name, pattern.Options.Shape, pattern.Svg, pattern.Explain(language ?? pattern.DefaultLanguage));
+
+    internal void Write(string name, PatternShape shape, string svg, string story)
     {
-        var story = pattern.Explain(language ?? pattern.DefaultLanguage);
-        var stem = Path.Combine(directory, NextStem(pattern.Name, pattern.Options.Shape));
+        var stem = Path.Combine(directory, NextStem(name, shape));
         Directory.CreateDirectory(directory);
 
         // Stage both files on the destination volume. Only publish the SVG after its story.
@@ -19,7 +21,7 @@ internal sealed class PictureFiles(string directory)
         var backup = temp + ".bak";
         try
         {
-            File.WriteAllText(temp, badgeSvg ?? pattern.Svg);
+            File.WriteAllText(temp, svg);
             File.WriteAllText(temp + ".txt", story);
             if (File.Exists(text))
             {

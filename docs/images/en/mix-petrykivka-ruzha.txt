@@ -5,19 +5,19 @@ Village women once repainted their house walls every spring. Tetiana Pata taught
 Free brush painting without a stencil, built from a few basic strokes; the traditional thin brush is made of cat hair, and berries can be dabbed with a fingertip.
 
 You asked for a mix of schools. The lead school is Petrykivka painting. It sets the composition, rhythm and colours. Partner — The “ruzha” pysanka.
-The design takes the form of a painted border around a central motif and its companions. The drawing is a free modern interpretation of the tradition.
-Petrykivka painting — Kucheriavka (curly flower), Paporot (fern).
+The design takes the form of a central medallion with four matching corners inside a patterned frame. The drawing is a free modern interpretation of the tradition.
+Petrykivka painting — Kucheriavka (curly flower).
 The “ruzha” pysanka — Ruzha (eight-pointed star).
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #fffdf7, the main colours are #2456c7 and #8fbcff, with #ffce7c for accents and #005328 for outlines.
-Lightness adjusted for visibility #ffb81c → #ffce7c, #1d6b3c → #005328.
+On #fffdf7, the main colours are #2456c7 and #8fbcff, with #ffb81c for accents and #005328 for outlines.
+Lightness adjusted for visibility #1d6b3c → #005328.
 Traditional palette · Many bright colours on a white ground, because the first paintings were made on whitewashed walls and white paper. Black and other dark grounds came later.
 Colour check in five views passed. Minimum contrast 5.46∶1, minimum OKLab distance 0.083.
 
-To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school petrykivka+ruzha --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+To draw this again, use Vizerunok 0.7.0.
+vizerunok generate --school petrykivka+ruzha --scheme medallion --grid 3 --variety 3 --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893

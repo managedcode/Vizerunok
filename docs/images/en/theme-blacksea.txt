@@ -5,20 +5,19 @@ Local people call these toys "zabavka", from the word for amusing a child, not "
 Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
-The design takes the form of a patchwork of enlarged details. The drawing is a free modern interpretation of the tradition.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
 Kolko (ring). Several circles one inside another, edged with short red and green dashes.
-Sonechko (little sun). A filled circle in the middle of the rings.
 Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
+Sonechko (little sun). A filled circle in the middle of the rings.
 
 The style is abstract, with roundness 0 and calm 0. The palette is Black Sea.
 A line of foam breaks the deep blue off the coast of Crimea.
-On #003662, the main colours are #52e6f0 and #188fbf, with #ff8442 for accents and #f4fcf4 for outlines.
 On #003662, the main colours are #52e6f0 and #ff8442, with #188fbf for accents and #f4fcf4 for outlines.
 Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
 Colour check in five views passed. Minimum contrast 7.86∶1, minimum OKLab distance 0.097.
 
-To draw this again, use Vizerunok 0.6.0.
-vizerunok generate --shape card --style abstract --roundness 0 --calm 0 --theme black-sea --language english -- 'Lviv'
+To draw this again, use Vizerunok 0.7.0.
+vizerunok generate --scheme bands --grid 1 --variety 3 --shape card --style abstract --roundness 0 --calm 0 --theme black-sea --language english -- 'Lviv'
 
 Sources
 https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727

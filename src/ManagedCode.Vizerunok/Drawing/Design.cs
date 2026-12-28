@@ -2,7 +2,7 @@ namespace ManagedCode.Vizerunok.Drawing;
 
 // Choose the three motif roles before style, dimensions or paints are known.
 // The natural pen can have several brush or stitch variants for a single role.
-internal readonly record struct Design(int Main, int Side, int Detail, int Layout)
+internal readonly record struct Design(int Main, int Side, int Detail)
 {
     internal static Design Choose(string school, string name, bool calm, PatternFigure figure = PatternFigure.Any)
     {
@@ -15,8 +15,7 @@ internal readonly record struct Design(int Main, int Side, int Detail, int Layou
             var first = seed.Next(n);
             var second = (first + 1 + seed.Next(Math.Max(1, n - 1))) % n;
             var third = (second + 1 + seed.Next(Math.Max(1, n - 1))) % n;
-            seed.Skip(2);
-            return new(set[first], set[second], set[third], seed.Next(5));
+            return new(set[first], set[second], set[third]);
         }
 
         seed.Skip(6);
@@ -31,6 +30,6 @@ internal readonly record struct Design(int Main, int Side, int Detail, int Layou
             var central = alphabet.Central.Intersect(set).ToArray();
             if (central.Length > 0) c = central[seed.Next(central.Length)];
         }
-        return new(a, b, c, seed.Next(5));
+        return new(a, b, c);
     }
 }

@@ -5,22 +5,19 @@ Local people call these toys "zabavka", from the word for amusing a child, not "
 Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
-The design takes the form of a mirrored pair between narrow bands. The drawing is a free modern interpretation of the tradition.
-Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
+The design takes the form of a central disc encircled by 12 rays and a rim. The drawing is a free modern interpretation of the tradition.
 Kolko (ring). Several circles one inside another, edged with short red and green dashes.
+Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
+Sonechko (little sun). A filled circle in the middle of the rings.
 
 The style is abstract, with roundness 1 and calm 0. The palette is traditional.
-On #fff6df, the main colours are #d9102b and #39a665, with #ffc72e for accents and #0c3b24 for outlines.
-Lightness adjusted for visibility #0b8a4b → #39a665.
-On #ffc72e, the main colours are #c70023 and #fff6df, with #fff6df for accents and #0c4a2b for outlines.
-Lightness adjusted for visibility #d9102b → #c70023.
 On #d9102b, the main colours are #ffd87e and #fffaeb, with #fffaeb for accents and #2b0710 for outlines.
 Lightness adjusted for visibility #ffc72e → #ffd87e, #fff6df → #fffaeb.
 Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
-Colour check in five views passed. Minimum contrast 3.06∶1, minimum OKLab distance 0.086.
+Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.089.
 
-To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --shape cover --style abstract --roundness 1 --calm 0 --theme traditional --language english -- 'Lviv'
+To draw this again, use Vizerunok 0.7.0.
+vizerunok generate --scheme radial --grid 3 --variety 3 --shape cover --style abstract --roundness 1 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727

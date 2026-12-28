@@ -5,22 +5,19 @@ Local people call these toys "zabavka", from the word for amusing a child, not "
 Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
-The design takes the form of a mirrored pair between narrow bands. The drawing is a free modern interpretation of the tradition.
-Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
+The design takes the form of a central disc encircled by 12 rays and a rim. The drawing is a free modern interpretation of the tradition.
 Kolko (ring). Several circles one inside another, edged with short red and green dashes.
+Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
+Sonechko (little sun). A filled circle in the middle of the rings.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #fff6df, the main colours are #d9102b and #39a665, with #ffc72e for accents and #0c3b24 for outlines.
-Lightness adjusted for visibility #0b8a4b → #39a665.
-On #ffc72e, the main colours are #c70023 and #fff6df, with #fff6df for accents and #0c4a2b for outlines.
-Lightness adjusted for visibility #d9102b → #c70023.
 On #d9102b, the main colours are #ffd87e and #fffaeb, with #fffaeb for accents and #2b0710 for outlines.
 Lightness adjusted for visibility #ffc72e → #ffd87e, #fff6df → #fffaeb.
 Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
-Colour check in five views passed. Minimum contrast 3.06∶1, minimum OKLab distance 0.086.
+Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.089.
 
-To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+To draw this again, use Vizerunok 0.7.0.
+vizerunok generate --scheme radial --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727
@@ -35,19 +32,18 @@ To lay out a ruzha, a carver draws a circle with a compass and divides it into f
 Carvers cut triangular notches and fill the spaces between them with close parallel strokes.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
-The design takes the form of a mirrored quilt of sixteen squares. The drawing is a free modern interpretation of the tradition.
+The design takes the form of a central disc encircled by 12 rays and a rim. The drawing is a free modern interpretation of the tradition.
 Ruzha (compass rosette). Six pointed leaves meet inside a circle.
 Zubtsi (teeth). Rows of triangular cuts enclose small circles.
 Ilchaste pysmo (fine hatching). Short parallel cuts follow one edge of each tooth.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #cd814a, the main colours are #411807 and #793614, with #ffda91 for accents and #411807 for outlines.
-On #e5a060, the main colours are #4b2111 and #99471f, with #ffe3a1 for accents and #4b2111 for outlines.
 Traditional palette · Honey and chestnut tones suggest the lit and shaded faces of a cut.
 Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.136.
 
-To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kyiv'
+To draw this again, use Vizerunok 0.7.0.
+vizerunok generate --scheme radial --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kyiv'
 
 Sources
 https://nz.lviv.ua/archiv/2012-1/13.pdf
@@ -61,19 +57,19 @@ After the deportation of the Crimean Tatars in 1944 the craft went into decline.
 A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wood carving and painting on glass and walls; plant shapes dominate, while in weaving they become geometric.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
-The design takes the form of a lattice extending beyond the edges. The drawing is a free modern interpretation of the tradition.
+The design takes the form of a central medallion with four matching corners inside a patterned frame. The drawing is a free modern interpretation of the tradition.
 Myhdal (almond). An almond shape or blossom. It is often read as a sign of an unmarried girl.
 Tiulpan (tulip). A tall flower with pointed petals. It is often read as a sign of a young man. A tulip inside a rose is often read as a sign of love or marriage.
+Troianda (rose). A round many-petalled flower. In Ornek it is often read as a sign of a married woman.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #ffd9a8, the main colours are #d8102a and #0a4fb0, with #ffffff for accents and #0b6b4b for outlines.
-On #0a4fb0, the main colours are #ffffff and #5cc8f2, with #ffce7c for accents and #37c99a for outlines.
-Lightness adjusted for visibility #ffb81c → #ffce7c.
+On #ffd9a8, the main colours are #d8102a and #0a4fb0, with #ffffff for accents and #00432d for outlines.
+Lightness adjusted for visibility #0b6b4b → #00432d.
 Traditional palette · Flowers and trees are most often shown in shades of pink, green, yellow and blue.
-Colour check in five views passed. Minimum contrast 3.23∶1, minimum OKLab distance 0.081.
+Colour check in five views passed. Minimum contrast 3.23∶1, minimum OKLab distance 0.085.
 
-To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Odesa'
+To draw this again, use Vizerunok 0.7.0.
+vizerunok generate --scheme medallion --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Odesa'
 
 Sources
 https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601
@@ -88,21 +84,17 @@ On a horse blanket in the Kharkiv History Museum, the weaver formed part of the 
 Weavers tie long tufts of wool in rows and separate the rows with bands of plain weave.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
-The design takes the form of a mirrored quilt of sixteen squares. The drawing is a free modern interpretation of the tradition.
+The design takes the form of a repeating grid of 4 × 4 cells with straight rows. The drawing is a free modern interpretation of the tradition.
 Zubtsi (points). Two points face the sides of the square.
-Romb (diamond). A small diamond sits inside a larger one.
-Kuty (angles). Two points face up and down inside a diamond.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #15387b, the main colours are #ff736e and #39a774, with #fff0cd for accents and #15387b for outlines.
 Lightness adjusted for visibility #f23a41 → #ff736e.
-On #fff1cd, the main colours are #174490 and #cb1436, with #388f75 for accents and #fff1cd for outlines.
-Lightness adjusted for visibility #18775e → #388f75.
 Traditional palette · Blue, red and green against cream in this drawing.
-Colour check in five views passed. Minimum contrast 3.07∶1, minimum OKLab distance 0.087.
+Colour check in five views passed. Minimum contrast 3.07∶1, minimum OKLab distance 0.229.
 
-To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kharkiv'
+To draw this again, use Vizerunok 0.7.0.
+vizerunok generate --scheme repeat --grid 4 --variety 1 --arrangement straight --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kharkiv'
 
 Sources
 https://museum.kh.ua/academic/publications.html?n=481
