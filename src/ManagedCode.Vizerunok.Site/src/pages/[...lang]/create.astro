@@ -1,0 +1,23 @@
+---
+import { edition, languages } from "../../lib/site.js";
+import Page from "../../layouts/Page.astro";
+import Maker from "../../components/Maker.astro";
+import Shirt from "../../components/Shirt.astro";
+import Passport from "../../components/Passport.astro";
+
+export const getStaticPaths = languages;
+const { lang } = Astro.props;
+const { t, brand, social } = edition(lang);
+const name = t("Ukrainian pattern from your name", "Візерунок із твого імені");
+const description = t("Type a name and get its Ukrainian pattern. Mix up to three ornaments, choose the colours, build the tile and try it on a 3D shirt.",
+  "Введи ім’я та отримай його візерунок. Змішай до трьох орнаментів, обери барви, склади плитку й приміряй усе на об’ємну вишиванку.");
+const keywords = t("Ukrainian pattern generator, name pattern, vyshyvanka pattern, seamless ornament tile, Ukrainian ornament SVG",
+  "генератор орнаменту, генератор візерунка, ім’я у вишивці, орнамент за іменем, вишиванка онлайн, орнамент svg");
+const schema = (url: string, image: string) => ({ "@type": "WebApplication", name, url, image, applicationCategory: "DesignApplication", operatingSystem: "Any",
+  inLanguage: lang, author: { "@type": "Organization", name: "Managed Code", url: "https://managed-code.com" }, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } });
+---
+<Page {lang} path="create/" title={`${name}: ${t("constructor", "конструктор")} | ${brand}`} {description} {keywords} social={social["create/"]} {schema}>
+  <Maker {lang} />
+  <Shirt {lang} />
+  <Passport {lang} />
+</Page>

@@ -26,7 +26,7 @@ internal sealed partial class Edition(string root, string data, string url, Patt
     private string Prefix => T("", "uk/");
     internal string Lang => T("en", "uk");
     internal string BaseUrl => url + Prefix;
-    internal IEnumerable<string> Paths => ["", "schools/", "about/", "sources/", "terms/", .. schools.Select(s => $"schools/{s.Key}/")];
+    internal IEnumerable<string> Paths => ["", "schools/", "create/", "about/", "sources/", "terms/", .. schools.Select(s => $"schools/{s.Key}/")];
 
     private string T(string en, string uk) => language == PatternLanguage.English ? en : uk;
 
@@ -67,6 +67,7 @@ internal sealed partial class Edition(string root, string data, string url, Patt
             s.Label,
             title = s.Data.Title.In(language),
             modern = s.Modern,
+            s.Land,
             s.Palette,
             schemes = s.Data.Schemes.Select(v => v.ToString().ToLowerInvariant()),
             sources = s.Data.Bibliography.Select(b => new { name = b.Title, url = b.Url.AbsoluteUri }),

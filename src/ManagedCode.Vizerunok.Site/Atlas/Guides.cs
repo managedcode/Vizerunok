@@ -9,7 +9,7 @@ internal sealed partial class Edition
         var interpretation = T("Historical ornaments have evidence from before 1950. Modern ornaments are new drawings with an author and a year. Each generated composition is a modern interpretation.",
             "Історичні орнаменти мають докази до 1950 року. Сучасні орнаменти є новими малюнками з автором і роком. Кожна згенерована композиція є сучасною інтерпретацією.");
         var index = schools.Select(s => $"- [{s.Data.Title.In(language)}]({BaseUrl}schools/{s.Key}/) — {Summary(s)}");
-        var example = $"{BaseUrl}#name={Uri.EscapeDataString(names[0])}&shape=cover&style=abstract&figure=any&roundness=0&calm=0&theme=traditional";
+        var example = $"{BaseUrl}create/#name={Uri.EscapeDataString(names[0])}&shape=cover&style=abstract&figure=any&roundness=0&calm=0&theme=traditional";
         Write("llms.txt", $"""
             # {Brand}
 
@@ -17,14 +17,15 @@ internal sealed partial class Edition
 
             ## {generator}
 
-            - [{generator}]({BaseUrl})
+            - [{generator}]({BaseUrl}create/)
             - [{T("Shared link", "Спільне посилання")}]({example})
             - {T("Use URL-encoded values after #. Only the browser reads the name. Without a name, school selects the school’s own example.", "Значення після # кодуй для URL. Ім’я читає лише браузер. Без імені school показує приклад школи.")}
             - name ({T("text", "текст")}), school ({T("up to three keys", "до трьох ключів")}, boiko%2Bvolyn%2Bkosiv), shape (tile, cover, card, strip, badge), style (abstract, natural), figure (any, round, square, triangular), roundness (0–1), calm (0–1), theme ({string.Join(", ", palettes.Keys)}), color (%23RRGGBB), harmony (monochrome, analogous, complementary, split-complementary, triadic, with-neutrals), ground (light, dark, primary), scheme (repeat, bands, medallion, radial, axis), grid (1, 2, 3, 4, 6, 8), variety (1–4), arrangement (straight, checkerboard, brick, mirror).
 
             ## {HubTitle}
 
-            - [{T("Map", "Карта")}]({BaseUrl}schools/)
+            - [{T("Map", "Мапа")}]({BaseUrl})
+            - [{T("All ornaments by region", "Усі орнаменти за регіонами")}]({BaseUrl}schools/)
             - [{T("All school facts", "Повні відомості про школи")}]({BaseUrl}llms-full.txt)
             {string.Join('\n', index)}
 
@@ -39,7 +40,7 @@ internal sealed partial class Edition
 
             ## WebMCP
 
-            - [{T("Browser tools", "Інструменти браузера")}]({BaseUrl}) — `list_schools`, `generate_pattern` (SVG, TXT), `explain_pattern` (TXT).
+            - [{T("Browser tools", "Інструменти браузера")}]({BaseUrl}create/) — `list_schools`, `generate_pattern` (SVG, TXT), `explain_pattern` (TXT).
             - {T("Pass name and optional shared link settings to the last two tools. Use #RRGGBB for color.", "Останні два інструменти приймають name і необов’язкові налаштування посилання. Для color вкажи #RRGGBB.")}
 
             ## {sources}

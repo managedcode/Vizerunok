@@ -40,7 +40,7 @@ const sizes = [["wide", t("Post", "Допис")], ["post", t("Portrait", "Вер
 <section class="maker" id="editor">
   <div class="maker-side">
     <div class="maker-top">
-      <h2>{t("A pattern from your name", "Візерунок із твого імені")}</h2>
+      <h1>{t("A pattern from your name", "Візерунок із твого імені")}</h1>
       <div class="field">
         <label for="name">{t("Type a name", "Введи ім’я")}</label>
         <input id="name" type="text" dir="auto" placeholder={names[0]} autocomplete="off" spellcheck="false" aria-describedby="status">
@@ -65,7 +65,7 @@ const sizes = [["wide", t("Post", "Допис")], ["post", t("Portrait", "Вер
       </div>
       <div class="pickers">
         {[["figure", t("Figure", "Фігура"), figures], ["shape", t("Format", "Формат"), shapes]].map(([group, label, items]) => (
-          <div role="radiogroup" aria-label={label} class="icons">
+          <div role="radiogroup" aria-label={label} class="icons"><b aria-hidden="true">{label}</b>
             {items.map(([key, title, path]) => <label title={title}><input type="radio" name={group} value={key} aria-label={title} checked={key === "any" || key === "cover"}><span><svg viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg></span></label>)}
           </div>
         ))}
@@ -84,7 +84,7 @@ const sizes = [["wide", t("Post", "Допис")], ["post", t("Portrait", "Вер
 
   <Bench {lang} id="ornaments" title={t("Choose an ornament", "Обери орнамент")} lead={t("One, or a mix of up to three. The first one sets the layout and the colours.", "Один або суміш до трьох. Перший задає побудову й барви.")}>
     <button type="button" id="auto" class="auto" aria-pressed="true"><b>{t("Let the name choose", "Нехай обере ім’я")}</b><span>{t("Every name leads to its own ornament", "Кожне ім’я веде до свого орнаменту")}</span></button>
-    <div id="picker"></div>
+    <div id="picker" data-historical={t("Historical", "Історичні")} data-modern={t("Modern", "Сучасні")}></div>
   </Bench>
 
   <Bench {lang} id="palettes" title={t("Choose the colours", "Обери барви")}>

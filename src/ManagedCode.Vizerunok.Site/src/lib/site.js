@@ -1,5 +1,6 @@
 import en from "../data/en.json";
 import uk from "../data/uk.json";
+import { museum } from "./names.js";
 
 const editions = { en, uk };
 export const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
@@ -9,6 +10,15 @@ export const repository = "https://github.com/managedcode/Vizerunok";
 export const languages = () => [{ params: { lang: undefined }, props: { lang: "en" } }, { params: { lang: "uk" }, props: { lang: "uk" } }];
 
 export const json = value => JSON.stringify(value).replaceAll("<", "\\u003c");
+
+/** The atlas goes from the west to the south. The last words are the lands of the data that belong here. */
+const regions = [
+  ["carpathians", "Carpathians and Bukovyna", "Карпати й Буковина", "carpathians"],
+  ["halychyna", "Halychyna and Podillia", "Галичина й Поділля", "podillia"],
+  ["north", "Volyn, Polissia and Chernihiv region", "Волинь, Полісся й Чернігівщина", "north"],
+  ["dnipro", "Dnipro lands and Slobozhanshchyna", "Наддніпрянщина й Слобожанщина", "dnipro"],
+  ["south", "South, east and Crimea", "Південь, схід і Крим", "steppe", "crimea"],
+];
 
 export function edition(lang) {
   const data = editions[lang];
@@ -21,9 +31,10 @@ export function edition(lang) {
     return n % 10 === 1 ? one : n % 10 >= 2 && n % 10 <= 4 ? few : many;
   };
   const historical = data.schools.filter(s => !s.modern), modern = data.schools.filter(s => s.modern);
+  const lands = regions.map(([key, english, ukrainian, ...parts]) => ({ key, title: t(english, ukrainian), schools: historical.filter(s => parts.includes(s.land)) }));
   const brand = t("Vizerunok", "Візерунок");
   const year = n => n < 0 ? t(`${-n} BC`, `${-n} до н. е.`) : String(n);
-  return { ...data, lang, uk, t, home, plural, historical, modern, brand, year,
+  return { ...data, lang, uk, t, home, plural, historical, modern, lands, brand, year,
     page: key => `${home}schools/${key}/`,
     tile: key => `${home}schools/${key}.svg`,
     find: key => data.schools.find(s => s.key === key) };
@@ -49,5 +60,7 @@ export function composition(schemes, t) {
 }
 
 /** Author, title and year. Some titles already carry the other two. */
-export const sourceTitle = ({ author, title, year }) =>
-  (author && !title.startsWith(author) ? `${author}. ` : "") + title + (year && !title.includes(year) ? `, ${year}` : "");
+export function sourceTitle({ author, title, year }, uk) {
+  const known = author && title.includes(author.split(" ").at(-1));
+  return (author && !known ? `${author}. ` : "") + museum(title, uk) + (year && !title.includes(year) ? `, ${year}` : "");
+}

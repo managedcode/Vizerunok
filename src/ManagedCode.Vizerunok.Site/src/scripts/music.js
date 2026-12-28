@@ -78,7 +78,7 @@ export function player(button, current) {
     clearInterval(timer);
     clearTimeout(change);
     cancelAnimationFrame(frame);
-    for (const cell of cells) cell.style.opacity = "";
+    note.style.scale = "";
     if (players) fade(0, .5);
   }
   function toggle() {

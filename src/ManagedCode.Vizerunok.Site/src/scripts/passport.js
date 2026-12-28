@@ -1,3 +1,4 @@
+import { home } from "./place.js";
 import { svgUrl } from "./render.js";
 
 const $ = id => document.getElementById(id);
@@ -14,7 +15,7 @@ export function passport(drawing, schools, uk) {
   const sections = story.split("\n\n");
   const composition = sections[2].split("\n").slice(1);
   const style = sections[3].split("\n");
-  $("traditions").replaceChildren(...keys.map(k => link("schools/" + k + "/", schools[k].title)));
+  $("traditions").replaceChildren(...keys.map(k => link(home + "schools/" + k + "/", schools[k].title)));
   $("reason").textContent = options.schools.length
     ? uk ? "Орнамент обрано вручну, а ім’я «" + options.name + "» розставляє його мотиви." : "You picked the ornament, and the name “" + options.name + "” arranges its motifs."
     : uk ? "Ім’я «" + options.name + "» завжди дає цей візерунок: завтра, через рік і на іншому пристрої." : "The name “" + options.name + "” always gives this pattern: tomorrow, next year and on any device.";

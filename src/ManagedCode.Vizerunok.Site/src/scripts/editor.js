@@ -4,6 +4,7 @@ import { automatic, designer, normalize } from "./designer.js";
 import { palettePicker, themes } from "./palette.js";
 import { passport } from "./passport.js";
 import { shareCards } from "./card.js";
+import { home } from "./place.js";
 
 const $ = id => document.getElementById(id);
 const field = $("name");
@@ -50,14 +51,18 @@ function fragment({ schools, ...options }) {
 function picker(schools, select, open) {
   const buttons = [];
   let shown;
-  for (const group of ["schools", "modern"]) {
+  for (const group of ["historical", "modern"]) {
     const heading = document.createElement("h3"), shelf = document.createElement("div");
-    heading.textContent = document.querySelector("#" + group + " h2").textContent;
-    for (const card of document.querySelectorAll("#" + group + " .card")) {
-      const button = document.createElement("button");
+    heading.textContent = $("picker").dataset[group];
+    for (const [key, school] of Object.entries(schools)) {
+      if (school.modern !== (group === "modern")) continue;
+      const button = document.createElement("button"), picture = new Image(180, 180);
       button.type = "button";
-      button.value = card.dataset.school;
-      button.append(card.querySelector("img").cloneNode(), schools[button.value].title);
+      button.value = key;
+      picture.loading = "lazy";
+      picture.alt = "";
+      picture.src = home + "schools/" + key + ".svg";
+      button.append(picture, school.title);
       buttons.push(button);
       shelf.append(button);
     }
@@ -78,7 +83,7 @@ function picker(schools, select, open) {
     shown = keys.join();
     $("chosen").replaceChildren(...keys.map(key => {
       const part = document.createElement("i");
-      part.style.cssText = 'flex:1;background:url("schools/' + key + '.svg") center/55px';
+      part.style.cssText = 'flex:1;background:url("' + home + 'schools/' + key + '.svg") center/55px';
       return part;
     }));
     $("chosen-name").textContent = keys.map(key => schools[key].title).join(" + ");
@@ -178,7 +183,7 @@ export async function start(lang, schools, syncLanguage, fail) {
     design(drawing);
     passport(drawing, schools, uk);
     const { name, calm, roundness } = now.options;
-    document.dispatchEvent(new CustomEvent("pattern", { detail: { name: name || drawing.title, key: drawing.key, calm, roundness } }));
+    document.dispatchEvent(new CustomEvent("pattern", { detail: { name: name || drawing.title, key: drawing.key, land: schools[drawing.key].land, calm, roundness } }));
     $("actions").disabled = false;
   }
 

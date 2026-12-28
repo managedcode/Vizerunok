@@ -1,24 +1,42 @@
 ---
 import { edition, languages } from "../../../lib/site.js";
 import Page from "../../../layouts/Page.astro";
-import Map from "../../../components/Map.astro";
-import Legend from "../../../components/Legend.astro";
-import Atlas from "../../../components/Atlas.astro";
+import Card from "../../../components/Card.astro";
+import Locator from "../../../components/Locator.astro";
 import Authors from "../../../components/Authors.astro";
 
 export const getStaticPaths = languages;
 const { lang } = Astro.props;
-const { t, brand, social } = edition(lang);
-const lines = t(["Ornaments", "by region"], ["Орнаменти", "за регіонами"]);
+const { t, brand, social, lands, historical, modern, plural } = edition(lang);
 const name = t("Ukrainian folk patterns by region", "Українські орнаменти за регіонами");
-const lead = t("Explore the places, crafts and motifs behind each ornament. Open a pattern to see its colours, history and sources.",
-  "Знайди орнамент на карті або за регіоном. Відкрий його, щоб роздивитися мотиви й барви, прочитати історію та переглянути джерела.");
+const lead = t(`${historical.length} historical ornaments from the Carpathians to Crimea and ${modern.length} modern ones. Each has its own page with motifs, colours, history and sources.`,
+  `${historical.length} ${plural(historical.length, "", "історичний орнамент", "історичні орнаменти", "історичних орнаментів")} від Карпат до Криму та ${modern.length} ${plural(modern.length, "", "сучасний", "сучасні", "сучасних")}. Кожен має свою сторінку: мотиви, барви, історію та джерела.`);
+const count = (n: number) => `${n} ${plural(n, "ornaments", "орнамент", "орнаменти", "орнаментів")}`;
 const schema = (url: string, image: string) => ({ "@type": "CollectionPage", name, url, inLanguage: lang, image });
 ---
 <Page {lang} path="schools/" title={`${name} | ${brand}`} description={lead} social={social["schools/"]} {schema}>
-  <section class="hero">
-    <div class="hero-text"><h1>{lines.map(line => <span>{line} </span>)}</h1><p>{lead}</p><Legend {lang} /></div>
-    <Map {lang} />
+  <section class="page-top wrap">
+    <h1>{t("Ornaments by region", "Орнаменти за регіонами")}</h1>
+    <p class="lead">{lead}</p>
   </section>
-  <Atlas {lang}><Authors {lang} /></Atlas>
+  <nav class="regions wrap" aria-label={t("Regions", "Регіони")}>
+    {[...lands, { key: "modern", title: t("Modern", "Сучасні"), schools: modern }].map(land => <a href={"#" + land.key}>{land.title} <b>{land.schools.length}</b></a>)}
+  </nav>
+  {lands.map(land => (
+    <section class="region wrap" id={land.key}>
+      <div class="region-top">
+        <h2>{land.title}</h2>
+        <p>{count(land.schools.length)}</p>
+        <Locator {lang} codes={land.schools.map(s => s.code)} />
+      </div>
+      <div class="cards">{land.schools.map(school => <Card {lang} {school} />)}</div>
+    </section>
+  ))}
+  <section id="modern" class="wrap">
+    <div class="group-top"><h2>{t("Modern", "Сучасні")}</h2>
+    <p>{t("New drawings that grow from Ukrainian places, plants and painting schools. Each has an author, a year and a reason.",
+      "Нові малюнки, що виросли з українських місць, рослин і шкіл розпису. Кожен має автора, рік і пояснення.")}</p></div>
+    <div class="cards round">{modern.map(school => <Card {lang} {school} />)}</div>
+    <Authors {lang} />
+  </section>
 </Page>

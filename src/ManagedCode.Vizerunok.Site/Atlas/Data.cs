@@ -51,7 +51,7 @@ internal sealed partial class Edition
     /// <summary>Everything the pages say in this language. Astro only lays it out.</summary>
     private void WriteData()
     {
-        var social = new[] { "", "schools/", "about/", "sources/", "terms/" }.ToDictionary(path => path, path => Preview(path, null));
+        var social = new[] { "", "schools/", "create/", "about/", "sources/", "terms/" }.ToDictionary(path => path, path => Preview(path, null));
         Directory.CreateDirectory(data);
         File.WriteAllText(Path.Combine(data, Lang + ".json"), Json(new
         {

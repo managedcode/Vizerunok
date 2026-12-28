@@ -2,7 +2,7 @@
 import { edition } from "../lib/site.js";
 const { lang, school } = Astro.props;
 const { page, tile } = edition(lang);
-const note = school.modern ? `${school.author.text}, ${school.created}. ${school.oblast[0].toUpperCase()}${school.oblast.slice(1)}` : school.place.text;
+const note = school.modern ? `${school.author.text}, ${school.created}. ${school.region}` : `${school.craft}. ${school.region}`;
 ---
 <a class="card" data-school={school.key} data-land={school.land} href={page(school.key)}>
   <span class="cloth"><img loading="lazy" src={tile(school.key)} alt="" width="180" height="180"></span>

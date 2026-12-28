@@ -1,14 +1,16 @@
 ---
 import { base, composition, edition, kindName, languages, sourceTitle } from "../../../lib/site.js";
+import { keeper } from "../../../lib/names.js";
 import Page from "../../../layouts/Page.astro";
 import Card from "../../../components/Card.astro";
 import Refs from "../../../components/Refs.astro";
+import Locator from "../../../components/Locator.astro";
 
 export const getStaticPaths = () => languages().flatMap(({ params, props }) =>
   edition(props.lang).schools.map(school => ({ params: { ...params, key: school.key }, props: { ...props, school } })));
 
 const { lang, school } = Astro.props;
-const { t, home, page, brand, year, schools, map } = edition(lang);
+const { t, uk, home, page, brand, year, schools, map } = edition(lang);
 const index = schools.indexOf(school);
 const previous = schools[(index + schools.length - 1) % schools.length], next = schools[(index + 1) % schools.length];
 const folder = `${home}pictures/${school.key}/`;
@@ -16,7 +18,6 @@ const far = (s: any) => ((s.at[0] - school.at[0]) * .66) ** 2 + (s.at[1] - schoo
 const neighbours = schools.filter(s => s !== school && s.modern === school.modern).sort((a, b) => far(a) - far(b)).slice(0, school.modern ? 4 : 6);
 // A thing dated 1940–1960 says so: its year alone is only the end of the span.
 const span = (fact: any) => fact.text.match(new RegExp(`\\b\\d{4}[–-]${fact.year}\\b`))?.[0].replace("-", "–") ?? year(fact.year);
-const outline = Object.values(map.small).join("");
 
 const facts = [
   [t("Where from", "Звідки"), school.place.text, school.place.refs],
@@ -29,10 +30,10 @@ const facts = [
 /** The object behind a drawing, or an honest word that the drawing is ours. */
 const kinds = {
   transcription: t("Copied from an object", "Перемальовано з речі"),
-  interpretation: t("Our drawing after a description", "Наш малюнок за описом"),
+  interpretation: t("Our own drawing after the source", "Наш вільний малюнок за джерелом"),
   original: t("Drawn for Vizerunok", "Намальовано для Візерунка"),
 };
-const origin = (m: any) => [m.origin, m.place, m.date].filter(Boolean).join(". ") || t("What it shows", "Що тут зображено");
+const origin = (m: any) => [keeper(m.origin, uk), m.place, m.date].filter(Boolean).join(". ") || t("What it shows", "Що тут зображено");
 
 const heading = t(`${school.title}: motifs, colors, history`, `${school.title}: мотиви, кольори, історія`);
 const schema = (url: string, image: string) => ({ "@graph": [
@@ -53,7 +54,8 @@ const schema = (url: string, image: string) => ({ "@graph": [
       <div class="big-cloth"><img src={folder + "cover.svg"} alt={school.title} width="760" height="760"></div>
     </section>
     <section class="facts">
-      {facts.map(([name, text, refs]) => <div><h2>{name}</h2><p>{text}<Refs {refs} /></p></div>)}
+      {school.code && <figure><Locator {lang} codes={[school.code]} /><figcaption>{map.full[school.code]}</figcaption></figure>}
+      <div class="fact-list">{facts.map(([name, text, refs]) => <div><h2>{name}</h2><p>{text}<Refs {refs} /></p></div>)}</div>
     </section>
     <section class="story">
       <div>
@@ -65,10 +67,6 @@ const schema = (url: string, image: string) => ({ "@graph": [
       <div>
         <h2>{t("How it is made", "Як це роблять")}</h2>
         <p>{school.technique.text}<Refs refs={school.technique.refs} /></p>
-        <div class="locator">
-          <svg viewBox="130 60 1100 760" aria-hidden="true"><path class="shore" d={outline}/><path class="plain" d={outline}/><path class="here" d={map.small[school.code]}/></svg>
-          <p>{map.full[school.code]}</p>
-        </div>
       </div>
     </section>
     <section class="colours wrap">
@@ -93,7 +91,7 @@ const schema = (url: string, image: string) => ({ "@graph": [
     </section>
     <section class="try">
       <h2>{t("Make your own from this ornament", "Збери свій візерунок із цього орнаменту")}</h2>
-      <a class="solid" href={`${home}#school=${school.key}`}>{t("Open the constructor", "Відкрити конструктор")} →</a>
+      <a class="solid" href={`${home}create/#school=${school.key}`}>{t("Open the constructor", "Відкрити конструктор")} →</a>
     </section>
     <section class="proof wrap">
       <div><h2>{t("Sources", "Джерела")}</h2>
@@ -103,7 +101,7 @@ const schema = (url: string, image: string) => ({ "@graph": [
       <p><a href={home + "about/"}>{t("How we check ornaments", "Як ми перевіряємо орнаменти")}</a>
       <a href={folder + "cover.svg"} download>{t("Download the picture", "Завантажити малюнок")}</a> <a href={folder + "cover.txt"} download>{t("Text about it", "Текст про нього")}</a></p></div>
       <ol class="sources">
-        {school.sources.map((s, i) => <li id={`ref-${i + 1}`}><a href={s.url}>{sourceTitle(s)} ↗</a><span>{kindName(s.kind, t)}{s.supports && `. ${s.supports}`}</span></li>)}
+        {school.sources.map((s, i) => <li id={`ref-${i + 1}`}><a href={s.url}>{sourceTitle(s, uk)} ↗</a><span>{kindName(s.kind, t)}{s.supports && `. ${s.supports}`}</span></li>)}
       </ol>
     </section>
   </article>

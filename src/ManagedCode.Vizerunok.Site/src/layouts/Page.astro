@@ -11,7 +11,7 @@ const { t, home, brand } = edition(lang);
 const address = (folder: string) => new URL(base + folder + path, Astro.site).href;
 const canonical = address(t("", "uk/"));
 const other = base + t("uk/", "") + path;
-const tabs = [[home + "#map", t("Map", "Мапа")], [home + "schools/", t("Ornaments", "Орнаменти")], [home + "about/", t("How we check", "Як перевіряємо")]];
+const tabs = [[home + "#map", t("Map", "Мапа")], [home + "schools/", t("Ornaments", "Орнаменти")], [home + "about/", t("How we check", "Як перевіряємо")], [home + "create/", t("Constructor", "Конструктор")]];
 const picture = { "og:image": social.url, "og:image:alt": social.alt, "og:image:type": "image/png", "og:image:width": "1200", "og:image:height": "630" };
 const graph = { "og:url": canonical, "og:locale": t("en_US", "uk_UA"), "og:site_name": brand, "og:type": type, "og:title": title, "og:description": description, ...picture };
 const card = { "twitter:card": "summary_large_image", "twitter:title": title, "twitter:description": description, "twitter:image": social.url, "twitter:image:alt": social.alt };
@@ -49,7 +49,6 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
     <a class="brand" href={home}><Star />{brand}</a>
     <nav>
       {tabs.map(([href, label]) => <a href={href} aria-current={href === home + path ? "page" : undefined}>{label}</a>)}
-      <a class="construct" href={home + "#editor"}>{t("Constructor", "Конструктор")}</a>
       <a id="language" hreflang={t("uk", "en")} href={other}>{t("УКР", "ENG")}</a>
       <a href={repository} aria-label="GitHub" title="GitHub"><GitHub /></a>
     </nav>
