@@ -1,5 +1,6 @@
 const $ = id => document.getElementById(id);
 const ink = "#15100e";
+const star = new Path2D("M0 0V4.3L-4.3 10.2V4.3ZM0 0V-4.3L-4.3-10.2V-4.3ZM0 0V4.3L4.3 10.2V4.3ZM0 0V-4.3L4.3-10.2V-4.3ZM0 0L-4.3 4.3H-10.2L-4.3 0ZM0 0L-4.3-4.3H-10.2L-4.3 0ZM0 0L4.3 4.3H10.2L4.3 0ZM0 0L4.3-4.3H10.2L4.3 0Z");
 const sizes = { wide: [1200, 630], post: [1080, 1350], story: [1080, 1920] };
 
 export function shareCards() {
@@ -30,21 +31,32 @@ export function shareCards() {
       if (!small) ctx.letterSpacing = -fitted * .045 + "px";
       ctx.fillText(value, x, y);
     }
-    // The pattern takes a full side of the card. A low one, such as a strip, is laid in several rows.
-    const side = Math.min(w, h), edge = wide ? 55 : 72;
-    const left = 0, top = h > 1500 ? 233 : 0;
-    const scale = side / Math.max(picture.width, picture.height);
+    // The pattern fills one side of a wide card and the upper part of a tall one. A low one, such as a strip, is laid in several rows.
+    const boxWidth = wide ? h : w, boxHeight = wide ? h : Math.round(h * .62), edge = wide ? 55 : 72;
+    const low = picture.height < picture.width * .6;
+    const scale = low ? boxWidth / picture.width : Math.max(boxWidth / picture.width, boxHeight / picture.height);
     const width = picture.width * scale, height = picture.height * scale;
-    const rows = Math.max(1, Math.floor(side / height)), gap = (side - rows * height) / (rows + 1);
+    const rows = low ? Math.max(1, Math.floor(boxHeight / height)) : 1, gap = (boxHeight - rows * height) / (rows + 1);
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(0, 0, boxWidth, boxHeight);
+    ctx.clip();
     ctx.fillStyle = "#eff3f9";
-    ctx.fillRect(left, top, side, side);
-    for (let i = 0; i < rows; i++) ctx.drawImage(picture, left + (side - width) / 2, top + gap + i * (height + gap), width, height);
-    const x = wide ? side + edge : edge, measure = w - x - edge;
-    // The lines under the picture: a story has room, a portrait card only 270 pixels.
-    const [big, base, step, small] = wide ? [144, 290, 74, 30] : h > 1500 ? [150, top + side + 155, 82, 38] : [112, side + 102, 65, 34];
+    ctx.fillRect(0, 0, boxWidth, boxHeight);
+    for (let i = 0; i < rows; i++) ctx.drawImage(picture, (boxWidth - width) / 2, gap + i * (height + gap), width, height);
+    ctx.restore();
+    const x = wide ? boxWidth + edge : edge, measure = w - x - edge;
+    const [big, base, step, small] = wide ? [144, 290, 74, 30] : [h > 1500 ? 150 : 120, boxHeight + (h > 1500 ? 210 : 165), h > 1500 ? 90 : 76, 40];
     text(name, x - 4, base, measure, big);
-    (wide ? title.split(" + ") : [title]).forEach((line, i) => text(line, x, base + step + i * 40, measure, small, true));
-    text("vizerunok.managed-code.com", x, h - (h > 1500 || wide ? edge : 46), measure, h > 1500 ? 30 : 25, true);
+    title.split(" + ").forEach((line, i) => text(line, x, base + step + i * small * 1.35, measure, small, true));
+    const foot = wide ? 25 : 32, size = foot * 1.5;
+    ctx.save();
+    ctx.translate(x + size / 2, h - edge - foot * .35);
+    ctx.scale(size / 21, size / 21);
+    ctx.fillStyle = "#e3001f";
+    ctx.fill(star);
+    ctx.restore();
+    text("vizerunok.managed-code.com", x + size + foot * .45, h - edge, measure - size - foot * .45, foot, true);
     const blob = await new Promise(resolve => canvas.toBlob(resolve));
     if (version !== id || !blob) return;
     file = new File([blob], "vizerunok-" + w + "x" + h + ".png", { type: blob.type });

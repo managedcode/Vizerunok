@@ -400,6 +400,8 @@ summary::-webkit-details-marker { display:none }
 .card .where { display:block; margin-top:4px; font-size:13px; line-height:1.35; color:var(--muted) }
 .card,.card:hover { text-decoration:none }
 @media (width >= 1800px) { .cards { grid-template-columns:repeat(8,1fr) } }
+@media (width < 1800px) { #schools .card:nth-child(n+13) { display:none } }
+@media (width < 620px) { #schools .card:nth-child(n+7) { display:none } }
 .card .cloth { position:relative }
 .card em { position:absolute; left:6px; bottom:6px; padding:4px 8px 5px; background:var(--yellow); border-radius:99px; font:700 12px/1 var(--text) }
 .more { display:flex; flex-wrap:wrap; gap:var(--s2) }
@@ -435,7 +437,7 @@ summary::-webkit-details-marker { display:none }
 .authors li p { margin-top:6px; font-size:15.5px; line-height:1.4 }
 
 /* Pages with text */
-.page-top { display:grid; grid-template-columns:var(--nedlog); align-items:end; gap:var(--s4) clamp(21px,4vw,55px); padding-block:var(--s5) }
+.page-top { display:grid; grid-template-columns:var(--nedlog); align-items:start; gap:var(--s4) clamp(21px,4vw,55px); padding-block:var(--s5) }
 .page-top h1 { font-size:var(--t5); letter-spacing:-.045em; line-height:.95 }
 .lead { font:500 clamp(18px,1.6vw,24px)/1.35 var(--text) }
 .page-top a { display:inline-flex; align-items:center; min-height:44px; margin-top:var(--s1); font-weight:600 }
@@ -537,7 +539,9 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
 .faq dl>div,.reading dl>div { padding:var(--s3) 0; border-top:1px solid var(--line) }
 .faq dl>div:first-child,.reading dl>div:first-child { padding-top:0; border:0 }
 .faq dt,.reading dt { font:700 20px/1.15 var(--display); letter-spacing:-.015em }
-.faq dd,.reading dd { margin-top:6px; max-width:62ch }
+.faq dd,.reading dd { margin-top:6px; max-width:640px }
+/* The name of a part stays beside its text while one reads */
+@media (width>=1000px) { .reading>:first-child,.library .to { position:sticky; top:calc(var(--bar) + var(--s3)); align-self:start } }
 
 /* Things come in with the scroll */
 @supports (animation-timeline:view()) {

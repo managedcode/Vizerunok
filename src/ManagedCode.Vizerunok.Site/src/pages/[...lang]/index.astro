@@ -12,7 +12,7 @@ export const getStaticPaths = languages;
 const { lang } = Astro.props;
 const { t, brand, social, home, find, schools } = edition(lang);
 // Different crafts from different ends of the country. The rest is one click away.
-const chosen = ["hutsul", "zastavna", "vybiika", "plakhta", "petrykivka", "kots", "kashtan", "borshchiv", "kosiv", "odesa-kylym", "krolevets", "ornek", "azov-greek", "pivoniia", "lemko"].map(find);
+const chosen = ["hutsul", "petrykivka", "zastavna", "horodetske-wall", "kots", "tovsta", "kashtan", "borshchiv", "kosiv", "mezin", "krolevets", "ornek", "straw-pavuk", "odesa-kylym", "plakhta", "lemko"].map(find);
 const lines = t(["Ornaments", "of Ukraine"], ["Орнаменти", "України"]);
 const description = t("Browse Ukrainian ornaments by region, read their stories and make a pattern from a name. Save the drawing and its story.",
   "Досліджуй українські орнаменти за регіонами, читай їхні історії та створи візерунок з імені. Збережи малюнок разом із поясненням.");
