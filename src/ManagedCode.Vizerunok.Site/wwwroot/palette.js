@@ -39,8 +39,18 @@ export function palettePicker(call, uk, change) {
     return result;
   };
 
+  // Several ink roles can share one colour: show each colour once.
+  function distinct(inks) {
+    const kept = [];
+    for (const ink of inks) {
+      const rgb = [1, 3, 5].map(i => parseInt(ink.slice(i, i + 2), 16));
+      if (!kept.some(other => other.rgb.reduce((sum, value, i) => sum + Math.abs(value - rgb[i]), 0) < 36)) kept.push({ ink, rgb });
+    }
+    return kept.map(item => item.ink);
+  }
+
   function show(inks) {
-    $("colors-row").replaceChildren(...inks.map(ink => {
+    $("colors-row").replaceChildren(...distinct(inks).map(ink => {
       const strip = document.createElement("i");
       strip.style.backgroundColor = ink;
       return strip;
