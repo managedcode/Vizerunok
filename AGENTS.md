@@ -33,6 +33,7 @@ Serve `src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot` over 
 
 - Work, commit and push directly on `main`. Keep unrelated edits intact.
 - Release the library `ManagedCode.Vizerunok` and the tool `Vizerunok` together at the same version from `Directory.Build.props`.
+- Test each Native AOT tool on its own platform against the `any` fallback for identical bytes and exit codes. Publish the `Vizerunok` pointer last.
 - Keep the site and both READMEs complete in Ukrainian and English. Write documentation in simple English and natural Ukrainian.
 - Show real output first. Use absolute raw GitHub image URLs in the NuGet README.
 

@@ -23,28 +23,106 @@ jobs:
           dotnet-version: 10.0.x
       - run: dotnet restore Vizerunok.slnx
       - run: dotnet format Vizerunok.slnx --verify-no-changes --no-restore
-      - run: dotnet build Vizerunok.slnx -c Release --no-restore
+      - run: dotnet build Vizerunok.slnx -c Release --no-restore -warnaserror
       - run: dotnet test --solution Vizerunok.slnx -c Release --no-build
-      - name: Pack library and tool
+      - name: Pack library, tool pointer and framework-dependent fallback
         run: |
           for project in src/ManagedCode.Vizerunok{,.Cli}/*.csproj; do
             dotnet pack "$project" -c Release --no-build -o artifacts/packages
           done
-      - name: Install and run the packed tool
+          dotnet pack src/ManagedCode.Vizerunok.Cli -c Release -r any -p:PublishAot=false -o artifacts/packages
+      - name: Check the pointer and run the packed fallback
         run: |
           temp=$(mktemp -d)
           version=$(dotnet msbuild src/ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj -nologo -v:q -getProperty:Version)
           test -s "artifacts/packages/ManagedCode.Vizerunok.$version.nupkg"
-          test -s "artifacts/packages/Vizerunok.$version.nupkg"
-          dotnet tool install Vizerunok --version "$version" --source "$PWD/artifacts/packages" --tool-path "$temp/tools"
+          unzip -p "artifacts/packages/Vizerunok.$version.nupkg" tools/any/any/DotnetToolSettings.xml > "$temp/pointer.xml"
+          rids=$(dotnet msbuild src/ManagedCode.Vizerunok.Cli -getProperty:ToolPackageRuntimeIdentifiers)
+          IFS=';' read -ra targets <<< "$rids"
+          for rid in "${targets[@]}"; do
+            grep -Fq "RuntimeIdentifier=\"$rid\" Id=\"Vizerunok.$rid\"" "$temp/pointer.xml"
+          done
+          dotnet tool install Vizerunok.any --version "$version" --source "$PWD/artifacts/packages" --tool-path "$temp/tools"
           "$temp/tools/vizerunok" check
           "$temp/tools/vizerunok" generate Vizerunok --output "$temp/pictures"
           test -s "$temp/pictures/Vizerunok.svg"
           test -s "$temp/pictures/Vizerunok.txt"
+          echo '[{"name":"Леся"}]' | "$temp/tools/vizerunok" batch - --json > "$temp/batch.json"
+          jq -e '.[0].name == "Леся" and .[0].accessibility.passes' "$temp/batch.json"
       - uses: actions/upload-artifact@v7.0.1
         with:
-          name: packages
-          path: |
-            artifacts/packages/ManagedCode.Vizerunok.*.nupkg
-            artifacts/packages/Vizerunok.*.nupkg
+          name: packages-portable
+          path: artifacts/packages/*.nupkg
+          if-no-files-found: error
+
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { rid: linux-x64, runner: ubuntu-24.04 }
+          - { rid: linux-arm64, runner: ubuntu-24.04-arm }
+          - { rid: osx-arm64, runner: macos-15 }
+          - { rid: osx-x64, runner: macos-15-intel }
+          - { rid: win-x64, runner: windows-2025 }
+          - { rid: win-arm64, runner: windows-11-arm }
+    runs-on: ${{ matrix.runner }}
+    defaults:
+      run:
+        shell: bash
+    env:
+      RID: ${{ matrix.rid }}
+    steps:
+      - uses: actions/checkout@v7.0.0
+      - uses: actions/setup-dotnet@v5.4.0
+        with:
+          dotnet-version: 10.0.x
+      - name: Pack the native tool and local comparison packages
+        run: |
+          cli=src/ManagedCode.Vizerunok.Cli
+          test "$(dotnet msbuild "$cli" -getProperty:NETCoreSdkRuntimeIdentifier | tr -d '\r')" = "$RID"
+          if [[ "$RUNNER_OS" == macOS ]]; then
+            SDKROOT=$(xcrun --sdk macosx --show-sdk-path)
+            export SDKROOT
+          fi
+          dotnet pack "$cli" -c Release -r "$RID" -warnaserror -o artifacts/packages
+          dotnet pack "$cli" -c Release --no-build -o artifacts/packages
+          dotnet pack "$cli" -c Release -r any -p:PublishAot=false -o artifacts/any
+      - name: Install from separate feeds and compare output
+        run: |
+          temp=$(mktemp -d)
+          # Keep the fallback out of the native feed. Pin the framework for offline Arm64 installs.
+          dotnet tool install Vizerunok --source "$PWD/artifacts/packages" --framework net10.0 --tool-path "$temp/native"
+          dotnet tool install Vizerunok.any --source "$PWD/artifacts/any" --tool-path "$temp/any"
+          cd "$temp"
+          native=native/vizerunok
+          if [[ "$RUNNER_OS" == Windows ]]; then
+            native+=.cmd
+            grep -Fiq "vizerunok.$RID" "$native"
+          else
+            readlink "$native" | grep -Fi "vizerunok.$RID/"
+          fi
+          payload=(native/.store/vizerunok/*/vizerunok."$RID"/*/tools/any/"$RID")
+          grep -Fq 'Runner="executable"' "${payload[0]}/DotnetToolSettings.xml"
+          test ! -e "${payload[0]}/ManagedCode.Vizerunok.Cli.dll"
+          echo '[{"name":"Київ","shape":"strip","style":"natural"},{"name":"Ївга","theme":"poppies"}]' > names.json
+          for tool in any/vizerunok "$native"; do
+            out="output-${tool%/*}"
+            mkdir "$out"
+            "$tool" check --json > "$out/check.json"
+            "$tool" generate Леся --shape cover --output "$out"
+            "$tool" badge Україна Київ --output "$out"
+            "$tool" batch names.json --json > "$out/batch.json"
+            "$tool" batch names.json --output "$out"
+            test -s "$out/Леся-cover.svg"
+            test -s "$out/Леся-cover.txt"
+            code=0
+            "$tool" generate Леся --theme invalid 2> "$out/error.txt" || code=$?
+            test "$code" = 2
+          done
+          diff -rq output-any output-native
+      - uses: actions/upload-artifact@v7.0.1
+        with:
+          name: packages-${{ matrix.rid }}
+          path: artifacts/packages/Vizerunok.${{ matrix.rid }}.*.nupkg
           if-no-files-found: error

@@ -28,6 +28,8 @@ Vizerunok turns a person’s name, a city or a project into a piece of folk art.
 
 ### From the terminal
 
+.NET selects the Native AOT tool on supported platforms and the framework-dependent version elsewhere.
+
 ```sh
 dotnet tool install --global Vizerunok
 vizerunok generate Леся --shape cover

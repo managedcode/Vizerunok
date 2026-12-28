@@ -2,11 +2,22 @@
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <PackAsTool>true</PackAsTool>
+    <PublishAot>true</PublishAot>
+    <ToolPackageRuntimeIdentifiers>linux-x64;linux-arm64;osx-arm64;osx-x64;win-x64;win-arm64;any</ToolPackageRuntimeIdentifiers>
+    <!-- Without -r, pack only the pointer. The .NET 11 SDK also builds local RIDs by default. -->
+    <CreateRidSpecificToolPackages Condition="'$(RuntimeIdentifier)' == ''">false</CreateRidSpecificToolPackages>
     <PackageId>Vizerunok</PackageId>
     <ToolCommandName>vizerunok</ToolCommandName>
     <RollForward>Major</RollForward>
     <Description>Draw Ukrainian folk patterns and badges from names, with a story for every SVG.</Description>
     <JsonSerializerIsReflectionEnabledByDefault>false</JsonSerializerIsReflectionEnabledByDefault>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(PublishAot)' == 'true' and '$(Configuration)' == 'Release' and '$(RuntimeIdentifier)' != ''">
+    <OptimizationPreference>Size</OptimizationPreference>
+    <StripSymbols>true</StripSymbols>
+    <CopyOutputSymbolsToPublishDirectory>false</CopyOutputSymbolsToPublishDirectory>
+    <StackTraceSupport>false</StackTraceSupport>
   </PropertyGroup>
 
   <ItemGroup>

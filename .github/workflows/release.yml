@@ -57,13 +57,18 @@ jobs:
           if git show-ref --verify --quiet "refs/tags/$tag"; then
             test "$(git rev-parse "refs/tags/$tag^{commit}")" = "$TESTED_SHA"
           fi
-          echo "version=$version" >> "$GITHUB_OUTPUT"
-          echo "draft=$draft" >> "$GITHUB_OUTPUT"
+          rids=$(dotnet msbuild src/ManagedCode.Vizerunok.Cli -getProperty:ToolPackageRuntimeIdentifiers)
+          {
+            echo "rids=${rids:?}"
+            echo "version=$version"
+            echo "draft=$draft"
+          } >> "$GITHUB_OUTPUT"
       - name: Download the tested packages
         if: steps.release.outputs.version != ''
         uses: actions/download-artifact@v5
         with:
-          name: packages
+          pattern: packages-*
+          merge-multiple: true
           path: artifacts/packages
           github-token: ${{ github.token }}
           run-id: ${{ github.event.workflow_run.id }}
@@ -72,17 +77,35 @@ jobs:
         env:
           NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
           VERSION: ${{ steps.release.outputs.version }}
+          RIDS: ${{ steps.release.outputs.rids }}
           DRAFT: ${{ steps.release.outputs.draft }}
         run: |
           tag="v$VERSION"
-          packages=(artifacts/packages/{ManagedCode.Vizerunok,Vizerunok}."$VERSION".nupkg)
+          IFS=';' read -ra targets <<< "${RIDS:?}"
+          ids=(ManagedCode.Vizerunok)
+          for rid in "${targets[@]}"; do
+            ids+=("Vizerunok.$rid")
+          done
+          # Installers follow the pointer immediately, so it must be pushed last.
+          ids+=(Vizerunok)
+          packages=()
           missing=()
           if [[ "$DRAFT" == true ]]; then
             draft=$(gh release view "$tag" --json targetCommitish,assets)
             jq -e --arg sha "$TESTED_SHA" '.targetCommitish == $sha or .targetCommitish == "main"' <<< "$draft"
           fi
-          for package in "${packages[@]}"; do
-            test -s "$package"
+          for id in "${ids[@]}"; do
+            package="artifacts/packages/$id.$VERSION.nupkg"
+            if [[ ! -s "$package" ]]; then
+              echo "Missing tested package $package."
+              exit 1
+            fi
+            metadata=$(unzip -p "$package" "$id.nuspec")
+            if [[ "$metadata" != *"<id>$id</id>"* || "$metadata" != *"<version>$VERSION</version>"* ]]; then
+              echo "Package ID or version mismatch in $package."
+              exit 1
+            fi
+            packages+=("$package")
             if [[ "$DRAFT" == true ]]; then
               asset=$(jq -c --arg name "${package##*/}" '.assets[] | select(.name == $name)' <<< "$draft")
               if [[ -z "$asset" ]]; then

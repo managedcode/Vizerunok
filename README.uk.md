@@ -28,6 +28,8 @@
 
 ### У терміналі
 
+На підтримуваних платформах .NET встановлює версію Native AOT, на решті — версію, яка потребує середовища виконання .NET.
+
 ```sh
 dotnet tool install --global Vizerunok
 vizerunok generate Леся --shape cover
