@@ -2,7 +2,6 @@
 import { edition, json } from "../lib/site.js";
 import Bench from "./Bench.astro";
 import Chances from "./Chances.astro";
-import Letters from "./Letters.astro";
 import Save from "./Save.astro";
 import ShareCard from "./ShareCard.astro";
 const { lang } = Astro.props;
@@ -20,9 +19,9 @@ const figures = [
 ];
 const shapes = [
   ["cover", t("Square", "Квадрат"), square, t("A finished square picture: for a profile, a cover or a print.", "Готова квадратна картинка: на аватарку, обкладинку чи друк.")],
-  ["card", t("Card", "Листівка"), "M3 7H25V21H3Z", t("A wide picture: for a postcard or a banner.", "Широка картинка: на листівку чи банер.")],
-  ["strip", t("Strip", "Смуга"), "M2 11H26V17H2Z", t("A long band: for a towel, a ribbon or the top of a page.", "Довга смуга: на рушник, стрічку чи верх сторінки.")],
-  ["tile", t("Tile", "Плитка"), "M4 4H24V24H4ZM14 4V24M4 14H24", t("One piece that repeats without seams: for cloth, paper or a background.", "Шматок, що повторюється без швів: на тканину, папір чи тло.")],
+  ["card", t("Banner", "Банер"), "M2 8H26V20H2Z", t("A wide picture: for the top of a page or a profile.", "Широка картинка: на верх сторінки чи профілю.")],
+  ["strip", t("Strip", "Смуга"), "M2 11H26V17H2Z", t("A long band for a towel, a ribbon or a hem. Swipe the picture to see all of it.", "Довга смуга на рушник, стрічку чи край тканини. Гортай картинку вбік, щоб побачити всю.")],
+  ["tile", t("Tile", "Плитка"), "M4 4H24V24H4ZM14 4V24M4 14H24", t("A piece for cloth, paper or a background: it repeats on all sides without seams. You download the piece in the frame.", "Шматок на тканину, папір чи тло: повторюється на всі боки без швів. Завантажиш той, що в рамці.")],
 ];
 const figure = { label: t("Figures in the pattern", "Фігури у візерунку") }, format = t("Format of the picture", "Формат картинки");
 const steps = [
@@ -62,8 +61,7 @@ const designs = [
         <label><input type="radio" name="way" value="name" checked><span>{t("Generate", "Згенерувати")}</span></label>
         <label><input type="radio" name="way" value="hand"><span>{t("Customise", "Кастомізувати")}</span></label>
       </div>
-      <p class="by-name">{t("The name itself picks the ornament and its layout. The same name always gives the same pattern:", "Ім’я саме добирає орнамент і його побудову. Те саме ім’я завжди дає той самий візерунок:")} <b id="by-name"></b></p>
-      <Letters {lang} />
+      <p class="by-name">{t("Every letter becomes a stitched sign, and a real ornament makes the border. The same name always gives the same pattern:", "Кожна літера стає вишитим знаком, а кайму дає справжній орнамент. Те саме ім’я завжди дає той самий візерунок:")} <b id="by-name"></b></p>
       <div class="steps by-hand">{steps.map(([id, label, value, panel]) => (
         <button type="button" id={id} class="step" aria-expanded="false" aria-controls={panel}>
           {id === "choose" && <span id="chosen" class="face"></span>}
@@ -131,7 +129,6 @@ const designs = [
         <Save {lang} />
         <button type="button" id="share-button" class="quiet">{t("Card to share", "Картка для друзів")}</button>
         <button type="button" id="link" class="quiet">{t("Copy link", "Посилання")}</button>
-        <label id="tiling" hidden><input type="checkbox" id="repeat">{t("Show it repeated", "Показати повтор")}</label>
       </fieldset>
     </form>
   </div>
@@ -139,4 +136,19 @@ const designs = [
 
   <ShareCard {lang} />
   <script is:inline id="names" type="application/json" set:html={json(names)} />
+  <script is:inline define:vars={{ home }}>
+    // The first picture is ready-made and belongs to the name in the field. A pattern from another page or from a link waits for the generator on a clean sheet.
+    {
+      const names = JSON.parse(document.getElementById("names").textContent), i = Math.floor(Math.random() * names.length);
+      const field = document.getElementById("name"), picture = document.querySelector("#result img");
+      let kept = location.hash;
+      try { if (performance.getEntriesByType("navigation")[0]?.type !== "reload") kept ||= sessionStorage.getItem("pattern"); } catch { /* Storage is optional. */ }
+      const name = new URLSearchParams(kept?.slice(1)).get("name");
+      field.placeholder = picture.alt = names[i];
+      if (name) {
+        field.value = name;
+        picture.remove();
+      } else picture.src = home + (i ? "names/" + i : "cover") + ".svg";
+    }
+  </script>
 </section>

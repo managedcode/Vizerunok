@@ -6,7 +6,6 @@ import { palettePicker, themes } from "./palette.js";
 import { passport } from "./passport.js";
 import { shareCards } from "./card.js";
 import { choices, defaults, fragment, generate as ask, remember } from "./pattern.js";
-import { letters } from "./letters.js";
 import { home } from "./place.js";
 
 const $ = id => document.getElementById(id);
@@ -126,19 +125,23 @@ function panels(remember, restore) {
 }
 
 function show(drawing) {
-  const { canvas, scheme } = drawing;
-  const canRepeat = ["repeat", "bands"].includes(scheme);
-  $("tiling").hidden = !canRepeat;
-  if (!canRepeat) $("repeat").checked = false;
+  const { canvas } = drawing, tile = drawing.options.shape === "tile";
   let view = $("result").querySelector("canvas");
-  const height = Math.round(1440 * canvas.height / canvas.width);
+  const long = canvas.width > 6 * canvas.height, width = long ? canvas.width : 1440;
+  const height = Math.round(width * canvas.height / canvas.width);
   if (view?.height !== height) {
-    view = Object.assign(document.createElement("canvas"), { width: 1440, height });
+    view = Object.assign(document.createElement("canvas"), { width, height });
     view.setAttribute("role", "img");
+    // The ready-made picture of the same name stays until the drawn one covers it.
+    const still = $("result").querySelector("img");
+    if (still?.naturalWidth && height === width && !tile) view.getContext("2d").drawImage(still, 0, 0, width, height);
     $("result").replaceChildren(view);
   }
   view.setAttribute("aria-label", canvas.getAttribute("aria-label"));
-  preview(view, canvas, $("repeat").checked ? 3 : 1);
+  $("result").dataset.shape = drawing.options.shape;
+  // A strip is moved sideways, with a finger or with the arrow keys.
+  $("result").tabIndex = long ? 0 : -1;
+  preview(view, canvas, tile);
 }
 
 export async function start(lang, schools, syncLanguage, fail) {
@@ -176,19 +179,12 @@ export async function start(lang, schools, syncLanguage, fail) {
     timer = setTimeout(settle, 160, drawing);
   });
 
-  /** A letter lights up on the cloth. */
-  const spell = letters($("letters"), async svg => {
-    const now = drawing, canvas = svg ? await render(svg, now.title, 1080) : now.canvas;
-    if (drawing === now) show({ ...now, canvas });
-  });
-
   /** The hand has stopped: draw the picture in full size and tell the rest of the page. */
   async function settle(now) {
     const canvas = await render(now.svg, now.title + ", " + now.options.name);
     if (drawing !== now) return;
     drawing.canvas = canvas;
     show(drawing);
-    spell(drawing);
     design(drawing);
     passport(drawing, schools, uk);
     remember(now.options);
@@ -225,8 +221,7 @@ export async function start(lang, schools, syncLanguage, fail) {
   }
 
   $("settings").oninput = ({ target }) => {
-    if (target.id === "repeat") show(drawing);
-    else if (target.name === "way") {
+    if (target.name === "way") {
       const { shape } = options;
       if (target.value === "name") handmade = options;
       options = normalize(target.value === "name" ? { ...defaults, schools: [], shape } : { ...options, ...handmade, shape });
@@ -236,7 +231,7 @@ export async function start(lang, schools, syncLanguage, fail) {
     else if (target.id === "richness") change({ calm: (100 - Number(target.value)) / 100 });
     else if (target.id === "roundness") change({ roundness: Number(target.value) / 100 });
     else if (target.name === "figure") change({ figure: target.value, roundness: target.value === "round" ? 1 : 0 });
-    else if (target.name === "shape") change({ shape: target.value, ...(target.value === "tile" ? automatic : {}) });
+    else if (target.name === "shape") change({ shape: target.value });
     else if (Object.hasOwn(choices, target.name)) change({ [target.name]: target.value });
     else if (target.id === "natural") change({ style: target.checked ? "natural" : "abstract" });
   };
@@ -270,7 +265,6 @@ export async function start(lang, schools, syncLanguage, fail) {
         handmade = undefined;
         decide(byName(options) ? "name" : "hand");
         touched = true;
-        $("repeat").checked = false;
       }
       update();
     }

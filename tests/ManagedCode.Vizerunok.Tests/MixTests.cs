@@ -28,6 +28,24 @@ public sealed class MixTests
     }
 
     [Test]
+    [Arguments(null)]
+    [Arguments(PatternMix.One)]
+    [Arguments(PatternMix.Blend)]
+    public async Task OneNameKeepsOneOrnamentInEveryFormat(PatternMix? mix)
+    {
+        foreach (var name in new[] { "Всеволод", "Оксана", "КС", "Оксана Петренко", "Lada" })
+        {
+            var formats = new[] { PatternShape.Cover, PatternShape.Tile, PatternShape.Card, PatternShape.Strip }
+                .Select(shape => PatternGenerator.Generate(name, mix is { } value ? new() { Mix = value, Shape = shape } : new() { Shape = shape }))
+                .ToArray();
+            await Assert.That(formats.Select(p => string.Join('+', p.Schools.Select(s => s.Key))).Distinct().Count()).IsEqualTo(1);
+            await Assert.That(formats[1].Motifs).IsEquivalentTo(formats[0].Motifs);
+            await Assert.That(formats[1].Options.Scheme).IsEqualTo(formats[0].Options.Scheme);
+            await Assert.That(formats[3].Motifs).IsEquivalentTo(formats[2].Motifs);
+        }
+    }
+
+    [Test]
     [Arguments("", null, "one to three")]
     [Arguments("volyn+absent", null, "absent")]
     [Arguments("volyn+kosiv+KOSIV", null, "Repeated school")]

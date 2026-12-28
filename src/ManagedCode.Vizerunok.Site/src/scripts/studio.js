@@ -2,7 +2,6 @@ import { shareCards } from "./card.js";
 import { engine } from "./engine.js";
 import { download } from "./files.js";
 import { defaults, fragment, generate, lot, recall, remember, surprise } from "./pattern.js";
-import { letters } from "./letters.js";
 import { home } from "./place.js";
 import { latest, preview, render } from "./render.js";
 
@@ -25,13 +24,6 @@ export function studio(section) {
   const request = () => kept ? kept : chosen("way") === "name"
     ? { ...defaults, schools: [], name: field.value.trim() || names[turn][0] }
     : surprise(number, chosen("mix"), chosen("subject"));
-
-  /** A letter lights up on the cloth: the same drawing with yellow under its signs. */
-  const spell = letters($("letters"), async svg => {
-    const now = drawing;
-    const canvas = svg ? await render(svg, now.title, 1080) : now.canvas;
-    if (drawing === now) show({ canvas });
-  });
 
   /** Every ornament of the pattern leads to its page. */
   function origins(keys, homeland) {
@@ -108,7 +100,6 @@ export function studio(section) {
     now.canvas = await render(now.svg, now.title + ", " + now.options.name);
     if (drawing !== now) return;
     show(now);
-    spell(now);
     origins(now.keys, now.homeland);
     parts(now.motifs);
     explain(now);

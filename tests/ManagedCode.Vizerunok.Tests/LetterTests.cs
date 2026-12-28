@@ -277,7 +277,9 @@ public sealed class LetterTests
             var shift = shifted && expected.Length <= 7 ? columns / 2 : 0;
             var signs = defs[Ref(row)].Elements(ns + "use").ToArray();
             Near(signs.Length * 20 * dx, width);
-            if (signs.Length % columns != 0 || signs.Length < 4 * width / height || signs.Length > 7 * width / height)
+            var aspect = width / height;
+            var (least, most) = aspect == 1 ? (4, 7) : (10 * aspect / 3, 14 * aspect / 3);
+            if (signs.Length % columns != 0 || signs.Length < least || signs.Length > most)
                 throw new InvalidOperationException($"Bad repeat width for {pattern.Name}.");
             if ((rows.Length + (staggered ? 0 : 1)) / 2 < lines && (!staggered || names.Length == 2))
                 throw new InvalidOperationException($"Missing a line of {pattern.Name}.");

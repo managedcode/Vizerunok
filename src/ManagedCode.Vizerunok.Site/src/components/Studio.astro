@@ -1,7 +1,6 @@
 ---
 import { edition, json } from "../lib/site.js";
 import Chances from "./Chances.astro";
-import Letters from "./Letters.astro";
 import Save from "./Save.astro";
 import ShareCard from "./ShareCard.astro";
 const { lang } = Astro.props;
@@ -35,7 +34,6 @@ const first = find(samples[0]);
   </div>
   <div class="yours"><div id="cloth"><img src={home + "cover.svg"} alt={names[0]} width="620" height="620"></div></div>
   <div class="about-it">
-    <Letters {lang} />
     <p class="origins">{t("Border and colours", "Кайма й барви")}: <span id="origins" data-whole={t("Ornament", "Орнамент")} data-border={t("Border and colours", "Кайма й барви")}><a href={`${home}schools/${first.key}/`}>{first.title}</a>, {homeOf(first.key)}</span></p>
     <p id="homeland" class="homeland" hidden data-letter={t("Its name begins with the letter “*”, like yours.", "Його назва починається на літеру «*», як і в імені.")} data-source={t("Source", "Джерело")}></p>
     <div id="deeds" class="deeds">
@@ -63,7 +61,11 @@ const first = find(samples[0]);
       section.dataset.first = i;
       document.getElementById("name").placeholder = name;
       const picture = section.querySelector("#cloth img");
-      picture.src = home + (i ? "names/" + i : "cover") + ".svg";
+      // The pattern made a page ago comes back by itself, so another picture must not flash before it.
+      let kept;
+      try { kept = performance.getEntriesByType("navigation")[0]?.type !== "reload" && sessionStorage.getItem("pattern"); } catch { /* Storage is optional. */ }
+      if (kept) picture.removeAttribute("src");
+      else picture.src = home + (i ? "names/" + i : "cover") + ".svg";
       picture.alt = name;
       const link = section.querySelector("#origins a");
       link.href = home + "schools/" + key + "/";

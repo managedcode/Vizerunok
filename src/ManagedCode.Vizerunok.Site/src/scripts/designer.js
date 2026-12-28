@@ -47,7 +47,7 @@ export function designer(generate, change) {
     const { options, scheme } = drawing;
     if (key === "scheme" && (!value || value === "letters")) return { ...automatic, scheme: value };
     const delta = { [key]: key === "grid" || key === "variety" ? Number(value) || null : value };
-    if (key === "grid" && value && !options.scheme && options.shape === "cover") delta.scheme = scheme;
+    if (key === "grid" && value && !options.scheme && !rectangle(options.shape)) delta.scheme = scheme;
     if (key === "scheme" && value !== "repeat" || key === "grid" && value % 2 && options.arrangement !== "straight")
       delta.arrangement = "";
     return delta;

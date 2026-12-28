@@ -21,7 +21,7 @@ const linked = () => {
 const shuffled = list => list.map(item => [Math.random(), item]).sort(([a], [b]) => a - b).map(([, item]) => item);
 
 function constructor(section) {
-  const all = shuffled(names());
+  const all = shuffled(names().filter(name => name !== field.placeholder));
   let editor, turn = 0;
   const another = () => all[turn++ % all.length];
   const fail = () => {
@@ -47,7 +47,6 @@ function constructor(section) {
     return true;
   }
 
-  field.placeholder = another();
   field.oninput = () => draw();
   $("shuffle").onclick = () => { field.value = another(); draw(); };
   window.addEventListener("hashchange", shared);
@@ -107,6 +106,13 @@ function music(button) {
   document.addEventListener("pattern", ({ detail }) => { pattern = detail; }, true);
   for (const type of ["pointerenter", "pointerdown", "focus"]) button.addEventListener(type, prepare, { once: true });
   button.onclick = async () => (await prepare()).toggle();
+  // On a phone the button steps aside on the way down, so it covers nothing, and comes back on the way up.
+  let last = scrollY;
+  addEventListener("scroll", () => {
+    if (Math.abs(scrollY - last) < 12) return;
+    document.body.classList.toggle("down", scrollY > last && scrollY > 120);
+    last = scrollY;
+  }, { passive: true });
 }
 
 // A click beside a dialog closes it.

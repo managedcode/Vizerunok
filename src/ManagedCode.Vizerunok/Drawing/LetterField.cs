@@ -25,9 +25,11 @@ internal sealed class LetterField
         var length = Math.Max(first, second);
         // Prefer an exact rectangle, then the least padding. On wide cloth
         // a short block can repeat several times across the same row.
-        var minimum = length < 4 * aspect ? 4 : 4 * aspect;
-        var columns = length <= 7 ? length : Enumerable.Range(minimum, 7 * aspect - minimum + 1)
-            .Where(c => Across(c) >= 4 * aspect)
+        // A low picture gets two rows of large signs, a square three or four.
+        var (least, usual, most) = aspect == 1 ? (4, 6, 7) : (10 * aspect / 3, 4 * aspect, 14 * aspect / 3);
+        var minimum = length < least ? 4 : least;
+        var columns = length <= 7 ? length : Enumerable.Range(minimum, most - minimum + 1)
+            .Where(c => Across(c) >= least)
             .OrderBy(c => Padding(length, c))
             .ThenBy(c => Math.Abs(0.6 * c / aspect - Lines(length, c)))
             .First();
@@ -49,7 +51,7 @@ internal sealed class LetterField
         if (tile && !name.Paired) fit -= fit % _straight.Length;
         _rows = Math.Max(fit, Math.Max(_straight.Length, name.Paired ? _offset.Length + 1 : 2));
 
-        int Across(int c) => c * Math.Min(7 * aspect / c, (6 * aspect + c / 2) / c);
+        int Across(int c) => c * Math.Min(most / c, (usual + c / 2) / c);
         static int Lines(int count, int c) => (count + c - 1) / c;
         static int Padding(int count, int c) => Lines(count, c) * c - count;
 

@@ -9,7 +9,7 @@ export async function generate(call, uk, options) {
   const { name, schools = [], shape, style, figure, roundness, calm, theme, color, invent, ...rest } = { ...defaults, ...options };
   const { scheme, grid, variety, arrangement, harmony, ground, subject } = rest;
   // Unless somebody asks for a mix, a name alone is sewn letter by letter.
-  const mix = rest.mix === defaults.mix && !name.startsWith("№ ") ? "" : rest.mix;
+  const mix = rest.mix === defaults.mix && !schools.length && !name.startsWith("№ ") ? "" : rest.mix;
   const settings = { scheme, grid, variety, arrangement, harmony, ground, mix, subject, ...(invent === null ? {} : { invent }) };
   const fields = await call("Generate", name, schools, shape, style, figure, roundness, calm, theme, color, uk, settings);
   const [svg, key, story] = fields;

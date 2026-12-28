@@ -22,11 +22,12 @@ export function svgUrl(svg) {
   return URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
 }
 
+/** A strip is eighteen times as long as it is high, so it always takes the longest canvas that every phone allows. */
 export async function render(svg, title, across = 2160) {
   const src = svgUrl(svg);
   try {
     const [, width, height] = svg.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/);
-    return surface(await picture(src, title), width / height, across);
+    return surface(await picture(src, title), width / height, width / height > 6 ? 4096 : across);
   } finally {
     URL.revokeObjectURL(src);
   }
@@ -68,13 +69,17 @@ export function fade(canvas, paint, time = 300) {
 }
 
 /** Lays a picture over a canvas, several times in a row if asked. */
-export function preview(canvas, unit, repeat = 1) {
+export function preview(canvas, unit, cloth = false) {
   fade(canvas, (context, across, down) => {
-    const size = across / repeat, height = size * unit.height / unit.width;
-    const top = (down - repeat * height) / 2;
-    for (let y = 0; y < repeat; y++) {
-      for (let x = 0; x < repeat; x++) context.drawImage(unit, x * size, top + y * height, size, height);
+    if (cloth) {
+      // A square piece in the middle and its copies on all sides
+      const size = across / 2;
+      for (let y = -size / 2; y < down; y += size)
+        for (let x = -size / 2; x < across; x += size) context.drawImage(unit, x, y, size, size);
+      return;
     }
+    const height = across * unit.height / unit.width;
+    context.drawImage(unit, 0, (down - height) / 2, across, height);
   });
 }
 

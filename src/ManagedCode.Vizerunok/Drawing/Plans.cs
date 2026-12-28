@@ -22,7 +22,9 @@ internal sealed partial class Composition
     internal static PatternOptions Resolve(IReadOnlyList<School> schools, string name, PatternOptions options)
     {
         var compose = options.Mix != PatternMix.One || options.Invent == true;
-        if (!compose && options.Shape == PatternShape.Tile && options.Scheme is null && options.Arrangement is null &&
+        // A tile keeps its original drawing unless the caller names a mix. Then it is the square of the same name.
+        var original = options.SelectedMix is null && options.Shape == PatternShape.Tile;
+        if (!compose && original && options.Scheme is null && options.Arrangement is null &&
             options.Grid is null && options.Variety is null)
         {
             if (options.Subject == PatternSubject.Any || schools.Count > 1) return options;
@@ -35,7 +37,7 @@ internal sealed partial class Composition
         var schemes = options.Mix == PatternMix.Free
             ? [Repeat, Bands, Medallion, Radial, Axis] : lead.Schemes;
         var scheme = options.Scheme ?? (options.Arrangement.HasValue ? Repeat :
-            !square ? Bands : options.Grid.HasValue || !compose && options.Shape == PatternShape.Tile ? Repeat :
+            !square ? Bands : options.Grid.HasValue || !compose && original ? Repeat :
             schemes[seed.Next(schemes.Count)]);
         if (!square && scheme is not (Bands or Repeat))
             throw new ArgumentException("Cards and strips accept bands or repeat.", nameof(options));

@@ -47,17 +47,17 @@ b36bb1e71eac28f9731808201e99798343edffc1aec6b574012f110d2de5e73d  Полтава
 d9872d8944fce9f486bbc022cd657469e25f023cb7273ffbe8af096c40c22900  Café | lizhnyk Natural Strip CarpathianForest - 0.5 0
 57eccb156ea5f76b11e2fc2b09ed3775282860d06f04f664960faac47a12cbb6  dotnet | tavriia Natural Tile Mono - 1 0
 dff23e0d0e8fdf604c622ac0875d02dddb6df5df6558da5b5aeecb4db36d95ef  Соломія | petrykivka Abstract Cover Traditional - 0 0 Letters
-69ea88127c3a2db6ee736dc20de108d97a0b06656d1eb20835b7c92f34d86560  Богдан | krolevets Abstract Strip ManagedCode #512bd4 0.5 0 Letters
+cb2ff109d7b88dabd6039ee4040d1509fa5e4345b5acba84558be4bb098f0675  Богдан | krolevets Abstract Strip ManagedCode #512bd4 0.5 0 Letters
 7ab426c1867555421fa1466bf8a26dd4ade03892bb2aa838f36cfc0440a689b4  Львів | kosiv Abstract Tile ManagedCodeSoft - 1 0.6 Letters
-320de8d33f566b1205fccc46af9c2dd5705579558973ac66531fd020641792a1  Соловеї | hutsul Abstract Card KupalaNight - 0 0 Letters
+2025d7c8607f5dfcd167e7ef6716a6310f2f2476e1ea9690c88ee46fd4048aee  Соловеї | hutsul Abstract Card KupalaNight - 0 0 Letters
 a90cb8124fb6c6745744201e3927f446282f4bb43923b07ab90782f837a5403e  Мрія | trypillia Abstract Cover SteppeAndSky - 0.5 0 Letters
-90bf4362f08bc2916908cdeaac151fa71b5f04d6ba3666bc84894c01eecb15f9  Vizerunok | podillia Abstract Strip Poppies - 1 0 Letters
+d5f88a31ba0cf4a6e8281d6b5cab05d181d16b31d358413c8e7592676b13bdf2  Vizerunok | podillia Abstract Strip Poppies - 1 0 Letters
 7bc6682d614aa58c50a8111f4f8632430d6391b77f58764f39764f5c12912285  Мар’яна | ornek Natural Tile CarpathianForest - 0 0 Letters
-fe5ca16f88857ad96d35d850c332106fb0d82de20f7a4f0297304bd7a07baef1  ManagedCode.Core | boiko Natural Card Mono #512bd4 0.5 0.6 Letters
+b5743a3443f2d4ce5a43c3bf7c5cd5269977fc41d9b7fc81e2cd04718628406f  ManagedCode.Core | boiko Natural Card Mono #512bd4 0.5 0.6 Letters
 070721a3eedeb4f9e822c9c4aa388c3847b3e1b153c3fc5f3ca8035424d4fff2  Київ | yavoriv Natural Cover Traditional - 1 0 Letters
-021d07ac0583e6693b4f9b4f6081066ecb6ed1158fdd735b5b19fb9d6048e67e  Їжак | volyn Natural Strip ManagedCode - 0 0 Letters
+78883df1f985aa76565113db30c93441022d9f49eea3f17fb750cf69161faa72  Їжак | volyn Natural Strip ManagedCode - 0 0 Letters
 36926375948f6ed41206ed869f658b5e71f990c7990225609f021f219003fd24  Петро | sorokoklyn Natural Tile ManagedCodeSoft - 0.5 0 Letters
-5f945013b5648f87a6305ac1c9f4da94b9bde8fc2aef77e31e45e96893eee4ca  Тетяна | borshchiv Natural Card KupalaNight - 1 0 Letters
+c5e05c75f35d526e25daf8c90c4ca3458807810cbacd997e3ce9f4ca066107e3  Тетяна | borshchiv Natural Card KupalaNight - 1 0 Letters
 02f667729f3180b9889bfd8893127293e4dcdc5548e3a97af74db7dcbde9d908  Анастасія + Ія | volyn Abstract Cover Traditional -  0 Letters
 eea540796d4c7171ed1d2ee6e1ffe9562437a5e71da9c07b201ec72b6adc634a  Соломія Крушельницька | volyn Abstract Cover Traditional -  0 Letters
 9244f04b3a91956507f94484a11fe6cc43422f0f0751f4489a33128578fba391  Соломія | ikanycha Abstract Cover Traditional -  0
