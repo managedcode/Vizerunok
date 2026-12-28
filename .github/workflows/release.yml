@@ -17,7 +17,7 @@ jobs:
     # Releases wait until the repository variable NUGET_RELEASE is set to "on".
     if: >-
       vars.NUGET_RELEASE == 'on' &&
-      github.event.workflow_run.conclusion == 'success' &&
+      (github.event.workflow_run.conclusion == 'success' || github.event.workflow_run.conclusion == 'failure') &&
       github.event.workflow_run.head_repository.full_name == github.repository &&
       github.event.workflow_run.head_branch == 'main' &&
       (github.event.workflow_run.event == 'push' || github.event.workflow_run.event == 'workflow_dispatch')
@@ -31,6 +31,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       TESTED_SHA: ${{ github.event.workflow_run.head_sha }}
+      TESTED_RUN: ${{ github.event.workflow_run.id }}
     steps:
       - uses: actions/checkout@v7.0.0
         with:
@@ -40,30 +41,47 @@ jobs:
       - uses: actions/setup-dotnet@v5.4.0
         with:
           dotnet-version: 11.0.x
-      - name: Check tested main and version from Directory.Build.props
+      # GitHub cancels a Mac job that finds no machine in 15 minutes. The library does not need a Mac, so it goes out.
+      # The tool follows from the same commit after "Re-run failed jobs". Any other failed job stops both.
+      - name: Check the tested jobs and the version from Directory.Build.props
         id: release
         run: |
-          main=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
-          if [[ "$TESTED_SHA" != "$main" ]]; then
-            echo "Main has moved since this build."
+          jobs=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$TESTED_RUN/jobs?per_page=100" |
+            jq -r '.jobs[] | select(.conclusion != "success") | if .conclusion == "cancelled" and (.name | startswith("native (osx-")) then "waiting" else .name end')
+          if grep -qvx waiting <<< "${jobs:-waiting}"; then
+            echo "These jobs did not pass: $jobs"
             exit 0
           fi
+          tool=$([[ -z "$jobs" ]] && echo true || echo false)
           version=$(dotnet msbuild src/ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj -nologo -v:q -getProperty:Version)
           tag="v${version:?}"
-          draft=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" |
-            jq -r --arg tag "$tag" '.[] | select(.tag_name == $tag) | .draft')
-          if [[ "$draft" == false ]]; then
-            echo "$tag is already published."
-            exit 0
+          release=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" |
+            jq -c --arg tag "$tag" '.[] | select(.tag_name == $tag) | {draft, assets: [.assets[].name]}')
+          state=new
+          if [[ -n "$release" ]]; then
+            state=$(jq -r 'if .draft then "draft" else "published" end' <<< "$release")
           fi
-          if git show-ref --verify --quiet "refs/tags/$tag"; then
-            test "$(git rev-parse "refs/tags/$tag^{commit}")" = "$TESTED_SHA"
+          tagged=$(git rev-parse --verify --quiet "refs/tags/$tag^{commit}" || true)
+          if [[ "$state" == published ]]; then
+            if [[ "$tagged" != "$TESTED_SHA" || "$tool" == false ]] ||
+              jq -e --arg name "Vizerunok.$version.nupkg" '.assets | index($name)' <<< "$release" > /dev/null; then
+              echo "$tag is already published."
+              exit 0
+            fi
+          else
+            # Main may have moved on, but the tested commit must be a part of it.
+            position=$(gh api "repos/$GITHUB_REPOSITORY/compare/$TESTED_SHA...main" --jq .status)
+            if [[ -n "$tagged" && "$tagged" != "$TESTED_SHA" ]] || [[ "$position" != identical && "$position" != ahead ]]; then
+              echo "$tag belongs to another commit, or $TESTED_SHA is not in main."
+              exit 1
+            fi
           fi
           rids=$(dotnet msbuild src/ManagedCode.Vizerunok.Cli -getProperty:ToolPackageRuntimeIdentifiers)
           {
             echo "rids=${rids:?}"
             echo "version=$version"
-            echo "draft=$draft"
+            echo "state=$state"
+            echo "tool=$tool"
           } >> "$GITHUB_OUTPUT"
       - name: Download the tested packages
         if: steps.release.outputs.version != ''
@@ -80,21 +98,24 @@ jobs:
           NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
           VERSION: ${{ steps.release.outputs.version }}
           RIDS: ${{ steps.release.outputs.rids }}
-          DRAFT: ${{ steps.release.outputs.draft }}
+          STATE: ${{ steps.release.outputs.state }}
+          TOOL: ${{ steps.release.outputs.tool }}
         run: |
           tag="v$VERSION"
           IFS=';' read -ra targets <<< "${RIDS:?}"
           ids=(ManagedCode.Vizerunok)
-          for rid in "${targets[@]}"; do
-            ids+=("Vizerunok.$rid")
-          done
-          # Installers follow the pointer immediately, so it must be pushed last.
-          ids+=(Vizerunok)
+          if [[ "$TOOL" == true ]]; then
+            for rid in "${targets[@]}"; do
+              ids+=("Vizerunok.$rid")
+            done
+            # Installers follow the pointer immediately, so it must be pushed last.
+            ids+=(Vizerunok)
+          fi
           packages=()
           missing=()
-          if [[ "$DRAFT" == true ]]; then
-            draft=$(gh release view "$tag" --json targetCommitish,assets)
-            jq -e --arg sha "$TESTED_SHA" '.targetCommitish == $sha or .targetCommitish == "main"' <<< "$draft"
+          if [[ "$STATE" != new ]]; then
+            existing=$(gh release view "$tag" --json targetCommitish,assets)
+            jq -e --arg sha "$TESTED_SHA" '.targetCommitish == $sha or .targetCommitish == "main"' <<< "$existing"
           fi
           for id in "${ids[@]}"; do
             package="artifacts/packages/$id.$VERSION.nupkg"
@@ -108,8 +129,8 @@ jobs:
               exit 1
             fi
             packages+=("$package")
-            if [[ "$DRAFT" == true ]]; then
-              asset=$(jq -c --arg name "${package##*/}" '.assets[] | select(.name == $name)' <<< "$draft")
+            if [[ "$STATE" != new ]]; then
+              asset=$(jq -c --arg name "${package##*/}" '.assets[] | select(.name == $name)' <<< "$existing")
               if [[ -z "$asset" ]]; then
                 missing+=("$package")
               else
@@ -120,10 +141,12 @@ jobs:
           for package in "${packages[@]}"; do
             dotnet nuget push "$package" --api-key "${NUGET_API_KEY:?}" --source https://api.nuget.org/v3/index.json --skip-duplicate
           done
-          if [[ "$DRAFT" == true ]]; then
-            if (( ${#missing[@]} )); then gh release upload "$tag" "${missing[@]}"; fi
+          if [[ "$STATE" == new ]]; then
+            gh release create "$tag" "${packages[@]}" --target "$TESTED_SHA" --title "$tag" --generate-notes
+          elif (( ${#missing[@]} )); then
+            gh release upload "$tag" "${missing[@]}"
+          fi
+          if [[ "$STATE" == draft ]]; then
             gh api "repos/$GITHUB_REPOSITORY/releases/generate-notes" -f tag_name="$tag" -f target_commitish="$TESTED_SHA" --jq .body |
               gh release edit "$tag" --target "$TESTED_SHA" --notes-file - --draft=false
-          else
-            gh release create "$tag" "${packages[@]}" --target "$TESTED_SHA" --title "$tag" --generate-notes
           fi
