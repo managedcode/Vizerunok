@@ -1,5 +1,3 @@
-using static ManagedCode.Vizerunok.Drawing.Pen;
-
 namespace ManagedCode.Vizerunok.Drawing;
 
 /// <summary>Motifs of embroidery and weaving, built from straight edges, steps, and half-moons.</summary>

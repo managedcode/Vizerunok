@@ -495,7 +495,7 @@ internal static partial class Painted
         var (rays, rim, heart) = (v.Pick(8, 8, 6, 10), v.Next(3), v.Next(3));
         if (v.Figure == PatternFigure.Round) rim = 0;
         if (v.Figure == PatternFigure.Triangular && rim == 0) rim = 1;
-        (double, double) point(double r, double angle) => Pen.Polar(r, angle);
+        static (double, double) point(double r, double angle) => Pen.Polar(r, angle);
         var step = 360d / rays;
         if (rim == 0)
         {

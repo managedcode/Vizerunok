@@ -1,18 +1,26 @@
 <Project>
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <!-- The library and its tests declare their own TargetFrameworks. -->
+    <TargetFramework Condition="'$(MSBuildProjectName)' != 'ManagedCode.Vizerunok' and '$(MSBuildProjectName)' != 'ManagedCode.Vizerunok.Tests'">net10.0</TargetFramework>
     <LangVersion>14</LangVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <Deterministic>true</Deterministic>
     <DebugType>embedded</DebugType>
     <EnableNETAnalyzers>true</EnableNETAnalyzers>
-    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <AnalysisLevel>latest-all</AnalysisLevel>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <InvariantGlobalization>true</InvariantGlobalization>
-    <NoWarn>$(NoWarn);CA1861</NoWarn>
     <Version>0.7.0</Version>
     <PackageVersion>$(Version)</PackageVersion>
+  </PropertyGroup>
+
+  <!-- The pinned Docker context omits .editorconfig, including for project references. -->
+  <PropertyGroup Condition="!Exists('$(MSBuildThisFileDirectory).editorconfig')">
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <NoWarn>$(NoWarn);CA1861</NoWarn>
   </PropertyGroup>
 
   <PropertyGroup>

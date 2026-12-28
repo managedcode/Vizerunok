@@ -13,10 +13,12 @@ internal sealed class Canvas(double roundness = 0, double calm = 0)
 
     internal double Calm => calm;
 
+    // Scale explicitly to preserve .NET 10 midpoint behavior on .NET 11 and WebAssembly.
+    internal static double RoundCoordinate(double value) => Math.Round(Math.Round(value * 1_000_000) / 1_000_000 * 100, MidpointRounding.AwayFromZero) / 100;
+
     public static string Number(double value)
     {
-        // Two steps keep the last digit equal on every processor and in WebAssembly.
-        var rounded = Math.Round(Math.Round(value, 6), 2, MidpointRounding.AwayFromZero);
+        var rounded = RoundCoordinate(value);
         return (rounded == 0 ? 0 : rounded).ToString("0.##", CultureInfo.InvariantCulture);
     }
 

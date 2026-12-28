@@ -12,7 +12,7 @@ Keep one-off instructions out of this guide. `CLAUDE.md` points here so both too
 
 ## Commands
 
-From the repository root with the .NET 10 SDK, run the checks in order. Only site publishing needs Docker with Buildx and Linux x64 support, including on Apple silicon. The worker comparison uses Node.js 24.
+Install the .NET 10 and 11 SDKs. Run the checks in order from the repository root with SDK 11. The library and TUnit suite target both frameworks. SDK 11 packs the native tools and the single `net10.0` fallback, which rolls forward to .NET 11. Only site publishing needs Docker with Buildx and Linux x64 support, including on Apple silicon. The worker comparison uses Node.js 24.
 
 ```sh
 dotnet restore Vizerunok.slnx
@@ -47,6 +47,8 @@ Serve `src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot` on lo
 ## Code Quality Skills
 
 Use `.codex/skills` for the work in hand. Use `modern-csharp` for C#, `tunit` for tests, `format` for formatting, `quality-ci` for checks and `mcaf` for contributor rules. Follow `.editorconfig` and keep warnings as errors.
+
+Use `blazing-fast-dotnet` ([Egor Bogatov’s BlazingFastDotnet](https://github.com/EgorBo/BlazingFastDotnet)) to profile hot paths and measure CPU time and allocations before and after performance changes.
 
 ## Design Rules
 

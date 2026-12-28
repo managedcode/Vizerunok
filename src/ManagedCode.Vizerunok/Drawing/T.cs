@@ -96,7 +96,7 @@ internal sealed class T(Canvas canvas, double roundness, double calm, bool natur
 
     internal void Poly(string color, params ReadOnlySpan<Point> vertices)
     {
-        Span<Point> points = vertices.Length <= 256 ? stackalloc Point[vertices.Length] : new Point[vertices.Length];
+        var points = vertices.Length <= 256 ? stackalloc Point[vertices.Length] : new Point[vertices.Length];
         double area = 0;
         for (var i = 0; i < vertices.Length; i++)
         {
@@ -115,7 +115,7 @@ internal sealed class T(Canvas canvas, double roundness, double calm, bool natur
     // Corners on a cut edge are half of a curve continued in the next tile.
     internal static string SoftPath(ReadOnlySpan<Point> input, double amount)
     {
-        Span<Point> points = input.Length <= 256 ? stackalloc Point[input.Length] : new Point[input.Length];
+        var points = input.Length <= 256 ? stackalloc Point[input.Length] : new Point[input.Length];
         var count = 0;
         foreach (var p in input)
         {
@@ -151,7 +151,7 @@ internal sealed class T(Canvas canvas, double roundness, double calm, bool natur
             {
                 var w = Cut(v, before == 0 ? left : right);
                 Point control = ((w.X + v.X) / 2, (w.Y + v.Y) / 2);
-                Point middle = (before | after) == 1 ? (v.X, control.Y) : (control.X, v.Y);
+                var middle = (before | after) == 1 ? (v.X, control.Y) : (control.X, v.Y);
                 d.Append(Pair(before == 0 ? w : middle)).Append('Q').Append(Pair(control)).Append(' ').Append(Pair(before == 0 ? middle : w));
             }
         }

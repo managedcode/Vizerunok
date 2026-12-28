@@ -37,7 +37,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-dotnet@v5.4.0
         with:
-          dotnet-version: 10.0.x
+          dotnet-version: 11.0.x
       - name: Check tested main and version from Directory.Build.props
         id: release
         run: |

@@ -56,7 +56,7 @@ internal static class Labels
 
     internal static void Natural(List<LocalizedText> notes, string key, bool side, int choice)
     {
-        int reference = (key, side) switch
+        var reference = (key, side) switch
         {
             ("petrykivka", false) => choice == 2 ? 0 : 1,
             ("petrykivka", true) => 3,

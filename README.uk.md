@@ -32,7 +32,7 @@
 
 ### У терміналі
 
-На підтримуваних платформах .NET встановлює версію Native AOT, на решті — версію, яка потребує середовища виконання .NET.
+Для встановлення потрібен SDK .NET 10 або 11. На підтримуваних платформах SDK вибирає автономну версію Native AOT. На решті платформ він установлює версію для `net10.0`. Якщо .NET 10 немає, вона працює на .NET 11.
 
 ```sh
 dotnet tool install --global Vizerunok
@@ -41,7 +41,9 @@ vizerunok generate Київ --shape cover
 
 У поточній папці з’являться `Київ-cover.svg` і `Київ-cover.txt`. Щоб побачити ключі шкіл і назви українською, виконай `vizerunok schools --language ukrainian`. Без цього параметра список буде англійською.
 
-### C# · .NET 10
+### C# · .NET 10 і 11
+
+Пакет NuGet містить окремі збірки для `net10.0` і `net11.0`.
 
 ```sh
 dotnet add package ManagedCode.Vizerunok
@@ -217,7 +219,7 @@ vizerunok generate Київ --school hutsul+kosiv --shape cover
 
 ## Як зібрати статичний сайт
 
-Браузер малює візерунки на твоєму пристрої. Для цього той самий код C# заздалегідь компілюється в модуль `vizerunok.wasm`. Установи .NET 10 SDK, запусти Docker і виконай команду в кореневій папці проєкту. Docker Buildx запускає визначену в проєкті версію компілятора для Linux x64 і на Mac із процесором Apple.
+Браузер малює візерунки на твоєму пристрої. Для цього той самий код C# заздалегідь компілюється в модуль `vizerunok.wasm`. Установи SDK для .NET 10 і 11, запусти Docker і виконай команду в кореневій папці проєкту. Для збирання проєкту використовується SDK 11, а для модуля WebAssembly у Docker — SDK 10.0.405. Docker Buildx запускає визначену в проєкті версію компілятора для Linux x64 і на Mac із процесором Apple.
 
 ```sh
 dotnet publish src/ManagedCode.Vizerunok.Site -c Release -warnaserror
@@ -227,7 +229,7 @@ dotnet publish src/ManagedCode.Vizerunok.Site -c Release -warnaserror
 
 ## Як оновити приклади
 
-Для цього потрібен пакет розробки .NET 10. У кореневій папці проєкту виконай `dotnet run --file docs/DrawExamples.cs -c Release`. Програма збереже малюнки й тексти в папках `docs/images/uk` і `docs/images/en`. Для початку кожного опису вона об’єднає чотири обкладинки в одне зображення.
+Для цього потрібен SDK .NET 11. У кореневій папці проєкту виконай `dotnet run --file docs/DrawExamples.cs -c Release`. Програма збереже малюнки й тексти в папках `docs/images/uk` і `docs/images/en`. Для початку кожного опису вона об’єднає чотири обкладинки в одне зображення.
 
 ## Джерела
 

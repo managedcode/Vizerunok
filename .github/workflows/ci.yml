@@ -28,22 +28,30 @@ jobs:
       - uses: actions/checkout@v7.0.0
       - uses: actions/setup-dotnet@v5.4.0
         with:
-          dotnet-version: 10.0.x
+          dotnet-version: |
+            10.0.x
+            11.0.x
       - run: dotnet restore Vizerunok.slnx
       - run: dotnet format Vizerunok.slnx --verify-no-changes --no-restore
       - run: dotnet build Vizerunok.slnx -c Release --no-restore -warnaserror
-      - run: dotnet test --solution Vizerunok.slnx -c Release --no-build
+      - name: Run the full suite on .NET 10 and 11
+        run: dotnet test --solution Vizerunok.slnx -c Release --no-build
       - name: Pack library, tool pointer and framework-dependent fallback
         run: |
           for project in src/ManagedCode.Vizerunok{,.Cli}/*.csproj; do
-            dotnet pack "$project" -c Release --no-build -o artifacts/packages
+            dotnet pack "$project" -c Release --no-build -warnaserror -o artifacts/packages
           done
-          dotnet pack src/ManagedCode.Vizerunok.Cli -c Release -r any -p:PublishAot=false -o artifacts/packages
-      - name: Check the pointer and run the packed fallback
+          dotnet pack src/ManagedCode.Vizerunok.Cli -c Release -r any -warnaserror -o artifacts/packages
+      - name: Verify both library targets, the pointer and the packed fallback
         run: |
           temp=$(mktemp -d)
           version=$(dotnet msbuild src/ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj -nologo -v:q -getProperty:Version)
-          test -s "artifacts/packages/ManagedCode.Vizerunok.$version.nupkg"
+          for tfm in net10.0 net11.0; do
+            unzip -p "artifacts/packages/ManagedCode.Vizerunok.$version.nupkg" "lib/$tfm/ManagedCode.Vizerunok.dll" |
+              cmp - "src/ManagedCode.Vizerunok/bin/Release/$tfm/ManagedCode.Vizerunok.dll"
+          done
+          unzip -p "artifacts/packages/Vizerunok.any.$version.nupkg" tools/net10.0/any/ManagedCode.Vizerunok.Cli.runtimeconfig.json |
+            jq -e '.runtimeOptions | .tfm == "net10.0" and .rollForward == "Major"'
           unzip -p "artifacts/packages/Vizerunok.$version.nupkg" tools/any/any/DotnetToolSettings.xml > "$temp/pointer.xml"
           rids=$(dotnet msbuild src/ManagedCode.Vizerunok.Cli -getProperty:ToolPackageRuntimeIdentifiers)
           IFS=';' read -ra targets <<< "$rids"
@@ -55,6 +63,9 @@ jobs:
           "$temp/tools/vizerunok" generate Vizerunok --output "$temp/pictures"
           test -s "$temp/pictures/Vizerunok.svg"
           test -s "$temp/pictures/Vizerunok.txt"
+          # Both runtimes are installed. Exercise the newer one as well.
+          DOTNET_ROLL_FORWARD=LatestMajor "$temp/tools/vizerunok" generate Vizerunok --output "$temp/newer"
+          diff -rq "$temp/pictures" "$temp/newer"
           echo '[{"name":"Леся"}]' | "$temp/tools/vizerunok" batch - --json > "$temp/batch.json"
           jq -e '.[0].name == "Леся" and .[0].accessibility.passes' "$temp/batch.json"
       - uses: actions/upload-artifact@v7.0.1
@@ -84,7 +95,9 @@ jobs:
       - uses: actions/checkout@v7.0.0
       - uses: actions/setup-dotnet@v5.4.0
         with:
-          dotnet-version: 10.0.x
+          dotnet-version: |
+            10.0.x
+            11.0.x
       - name: Pack the native tool and local comparison packages
         run: |
           cli=src/ManagedCode.Vizerunok.Cli
@@ -94,8 +107,16 @@ jobs:
             export SDKROOT
           fi
           dotnet pack "$cli" -c Release -r "$RID" -warnaserror -o artifacts/packages
-          dotnet pack "$cli" -c Release --no-build -o artifacts/packages
-          dotnet pack "$cli" -c Release -r any -p:PublishAot=false -o artifacts/any
+          dotnet pack "$cli" -c Release --no-build -warnaserror -o artifacts/packages
+          dotnet pack "$cli" -c Release -r any -warnaserror -o artifacts/any
+      - name: Check the pointer with the .NET 10 SDK
+        if: matrix.rid == 'linux-x64'
+        run: |
+          feed="$PWD/artifacts/packages"
+          cd "$(mktemp -d)"
+          dotnet new globaljson --sdk-version 10.0.100 --roll-forward latestFeature
+          dotnet tool install Vizerunok --source "$feed" --tool-path "$PWD/tools"
+          tools/vizerunok --version
       - name: Install from separate feeds and compare output
         run: |
           temp=$(mktemp -d)

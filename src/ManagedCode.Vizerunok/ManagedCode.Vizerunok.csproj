@@ -1,8 +1,10 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
+    <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
+    <!-- The pinned site and WebAssembly jobs restore this reference with SDK 10. -->
+    <TargetFrameworks Condition="$(NETCoreSdkVersion.StartsWith('10.'))">net10.0</TargetFrameworks>
     <PackageId>ManagedCode.Vizerunok</PackageId>
     <Description>Draw a pattern from a name and explore a folk art tradition of Ukraine in its plain-text story. With a pinned version, the same name and settings always give you the same SVG.</Description>
-    <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <IsAotCompatible>true</IsAotCompatible>
     <IsPackable>true</IsPackable>
   </PropertyGroup>

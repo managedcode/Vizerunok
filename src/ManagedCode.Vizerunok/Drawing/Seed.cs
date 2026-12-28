@@ -17,7 +17,7 @@ internal sealed class Seed(string key, List<LocalizedText>? notes = null, char s
     {
         Span<byte> digest = stackalloc byte[32];
         var length = Encoding.UTF8.GetByteCount(text);
-        Span<byte> bytes = length <= 512 ? stackalloc byte[length] : new byte[length];
+        var bytes = length <= 512 ? stackalloc byte[length] : new byte[length];
         Encoding.UTF8.GetBytes(text, bytes);
         SHA256.HashData(bytes, digest);
         return BinaryPrimitives.ReadUInt64BigEndian(digest);

@@ -163,7 +163,7 @@ internal sealed class Pen(Canvas canvas, double x, double y, double scale = 1, d
     private string Circle(double cx, double cy, double radius)
     {
         var (px, py) = Map((cx, cy));
-        var r = Math.Max(0.1, Math.Round(Math.Round(radius * scale, 6), 2, MidpointRounding.AwayFromZero));
+        var r = Math.Max(0.1, RoundCoordinate(radius * scale));
         return $"M{Number(px - r)} {Number(py)}a{Number(r)} {Number(r)} 0 1 0 {Number(2 * r)} 0a{Number(r)} {Number(r)} 0 1 0-{Number(2 * r)} 0z";
     }
 

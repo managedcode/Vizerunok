@@ -154,9 +154,9 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
 
         private Point Pair() => (Number(), Number());
 
-        private void Line(Point from, Point to) => _edges.Add((from, to));
+        private readonly void Line(Point from, Point to) => _edges.Add((from, to));
 
-        private void Curve(Point a, Point b, Point c, Point d)
+        private readonly void Curve(Point a, Point b, Point c, Point d)
         {
             var last = a;
             for (var i = 1; i <= 16; i++)

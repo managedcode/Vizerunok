@@ -32,7 +32,7 @@ Before 1.0, new versions may add schools. In 0.4.0 about one name in three moved
 
 ### From the terminal
 
-.NET selects the Native AOT tool on supported platforms and the framework-dependent version elsewhere.
+Install with the .NET 10 or 11 SDK. On supported platforms the SDK selects a self-contained Native AOT executable. Elsewhere it selects the `net10.0` tool, which also runs on .NET 11 when .NET 10 is absent.
 
 ```sh
 dotnet tool install --global Vizerunok
@@ -41,7 +41,9 @@ vizerunok generate Lviv --shape cover
 
 Look for `Lviv-cover.svg` and `Lviv-cover.txt` in the current folder. Run `vizerunok schools` to see the school keys.
 
-### C# · .NET 10
+### C# · .NET 10 and 11
+
+The NuGet package includes separate builds for `net10.0` and `net11.0`.
 
 ```sh
 dotnet add package ManagedCode.Vizerunok
@@ -217,7 +219,7 @@ For a batch, set `language` on an individual item to override the command. With 
 
 ## Build the static site
 
-The browser draws patterns locally with the same C# engine, compiled ahead of time into `vizerunok.wasm`. With the .NET 10 SDK and Docker running, publish from the repository root. Docker Buildx runs the pinned Linux x64 compiler even on Apple silicon.
+The browser draws patterns locally with the same C# engine, compiled ahead of time into `vizerunok.wasm`. Install the .NET 10 and 11 SDKs, start Docker and publish from the repository root. The repository uses SDK 11 and the WebAssembly build uses SDK 10.0.405 inside Docker. Docker Buildx runs the pinned Linux x64 compiler even on Apple silicon.
 
 ```sh
 dotnet publish src/ManagedCode.Vizerunok.Site -c Release -warnaserror
@@ -227,7 +229,7 @@ Serve `src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot` on lo
 
 ## Regenerate the examples
 
-From the repository root, run `dotnet run --file docs/DrawExamples.cs -c Release` with the .NET 10 SDK. It draws both sets of SVG and TXT files in `docs/images/en` and `docs/images/uk`, including the four covers in each banner.
+From the repository root, run `dotnet run --file docs/DrawExamples.cs -c Release` with the .NET 11 SDK. It draws both sets of SVG and TXT files in `docs/images/en` and `docs/images/uk`, including the four covers in each banner.
 
 ## Sources
 
