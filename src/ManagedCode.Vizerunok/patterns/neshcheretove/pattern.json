@@ -1,0 +1,241 @@
+{
+  "key": "neshcheretove",
+  "lat": 49.4,
+  "lon": 38.8,
+  "pen": "stitch",
+  "schemes": [
+    "Repeat",
+    "Bands"
+  ],
+  "schemeSources": [
+    "item",
+    "cat"
+  ],
+  "layout": {
+    "central": [
+      0,
+      1
+    ]
+  },
+  "palettes": [
+    {
+      "ground": "#fbf8f1",
+      "main": "#b3172c",
+      "second": "#1c2026",
+      "accent": "#98938a",
+      "line": "#1c2026"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1925,
+      "en": "The article dates shirt O-5568 from Neshcheretove to the early 20th century.",
+      "uk": "Стаття датує сорочку О-5568 із Нещеретового початком ХХ століття.",
+      "sources": [
+        "item"
+      ]
+    }
+  },
+  "title": {
+    "en": "Roses and wreaths of Neshcheretove",
+    "uk": "Рожі й віночки з Нещеретового",
+    "sources": [
+      "item"
+    ]
+  },
+  "label": {
+    "en": "Neshcheretove",
+    "uk": "Нещеретове",
+    "sources": [
+      "item"
+    ]
+  },
+  "region": {
+    "en": "Slobozhanshchyna",
+    "uk": "Слобожанщина",
+    "sources": [
+      "item"
+    ]
+  },
+  "oblast": {
+    "en": "Luhansk",
+    "uk": "Луганська",
+    "sources": [
+      "item"
+    ]
+  },
+  "place": {
+    "en": "Neshcheretove, Bilokurakyne district, Luhansk oblast",
+    "uk": "Нещеретове, Білокуракинський район, Луганська область",
+    "sources": [
+      "item",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "item"
+    ]
+  },
+  "description": {
+    "en": "Two strands of red roses with black leaves run down the sleeve. White wreaths ringed with red and black dots lie beside them.",
+    "uk": "Уздовж рукава спускаються дві стрічки червоних рож із чорним листям. Обабіч них білі віночки в колі червоних і чорних цяток.",
+    "sources": [
+      "item",
+      "cat"
+    ]
+  },
+  "technique": {
+    "en": "Cross-stitch, straight satin stitch, pricked eyelets and drawn-thread work on homespun cloth, sewn with cotton.",
+    "uk": "Хрестик, пряма гладь, виколювання та мережка бавовняними нитками на домотканому полотні.",
+    "sources": [
+      "item"
+    ]
+  },
+  "usage": {
+    "en": "A woman's shirt. The insert at the shoulder, the whole sleeve and the cuff are embroidered.",
+    "uk": "Жіноча сорочка. Вишито вставку на плечі, увесь рукав і манжет.",
+    "sources": [
+      "item",
+      "detail"
+    ]
+  },
+  "colors": {
+    "en": "Red, black and white on homespun cloth. We draw the white thread grey so that it shows.",
+    "uk": "Червоний, чорний і білий на домотканому полотні. Білу нитку ми малюємо сірою, щоб її було видно.",
+    "sources": [
+      "item",
+      "detail"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The shirt is kept in the Pyrohiv museum in Kyiv under number O-5568.",
+      "uk": "Сорочка зберігається в музеї в Пирогові в Києві під номером О-5568.",
+      "sources": [
+        "item"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The museum also showed it in the online exhibition The Embroidered Amulet and dated it to the early 20th century.",
+      "uk": "Музей показав її і на онлайн-виставці «Вишиваний оберіг» та датував початком ХХ століття.",
+      "sources": [
+        "cat"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The article counts 96 embroidered shirts from the Luhansk region in the museum, 87 of them made there. Most come from the northern districts.",
+      "uk": "У статті полічено 96 вишитих сорочок із Луганщини в музеї, 87 із них пошито на місці. Більшість походить із північних районів.",
+      "sources": [
+        "count"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "item",
+      "kind": "Article",
+      "title": "Маркери українства: вишиті сорочки Луганщини із фондової колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Markers of Ukrainian identity: embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Folkways of Ukraine",
+        "author": "Volodymyr Shchybria, Oksana Overchuk"
+      },
+      "author": "Володимир Щибря, Оксана Оверчук",
+      "year": 2025,
+      "url": "https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=3",
+      "supports": {
+        "en": "Fig. 1, shirt O-5568, p. 113",
+        "uk": "Рис. 1, сорочка О-5568, с. 113"
+      }
+    },
+    {
+      "id": "cat",
+      "kind": "Museum",
+      "title": "Музей народної архітектури та побуту України · «Вишиваний оберіг» · с. 8",
+      "english": {
+        "title": "Museum of Folk Architecture and Life of Ukraine · “The Embroidered Amulet” · p. 8",
+        "author": "Oksana Hordiiets"
+      },
+      "author": "Оксана Гордієць",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8",
+      "supports": {
+        "en": "Photo 7, shirt at left",
+        "uk": "Фото 7, сорочка ліворуч"
+      }
+    },
+    {
+      "id": "detail",
+      "kind": "Museum",
+      "title": "Музей народної архітектури та побуту України · «Вишиваний оберіг» · с. 12",
+      "english": {
+        "title": "Museum of Folk Architecture and Life of Ukraine · “The Embroidered Amulet” · p. 12",
+        "author": "Oksana Hordiiets"
+      },
+      "author": "Оксана Гордієць",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=12",
+      "supports": {
+        "en": "The shoulder insert close up",
+        "uk": "Вставка на плечі зблизька"
+      }
+    },
+    {
+      "id": "count",
+      "kind": "Article",
+      "title": "Маркери українства: вишиті сорочки Луганщини із фондової колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Markers of Ukrainian identity: embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Folkways of Ukraine",
+        "author": "Volodymyr Shchybria, Oksana Overchuk"
+      },
+      "author": "Володимир Щибря, Оксана Оверчук",
+      "year": 2025,
+      "url": "https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=2",
+      "supports": {
+        "en": "The size and origin of the collection, p. 112",
+        "uk": "Склад і походження збірки, с. 112"
+      }
+    },
+    {
+      "id": "book",
+      "kind": "Book",
+      "title": "Вишиті сорочки Луганщини з колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Life of Ukraine",
+        "author": "Volodymyr Shchybria, Lesia Voroniuk"
+      },
+      "author": "Володимир Щибря, Леся Воронюк",
+      "year": 2025,
+      "url": "https://denvyshyvanky.wayforpay.shop/prod/564016",
+      "supports": {
+        "en": "The page of the book, which describes more than 100 garments from seven districts. We have not drawn from the book itself",
+        "uk": "Сторінка книги, у якій описано понад 100 речей із семи районів. Із самої книги ми не перемальовували"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Нещеретове",
+      "english": {
+        "title": "Neshcheretove"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D1%89%D0%B5%D1%80%D0%B5%D1%82%D0%BE%D0%B2%D0%B5",
+      "supports": {
+        "en": "Where the village is",
+        "uk": "Де розташоване село"
+      }
+    }
+  ]
+}

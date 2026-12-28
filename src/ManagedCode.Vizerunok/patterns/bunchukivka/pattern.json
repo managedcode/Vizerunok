@@ -1,0 +1,221 @@
+{
+  "key": "bunchukivka",
+  "lat": 49.48,
+  "lon": 38.65,
+  "pen": "stitch",
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "item"
+  ],
+  "layout": {
+    "central": [
+      0,
+      1
+    ]
+  },
+  "palettes": [
+    {
+      "ground": "#6f8297",
+      "main": "#ffffff",
+      "second": "#7d0f20",
+      "accent": "#22303d",
+      "line": "#22303d"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The article dates shirt ND-11731 from Bunchukivka to the late 19th century.",
+      "uk": "Стаття датує сорочку НД-11731 із Бунчуківки кінцем ХІХ століття.",
+      "sources": [
+        "item"
+      ]
+    }
+  },
+  "title": {
+    "en": "White lattice of Bunchukivka",
+    "uk": "Біла сітка з Бунчуківки",
+    "sources": [
+      "item"
+    ]
+  },
+  "label": {
+    "en": "Bunchukivka",
+    "uk": "Бунчуківка",
+    "sources": [
+      "item"
+    ]
+  },
+  "region": {
+    "en": "Slobozhanshchyna",
+    "uk": "Слобожанщина",
+    "sources": [
+      "item"
+    ]
+  },
+  "oblast": {
+    "en": "Luhansk",
+    "uk": "Луганська",
+    "sources": [
+      "item"
+    ]
+  },
+  "place": {
+    "en": "Bunchukivka, Bilokurakyne district, Luhansk oblast",
+    "uk": "Бунчуківка, Білокуракинський район, Луганська область",
+    "sources": [
+      "item",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "item"
+    ]
+  },
+  "description": {
+    "en": "A white lattice covers the sleeve. Eight-petalled flowers and squares of small cut holes take turns in its cells.",
+    "uk": "Рукав укриває біла сітка. У клітинках чергуються восьмипелюсткові квітки та квадрати з дрібних прорізаних віконець.",
+    "sources": [
+      "item"
+    ]
+  },
+  "technique": {
+    "en": "Cutwork and straight satin stitch in white cotton on homespun cloth. The collar is worked in red.",
+    "uk": "Вирізування та пряма гладь білими нитками на домотканому полотні. Комір вишито червоним.",
+    "sources": [
+      "item"
+    ]
+  },
+  "usage": {
+    "en": "A woman's shirt. The white work begins at the shoulder and goes down almost to the cuff.",
+    "uk": "Жіноча сорочка. Біла вишивка починається на плечі й доходить майже до манжета.",
+    "sources": [
+      "item"
+    ]
+  },
+  "colors": {
+    "en": "White on natural linen, red only at the collar. We draw it on grey-blue so that the white thread can be seen.",
+    "uk": "Білий на природному полотні, червоний лише на комірі. Ми малюємо на сіро-блакитному, щоб білу нитку було видно.",
+    "sources": [
+      "item"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The shirt is kept in the Pyrohiv museum in Kyiv under number ND-11731.",
+      "uk": "Сорочка зберігається в музеї в Пирогові в Києві під номером НД-11731.",
+      "sources": [
+        "item"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Only a few shirts in the collection are sewn in white thread alone. The article shows this one as an example.",
+      "uk": "У збірці лише кілька сорочок, вишитих самими білими нитками. Цю стаття наводить як приклад.",
+      "sources": [
+        "colour",
+        "item"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The article counts 96 embroidered shirts from the Luhansk region in the museum, 87 of them made there. Most come from the northern districts.",
+      "uk": "У статті полічено 96 вишитих сорочок із Луганщини в музеї, 87 із них пошито на місці. Більшість походить із північних районів.",
+      "sources": [
+        "count"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "item",
+      "kind": "Article",
+      "title": "Маркери українства: вишиті сорочки Луганщини із фондової колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Markers of Ukrainian identity: embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Folkways of Ukraine",
+        "author": "Volodymyr Shchybria, Oksana Overchuk"
+      },
+      "author": "Володимир Щибря, Оксана Оверчук",
+      "year": 2025,
+      "url": "https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=4",
+      "supports": {
+        "en": "Fig. 4, shirt ND-11731, p. 114",
+        "uk": "Рис. 4, сорочка НД-11731, с. 114"
+      }
+    },
+    {
+      "id": "colour",
+      "kind": "Article",
+      "title": "Маркери українства: вишиті сорочки Луганщини із фондової колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Markers of Ukrainian identity: embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Folkways of Ukraine",
+        "author": "Volodymyr Shchybria, Oksana Overchuk"
+      },
+      "author": "Володимир Щибря, Оксана Оверчук",
+      "year": 2025,
+      "url": "https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=3",
+      "supports": {
+        "en": "White embroidery in the collection, p. 113",
+        "uk": "Біла вишивка у збірці, с. 113"
+      }
+    },
+    {
+      "id": "count",
+      "kind": "Article",
+      "title": "Маркери українства: вишиті сорочки Луганщини із фондової колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Markers of Ukrainian identity: embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Folkways of Ukraine",
+        "author": "Volodymyr Shchybria, Oksana Overchuk"
+      },
+      "author": "Володимир Щибря, Оксана Оверчук",
+      "year": 2025,
+      "url": "https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=2",
+      "supports": {
+        "en": "The size and origin of the collection, p. 112",
+        "uk": "Склад і походження збірки, с. 112"
+      }
+    },
+    {
+      "id": "book",
+      "kind": "Book",
+      "title": "Вишиті сорочки Луганщини з колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Life of Ukraine",
+        "author": "Volodymyr Shchybria, Lesia Voroniuk"
+      },
+      "author": "Володимир Щибря, Леся Воронюк",
+      "year": 2025,
+      "url": "https://denvyshyvanky.wayforpay.shop/prod/564016",
+      "supports": {
+        "en": "The page of the book, which describes more than 100 garments from seven districts. We have not drawn from the book itself",
+        "uk": "Сторінка книги, у якій описано понад 100 речей із семи районів. Із самої книги ми не перемальовували"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Бунчуківка",
+      "english": {
+        "title": "Bunchukivka"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%BD%D1%87%D1%83%D0%BA%D1%96%D0%B2%D0%BA%D0%B0",
+      "supports": {
+        "en": "Where the village is",
+        "uk": "Де розташоване село"
+      }
+    }
+  ]
+}

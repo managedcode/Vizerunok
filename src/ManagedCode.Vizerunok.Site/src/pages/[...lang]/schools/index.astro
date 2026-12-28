@@ -5,6 +5,7 @@ import Map from "../../../components/Map.astro";
 import Shelves from "../../../components/Shelves.astro";
 import Authors from "../../../components/Authors.astro";
 import Sorting from "../../../components/Sorting.astro";
+import Search from "../../../components/Search.astro";
 
 export const getStaticPaths = languages;
 const { lang } = Astro.props;
@@ -20,6 +21,7 @@ const schema = (url: string, image: string) => ({ "@type": "CollectionPage", nam
     <h1>{t("Ornaments by oblast", "Орнаменти за областями")}</h1>
     <p class="lead">{lead}</p>
     <Sorting {lang} path="schools/" />
+    <Search {lang} />
   </section>
   <Map {lang} />
   </div>

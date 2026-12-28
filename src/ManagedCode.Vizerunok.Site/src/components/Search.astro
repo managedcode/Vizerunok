@@ -1,0 +1,11 @@
+---
+import { edition } from "../lib/site.js";
+const { lang } = Astro.props;
+const { t, home } = edition(lang);
+---
+<form class="search" id="search" role="search" data-index={home + "search.json"} data-found={t("Found", "Знайдено")}
+  data-near={t("Nothing exact. The closest:", "Точного збігу немає. Найближче:")} data-none={t("Nothing found. Try a village, an oblast or a thing.", "Нічого не знайшли. Спробуйте село, область або річ.")}
+  data-failed={t("The search did not load. Try again.", "Пошук не завантажився. Спробуйте ще раз.")}>
+  <label for="query">{t("Find an ornament", "Знайти орнамент")}</label>
+  <input id="query" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder={t("Petrykivka, carpet, rooster", "Петриківка, килим, півень")}>
+</form>

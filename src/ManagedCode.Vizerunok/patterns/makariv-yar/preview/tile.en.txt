@@ -1,0 +1,25 @@
+“Lviv” · Diamonds and oak leaves of Makariv Yar
+Historical pattern · Makariv Yar, Sorokyne district, Luhansk oblast
+
+The shirt is in the ethnographic complex Ukrainske Selo in Buzova near Kyiv. Few old shirts survive from the south of the oblast. The article explains this by the early growth of mines and towns there. Red with blue lasted longest in Zakarpattia, Polissia and the east of Slobozhanshchyna.
+Cross-stitch, satin stitch and counted weaving stitch in factory thread on homespun and fine cotton cloth.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Rows of small red and blue diamonds of four stitches beside a red line.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fbf8f1, the main colours are #b8182e and #20477b, with #20477b for accents and #20477b for outlines.
+Lightness adjusted for visibility #2b5287 → #20477b.
+Traditional palette · Red and blue on white cloth.
+Colour check in five views passed. Minimum contrast 5.21∶1, minimum OKLab distance 0.083.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school makariv-yar --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://oriyana.org.ua/museum/luhansk/USB00001.html
+https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=2
+https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=3
+https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D1%96%D0%B2_%D0%AF%D1%80

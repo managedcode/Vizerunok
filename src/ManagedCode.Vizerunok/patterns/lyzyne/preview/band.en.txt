@@ -1,0 +1,26 @@
+“Lviv” · Dotted sprigs of Lyzyne
+Historical pattern · Lyzyne, Bilokurakyne district, Luhansk oblast
+
+The shirt is kept in the Pyrohiv museum in Kyiv under number ND-11738. Festive shirts of the region had separate figures set in a chequered order on the sleeve. The article counts 96 embroidered shirts from the Luhansk region in the museum, 87 of them made there. Most come from the northern districts.
+Satin stitch, pricked eyelets, backstitch and a line worked over the gathers. Homespun cloth and cotton thread.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+A white sprig with five rays. Red and black dots alternate at their ends.
+Red double zigzags with a small cross under each peak.
+A row of red diamonds between black slanted stitches.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fbf8f1, the main colours are #b3172c and #1f2a33, with #98938a for accents and #1f2a33 for outlines.
+Traditional palette · White on homespun cloth with small red and black dots. We draw the white thread grey so that it shows.
+Colour check in five views passed. Minimum contrast 5.45∶1, minimum OKLab distance 0.123.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school lyzyne --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=3
+https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=2
+https://denvyshyvanky.wayforpay.shop/prod/564016
+https://uk.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B7%D0%B8%D0%BD%D0%B5

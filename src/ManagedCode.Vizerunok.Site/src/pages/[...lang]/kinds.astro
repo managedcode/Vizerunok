@@ -3,6 +3,7 @@ import { edition, languages } from "../../lib/site.js";
 import Page from "../../layouts/Page.astro";
 import Shelves from "../../components/Shelves.astro";
 import Sorting from "../../components/Sorting.astro";
+import Search from "../../components/Search.astro";
 
 export const getStaticPaths = languages;
 const { lang } = Astro.props;
@@ -17,6 +18,7 @@ const schema = (url: string, image: string) => ({ "@type": "CollectionPage", nam
     <h1>{t("Ornaments by kind", "Орнаменти за речами")}</h1>
     <p class="lead">{lead}</p>
     <Sorting {lang} path="kinds/" />
+    <Search {lang} />
   </section>
   <Shelves {lang} groups={shelves} label={t("Kinds", "Речі")} />
 </Page>

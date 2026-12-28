@@ -1,0 +1,261 @@
+{
+  "key": "lubianka",
+  "lat": 49.48,
+  "lon": 38.77,
+  "pen": "stitch",
+  "schemes": [
+    "Repeat",
+    "Bands"
+  ],
+  "schemeSources": [
+    "cat",
+    "detail",
+    "item"
+  ],
+  "layout": {
+    "central": [
+      0,
+      1
+    ]
+  },
+  "palettes": [
+    {
+      "ground": "#fbf8f1",
+      "main": "#8593a2",
+      "second": "#b3172c",
+      "accent": "#4d5a63",
+      "line": "#2a3038"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1925,
+      "en": "The museum dates the white shirt from Lubianka in photo 7 to the early 20th century.",
+      "uk": "Музей датує білу сорочку з Луб’янки на фото 7 початком ХХ століття.",
+      "sources": [
+        "cat"
+      ]
+    }
+  },
+  "title": {
+    "en": "Shirts of Lubianka",
+    "uk": "Сорочки з Луб’янки",
+    "sources": [
+      "cat",
+      "item"
+    ]
+  },
+  "label": {
+    "en": "Lubianka",
+    "uk": "Луб’янка",
+    "sources": [
+      "cat"
+    ]
+  },
+  "region": {
+    "en": "Slobozhanshchyna",
+    "uk": "Слобожанщина",
+    "sources": [
+      "cat"
+    ]
+  },
+  "oblast": {
+    "en": "Luhansk",
+    "uk": "Луганська",
+    "sources": [
+      "cat"
+    ]
+  },
+  "place": {
+    "en": "Lubianka, Bilokurakyne district, Luhansk oblast",
+    "uk": "Луб’янка, Білокуракинський район, Луганська область",
+    "sources": [
+      "cat",
+      "item",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "cat"
+    ]
+  },
+  "description": {
+    "en": "A woman's shirt has a white lattice with a flower growing from every crossing. A man's shirt has white zigzags with red and grey dots down the chest.",
+    "uk": "На жіночій сорочці біла сітка, і з кожного перехрестя виростає квітка. На чоловічій уздовж грудей білі зубці з червоними й сірими цятками.",
+    "sources": [
+      "detail",
+      "item"
+    ]
+  },
+  "technique": {
+    "en": "Counted satin stitch and cutwork in white thread on the woman's shirt. Satin stitch, pricked eyelets and backstitch on the man's.",
+    "uk": "На жіночій лічильна гладь і вирізування білими нитками. На чоловічій пряма гладь, виколювання та штапівка.",
+    "sources": [
+      "cat",
+      "item"
+    ]
+  },
+  "usage": {
+    "en": "The woman's shirt is embroidered on the shoulder and the sleeve, the man's on the front panel and the collar.",
+    "uk": "Жіночу сорочку вишито на плечі й рукаві, чоловічу на маніжці та комірі.",
+    "sources": [
+      "cat",
+      "item"
+    ]
+  },
+  "colors": {
+    "en": "White on natural cloth, with red and grey dots on the man's shirt. We draw the white thread grey-blue so that it shows on light cloth.",
+    "uk": "Білий на природному полотні, на чоловічій сорочці ще червоні й сірі цятки. Білу нитку ми малюємо сіро-блакитною, щоб її було видно на світлому.",
+    "sources": [
+      "detail",
+      "item"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The man's shirt is kept in the Pyrohiv museum in Kyiv under number ND-9281 and is dated to the early 20th century.",
+      "uk": "Чоловіча сорочка зберігається в музеї в Пирогові в Києві під номером НД-9281, її датують початком ХХ століття.",
+      "sources": [
+        "item"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Men's shirts are rare in the collection, five against eighty-two women's.",
+      "uk": "Чоловічих сорочок у збірці мало, п’ять проти вісімдесяти двох жіночих.",
+      "sources": [
+        "count"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The museum showed the white shirt in the online exhibition The Embroidered Amulet.",
+      "uk": "Білу сорочку музей показав на онлайн-виставці «Вишиваний оберіг».",
+      "sources": [
+        "cat"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cat",
+      "kind": "Museum",
+      "title": "Музей народної архітектури та побуту України · «Вишиваний оберіг» · с. 8",
+      "english": {
+        "title": "Museum of Folk Architecture and Life of Ukraine · “The Embroidered Amulet” · p. 8",
+        "author": "Oksana Hordiiets"
+      },
+      "author": "Оксана Гордієць",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8",
+      "supports": {
+        "en": "Photo 7, second shirt from the left",
+        "uk": "Фото 7, друга сорочка ліворуч"
+      }
+    },
+    {
+      "id": "flower",
+      "kind": "Museum",
+      "title": "Музей народної архітектури та побуту України · «Вишиваний оберіг» · с. 11",
+      "english": {
+        "title": "Museum of Folk Architecture and Life of Ukraine · “The Embroidered Amulet” · p. 11",
+        "author": "Oksana Hordiiets"
+      },
+      "author": "Оксана Гордієць",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=11",
+      "supports": {
+        "en": "The flower at the shoulder close up",
+        "uk": "Квітка на плечі зблизька"
+      }
+    },
+    {
+      "id": "detail",
+      "kind": "Museum",
+      "title": "Музей народної архітектури та побуту України · «Вишиваний оберіг» · с. 12",
+      "english": {
+        "title": "Museum of Folk Architecture and Life of Ukraine · “The Embroidered Amulet” · p. 12",
+        "author": "Oksana Hordiiets"
+      },
+      "author": "Оксана Гордієць",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=12",
+      "supports": {
+        "en": "The lattice on the sleeve close up",
+        "uk": "Сітка на рукаві зблизька"
+      }
+    },
+    {
+      "id": "item",
+      "kind": "Article",
+      "title": "Маркери українства: вишиті сорочки Луганщини із фондової колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Markers of Ukrainian identity: embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Folkways of Ukraine",
+        "author": "Volodymyr Shchybria, Oksana Overchuk"
+      },
+      "author": "Володимир Щибря, Оксана Оверчук",
+      "year": 2025,
+      "url": "https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=4",
+      "supports": {
+        "en": "Fig. 5, shirt ND-9281, p. 114",
+        "uk": "Рис. 5, сорочка НД-9281, с. 114"
+      }
+    },
+    {
+      "id": "count",
+      "kind": "Article",
+      "title": "Маркери українства: вишиті сорочки Луганщини із фондової колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Markers of Ukrainian identity: embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Folkways of Ukraine",
+        "author": "Volodymyr Shchybria, Oksana Overchuk"
+      },
+      "author": "Володимир Щибря, Оксана Оверчук",
+      "year": 2025,
+      "url": "https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=2",
+      "supports": {
+        "en": "The size and origin of the collection, p. 112",
+        "uk": "Склад і походження збірки, с. 112"
+      }
+    },
+    {
+      "id": "book",
+      "kind": "Book",
+      "title": "Вишиті сорочки Луганщини з колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Life of Ukraine",
+        "author": "Volodymyr Shchybria, Lesia Voroniuk"
+      },
+      "author": "Володимир Щибря, Леся Воронюк",
+      "year": 2025,
+      "url": "https://denvyshyvanky.wayforpay.shop/prod/564016",
+      "supports": {
+        "en": "The page of the book, which describes more than 100 garments from seven districts. We have not drawn from the book itself",
+        "uk": "Сторінка книги, у якій описано понад 100 речей із семи районів. Із самої книги ми не перемальовували"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Луб’янка (Сватівський район)",
+      "english": {
+        "title": "Lubianka (Svatove district)"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9B%D1%83%D0%B1%27%D1%8F%D0%BD%D0%BA%D0%B0_(%D0%A1%D0%B2%D0%B0%D1%82%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+      "supports": {
+        "en": "Where the village is",
+        "uk": "Де розташоване село"
+      }
+    }
+  ]
+}

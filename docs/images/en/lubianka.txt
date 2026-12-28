@@ -1,0 +1,27 @@
+“Lviv” · Shirts of Lubianka
+Historical pattern · Lubianka, Bilokurakyne district, Luhansk oblast
+
+The man's shirt is kept in the Pyrohiv museum in Kyiv under number ND-9281 and is dated to the early 20th century. Men's shirts are rare in the collection, five against eighty-two women's. The museum showed the white shirt in the online exhibition The Embroidered Amulet.
+Counted satin stitch and cutwork in white thread on the woman's shirt. Satin stitch, pricked eyelets and backstitch on the man's.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+A triple white zigzag with red and grey dots.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #fbf8f1, the main colours are #7f8d9c and #b3172c, with #4d5a63 for accents and #2a3038 for outlines.
+Lightness adjusted for visibility #8593a2 → #7f8d9c.
+Traditional palette · White on natural cloth, with red and grey dots on the man's shirt. We draw the white thread grey-blue so that it shows on light cloth.
+Colour check in five views passed. Minimum contrast 3.11∶1, minimum OKLab distance 0.335.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school lubianka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8
+https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=11
+https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=12
+https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=4
+https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=2
+https://denvyshyvanky.wayforpay.shop/prod/564016
+https://uk.wikipedia.org/wiki/%D0%9B%D1%83%D0%B1%27%D1%8F%D0%BD%D0%BA%D0%B0_(%D0%A1%D0%B2%D0%B0%D1%82%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)

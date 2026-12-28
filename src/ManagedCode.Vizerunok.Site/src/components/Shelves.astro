@@ -3,6 +3,7 @@ import Card from "./Card.astro";
 import Locator from "./Locator.astro";
 const { lang, groups, label, maps } = Astro.props;
 ---
+<section class="wrap" id="found" aria-live="polite" hidden><h2></h2><div class="cards"></div></section>
 <nav class="regions wrap" aria-label={label}>{groups.map(g => <a href={"#" + g.key}>{g.title} <b>{g.schools.length}</b></a>)}</nav>
 <div class="shelves wrap">
   {groups.map(g => (

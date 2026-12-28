@@ -1,0 +1,24 @@
+“Lviv” · Red rosettes of Mozhniakivka
+Historical pattern · Mozhniakivka, Novopskov district, Luhansk oblast
+
+The shirt is kept in the Pyrohiv museum in Kyiv under number O-6199. Red with blue was common in many parts of Ukraine until the middle of the 19th century. Later black replaced blue, but in the east of Slobozhanshchyna the old pair survived. The article counts 96 embroidered shirts from the Luhansk region in the museum, 87 of them made there. Most come from the northern districts.
+Cross-stitch, two kinds of counted weaving stitch and backstitch on homespun cloth.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+A red edge with small steps and a thin blue line.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fbf8f1, the main colours are #b1142b and #2f6796, with #2f6796 for accents and #2f6796 for outlines.
+Traditional palette · Red with a little blue on light homespun cloth.
+Colour check in five views passed. Minimum contrast 5.58∶1, minimum OKLab distance 0.465.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school mozhniakivka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=3
+https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=2
+https://denvyshyvanky.wayforpay.shop/prod/564016
+https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B6%D0%BD%D1%8F%D0%BA%D1%96%D0%B2%D0%BA%D0%B0

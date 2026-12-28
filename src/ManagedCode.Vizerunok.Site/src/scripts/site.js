@@ -1,6 +1,7 @@
 import { connectMap } from "./map.js";
 import { recall } from "./pattern.js";
 import { home } from "./place.js";
+import { connectSearch } from "./search.js";
 
 const $ = id => document.getElementById(id);
 const language = $("language");
@@ -129,6 +130,7 @@ for (const dialog of document.querySelectorAll("dialog")) {
 if ($("studio") && linked()) location.replace(home + "create/" + location.hash); // Links from before the constructor had a page
 else {
   if ($("map")) connectMap($("map"));
+  if ($("search")) connectSearch($("search"));
   if ($("studio")) model($("model"), import("./studio.js").then(({ studio }) => studio($("studio"))));
   if ($("editor")) constructor($("editor"));
   music($("music"));

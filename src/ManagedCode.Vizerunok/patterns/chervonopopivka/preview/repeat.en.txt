@@ -1,0 +1,25 @@
+“Lviv” · Diamonds and waves of Chervonopopivka
+Historical pattern · Chervonopopivka, Kreminna district, Luhansk oblast
+
+The shirt belongs to the collection of Ihor Perevertniuk. The virtual museum lists its motifs and stitches one by one. Seven more embroidered garments from Kreminna district are kept in the Pyrohiv museum in Kyiv.
+Counted weaving stitch, satin stitch and cutwork in white, red and black thread on homespun linen.
+
+You chose the school. The name determines the details of the design.
+The motifs alternate across each row and down each column, like squares on a chessboard. The drawing is a free modern interpretation of the tradition.
+A white diamond of satin stitch inside two rows of cut holes.
+Perekhreshcheni romby (crossed diamonds). Crossed white diamonds on a solid red band, with dashes of black thread.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fbf8f1, the main colours are #b3172c and #1d2030, with #98938a for accents and #4a4238 for outlines.
+Traditional palette · Red, black and white on natural linen. We draw the white thread grey so that it shows.
+Colour check in five views passed. Minimum contrast 5.45∶1, minimum OKLab distance 0.158.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school chervonopopivka --scheme repeat --grid 4 --variety 2 --arrangement checkerboard --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://oriyana.org.ua/museum/luhansk/KIP00008.html
+https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=2
+https://denvyshyvanky.wayforpay.shop/prod/564016
+https://uk.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%BE%D0%BF%D0%BE%D0%BF%D1%96%D0%B2%D0%BA%D0%B0

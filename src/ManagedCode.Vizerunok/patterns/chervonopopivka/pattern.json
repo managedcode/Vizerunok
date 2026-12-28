@@ -1,0 +1,196 @@
+{
+  "key": "chervonopopivka",
+  "lat": 49.13,
+  "lon": 38.15,
+  "pen": "stitch",
+  "schemes": [
+    "Bands",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "item"
+  ],
+  "layout": {
+    "central": [
+      0,
+      2
+    ]
+  },
+  "palettes": [
+    {
+      "ground": "#fbf8f1",
+      "main": "#b3172c",
+      "second": "#1d2030",
+      "accent": "#98938a",
+      "line": "#4a4238"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The virtual museum Oriyana dates the shirt from Chervonopopivka to the late 19th century.",
+      "uk": "Віртуальний музей «Оріяна» датує сорочку з Червонопопівки кінцем ХІХ століття.",
+      "sources": [
+        "item"
+      ]
+    }
+  },
+  "title": {
+    "en": "Diamonds and waves of Chervonopopivka",
+    "uk": "Ромби й безконечники з Червонопопівки",
+    "sources": [
+      "item"
+    ]
+  },
+  "label": {
+    "en": "Chervonopopivka",
+    "uk": "Червонопопівка",
+    "sources": [
+      "item"
+    ]
+  },
+  "region": {
+    "en": "Slobozhanshchyna",
+    "uk": "Слобожанщина",
+    "sources": [
+      "item"
+    ]
+  },
+  "oblast": {
+    "en": "Luhansk",
+    "uk": "Луганська",
+    "sources": [
+      "item"
+    ]
+  },
+  "place": {
+    "en": "Chervonopopivka, Kreminna district, Luhansk oblast",
+    "uk": "Червонопопівка, Кремінський район, Луганська область",
+    "sources": [
+      "item",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "item"
+    ]
+  },
+  "description": {
+    "en": "A red insert with crossed diamonds sits on the shoulder. Below it are large white diamonds of cut holes, on the cuff a row of flowers, along the hem a wave.",
+    "uk": "На плечі червона вставка з перехрещеними ромбами. Нижче великі білі ромби з прорізів, на манжеті ряд квіток, уздовж подолу хвиля.",
+    "sources": [
+      "item"
+    ]
+  },
+  "technique": {
+    "en": "Counted weaving stitch, satin stitch and cutwork in white, red and black thread on homespun linen.",
+    "uk": "Занизування, лиштва й вирізування білими, червоними й чорними нитками на домотканому льняному полотні.",
+    "sources": [
+      "item"
+    ]
+  },
+  "usage": {
+    "en": "A woman's shirt with a lower part of other cloth. The shoulder, the top of the sleeve, the cuff and the hem are embroidered.",
+    "uk": "Жіноча сорочка до підточки. Вишито плече, верх рукава, манжет і поділ.",
+    "sources": [
+      "item"
+    ]
+  },
+  "colors": {
+    "en": "Red, black and white on natural linen. We draw the white thread grey so that it shows.",
+    "uk": "Червоний, чорний і білий на природному полотні. Білу нитку ми малюємо сірою, щоб її було видно.",
+    "sources": [
+      "item"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The shirt belongs to the collection of Ihor Perevertniuk. The virtual museum lists its motifs and stitches one by one.",
+      "uk": "Сорочка належить до колекції Ігоря Перевертнюка. Віртуальний музей перелічує її мотиви й шви один за одним.",
+      "sources": [
+        "item"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Seven more embroidered garments from Kreminna district are kept in the Pyrohiv museum in Kyiv.",
+      "uk": "Ще сім вишитих речей із Кремінського району зберігає музей у Пирогові в Києві.",
+      "sources": [
+        "count"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "item",
+      "kind": "Museum",
+      "title": "Сорочка жіноча вишита",
+      "english": {
+        "title": "Embroidered woman's shirt"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://oriyana.org.ua/museum/luhansk/KIP00008.html",
+      "supports": {
+        "en": "The shirt with its motifs, stitches and close-ups",
+        "uk": "Сорочка, її мотиви, шви та великі плани"
+      }
+    },
+    {
+      "id": "count",
+      "kind": "Article",
+      "title": "Маркери українства: вишиті сорочки Луганщини із фондової колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Markers of Ukrainian identity: embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Folkways of Ukraine",
+        "author": "Volodymyr Shchybria, Oksana Overchuk"
+      },
+      "author": "Володимир Щибря, Оксана Оверчук",
+      "year": 2025,
+      "url": "https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=2",
+      "supports": {
+        "en": "The size and origin of the collection, p. 112",
+        "uk": "Склад і походження збірки, с. 112"
+      }
+    },
+    {
+      "id": "book",
+      "kind": "Book",
+      "title": "Вишиті сорочки Луганщини з колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Life of Ukraine",
+        "author": "Volodymyr Shchybria, Lesia Voroniuk"
+      },
+      "author": "Володимир Щибря, Леся Воронюк",
+      "year": 2025,
+      "url": "https://denvyshyvanky.wayforpay.shop/prod/564016",
+      "supports": {
+        "en": "The page of the book, which describes more than 100 garments from seven districts. We have not drawn from the book itself",
+        "uk": "Сторінка книги, у якій описано понад 100 речей із семи районів. Із самої книги ми не перемальовували"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Червонопопівка",
+      "english": {
+        "title": "Chervonopopivka"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%BE%D0%BF%D0%BE%D0%BF%D1%96%D0%B2%D0%BA%D0%B0",
+      "supports": {
+        "en": "Where the village is",
+        "uk": "Де розташоване село"
+      }
+    }
+  ]
+}

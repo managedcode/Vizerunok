@@ -1,0 +1,205 @@
+{
+  "key": "mozhniakivka",
+  "lat": 49.66,
+  "lon": 39.06,
+  "pen": "stitch",
+  "schemes": [
+    "Repeat",
+    "Bands"
+  ],
+  "schemeSources": [
+    "item"
+  ],
+  "layout": {
+    "central": [
+      0,
+      1
+    ]
+  },
+  "palettes": [
+    {
+      "ground": "#fbf8f1",
+      "main": "#b1142b",
+      "second": "#2f6796",
+      "accent": "#2f6796",
+      "line": "#2f6796"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The article dates shirt O-6199 from Mozhniakivka to the late 19th century.",
+      "uk": "Стаття датує сорочку О-6199 із Можняківки кінцем ХІХ століття.",
+      "sources": [
+        "item"
+      ]
+    }
+  },
+  "title": {
+    "en": "Red rosettes of Mozhniakivka",
+    "uk": "Червоні розетки з Можняківки",
+    "sources": [
+      "item"
+    ]
+  },
+  "label": {
+    "en": "Mozhniakivka",
+    "uk": "Можняківка",
+    "sources": [
+      "item"
+    ]
+  },
+  "region": {
+    "en": "Slobozhanshchyna",
+    "uk": "Слобожанщина",
+    "sources": [
+      "item"
+    ]
+  },
+  "oblast": {
+    "en": "Luhansk",
+    "uk": "Луганська",
+    "sources": [
+      "item"
+    ]
+  },
+  "place": {
+    "en": "Mozhniakivka, Novopskov district, Luhansk oblast",
+    "uk": "Можняківка, Новопсковський район, Луганська область",
+    "sources": [
+      "item",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "item"
+    ]
+  },
+  "description": {
+    "en": "Large red rosettes with toothed edges are set in a chequered order. Above them lies a dense red band with a chain of white diamonds.",
+    "uk": "Великі червоні розетки із зубчастим краєм стоять у шаховому порядку. Над ними щільна червона смуга з ланцюгом білих ромбів.",
+    "sources": [
+      "item"
+    ]
+  },
+  "technique": {
+    "en": "Cross-stitch, two kinds of counted weaving stitch and backstitch on homespun cloth.",
+    "uk": "Хрестик, занизування, заволікання та штапівка на домотканому полотні.",
+    "sources": [
+      "item"
+    ]
+  },
+  "usage": {
+    "en": "A woman's shirt. The band crosses the shoulder, the rosettes cover the sleeve, a narrow red and blue band closes the cuff.",
+    "uk": "Жіноча сорочка. Смуга лежить на плечі, розетки вкривають рукав, манжет обходить вузька червоно-синя смужка.",
+    "sources": [
+      "item"
+    ]
+  },
+  "colors": {
+    "en": "Red with a little blue on light homespun cloth.",
+    "uk": "Червоний і трохи синього на світлому домотканому полотні.",
+    "sources": [
+      "item"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The shirt is kept in the Pyrohiv museum in Kyiv under number O-6199.",
+      "uk": "Сорочка зберігається в музеї в Пирогові в Києві під номером О-6199.",
+      "sources": [
+        "item"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Red with blue was common in many parts of Ukraine until the middle of the 19th century. Later black replaced blue, but in the east of Slobozhanshchyna the old pair survived.",
+      "uk": "До середини ХІХ століття червоний із синім поєднували в багатьох краях України. Згодом синій витіснив чорний, але на сході Слобожанщини давня пара збереглася.",
+      "sources": [
+        "item"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The article counts 96 embroidered shirts from the Luhansk region in the museum, 87 of them made there. Most come from the northern districts.",
+      "uk": "У статті полічено 96 вишитих сорочок із Луганщини в музеї, 87 із них пошито на місці. Більшість походить із північних районів.",
+      "sources": [
+        "count"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "item",
+      "kind": "Article",
+      "title": "Маркери українства: вишиті сорочки Луганщини із фондової колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Markers of Ukrainian identity: embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Folkways of Ukraine",
+        "author": "Volodymyr Shchybria, Oksana Overchuk"
+      },
+      "author": "Володимир Щибря, Оксана Оверчук",
+      "year": 2025,
+      "url": "https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=3",
+      "supports": {
+        "en": "Fig. 3, shirt O-6199, and the colours of the region, p. 113",
+        "uk": "Рис. 3, сорочка О-6199, і барви краю, с. 113"
+      }
+    },
+    {
+      "id": "count",
+      "kind": "Article",
+      "title": "Маркери українства: вишиті сорочки Луганщини із фондової колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Markers of Ukrainian identity: embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Folkways of Ukraine",
+        "author": "Volodymyr Shchybria, Oksana Overchuk"
+      },
+      "author": "Володимир Щибря, Оксана Оверчук",
+      "year": 2025,
+      "url": "https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=2",
+      "supports": {
+        "en": "The size and origin of the collection, p. 112",
+        "uk": "Склад і походження збірки, с. 112"
+      }
+    },
+    {
+      "id": "book",
+      "kind": "Book",
+      "title": "Вишиті сорочки Луганщини з колекції Національного музею народної архітектури та побуту України",
+      "english": {
+        "title": "Embroidered shirts of the Luhansk region from the collection of the National Museum of Folk Architecture and Life of Ukraine",
+        "author": "Volodymyr Shchybria, Lesia Voroniuk"
+      },
+      "author": "Володимир Щибря, Леся Воронюк",
+      "year": 2025,
+      "url": "https://denvyshyvanky.wayforpay.shop/prod/564016",
+      "supports": {
+        "en": "The page of the book, which describes more than 100 garments from seven districts. We have not drawn from the book itself",
+        "uk": "Сторінка книги, у якій описано понад 100 речей із семи районів. Із самої книги ми не перемальовували"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Можняківка",
+      "english": {
+        "title": "Mozhniakivka"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B6%D0%BD%D1%8F%D0%BA%D1%96%D0%B2%D0%BA%D0%B0",
+      "supports": {
+        "en": "Where the village is",
+        "uk": "Де розташоване село"
+      }
+    }
+  ]
+}

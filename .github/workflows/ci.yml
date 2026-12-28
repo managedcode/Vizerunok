@@ -143,8 +143,8 @@ jobs:
           payload=("$temp"/tools/any/"$RID")
           grep -Fq 'Runner="executable"' "${payload[0]}/DotnetToolSettings.xml"
           test ! -e "${payload[0]}/ManagedCode.Vizerunok.Cli.dll"
-          test "$(lipo -archs "${payload[0]}/vizerunok")" = "${RID#osx-}"
-          codesign --verify "${payload[0]}/vizerunok"
+          test "$(lipo -archs "${payload[0]}/ManagedCode.Vizerunok.Cli")" = "${RID#osx-}"
+          codesign --verify "${payload[0]}/ManagedCode.Vizerunok.Cli"
       - name: Install from separate feeds and compare output
         if: ${{ !matrix.cross }}
         run: |

@@ -1,0 +1,26 @@
+“Lviv” · White lattice of Bunchukivka
+Historical pattern · Bunchukivka, Bilokurakyne district, Luhansk oblast
+
+The shirt is kept in the Pyrohiv museum in Kyiv under number ND-11731. Only a few shirts in the collection are sewn in white thread alone. The article shows this one as an example. The article counts 96 embroidered shirts from the Luhansk region in the museum, 87 of them made there. Most come from the northern districts.
+Cutwork and straight satin stitch in white cotton on homespun cloth. The collar is worked in red.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+An eight-petalled white flower with four cut holes in a cell of the lattice, corners above and below.
+Small red stars under a red zigzag.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #6f8297, the main colours are #ffffff and #7d0f20, with #22303d for accents and #22303d for outlines.
+Traditional palette · White on natural linen, red only at the collar. We draw it on grey-blue so that the white thread can be seen.
+Colour check in five views passed. Minimum contrast 3.82∶1, minimum OKLab distance 0.296.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school bunchukivka --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=4
+https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=3
+https://history.bulletin.knu.ua/uk/article/download/3755/3503/15949#page=2
+https://denvyshyvanky.wayforpay.shop/prod/564016
+https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%BD%D1%87%D1%83%D0%BA%D1%96%D0%B2%D0%BA%D0%B0
