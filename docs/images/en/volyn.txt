@@ -13,7 +13,7 @@ On #d8102a, the main colours are #ffffff and #15100f, with #ffffff for accents a
 Traditional palette · Mainly red, often with black.
 Colour check in five views passed. Minimum contrast 4.28∶1, minimum OKLab distance 0.269.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school volyn --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

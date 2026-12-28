@@ -22,11 +22,11 @@ internal static class Reports
 
     internal static int Check(TextWriter output, string? key, bool json)
     {
-        var schools = key is null ? Schools.All : [Schools.Get(key)];
+        var schools = key is null ? Schools.All.Select(s => s.Key) : [string.Join('+', key.Split('+').Select(k => Schools.Get(k).Key))];
         var visions = Enum.GetValues<ColorVision>();
         var rows = (from school in schools
                     from theme in Enum.GetValues<PatternTheme>()
-                    select Measure(school.Key, theme, visions)).ToArray();
+                    select Measure(school, theme, visions)).ToArray();
         if (json)
         {
             output.WriteLine(JsonSerializer.Serialize(rows, CliJson.Context.CheckRowArray));
@@ -49,8 +49,9 @@ internal static class Reports
 
     private static CheckRow Measure(string school, PatternTheme theme, ColorVision[] visions)
     {
+        var options = new PatternOptions { Schools = school.Split('+'), Theme = theme };
         var styles = Enum.GetValues<PatternStyle>().Select(style => MeasureStyle(
-            new PatternOptions { School = school, Theme = theme, Style = style }, visions)).ToArray();
+            options with { Style = style }, visions)).ToArray();
         // Keep the original abstract summary for existing JSON clients.
         return new CheckRow(school, theme.ToString().ToLowerInvariant(), styles[0].Contrast, styles.All(s => s.Passes), styles);
     }

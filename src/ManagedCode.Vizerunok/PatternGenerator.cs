@@ -18,12 +18,12 @@ public static class PatternGenerator
         options ??= new();
         Validate(options);
         var normalized = NameKey.Normalize(name);
-        var school = options.School is null ? Schools.Choose(normalized, Schools.Matching(options.Figure)) : Schools.Get(options.School);
-        return Draw(name, normalized, school, options, grouped: false);
+        var schools = Schools.Requested(options) ?? [Schools.Choose(normalized, Schools.Matching(options.Figure))];
+        return Draw(name, normalized, schools, options, grouped: false);
     }
 
     /// <summary>
-    /// Draws a group in input order. All shapes of the same name share a school.
+    /// Draws a group in input order. All shapes of the same name share a school or mix.
     /// Groups no larger than the catalogue draw distinct schools regardless of order. Longer lists avoid
     /// the schools of the previous 12 different names, counting each name at its first appearance.
     /// Explicit schools and figure restrictions take priority when they leave too few schools.
@@ -43,11 +43,25 @@ public static class PatternGenerator
         return requests.Select(r => Draw(r.Name, r.Key, schools[r.Key], r.Options, grouped: true));
     }
 
-    private static Pattern Draw(string name, string normalized, School school, PatternOptions options, bool grouped)
+    private static Pattern Draw(string name, string normalized, IReadOnlyList<School> schools, PatternOptions options, bool grouped)
     {
-        var drawing = options.Style == PatternStyle.Abstract
-            ? Abstract.Draw(school.Key, normalized, options)
-            : Painted.Draw(school.Key, normalized, options);
+        var school = schools[0];
+        if (grouped || options.Roundness is null || options.Schools is not null)
+        {
+            options = options with
+            {
+                School = grouped && schools.Count == 1 ? school.Key : options.School,
+                Schools = schools.Count > 1 || options.Schools is not null
+                    ? Array.AsReadOnly(schools.Select(s => s.Key).ToArray()) : null,
+                Roundness = options.EffectiveRoundness,
+            };
+        }
+        var drawing = options.Style switch
+        {
+            _ when schools.Count > 1 => Mix.Draw(schools, normalized, options),
+            PatternStyle.Abstract => Abstract.Draw(school.Key, normalized, options),
+            _ => Painted.Draw(school.Key, normalized, options),
+        };
         var box = options.Shape switch
         {
             PatternShape.Card => "72 24",
@@ -56,10 +70,7 @@ public static class PatternGenerator
             _ => "24 24",
         };
         var svg = $"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 {box}\"{Class(options)}>{drawing.Body}</svg>";
-        var resolved = grouped || options.Roundness is null
-            ? options with { School = grouped ? school.Key : options.School, Roundness = options.EffectiveRoundness }
-            : options;
-        return new(name.Trim(), school, resolved, svg, drawing, grouped);
+        return new(name.Trim(), schools, options, svg, drawing, grouped);
     }
 
     private static readonly System.Buffers.SearchValues<char> HexDigits = System.Buffers.SearchValues.Create("0123456789abcdefABCDEF");

@@ -13,7 +13,7 @@ On #d8102a, the main colours are #fff8ea and #15100f, with #ffb81c for accents a
 Traditional palette · Mainly black or red, with some yellow; wedding shirts could be white on white.
 Colour check in five views passed. Minimum contrast 4.07∶1, minimum OKLab distance 0.158.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school podillia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

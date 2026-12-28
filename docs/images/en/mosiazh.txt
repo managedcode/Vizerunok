@@ -13,7 +13,7 @@ On #17131b, the main colours are #ffca43 and #b1742d, with #fff1a6 for accents a
 Traditional palette · Bright brass against a dark ground in this drawing.
 Colour check in five views passed. Minimum contrast 11.05∶1, minimum OKLab distance 0.656.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school mosiazh --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

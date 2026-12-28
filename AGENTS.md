@@ -54,6 +54,7 @@ Use `.codex/skills` for the work in hand. Use `modern-csharp` for C#, `tunit` fo
 - Choose Ukrainian for names containing a Cyrillic letter and English otherwise, unless a language is specified. The site uses the page language for the story, download and command. Test every school, style, figure, shape and theme in both languages.
 - Keep the school count divisible by four so the site can frame all four sides equally.
 - A pinned version always gives a name the same pattern. Before 1.0, adding schools may change the automatic choice. Changing an existing name’s output requires new golden files and a major version after 1.0.
+- In a mix of two or three schools, the first sets the composition, rhythm and traditional palette. Treat partners as a set, draw each school with its own pen and credit every motif and source.
 - Every picture has a matching TXT. Keep the SVG and its story together.
 - Always run the color check. Every palette must pass for every kind of color vision.
 - Aim for the feel of a real vyshyvanka with a stylish, modern cut. Use white space and strong Onest type. Keep the interface ink (#17120f) on white. Reserve color for patterns, swatches, the logo star and the caret. Only the shirt panel takes its color from the pattern. Check text contrast at 4.5∶1 or better.

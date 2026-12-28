@@ -1,0 +1,28 @@
+“Lesia” · Lemko bead collar
+Lemko region · Present-day centre in Monastyryska, Ternopil region
+
+Lemkos were deported from their homeland. The Lemko Village museum in Monastyryska preserves their heritage.
+Small beads strung in three bands of different widths form a broad, rounded collar.
+
+You asked for a mix of schools. The lead school is Lemko bead collar. It sets the composition, rhythm and colours. Partner — Hutsul wood carving.
+The design takes the form of a central square framed by twelve smaller motifs. The drawing is a free modern interpretation of the tradition.
+Lemko bead collar — Pidvisky (pendants), Krapky (dots).
+Hutsul wood carving — Vosmypromeneva ruzha (eight-ray rosette).
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #181126, the main colours are #f83b46 and #40c7cc, with #fff4d7 for accents and #ffc787 for outlines.
+Lightness adjusted for visibility #ffa624 → #ffc787.
+Traditional palette · Red stands out against contrasting beads. This drawing pairs it with turquoise and gold.
+Colour check in five views passed. Minimum contrast 3.44∶1, minimum OKLab distance 0.088.
+
+To draw this again, use Vizerunok 0.5.0.
+vizerunok generate --school kryvulka+rizba --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+
+Sources
+https://suspilne.media/ternopil/1209124-dva-elementi-lemkivskoi-kulturi-z-ternopilsini-uvijsli-do-nacionalnogo-pereliku/
+https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33
+https://lemkovillage.org.ua/
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
+https://nz.lviv.ua/archiv/2012-1/13.pdf
+https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy

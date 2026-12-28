@@ -17,7 +17,7 @@ On #1546d8, the main colours are #ffffff and #ffffff, with #ffc72e for accents a
 Traditional palette · White or one-colour paper; Podillia pieces were usually cut from a single sheet, so they have one colour.
 Colour check in five views passed. Minimum contrast 4.24∶1, minimum OKLab distance 0.271.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources
@@ -41,7 +41,7 @@ On #fff8ea, the main colours are #d8102a and #1546b8, with #ffb81c for accents a
 Traditional palette · Mostly red, often with blue or black.
 Colour check in five views passed. Minimum contrast 4.07∶1, minimum OKLab distance 0.102.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Olena'
 
 Sources
@@ -67,7 +67,7 @@ On #e5a060, the main colours are #4b2111 and #99471f, with #ffe3a1 for accents a
 Traditional palette · Honey and chestnut tones suggest the lit and shaded faces of a cut.
 Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.136.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kyiv'
 
 Sources
@@ -93,7 +93,7 @@ On #d8102a, the main colours are #ffffff and #15100f, with #ffffff for accents a
 Traditional palette · Mainly red, often with black.
 Colour check in five views passed. Minimum contrast 4.28∶1, minimum OKLab distance 0.248.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Roman'
 
 Sources

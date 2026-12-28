@@ -14,7 +14,7 @@ Lightness adjusted for visibility #ffc72e → #ffd87e, #fff4d6 → #fff8e3, #0a4
 Traditional palette · Many bright colours on a white ground, because the first paintings were made on whitewashed walls and white paper. Black and other dark grounds came later.
 Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.084.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school petrykivka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

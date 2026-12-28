@@ -13,7 +13,7 @@ On #cd814a, the main colours are #411807 and #793614, with #ffda91 for accents a
 Traditional palette · Honey and chestnut tones suggest the lit and shaded faces of a cut.
 Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.136.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school rizba --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

@@ -22,6 +22,50 @@ public sealed class CliTests : IDisposable
     }
 
     [Test]
+    public async Task RepeatedSchoolOptionsAndPrintedMixCommandReproduceTheSameFiles()
+    {
+        var help = await RunAsync(["generate", "--help"]);
+        await Assert.That(help.Output).Contains("a+b or repeat --school");
+        var result = await RunAsync(["generate", "--school", "petrykivka", "--school", "volyn+rizba",
+            "--style", "natural", "--shape", "cover", "--calm", "0.6", "--roundness", "0.35", "--figure", "round",
+            "--color", "#9435cc", "--output", Output, "Лада"]);
+        await Assert.That(result.Code).IsEqualTo(0);
+        var path = Path.Combine(Output, "Лада-cover");
+        var story = File.ReadAllText(path + ".txt");
+        var svg = File.ReadAllText(path + ".svg");
+        var command = story.Split('\n').Single(line => line.StartsWith("vizerunok ", StringComparison.Ordinal));
+        await Assert.That(command).Contains("--school petrykivka+rizba+volyn");
+        var args = command.Split(' ').Skip(1).Select(a => a.Trim('\'')).ToArray();
+        var replay = await RunAsync(["generate", "--output", Output, .. args.Skip(1)]);
+        await Assert.That(replay.Code).IsEqualTo(0);
+        await Assert.That(File.ReadAllText(path + ".svg")).IsEqualTo(svg);
+        await Assert.That(File.ReadAllText(path + ".txt")).IsEqualTo(story);
+    }
+
+    [Test]
+    public async Task BatchAcceptsBothMixFormsAndReturnsTheResolvedGroupSelection()
+    {
+        var result = await RunAsync(["batch", "-", "--json"], """
+            [{"name":"Lada","school":"kosiv+volyn","shape":"card"},
+             {"name":"Lada","group":"one","shape":"card"},
+             {"name":"LADA","group":"one","schools":["kosiv","VOLYN"],"shape":"cover"}]
+            """);
+        await Assert.That(result.Code).IsEqualTo(0);
+        using var data = JsonDocument.Parse(result.Output);
+        var rows = data.RootElement;
+        foreach (var row in rows.EnumerateArray())
+        {
+            await Assert.That(row.GetProperty("school").GetString()).IsEqualTo("kosiv");
+            await Assert.That(row.GetProperty("schools").GetRawText()).IsEqualTo("""["kosiv","volyn"]""");
+            await Assert.That(row.GetProperty("explanation").GetProperty("english").GetString()).Contains("--school kosiv+volyn");
+        }
+        await Assert.That(rows[0].GetProperty("svg").GetString()).IsEqualTo(rows[1].GetProperty("svg").GetString());
+        var check = await RunAsync(["check", "--school", "kosiv+volyn", "--json"]);
+        await Assert.That(check.Code).IsEqualTo(0);
+        await Assert.That(check.Output).Contains("kosiv+volyn");
+    }
+
+    [Test]
     public async Task GenerateWritesEachPictureWithItsLocalizedStory()
     {
         var result = await RunAsync(["generate", "Олена", "ManagedCode.Core", "--output", Output, "--shape", "card",
@@ -272,6 +316,10 @@ public sealed class CliTests : IDisposable
     [Arguments("""{"name":"x","theme":"7"}""")]
     [Arguments("""{"name":"x","language":"both"}""")]
     [Arguments("""{"name":"x","language":"1"}""")]
+    [Arguments("""{"name":"x","school":"kosiv+kosiv"}""")]
+    [Arguments("""{"name":"x","school":"kosiv","schools":["volyn"]}""")]
+    [Arguments("""{"name":"x","schools":[]}""")]
+    [Arguments("""{"name":"x","schools":["kosiv",null]}""")]
     [Arguments("""{"name":"x","school":"missing"}""")]
     [Arguments("""{"name":"x","color":"invalid"}""")]
     [Arguments("broken")]
@@ -307,6 +355,9 @@ public sealed class CliTests : IDisposable
 
     [Test]
     [Arguments("generate")]
+    [Arguments("generate A --school kosiv+KOSIV")]
+    [Arguments("generate A --school kosiv --school volyn+rizba+kylym")]
+    [Arguments("generate A --school kosiv+")]
     [Arguments("generate A --unknown")]
     [Arguments("generate A --shape circle")]
     [Arguments("badge A --color violet")]

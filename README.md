@@ -85,6 +85,21 @@ All four covers show **Lesia** in the style of Vytynanka paper cutting. Each cov
 
 To use your brand color, set `Color = "#195bbb"`.
 
+## Mix schools
+
+| Embroidery and ceramics | Painting and pysanka | Beads and wood carving | Block printing, pysanka and embroidery |
+| --- | --- | --- | --- |
+| [![Embroidery and ceramics](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-hutsul-kosiv.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-hutsul-kosiv.txt) | [![Painting and pysanka](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-petrykivka-ruzha.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-petrykivka-ruzha.txt) | [![Beads and wood carving](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-kryvulka-rizba.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-kryvulka-rizba.txt) | [![Block printing, pysanka and embroidery](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-vybiika-lemko-poltava.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-vybiika-lemko-poltava.txt) |
+| `hutsul+kosiv` | `petrykivka+ruzha` | `kryvulka+rizba` | `vybiika+lemko+poltava` |
+
+In 0.5.0 you can mix two or three different schools. The first sets the composition, rhythm and traditional colors. Swap the other two and the picture stays the same. A theme or custom color applies to the whole pattern. Open a cover to read its story.
+
+```sh
+vizerunok generate Lesia --school hutsul+kosiv --shape cover
+```
+
+You can also repeat the option with `--school hutsul --school kosiv`. In C#, use `new PatternOptions { Schools = ["hutsul", "kosiv"] }`. Batch items accept `"school": "hutsul+kosiv"` or `"schools": ["hutsul", "kosiv"]`.
+
 ## 36 schools
 
 One name, Lesia, drawn in 36 traditions. Follow a school’s name for its techniques and sources.

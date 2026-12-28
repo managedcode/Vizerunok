@@ -13,7 +13,7 @@ On #ffbf24, the main colours are #fff0d2 and #d9481c, with #0f7a3c for accents a
 Traditional palette · A light yellow pattern on a red-brown, white or green ground, with blue, dark brown, bright green or black accents.
 Colour check in five views passed. Minimum contrast 7.82∶1, minimum OKLab distance 0.206.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school opishnia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

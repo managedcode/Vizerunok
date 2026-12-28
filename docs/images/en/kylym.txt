@@ -14,7 +14,7 @@ Lightness adjusted for visibility #b30d2c → #a10024.
 Traditional palette · Soft tones of golden yellow, grey-green, pale blue and pink in Poltava carpets. Old dyes were natural: onion skins, cochineal, oak galls, alder bark.
 Colour check in five views passed. Minimum contrast 3.09∶1, minimum OKLab distance 0.082.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school kylym --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

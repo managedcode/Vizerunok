@@ -37,6 +37,11 @@ public sealed class GoldenTests
             foreach (var style in Enum.GetValues<PatternStyle>())
                 yield return ("Леся", new PatternOptions { School = school.Key, Style = style, Shape = PatternShape.Cover });
         }
+
+        yield return ("Lesia", new() { Schools = ["kryvulka", "rizba"] });
+        yield return ("Леся", new() { Schools = ["krolevets", "vytynanka"], Shape = PatternShape.Card, Theme = PatternTheme.Mono });
+        yield return ("Lesia", new() { Schools = ["petrykivka", "volyn", "rizba"], Shape = PatternShape.Cover, Style = PatternStyle.Natural });
+        yield return ("Леся", new() { Schools = ["kosiv", "hutsul", "ikanycha"], Shape = PatternShape.Strip, Style = PatternStyle.Natural, Theme = PatternTheme.KupalaNight, Calm = 0.6 });
     }
 
     [Test]
@@ -47,7 +52,8 @@ public sealed class GoldenTests
             var (name, options) = item;
             var pattern = PatternGenerator.Generate(name, options);
             var hash = Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(pattern.Svg)));
-            return FormattableString.Invariant($"{hash}  {name} | {options.School ?? "auto"} {options.Style} {options.Shape} {options.Theme} {options.Color ?? "-"} {options.Roundness} {options.Calm}");
+            var selection = options.Schools is null ? options.School ?? "auto" : string.Join('+', options.Schools);
+            return FormattableString.Invariant($"{hash}  {name} | {selection} {options.Style} {options.Shape} {options.Theme} {options.Color ?? "-"} {options.Roundness} {options.Calm}");
         }).ToArray();
 
         var path = Path.Combine(AppContext.BaseDirectory, "golden-sha256.txt");

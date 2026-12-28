@@ -20,7 +20,11 @@ internal static class Program
         var label = new Argument<string>("label");
         var value = new Argument<string?>("value") { Arity = ArgumentArity.ZeroOrOne };
         var input = new Argument<string>("input.json|-");
-        var school = new Option<string>("--school") { Description = "School key (see 'schools')" };
+        var school = new Option<string[]>("--school")
+        {
+            Arity = ArgumentArity.OneOrMore,
+            Description = "Mix 1–3 keys (a+b or repeat --school). First leads.",
+        };
         var shape = new Option<string>("--shape").AcceptOnlyFromAmong("tile", "card", "cover", "strip");
         var figure = new Option<string>("--figure")
         {
@@ -53,7 +57,10 @@ internal static class Program
         var root = new Command("vizerunok", "Give a name its own Ukrainian folk pattern.")
             { new HelpOption { Recursive = true }, new VersionOption(), generate, badge, batch, schools, check };
 
-        PatternOptions Style(ParseResult result) => Options(result.GetValue(school), result.GetValue(shape),
+        string? SchoolKeys(ParseResult result) =>
+            result.GetValue(school) is { Length: > 0 } keys ? string.Join('+', keys) : null;
+
+        PatternOptions Style(ParseResult result) => Options(SchoolKeys(result), result.GetValue(shape),
             result.GetValue(theme), result.GetValue(color), result.GetValue(css), result.GetValue(style),
             Number(result.GetValue(roundness), "roundness"), Number(result.GetValue(calm), "calm") ?? 0, result.GetValue(figure));
 
@@ -85,7 +92,7 @@ internal static class Program
             return Batch.RunAsync(result.GetRequiredValue(input), directory, result.GetValue(language), stdin, stdout, token);
         });
         schools.SetAction(result => Reports.ListSchools(stdout, result.GetValue(language) ?? PatternLanguage.English, result.GetValue(json)));
-        check.SetAction(result => Reports.Check(stdout, result.GetValue(school), result.GetValue(json)));
+        check.SetAction(result => Reports.Check(stdout, SchoolKeys(result), result.GetValue(json)));
 
         try
         {
@@ -123,16 +130,23 @@ internal static class Program
             : throw new ArgumentException($"Use a number from 0 to 1 for {field}");
 
     internal static PatternOptions Options(string? school, string? shape, string? theme, string? color, string? cssClass = null,
-        string? style = null, double? roundness = null, double calm = 0, string? figure = null)
+        string? style = null, double? roundness = null, double calm = 0, string? figure = null, string[]? schools = null)
     {
         if (color is not null && (color.Length != 7 || color[0] != '#' || !color.Skip(1).All(char.IsAsciiHexDigit)))
         {
             throw new ArgumentException("Use a color in #RRGGBB format");
         }
 
+        if (school?.Contains('+') == true)
+        {
+            if (schools is not null) throw new ArgumentException("Specify a mix in either school or schools.");
+            schools = school.Split('+');
+            school = null;
+        }
         return new PatternOptions
         {
             School = school,
+            Schools = schools,
             Figure = Choice<PatternFigure>(figure, "figure"),
             Shape = Choice<PatternShape>(shape, "shape"),
             Theme = Choice<PatternTheme>(theme?.ToLowerInvariant() switch

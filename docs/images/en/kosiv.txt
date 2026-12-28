@@ -13,7 +13,7 @@ On #ffc02e, the main colours are #0b7d3c and #fff3d1, with #ffffff for accents a
 Traditional palette · Green, yellow and brown on a white or cream ground; sometimes a little blue.
 Colour check in five views passed. Minimum contrast 8.80∶1, minimum OKLab distance 0.252.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school kosiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

@@ -13,7 +13,7 @@ On #a3230f, the main colours are #ffe6c7 and #f58a4b, with #ffe6c7 for accents a
 Traditional palette · White, red, light to dark brown and black, on an orange, reddish or white ground.
 Colour check in five views passed. Minimum contrast 5.44∶1, minimum OKLab distance 0.243.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school trypillia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

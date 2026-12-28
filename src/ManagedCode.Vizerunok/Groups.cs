@@ -8,19 +8,30 @@ internal static class Groups
 
     private sealed record Entry(string Name, School? Fixed, IReadOnlyList<School> Candidates);
 
-    internal static Dictionary<string, School> Assign(IEnumerable<(string Key, PatternOptions Options)> requests)
+    internal static Dictionary<string, IReadOnlyList<School>> Assign(IEnumerable<(string Key, PatternOptions Options)> requests)
     {
         // GroupBy keeps the first appearance of each normalized name, even if a later shape pins it.
+        var pinned = new Dictionary<string, IReadOnlyList<School>>(StringComparer.Ordinal);
         var entries = requests.GroupBy(r => r.Key, StringComparer.Ordinal).Select(group =>
         {
-            var schools = group.Where(r => r.Options.School is not null).Select(r => Schools.Get(r.Options.School!)).Distinct().ToArray();
-            if (schools.Length > 1) throw new ArgumentException($"Conflicting schools for '{group.Key}'");
+            foreach (var request in group)
+            {
+                if (Schools.Requested(request.Options) is not { } selection) continue;
+                if (!pinned.TryAdd(group.Key, selection) && !pinned[group.Key].SequenceEqual(selection))
+                    throw new ArgumentException($"Conflicting schools for '{group.Key}'");
+            }
+            var lead = pinned.GetValueOrDefault(group.Key)?[0];
             var figures = group.Select(r => r.Options.Figure).Where(f => f != PatternFigure.Any).Distinct().ToArray();
-            if (schools.Length == 0 && figures.Length > 1) throw new ArgumentException($"Conflicting figures for '{group.Key}'");
-            return new Entry(group.Key, schools.FirstOrDefault(), Schools.Matching(figures.FirstOrDefault()));
+            if (lead is null && figures.Length > 1) throw new ArgumentException($"Conflicting figures for '{group.Key}'");
+            return new Entry(group.Key, lead, Schools.Matching(figures.FirstOrDefault()));
         }).ToArray();
 
-        return entries.Length <= Schools.All.Count ? AssignOnce(entries) : AssignNeighbours(entries);
+        var leads = entries.Length <= Schools.All.Count ? AssignOnce(entries) : AssignNeighbours(entries);
+        foreach (var (name, lead) in leads)
+        {
+            if (!pinned.ContainsKey(name)) pinned.Add(name, [lead]);
+        }
+        return pinned;
     }
 
     // Group lots use the prototype's separator, independent of the name-only school draw.

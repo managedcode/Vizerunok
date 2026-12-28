@@ -23,12 +23,16 @@ internal sealed class Scene(string key, string normalized, PatternOptions option
     internal int Height { get; } = options.Shape == PatternShape.Cover ? 72 : 24;
     internal Paint[] Paints { get; } = Palettes.For(key, options);
     internal List<LocalizedText> Notes { get; } = [];
-    internal bool Outlined { get; } = key is "kosiv" or "opishnia" or "bubnivka";
+    private bool Mixed => options.Schools is { Count: > 1 };
+    internal static bool Outlined(string school) => school is "kosiv" or "opishnia" or "bubnivka";
     private readonly List<Placement> _placements = [];
     private readonly Dictionary<int, Contacts> _contacts = [];
     private static readonly Cache<(string Body, Window View, int Size), Contacts> Masks = new(2048);
 
     private sealed record Placement(string Body, int Paint, string Transform, Window? Clip, string? Ground);
+
+    internal static Contacts Mask(string body, Window view, int size = 24) =>
+        Masks.Get((body, view, size), static k => Contacts.Measure(k.Body, k.View, k.Size));
 
     internal void Add(string body, int paint, double x, double y, double scale = 1, bool flip = false, int turn = 0,
         int size = 24, bool clip = false, bool fill = false, Window? window = null)
@@ -36,8 +40,11 @@ internal sealed class Scene(string key, string normalized, PatternOptions option
         var cropX = x <= 0 ? 1 : x >= Width ? -1 : 0;
         var cropY = y <= 0 ? 1 : y >= Height ? -1 : 0;
         var view = window ?? Window.Edge(flip ? -cropX : cropX, cropY);
-        var contacts = Masks.Get((body, view, size), static k => Contacts.Measure(k.Body, k.View, k.Size));
+        var contacts = Mask(body, view, size);
 
+        // Mixed cells have a narrow channel of bare ground around them, even
+        // where a full-bleed stitch or stroke ends exactly at the clip.
+        if (Mixed) contacts = contacts with { Pairs = contacts.Pairs | contacts.EdgePairs };
         _contacts[paint] = _contacts.TryGetValue(paint, out var current) ? current.Union(contacts) : contacts;
         var transform = $"translate({Number(x)} {Number(y)})";
         if (turn != 0) transform += FormattableString.Invariant($" rotate({turn})");
@@ -59,7 +66,7 @@ internal sealed class Scene(string key, string normalized, PatternOptions option
 
     internal DrawingResult Finish(LocalizedText layout)
     {
-        var palettes = _contacts.ToDictionary(t => t.Key, t => Palette.Resolve(Paints[t.Key], t.Value, Outlined));
+        var palettes = _contacts.ToDictionary(t => t.Key, t => Palette.Resolve(Paints[t.Key], t.Value, Outlined(key)));
         var results = new AccessibilityResult[5];
         for (var v = 0; v < results.Length; v++)
         {
@@ -67,11 +74,14 @@ internal sealed class Scene(string key, string normalized, PatternOptions option
             results[v] = new((ColorVision)v, samples.Min(s => s.ShapeContrast), samples.Min(s => s.ColorDifference), samples.All(s => s.Passes));
         }
 
-        // All internal references are scoped by the normalized request. Single
+        // All internal references are scoped by the normalized request. Single-school
         // tiles contain no IDs. The ground is uninterrupted under all cut edges.
-        var figure = Motifs.Schools[key].Count(options.Figure) == 0 ? "" : "/" + options.Figure;
+        var identity = Mixed ? string.Join('+', options.Schools!) : key;
+        var guided = Motifs.Schools[key].Count(options.Figure) > 0 ||
+            (Mixed && options.Schools!.Skip(1).Any(k => Motifs.Schools[k].Count(options.Figure) > 0));
+        var figure = guided ? "/" + options.Figure : "";
         var prefix = "v" + Seed.Score(string.Create(CultureInfo.InvariantCulture,
-            $"{key}/{normalized}/{options.Shape}/{options.Style}/{options.Theme}/{options.Color}/{options.Calm:R}/{options.EffectiveRoundness:R}/{options.CssClass}{figure}")).ToString("x16", CultureInfo.InvariantCulture);
+            $"{identity}/{normalized}/{options.Shape}/{options.Style}/{options.Theme}/{options.Color}/{options.Calm:R}/{options.EffectiveRoundness:R}/{options.CssClass}{figure}")).ToString("x16", CultureInfo.InvariantCulture);
         var svg = new StringBuilder();
         var defs = new StringBuilder();
         var drawn = new Dictionary<(string Body, int Paint), string>();

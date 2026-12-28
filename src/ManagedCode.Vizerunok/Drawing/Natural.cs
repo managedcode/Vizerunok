@@ -42,26 +42,14 @@ internal static partial class Painted
         var art = Art[school];
         var sewn = art.Side is null;
         var calm = options.Calm >= 0.5;
-        string DrawMotif(bool side)
-        {
-            var canvas = new Canvas(options.EffectiveRoundness, side ? options.Calm : 0);
-            var figure = side || Motifs.Schools[school].Count(options.Figure) == 0 ? PatternFigure.Any : options.Figure;
-            var seed = new Seed(key + (side ? "/side" : "/main"), scene.Notes,
-                role: side ? scene.Design.Side : scene.Design.Main, figure: figure);
-            var pen = new Pen(canvas, side && !sewn ? -11.5 : 0, 0);
-            (side ? art.Side ?? art.Main : art.Main)(pen, Paint.Roles, seed);
-            Labels.Natural(scene.Notes, school, side, seed.First);
-            return canvas.Body();
-        }
-
-        var main = DrawMotif(false);
+        var main = DrawMotif(school, name, scene.Design, options, scene.Notes, side: false);
         if (options.Shape == PatternShape.Tile || (school == "boiko" && options.Shape == PatternShape.Cover))
         {
             scene.Add(main, paint, scene.Width / 2, scene.Height / 2, scene.Width / 24d * (sewn ? 1 : 0.98));
             return scene.Finish(new("one motif filling the square", "один мотив на весь квадрат"));
         }
 
-        var side = school == "boiko" && !(calm && options.Shape == PatternShape.Card) ? main : DrawMotif(true);
+        var side = school == "boiko" && !(calm && options.Shape == PatternShape.Card) ? main : DrawMotif(school, name, scene.Design, options, scene.Notes, side: true);
         if (options.Shape == PatternShape.Card)
         {
             scene.Add(side, paint, 12, 12, flip: !sewn, clip: sewn);
@@ -118,6 +106,23 @@ internal static partial class Painted
         for (var i = 0; i < 4; i++) scene.Add(border, paint, 36, 36, turn: i * 90, size: 72);
         return scene.Finish(new("a painted border with four corner motifs", "розписана облямівка й чотири кутові мотиви"));
     }
+
+    internal static string DrawMotif(string school, string name, Design design, PatternOptions options, List<LocalizedText> notes, bool side)
+    {
+        var art = Art[school];
+        var canvas = new Canvas(options.EffectiveRoundness, side ? options.Calm : 0);
+        var figure = side || Motifs.Schools[school].Count(options.Figure) == 0 ? PatternFigure.Any : options.Figure;
+        var seed = new Seed(school + "/" + name + (side ? "/side" : "/main"), notes,
+            role: side ? design.Side : design.Main, figure: figure);
+        var pen = new Pen(canvas, side && art.Side is not null ? -11.5 : 0, 0);
+        (side ? art.Side ?? art.Main : art.Main)(pen, Paint.Roles, seed);
+        Labels.Natural(notes, school, side, seed.First);
+        return canvas.Body();
+    }
+
+    internal static bool HasBorder(string school) => Art.TryGetValue(school, out var art) && art.Side is not null;
+
+    internal static string Border(string school, double roundness, bool calm) => Border(Art[school].Border, roundness, calm);
 
     private static string Border(int style, double roundness, bool calm)
     {

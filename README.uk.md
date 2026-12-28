@@ -85,6 +85,21 @@ File.WriteAllText("Леся-cover.txt", pattern.Explain());
 
 Для власної палітри задай колір бренду, наприклад `Color = "#195bbb"`.
 
+## Як поєднати школи
+
+| Вишивка й кераміка | Розпис і писанка | Бісер і різьблення | Вибійка, писанка й вишивка |
+| --- | --- | --- | --- |
+| [![Вишивка й кераміка](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-hutsul-kosiv.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-hutsul-kosiv.txt) | [![Розпис і писанка](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-petrykivka-ruzha.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-petrykivka-ruzha.txt) | [![Бісер і різьблення](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-kryvulka-rizba.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-kryvulka-rizba.txt) | [![Вибійка, писанка й вишивка](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-vybiika-lemko-poltava.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mix-vybiika-lemko-poltava.txt) |
+| `hutsul+kosiv` | `petrykivka+ruzha` | `kryvulka+rizba` | `vybiika+lemko+poltava` |
+
+У версії 0.5.0 можна поєднати дві або три різні школи. Перша задає композицію, ритм і традиційні барви. Решту можна міняти місцями. Вибрана палітра чи власний колір діє на весь візерунок. Натисни на обкладинку, щоб прочитати історію.
+
+```sh
+vizerunok generate Леся --school hutsul+kosiv --shape cover
+```
+
+Так само працює `--school hutsul --school kosiv`. У C# задай `new PatternOptions { Schools = ["hutsul", "kosiv"] }`. У пакетному запиті можна вказати `"school": "hutsul+kosiv"` або `"schools": ["hutsul", "kosiv"]`.
+
 ## 36 шкіл
 
 У кожному рядку те саме ім’я — Леся. Відкрий назву школи, щоб прочитати про техніку й побачити джерела.

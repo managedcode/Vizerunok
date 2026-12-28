@@ -3,7 +3,7 @@ namespace ManagedCode.Vizerunok;
 /// <summary>The size and the composition of a pattern.</summary>
 public enum PatternShape
 {
-    /// <summary>One square motif, for icons and avatars.</summary>
+    /// <summary>One square, for icons and avatars.</summary>
     Tile,
 
     /// <summary>A composition three times wider than tall, for cards.</summary>
@@ -73,8 +73,14 @@ public enum PatternTheme
 /// <summary>Settings of one pattern. The defaults draw a tile in the traditional colors of the school that the name leads to.</summary>
 public sealed record PatternOptions
 {
-    /// <summary>The key of a school from <see cref="Schools.All"/>, or <see langword="null"/> to let the name decide.</summary>
+    /// <summary>One key from <see cref="Vizerunok.Schools.All"/>. Omit both school settings to let the name decide.</summary>
     public string? School { get; init; }
+
+    /// <summary>
+    /// One to three distinct school keys. The first leads and the remaining keys are interchangeable.
+    /// Omit <see cref="School"/> unless both settings specify the same single school.
+    /// </summary>
+    public IReadOnlyList<string>? Schools { get; init; }
 
     /// <summary>The composition to draw.</summary>
     public PatternShape Shape { get; init; } = PatternShape.Tile;

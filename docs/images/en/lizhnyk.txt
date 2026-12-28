@@ -13,7 +13,7 @@ On #f6eedf, the main colours are #1c1614 and #d9102b, with #ff9d00 for accents a
 Traditional palette · Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours.
 Colour check in five views passed. Minimum contrast 15.44∶1, minimum OKLab distance 0.382.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school lizhnyk --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

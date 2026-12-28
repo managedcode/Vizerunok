@@ -13,7 +13,7 @@ On #fff8ed, the main colours are #d41432 and #1148a2, with #fff8ed for accents a
 Traditional palette · Red and blue on white in this design.
 Colour check in five views passed. Minimum contrast 4.18∶1, minimum OKLab distance 0.109.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school bereg --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

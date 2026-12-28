@@ -13,7 +13,7 @@ On #1a2a8a, the main colours are #ffffff and #ffc72e, with #ff5a6e for accents a
 Traditional palette · Bright single colours: red, orange, green, blue, violet. Older eggs usually had one colour.
 Colour check in five views passed. Minimum contrast 10.38∶1, minimum OKLab distance 0.146.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school lemko --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

@@ -82,3 +82,7 @@ b21261838adbfcc39ead2b8fd3011cb94921c2783747e60eabe37115d970c08f  Леся | mos
 b2d6c886f3757a8348a7c83b193ea075010436c8d46f885428179782cdaa05d6  Леся | vybiika Natural Cover Traditional -  0
 604fb5bdda581c70102a5a064f5e5408f8490eb78501a6648a87f97635c0e784  Леся | kobolchyn Abstract Cover Traditional -  0
 7574316bc7ecea7452dfe097472ae3d4812f5e9b825689efc4ef4a5db34caefa  Леся | kobolchyn Natural Cover Traditional -  0
+76c31e2ea466fa5bf34868fd83a6b7fc340cd01b986e4eed9b3cf63ba2c37fb4  Lesia | kryvulka+rizba Abstract Tile Traditional -  0
+9d143423dd39529a8da8ba09f006e0ad51ad44d9ccc63ae02c67ec17bb9a0012  Леся | krolevets+vytynanka Abstract Card Mono -  0
+0b9505a10c8defa86853f98f5e30e952698d2c0b84e5913db969abec6a265ca3  Lesia | petrykivka+volyn+rizba Natural Cover Traditional -  0
+624766d699f87ff1ef8a32efe007c63bd52f122a0ec5be3cee990624b33d74ff  Леся | kosiv+hutsul+ikanycha Natural Strip KupalaNight -  0.6

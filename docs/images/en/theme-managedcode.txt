@@ -15,7 +15,7 @@ On #d1118a, the main colours are #ffffff and #ffd93b, with #ffb3e6 for accents a
 Traditional palette · White or one-colour paper; Podillia pieces were usually cut from a single sheet, so they have one colour.
 Colour check in five views passed. Minimum contrast 4.29∶1, minimum OKLab distance 0.420.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --shape card --style abstract --roundness 0 --calm 0 --theme managed-code --language english -- 'Lesia'
 
 Sources

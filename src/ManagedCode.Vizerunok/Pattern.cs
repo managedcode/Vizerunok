@@ -5,11 +5,11 @@ namespace ManagedCode.Vizerunok;
 /// <summary>A generated pattern with its story.</summary>
 public sealed class Pattern
 {
-    internal Pattern(string name, School school, PatternOptions options, string svg, Drawing.DrawingResult drawing, bool grouped)
+    internal Pattern(string name, IReadOnlyList<School> schools, PatternOptions options, string svg, Drawing.DrawingResult drawing, bool grouped)
     {
         Grouped = grouped;
         Name = name;
-        School = school;
+        Schools = schools;
         Options = options;
         Svg = svg;
         Drawing = drawing;
@@ -23,8 +23,11 @@ public sealed class Pattern
     /// <summary>The name that the pattern belongs to.</summary>
     public string Name { get; }
 
-    /// <summary>The school that drew it.</summary>
-    public School School { get; }
+    /// <summary>The school that leads the composition.</summary>
+    public School School => Schools[0];
+
+    /// <summary>The lead followed by any partners in stable key order.</summary>
+    public IReadOnlyList<School> Schools { get; }
 
     /// <summary>The settings used to draw the picture, including the resolved roundness and any school assigned by a group.</summary>
     public PatternOptions Options { get; }

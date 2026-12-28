@@ -13,7 +13,7 @@ On #fff8ea, the main colours are #1546b8 and #d8102a, with #ffb81c for accents a
 Traditional palette · Mostly red, often with blue or black.
 Colour check in five views passed. Minimum contrast 6.34∶1, minimum OKLab distance 0.269.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school boiko --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

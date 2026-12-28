@@ -13,7 +13,7 @@ On #ffffff, the main colours are #0a6fd0 and #d9102b, with #ffb81c for accents a
 Traditional palette · Flowers and trees are most often shown in shades of pink, green, yellow and blue.
 Colour check in five views passed. Minimum contrast 4.30∶1, minimum OKLab distance 0.247.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school ornek --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

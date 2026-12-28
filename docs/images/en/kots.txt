@@ -14,7 +14,7 @@ Lightness adjusted for visibility #18775e → #388f75.
 Traditional palette · Blue, red and green against cream in this drawing.
 Colour check in five views passed. Minimum contrast 7.23∶1, minimum OKLab distance 0.087.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school kots --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

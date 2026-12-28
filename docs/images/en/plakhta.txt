@@ -14,7 +14,7 @@ Lightness adjusted for visibility #d61c58 → #f03d6c.
 Traditional palette · Raspberry grounds occur in central Chernihiv region. Here they alternate with indigo and ochre.
 Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.175.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school plakhta --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

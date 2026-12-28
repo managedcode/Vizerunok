@@ -23,11 +23,24 @@ internal static class Story
         var selection = uk
             ? "За іменем і ключем кожної школи програма обчислює число. Виграє школа з найбільшим числом. За однакового набору шкіл результат для того самого імені завжди однаковий."
             : "Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.";
-        if (pattern.Grouped)
+        if (pattern.Schools.Count > 1)
+        {
+            var partners = Join(pattern.Schools.Skip(1).Select(s => s.Title.In(language)).ToList(), uk);
+            var traditional = options.Color is null && options.Theme == PatternTheme.Traditional;
+            var pair = pattern.Schools.Count == 2;
+            selection = uk
+                ? $"На твоє прохання тут поєднано кілька шкіл. Провідна школа — {school.Title.Ukrainian}. "
+                    + (traditional ? "Вона визначає композицію, ритм і палітру. " : "Вона визначає композицію й ритм. ")
+                    + (pair ? "Школа-партнерка" : "Школи-партнерки") + $" — {partners}."
+                : $"You asked for a mix of schools. The lead school is {school.Title.English}. "
+                    + (traditional ? "It sets the composition, rhythm and colours. " : "It sets the composition and rhythm. ")
+                    + (pair ? "Partner" : "Partners") + $" — {partners}.";
+        }
+        else if (pattern.Grouped)
         {
             selection = uk ? "Школу обрано для цієї групи." : "This school was chosen for this group.";
         }
-        else if (options.School is not null)
+        else if (options.School is not null || options.Schools is not null)
         {
             selection = uk ? "Школу обрано вручну. Від імені залежать деталі композиції."
                            : "You chose the school. The name determines the details of the design.";
@@ -47,9 +60,18 @@ internal static class Story
                 _ => uk ? "трикутні" : "triangular",
             };
             var matches = Drawing.Motifs.Schools[school.Key].Count(options.Figure) > 0;
-            Line(uk
-                ? $"Запитано {figure} мотиви. " + (matches ? "Їхня форма визначає вибір основного мотиву." : "У цієї школи таких немає, тож використано її власні мотиви.")
-                : $"You asked for {figure} motifs. " + (matches ? "This guides the choice of the main motif." : "This school has none, so the pattern keeps the school's own motifs."));
+            if (pattern.Schools.Count > 1)
+            {
+                Line(uk
+                    ? $"За твоїм вибором кожна школа, яка має {figure} мотиви, додає такий мотив до візерунка."
+                    : $"You asked for {figure} motifs. Each school contributes one where it can.");
+            }
+            else
+            {
+                Line(uk
+                    ? $"Запитано {figure} мотиви. " + (matches ? "Їхня форма визначає вибір основного мотиву." : "У цієї школи таких немає, тож використано її власні мотиви.")
+                    : $"You asked for {figure} motifs. " + (matches ? "This guides the choice of the main motif." : "This school has none, so the pattern keeps the school's own motifs."));
+            }
         }
         Line(uk ? $"Композиція — {drawing.Layout.Ukrainian}. Це вільна сучасна інтерпретація традиції."
                 : $"The design takes the form of {drawing.Layout.English}. The drawing is a free modern interpretation of the tradition.");
@@ -98,12 +120,14 @@ internal static class Story
         Line(uk ? $"Щоб відтворити малюнок, виконай цю команду у Vizerunok {LibraryVersion.Value}." : $"To draw this again, use Vizerunok {LibraryVersion.Value}.");
         var color = options.Color is null ? "" : " --color " + Quote(options.Color);
         var css = options.CssClass is null ? "" : " --css-class " + Quote(options.CssClass);
-        var selected = options.School is null ? "" : " --school " + school.Key;
+        var selected = options.School is null && options.Schools is null
+            ? "" : " --school " + string.Join('+', pattern.Schools.Select(s => s.Key));
         if (options.Figure != PatternFigure.Any) selected += " --figure " + options.Figure.ToString().ToLowerInvariant();
         Line($"vizerunok generate{selected} --shape {options.Shape.ToString().ToLowerInvariant()} --style {(natural ? "natural" : "abstract")} --roundness {round} --calm {calm} --theme {theme}{color}{css} --language {language.ToString().ToLowerInvariant()} -- {Quote(pattern.Name)}");
         Line();
         Line(uk ? "Джерела" : "Sources");
-        foreach (var source in school.Sources) Line(source.OriginalString);
+        foreach (var source in pattern.Schools.SelectMany(s => s.Sources).Select(s => s.OriginalString).Distinct(StringComparer.Ordinal))
+            Line(source);
         return story.ToString();
     }
 

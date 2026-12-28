@@ -16,7 +16,7 @@ On #0057b7, the main colours are #ffd000 and #ffffff, with #7cc7ff for accents a
 Traditional palette · White or one-colour paper; Podillia pieces were usually cut from a single sheet, so they have one colour.
 Colour check in five views passed. Minimum contrast 3.69∶1, minimum OKLab distance 0.087.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --shape card --style abstract --roundness 0 --calm 0 --theme steppe-and-sky --language english -- 'Lesia'
 
 Sources

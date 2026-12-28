@@ -14,7 +14,7 @@ Lightness adjusted for visibility #ffb01f → #ffc26a, #0b8a4b → #289959.
 Traditional palette · Kosmach is known for orange and red, with yellow, black, green and a little blue. Other Hutsul villages use other colours.
 Colour check in five views passed. Minimum contrast 3.10∶1, minimum OKLab distance 0.083.
 
-To draw this again, use Vizerunok 0.4.0.
+To draw this again, use Vizerunok 0.5.0.
 vizerunok generate --school hutsul --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

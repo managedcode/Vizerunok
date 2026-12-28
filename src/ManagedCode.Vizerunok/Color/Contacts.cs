@@ -8,12 +8,12 @@ namespace ManagedCode.Vizerunok.Color;
 // Paint an indexed mask from the final, rounded path data in painter's order.
 // No blended edge pixels: only visible horizontal/vertical neighbours count.
 // Masks are local to motifs, independent of their palette and display size.
-internal sealed record Contacts(int Pairs, int[] Area, bool Overflow)
+internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePairs)
 {
     internal static int Bit(int i, int j) => i == j ? 0 : 1 << (5 * Math.Min(i, j) + Math.Max(i, j));
 
     internal Contacts Union(Contacts other) =>
-        new(Pairs | other.Pairs, Area.Zip(other.Area, (a, b) => a + b).ToArray(), Overflow || other.Overflow);
+        new(Pairs | other.Pairs, Area.Zip(other.Area, (a, b) => a + b).ToArray(), Overflow || other.Overflow, EdgePairs | other.EdgePairs);
 
     internal static Contacts Measure(string paths, Window? view = null, int size = 24)
     {
@@ -128,7 +128,12 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow)
                 }
             }
 
-            return new(pairs, area, _overflow);
+            var edgePairs = 0;
+            for (var y = top; y < bottom; y++)
+                edgePairs |= Bit(0, _image[y * N + left]) | Bit(0, _image[y * N + right - 1]);
+            for (var x = left; x < right; x++)
+                edgePairs |= Bit(0, _image[top * N + x]) | Bit(0, _image[(bottom - 1) * N + x]);
+            return new(pairs, area, _overflow, edgePairs);
         }
     }
 

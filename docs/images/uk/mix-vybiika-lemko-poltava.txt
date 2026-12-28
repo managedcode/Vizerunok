@@ -1,0 +1,32 @@
+«Леся» · Вибійка
+Дрогобич і Самбір, Львівська область
+
+Щоб вибити цятки, у дерев’яні дошки вставляли дротики й дрібні цвяшки.
+Різьбленою дошкою на полотно наносять повторюваний узор. Назви мотивів походять із заходу України. Для порівняння наводимо й чернігівську збірку.
+
+На твоє прохання тут поєднано кілька шкіл. Провідна школа — Вибійка. Вона визначає композицію, ритм і палітру. Школи-партнерки — Лемківська писанка і Полтавська вишивка.
+Композиція — дев’ять квадратів у шаховому порядку. Це вільна сучасна інтерпретація традиції.
+Вибійка — «Дзябканя», «Барвінканя».
+Лемківська писанка — «Кома».
+Полтавська вишивка — листя навхрест із прорізами.
+
+Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
+Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
+Тло #f2e3c9, основні барви #201e2e і #201e2e, акцент #f2e3c9, контур #201e2e.
+Традиційні барви · На лляному тлі тут темно-синя або чорна фарба, іноді обидві.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 12,58∶1, найменша відстань в OKLab — 0,671.
+
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.5.0.
+vizerunok generate --school vybiika+lemko+poltava --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Леся'
+
+Джерела
+https://nz.lviv.ua/archiv/2020-4/11.pdf
+https://www.museum-ukraine.info/?p=11359
+https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html
+https://pysanky.info/Lemko/Pysanky.html
+https://pysanky.info/Symbols_NEW/Phytomorphic.html
+https://dmh.lviv.ua/zaproshuyemo-na-majster-klas-z-malyuvannya-lemkivskoyi-pysanky.html
+https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
+https://pednauki.pnpu.edu.ua/article/download/289406/282963/668010
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf

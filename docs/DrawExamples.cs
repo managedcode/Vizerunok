@@ -23,6 +23,11 @@ static void Draw(string folder, PatternLanguage language, string[] names)
     Example("natural", cover with { Style = PatternStyle.Natural });
     Example("round", cover with { Roundness = 1 });
     Example("calm", cover with { Calm = 1 });
+    Example("mix-hutsul-kosiv", cover with { Schools = ["hutsul", "kosiv"] });
+    var natural = cover with { Style = PatternStyle.Natural };
+    Example("mix-petrykivka-ruzha", natural with { Schools = ["petrykivka", "ruzha"] });
+    Example("mix-kryvulka-rizba", natural with { Schools = ["kryvulka", "rizba"] });
+    Example("mix-vybiika-lemko-poltava", natural with { Schools = ["vybiika", "lemko", "poltava"] });
     foreach (var theme in Enum.GetValues<PatternTheme>())
     {
         Example("theme-" + theme.ToString().ToLowerInvariant(), new() { Shape = PatternShape.Card, Theme = theme });

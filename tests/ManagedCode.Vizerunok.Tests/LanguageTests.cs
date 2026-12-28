@@ -64,6 +64,47 @@ public sealed partial class LanguageTests
         }
     }
 
+    [Test]
+    public async Task MixStoriesCreditEverySchoolAndCiteEverySourceInBothLanguages()
+    {
+        var schools = Schools.All;
+        for (var i = 0; i < schools.Count; i++)
+        {
+            foreach (var style in Enum.GetValues<PatternStyle>())
+            {
+                foreach (var figure in Enum.GetValues<PatternFigure>())
+                {
+                    var pattern = PatternGenerator.Generate("123", new()
+                    {
+                        Schools = [schools[i].Key, schools[(i + 1) % schools.Count].Key, schools[(i + 11) % schools.Count].Key],
+                        Shape = PatternShape.Cover,
+                        Figure = figure,
+                        Style = style,
+                        Roundness = 0.35,
+                        Calm = 0.6,
+                    });
+                    var en = pattern.Explain(PatternLanguage.English);
+                    var uk = pattern.Explain(PatternLanguage.Ukrainian);
+                    await Assert.That(en).Contains("You asked for a mix");
+                    await Assert.That(uk).Contains("Провідна школа");
+                    await Assert.That(Cyrillic().IsMatch(en)).IsFalse().Because(en);
+                    await Assert.That(ForeignText().IsMatch(Exceptions().Replace(uk, ""))).IsFalse().Because(uk);
+                    foreach (var school in pattern.Schools)
+                    {
+                        await Assert.That(en).Contains($"\n{school.Title.English} — ");
+                        await Assert.That(uk).Contains($"\n{school.Title.Ukrainian} — ");
+                        await Assert.That(en).DoesNotContain($"\n{school.Title.English} — .");
+                        foreach (var source in school.Sources)
+                        {
+                            await Assert.That(en).Contains(source.OriginalString);
+                            await Assert.That(uk).Contains(source.OriginalString);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
     [GeneratedRegex(@"[\u0400-\u052f\u1c80-\u1c8f\ua640-\ua69f]")]
     private static partial Regex Cyrillic();
 

@@ -17,6 +17,26 @@ public static class Schools
         All.FirstOrDefault(school => string.Equals(school.Key, key, StringComparison.OrdinalIgnoreCase))
         ?? throw new ArgumentException($"There is no school '{key}'. Known schools: {string.Join(", ", All.Select(school => school.Key))}.", nameof(key));
 
+    internal static IReadOnlyList<School>? Requested(PatternOptions options)
+    {
+        if (options.Schools is not { } keys) return options.School is null ? null : [Get(options.School)];
+        if (keys.Count is < 1 or > 3)
+            throw new ArgumentException("Choose one to three schools.", nameof(options));
+
+        var schools = keys.Select(Get).ToArray();
+        if (options.School is { } single && (schools.Length != 1 || schools[0] != Get(single)))
+            throw new ArgumentException("School and Schools disagree. Use Schools alone for a mix.", nameof(options));
+        for (var i = 1; i < schools.Length; i++)
+        {
+            if (Array.IndexOf(schools, schools[i]) != i)
+                throw new ArgumentException($"Repeated school '{schools[i].Key}'. Choose different schools.", nameof(options));
+        }
+
+        if (schools.Length == 3 && string.CompareOrdinal(schools[1].Key, schools[2].Key) > 0)
+            (schools[1], schools[2]) = (schools[2], schools[1]);
+        return Array.AsReadOnly(schools);
+    }
+
     /// <summary>Finds the school that a name leads to. Every school draws a lot for the name, and the highest lot wins.</summary>
     public static School For(string name) => Choose(NameKey.Normalize(name), All);
 

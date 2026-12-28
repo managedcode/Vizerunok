@@ -1,0 +1,30 @@
+«Леся» · Гуцульська вишивка
+Гуцульщина
+
+Гуцульська вишивка різна в різних селах: у Космачі вона помаранчева й червона, а у Ворохті синьо-фіолетово-чорна. Деякі космацькі узори на уставках мали власну назву, «княгиньки», і їх вишивали на весілля.
+Низь, або низинку, вишивають із вивороту полотна через непарну кількість ниток. Проміжки заповнюють нитками інших кольорів.
+
+На твоє прохання тут поєднано кілька шкіл. Провідна школа — Гуцульська вишивка. Вона визначає композицію, ритм і палітру. Школа-партнерка — Косівська кераміка.
+Композиція — центральний квадрат в обрамленні з дванадцяти менших мотивів. Це вільна сучасна інтерпретація традиції.
+Гуцульська вишивка — «Кривулька». Чотири ромби оточують п’ятий.
+Косівська кераміка — «Квіти».
+
+Стиль абстрактний. Округлість — 0, спокій — 0. Палітра традиційна.
+Тло #ffb01f, основні барви #b2001d і #138d4e, акцент #ffe9c2, контур #15100f.
+Для кращої видимості змінено світлоту #c40d24 → #b2001d, #0b8a4b → #138d4e.
+Традиційні барви · Космач відомий помаранчевим і червоним кольорами з додаванням жовтого, чорного, зеленого й трохи синього. В інших гуцульських селах кольори інші.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,08∶1, найменша відстань в OKLab — 0,082.
+
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.5.0.
+vizerunok generate --school hutsul+kosiv --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Леся'
+
+Джерела
+https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
+https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C
+https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82
+https://kyiv.ua.museum-digital.org/object/3073
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CM%5CEmbroidery.htm
+https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456
+https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/

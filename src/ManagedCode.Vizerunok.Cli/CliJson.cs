@@ -6,10 +6,11 @@ namespace ManagedCode.Vizerunok.Cli;
 
 internal sealed record BatchItem(string? Name, string? School, string? Shape, string? Theme,
     string? Color, string? CssClass, JsonElement? Id, string? Style, double? Roundness, double Calm, string? Figure, string? Group,
-    string? Language);
+    string? Language, string[]? Schools);
 
 internal sealed record BatchResult(JsonElement? Id, string Name, string School, string Figure, string? Group, double Roundness, string Svg,
-    string Language, LocalizedText Explanation, AccessibilitySummary Accessibility);
+    string Language, LocalizedText Explanation, AccessibilitySummary Accessibility,
+    [property: JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] string[]? Schools);
 
 internal sealed record AccessibilitySummary(bool Passes);
 
