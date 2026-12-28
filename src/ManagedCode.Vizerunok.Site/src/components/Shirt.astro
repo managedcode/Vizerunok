@@ -1,5 +1,6 @@
 ---
 import { edition } from "../lib/site.js";
+import Zoom from "./Zoom.astro";
 const { lang } = Astro.props;
 const { t } = edition(lang);
 const groups = [
@@ -10,10 +11,11 @@ const groups = [
 <section id="shirt">
   <div class="fitting">
     <h2>{t("Try it on a vyshyvanka", "Приміряй на вишиванку")}</h2>
-    <p>{t("Your pattern is already on the sleeves, the neckline and the cuffs. Turn the shirt with your finger or mouse.",
-      "Твій візерунок уже на рукавах, комірі й манжетах. Крути сорочку пальцем або мишею.")}</p>
+    <p>{t("Your pattern is already on the sleeves, the neckline and the cuffs. Turn the shirt with your finger or mouse, zoom in with two fingers, the wheel or the buttons.",
+      "Твій візерунок уже на рукавах, комірі й манжетах. Крути сорочку пальцем або мишею, наближай двома пальцями, коліщатком чи кнопками.")}</p>
     {groups.map(([name, legend, items]) => <fieldset class="tabs"><legend class="hidden">{legend}</legend>{items.map(([value, label], i) => <label><input type="radio" name={name} value={value} checked={!i}><span>{label}</span></label>)}</fieldset>)}
   </div>
-  <canvas tabindex="0" role="img" aria-label={t("A 3D embroidered shirt with your pattern. Turn it with the arrow keys.", "Об’ємна вишиванка з твоїм візерунком. Повертай її стрілками.")}></canvas>
+  <canvas tabindex="0" role="img" aria-label={t("A 3D embroidered shirt with your pattern. Turn it with the arrow keys, zoom with plus and minus.", "Об’ємна вишиванка з твоїм візерунком. Повертай її стрілками, наближай плюсом і мінусом.")}></canvas>
+  <Zoom {lang} />
   <p class="sorry">{t("This browser cannot show 3D graphics.", "Цей браузер не вміє показувати об’ємну графіку.")}</p>
 </section>

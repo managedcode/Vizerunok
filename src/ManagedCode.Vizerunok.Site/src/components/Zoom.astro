@@ -1,0 +1,9 @@
+---
+import { edition } from "../lib/site.js";
+const { lang } = Astro.props;
+const { t } = edition(lang);
+---
+<div class="zoom" role="group" aria-label={t("How near the shirt is", "Наближення сорочки")}>
+  <button type="button" data-zoom="-1" disabled aria-label={t("Farther", "Далі")}>−</button>
+  <button type="button" data-zoom="1" aria-label={t("Nearer", "Ближче")}>+</button>
+</div>

@@ -1,0 +1,299 @@
+{
+  "key": "straw-pavuk",
+  "title": {
+    "en": "Straw spider",
+    "uk": "Солом’яний павук",
+    "sources": [
+      "lh",
+      "subota"
+    ]
+  },
+  "label": {
+    "en": "Straw spider",
+    "uk": "Павук із соломи",
+    "sources": [
+      "lh",
+      "subota"
+    ]
+  },
+  "craft": {
+    "en": "Straw hangings",
+    "uk": "Прикраси із соломи",
+    "sources": [
+      "lh",
+      "subota"
+    ]
+  },
+  "region": {
+    "en": "Polissia",
+    "uk": "Полісся",
+    "sources": [
+      "subota",
+      "folkart",
+      "times"
+    ]
+  },
+  "oblast": {
+    "en": "Zhytomyr",
+    "uk": "Житомирська",
+    "sources": [
+      "subota",
+      "times"
+    ]
+  },
+  "place": {
+    "en": "Zhytomyr",
+    "uk": "Житомир",
+    "sources": [
+      "subota",
+      "times"
+    ]
+  },
+  "lat": 50.25,
+  "lon": 28.66,
+  "description": {
+    "en": "Light pyramids of straw hang from the ceiling at Christmas and turn at every breath of air. They are called spiders. Here they become stars, nets and garlands.",
+    "uk": "Легенькі пірамідки із соломи висять на Різдво під стелею й обертаються від найменшого подиху. Їх звуть павуками. Тут вони стали зірками, сітками й гірляндами.",
+    "sources": [
+      "lh",
+      "subota",
+      "spadok"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Nobody knows for sure how old the custom is. Some scholars place it at the end of the 19th and the beginning of the 20th century and link the earliest known spiders with Polissia.",
+      "uk": "Скільки років цьому звичаю, напевно не знає ніхто. Частина дослідників відносить його до кінця 19 — початку 20 століття й пов’язує найдавніших відомих павуків із Поліссям.",
+      "sources": [
+        "folkart"
+      ]
+    },
+    {
+      "year": null,
+      "en": "In neighbouring Volyn straw spiders hung in village homes in the late 1930s and in the 1940s. This was written down in 2022.",
+      "uk": "На сусідній Волині солом’яні павуки висіли в хатах наприкінці 1930-х і в 1940-х. Записали це 2022 року.",
+      "sources": [
+        "vsn"
+      ]
+    },
+    {
+      "year": 2017,
+      "en": "Oleksii Pshenychniuk began to teach children straw plaiting in Zhytomyr. He grows the straw himself.",
+      "uk": "Олексій Пшеничнюк почав навчати дітей соломоплетіння в Житомирі. Солому він вирощує сам.",
+      "sources": [
+        "subota"
+      ]
+    },
+    {
+      "year": 2022,
+      "en": "Straw spiders and a straw star were shown in the renewed museum “Artistic Polissia” at the university in Zhytomyr.",
+      "uk": "Солом’яних павуків і солом’яну зірку показали в оновленому музеї «Мистецьке Полісся» при університеті в Житомирі.",
+      "sources": [
+        "times"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Straws of equal length are strung on a thread. Twelve of them make a double pyramid. Small pyramids are hung from the corners of a big one. In the old days horsehair was used in place of thread.",
+    "uk": "Однакові соломинки нанизують на нитку. Із дванадцяти виходить подвійна пірамідка. До кутів великої підвішують маленькі. Колись замість нитки брали кінський волос.",
+    "sources": [
+      "lh",
+      "folkart"
+    ]
+  },
+  "usage": {
+    "en": "A spider is made for Christmas. It hangs from the main ceiling beam, in many homes until Epiphany, and in some it stays all year. Paper, wool tassels or painted eggs may be added.",
+    "uk": "Павука роблять на Різдво. Його вішають до сволока, головної балки під стелею. Здебільшого він висить до Водохреща, а десь і цілий рік. Його прикрашають папером, вовняними китицями або писанками.",
+    "sources": [
+      "subota",
+      "lh",
+      "folkart",
+      "wiki"
+    ]
+  },
+  "colors": {
+    "en": "Straw gold with darker straws inside and light thread knots. The deep red ground is our choice, for a festive mood.",
+    "uk": "Золото соломи, темніші соломинки всередині та світлі вузлики ниток. Глибоке червоне тло вибрали ми, для святкового настрою.",
+    "sources": [
+      "lh",
+      "folkart"
+    ]
+  },
+  "pen": "cut",
+  "palettes": [
+    {
+      "ground": "#8a1b20",
+      "main": "#f5cf66",
+      "second": "#d08f35",
+      "accent": "#fff0bf",
+      "line": "#fdf5e2"
+    },
+    {
+      "ground": "#1b4a52",
+      "main": "#f5cf66",
+      "second": "#cf8d35",
+      "accent": "#fff0bf",
+      "line": "#e0532f"
+    }
+  ],
+  "schemes": [
+    "Axis",
+    "Radial",
+    "Repeat",
+    "Bands"
+  ],
+  "schemeSources": [
+    "lh",
+    "folkart"
+  ],
+  "layout": {
+    "central": [
+      1
+    ],
+    "side": true,
+    "focus": {
+      "Axis": [
+        0
+      ],
+      "Radial": [
+        1
+      ],
+      "Repeat": [
+        2,
+        4
+      ],
+      "Bands": [
+        3
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "recorded",
+    "object": "paper",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1949,
+      "en": "The oldest dated mention we found is for Volyn, next door: straw spiders of the late 1930s and the 1940s, written down in 2022. For Zhytomyr itself we found only makers and museum pieces of our time. An article of 2021 recalls that the straws were once strung on horsehair, but gives no date.",
+      "uk": "Найдавніша датована згадка, яку ми знайшли, стосується сусідньої Волині: солом’яні павуки кінця 1930-х і 1940-х, записані 2022 року. Для самого Житомира знайшли лише майстрів і музейні речі нашого часу. Стаття 2021 року згадує, що колись соломинки нанизували на кінський волос, але дати не називає.",
+      "sources": [
+        "vsn",
+        "subota",
+        "times",
+        "lh"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "lh",
+      "title": "Різдвяний ткач. Звідки взявся солом’яний «павук» та як його сплести",
+      "english": {
+        "title": "The Christmas Weaver: Where the Straw Spider Came From and How to Make One",
+        "author": "Oksana Vysochanska"
+      },
+      "author": "Оксана Височанська",
+      "year": 2021,
+      "kind": "Article",
+      "url": "https://localhistory.org.ua/texts/statti/rizdvianii-tkach/",
+      "supports": {
+        "en": "How the star and the double pyramid are strung, horsehair, the ceiling beam",
+        "uk": "Як нанизують зірку й подвійну пірамідку, кінський волос, сволок"
+      }
+    },
+    {
+      "id": "subota",
+      "title": "Різдвяний павук із соломи: звідки звичай і хто його плете",
+      "english": {
+        "title": "The Christmas Straw Spider: Where the Custom Comes From and Who Makes It",
+        "author": "Orysia Mudra"
+      },
+      "author": "Орися Мудра",
+      "year": 2026,
+      "kind": "News",
+      "url": "https://subota.online/rizdvianyi-pavuk-zi-solomy-zhytomyr/",
+      "supports": {
+        "en": "A straw club in Zhytomyr, lozenges and triangles, hung until Epiphany",
+        "uk": "Гурток соломоплетіння в Житомирі, ромби й трикутники, висить до Водохреща"
+      }
+    },
+    {
+      "id": "folkart",
+      "title": "Як зробити павука з соломи: покроковий майстер-клас",
+      "english": {
+        "title": "How to Make a Straw Spider: a Step-by-Step Lesson",
+        "author": "Kateryna Levchenko"
+      },
+      "author": "Катерина Левченко",
+      "year": 2026,
+      "kind": "Website",
+      "url": "https://folkart.kiev.ua/maister-klasy/yak-zrobyty-pavuka-zi-solomy/",
+      "supports": {
+        "en": "Disputed age, Polissia, big and small pyramids, wool tassels",
+        "uk": "Суперечки про вік, Полісся, велика й малі пірамідки, вовняні китиці"
+      }
+    },
+    {
+      "id": "times",
+      "title": "Солом’яні павуки, баклуші, гендзюр та керогаз: у Житомирі відновили туристичний музей «Мистецьке Полісся»",
+      "english": {
+        "title": "Straw Spiders and More: the Museum “Artistic Polissia” Reopens in Zhytomyr"
+      },
+      "author": null,
+      "year": 2022,
+      "kind": "News",
+      "url": "https://times.zt.ua/solom-iani-pavuky-baklushi-hendziur-ta-kerohaz-u-zhytomyri-vidnovyly-turystychnyy-muzey-mystetske-polissia-foto/",
+      "supports": {
+        "en": "Straw spiders and a straw star in the museum in Zhytomyr",
+        "uk": "Солом’яні павуки й солом’яна зірка в музеї в Житомирі"
+      }
+    },
+    {
+      "id": "spadok",
+      "title": "Різдвяні прикраси українців: солом’яний павук, голуби, їжачки",
+      "english": {
+        "title": "Christmas Decorations of Ukrainians: Straw Spider, Doves, Hedgehogs"
+      },
+      "author": null,
+      "year": 2023,
+      "kind": "Website",
+      "url": "https://spadok.org.ua/narodni-zvychayi-i-obryady/rizdvyani-prykrasy-ukrayintsiv-solom-yanyy-pavuk-goluby-yizhachky",
+      "supports": {
+        "en": "Spiders that turn in the air, straw lozenges and triangles in windows before Epiphany",
+        "uk": "Павуки, що обертаються в повітрі, солом’яні ромби й трикутники у вікнах перед Водохрещем"
+      }
+    },
+    {
+      "id": "vsn",
+      "title": "Волинське соломоплетіння внесли до культурної спадщини України",
+      "english": {
+        "title": "Straw Plaiting of Volyn Added to the Cultural Heritage of Ukraine"
+      },
+      "author": null,
+      "year": 2022,
+      "kind": "News",
+      "url": "https://vsn.ua/news/volinske-solomopletinnya-vnesli-do-kulturnoyi-spadschini-ukrayini-7443",
+      "supports": {
+        "en": "Straw spiders in Volyn homes in the late 1930s and 1940s",
+        "uk": "Солом’яні павуки в хатах Волині наприкінці 1930-х і в 1940-х"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Різдвяний павук",
+      "english": {
+        "title": "Christmas Spider"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B0%D0%B2%D1%83%D0%BA",
+      "supports": {
+        "en": "Overview, paper decorations at the joints",
+        "uk": "Огляд, паперові прикраси на з’єднаннях"
+      }
+    }
+  ]
+}

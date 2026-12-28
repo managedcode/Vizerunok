@@ -1,0 +1,214 @@
+{
+  "key": "karaite-shetar",
+  "title": {
+    "en": "Borders of Crimean Karaite marriage contracts",
+    "uk": "Облямівки шлюбних угод кримських караїмів",
+    "sources": [
+      "shetarot",
+      "dowry"
+    ]
+  },
+  "label": {
+    "en": "Karaite shetar",
+    "uk": "Караїмський шетар",
+    "sources": [
+      "shetarot"
+    ]
+  },
+  "craft": {
+    "en": "Painting on paper",
+    "uk": "Розпис на папері",
+    "sources": [
+      "shetarot",
+      "dowry"
+    ]
+  },
+  "region": {
+    "en": "Crimea",
+    "uk": "Крим",
+    "sources": [
+      "shetarot"
+    ]
+  },
+  "oblast": {
+    "en": "Autonomous Republic of Crimea",
+    "uk": "Автономна Республіка Крим",
+    "sources": [
+      "shetarot"
+    ]
+  },
+  "place": {
+    "en": "Yevpatoria",
+    "uk": "Євпаторія",
+    "sources": [
+      "shetarot",
+      "dowry"
+    ]
+  },
+  "lat": 45.19,
+  "lon": 33.37,
+  "description": {
+    "en": "Leafy shoots, rose trees, cypresses and pointed arches from the painted borders of marriage contracts. The Karaites of Crimea call such a contract a shetar. We took only the ornament, without the words.",
+    "uk": "Листаті пагони, трояндові дерева, кипариси й гострі арки з мальованих облямівок шлюбних угод. Кримські караїми називають таку угоду шетаром. Ми взяли тільки орнамент, без слів.",
+    "sources": [
+      "shetarot",
+      "dowry"
+    ]
+  },
+  "history": [
+    {
+      "year": 1719,
+      "en": "A contract from Chufut-Kale already had a pointed top and a floral border.",
+      "uk": "Угода з Чуфут-Кале вже мала загострений верх і квіткову облямівку.",
+      "sources": [
+        "posen"
+      ]
+    },
+    {
+      "year": 1831,
+      "en": "A contract with rose trees, cypresses and an arch was painted in Yevpatoria. It is now in an archive in Crimea.",
+      "uk": "У Євпаторії розписали угоду з трояндовими деревами, кипарисами й аркою. Тепер вона в кримському архіві.",
+      "sources": [
+        "shetarot"
+      ]
+    },
+    {
+      "year": 1843,
+      "en": "A Yevpatoria contract got a green border with yellow and orange leaves.",
+      "uk": "Угода з Євпаторії дістала зелену облямівку з жовтим і оранжевим листям.",
+      "sources": [
+        "dowry"
+      ]
+    },
+    {
+      "year": 1850,
+      "en": "Printed borders came into use in the 1850s. Before that every contract was written and painted by hand.",
+      "uk": "У 1850-х роках з’явилися друковані облямівки. До того кожну угоду писали й розмальовували вручну.",
+      "sources": [
+        "shetarot"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "A large sheet of paper was written by hand. The border was painted with colours, sometimes with gold or silver. From the 1850s printed forms were used too.",
+    "uk": "Великий аркуш паперу писали від руки. Облямівку малювали фарбами, часом із золотом чи сріблом. Із 1850-х років брали й друковані бланки.",
+    "sources": [
+      "shetarot",
+      "dowry",
+      "braginsky"
+    ]
+  },
+  "usage": {
+    "en": "The shetar was drawn up for a wedding. The first part held the marriage agreement, the second the list of the dowry, and witnesses signed it.",
+    "uk": "Шетар складали на весілля. У першій частині була шлюбна угода, у другій перелік приданого, а підписували його свідки.",
+    "sources": [
+      "shetarot",
+      "dowry",
+      "braginsky"
+    ]
+  },
+  "colors": {
+    "en": "The first set follows the contract of 1843, green with yellow, orange and silver white. The second follows the one of 1831, cream paper with dark blue, green and red.",
+    "uk": "Перший набір узято з угоди 1843 року, зелений із жовтим, оранжевим і сріблясто-білим. Другий, з угоди 1831 року, кремовий папір із темно-синім, зеленим і червоним.",
+    "sources": [
+      "dowry",
+      "shetarot"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#1f4a2c",
+      "main": "#f5cb52",
+      "second": "#e26a22",
+      "accent": "#f6f2e4",
+      "line": "#7fb58a"
+    },
+    {
+      "ground": "#f3e8cc",
+      "main": "#1f3868",
+      "second": "#a62f1c",
+      "accent": "#eaa63a",
+      "line": "#5f9a62"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "shetarot",
+    "dowry"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "paper",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1831,
+      "en": "Viacheslav Eliashevich published a contract of 1831 from Yevpatoria with a painted border. The Posen Library names an even older one, of 1719, from Chufut-Kale.",
+      "uk": "В’ячеслав Еліашевич опублікував угоду 1831 року з Євпаторії з мальованою облямівкою. Бібліотека Позена називає ще давнішу, 1719 року, з Чуфут-Кале.",
+      "sources": [
+        "shetarot",
+        "posen"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "shetarot",
+      "title": "Karaite Marriage Contracts (Shetarot) from the Crimean Museums and Archives",
+      "author": "Viacheslav Eliashevich",
+      "year": 2018,
+      "kind": "Article",
+      "url": "https://www.ariel.ac.il/wp/moreshet-israel-jurnal/wp-content/uploads/sites/209/2019/02/Karaite-Marriage-Contracts-Shetarot1.pdf",
+      "supports": {
+        "en": "68 contracts of 1767–1964, painted and printed borders, two parts, the pictures of 1831 and 1909",
+        "uk": "68 угод 1767–1964 років, мальовані й друковані облямівки, дві частини, знімки угод 1831 і 1909 років"
+      }
+    },
+    {
+      "id": "dowry",
+      "title": "An 1843 Karaim dowry list from the Crimea",
+      "author": "Tapani Harviainen, Harry Halén",
+      "year": 2010,
+      "kind": "Article",
+      "url": "https://journal.fi/store/article/view/52394/16244",
+      "supports": {
+        "en": "The Yevpatoria contract of 1843, its size, colours, medallion and domed fields",
+        "uk": "Угода 1843 року з Євпаторії, її розмір, барви, медальйон і поля з банями"
+      }
+    },
+    {
+      "id": "braginsky",
+      "title": "Qirq-Yer, 21 March 1833",
+      "author": "Braginsky Collection",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://braginskycollection.com/contracts/qirq-yer/",
+      "supports": {
+        "en": "The contract of 1833 with gold frames, flowers and witnesses",
+        "uk": "Угода 1833 року із золотими рамками, квітами й свідками"
+      }
+    },
+    {
+      "id": "posen",
+      "title": "Karaite Ketubah (Crimea)",
+      "author": "Posen Library",
+      "year": null,
+      "kind": "Encyclopedia",
+      "url": "https://www.posenlibrary.com/entry/karaite-ketubah-crimea",
+      "supports": {
+        "en": "The contract of 1719 with a pointed top and a floral border",
+        "uk": "Угода 1719 року із загостреним верхом і квітковою облямівкою"
+      }
+    }
+  ]
+}

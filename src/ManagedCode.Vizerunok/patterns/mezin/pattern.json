@@ -1,0 +1,244 @@
+{
+  "key": "mezin",
+  "title": {
+    "en": "Ornament of the Mezyn site",
+    "uk": "Орнамент Мезинської стоянки",
+    "sources": [
+      "bracelet",
+      "yasnovska"
+    ]
+  },
+  "label": {
+    "en": "Mezyn",
+    "uk": "Мезин",
+    "sources": [
+      "bracelet",
+      "yasnovska"
+    ]
+  },
+  "craft": {
+    "en": "Carving on mammoth ivory",
+    "uk": "Різьблення на бивні мамонта",
+    "sources": [
+      "bracelet",
+      "yasnovska"
+    ]
+  },
+  "region": {
+    "en": "Chernihiv region",
+    "uk": "Чернігівщина",
+    "sources": [
+      "yasnovska"
+    ]
+  },
+  "oblast": {
+    "en": "Chernihiv",
+    "uk": "Чернігівська",
+    "sources": [
+      "yasnovska",
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Mezyn",
+    "uk": "Мезин",
+    "sources": [
+      "bracelet",
+      "yasnovska"
+    ]
+  },
+  "lat": 51.816,
+  "lon": 33.07,
+  "description": {
+    "en": "Meanders, zigzags and lozenges cut on mammoth ivory by people of the Ice Age. Among the finds from Mezyn on the Desna are carved bracelets, small figures and bones painted with red ochre.",
+    "uk": "Меандри, зигзаги й ромби, які люди льодовикової доби вирізали на бивні мамонта. У Мезині над Десною знайшли різьблені браслети, маленькі фігурки й кістки, розписані червоною вохрою.",
+    "sources": [
+      "bracelet",
+      "yasnovska",
+      "kyivmuseum"
+    ]
+  },
+  "history": [
+    {
+      "year": 1907,
+      "en": "The site was found in the village of Mezyn. Digging began the next year.",
+      "uk": "У селі Мезин знайшли стоянку. Наступного року почалися розкопки.",
+      "sources": [
+        "kyivmuseum"
+      ]
+    },
+    {
+      "year": 1912,
+      "en": "Fedir Vovk and Levko Chykalenko found the wide bracelet with the meander.",
+      "uk": "Федір Вовк і Левко Чикаленко знайшли широкий браслет із меандром.",
+      "sources": [
+        "catalogue"
+      ]
+    },
+    {
+      "year": 2026,
+      "en": "An international team studied 18 figures from Mezyn. The researchers think that the carvers followed the natural lines inside the tusk.",
+      "uk": "Міжнародна група дослідила 18 фігурок із Мезина. Учені вважають, що різьбярі повторювали природні лінії в бивні.",
+      "sources": [
+        "york"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The tusk was split into a thin plate and ground smooth, then the lines were cut. The museum thinks that the pattern repeats the natural net seen in a cut tusk.",
+    "uk": "Бивень розколювали на тонку пластину, шліфували, а потім вирізали лінії. У музеї вважають, що візерунок повторює природну сітку, яку видно на зрізі бивня.",
+    "sources": [
+      "bracelet"
+    ]
+  },
+  "usage": {
+    "en": "The wide bracelet is one bent plate. It has three round holes along each edge, probably for a lace. What the lines meant is not known.",
+    "uk": "Широкий браслет зроблено з однієї зігнутої пластини. Уздовж кожного краю три круглі отвори, мабуть, для шнурка. Що означали ці лінії, невідомо.",
+    "sources": [
+      "bracelet"
+    ]
+  },
+  "colors": {
+    "en": "Yellowed ivory, dark cuts and red ochre. The second set is dark, with light lines, as if the bone lay in the earth.",
+    "uk": "Пожовклий бивень, темні прорізи й червона вохра. Другий набір темний, зі світлими лініями, наче кістка лежить у землі.",
+    "sources": [
+      "bracelet",
+      "yasnovska"
+    ]
+  },
+  "pen": "carve",
+  "palettes": [
+    {
+      "ground": "#e9d6ae",
+      "main": "#46301f",
+      "second": "#a83c22",
+      "accent": "#fffaf0",
+      "line": "#8c8872"
+    },
+    {
+      "ground": "#3d2a1d",
+      "main": "#f0e0bc",
+      "second": "#d4643a",
+      "accent": "#150d08",
+      "line": "#b3ad98"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "bracelet",
+    "yasnovska"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "metal",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1912,
+      "en": "The bracelet was found in 1912, and this is the year given here. The bracelet itself is far older. The National Museum of the History of Ukraine dates it to 19,000–18,000 years ago.",
+      "uk": "Браслет знайшли 1912 року, цей рік тут і вказано. Сам браслет набагато давніший. Національний музей історії України датує його часом 19–18 тисяч років тому.",
+      "sources": [
+        "bracelet",
+        "catalogue"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "bracelet",
+      "title": "Браслет",
+      "english": {
+        "title": "Bracelet",
+        "author": "National Museum of the History of Ukraine"
+      },
+      "author": "Національний музей історії України",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://www.nmiu.org/exhibits/museum/arch/1579",
+      "supports": {
+        "en": "The wide bracelet, its size, age, meander and zigzag rows, holes and way of making",
+        "uk": "Широкий браслет, його розмір, вік, ряди меандру й зигзагу, отвори та спосіб виготовлення"
+      }
+    },
+    {
+      "id": "catalogue",
+      "title": "Bracelet, museum-digital",
+      "author": "National Museum of the History of Ukraine",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://kyiv.ua.museum-digital.org/object/12740?navlang=en",
+      "supports": {
+        "en": "The find of 1912, the finders and the inventory number",
+        "uk": "Знахідка 1912 року, її автори та інвентарний номер"
+      }
+    },
+    {
+      "id": "yasnovska",
+      "title": "Мезин: відлуння тисячоліть",
+      "english": {
+        "title": "Mezyn: echoes of millennia",
+        "author": "Liudmyla Yasnovska"
+      },
+      "author": "Людмила Ясновська",
+      "year": 2004,
+      "kind": "Article",
+      "url": "https://epub.chnpu.edu.ua/jspui/handle/123456789/4091",
+      "supports": {
+        "en": "Painted bones, the bracelet of five plates, figures and red ochre",
+        "uk": "Розписані кістки, браслет із п’яти пластин, фігурки й червона вохра"
+      }
+    },
+    {
+      "id": "kyivmuseum",
+      "title": "Мезинська стоянка",
+      "english": {
+        "title": "Mezyn site",
+        "author": "National Museum of Natural History, National Academy of Sciences of Ukraine"
+      },
+      "author": "Національний науково-природничий музей Національної академії наук України",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://museumkiev.org/paleontology/mezin.html",
+      "supports": {
+        "en": "The find of 1907, bracelets with herringbone and meander, bones painted with ochre",
+        "uk": "Відкриття 1907 року, браслети з ялинкою й меандром, кістки, розписані вохрою"
+      }
+    },
+    {
+      "id": "york",
+      "title": "Ice Age carvers used mammoth tusk patterns to create unique art, study finds",
+      "author": "University of York",
+      "year": 2026,
+      "kind": "News",
+      "url": "https://www.york.ac.uk/news-and-events/news/2026/research/ice-age-carvers-mammoth-tusk-patterns/",
+      "supports": {
+        "en": "The study of 18 figures and the natural lines of the tusk",
+        "uk": "Дослідження 18 фігурок і природних ліній бивня"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Мезинська стоянка",
+      "english": {
+        "title": "Mezyn site"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B7%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BA%D0%B0",
+      "supports": {
+        "en": "The place, oblast and coordinates",
+        "uk": "Місце, область і координати"
+      }
+    }
+  ]
+}

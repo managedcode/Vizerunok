@@ -1,0 +1,28 @@
+“Lviv” · Stone carving of old Sataniv
+Historical pattern · Sataniv
+
+This is the date on one of the oldest stones, as Dmytro Panair writes. Other researchers name 1554. A stone with a she-bear and branches was carved. Expeditions of 1991 and 1992 recorded about 300 carved stones. The researchers wrote about a local school of carving. The Vinnytsia museum opened an exhibition about the stones of Sataniv.
+The figures are carved in relief, among Baroque and Renaissance ornament. In our drawings thin light lines mark fur, leaves and feathers.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Arches with pomegranates. Round-topped arches stand in rows. A pomegranate on a stem and a round flower take turns in them.
+Tree with squirrels and birds. Squirrels gnaw nuts on the lower branches and birds sit above them. Grapes hang below, and a pomegranate stands on top.
+Three hares. Three hares run in a ring. There are only three ears, yet each hare has two.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #d3c7a9, the main colours are #40372c and #94592c, with #f6f0de for accents and #82917a for outlines.
+Traditional palette · The sources say nothing about paint, so we chose the colours of old stone. These are light grey, deep shadow, warm brown and lichen green. The second set is dark stone with light carving.
+Colour check in five views passed. Minimum contrast 6.93∶1, minimum OKLab distance 0.123.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school sataniv --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://museum.vinnytsia.ua/exhibitions/2025/sataniv-lost-world
+https://texty.org.ua/articles/44076/Tajemnyci_jevrejskyh_kladovyshh-44076/
+https://cdp.jewishgen.org/d4q
+https://www.centropa.org/en/ruth-ellen-gruber/power-jewish-tombstones
+https://focus.ua/society/378378/
+https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D1%82%D0%B0%D0%BD%D1%96%D0%B2

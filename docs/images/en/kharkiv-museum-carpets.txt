@@ -1,0 +1,24 @@
+“Lviv” · Sloboda carpets of the Kharkiv museum
+Historical pattern · Kharkiv, Mykola Sumtsov Historical Museum
+
+In the first half of the 19th century carpets were also woven in workshops at Marynske and Mykytivka. In the middle of the century Kharkiv made about 25,000 kilims and horse blankets a year. Carpet no. 558 with stripes and rhombuses came to the museum before the archaeological congress held in Kharkiv that year. It is one of the oldest in the collection. Carpet no. 7847 with rhombuses and stripes belonged to the painter Serhii Vasylkivskyi. Olena Khasanova described the Sloboda carpets of the museum at a conference. The museum keeps almost 90 carpets, Kharkiv pile kotsy among them.
+Weavers worked on upright and flat looms, mostly from memory, so hardly any two carpets were the same. Counted threads gave straight and stepped shapes, and work with a comb gave rounded flowers.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Rows of large rhombuses with a chequered middle. Red stripes take turns with blue ones.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #8fb3c4, the main colours are #941f1a and #1e221c, with #f8f0dc for accents and #4b7849 for outlines.
+Traditional palette · Carpet no. 558 is woven in black, green, red and blue. We took these four colours and added the snow white named for flowered carpets. The colours were few but very rich.
+Colour check in five views passed. Minimum contrast 3.22∶1, minimum OKLab distance 0.118.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kharkiv-museum-carpets --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://museum.kh.ua/academic/publications.html?n=703
+https://museum.kh.ua/academic/publications.html?n=42
+https://www.aphn-journal.in.ua/archive/83_2025/part_3/83-3_2025.pdf#page=32
+https://www.encyclopediaofukraine.com/pages%5CK%5CI%5CKilimweaving.htm
+https://esu.com.ua/article-6261

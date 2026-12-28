@@ -10,6 +10,46 @@
    }
   }
  },
+ "azov-psatyr": {
+  "feast": {
+   "uk": "Псатир печуть на Великдень, а васілопіту з монеткою розрізали новорічного ранку.",
+   "en": "Psatyr is baked for Easter, and vasilopita with a coin inside was cut on New Year’s morning.",
+   "url": "https://skhodoznavstvo.org.ua/index.php/journal/article/download/336/334",
+   "source": {
+    "uk": "Фотоколекція обрядового хліба маріупольських греків 1920-х рр. і виклики збереження культурної спадщини",
+    "en": "Photo collection of ritual bread of Mariupol Greeks of the 1920s and challenges of preserving cultural heritage"
+   }
+  },
+  "wedding": {
+   "uk": "Халац був весільним хлібом.",
+   "en": "Khalats was a wedding bread.",
+   "url": "https://skhodoznavstvo.org.ua/index.php/journal/article/download/336/334",
+   "source": {
+    "uk": "Фотоколекція обрядового хліба маріупольських греків 1920-х рр. і виклики збереження культурної спадщини",
+    "en": "Photo collection of ritual bread of Mariupol Greeks of the 1920s and challenges of preserving cultural heritage"
+   }
+  },
+  "rite": {
+   "uk": "Сабан-псатир вішали на плуг у день першої борозни.",
+   "en": "Saban-psatyr was hung on the plough on the day of the first furrow.",
+   "url": "https://skhodoznavstvo.org.ua/index.php/journal/article/download/336/334",
+   "source": {
+    "uk": "Фотоколекція обрядового хліба маріупольських греків 1920-х рр. і виклики збереження культурної спадщини",
+    "en": "Photo collection of ritual bread of Mariupol Greeks of the 1920s and challenges of preserving cultural heritage"
+   }
+  }
+ },
+ "bashtanka-divuvannia": {
+  "wedding": {
+   "uk": "Це весільна окраса. Печиво розвішують за день чи два до весілля.",
+   "en": "This is a wedding decoration. The biscuits are hung a day or two before the wedding.",
+   "url": "https://mincult.gov.ua/news/obryad-divuvannya-u-m-bashtanka-mykolayivskoyi-oblasti-vnesly-do-naczpereliku-nematerialnoyi-kulturnoyi-spadshhyny/",
+   "source": {
+    "uk": "Обряд «Дівування» у м. Баштанка Миколаївської області внесли до Нацпереліку нематеріальної культурної спадщини",
+    "en": "The Bashtanka custom of Divuvannia added to the National List of intangible cultural heritage"
+   }
+  }
+ },
  "bereg": {
   "wedding": {
    "uk": "У посагу березької нареченої було щонайменше 24 смугасті рушники.",
@@ -112,6 +152,26 @@
    }
   }
  },
+ "bukovyna-beads": {
+  "feast": {
+   "uk": "Ґердани вдягали на свята.",
+   "en": "People wore bead strips on feast days.",
+   "url": "https://nz.lviv.ua/archiv/2014-5/21.pdf",
+   "source": {
+    "uk": "Бісерний декор народного одягу Буковини першої половини XX ст.",
+    "en": "Bead decoration of folk dress in Bukovyna in the first half of the 20th century"
+   }
+  },
+  "wedding": {
+   "uk": "Бісерна квітка на капелюсі часто була ознакою нареченого.",
+   "en": "A bead flower on the hat was often the mark of a groom.",
+   "url": "https://nz.lviv.ua/archiv/2014-5/21.pdf",
+   "source": {
+    "uk": "Бісерний декор народного одягу Буковини першої половини XX ст.",
+    "en": "Bead decoration of folk dress in Bukovyna in the first half of the 20th century"
+   }
+  }
+ },
  "bukovyna-pysanka": {
   "feast": {
    "uk": "Це великодні писанки.",
@@ -142,6 +202,17 @@
    "source": {
     "uk": "Ткацькі вироби гагаузів: орнаментика та функціональне призначення",
     "en": "Gagauz woven goods: ornament and purpose"
+   }
+  }
+ },
+ "horodetske-wall": {
+  "feast": {
+   "uk": "В Україні стіни зазвичай розписували заново до Різдва, Великодня, Зелених свят і Покрови.",
+   "en": "In Ukraine walls were usually painted anew for Christmas, Easter, Pentecost and the Protection of the Mother of God.",
+   "url": "https://esu.com.ua/article-70767",
+   "source": {
+    "uk": "Настінний розпис",
+    "en": "Wall painting, Encyclopedia of Modern Ukraine"
    }
   }
  },
@@ -216,6 +287,17 @@
    }
   }
  },
+ "iza-wicker": {
+  "feast": {
+   "uk": "Окремий, ошатний різновид — великодні кошики.",
+   "en": "Easter baskets are a separate, finer kind.",
+   "url": "https://mue.etnolog.org.ua/uploads/2019/18_21/pdf/122.pdf",
+   "source": {
+    "uk": "Етнодизайн – важливий засіб самовираження та самоідентифікації сучасної етнокультури в матеріальному світі людини",
+    "en": "Ethnic Design as an Important Means of Self-Expression and Self-Identification of Modern Ethnic Culture"
+   }
+  }
+ },
  "kamin-rushnyk": {
   "rite": {
    "uk": "Рушник із Ворокомлого в музейному записі названо обрядовим.",
@@ -224,6 +306,48 @@
    "source": {
     "uk": "Рушник тканий КВС0232, колекція «Відкрита скриня»",
     "en": "Woven Towel KVS0232, Open Chest Collection"
+   }
+  }
+ },
+ "kapulivka-frieze": {
+  "feast": {
+   "uk": "Малювання поновлювали на Різдво, Великдень, Зелені свята й Покрову.",
+   "en": "The painting was renewed for Christmas, Easter, Pentecost and the Protection of the Mother of God.",
+   "url": "https://uk.wikisource.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B5_%D0%BC%D0%B0%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%85%D0%B0%D1%82._%D0%97%D0%BE%D1%88%D0%B8%D1%82_1._%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0/%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D1%96%D1%8F%D0%BB%D0%B8%2C_%D1%89%D0%BE_%D0%B2%D0%B6%D0%B8%D0%B2%D0%B0%D1%8E%D1%82%D1%8C_%D1%97%D1%85_%D0%BD%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F",
+   "source": {
+    "uk": "Настінне малювання українських хат. Зошит 1. Матеріяли",
+    "en": "Wall painting of Ukrainian houses, part 1, materials"
+   }
+  },
+  "wedding": {
+   "uk": "На Дніпропетровщині хати розмальовували заново й на весілля.",
+   "en": "In the Dnipropetrovsk region houses were painted anew for a wedding too.",
+   "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=362",
+   "source": {
+    "uk": "Історія декоративного мистецтва України, том 4, розділ «Хатнє малювання»",
+    "en": "History of the Decorative Art of Ukraine, volume 4, chapter on house painting"
+   }
+  }
+ },
+ "karaite-shetar": {
+  "wedding": {
+   "uk": "Шетар складали на весілля.",
+   "en": "The shetar was drawn up for a wedding.",
+   "url": "https://www.ariel.ac.il/wp/moreshet-israel-jurnal/wp-content/uploads/sites/209/2019/02/Karaite-Marriage-Contracts-Shetarot1.pdf",
+   "source": {
+    "uk": "Karaite Marriage Contracts (Shetarot) from the Crimean Museums and Archives",
+    "en": "Karaite Marriage Contracts (Shetarot) from the Crimean Museums and Archives"
+   }
+  }
+ },
+ "khodorivtsi-prypichok": {
+  "feast": {
+   "uk": "Більшість дівчат малювали на Великдень.",
+   "en": "Most girls painted for Easter.",
+   "url": "https://podolyanin.com.ua/culture/70127/",
+   "source": {
+    "uk": "Про веселі великодні хати на Кам’янеччині",
+    "en": "The merry Easter houses of the Kamianets area"
    }
   }
  },
@@ -246,6 +370,17 @@
    "source": {
     "uk": "Писанки із зібрання В. Ястребова в каталозі «Опис колекції народних писанок», упорядкованому С. К. Кулжинським (1899 р.)",
     "en": "Pysanky from V. Yastrebov’s collection in S. K. Kulzhynskyi’s catalogue of 1899"
+   }
+  }
+ },
+ "kniahynia": {
+  "wedding": {
+   "uk": "Перед весіллям дівчина клала своїх ляльок у скриню з посагом.",
+   "en": "Before her wedding a girl put her dolls into the dowry chest.",
+   "url": "https://spadok.org.ua/starozhytnosti/lyalka-motanka-istoriya-pokhodzhennya",
+   "source": {
+    "uk": "Лялька-мотанка — український символ і оберіг",
+    "en": "The Wound Doll, a Ukrainian Symbol and Charm"
    }
   }
  },
@@ -442,6 +577,28 @@
    }
   }
  },
+ "lobna": {
+  "wedding": {
+   "uk": "Коровай печуть на весілля, у четвер перед ним.",
+   "en": "The loaf is baked for a wedding, on the Thursday before it.",
+   "url": "https://vsn.ua/news/day-bozhe-dizhdati-sche-y-sobi-korovay-vbirati-traditsiya-vipikannya-ta-prikrashannya-vesilnogo-hliba-na-volini-72773",
+   "source": {
+    "uk": "Кидають копійки, щоб молоді були багаті: як на Волині випікають та прикрашають весільний коровай",
+    "en": "They throw in coins so that the couple will be rich: how a wedding loaf is baked and decorated in Volyn"
+   }
+  }
+ },
+ "mamaivtsi-kovyla": {
+  "wedding": {
+   "uk": "Наречена з дружками вдягали вінок, коли йшли запрошувати на весілля.",
+   "en": "The bride and her maids wore the wreath when they went to invite guests to the wedding.",
+   "url": "https://suspilne.media/chernivtsi/1184484-u-cas-vijni-nemae-pisnih-vesil-ale-tradiciu-treba-zberegti-ak-na-bukovini-stvoruut-vinki-z-kovilou-ziva-spadsina/",
+   "source": {
+    "uk": "Вінок з ковилою на Буковині: як зберігають традицію у проєкті Суспільного «Жива спадщина»",
+    "en": "The wreath with feather grass in Bukovyna: how the tradition is kept, from the Suspilne project “Living Heritage”"
+   }
+  }
+ },
  "mizrah": {
   "feast": {
    "uk": "Витинанки робили й до свят Суккот, Шавуот і Сімхат Тора.",
@@ -565,6 +722,17 @@
    "source": {
     "uk": "Замість американського імбирного печива: що таке український традиційний пряник «панянка»",
     "en": "Instead of American gingerbread: what the traditional Ukrainian “panianka” gingerbread is"
+   }
+  }
+ },
+ "panivtsi-house": {
+  "feast": {
+   "uk": "На Поділлі розпис поновлювали до Великодня, Трійці, Покрови та Різдва.",
+   "en": "In Podillia the painting was renewed for Easter, Trinity, the Protection of the Mother of God and Christmas.",
+   "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=378",
+   "source": {
+    "uk": "Історія декоративного мистецтва України, том 4, розділ «Хатнє малювання»",
+    "en": "History of the Decorative Art of Ukraine, volume 4, chapter on house painting"
    }
   }
  },
@@ -823,6 +991,17 @@
    }
   }
  },
+ "rosenthal-clock": {
+  "wedding": {
+   "uk": "Такий годинник батьки часто дарували нареченому на весілля.",
+   "en": "A groom often received such a clock from his parents for the wedding.",
+   "url": "https://www.kroegerclocks.com/mc0037",
+   "source": {
+    "uk": "Clock MC0037",
+    "en": "Clock MC0037"
+   }
+  }
+ },
  "rudivka": {
   "feast": {
    "uk": "На Луганщині святкова сорочка мала узор на всьому рукаві або на його верхній частині.",
@@ -958,6 +1137,39 @@
    }
   }
  },
+ "straw-pavuk": {
+  "feast": {
+   "uk": "Павука роблять на Різдво й вішають під стелею.",
+   "en": "The spider is made for Christmas and hung under the ceiling.",
+   "url": "https://subota.online/rizdvianyi-pavuk-zi-solomy-zhytomyr/",
+   "source": {
+    "uk": "Різдвяний павук із соломи: звідки звичай і хто його плете",
+    "en": "The Christmas Straw Spider: Where the Custom Comes From and Who Makes It"
+   }
+  }
+ },
+ "studena-wall": {
+  "feast": {
+   "uk": "На Поділлі стіни розмальовували заново до Великодня, Трійці, Покрови та Різдва.",
+   "en": "In Podillia the walls were painted anew for Easter, Trinity, the Protection of the Mother of God and Christmas.",
+   "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=379",
+   "source": {
+    "uk": "Історія декоративного мистецтва України, том 4, розділ «Хатнє малювання»",
+    "en": "History of the Decorative Art of Ukraine, volume 4, chapter on house painting"
+   }
+  }
+ },
+ "sushne-stonohy": {
+  "feast": {
+   "uk": "Писанки писали до Великодня.",
+   "en": "The eggs were written for Easter.",
+   "url": "https://file.lib.in.ua/pdf/korduba-myron-pysanky-na-halytskii-volyni.pdf#page=37",
+   "source": {
+    "uk": "Писанки на галицькій Волинї",
+    "en": "Pysanky of Galician Volyn"
+   }
+  }
+ },
  "topelik": {
   "wedding": {
    "uk": "Філігранні прикраси давали нареченій у придане.",
@@ -966,6 +1178,17 @@
    "source": {
     "uk": "Мастер из квартала «Къуюмджы»",
     "en": "The Master from the Kuiumdzhy Quarter"
+   }
+  }
+ },
+ "turiisk-straw": {
+  "feast": {
+   "uk": "На Різдво роблять солом’яних павуків і дідуха, святковий сніп.",
+   "en": "Straw spiders and the didukh, a festive sheaf, are made for Christmas.",
+   "url": "https://vsn.ua/news/volinske-solomopletinnya-vnesli-do-kulturnoyi-spadschini-ukrayini-7443",
+   "source": {
+    "uk": "Волинське соломоплетіння внесли до культурної спадщини України",
+    "en": "Straw Plaiting of Volyn Added to the Cultural Heritage of Ukraine"
    }
   }
  },
@@ -1041,6 +1264,39 @@
    "source": {
     "uk": "О. Федорчук. Бісерний декор народного одягу Буковини",
     "en": "O. Fedorchuk. Bead decoration of Bukovynian folk dress"
+   }
+  }
+ },
+ "zaturtsi-star": {
+  "feast": {
+   "uk": "На Різдво зірку несуть попереду колядників.",
+   "en": "At Christmas the star is carried in front of the carollers.",
+   "url": "https://museum.mincult.gov.ua/collections/zirka-rizdvyana",
+   "source": {
+    "uk": "Зірка різдвяна (Волинський краєзнавчий музей)",
+    "en": "Christmas star (Volyn Museum of Local Lore)"
+   }
+  }
+ },
+ "zelenkivka": {
+  "wedding": {
+   "uk": "Коровай пекли на весілля. Його привозили від молодого, а родина молодої давала свій навзаєм.",
+   "en": "The loaf was baked for a wedding. The groom’s side brought it, and the bride’s family gave its own in return.",
+   "url": "https://cnt.sumy.ua/doslidzhennia/5/",
+   "source": {
+    "uk": "Весільні звичаї",
+    "en": "Wedding customs"
+   }
+  }
+ },
+ "zhovkva-korduba": {
+  "feast": {
+   "uk": "Писанки робили до Великодня.",
+   "en": "The eggs were made for Easter.",
+   "url": "https://file.lib.in.ua/pdf/korduba-myron-pysanky-na-halytskii-volyni.pdf#page=20",
+   "source": {
+    "uk": "Писанки на галицькій Волинї",
+    "en": "Pysanky of Galician Volyn"
    }
   }
  },

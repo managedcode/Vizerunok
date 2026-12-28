@@ -1,0 +1,30 @@
+“Lviv” · Wooden lace of Chernihiv
+Historical pattern · Chernihiv, old streets with wooden houses
+
+The Mytkevych house at 12 Kyivska Street was built around 1878. It was later partly rebuilt. From the middle of the 1880s Chernihiv had its own carving workshops, and carved trim spread all over the town. The Spanovsky family of merchants built a house at 14b Kyivska Street. Its gables carry flowers, and ornament frames the windows. Nataliia Alieshuhina and Olena Zelenska published a survey of 232 houses with carved trim that still stood in the city. Volunteers began to mend them.
+The outline was drawn on a board, and a fine saw cut the openings right through. This went faster than deep carving. Several boards were nailed one above another.
+
+You chose the school. The name determines the details of the design.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Sown field. Toothed laths cross and make diamonds. A diamond with a dot, like a sown field, takes turns with a leafy cross.
+Roosters at the grain. Two roosters stand on either side of a tall flower, with grain at their feet. Birds like these were sawn over the windows of Chernihiv.
+Eaves lace. Tiers of sawn boards hang under the eaves like a fringe. Square teeth, a zigzag and pierced drops follow one another.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #5a1a1b, the main colours are #fbf3e0 and #86b08c, with #f0b851 for accents and #2b0a0b for outlines.
+Lightness adjusted for visibility #e9b24a → #f0b851.
+Traditional palette · Wood was often left bare at first. Later burgundy and green became the most common house colours. White lace on a burgundy wall is our choice of tones.
+Colour check in five views passed. Minimum contrast 11.14∶1, minimum OKLab distance 0.087.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school chernihiv-lace --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://ukrainer.net/chernigiv-merezhyvo/
+https://localhistory.org.ua/texts/reportazhi/chernigiv-u-vogni-arkhitektura-iaku-mi-vtrachaiemo/
+https://birdinflight.com/architectura-uk/20220718-chernihiv-wooden-architecture.html
+https://ekmair.ukma.edu.ua/handle/123456789/16683
+https://repositary.knuba.edu.ua/bitstreams/af4e0685-5e8a-45e3-be07-668c89a5a201/download
+https://www.unian.ua/tourism/impression/turizm-na-chernigivshchini-chi-ye-nadiya-zberegti-derev-yaniy-chernigiv-11394688.html
+https://uk.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B5%D0%B2'%D1%8F%D0%BD%D0%B5_%D0%BC%D0%B5%D1%80%D0%B5%D0%B6%D0%B8%D0%B2%D0%BE_%D0%A7%D0%B5%D1%80%D0%BD%D1%96%D0%B3%D0%BE%D0%B2%D0%B0

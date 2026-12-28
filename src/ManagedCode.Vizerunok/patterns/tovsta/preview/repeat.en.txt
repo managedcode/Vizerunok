@@ -1,0 +1,28 @@
+“Lviv” · Friezes of the pectoral from Tovsta Mohyla
+Historical pattern · Pokrov
+
+The museum dates the pectoral to about the middle of the fourth century BCE. Borys Mozolevskyi and his expedition found it on 21 June in a mound near the present town of Pokrov. Leonid Babenko compared its shoots, palmettes and acanthus leaves with jewellery from Macedonia and Thrace.
+The frame is four hollow rods made to look like twisted cords. The small figures were cast from wax models and soldered on. Shoots were rolled into spirals, and some petals were covered with blue enamel.
+
+You chose the school. The name determines the details of the design.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Hounds and hares. Hounds run after hares between two cords. Below goes a small shoot with blue flowers.
+Crescents of cord. Half circles of twisted cord overlap like scales. Each holds rows of drops, leaves and one blue flower.
+Shoot with blue flowers. A golden shoot rolls into spirals around flowers with blue enamel. Twisted cords run above and below.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #33200f, the main colours are #e2ac3e and #fbe9a8, with #61a2c2 for accents and #a5692a for outlines.
+Lightness adjusted for visibility #74b5d6 → #61a2c2.
+Traditional palette · Gold in several tones, light blue enamel and dark earth. The second set turns this round, dark lines on gold.
+Colour check in five views passed. Minimum contrast 7.08∶1, minimum OKLab distance 0.086.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school tovsta --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nmiu.org/exhibits/treasury/arch/240
+https://global.museum-digital.org/object/2614420
+https://artsandculture.google.com/story/pwXRxnYztYpqiA
+https://periodicals.karazin.ua/drinov/article/view/16468
+https://uk.wikipedia.org/wiki/%D0%A2%D0%BE%D0%B2%D1%81%D1%82%D0%B0_%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D0%B0

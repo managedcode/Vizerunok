@@ -1,0 +1,254 @@
+{
+  "key": "bukovyna-beads",
+  "title": {
+    "en": "Gerdany, bead strips of Bukovyna",
+    "uk": "Буковинські ґердани",
+    "sources": [
+      "fedorchuk",
+      "bukinfo"
+    ]
+  },
+  "label": {
+    "en": "Bukovyna gerdany",
+    "uk": "Буковинські ґердани",
+    "sources": [
+      "bukinfo"
+    ]
+  },
+  "craft": {
+    "en": "Beadwork",
+    "uk": "Бісероплетіння",
+    "sources": [
+      "fedorchuk"
+    ]
+  },
+  "region": {
+    "en": "Bukovyna",
+    "uk": "Буковина",
+    "sources": [
+      "fedorchuk",
+      "bukinfo"
+    ]
+  },
+  "oblast": {
+    "en": "Chernivtsi",
+    "uk": "Чернівецька",
+    "sources": [
+      "fedorchuk"
+    ]
+  },
+  "place": {
+    "en": "Ispas, Vyzhnytsia district, Chernivtsi oblast",
+    "uk": "Іспас, Вижницький район, Чернівецька область",
+    "sources": [
+      "fedorchuk",
+      "wiki"
+    ]
+  },
+  "lat": 48.2986,
+  "lon": 25.2731,
+  "description": {
+    "en": "Bright beads on a dark ground: rhombuses with horns, zigzags, eight-petalled rosettes, a flowering twig and birds. Such bead strips are called gerdany.",
+    "uk": "Яскравий бісер на темному тлі: ріжкаті ромби, зиґзаґи, восьмипелюсткові розети, заквітчана галузка й пташки. Такі бісерні стрічки звуть ґерданами.",
+    "sources": [
+      "fedorchuk",
+      "bukinfo"
+    ]
+  },
+  "history": [
+    {
+      "year": 1900,
+      "en": "In the 19th century a rhombus with horns stood on most of the beaded wedding headdresses that the researcher has seen.",
+      "uk": "У ХІХ столітті ріжкатий ромб був на більшості весільних бісерних вінків, які бачила дослідниця.",
+      "sources": [
+        "fedorchuk"
+      ]
+    },
+    {
+      "year": 1925,
+      "en": "The regional museum in Chernivtsi keeps a woven bead strip from Ispas, made in the early 20th century.",
+      "uk": "Чернівецький краєзнавчий музей зберігає тканий бісерний ґердан з Іспаса, зроблений на початку ХХ століття.",
+      "sources": [
+        "fedorchuk"
+      ]
+    },
+    {
+      "year": 1929,
+      "en": "In Verenchanka in the 1920s a netted strip and a beaded flower for a hat were made. Both are in the museum of folk architecture in Chernivtsi.",
+      "uk": "У Веренчанці в 1920-х роках нанизали стрічковий ґердан і бісерну квітку до капелюха. Обидві речі зберігає музей народної архітектури в Чернівцях.",
+      "sources": [
+        "fedorchuk"
+      ]
+    },
+    {
+      "year": null,
+      "en": "When beads began to be woven on a warp, stepped plants came into use, first of all the flowering twig, and birds after it.",
+      "uk": "Коли бісер почали ткати, з’явилися ступінчасті рослини, насамперед заквітчана галузка, а також птахи.",
+      "sources": [
+        "fedorchuk"
+      ]
+    },
+    {
+      "year": 2026,
+      "en": "Bukovyna gerdany were added to the national list of intangible cultural heritage.",
+      "uk": "Буковинські ґердани внесли до Національного переліку нематеріальної культурної спадщини.",
+      "sources": [
+        "bukinfo",
+        "cvnews"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Beads are threaded into a net or woven on threads. A net gives slanting lines and rhombuses, weaving gives stepped flowers and birds.",
+    "uk": "Бісер нанизують сіточкою або тчуть на нитках. Сіточка дає скісні лінії й ромби, а ткання ступінчасті квіти й птахів.",
+    "sources": [
+      "fedorchuk"
+    ]
+  },
+  "usage": {
+    "en": "Girls wore the strip on the head, neck or chest, lads on the hat. Gerdany were put on for holidays and weddings, and a beaded flower on the hat was often the mark of a groom.",
+    "uk": "Дівчата носили стрічку на голові, шиї чи грудях, хлопці на капелюсі. Ґердани вдягали на свята й весілля, а бісерна квітка на капелюсі часто була ознакою нареченого.",
+    "sources": [
+      "fedorchuk",
+      "bukinfo"
+    ]
+  },
+  "colors": {
+    "en": "In the 19th century the beads were mostly white with quiet green, red and blue. In the 20th century they became bright: red, yellow, green, blue, black and white.",
+    "uk": "У ХІХ столітті переважав білий бісер зі стриманими зеленим, червоним і синім. У ХХ столітті барви стали яскравими: червона, жовта, зелена, синя, чорна й біла.",
+    "sources": [
+      "fedorchuk",
+      "bukinfo"
+    ]
+  },
+  "pen": "bead",
+  "palettes": [
+    {
+      "ground": "#1c1a22",
+      "main": "#d02b22",
+      "second": "#2b9a57",
+      "accent": "#f5efe0",
+      "line": "#efb722"
+    },
+    {
+      "ground": "#f4eee0",
+      "main": "#bf231f",
+      "second": "#1f7a46",
+      "accent": "#e9ab1c",
+      "line": "#1c4f96"
+    }
+  ],
+  "schemeSources": [
+    "fedorchuk",
+    "bukinfo"
+  ],
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Medallion",
+    "Axis"
+  ],
+  "layout": {
+    "central": [
+      2,
+      3
+    ],
+    "focus": {
+      "Bands": [
+        0,
+        1,
+        4
+      ],
+      "Repeat": [
+        3,
+        4
+      ],
+      "Medallion": [
+        2,
+        3
+      ],
+      "Axis": [
+        5
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "collars",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1925,
+      "en": "The strip from Ispas in the Chernivtsi museum, no. III-7353, dates from the early 20th century.",
+      "uk": "Стрічковий ґердан з Іспаса в Чернівецькому музеї, № ІІІ-7353, походить із початку ХХ століття.",
+      "sources": [
+        "fedorchuk"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "fedorchuk",
+      "kind": "Article",
+      "title": "Бісерний декор народного одягу Буковини першої половини XX ст.",
+      "english": {
+        "title": "Bead decoration of folk dress in Bukovyna in the first half of the 20th century",
+        "author": "Olena Fedorchuk"
+      },
+      "author": "Олена Федорчук",
+      "year": 2014,
+      "url": "https://nz.lviv.ua/archiv/2014-5/21.pdf",
+      "supports": {
+        "en": "Pages 984–997: the strips from Ispas (fig. 3) and Verenchanka (fig. 2), the hat flower (fig. 6), names, motifs, colours and wear",
+        "uk": "Сторінки 984–997: ґердани з Іспаса (іл. 3) і Веренчанки (іл. 2), квітка до капелюха (іл. 6), назви, мотиви, кольори й ужиток"
+      }
+    },
+    {
+      "id": "bukinfo",
+      "kind": "News",
+      "title": "Буковинські ґердани внесли до Національного переліку нематеріальної культурної спадщини України",
+      "english": {
+        "title": "Bukovyna gerdany added to the national list of intangible cultural heritage of Ukraine"
+      },
+      "author": null,
+      "year": 2026,
+      "url": "https://bukinfo.com.ua/narodni-tradyciji/bukovynski-gerdany-vnesly-do-nacionalnogo-pereliku-nematerialnoji-kulturnoji-spadshchyny-ukrajiny",
+      "supports": {
+        "en": "Listing, colours, rhombuses, rosettes and stepped figures, wear at holidays and weddings",
+        "uk": "Внесення до переліку, кольори, ромби, розети й ступінчасті фігури, ужиток на свята й весілля"
+      }
+    },
+    {
+      "id": "cvnews",
+      "kind": "News",
+      "title": "Буковинський ґердан внесли до Національного переліку нематеріальної культурної спадщини",
+      "english": {
+        "title": "The Bukovyna gerdan added to the national list of intangible cultural heritage",
+        "author": "Ivanna Kapustianska"
+      },
+      "author": "Іванна Капустянська",
+      "year": 2026,
+      "url": "https://cvnews.cv.ua/post/view/bukovynskyj-gerdan-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-kulturnoyi-spadshhyny/",
+      "supports": {
+        "en": "The same listing in a Chernivtsi newspaper",
+        "uk": "Те саме внесення в чернівецькому виданні"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Іспас",
+      "english": {
+        "title": "Ispas"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%86%D1%81%D0%BF%D0%B0%D1%81",
+      "supports": {
+        "en": "Where the village is",
+        "uk": "Де розташоване село"
+      }
+    }
+  ]
+}

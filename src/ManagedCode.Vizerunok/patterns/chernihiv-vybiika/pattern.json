@@ -1,0 +1,246 @@
+{
+  "key": "chernihiv-vybiika",
+  "title": {
+    "en": "Chernihiv block-printed cloth",
+    "uk": "Чернігівська вибійка",
+    "sources": [
+      "kosmina",
+      "tarnovskyi"
+    ]
+  },
+  "label": {
+    "en": "Chernihiv vybiika",
+    "uk": "Чернігівська вибійка",
+    "sources": [
+      "kosmina"
+    ]
+  },
+  "craft": {
+    "en": "Block printing",
+    "uk": "Вибійка",
+    "sources": [
+      "kosmina"
+    ]
+  },
+  "region": {
+    "en": "Chernihiv region",
+    "uk": "Чернігівщина",
+    "sources": [
+      "kosmina",
+      "tarnovskyi"
+    ]
+  },
+  "oblast": {
+    "en": "Chernihiv",
+    "uk": "Чернігівська",
+    "sources": [
+      "kosmina"
+    ]
+  },
+  "place": {
+    "en": "Novyi Bilous near Chernihiv, Chernihiv oblast",
+    "uk": "Новий Білоус біля Чернігова, Чернігівська область",
+    "sources": [
+      "kosmina",
+      "wiki"
+    ]
+  },
+  "lat": 51.5356,
+  "lon": 31.1853,
+  "description": {
+    "en": "Doves and flowers set like a chessboard, stripes with small rhombuses, checks and birds on a branch. A carved board printed them on linen in dark paint.",
+    "uk": "Голубці й квіти в шаховому порядку, смуги з ромбиками, клітинки й пташки на гілках. Їх відтискали на полотні темною фарбою з різьбленої дошки.",
+    "sources": [
+      "kosmina"
+    ]
+  },
+  "history": [
+    {
+      "year": 1825,
+      "en": "The Tarnovskyi museum in Chernihiv keeps a piece of printed homespun linen from the late 18th or early 19th century.",
+      "uk": "Музей імені Тарновського в Чернігові зберігає шматок вибійки на домотканому лляному полотні кінця вісімнадцятого чи початку дев’ятнадцятого століття.",
+      "sources": [
+        "tarnovskyi"
+      ]
+    },
+    {
+      "year": 1900,
+      "en": "In Novyi Bilous a cloth with a black print called holubtsi, “doves”, was collected. It dates from the last quarter of the 19th century.",
+      "uk": "У Новому Білоусі знайшли полотно з чорним узором, який там звали «голубці». Воно походить з останньої чверті ХІХ століття.",
+      "sources": [
+        "kosmina"
+      ]
+    },
+    {
+      "year": 1925,
+      "en": "Another black print comes from the village of Drozdivka and is dated to the early 20th century.",
+      "uk": "Ще одна чорна вибійка походить із села Дроздівка. Її датують початком ХХ століття.",
+      "sources": [
+        "kosmina"
+      ]
+    },
+    {
+      "year": null,
+      "en": "A printed towel from Nizhyn in brown and blue shows a tree of life with peacocks. The researcher dates it to the late 18th or early 19th century, the museum record to the 19th.",
+      "uk": "На вибійчаному рушнику з Ніжина коричневою й синьою фарбою надруковано древо життя з павичами. Дослідниця датує його кінцем вісімнадцятого чи початком дев’ятнадцятого століття, а музейний запис дев’ятнадцятим.",
+      "sources": [
+        "sushko"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The pattern was carved on a thick wooden board. The board was covered with paint and pressed on linen, one print next to another. Some boards also had a rosette carved on the back.",
+    "uk": "Узор вирізали на товстій дерев’яній дошці. Її вкривали фарбою і притискали до полотна, відбиток біля відбитка. На деяких дошках зі зворотного боку була ще й розетка.",
+    "sources": [
+      "kosmina"
+    ]
+  },
+  "usage": {
+    "en": "Printed linen went into tablecloths and pillowcases. In Nizhyn towels were printed too.",
+    "uk": "З вибійки шили скатертини й наволочки. У Ніжині друкували й рушники.",
+    "sources": [
+      "kosmina",
+      "sushko"
+    ]
+  },
+  "colors": {
+    "en": "Most often blue on linen, because a decree of 1758 allowed villagers only this colour. Black was used too, and the Nizhyn towel joins blue with brown.",
+    "uk": "Найчастіше синя фарба на лляному полотні, бо указ 1758 року дозволяв селянам лише її. Траплялася й чорна, а на ніжинському рушнику синя поєднана з коричневою.",
+    "sources": [
+      "kosmina",
+      "sushko"
+    ]
+  },
+  "pen": "print",
+  "palettes": [
+    {
+      "ground": "#efe3cb",
+      "main": "#1f3a63",
+      "second": "#7a4a24",
+      "accent": "#f8f0dd",
+      "line": "#24303f"
+    },
+    {
+      "ground": "#f0e6d2",
+      "main": "#24211f",
+      "second": "#24211f",
+      "accent": "#f0e6d2",
+      "line": "#24211f"
+    }
+  ],
+  "schemeSources": [
+    "kosmina",
+    "sushko"
+  ],
+  "schemes": [
+    "Repeat",
+    "Bands",
+    "Medallion",
+    "Axis"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "central": [
+      1
+    ],
+    "focus": {
+      "Repeat": [
+        0,
+        3,
+        2
+      ],
+      "Bands": [
+        5,
+        2
+      ],
+      "Medallion": [
+        1
+      ],
+      "Axis": [
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "cloth",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1825,
+      "en": "The museum in Chernihiv dates its printed linen, 55 by 52 cm, to the late 18th or early 19th century. The cloth with doves from Novyi Bilous dates from the last quarter of the 19th century.",
+      "uk": "Музей у Чернігові датує свій шматок вибійки, 55 на 52 см, кінцем вісімнадцятого чи початком дев’ятнадцятого століття. Полотно з голубцями з Нового Білоуса походить з останньої чверті ХІХ століття.",
+      "sources": [
+        "tarnovskyi",
+        "kosmina"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "kosmina",
+      "kind": "Article",
+      "title": "Пташки на синьому гіллі: вибійки Лівобережжя кінця ХІХ століття",
+      "english": {
+        "title": "Birds on blue branches: block prints of Left-Bank Ukraine in the late 19th century",
+        "author": "Oksana Kosmina"
+      },
+      "author": "Оксана Косміна",
+      "year": 2024,
+      "url": "https://localhistory.org.ua/rubrics/strii/ptashki-na-sinomu-gilli-vibiiki-livoberezhzhia-kintsia-khikh-stolittia/",
+      "supports": {
+        "en": "The prints from Novyi Bilous and Drozdivka, birds, stripes, checks, colours and use",
+        "uk": "Вибійки з Нового Білоуса й Дроздівки, птахи, смуги, клітинки, кольори й ужиток"
+      }
+    },
+    {
+      "id": "tarnovskyi",
+      "kind": "Museum",
+      "title": "Вибійка кінця XVIII – початку ХІХ ст.",
+      "english": {
+        "title": "Block print, late 18th to early 19th century"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://choim.org/%D0%B2%D0%B8%D0%B1%D1%96%D0%B9%D0%BA%D0%B0-%D0%BA%D1%96%D0%BD%D1%86%D1%8F-xviii-%D0%BF%D0%BE%D1%87%D0%B0%D1%82%D0%BA%D1%83-%D1%85%D1%96%D1%85-%D1%81%D1%82-2/",
+      "supports": {
+        "en": "Museum record of a piece of printed homespun linen from the Chernihiv region, 55 by 52 cm",
+        "uk": "Музейний запис про шматок вибійки на домотканому полотні з Чернігівщини, 55 на 52 см, № И-831"
+      }
+    },
+    {
+      "id": "sushko",
+      "kind": "Museum",
+      "title": "Ніжинський вибійчаний рушник в колекції Харківського історичного музею",
+      "english": {
+        "title": "A printed towel from Nizhyn in the collection of the Kharkiv Historical Museum",
+        "author": "Valentyna Sushko"
+      },
+      "author": "Валентина Сушко",
+      "year": 2003,
+      "url": "https://museum.kh.ua/doslidzhennia/publikatsii/609/",
+      "supports": {
+        "en": "The Nizhyn towel TK-142 with a tree of life, peacocks and eagles",
+        "uk": "Ніжинський рушник ТК-142 із древом життя, павичами й орлами"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Новий Білоус",
+      "english": {
+        "title": "Novyi Bilous"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%B8%D0%B9_%D0%91%D1%96%D0%BB%D0%BE%D1%83%D1%81",
+      "supports": {
+        "en": "Where the village is",
+        "uk": "Де розташоване село"
+      }
+    }
+  ]
+}

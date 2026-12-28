@@ -1,0 +1,28 @@
+“Lviv” · Painted clock dials of Rosenthal
+Historical pattern · Verkhnia Khortytsia, Zaporizhzhia
+
+Three Kroeger brothers, all clockmakers, came from Prussia. One of them, Johann, settled in Rosenthal. This date is scratched on the pendulum of a clock now in the Zaporizhzhia museum. It has one hand and flowers in the arch. The Poppy clock was made, probably by David Kroeger. His initials and the year are on the pendulum.
+A tin plate with a round top was covered with a plain colour. Flowers were then painted on it with a brush. The boys of the family made small parts, and the girls helped to paint the dials.
+
+You chose the school. The name determines the details of the design.
+One square motif fills the pattern from edge to edge. The drawing is a free modern interpretation of the tradition.
+Painted arch. A big red poppy with two roses under a round top edged with a garland. One arch stands over another.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f1e0b4, the main colours are #a3261b and #5d8c4b, with #eaa41f for accents and #223f70 for outlines.
+Traditional palette · Light yellow ground, red, green, yellow and blue, then a dark set after the painted borders. The third set follows the muted brown and blue of the clock of 1836. Its dark rose tone we left out.
+Colour check in five views passed. Minimum contrast 4.94∶1, minimum OKLab distance 0.082.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school rosenthal-clock --scheme repeat --grid 3 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049197.pdf#page=8
+https://www.kroegerclocks.com/mc0259
+https://www.kroegerclocks.com/mc0008
+https://www.kroegerclocks.com/mc0100
+https://www.kroegerclocks.com/mc0037
+http://newsinteractives.cbc.ca/longform/manitoba-mennonite-kroeger-clocks/
+https://kroegerclocks.com/2018-exhibition
+https://zaporizhzhia.city/places/menonitska-kolonia-rozental

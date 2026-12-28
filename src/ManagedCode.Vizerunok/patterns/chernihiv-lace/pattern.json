@@ -1,0 +1,277 @@
+{
+  "key": "chernihiv-lace",
+  "title": {
+    "en": "Wooden lace of Chernihiv",
+    "uk": "Дерев’яне мереживо Чернігова",
+    "sources": [
+      "ukrainer",
+      "history"
+    ]
+  },
+  "label": {
+    "en": "Chernihiv lace",
+    "uk": "Чернігівське мереживо",
+    "sources": [
+      "ukrainer"
+    ]
+  },
+  "craft": {
+    "en": "Sawn wooden house trim",
+    "uk": "Пропильне різьблення на хатах",
+    "sources": [
+      "ukrainer",
+      "flight"
+    ]
+  },
+  "region": {
+    "en": "Chernihiv Siveria",
+    "uk": "Чернігівська Сіверщина",
+    "sources": [
+      "naukma"
+    ]
+  },
+  "oblast": {
+    "en": "Chernihiv",
+    "uk": "Чернігівська",
+    "sources": [
+      "naukma"
+    ]
+  },
+  "place": {
+    "en": "Chernihiv, old streets with wooden houses",
+    "uk": "Чернігів, старі вулиці з дерев’яними будинками",
+    "sources": [
+      "naukma",
+      "ukrainer"
+    ]
+  },
+  "lat": 51.5,
+  "lon": 31.29,
+  "description": {
+    "en": "White boards sawn right through, like lace, hang under the eaves and crown the windows. In them one finds zigzags, diamonds with a dot, stars, the sun, leaves, a lyre and little roosters.",
+    "uk": "Білі дошки, пропиляні наскрізь, мов мереживо, висять під дахом і вінчають вікна. У них видно зубчики, ромби з крапкою, зірки, сонце, листя, ліру й маленьких півників.",
+    "sources": [
+      "ukrainer",
+      "history",
+      "flight"
+    ]
+  },
+  "history": [
+    {
+      "year": 1878,
+      "en": "The Mytkevych house at 12 Kyivska Street was built around 1878. It was later partly rebuilt.",
+      "uk": "Будинок Митькевичів на Київській, 12 звели близько 1878 року. Пізніше його частково перебудували.",
+      "sources": [
+        "ukrainer"
+      ]
+    },
+    {
+      "year": 1885,
+      "en": "From the middle of the 1880s Chernihiv had its own carving workshops, and carved trim spread all over the town.",
+      "uk": "Від середини 1880-х у Чернігові працювали власні різьбярські майстерні, і різьблене оздоблення розійшлося по всьому місту.",
+      "sources": [
+        "history"
+      ]
+    },
+    {
+      "year": 1911,
+      "en": "The Spanovsky family of merchants built a house at 14b Kyivska Street. Its gables carry flowers, and ornament frames the windows.",
+      "uk": "Купецька родина Спановських звела будинок на Київській, 14б. На його фронтонах квіти, а вікна обведені орнаментом.",
+      "sources": [
+        "ukrainer",
+        "history"
+      ]
+    },
+    {
+      "year": 2019,
+      "en": "Nataliia Alieshuhina and Olena Zelenska published a survey of 232 houses with carved trim that still stood in the city. Volunteers began to mend them.",
+      "uk": "Наталія Алєшугіна й Олена Зеленська видали огляд 232 будинків із різьбленням, що ще стояли в місті. Волонтери взялися їх лагодити.",
+      "sources": [
+        "naukma",
+        "wiki"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The outline was drawn on a board, and a fine saw cut the openings right through. This went faster than deep carving. Several boards were nailed one above another.",
+    "uk": "Контур малювали на дошці, а тонка пилка випилювала отвори наскрізь. Так виходило швидше, ніж різати рельєф. Кілька дощок набивали одну над одною.",
+    "sources": [
+      "ukrainer",
+      "flight",
+      "unian"
+    ]
+  },
+  "usage": {
+    "en": "The lace runs along cornices, pilasters and gables of town houses. Over a window sits a carved crown called a sandryk.",
+    "uk": "Мереживо тягнеться карнизами, пілястрами й фронтонами міських будинків. Над вікном сидить різьблений вінець, його звуть сандриком.",
+    "sources": [
+      "unian",
+      "history",
+      "wiki"
+    ]
+  },
+  "colors": {
+    "en": "Wood was often left bare at first. Later burgundy and green became the most common house colours. White lace on a burgundy wall is our choice of tones.",
+    "uk": "Спершу дерево часто лишали нефарбованим. Згодом найпоширенішими стали бордовий і зелений. Біле мереживо на бордовій стіні тут наш вибір тонів.",
+    "sources": [
+      "ukrainer",
+      "unian"
+    ]
+  },
+  "pen": "cut",
+  "palettes": [
+    {
+      "ground": "#5a1a1b",
+      "main": "#fbf3e0",
+      "second": "#86b08c",
+      "accent": "#e9b24a",
+      "line": "#2b0a0b"
+    },
+    {
+      "ground": "#1f4c3b",
+      "main": "#fbf3e0",
+      "second": "#e3a23c",
+      "accent": "#a8322a",
+      "line": "#0b241b"
+    }
+  ],
+  "schemeSources": [
+    "unian",
+    "ukrainer",
+    "history"
+  ],
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Axis"
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "wood",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1911,
+      "en": "Carved gables and window frames of the Spanovsky house at 14b Kyivska Street in Chernihiv, built in 1911.",
+      "uk": "Різьблені фронтони й обрамлення вікон будинку Спановських на Київській, 14б у Чернігові, зведеного 1911 року.",
+      "sources": [
+        "ukrainer",
+        "history"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "ukrainer",
+      "kind": "Article",
+      "title": "Дерев’яне мереживо Чернігова",
+      "english": {
+        "title": "The Wooden Lace of Chernihiv",
+        "author": "Orysia Shyian"
+      },
+      "author": "Орися Шиян",
+      "year": 2021,
+      "url": "https://ukrainer.net/chernigiv-merezhyvo/",
+      "supports": {
+        "en": "Houses of about 1878 and 1911, palmette, lyre and zigzag, sawn work, burgundy and green",
+        "uk": "Будинки близько 1878 і 1911 років, пальмета, ліра й бігунок, пропильна техніка, бордовий і зелений"
+      }
+    },
+    {
+      "id": "history",
+      "kind": "Article",
+      "title": "Чернігів у вогні. Архітектура, яку ми втрачаємо",
+      "english": {
+        "title": "Chernihiv on fire. The architecture we are losing",
+        "author": "Vira Kuryko"
+      },
+      "author": "Віра Курико",
+      "year": 2022,
+      "url": "https://localhistory.org.ua/texts/reportazhi/chernigiv-u-vogni-arkhitektura-iaku-mi-vtrachaiemo/",
+      "supports": {
+        "en": "Zigzags, diamonds with a dot, signs of the sun, window crowns with roosters, workshops of the 1880s",
+        "uk": "Зубчаті стрічки, ромби з крапкою, знаки сонця, сандрики з півниками, майстерні 1880-х"
+      }
+    },
+    {
+      "id": "flight",
+      "kind": "Article",
+      "title": "Усе в ажурі: Різьблена архітектура Чернігова",
+      "english": {
+        "title": "Openwork: the carved architecture of Chernihiv",
+        "author": "Kateryna Kozlova"
+      },
+      "author": "Катерина Козлова",
+      "year": 2022,
+      "url": "https://birdinflight.com/architectura-uk/20220718-chernihiv-wooden-architecture.html",
+      "supports": {
+        "en": "Stars with eight, ten and twelve points, doves and roosters, the serrated edge, sawing instead of carving",
+        "uk": "Зірки з вісьмома, десятьма й дванадцятьма кутами, голуби й півні, зубчастий край, випилювання замість різьби"
+      }
+    },
+    {
+      "id": "naukma",
+      "kind": "Article",
+      "title": "Стан житлової дерев’яної архітектури ХІХ – початку ХХ ст. міста Чернігова та її використання як туристичного ресурсу",
+      "english": {
+        "title": "Wooden houses of Chernihiv of the 19th and early 20th centuries and their use for tourism",
+        "author": "Nataliia Alieshuhina, Olena Zelenska"
+      },
+      "author": "Наталія Алєшугіна, Олена Зеленська",
+      "year": 2019,
+      "url": "https://ekmair.ukma.edu.ua/handle/123456789/16683",
+      "supports": {
+        "en": "Survey of 232 houses, most built around 1900, pp. 72–81",
+        "uk": "Огляд 232 будинків, більшість зведено на межі ХІХ і ХХ століть, с. 72–81"
+      }
+    },
+    {
+      "id": "ivashko",
+      "kind": "Article",
+      "title": "Проблеми збереження дерев’яної забудови Чернігова",
+      "english": {
+        "title": "Problems of preserving the wooden buildings of Chernihiv",
+        "author": "Yuliia Ivashko"
+      },
+      "author": "Юлія Івашко",
+      "year": 2014,
+      "url": "https://repositary.knuba.edu.ua/bitstreams/af4e0685-5e8a-45e3-be07-668c89a5a201/download",
+      "supports": {
+        "en": "Circles, half-circles, stars, diamonds with dots, zigzags and dentils, p. 112",
+        "uk": "Кола, півкола, зірки, ромби з крапками, бігунці й сухарики, с. 112"
+      }
+    },
+    {
+      "id": "unian",
+      "kind": "News",
+      "title": "Туризм на Чернігівщині: чи є надія зберегти дерев’яний Чернігів",
+      "english": {
+        "title": "Tourism in the Chernihiv region: is there hope for wooden Chernihiv",
+        "author": "Iryna Synelnyk"
+      },
+      "author": "Ірина Синельник",
+      "year": 2021,
+      "url": "https://www.unian.ua/tourism/impression/turizm-na-chernigivshchini-chi-ye-nadiya-zberegti-derev-yaniy-chernigiv-11394688.html",
+      "supports": {
+        "en": "Cornices in tiers like fringe, water signs at the top, flowers and roosters, bare wood",
+        "uk": "Багатоярусні карнизи, схожі на бахрому, знаки води вгорі, квіти й півні, нефарбоване дерево"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Дерев’яне мереживо Чернігова",
+      "english": {
+        "title": "Wooden Lace of Chernihiv"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B5%D0%B2'%D1%8F%D0%BD%D0%B5_%D0%BC%D0%B5%D1%80%D0%B5%D0%B6%D0%B8%D0%B2%D0%BE_%D0%A7%D0%B5%D1%80%D0%BD%D1%96%D0%B3%D0%BE%D0%B2%D0%B0",
+      "supports": {
+        "en": "Restored houses and names of the parts, further reading",
+        "uk": "Відновлені будинки й назви частин, для додаткового читання"
+      }
+    }
+  ]
+}

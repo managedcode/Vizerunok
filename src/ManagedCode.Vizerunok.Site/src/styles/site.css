@@ -58,7 +58,8 @@ footer .github { width:21px; height:21px; margin-right:8px }
 nav a,footer a,.legend a,.card,.authors a { text-decoration:underline 2px #0000; transition:text-decoration-color .3s }
 nav [aria-current] { text-decoration-color:var(--red) }
 nav a:hover,footer a:hover,.legend a:hover,.authors a:hover { text-decoration-color:currentColor }
-footer { display:flex; flex-wrap:wrap; align-items:center; gap:0 var(--s4); padding:var(--s4) var(--gut); border-top:1px solid var(--line); font-weight:600; font-size:16px }
+/* The space below keeps the last line clear of the music button */
+footer { display:flex; flex-wrap:wrap; align-items:center; gap:0 var(--s4); padding:var(--s4) var(--gut) calc(var(--s6) + var(--s2)); border-top:1px solid var(--line); font-weight:600; font-size:16px }
 footer a { display:inline-flex; align-items:center; min-height:44px }
 footer .wordmark { font:900 27px/1 var(--display); letter-spacing:-.045em; margin-right:auto }
 
@@ -335,8 +336,16 @@ legend { padding:0; margin:0 0 10px; font:700 18px/1.05 var(--display); letter-s
 .fitting .tabs+.tabs { margin-top:var(--s1) }
 .fitting .tabs label input:not(:checked)+span { background:white }
 .fitting .tabs label:hover input:not(:checked)+span { background:var(--line) }
-.worn-shirt canvas,#shirt canvas { width:100%; height:min(calc(100svh - var(--bar)),890px); max-width:none; cursor:grab; touch-action:pan-y; opacity:0; transition:opacity .8s }
+.worn-shirt canvas,#shirt canvas { grid-area:1/2; width:100%; height:min(calc(100svh - var(--bar)),890px); max-width:none; cursor:grab; touch-action:pan-y; opacity:0; transition:opacity .8s }
 :is(#shirt,.worn-shirt)[data-ready] canvas { opacity:1 }
+.near canvas { touch-action:none!important; mask:linear-gradient(90deg,#0000,#000 55px) }
+.zoom { grid-area:1/2; place-self:end center; z-index:1; display:flex; gap:2px; margin-bottom:var(--s3); visibility:hidden }
+[data-ready]>.zoom { visibility:visible }
+.zoom button { width:60px; height:48px; background:white; font:700 26px/1 var(--display); transition:background .3s,color .3s }
+.zoom button:first-child { border-radius:99px 0 0 99px }
+.zoom button:last-child { border-radius:0 99px 99px 0 }
+@media (hover:hover) { .zoom button:not(:disabled):hover { color:white; background:var(--blue) } }
+.zoom button:disabled { color:#b4bccb; cursor:default }
 .fitting~canvas:active { cursor:grabbing }
 .worn { min-height:44px }
 .worn a { display:inline-flex; gap:.35em; align-items:center; min-height:44px; font-size:16px }
@@ -349,9 +358,10 @@ legend { padding:0; margin:0 0 10px; font:700 18px/1.05 var(--display); letter-s
 .hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
 
 /* Music */
-#music svg { width:34px; height:34px; margin:-4px; fill:currentColor; transform-origin:50% 60%; transition:fill .3s }
-#music:hover svg,#music[aria-pressed=true] svg { fill:var(--blue) }
-#music[aria-pressed=true] svg { animation:sway 1.6s ease-in-out infinite alternate }
+#music { position:fixed; right:var(--s3); bottom:var(--s3); z-index:9; display:flex; align-items:center; gap:8px; height:55px; padding:0 var(--s3) 0 8px; color:white; background:var(--ink); border-radius:99px; font:700 16.5px/1 var(--display); transition:background .3s,translate .3s; view-transition-name:music }
+#music svg { width:39px; height:39px; fill:white; transform-origin:50% 60% }
+#music:hover,#music[aria-pressed=true] { background:var(--blue) }
+#music[aria-pressed=true] svg { fill:var(--yellow); animation:sway 1.6s ease-in-out infinite alternate }
 @keyframes sway { from { rotate:-9deg } to { rotate:9deg } }
 
 /* Why this one */
@@ -545,6 +555,9 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
   .yours { justify-self:center; width:min(100%,calc(100svh - var(--bar) - 144px)) }
   .handy { position:fixed; inset:auto 0 0; z-index:8; display:grid; grid-template-columns:1fr 64px; gap:var(--s1); padding:8px var(--gut) calc(8px + env(safe-area-inset-bottom)); background:white; box-shadow:0 -1px 0 var(--line); translate:0 110%; visibility:hidden; transition:translate .3s var(--ease),visibility .3s }
   .handy.on { translate:none; visibility:visible }
+  #music { right:12px; bottom:calc(12px + env(safe-area-inset-bottom)); height:52px; padding:0 7px }
+  #music span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  body:has(.handy.on) #music { translate:0 -60px }
   .handy :is(.solid,.quiet) { min-height:48px; padding:0 }
   .cards,.near-by .cards { grid-template-columns:repeat(3,1fr) }
   .motifs ol,.motifs ol:has(li:nth-child(6)) { grid-template-columns:repeat(3,1fr) }
@@ -587,6 +600,8 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
   #shirt,.worn-shirt { grid-template-columns:1fr }
   .fitting { padding:var(--gap) var(--gut) 0 }
   .worn-shirt canvas,#shirt canvas { height:min(118vw,78svh) }
+  :is(#shirt,.worn-shirt)>:is(canvas,.zoom) { grid-area:2/1 }
+  .near canvas { mask:linear-gradient(#0000,#000 34px) }
   #passport>div:first-child,.story,.story-top,.words,.proof,.faq,.reading,.page-top,.groups { grid-template-columns:1fr }
   #passport h2 { grid-row:auto }
   .big-cloth { justify-self:start }

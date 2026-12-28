@@ -1,0 +1,25 @@
+“Lviv” · Blue walls of Horodetske
+Historical pattern · Horodetske, Cherkasy oblast
+
+Kostiantyn Krzheminskyi's album of Uman wall painting came out. It shows the tilted twig and rows of rosettes from Horodetske. Stepanyna Korol of Horodetske painted wall designs on paper in watercolour. A Kyiv museum keeps them, and two were printed in an album of 1967. The Encyclopedia of Modern Ukraine named fifteen women who painted walls in Horodetske alone in the 1920s and 1930s.
+The whitewashed wall was made blue with laundry blue and then painted with a brush. A frieze ran along the top, and single figures stood below it.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Haluzka (twig). One flowering twig is repeated many times, tilted now up, now down.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #8ab3d8, the main colours are #1b356b and #fbf8ee, with #c9542b for accents and #2c5f52 for outlines.
+Traditional palette · Bright blue ground and quiet, cool colours in which blue leads. We added white, dark blue, green and small touches of red clay.
+Colour check in five views passed. Minimum contrast 5.13∶1, minimum OKLab distance 0.102.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school horodetske-wall --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.etnolog.org.ua/pdf/e-biblioteka/mystectv/obraz/butniksiverskii_b_s_nagai_v_g_samoilovich_v_p_ukrainske_naro.pdf
+https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=377
+https://esu.com.ua/article-70767
+https://www.etnolog.org.ua/pdf/stories/monografiji/2019/dekor.pdf
+https://nz.lviv.ua/archiv/2024-5/23.pdf

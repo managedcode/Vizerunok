@@ -1,0 +1,31 @@
+“Lviv” · Carollers’ Christmas star
+Historical pattern · Zaturtsi, Volyn oblast
+The tradition was written down in 2008.
+
+A photograph from the 1940s shows five carollers in Volyn, and one of them holds a star. Neither the village nor the pattern of the star is named. Carollers’ stars from villages came to a contest in Volyn. The article speaks of a strong pole and many bells, and says that the star had to stand taller than the tallest man in the village. The star from Zaturtsi, now in the Volyn museum, was made. It is 130 cm high, has eight rays and turns. Vitalii Kushnir made it from a cake tin, metal strips and coloured film. Liudmyla Miroshnychenko-Husak of the Volyn museum explained that the older star, zvizda, was made on the hoop of a sieve. It had an icon in the middle and a candle inside, and it could turn.
+Rays are fixed to a round base, a sieve hoop or a tin, and covered with coloured paper or film. Tissue paper is cut into fringe for the gaps, and tassels were made even from old newspapers. A light inside makes the colours glow.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Paper flowers with tassels hang on beaded threads, and a little star shines under each one.
+Zvizda (star). Eight paper rays stand round a turning disc. Fringe fills the gaps between them, and paper tassels meet in the corners.
+A star on a tall pole wound with a strip of paper. Ribbons and bells hang from its rays.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #453a73, the main colours are #f7edd4 and #c2522c, with #f3c33e for accents and #86a94a for outlines.
+Traditional palette · The Zaturtsi star has a brick-red centre and yellow, light green and violet rays. We took these colours, and the violet became the evening sky.
+Colour check in five views passed. Minimum contrast 8.24∶1, minimum OKLab distance 0.102.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school zaturtsi-star --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://museum.mincult.gov.ua/collections/zirka-rizdvyana
+https://museum.mincult.gov.ua/blog/cristmas-in-museums-collections
+https://www.volynpost.com/news/129225-iak-na-volyni-sviatkuvaly-rizdvo-u-davni-chasy
+https://www.radiosvoboda.org/a/975848.html
+https://konkurent.ua/publication/149068/zi-zvizdou-yakimi-buli-kolyadniki-na-volini-mayzhe-stolittya-tomu-foto/
+https://folkart.kiev.ua/maister-klasy/rizdviana-zirka-dlia-koliadnykiv/
+https://ukrinform.ua/rubric-culture/4196411-ak-ukrainci-pritagnuli-nebesne-svitilo-do-hati.html
+https://uk.wikipedia.org/wiki/%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B0_%D0%B7%D1%96%D1%80%D0%BA%D0%B0

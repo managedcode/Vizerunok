@@ -85,27 +85,31 @@ https://fnoi.uni-sofia.bg/wp-content/uploads/2021/11/13.-%D0%9C%D0%B0%D1%80%D0%B
 https://dspace.chmnu.edu.ua/jspui/bitstream/123456789/957/1/%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F.%20%D0%95%D1%82%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F.%20%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0%2C%202019.pdf
 https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BD%D1%96%D0%B2%D0%BA%D0%B0_(%D0%9C%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D1%97%D0%B2)
 
-“Kharkiv” · Shirtfront from Kozatska Sloboda
-Historical pattern · Kozatska Sloboda, formerly Kniaze-Hryhorivka, Kherson oblast
+“Kharkiv” · Painted clock dials of Rosenthal
+Historical pattern · Verkhnia Khortytsia, Zaporizhzhia
 
-The catalogue uses Kniaze-Hryhorivka. The community records the change to Kozatska Sloboda in 2024.
-The caption lists nyzynka, counted satin stitch and shtapivka for the shirt.
+Three Kroeger brothers, all clockmakers, came from Prussia. One of them, Johann, settled in Rosenthal. This date is scratched on the pendulum of a clock now in the Zaporizhzhia museum. It has one hand and flowers in the arch. The Poppy clock was made, probably by David Kroeger. His initials and the year are on the pendulum.
+A tin plate with a round top was covered with a plain colour. Flowers were then painted on it with a brush. The boys of the family made small parts, and the girls helped to paint the dials.
 
 Each historical school gets a score based on its key and the name. The highest score wins.
-Every other row shifts sideways by half a tile. The drawing is a free modern interpretation of the tradition.
-Cuff: a red band of triangles and combs, black toothed lines, and toothed lozenges between white embroidered chevrons.
-Centre of the shirtfront: nine small lozenges inside a large one, paired hooks around it and black toothed lines along the edges.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+Painted arch. A big red poppy with two roses under a round top edged with a garland. One arch stands over another.
+Branch of roses and poppies. A bending branch carries a rose, then a poppy. Yellow trefoils and blue flowers go along both edges.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #fffaf2, the main colours are #ae142f and #191621, with #a89a86 for accents and #191621 for outlines.
-Traditional palette · Red and black on white. Part of the embroidery is white on white. Our drawings show it in warm grey.
-Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.292.
+On #f1e0b4, the main colours are #a3261b and #5d8c4b, with #eaa41f for accents and #223f70 for outlines.
+Traditional palette · Light yellow ground, red, green, yellow and blue, then a dark set after the painted borders. The third set follows the muted brown and blue of the clock of 1836. Its dark rose tone we left out.
+Colour check in five views passed. Minimum contrast 4.94∶1, minimum OKLab distance 0.082.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --scheme repeat --grid 4 --variety 2 --arrangement brick --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kharkiv'
+vizerunok generate --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kharkiv'
 
 Sources
-https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
-https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25
-https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26
-https://cnap.vlep-gromada.gov.ua/news/174151-selo-kniaze-grigorivka-pereimenovane-na-selo-kozacka-sloboda
+https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049197.pdf#page=8
+https://www.kroegerclocks.com/mc0259
+https://www.kroegerclocks.com/mc0008
+https://www.kroegerclocks.com/mc0100
+https://www.kroegerclocks.com/mc0037
+http://newsinteractives.cbc.ca/longform/manitoba-mennonite-kroeger-clocks/
+https://kroegerclocks.com/2018-exhibition
+https://zaporizhzhia.city/places/menonitska-kolonia-rozental

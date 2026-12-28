@@ -1,0 +1,236 @@
+{
+  "key": "horodetske-wall",
+  "title": {
+    "en": "Blue walls of Horodetske",
+    "uk": "Сині стіни Городецького",
+    "sources": [
+      "album"
+    ]
+  },
+  "label": {
+    "en": "Horodetske walls",
+    "uk": "Городецькі стіни",
+    "sources": [
+      "album"
+    ]
+  },
+  "craft": {
+    "en": "House painting",
+    "uk": "Хатній розпис",
+    "sources": [
+      "album",
+      "history"
+    ]
+  },
+  "region": {
+    "en": "Uman area",
+    "uk": "Уманщина",
+    "sources": [
+      "album",
+      "history"
+    ]
+  },
+  "oblast": {
+    "en": "Cherkasy",
+    "uk": "Черкаська",
+    "sources": [
+      "textile"
+    ]
+  },
+  "place": {
+    "en": "Horodetske, Cherkasy oblast",
+    "uk": "Городецьке, Черкаська область",
+    "sources": [
+      "album",
+      "textile"
+    ]
+  },
+  "lat": 48.762,
+  "lon": 30.162,
+  "description": {
+    "en": "White and dark blue flowers on a bright blue wall, with only a little red. A plant in a small pot, a tilted twig and a flower with eight petals come back again and again.",
+    "uk": "Білі й темно-сині квіти на яскраво підсиненій стіні, червоного зовсім трохи. Знову й знову повертаються вазон у малому горщику, похила галузка й квітка на вісім пелюсток.",
+    "sources": [
+      "album",
+      "textile"
+    ]
+  },
+  "history": [
+    {
+      "year": 1927,
+      "en": "Kostiantyn Krzheminskyi's album of Uman wall painting came out. It shows the tilted twig and rows of rosettes from Horodetske.",
+      "uk": "Вийшов альбом К. Кржемінського про стінні розписи Уманщини. У ньому є похила галузка й рядки розет із Городецького.",
+      "sources": [
+        "textile"
+      ]
+    },
+    {
+      "year": 1935,
+      "en": "Stepanyna Korol of Horodetske painted wall designs on paper in watercolour. A Kyiv museum keeps them, and two were printed in an album of 1967.",
+      "uk": "Степанина Король із Городецького намалювала настінні візерунки аквареллю на папері. Вони зберігаються в київському музеї, дві роботи надруковано в альбомі 1967 року.",
+      "sources": [
+        "album"
+      ]
+    },
+    {
+      "year": 2020,
+      "en": "The Encyclopedia of Modern Ukraine named fifteen women who painted walls in Horodetske alone in the 1920s and 1930s.",
+      "uk": "Енциклопедія сучасної України назвала п’ятнадцятьох майстринь, які у 1920–1930-х роках розписували стіни в самому лише Городецькому.",
+      "sources": [
+        "esu"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The whitewashed wall was made blue with laundry blue and then painted with a brush. A frieze ran along the top, and single figures stood below it.",
+    "uk": "Побілену стіну підсинювали, а потім малювали на ній пензлем. Угорі йшов фриз, а під ним стояли окремі фігури.",
+    "sources": [
+      "album",
+      "history"
+    ]
+  },
+  "usage": {
+    "en": "In the Uman area people painted the walls, the chimney of the stove and the frames of doors and windows. A painted towel or carpet took the place of a real one, and a little wreath went round a photograph or a mirror. In Ukraine walls were usually painted anew for Christmas, Easter, Trinity and Pokrova. We found no separate note about Horodetske.",
+    "uk": "На Уманщині розмальовували стіни, комин печі, облямівки дверей і вікон. Намальований рушник чи килим заступав справжній, а віночком обводили світлину або дзеркало. В Україні стіни зазвичай розписували заново до Різдва, Великодня, Зелених свят і Покрови. Окремої згадки про Городецьке ми не знайшли.",
+    "sources": [
+      "history",
+      "homeniuk",
+      "esu"
+    ]
+  },
+  "colors": {
+    "en": "Bright blue ground and quiet, cool colours in which blue leads. We added white, dark blue, green and small touches of red clay.",
+    "uk": "Яскраво підсинене тло й стримані холодні кольори, серед яких головний синій. Ми взяли ще біле, темно-синє, зелене й дрібні цятки червоної глини.",
+    "sources": [
+      "album"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#8ab3d8",
+      "main": "#1b356b",
+      "second": "#fbf8ee",
+      "accent": "#c9542b",
+      "line": "#2c5f52"
+    },
+    {
+      "ground": "#6f9dcc",
+      "main": "#14284f",
+      "second": "#fdfaf0",
+      "accent": "#a83a17",
+      "line": "#173f3a"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "textile",
+    "history"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "walls",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1935,
+      "en": "Two sheets by Stepanyna Korol in the Kyiv museum, numbers 185 and 3739, are dated 1935 and named after Horodetske. The album of 1927 is older, but we know it only through a later study.",
+      "uk": "Два аркуші Степанини Король у київському музеї, номери 185 і 3739, датовано 1935 роком і підписано назвою села. Альбом 1927 року старший, але ми знаємо його лише з пізнішої розвідки.",
+      "sources": [
+        "album",
+        "textile"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "album",
+      "title": "Українське народне мистецтво. Живопис",
+      "english": {
+        "title": "Ukrainian Folk Art. Painting",
+        "author": "Borys Butnyk-Siverskyi, Vasyl Nahai, Viktor Samoilovych"
+      },
+      "author": "Борис Бутник-Сіверський, Василь Нагай, Віктор Самойлович",
+      "year": 1967,
+      "kind": "Book",
+      "url": "https://www.etnolog.org.ua/pdf/e-biblioteka/mystectv/obraz/butniksiverskii_b_s_nagai_v_g_samoilovich_v_p_ukrainske_naro.pdf",
+      "supports": {
+        "en": "Horodetske painting on a blue ground (page 18), works of 1935, captions 83–84",
+        "uk": "Розписи Городецького на синьому тлі (сторінка 18), роботи 1935 року, підписи 83–84"
+      }
+    },
+    {
+      "id": "history",
+      "title": "Історія декоративного мистецтва України, том 4, розділ «Хатнє малювання»",
+      "english": {
+        "title": "History of the Decorative Art of Ukraine, volume 4, chapter on house painting",
+        "author": "Maksym Rylskyi Institute of Art Studies, Folklore and Ethnology"
+      },
+      "author": "Інститут мистецтвознавства, фольклористики та етнології імені Максима Рильського",
+      "year": 2011,
+      "kind": "Book",
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=377",
+      "supports": {
+        "en": "Uman wall painting: the frieze, the striped corner, the bird on a branch, towels, garlands and wedges (pages 267, 273–274)",
+        "uk": "Розпис Уманщини: фриз, кут зі смугами, птах на гілці, рушники, ґірлянди та клинці (сторінки 267, 273–274)"
+      }
+    },
+    {
+      "id": "esu",
+      "title": "Настінний розпис",
+      "english": {
+        "title": "Wall painting, Encyclopedia of Modern Ukraine",
+        "author": "Natalia Studenets"
+      },
+      "author": "Наталя Студенець",
+      "year": 2020,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-70767",
+      "supports": {
+        "en": "Wall painters of Horodetske in the 1920s and 1930s, feasts of renewal",
+        "uk": "Малювальниці стін із Городецького у 1920–1930-х роках, свята поновлення"
+      }
+    },
+    {
+      "id": "textile",
+      "title": "Текстильні імітації в українських хатніх розписах",
+      "english": {
+        "title": "Imitations of cloth in Ukrainian house painting",
+        "author": "Natalia Studenets"
+      },
+      "author": "Наталя Студенець",
+      "year": 2019,
+      "kind": "Article",
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2019/dekor.pdf",
+      "supports": {
+        "en": "Krzheminskyi's album of 1927, the tilted twig and rows of eight-petalled rosettes from Horodetske (pages 189–190)",
+        "uk": "Альбом Кржемінського 1927 року, похила галузка й рядки восьмипелюсткових розет із Городецького (сторінки 189–190)"
+      }
+    },
+    {
+      "id": "homeniuk",
+      "title": "Псевдоморфози мотивів традиційних розписів у наївному мистецтві Ярини та Софії Гоменюк",
+      "english": {
+        "title": "Traditional painting motifs in the naive art of Yaryna and Sofiia Homeniuk",
+        "author": "Anastasiia Shvydiuk-Bohdan"
+      },
+      "author": "Анастасія Швидюк-Богдан",
+      "year": 2024,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2024-5/23.pdf",
+      "supports": {
+        "en": "Names and places of painted motifs in the Uman area: vazon, towel, carpet, little wreath",
+        "uk": "Назви й місце мальованих мотивів на Уманщині: вазон, рушник, килим, віночок"
+      }
+    }
+  ]
+}

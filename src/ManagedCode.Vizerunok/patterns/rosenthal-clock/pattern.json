@@ -1,0 +1,267 @@
+{
+  "key": "rosenthal-clock",
+  "title": {
+    "en": "Painted clock dials of Rosenthal",
+    "uk": "Мальовані циферблати Розенталя",
+    "sources": [
+      "museum9",
+      "poppy"
+    ]
+  },
+  "label": {
+    "en": "Kroeger clocks",
+    "uk": "Годинники Крегерів",
+    "sources": [
+      "museum9",
+      "poppy"
+    ]
+  },
+  "craft": {
+    "en": "Painting on metal",
+    "uk": "Розпис по металу",
+    "sources": [
+      "museum9"
+    ]
+  },
+  "region": {
+    "en": "Lower Dnipro",
+    "uk": "Нижня Наддніпрянщина",
+    "sources": [
+      "museum9"
+    ]
+  },
+  "oblast": {
+    "en": "Zaporizhzhia",
+    "uk": "Запорізька",
+    "sources": [
+      "museum9",
+      "colony"
+    ]
+  },
+  "place": {
+    "en": "Verkhnia Khortytsia, Zaporizhzhia",
+    "uk": "Верхня Хортиця, Запоріжжя",
+    "sources": [
+      "museum9",
+      "colony"
+    ]
+  },
+  "lat": 47.86,
+  "lon": 35.0,
+  "description": {
+    "en": "Roses, poppies, tulips and small yellow flowers painted by hand on tin clock faces. The Kroeger family of Mennonite clockmakers made these wall clocks in Rosenthal, now a part of Zaporizhzhia.",
+    "uk": "Троянди, маки, тюльпани й дрібні жовті квітки, намальовані від руки на бляшаних циферблатах. Такі настінні годинники робила в Розенталі, що тепер у межах Запоріжжя, менонітська родина годинникарів Крегерів.",
+    "sources": [
+      "museum9",
+      "poppy",
+      "colony"
+    ]
+  },
+  "history": [
+    {
+      "year": 1803,
+      "en": "Three Kroeger brothers, all clockmakers, came from Prussia. One of them, Johann, settled in Rosenthal.",
+      "uk": "Із Пруссії приїхали троє братів Крегерів, усі годинникарі. Один із них, Йоганн, оселився в Розенталі.",
+      "sources": [
+        "museum9"
+      ]
+    },
+    {
+      "year": 1836,
+      "en": "This date is scratched on the pendulum of a clock now in the Zaporizhzhia museum. It has one hand and flowers in the arch.",
+      "uk": "Цю дату продряпано на маятнику годинника, що тепер у запорізькому музеї. У нього одна стрілка, а в арці намальовано квіти.",
+      "sources": [
+        "museum9"
+      ]
+    },
+    {
+      "year": 1869,
+      "en": "The Poppy clock was made, probably by David Kroeger. His initials and the year are on the pendulum.",
+      "uk": "Зроблено годинник із маком, мабуть, руки Давида Крегера. На маятнику його ініціали й рік.",
+      "sources": [
+        "poppy"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "A tin plate with a round top was covered with a plain colour. Flowers were then painted on it with a brush. The boys of the family made small parts, and the girls helped to paint the dials.",
+    "uk": "Бляшану пластину з круглим верхом укривали рівним кольором, а потім пензлем малювали квіти. Хлопці в родині робили дрібні деталі, а дівчата допомагали розписувати циферблати.",
+    "sources": [
+      "museum9"
+    ]
+  },
+  "usage": {
+    "en": "The clock hung on the wall at home and passed from parents to children. A groom often received one from his parents for the wedding, with the couple’s initials and the year on the face.",
+    "uk": "Годинник висів удома на стіні й переходив від батьків до дітей. На весілля наречений часто діставав його від батьків, з ініціалами пари й роком на циферблаті.",
+    "sources": [
+      "wedding",
+      "cbc",
+      "museum9"
+    ]
+  },
+  "colors": {
+    "en": "Light yellow ground, red, green, yellow and blue, then a dark set after the painted borders. The third set follows the muted brown and blue of the clock of 1836. Its dark rose tone we left out.",
+    "uk": "Світло-жовте тло, червоний, зелений, жовтий і синій, далі темний набір за мальованою облямівкою. Третій узято з неяскравих брунатних і синіх барв годинника 1836 року. Його темно-рожевий тон ми не брали.",
+    "sources": [
+      "museum9",
+      "poppy"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#f1e0b4",
+      "main": "#a3261b",
+      "second": "#5d8c4b",
+      "accent": "#eaa41f",
+      "line": "#223f70"
+    },
+    {
+      "ground": "#1f2b2d",
+      "main": "#e4582f",
+      "second": "#9fc07c",
+      "accent": "#f8d768",
+      "line": "#f7f0df"
+    },
+    {
+      "ground": "#d8be8e",
+      "main": "#55291a",
+      "second": "#2a6f86",
+      "accent": "#fdf6e3",
+      "line": "#8d8238"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "museum9",
+    "poppy"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "metal",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1836,
+      "en": "A clock in the Zaporizhzhia Regional Museum, number V-510, has the date 1836 on its pendulum. Its tin face has plant ornament in four corners and a flowering branch in the arch. The museum article gives it to the workshop of Abraham Kroeger.",
+      "uk": "Годинник у Запорізькому обласному краєзнавчому музеї, номер В-510, має на маятнику дату 1836. На бляшаному циферблаті рослинний орнамент у чотирьох кутах і квітуча гілка в арці. У музейній статті його приписано майстерні Абрахама Крегера.",
+      "sources": [
+        "museum9"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "museum9",
+      "title": "История меннонитских часов из коллекции ЗОКМ",
+      "english": {
+        "title": "History of Mennonite clocks in the collection of the Zaporizhzhia Regional Museum",
+        "author": "S. I. Kozyriatska"
+      },
+      "author": "С. И. Козыряцкая",
+      "year": 2009,
+      "kind": "Article",
+      "url": "https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049197.pdf#page=8",
+      "supports": {
+        "en": "The Kroeger family, the clocks of 1836 and 1889 in the museum, tin faces, colours and who painted them",
+        "uk": "Родина Крегерів, музейні годинники 1836 і 1889 років, бляшані циферблати, барви й хто їх розписував"
+      }
+    },
+    {
+      "id": "poppy",
+      "title": "Clock MC0259, Poppy",
+      "author": "Kroeger Clocks Heritage Foundation",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://www.kroegerclocks.com/mc0259",
+      "supports": {
+        "en": "The clock of 1869 with two roses, a red poppy, buds and yellow flowers",
+        "uk": "Годинник 1869 року з двома трояндами, червоним маком, пуп’янками й жовтими квітками"
+      }
+    },
+    {
+      "id": "tulip",
+      "title": "Clock MC0008",
+      "author": "Kroeger Clocks Heritage Foundation",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://www.kroegerclocks.com/mc0008",
+      "supports": {
+        "en": "The clock of about 1815 with a tulip in a vase, two roses and gold trefoils",
+        "uk": "Годинник приблизно 1815 року з тюльпаном у вазі, двома трояндами й золотими трилисниками"
+      }
+    },
+    {
+      "id": "roses1887",
+      "title": "Clock MC0100",
+      "author": "Kroeger Clocks Heritage Foundation",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://www.kroegerclocks.com/mc0100",
+      "supports": {
+        "en": "The clock of 1887 with painted roses and greenery",
+        "uk": "Годинник 1887 року з мальованими трояндами й зеленню"
+      }
+    },
+    {
+      "id": "wedding",
+      "title": "Clock MC0037",
+      "author": "Kroeger Clocks Heritage Foundation",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://www.kroegerclocks.com/mc0037",
+      "supports": {
+        "en": "Arthur Kroeger’s words about a clock given to the groom by his parents",
+        "uk": "Слова Артура Крегера про годинник, який наречений діставав від батьків"
+      }
+    },
+    {
+      "id": "cbc",
+      "title": "A line into the past",
+      "author": "Aidan Geary, CBC",
+      "year": 2018,
+      "kind": "News",
+      "url": "http://newsinteractives.cbc.ca/longform/manitoba-mennonite-kroeger-clocks/",
+      "supports": {
+        "en": "Clocks as wedding presents, faces that all differ",
+        "uk": "Годинники як весільні подарунки, циферблати, що всі різні"
+      }
+    },
+    {
+      "id": "fraktur",
+      "title": "The Art of Mennonite Clocks",
+      "author": "Kroeger Clocks Heritage Foundation",
+      "year": 2018,
+      "kind": "Museum",
+      "url": "https://kroegerclocks.com/2018-exhibition",
+      "supports": {
+        "en": "A vase of flowers as a common figure in Mennonite painting",
+        "uk": "Ваза з квітами як звична фігура в менонітському малярстві"
+      }
+    },
+    {
+      "id": "colony",
+      "title": "Менонітська колонія Розенталь",
+      "english": {
+        "title": "Mennonite colony of Rosenthal"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://zaporizhzhia.city/places/menonitska-kolonia-rozental",
+      "supports": {
+        "en": "Rosenthal and its place in present Zaporizhzhia",
+        "uk": "Розенталь і його місце в теперішньому Запоріжжі"
+      }
+    }
+  ]
+}

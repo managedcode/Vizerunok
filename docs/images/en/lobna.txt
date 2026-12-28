@@ -1,0 +1,26 @@
+“Lviv” · Wedding loaf decorations of Lobna
+Historical pattern · Lobna, Kamin-Kashyrskyi district, Volyn oblast
+The tradition was written down in 2025.
+
+Iryna Nesen published records made in villages of Middle Polissia in 1996–2002. They describe dough wound on forked twigs, small round loaves set in a ring and a decoration shaped like the sun. Nataliia Borenko described the same twig cones and dough birds in the Zarichne and Rokytne areas of Rivne oblast. There the flowers were made from round pieces of dough cut along the edge. Women of Lobna baked a wedding loaf for reporters and explained every decoration. One of them learned the work from her mother and baked for the weddings of her four sons.
+The decorations are made of dough without yeast. For the cones, called shyshky, dough is wound round peeled and dried forked twigs. They are stuck into the loaf when it has baked and cooled.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Misiats i sontse (moon and sun). Suns rolled out of a strip of dough, crescent moons and little stars all over the crust.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #7f3f1b, the main colours are #f4dfb2 and #e3aa5c, with #fdf2d6 for accents and #cf8a42 for outlines.
+Traditional palette · Brown crust, golden and pale dough. We chose these colours after the bread itself, because the reports do not describe them.
+Colour check in five views passed. Minimum contrast 5.73∶1, minimum OKLab distance 0.248.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school lobna --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://vsn.ua/news/day-bozhe-dizhdati-sche-y-sobi-korovay-vbirati-traditsiya-vipikannya-ta-prikrashannya-vesilnogo-hliba-na-volini-72773
+https://konkurent.ua/publication/167059/yak-na-volini-vipikaut-ta-prikrashaut-korovay-video/
+https://clio.lnu.edu.ua/wp-content/uploads/2016/01/10-9.pdf
+https://periodicals.karazin.ua/uahistory/article/download/9762/10773
+https://vcolnuft.volyn.ua/etnografichna-majsternya-tradytsiyi-vygotovlennya-volynskogo-korovayu/
+https://uk.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B1%D0%BD%D0%B0

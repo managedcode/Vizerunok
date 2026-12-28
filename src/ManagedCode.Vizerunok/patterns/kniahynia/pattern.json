@@ -1,0 +1,267 @@
+{
+  "key": "kniahynia",
+  "title": {
+    "en": "Kniahynia doll",
+    "uk": "Лялька-княгиня",
+    "sources": [
+      "studenets",
+      "naiden"
+    ]
+  },
+  "label": {
+    "en": "Kniahynia",
+    "uk": "Княгиня",
+    "sources": [
+      "studenets",
+      "naiden"
+    ]
+  },
+  "craft": {
+    "en": "Rag dolls",
+    "uk": "Ляльки з тканини",
+    "sources": [
+      "naiden",
+      "esu"
+    ]
+  },
+  "region": {
+    "en": "Middle Dnipro",
+    "uk": "Середня Наддніпрянщина",
+    "sources": [
+      "naiden",
+      "studenets"
+    ]
+  },
+  "oblast": {
+    "en": "Cherkasy",
+    "uk": "Черкаська",
+    "sources": [
+      "naiden",
+      "studenets"
+    ]
+  },
+  "place": {
+    "en": "Subotiv, Cherkasy oblast",
+    "uk": "Суботів, Черкаська область",
+    "sources": [
+      "naiden",
+      "studenets"
+    ]
+  },
+  "lat": 49.09,
+  "lon": 32.55,
+  "description": {
+    "en": "A rag doll with a cross of coloured threads in place of a face. In villages near the Dnipro such dolls were called kniahyni, princesses.",
+    "uk": "Лялька з клаптиків, у якої замість обличчя хрест із кольорових ниток. У селах над Дніпром таких ляльок називали княгинями.",
+    "sources": [
+      "studenets",
+      "naiden"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "In the 1900s the priest Marko Hrushevskyi collected dolls in the village of Subotiv. Seven or eight of them have survived.",
+      "uk": "У 1900-х священник Марко Грушевський збирав ляльок у селі Суботів. Збереглося сім чи вісім із них.",
+      "sources": [
+        "naiden",
+        "studenets"
+      ]
+    },
+    {
+      "year": 1968,
+      "en": "The researchers Oleksandr Naiden and Liudmyla Orlova found women in Dumantsi who still made such dolls for their grandchildren.",
+      "uk": "Дослідники Олександр Найден і Людмила Орлова знайшли в Думанцях жінок, які ще робили таких ляльок для онуків.",
+      "sources": [
+        "naiden"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Village women made the dolls until the 1970s.",
+      "uk": "Сільські жінки робили ці ляльки до 1970-х.",
+      "sources": [
+        "studenets",
+        "naiden"
+      ]
+    },
+    {
+      "year": 2013,
+      "en": "The old dolls were shown at an exhibition in Vinnytsia.",
+      "uk": "Давніх ляльок показали на виставці у Вінниці.",
+      "sources": [
+        "vinnytsia"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The doll is wound and tied, without a needle. Threads are laid crosswise over the head, one colour after another, until a rhombus, a square or a stepped pyramid appears in the middle.",
+    "uk": "Ляльку скручують і зв’язують, без голки. На голову навхрест намотують нитки, колір за кольором, доки посередині не вийде ромб, квадрат або східчаста пірамідка.",
+    "sources": [
+      "studenets",
+      "naiden",
+      "esu"
+    ]
+  },
+  "usage": {
+    "en": "A child’s toy. Before her wedding a girl put her dolls into the dowry chest with towels and shirts and took them to her new home. Some dolls were dressed as brides.",
+    "uk": "Дитяча іграшка. Перед весіллям дівчина клала своїх ляльок у скриню, до рушників і сорочок, і забирала в нову родину. Деяких ляльок вбирали як наречених.",
+    "sources": [
+      "spadok",
+      "naiden"
+    ]
+  },
+  "colors": {
+    "en": "Threads of up to seven colours cross on linen. Farther from the Dnipro the crosses are black, or black and red. The cloth was dyed with beetroot, elderberry and nightshade.",
+    "uk": "На полотні схрещуються нитки, до семи кольорів. Далі від Дніпра хрести чорні або чорно-червоні. Тканину фарбували буряком, бузиною й пасльоном.",
+    "sources": [
+      "esu",
+      "naiden",
+      "spadok"
+    ]
+  },
+  "pen": "cut",
+  "palettes": [
+    {
+      "ground": "#f4e8cf",
+      "main": "#b3221d",
+      "second": "#22202a",
+      "accent": "#e5a634",
+      "line": "#2c5f8f"
+    },
+    {
+      "ground": "#24365c",
+      "main": "#f0dfb6",
+      "second": "#d9912f",
+      "accent": "#fff6dd",
+      "line": "#d5452c"
+    }
+  ],
+  "schemes": [
+    "Radial",
+    "Repeat",
+    "Bands",
+    "Axis"
+  ],
+  "schemeSources": [
+    "naiden",
+    "esu"
+  ],
+  "layout": {
+    "central": [
+      0
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0
+      ],
+      "Repeat": [
+        1,
+        2
+      ],
+      "Bands": [
+        3
+      ],
+      "Axis": [
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "cloth",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1909,
+      "en": "Dolls with crosses of coloured threads, collected in Subotiv by Marko Hrushevskyi in the 1900s. A rhombus or a stepped pyramid shows in the middle of the cross.",
+      "uk": "Ляльки з хрестами з кольорових ниток, які Марко Грушевський зібрав у Суботові в 1900-х. Посередині хреста видно ромб або східчасту пірамідку.",
+      "sources": [
+        "naiden",
+        "studenets"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "naiden",
+      "title": "Народні ляльки Середньої Наддніпрянщини",
+      "english": {
+        "title": "Folk Dolls of the Middle Dnipro Region",
+        "author": "Oleksandr Naiden"
+      },
+      "author": "Олександр Найден",
+      "year": 2003,
+      "kind": "Article",
+      "url": "https://ridivira.com/uk/suspilstvo/narodni-lialky-serednoi-naddniprianshchyny",
+      "supports": {
+        "en": "Dolls from Subotiv, Dumantsi and Khreshchatyk, rhombus, square and stepped pyramid of threads, dyes, brides",
+        "uk": "Ляльки із Суботова, Думанців і Хрещатика, ромб, квадрат і східчаста піраміда з ниток, барвники, наречені"
+      }
+    },
+    {
+      "id": "studenets",
+      "title": "Виставка української ляльки: традиції та сучасні інтерпретації",
+      "english": {
+        "title": "An Exhibition of the Ukrainian Doll: Traditions and Modern Interpretations",
+        "author": "Natalia Studenets"
+      },
+      "author": "Наталя Студенець",
+      "year": 2013,
+      "kind": "Article",
+      "url": "https://nte.etnolog.org.ua/uploads/2013/5/nte_5_2013.pdf#page=130",
+      "supports": {
+        "en": "The name kniahynia, dolls of Subotiv, work without a needle, villages from Obukhiv to Kremenchuk, pp. 130–132",
+        "uk": "Назва «княгиня», суботівські ляльки, робота без голки, села від Обухова до Кременчука, с. 130–132"
+      }
+    },
+    {
+      "id": "esu",
+      "title": "Лялька вузлова",
+      "english": {
+        "title": "Knot Doll",
+        "author": "O. Naiden"
+      },
+      "author": "О. С. Найден",
+      "year": 2017,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-60025",
+      "supports": {
+        "en": "Up to seven colours of thread, rhombus or square, black and red crosses, dolls and wedding wishes",
+        "uk": "До семи кольорів ниток, ромб або квадрат, чорні й чорно-червоні хрести, ляльки й весільні побажання"
+      }
+    },
+    {
+      "id": "spadok",
+      "title": "Лялька-мотанка — український символ і оберіг",
+      "english": {
+        "title": "The Wound Doll, a Ukrainian Symbol and Charm"
+      },
+      "author": null,
+      "year": 2014,
+      "kind": "Website",
+      "url": "https://spadok.org.ua/starozhytnosti/lyalka-motanka-istoriya-pokhodzhennya",
+      "supports": {
+        "en": "The dowry chest, plant dyes, Marko Hrushevskyi in Subotiv",
+        "uk": "Посаг у скрині, рослинні барвники, Марко Грушевський у Суботові"
+      }
+    },
+    {
+      "id": "vinnytsia",
+      "title": "Феномен традиційної ляльки",
+      "english": {
+        "title": "The Phenomenon of the Traditional Doll"
+      },
+      "author": null,
+      "year": 2013,
+      "kind": "Museum",
+      "url": "https://museum.vinnytsia.ua/exhibitions/2014/folk-dolls",
+      "supports": {
+        "en": "The exhibition with dolls collected by Marko Hrushevskyi",
+        "uk": "Виставка з ляльками, які зібрав Марко Грушевський"
+      }
+    }
+  ]
+}

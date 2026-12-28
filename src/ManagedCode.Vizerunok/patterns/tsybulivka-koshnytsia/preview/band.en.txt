@@ -1,0 +1,29 @@
+“Lviv” · The painted corn crib of Tsybulivka
+Historical pattern · Tsybulivka near Kamianets-Podilskyi
+
+On 9 October Stefan Taranushenko visited Tsybulivka and wrote down the colours of its houses and of a painted corn crib. He copied part of the crib’s painting on a large sheet. Volodymyr Hagenmeister published an album of wall painting from the Kamianets area. He also made lithographs of Tsybulivka buildings. The open-air museum in Pyrohiv tells about its round wicker hen house from Tsybulivka, made in the early 20th century, with blue walls, a white frieze and painting.
+The walls were painted with a brush. Podillia hardly used stencils, yet the diary notes small stencilled flowers in Tsybulivka. Dry paint was mixed with milk and egg.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Stencilled flowers. Small blue and red flowers and sprigs in even rows. The petals do not touch, as happens when paint goes through a stencil.
+Little red apples. Red apples hang on a wavy twig that climbs a white strip.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #a8cae2, the main colours are #22408f and #c23f1f, with #fdfaf0 for accents and #d4a300 for outlines.
+Lightness adjusted for visibility #ecb92f → #d4a300.
+Traditional palette · Light cobalt, ultramarine, red lead, white and yellow, as the diary names them for the crib. The second set is on white, the colour of the crib’s wall.
+Colour check in five views passed. Minimum contrast 5.08∶1, minimum OKLab distance 0.087.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school tsybulivka-koshnytsia --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://sm.etnolog.org.ua/zmist/2015/4/109.pdf
+https://podolyanin.com.ua/culture/70127/
+https://localhistory.org.ua/texts/statti/khata-iak-pishna-kvitka-vtrachena-velikodnia-traditsiia-z-podillia/
+https://pamyatky.kiev.ua/streets/solovyina/arhitekturno-etnografichniy-kompleks-podillya-18-20-st/kurnik-s-tsibulivka-kamyanets-podilskiy-r-n-hmelnitska-obl_-poch-20-st
+https://etnoua.info/novyny/ekspozycija-podillja-u-nmnapu-nina-zozulja/
+https://esu.com.ua/article-70767
+https://uk.wikipedia.org/wiki/%D0%A6%D0%B8%D0%B1%D1%83%D0%BB%D1%96%D0%B2%D0%BA%D0%B0_(%D0%9A%D0%B0%D0%BC%27%D1%8F%D0%BD%D0%B5%D1%86%D1%8C-%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)

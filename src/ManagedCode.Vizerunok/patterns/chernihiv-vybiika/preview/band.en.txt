@@ -1,0 +1,26 @@
+“Lviv” · Chernihiv block-printed cloth
+Historical pattern · Novyi Bilous near Chernihiv, Chernihiv oblast
+
+The Tarnovskyi museum in Chernihiv keeps a piece of printed homespun linen from the late 18th or early 19th century. In Novyi Bilous a cloth with a black print called holubtsi, “doves”, was collected. It dates from the last quarter of the 19th century. Another black print comes from the village of Drozdivka and is dated to the early 20th century. A printed towel from Nizhyn in brown and blue shows a tree of life with peacocks. The researcher dates it to the late 18th or early 19th century, the museum record to the 19th.
+The pattern was carved on a thick wooden board. The board was covered with paint and pressed on linen, one print next to another. Some boards also had a rosette carved on the back.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Holubtsi (doves). Doves and flowers take turns like squares on a chessboard. Cuts of the knife show feathers and veins.
+Birds sit on the bends of a long branch with flowers. Below runs a row of small triangles.
+A wreath of six flowers with paired leaves. Its middle stays light, with a small flower in it, and leaf crosses fill the corners.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f0e6d2, the main colours are #24211f and #24211f, with #f0e6d2 for accents and #24211f for outlines.
+Traditional palette · Most often blue on linen, because a decree of 1758 allowed villagers only this colour. Black was used too, and the Nizhyn towel joins blue with brown.
+Colour check in five views passed. Minimum contrast 12.79∶1, minimum OKLab distance 0.674.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school chernihiv-vybiika --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://localhistory.org.ua/rubrics/strii/ptashki-na-sinomu-gilli-vibiiki-livoberezhzhia-kintsia-khikh-stolittia/
+https://choim.org/%D0%B2%D0%B8%D0%B1%D1%96%D0%B9%D0%BA%D0%B0-%D0%BA%D1%96%D0%BD%D1%86%D1%8F-xviii-%D0%BF%D0%BE%D1%87%D0%B0%D1%82%D0%BA%D1%83-%D1%85%D1%96%D1%85-%D1%81%D1%82-2/
+https://museum.kh.ua/doslidzhennia/publikatsii/609/
+https://uk.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%B8%D0%B9_%D0%91%D1%96%D0%BB%D0%BE%D1%83%D1%81

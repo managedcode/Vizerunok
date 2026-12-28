@@ -1,0 +1,24 @@
+“Lviv” · Borders of Crimean Karaite marriage contracts
+Historical pattern · Yevpatoria
+
+A contract from Chufut-Kale already had a pointed top and a floral border. A contract with rose trees, cypresses and an arch was painted in Yevpatoria. It is now in an archive in Crimea. A Yevpatoria contract got a green border with yellow and orange leaves. Printed borders came into use in the 1850s. Before that every contract was written and painted by hand.
+A large sheet of paper was written by hand. The border was painted with colours, sometimes with gold or silver. From the 1850s printed forms were used too.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Rose tree under an arch. A rose tree with round flowers grows between two cypresses. Over them rises a pointed arch on thin columns.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f3e8cc, the main colours are #1f3868 and #a62f1c, with #eaa63a for accents and #5f9a62 for outlines.
+Traditional palette · The first set follows the contract of 1843, green with yellow, orange and silver white. The second follows the one of 1831, cream paper with dark blue, green and red.
+Colour check in five views passed. Minimum contrast 8.74∶1, minimum OKLab distance 0.107.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school karaite-shetar --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.ariel.ac.il/wp/moreshet-israel-jurnal/wp-content/uploads/sites/209/2019/02/Karaite-Marriage-Contracts-Shetarot1.pdf
+https://journal.fi/store/article/view/52394/16244
+https://braginskycollection.com/contracts/qirq-yer/
+https://www.posenlibrary.com/entry/karaite-ketubah-crimea

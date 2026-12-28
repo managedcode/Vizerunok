@@ -1,0 +1,209 @@
+{
+  "$schema": "../pattern.schema.json",
+  "key": "lebedyn-mytka",
+  "title": {
+    "en": "Painted timber walls of Lebedyn",
+    "uk": "Мальовані дерев’яні стіни Лебедина",
+    "sources": [
+      "orel"
+    ]
+  },
+  "label": {
+    "en": "Lebedyn mytka",
+    "uk": "Лебединська митка",
+    "sources": [
+      "orel"
+    ]
+  },
+  "craft": {
+    "en": "Painting on timber walls",
+    "uk": "Розпис дерев’яних стін",
+    "sources": [
+      "orel"
+    ]
+  },
+  "region": {
+    "en": "Sloboda Ukraine",
+    "uk": "Слобожанщина",
+    "sources": [
+      "orel",
+      "esu"
+    ]
+  },
+  "oblast": {
+    "en": "Sumy",
+    "uk": "Сумська",
+    "sources": [
+      "orel"
+    ]
+  },
+  "place": {
+    "en": "Lebedyn, Sumy oblast",
+    "uk": "Лебедин, Сумська область",
+    "sources": [
+      "orel"
+    ]
+  },
+  "lat": 50.58228,
+  "lon": 34.48258,
+  "description": {
+    "en": "Bright flowers, wreaths and frames painted straight on smooth planed beams. The wood is not whitewashed and shines like yellow wax between the flowers.",
+    "uk": "Яскраві квіти, вінки й рамки, намальовані просто на гладеньких струганих колодах. Дерево не білили, і поміж квітами воно світиться, як жовтий віск.",
+    "sources": [
+      "orel"
+    ]
+  },
+  "history": [
+    {
+      "year": 1878,
+      "en": "This date stands on a ceiling beam in the Yanechchykha house. A wreath of white and red flowers was painted between its windows.",
+      "uk": "Ця дата стоїть на сволоку в хаті Янеччихи. Між вікнами там намалювали вінок із білих і червоних квітів.",
+      "sources": [
+        "orel"
+      ]
+    },
+    {
+      "year": 1881,
+      "en": "This date was painted on the wall of the Prokopchuk house, under a picture in an eight-sided frame.",
+      "uk": "Цю дату намальовано на стіні в хаті Прокопчука, під зображенням у восьмикутній рамці.",
+      "sources": [
+        "orel"
+      ]
+    },
+    {
+      "year": 2003,
+      "en": "Lidiia Orel published descriptions of the Lebedyn houses written by the historian Borys Tkachenko in her book on painted wood.",
+      "uk": "Лідія Орел у книжці про мальоване дерево навела описи лебединських хат, які зробив історик Борис Ткаченко.",
+      "sources": [
+        "orel"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The wall, called mytka, was built of planed beams fitted tightly together, often lime wood. It was painted with oil paint and washed instead of being whitewashed.",
+    "uk": "Стіну, яку звали миткою, складали зі струганих, щільно припасованих колод, часто липових. Малювали олійною фарбою, а стіну не білили, а мили.",
+    "sources": [
+      "orel",
+      "vovchenko"
+    ]
+  },
+  "usage": {
+    "en": "The paintings decorated the walls inside the house. Outside, the windows and doors were outlined in bright colours, and red roses and sunflowers were painted on white walls.",
+    "uk": "Розписи прикрашали стіни всередині хати. Знадвору яскраво обводили вікна й двері, а на білих стінах малювали червоні ружі та соняшники.",
+    "sources": [
+      "orel",
+      "esu"
+    ]
+  },
+  "colors": {
+    "en": "The descriptions name red ovals on blue, white and red flowers, and wood as yellow as wax. Green comes from the painted branches in a neighbouring area.",
+    "uk": "В описах названо червоні овали на синьому, білі й червоні квіти та жовте, мов віск, дерево. Зелене взято з мальованих гілок у сусідніх місцях.",
+    "sources": [
+      "orel"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#e9c37e",
+      "main": "#ad261b",
+      "second": "#174481",
+      "accent": "#fff8e8",
+      "line": "#123718"
+    }
+  ],
+  "schemes": [
+    "Repeat",
+    "Medallion",
+    "Bands",
+    "Axis"
+  ],
+  "schemeSources": [
+    "orel"
+  ],
+  "layout": {
+    "focus": {
+      "Repeat": [
+        1,
+        2,
+        3
+      ],
+      "Medallion": [
+        0,
+        1
+      ],
+      "Bands": [
+        5
+      ],
+      "Axis": [
+        3,
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "walls",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1881,
+      "en": "The year 1881 is painted on the wall of the Prokopchuk house in Lebedyn, under a picture in an eight-sided frame. A beam in another painted house bears the year 1878. No photographs of these walls were published with the text.",
+      "uk": "На стіні хати Прокопчука в Лебедині, під зображенням у восьмикутній рамці, намальовано рік 1881. На сволоку іншої мальованої хати стоїть 1878 рік. Світлин цих стін у тексті немає.",
+      "sources": [
+        "orel"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "orel",
+      "title": "Мальоване дерево в Україні (за книжкою «Мальоване дерево. Наївний живопис українського села»)",
+      "english": {
+        "title": "Painted wood in Ukraine (from the book “Painted Wood. Naive Painting of the Ukrainian Village”)",
+        "author": "Lidiia Orel"
+      },
+      "author": "Лідія Орел",
+      "year": 2003,
+      "kind": "Book",
+      "url": "https://etnoua.info/novyny/malovane-derevo-v-ukrajini-lidija-orel-2003/",
+      "supports": {
+        "en": "Borys Tkachenko’s descriptions of the houses in Lebedyn, dates 1878 and 1881, and the painted house from Bobrivnyk",
+        "uk": "Описи лебединських хат Бориса Ткаченка, дати 1878 і 1881, а також мальована хата з Бобрівника"
+      }
+    },
+    {
+      "id": "vovchenko",
+      "title": "Експозиції «Полтавщина» і «Слобожанщина» у НМНАПУ",
+      "english": {
+        "title": "The “Poltava region” and “Sloboda Ukraine” sections of the National Museum of Folk Architecture and Life of Ukraine",
+        "author": "Petro Vovchenko"
+      },
+      "author": "Петро Вовченко",
+      "year": 2012,
+      "kind": "Article",
+      "url": "https://etnoua.info/novyny/ekspozyciji-poltavshchyna-i-slobozhanshchyna-u-nmnapu-petro-vovchenko/",
+      "supports": {
+        "en": "Bare timber walls called myti, painted on all four sides and on the ceiling, in the Bobrivnyk house",
+        "uk": "Небілені «миті» стіни, розписані з чотирьох боків і на стелі, у хаті з Бобрівника"
+      }
+    },
+    {
+      "id": "esu",
+      "title": "Настінний розпис (Енциклопедія Сучасної України)",
+      "english": {
+        "title": "Wall painting (Encyclopedia of Modern Ukraine)",
+        "author": "N. V. Studenets"
+      },
+      "author": "Н. В. Студенець",
+      "year": 2020,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-70767",
+      "supports": {
+        "en": "Wall painting in Sloboda Ukraine, flowers and vases round windows and on shutters",
+        "uk": "Настінний розпис Слобожанщини, квіти й вази біля вікон і на віконницях"
+      }
+    }
+  ]
+}

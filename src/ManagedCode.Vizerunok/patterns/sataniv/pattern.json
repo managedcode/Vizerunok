@@ -1,0 +1,255 @@
+{
+  "key": "sataniv",
+  "title": {
+    "en": "Stone carving of old Sataniv",
+    "uk": "Різьблення по каменю старого Сатанова",
+    "sources": [
+      "vinnytsia",
+      "jewishgen"
+    ]
+  },
+  "label": {
+    "en": "Sataniv",
+    "uk": "Сатанів",
+    "sources": [
+      "vinnytsia"
+    ]
+  },
+  "craft": {
+    "en": "Stone carving",
+    "uk": "Різьблення по каменю",
+    "sources": [
+      "jewishgen",
+      "vinnytsia"
+    ]
+  },
+  "region": {
+    "en": "Podillia",
+    "uk": "Поділля",
+    "sources": [
+      "vinnytsia",
+      "texty"
+    ]
+  },
+  "oblast": {
+    "en": "Khmelnytskyi",
+    "uk": "Хмельницька",
+    "sources": [
+      "texty",
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Sataniv",
+    "uk": "Сатанів",
+    "sources": [
+      "texty",
+      "wiki"
+    ]
+  },
+  "lat": 49.25,
+  "lon": 26.2667,
+  "description": {
+    "en": "Running hares, bears with branches, squirrels, birds, grapes and pomegranates cut in stone by Jewish carvers of Sataniv. The carvings are on old gravestones. We took only animals and plants, and left the words and holy signs in their place.",
+    "uk": "Зайці в бігу, ведмеді з гілками, білки, птахи, виноград і гранати, які вирізали на камені єврейські майстри Сатанова. Це різьблення на давніх надгробках. Ми взяли тільки звірів і рослини, а слова й святі знаки лишили на своєму місці.",
+    "sources": [
+      "vinnytsia",
+      "texty",
+      "jewishgen"
+    ]
+  },
+  "history": [
+    {
+      "year": 1576,
+      "en": "This is the date on one of the oldest stones, as Dmytro Panair writes. Other researchers name 1554.",
+      "uk": "Таку дату має один із найдавніших каменів, пише Дмитро Панаїр. Інші дослідники називають 1554 рік.",
+      "sources": [
+        "texty",
+        "jewishgen"
+      ]
+    },
+    {
+      "year": 1776,
+      "en": "A stone with a she-bear and branches was carved.",
+      "uk": "Вирізано камінь із ведмедицею та гілками.",
+      "sources": [
+        "vinnytsia"
+      ]
+    },
+    {
+      "year": 1992,
+      "en": "Expeditions of 1991 and 1992 recorded about 300 carved stones. The researchers wrote about a local school of carving.",
+      "uk": "Експедиції 1991 і 1992 років описали близько 300 різьблених каменів. Дослідники писали про місцеву школу різьблення.",
+      "sources": [
+        "jewishgen"
+      ]
+    },
+    {
+      "year": 2025,
+      "en": "The Vinnytsia museum opened an exhibition about the stones of Sataniv.",
+      "uk": "У вінницькому музеї відкрили виставку про сатанівські камені.",
+      "sources": [
+        "vinnytsia"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The figures are carved in relief, among Baroque and Renaissance ornament. In our drawings thin light lines mark fur, leaves and feathers.",
+    "uk": "Фігури вирізано рельєфом серед орнаменту бароко й ренесансу. На наших малюнках хутро, листя й пір’я позначено тонкими світлими лініями.",
+    "sources": [
+      "vinnytsia",
+      "texty"
+    ]
+  },
+  "usage": {
+    "en": "These carvings honour the dead, and the old cemetery is a place of memory. A bear or a wolf could stand for a person’s name, and plants spoke of hope.",
+    "uk": "Це різьблення вшановує померлих, а старе кладовище є місцем пам’яті. Ведмідь чи вовк міг означати ім’я людини, а рослини говорили про надію.",
+    "sources": [
+      "texty",
+      "vinnytsia"
+    ]
+  },
+  "colors": {
+    "en": "The sources say nothing about paint, so we chose the colours of old stone. These are light grey, deep shadow, warm brown and lichen green. The second set is dark stone with light carving.",
+    "uk": "Про фарби в джерелах не згадано, тож ми взяли барви старого каменю. Це світло-сірий, глибока тінь, теплий брунатний і зелень лишайнику. Другий набір темний, зі світлим різьбленням.",
+    "sources": [
+      "vinnytsia",
+      "texty"
+    ]
+  },
+  "pen": "carve",
+  "palettes": [
+    {
+      "ground": "#d3c7a9",
+      "main": "#40372c",
+      "second": "#94592c",
+      "accent": "#f6f0de",
+      "line": "#82917a"
+    },
+    {
+      "ground": "#45443c",
+      "main": "#f0e7cd",
+      "second": "#d9973f",
+      "accent": "#1c1b17",
+      "line": "#86a3a6"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "texty",
+    "vinnytsia"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "facades",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1776,
+      "en": "The Vinnytsia museum shows a carving of a she-bear with branches from a stone of 1776. Stones in Sataniv are known from the sixteenth century.",
+      "uk": "Вінницький музей показує різьблення ведмедиці з гілками на камені 1776 року. Камені в Сатанові відомі із шістнадцятого століття.",
+      "sources": [
+        "vinnytsia",
+        "texty"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "vinnytsia",
+      "title": "Сатанів: втрачений світ стародавнього єврейського цвинтаря",
+      "english": {
+        "title": "Sataniv: the lost world of an ancient Jewish cemetery",
+        "author": "Vinnytsia Regional Museum of Local History"
+      },
+      "author": "Вінницький обласний краєзнавчий музей",
+      "year": 2025,
+      "kind": "Museum",
+      "url": "https://museum.vinnytsia.ua/exhibitions/2025/sataniv-lost-world",
+      "supports": {
+        "en": "The bear of 1776, animals, plants and their meaning, Baroque and Renaissance ornament",
+        "uk": "Ведмедиця 1776 року, звірі, рослини та їхнє значення, орнамент бароко й ренесансу"
+      }
+    },
+    {
+      "id": "texty",
+      "title": "Таємниці єврейських кладовищ",
+      "english": {
+        "title": "Secrets of Jewish cemeteries",
+        "author": "Dmytro Panair"
+      },
+      "author": "Дмитро Панаїр",
+      "year": 2013,
+      "kind": "Article",
+      "url": "https://texty.org.ua/articles/44076/Tajemnyci_jevrejskyh_kladovyshh-44076/",
+      "supports": {
+        "en": "Three hares, bears, squirrels, birds, grapes, the stone of 1576 and what the figures may mean",
+        "uk": "Три зайці, ведмеді, білки, птахи, виноград, камінь 1576 року й можливі значення фігур"
+      }
+    },
+    {
+      "id": "jewishgen",
+      "title": "Satinov, International Jewish Cemetery Project",
+      "author": "JewishGen",
+      "year": null,
+      "kind": "Website",
+      "url": "https://cdp.jewishgen.org/d4q",
+      "supports": {
+        "en": "The expeditions of 1991–1992, about 300 carved stones and the local school",
+        "uk": "Експедиції 1991–1992 років, близько 300 різьблених каменів і місцева школа"
+      }
+    },
+    {
+      "id": "centropa",
+      "title": "The power of Jewish tombstones",
+      "author": "Ruth Ellen Gruber",
+      "year": null,
+      "kind": "Article",
+      "url": "https://www.centropa.org/en/ruth-ellen-gruber/power-jewish-tombstones",
+      "supports": {
+        "en": "Three stones with three hares in Sataniv",
+        "uk": "Три камені з трьома зайцями в Сатанові"
+      }
+    },
+    {
+      "id": "focus",
+      "title": "Каменный зоопарк. Что означают рисунки на еврейских кладбищах",
+      "english": {
+        "title": "A stone zoo: what the drawings in Jewish cemeteries mean",
+        "author": "Dmytro Poliukhovych"
+      },
+      "author": "Дмитрий Полюхович",
+      "year": 2017,
+      "kind": "News",
+      "url": "https://focus.ua/society/378378/",
+      "supports": {
+        "en": "Three running hares, bears, deer and other animals on the stones of Sataniv",
+        "uk": "Три зайці в бігу, ведмеді, олені та інші звірі на каменях Сатанова"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Сатанів",
+      "english": {
+        "title": "Sataniv"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D1%82%D0%B0%D0%BD%D1%96%D0%B2",
+      "supports": {
+        "en": "The oblast and coordinates",
+        "uk": "Область і координати"
+      }
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "key": "lobna",
+  "title": {
+    "en": "Wedding loaf decorations of Lobna",
+    "uk": "Оздоби весільного короваю з Лобни",
+    "sources": [
+      "vsn",
+      "konkurent"
+    ]
+  },
+  "label": {
+    "en": "Lobna",
+    "uk": "Лобна",
+    "sources": [
+      "vsn"
+    ]
+  },
+  "craft": {
+    "en": "Ritual baking",
+    "uk": "Обрядове печиво",
+    "sources": [
+      "vsn"
+    ]
+  },
+  "region": {
+    "en": "Volyn",
+    "uk": "Волинь",
+    "sources": [
+      "vsn"
+    ]
+  },
+  "oblast": {
+    "en": "Volyn",
+    "uk": "Волинська",
+    "sources": [
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Lobna, Kamin-Kashyrskyi district, Volyn oblast",
+    "uk": "Лобна, Камінь-Каширський район, Волинська область",
+    "sources": [
+      "vsn",
+      "wiki"
+    ]
+  },
+  "lat": 51.6458,
+  "lon": 25.5681,
+  "description": {
+    "en": "Braids, coils, a pair of little birds, a sun, a moon and stars made of dough. The women of Lobna put them on a wedding loaf.",
+    "uk": "Коси, завитки, пара пташок, сонце, місяць і зірки з тіста. Такими оздобами жінки з Лобни прикрашають весільний коровай.",
+    "sources": [
+      "vsn"
+    ]
+  },
+  "history": [
+    {
+      "year": 2008,
+      "en": "Iryna Nesen published records made in villages of Middle Polissia in 1996–2002. They describe dough wound on forked twigs, small round loaves set in a ring and a decoration shaped like the sun.",
+      "uk": "Ірина Несен опублікувала записи із сіл Середнього Полісся, зроблені в 1996–2002 роках. Там описано тісто, намотане на розгалужені гілочки, калачики, викладені колом, і прикрасу, схожу на сонце.",
+      "sources": [
+        "nesen"
+      ]
+    },
+    {
+      "year": 2017,
+      "en": "Nataliia Borenko described the same twig cones and dough birds in the Zarichne and Rokytne areas of Rivne oblast. There the flowers were made from round pieces of dough cut along the edge.",
+      "uk": "Наталія Боренко описала такі самі шишки на гілочках і пташок із тіста на Зарічненщині й Рокитнівщині, що на Рівненщині. Квіти там робили з круглих шматочків тіста, надрізаних з одного боку.",
+      "sources": [
+        "borenko"
+      ]
+    },
+    {
+      "year": 2025,
+      "en": "Women of Lobna baked a wedding loaf for reporters and explained every decoration. One of them learned the work from her mother and baked for the weddings of her four sons.",
+      "uk": "Жінки з Лобни спекли весільний коровай для журналістів і пояснили кожну прикрасу. Одна з них навчилася цього від мами й пекла короваї на весілля своїм чотирьом синам.",
+      "sources": [
+        "vsn",
+        "konkurent"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The decorations are made of dough without yeast. For the cones, called shyshky, dough is wound round peeled and dried forked twigs. They are stuck into the loaf when it has baked and cooled.",
+    "uk": "Оздоби ліплять із прісного тіста. Для шишок тісто намотують на обчищені й висушені гілочки, які звуть рогачами. У коровай їх встромляють, коли він спікся й охолов.",
+    "sources": [
+      "vsn",
+      "workshop"
+    ]
+  },
+  "usage": {
+    "en": "The loaf is baked for a wedding, on the Thursday before it, and coins are hidden in the dough. The cones are given to arriving guests as an honour.",
+    "uk": "Коровай печуть на весілля, у четвер перед ним, а в тісто кладуть копійки. Шишки дають гостям, які приходять, на знак пошани.",
+    "sources": [
+      "vsn"
+    ]
+  },
+  "colors": {
+    "en": "Brown crust, golden and pale dough. We chose these colours after the bread itself, because the reports do not describe them.",
+    "uk": "Коричнева скоринка, золотисте й світле тісто. Ці кольори ми взяли від самого хліба, бо в розповідях їх не описано.",
+    "sources": [
+      "vsn"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#7f3f1b",
+      "main": "#f4dfb2",
+      "second": "#e3aa5c",
+      "accent": "#fdf2d6",
+      "line": "#cf8a42"
+    },
+    {
+      "ground": "#f6ecd2",
+      "main": "#9a4f1f",
+      "second": "#c47f34",
+      "accent": "#fffaf0",
+      "line": "#6a3413"
+    }
+  ],
+  "schemeSources": [
+    "vsn",
+    "nesen"
+  ],
+  "schemes": [
+    "Medallion",
+    "Bands",
+    "Repeat",
+    "Axis"
+  ],
+  "layout": {
+    "central": [
+      0,
+      5
+    ],
+    "edgeToEdge": true,
+    "focus": {
+      "Medallion": [
+        0,
+        5
+      ],
+      "Bands": [
+        1,
+        2
+      ],
+      "Repeat": [
+        3,
+        5
+      ],
+      "Axis": [
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "recorded",
+    "object": "gingerbread",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 2025,
+      "en": "The oldest record we found from Lobna itself is a report of November 2025. One baker learned from her mother, so the custom is older, but no date was written down. Similar loaves in other villages of Polissia were recorded in 1996–2002.",
+      "uk": "Найдавніший запис із самої Лобни, який ми знайшли, це репортаж листопада 2025 року. Одна з пекарок навчилася від мами, тож звичай давніший, але дати ніхто не записав. Схожі короваї в інших селах Полісся описали в 1996–2002 роках.",
+      "sources": [
+        "vsn",
+        "nesen"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "vsn",
+      "kind": "News",
+      "title": "Кидають копійки, щоб молоді були багаті: як на Волині випікають та прикрашають весільний коровай",
+      "english": {
+        "title": "They throw in coins so that the couple will be rich: how a wedding loaf is baked and decorated in Volyn"
+      },
+      "author": null,
+      "year": 2025,
+      "url": "https://vsn.ua/news/day-bozhe-dizhdati-sche-y-sobi-korovay-vbirati-traditsiya-vipikannya-ta-prikrashannya-vesilnogo-hliba-na-volini-72773",
+      "supports": {
+        "en": "Women of Lobna name the decorations: cones, horns, birds, moon and sun, flowers, a braid and little stars",
+        "uk": "Жінки з Лобни називають оздоби: шишки, роги, птахи, місяць і сонце, квіти, косичка, зірочки"
+      }
+    },
+    {
+      "id": "konkurent",
+      "kind": "News",
+      "title": "Як на Волині випікають та прикрашають коровай за старовинними обрядами (відео)",
+      "english": {
+        "title": "How a wedding loaf is baked and decorated by old rites in Volyn (video)"
+      },
+      "author": null,
+      "year": 2025,
+      "url": "https://konkurent.ua/publication/167059/yak-na-volini-vipikaut-ta-prikrashaut-korovay-video/",
+      "supports": {
+        "en": "The same story of Lobna, retold from the public broadcaster",
+        "uk": "Та сама історія з Лобни, переказана за Суспільним"
+      }
+    },
+    {
+      "id": "nesen",
+      "kind": "Article",
+      "title": "Весільний ритуал Середнього Полісся: традиційна структура та реліктові форми (середина ХІХ–ХХ ст.)",
+      "english": {
+        "title": "The wedding ritual of Middle Polissia: traditional structure and relict forms (mid-19th to 20th century)",
+        "author": "Iryna Nesen"
+      },
+      "author": "Ірина Несен",
+      "year": 2008,
+      "url": "https://clio.lnu.edu.ua/wp-content/uploads/2016/01/10-9.pdf",
+      "supports": {
+        "en": "Pages 299–301: twig cones, a ring of small loaves, a sun-like decoration, a pair of birds and a braid round the edge",
+        "uk": "Сторінки 299–301: шишки на гілочках, коло калачиків, прикраса у вигляді сонця, пара пташок і коса по краю"
+      }
+    },
+    {
+      "id": "borenko",
+      "kind": "Article",
+      "title": "Поліський хліб: обрядові дії, правила і заборони",
+      "english": {
+        "title": "The bread of Polissia: ritual actions, rules and prohibitions",
+        "author": "Nataliia Borenko"
+      },
+      "author": "Наталія Боренко",
+      "year": 2017,
+      "url": "https://periodicals.karazin.ua/uahistory/article/download/9762/10773",
+      "supports": {
+        "en": "Pages 84–85: cones of thin dough strips, birds, a round braid and dough flowers",
+        "uk": "Сторінки 84–85: шишки з тонких смужок тіста, пташки, кругла коса й квіти з тіста"
+      }
+    },
+    {
+      "id": "workshop",
+      "kind": "Website",
+      "title": "Етнографічна майстерня: «Традиції виготовлення Волинського короваю»",
+      "english": {
+        "title": "Ethnographic workshop “Traditions of making the Volyn wedding loaf”"
+      },
+      "author": null,
+      "year": 2024,
+      "url": "https://vcolnuft.volyn.ua/etnografichna-majsternya-tradytsiyi-vygotovlennya-volynskogo-korovayu/",
+      "supports": {
+        "en": "Decorations of dough without yeast on a Volyn wedding loaf",
+        "uk": "Оздоби з прісного тіста на волинському короваї"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Лобна",
+      "english": {
+        "title": "Lobna"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B1%D0%BD%D0%B0",
+      "supports": {
+        "en": "Where the village is",
+        "uk": "Де розташоване село"
+      }
+    }
+  ]
+}

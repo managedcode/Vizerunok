@@ -1,0 +1,217 @@
+{
+  "key": "sova-horn",
+  "title": {
+    "en": "Carved Cossack powder flasks of Zaporizhzhia",
+    "uk": "Різьблені козацькі порохівниці Запорожжя",
+    "sources": [
+      "zprz",
+      "zubenko"
+    ]
+  },
+  "label": {
+    "en": "Powder flask",
+    "uk": "Порохівниця",
+    "sources": [
+      "zprz"
+    ]
+  },
+  "craft": {
+    "en": "Carving on horn",
+    "uk": "Різьблення по рогу",
+    "sources": [
+      "zprz",
+      "zubenko"
+    ]
+  },
+  "region": {
+    "en": "Lower Dnipro",
+    "uk": "Нижня Наддніпрянщина",
+    "sources": [
+      "zprz"
+    ]
+  },
+  "oblast": {
+    "en": "Zaporizhzhia",
+    "uk": "Запорізька",
+    "sources": [
+      "zprz"
+    ]
+  },
+  "place": {
+    "en": "Zaporizhzhia",
+    "uk": "Запоріжжя",
+    "sources": [
+      "zprz"
+    ]
+  },
+  "lat": 47.86,
+  "lon": 35.07,
+  "description": {
+    "en": "A sun, birds, flowers and rows of small teeth cut into horn and darkened with soot. Cossacks carried their gunpowder in such flasks. One of them was cut in 1749 and bears its owner’s name, Dynys Sova.",
+    "uk": "Сонце, птахи, квіти й ряди дрібних зубчиків, вирізані на розі й затемнені сажею. У таких порохівницях козаки носили порох. На одній вирізано 1749 рік та ім’я власника, Диниса Сови.",
+    "sources": [
+      "zprz"
+    ]
+  },
+  "history": [
+    {
+      "year": 1700,
+      "en": "The Cossack Mykyta Zubenko made a flask from a forked horn at the Zaporizhian Sich. The date on it is 10 March.",
+      "uk": "Козак Микита Зубенко зробив на Запорозькій Січі порохівницю з розгалуженого рогу. На ній стоїть дата 10 березня.",
+      "sources": [
+        "zubenko"
+      ]
+    },
+    {
+      "year": 1749,
+      "en": "Dynys Sova’s flask was made. It shows a sun, plants, birds and a church. The article does not say where it was cut.",
+      "uk": "Зроблено порохівницю Диниса Сови. На ній сонце, рослини, птахи й церква. Де її різьбили, у статті не сказано.",
+      "sources": [
+        "zprz"
+      ]
+    },
+    {
+      "year": 2026,
+      "en": "Ihor Saienko of the Khortytsia reserve told about its ten flasks. Three horn ones are of the eighteenth century.",
+      "uk": "Ігор Саєнко із заповідника «Хортиця» розповів про десять тамтешніх порохівниць. Три рогові походять із вісімнадцятого століття.",
+      "sources": [
+        "zprz",
+        "tv5"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The design was cut into the horn of a deer, elk or saiga. Soot or crushed charcoal with oil was rubbed into the cuts, so the lines turned dark.",
+    "uk": "Візерунок вирізали на розі оленя, лося чи сайгака. У прорізи втирали сажу або товчене вугілля з олією, і лінії темнішали.",
+    "sources": [
+      "zprz",
+      "tv5"
+    ]
+  },
+  "usage": {
+    "en": "A large flask held the store of powder, and a small one, called a natruska, was carried beside it. Horn kept out damp better than wood, leather or clay.",
+    "uk": "У великій порохівниці тримали запас пороху, а поруч носили ще малу, натруску. Ріг краще захищав порох від вологи, ніж дерево, шкіра чи глина.",
+    "sources": [
+      "zprz",
+      "tv5"
+    ]
+  },
+  "colors": {
+    "en": "Polished yellow horn, black soot and worn brown. The second set is dark horn with light cuts.",
+    "uk": "Полірований жовтий ріг, чорна сажа й потерте брунатне. Другий набір, темний ріг зі світлими прорізами.",
+    "sources": [
+      "zprz",
+      "zubenko"
+    ]
+  },
+  "pen": "carve",
+  "palettes": [
+    {
+      "ground": "#e3c484",
+      "main": "#2a1f18",
+      "second": "#964a1c",
+      "accent": "#fdf4da",
+      "line": "#7d8878"
+    },
+    {
+      "ground": "#2e2620",
+      "main": "#f3e2b8",
+      "second": "#d08a3c",
+      "accent": "#0b0807",
+      "line": "#8a9298"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "zprz",
+    "zubenko"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "wood",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1700,
+      "en": "A horn flask in the National Museum of Decorative Arts of Ukraine is dated 10 March 1700. It has a plant garland and was made at the Zaporizhian Sich. The flask of Dynys Sova is dated 1749.",
+      "uk": "Рогова порохівниця в Національному музеї декоративного мистецтва України має дату 10 березня 1700 року. На ній рослинна гірлянда, а зроблено її на Запорозькій Січі. Порохівниця Диниса Сови датована 1749 роком.",
+      "sources": [
+        "zubenko",
+        "zprz"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "zubenko",
+      "title": "Порохівниця",
+      "english": {
+        "title": "Powder flask",
+        "author": "National Museum of Decorative Arts of Ukraine"
+      },
+      "author": "Національний музей декоративного мистецтва України",
+      "year": 1700,
+      "kind": "Museum",
+      "url": "https://artsandculture.google.com/asset/%D0%9F%D0%BE%D1%80%D0%BE%D1%85%D1%96%D0%B2%D0%BD%D0%B8%D1%86%D1%8F/lQHbPl556BabPQ?hl=uk",
+      "supports": {
+        "en": "The flask by Mykyta Zubenko, 10 March 1700, with plant ornament and a garland",
+        "uk": "Порохівниця Микити Зубенка, 10 березня 1700 року, з рослинним орнаментом і гірляндою"
+      }
+    },
+    {
+      "id": "zprz",
+      "title": "Поєднання пороху і мистецтва: запорізькі музейники розповіли, як козаки прикрашали свої порохівниці",
+      "english": {
+        "title": "Gunpowder and art: Zaporizhzhia museum workers told how Cossacks decorated their powder flasks"
+      },
+      "author": null,
+      "year": 2026,
+      "kind": "News",
+      "url": "https://zprz.city/news/view/poednannya-porohu-i-mistetstva-zaporizki-muzejniki-rozpovili-yak-kozaki-prikrashali-svoi-porohivnitsi-foto",
+      "supports": {
+        "en": "The flask of Dynys Sova, the collection of the reserve, horn, soot and kinds of ornament",
+        "uk": "Порохівниця Диниса Сови, збірка заповідника, ріг, сажа та види орнаменту"
+      }
+    },
+    {
+      "id": "tv5",
+      "title": "Поєднання пороху і мистецтва: запорізькі музейники розповіли, як козаки прикрашали свої порохівниці (фото)",
+      "english": {
+        "title": "Gunpowder and art: Zaporizhzhia museum workers told how Cossacks decorated their powder flasks (photo)"
+      },
+      "author": null,
+      "year": 2026,
+      "kind": "News",
+      "url": "https://tv5.zp.ua/poiednannia-porohy-i-mistectva-zaporizki-myzeiniki-rozpovili-iak-kozaki-prikrashali-svoi-porohivnici-foto/",
+      "supports": {
+        "en": "The same account of the reserve’s flasks on another news site",
+        "uk": "Та сама розповідь про порохівниці заповідника на іншому сайті новин"
+      }
+    },
+    {
+      "id": "pryluky",
+      "title": "Порохівниця-натруска козацька",
+      "english": {
+        "title": "Cossack powder flask, natruska",
+        "author": "V. I. Maslov Museum of Local History, Pryluky"
+      },
+      "author": "Прилуцький краєзнавчий музей імені В. І. Маслова",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://chernihiv.ua.museum-digital.org/object/52672",
+      "supports": {
+        "en": "An antler flask of the seventeenth century with many-sided figures and a falcon",
+        "uk": "Порохівниця сімнадцятого століття з рогу, з багатогранними фігурами й соколом"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+“Lviv” · Belts, fingers and maidens on the eggs of Zhovkva
+Historical pattern · Villages of the old Zhovkva county, among them Turynka, Krekhiv and Prystan
+
+A list of 27 questions about Easter eggs was printed in newspapers and 200 copies were sent out. Korduba received 37 answers and also visited villages himself. The study was printed in Lviv. It notes that in some villages near Zhovkva the custom was already fading. A priest from Artasiv in Zhovkva county gave seven eggs to a Lviv museum. They had flowers copied from kerchiefs, a newer fashion than the figures shown here.
+The figures are drawn with melted wax. Around Zhovkva the writing tool was called “kulka” or “didyk”. The egg goes from yellow dye to red and then to black. In Turynka “zelenytsia”, a kind of cypress, was added to the yellow dye.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Maidens (pannamy). Hatched bells with curled hems stand in a row, with twigs between them. A saw line runs above and below.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #17130f, the main colours are #fbf0d2 and #eeb02a, with #cf281c for accents and #fbf0d2 for outlines.
+Traditional palette · Older eggs stayed red, with a white and yellow drawing. By the 1890s black ground prevailed, with white, yellow and red. We show both.
+Colour check in five views passed. Minimum contrast 16.06∶1, minimum OKLab distance 0.166.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school zhovkva-korduba --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://file.lib.in.ua/pdf/korduba-myron-pysanky-na-halytskii-volyni.pdf#page=20
+https://archive.org/details/etmol0gi
+https://pysanky.info/Sokal/Korduba.html
+https://nz.lviv.ua/archiv/2024-5/24.pdf
+https://photo-lviv.in.ua/lviv-misto-pysanky-abo-unikalnyj-artefakt-ukrayinskoyi-kultury/
+https://unwla.org/media/magazine/our-life/199x/1999-04-april-magazine-Our-Life.pdf
+https://uk.wikipedia.org/wiki/%D0%96%D0%BE%D0%B2%D0%BA%D0%B2%D0%B0

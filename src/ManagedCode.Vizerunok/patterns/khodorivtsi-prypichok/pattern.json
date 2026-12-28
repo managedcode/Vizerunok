@@ -1,0 +1,207 @@
+{
+  "key": "khodorivtsi-prypichok",
+  "title": {
+    "en": "Easter stoves and beams of Khodorivtsi",
+    "uk": "Великодні печі та сволоки Ходорівців",
+    "sources": [
+      "podolyanin"
+    ]
+  },
+  "label": {
+    "en": "Khodorivtsi flowers",
+    "uk": "Ходорівецькі квітки",
+    "sources": [
+      "podolyanin"
+    ]
+  },
+  "craft": {
+    "en": "House painting",
+    "uk": "Хатній розпис",
+    "sources": [
+      "podolyanin",
+      "esu"
+    ]
+  },
+  "region": {
+    "en": "Podillia",
+    "uk": "Поділля",
+    "sources": [
+      "history"
+    ]
+  },
+  "oblast": {
+    "en": "Khmelnytskyi",
+    "uk": "Хмельницька",
+    "sources": [
+      "podolyanin"
+    ]
+  },
+  "place": {
+    "en": "Khodorivtsi, Khmelnytskyi oblast",
+    "uk": "Ходорівці, Хмельницька область",
+    "sources": [
+      "podolyanin"
+    ]
+  },
+  "lat": 48.596,
+  "lon": 26.526,
+  "description": {
+    "en": "Thin green stems with curls, blue and red flowers, berries and doves. Girls painted them on the stove, the walls and the ceiling beam for Easter.",
+    "uk": "Тонкі зелені стебла із завитками, сині й червоні квітки, ягоди та голуби. Дівчата малювали їх на печі, стінах і сволоку до Великодня.",
+    "sources": [
+      "podolyanin"
+    ]
+  },
+  "history": [
+    {
+      "year": 1926,
+      "en": "Mariia Shchepotieva came to Khodorivtsi in the autumn and again in the spring of 1927. She wrote down how the girls mixed paints and in what order they painted.",
+      "uk": "Восени до Ходорівців приїхала Марія Щепотьєва, а навесні 1927 року вона побувала там знову. Дослідниця записала, як дівчата розводили фарби й у якому порядку малювали.",
+      "sources": [
+        "podolyanin"
+      ]
+    },
+    {
+      "year": 1928,
+      "en": "Her book on the painted houses of Khodorivtsi was printed in Kyiv. A large history of Ukrainian decorative art still draws on it.",
+      "uk": "У Києві вийшла її праця про розписи хат у Ходорівцях. На неї й досі спирається велика історія декоративного мистецтва України.",
+      "sources": [
+        "podolyanin",
+        "history"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Powder paints were mixed with milk and egg, and each colour had its own brush. First came the long wavy stem, then the shoots, then all the blue flowers and after them the red ones. Berries were dabbed with a finger. A room took about half a day.",
+    "uk": "Порошкові фарби розводили молоком і яйцем, для кожної був свій пензлик. Спершу вели довге хвилясте стебло, далі пагони, потім усі сині квітки, а за ними червоні. Ягоди ставили пальцем. На розпис ішло пів дня.",
+    "sources": [
+      "podolyanin",
+      "history"
+    ]
+  },
+  "usage": {
+    "en": "Most girls painted for Easter. Those who were late finished for Trinity, Christmas or the village feast. The flowers were renewed every year. Shchepotieva noted that the villagers saw no hidden signs in them.",
+    "uk": "Більшість дівчат малювали на Великдень. Хто не встиг, домальовував на Трійцю, на Різдво чи до храмового свята. Квітки поновлювали щороку. Щепотьєва зазначила, що таємних знаків у них селяни не бачили.",
+    "sources": [
+      "podolyanin"
+    ]
+  },
+  "colors": {
+    "en": "Red, green and blue, seldom yellow, with no more than three colours on one branch. The ground was whitewash, and a stove was sometimes made light blue with laundry blue. The hearth ledge itself was yellow or grey with a red clay edge.",
+    "uk": "Червоне, зелене й синє, зрідка жовте, на одній гілці не більш як три кольори. Тло біле, а піч інколи робили світло-блакитною від синьки. Сам припічок був жовтий або сірий, із червоним глиняним краєм.",
+    "sources": [
+      "podolyanin"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#cadfea",
+      "main": "#ad2c1c",
+      "second": "#214a90",
+      "accent": "#f2c95c",
+      "line": "#2f6140"
+    },
+    {
+      "ground": "#f6f4ea",
+      "main": "#b93220",
+      "second": "#27549b",
+      "accent": "#e4ac33",
+      "line": "#44784a"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "podolyanin"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "stoves",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1928,
+      "en": "Shchepotieva's book about this village came out in 1928, after field trips in 1926 and 1927. We read it through a detailed newspaper retelling, not in the original.",
+      "uk": "Праця Щепотьєвої про це село вийшла 1928 року, після поїздок 1926 і 1927 років. Ми читали її в докладному газетному переказі, а не в оригіналі.",
+      "sources": [
+        "podolyanin",
+        "history"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "podolyanin",
+      "title": "Про веселі великодні хати на Кам’янеччині",
+      "english": {
+        "title": "The merry Easter houses of the Kamianets area",
+        "author": "Iryna Pustynnikova"
+      },
+      "author": "Ірина Пустиннікова",
+      "year": 2024,
+      "kind": "News",
+      "url": "https://podolyanin.com.ua/culture/70127/",
+      "supports": {
+        "en": "A retelling of the 1928 study of Khodorivtsi: Easter, paints, order of work, flowers, berries, doves, the beam, the stove and the hearth ledge",
+        "uk": "Переказ дослідження Ходорівців 1928 року: Великдень, фарби, порядок роботи, квіти, ягоди, голуби, сволок, піч і припічок"
+      }
+    },
+    {
+      "id": "history",
+      "title": "Історія декоративного мистецтва України, том 4, розділ «Хатнє малювання»",
+      "english": {
+        "title": "History of the Decorative Art of Ukraine, volume 4, chapter on house painting",
+        "author": "Maksym Rylskyi Institute of Art Studies, Folklore and Ethnology"
+      },
+      "author": "Інститут мистецтвознавства, фольклористики та етнології імені Максима Рильського",
+      "year": 2011,
+      "kind": "Book",
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=376",
+      "supports": {
+        "en": "House painting of Podillia, the order in which a branch was painted, with a reference to Shchepotieva (page 272)",
+        "uk": "Хатнє малювання Поділля, порядок малювання гілки з посиланням на Щепотьєву (сторінка 272)"
+      }
+    },
+    {
+      "id": "zaxid",
+      "title": "Квіти, хмелики, вази: як оздоблювали хати Поділля",
+      "english": {
+        "title": "Flowers, hop shoots and vases, how the houses of Podillia were decorated",
+        "author": "Iryna Kovalenko"
+      },
+      "author": "Ірина Коваленко",
+      "year": 2024,
+      "kind": "News",
+      "url": "https://zaxid.net/yak_ozdoblyuvali_hati_podillya_n1587710",
+      "supports": {
+        "en": "How houses of Podillia were painted, paints, painted stoves and beams",
+        "uk": "Як розписували хати Поділля, фарби, мальовані печі та сволоки"
+      }
+    },
+    {
+      "id": "esu",
+      "title": "Настінний розпис",
+      "english": {
+        "title": "Wall painting, Encyclopedia of Modern Ukraine",
+        "author": "Natalia Studenets"
+      },
+      "author": "Наталя Студенець",
+      "year": 2020,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-70767",
+      "supports": {
+        "en": "Wall painting in Ukraine and its regions",
+        "uk": "Настінний розпис в Україні та його осередки"
+      }
+    }
+  ]
+}

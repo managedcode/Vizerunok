@@ -1,0 +1,268 @@
+{
+  "key": "turiisk-straw",
+  "title": {
+    "en": "Turiisk straw plaiting",
+    "uk": "Турійське соломоплетіння",
+    "sources": [
+      "list",
+      "vsn"
+    ]
+  },
+  "label": {
+    "en": "Turiisk straw",
+    "uk": "Турійська солома",
+    "sources": [
+      "list",
+      "vsn"
+    ]
+  },
+  "craft": {
+    "en": "Straw plaiting",
+    "uk": "Соломоплетіння",
+    "sources": [
+      "list",
+      "vsn"
+    ]
+  },
+  "region": {
+    "en": "Volyn",
+    "uk": "Волинь",
+    "sources": [
+      "list",
+      "vsn"
+    ]
+  },
+  "oblast": {
+    "en": "Volyn",
+    "uk": "Волинська",
+    "sources": [
+      "list",
+      "vsn"
+    ]
+  },
+  "place": {
+    "en": "Tulychiv, Kupychiv and Turiisk, Volyn oblast",
+    "uk": "Туличів, Купичів і Турійськ, Волинська область",
+    "sources": [
+      "list",
+      "vsn"
+    ]
+  },
+  "lat": 51.09,
+  "lon": 24.53,
+  "description": {
+    "en": "Golden straw plaited into braids, suns, bells, horses and sheaves. Around Turiisk one old man kept the craft going, and now children learn it at school.",
+    "uk": "Золота солома, сплетена в косички, сонечка, дзвоники, коників і снопи. На Турійщині ремесло зберіг один майстер, а тепер його вчать діти у школі.",
+    "sources": [
+      "vsn",
+      "nte",
+      "museum"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "In the late 1930s and in the 1940s village homes around Turiisk still had straw boxes, straw barrels for grain and straw spiders under the ceiling. This was written down only in 2022.",
+      "uk": "Наприкінці 1930-х і в 1940-х у хатах на Турійщині ще були солом’яні шкатулки, діжки для зерна й павуки під стелею. Записали це аж 2022 року.",
+      "sources": [
+        "vsn"
+      ]
+    },
+    {
+      "year": 1984,
+      "en": "Mariia Kravchuk saw a shining straw box on a bus, found the man who had made it and learned from him. He was Oleksandr Koptiuk, born in 1916 in the village of Kustychi.",
+      "uk": "Марія Кравчук побачила в автобусі блискучу солом’яну скриньку, розшукала діда, який її сплів, і навчилася в нього. Це був Олександр Коптюк, 1916 року народження, із села Кустичі.",
+      "sources": [
+        "nte",
+        "vsn"
+      ]
+    },
+    {
+      "year": 2008,
+      "en": "A museum of straw art called “Straw Wonder” opened at the school in Kupychiv.",
+      "uk": "У школі в Купичеві відкрили музей солом’яного мистецтва «Солом’яне диво».",
+      "sources": [
+        "museum",
+        "nte"
+      ]
+    },
+    {
+      "year": 2022,
+      "en": "Straw plaiting of the Turiisk community was added to the national list of intangible cultural heritage as number 41.",
+      "uk": "Соломоплетіння Турійської громади внесли до Національного переліку нематеріальної культурної спадщини під номером 41.",
+      "sources": [
+        "list",
+        "vsn"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Straw is cut between the knots and sorted by thickness. It is soaked in hot water, so that it bends and does not break, and then plaited, sometimes split into thin strips first.",
+    "uk": "Солому розрізають на колінця й сортують за товщиною. Потім розпарюють у гарячій воді, щоб гнулася й не ламалася, і плетуть. Інколи її спершу розщеплюють на тонкі смужки.",
+    "sources": [
+      "museum"
+    ]
+  },
+  "usage": {
+    "en": "Boxes, barrels, hats, bags, rattles and other toys. For Christmas people make straw spiders and the didukh, a festive sheaf that stands in the corner of honour on Christmas Eve.",
+    "uk": "Шкатулки, діжки, капелюхи, торбинки, брязкальця та інші іграшки. На Різдво роблять солом’яних павуків і дідуха, святковий сніп, який на Святвечір ставлять на покуті.",
+    "sources": [
+      "vsn",
+      "nte",
+      "esu"
+    ]
+  },
+  "colors": {
+    "en": "The colour of ripe straw, from pale gold to amber. The blue ground and the red flowers are our choice, so that the straw shines.",
+    "uk": "Колір стиглої соломи, від блідого золота до бурштину. Синє тло й червоні квіти вибрали ми, щоб солома сяяла.",
+    "sources": [
+      "nte",
+      "museum"
+    ]
+  },
+  "pen": "cut",
+  "palettes": [
+    {
+      "ground": "#1d3f78",
+      "main": "#f2cd63",
+      "second": "#cf8f2c",
+      "accent": "#fff4cd",
+      "line": "#d8452b"
+    },
+    {
+      "ground": "#7a1f24",
+      "main": "#f4d16a",
+      "second": "#d4943a",
+      "accent": "#fff3cf",
+      "line": "#f3e2c2"
+    }
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat",
+    "Axis"
+  ],
+  "schemeSources": [
+    "vsn",
+    "museum"
+  ],
+  "layout": {
+    "central": [
+      0
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0
+      ],
+      "Bands": [
+        1,
+        4
+      ],
+      "Repeat": [
+        2,
+        4
+      ],
+      "Axis": [
+        3
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "recorded",
+    "object": "wood",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1949,
+      "en": "Straw boxes, barrels, spiders and sheaves of the late 1930s and the 1940s are described from memory in a text of 2022. An article of 2019 also tells of the straw boxes made by Oleksandr Koptiuk. We have not found an older dated piece or photograph.",
+      "uk": "Солом’яні шкатулки, діжки, павуків і дідухів кінця 1930-х і 1940-х описано зі спогадів у тексті 2022 року. Про солом’яні скриньки Олександра Коптюка розповідає і стаття 2019 року. Давнішої датованої речі чи світлини ми не знайшли.",
+      "sources": [
+        "vsn",
+        "nte"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "vsn",
+      "title": "Волинське соломоплетіння внесли до культурної спадщини України",
+      "english": {
+        "title": "Straw Plaiting of Volyn Added to the Cultural Heritage of Ukraine"
+      },
+      "author": null,
+      "year": 2022,
+      "kind": "News",
+      "url": "https://vsn.ua/news/volinske-solomopletinnya-vnesli-do-kulturnoyi-spadschini-ukrayini-7443",
+      "supports": {
+        "en": "Straw things of the late 1930s and 1940s, Oleksandr Koptiuk, the circle, angels, bells and horse",
+        "uk": "Солом’яні речі кінця 1930-х і 1940-х, Олександр Коптюк, коло, ангелики, дзвоники й коник"
+      }
+    },
+    {
+      "id": "list",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+      "english": {
+        "title": "National List of Elements of the Intangible Cultural Heritage of Ukraine",
+        "author": "Ministry of Culture and Information Policy of Ukraine"
+      },
+      "author": "Міністерство культури та інформаційної політики України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=12",
+      "supports": {
+        "en": "Entry 41, order of 25 July 2022: Kupychiv, Tulychiv, Turiisk",
+        "uk": "Позиція 41, наказ від 25 липня 2022 року: Купичів, Туличів, Турійськ"
+      }
+    },
+    {
+      "id": "nte",
+      "title": "Солом’яна королева",
+      "english": {
+        "title": "The Straw Queen",
+        "author": "Dmytro Pozhodzhuk"
+      },
+      "author": "Дмитро Пожоджук",
+      "year": 2019,
+      "kind": "Article",
+      "url": "https://nte.etnolog.org.ua/uploads/2019/1/publications/81.pdf",
+      "supports": {
+        "en": "How Mariia Kravchuk learned from Oleksandr Koptiuk, boxes, birds, animals, sheaves, pp. 81–83",
+        "uk": "Як Марія Кравчук навчалася в Олександра Коптюка, скриньки, птахи, тварини, дідухи, с. 81–83"
+      }
+    },
+    {
+      "id": "museum",
+      "title": "Від дідухів до закордонних шедеврів: чим дивує музей солом’яного мистецтва на Волині",
+      "english": {
+        "title": "From Didukhs to Foreign Masterpieces: the Museum of Straw Art in Volyn"
+      },
+      "author": null,
+      "year": 2026,
+      "kind": "News",
+      "url": "https://vsn.ua/news/muzey-solomyanogo-mistetstva-solomyane-divo-93184",
+      "supports": {
+        "en": "The museum in Kupychiv, how straw is prepared",
+        "uk": "Музей у Купичеві, як готують солому"
+      }
+    },
+    {
+      "id": "esu",
+      "title": "Кравчук Іван",
+      "english": {
+        "title": "Kravchuk Ivan",
+        "author": "Z. Krakovetska"
+      },
+      "author": "З. А. Краковецька",
+      "year": 2014,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-2602",
+      "supports": {
+        "en": "A straw master from Tulychiv: rattles, sheaves, Christmas toys, rye straw",
+        "uk": "Майстер соломоплетіння з Туличева: брязкальця, дідухи, ялинкові прикраси, житня солома"
+      }
+    }
+  ]
+}

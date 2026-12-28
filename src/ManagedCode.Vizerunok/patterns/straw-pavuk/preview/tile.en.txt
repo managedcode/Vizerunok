@@ -1,0 +1,28 @@
+“Lviv” · Straw spider
+Historical pattern · Zhytomyr
+The tradition was written down in 1949.
+
+Nobody knows for sure how old the custom is. Some scholars place it at the end of the 19th and the beginning of the 20th century and link the earliest known spiders with Polissia. In neighbouring Volyn straw spiders hung in village homes in the late 1930s and in the 1940s. This was written down in 2022. Oleksii Pshenychniuk began to teach children straw plaiting in Zhytomyr. He grows the straw himself. Straw spiders and a straw star were shown in the renewed museum “Artistic Polissia” at the university in Zhytomyr.
+Straws of equal length are strung on a thread. Twelve of them make a double pyramid. Small pyramids are hung from the corners of a big one. In the old days horsehair was used in place of thread.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Four-pointed star. Four straws make a square, and a triangle stands on each side. This star is the first step of a spider, before it is folded into a pyramid.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #8a1b20, the main colours are #f5cf66 and #d08f35, with #fff0bf for accents and #fdf5e2 for outlines.
+Traditional palette · Straw gold with darker straws inside and light thread knots. The deep red ground is our choice, for a festive mood.
+Colour check in five views passed. Minimum contrast 5.65∶1, minimum OKLab distance 0.090.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school straw-pavuk --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://localhistory.org.ua/texts/statti/rizdvianii-tkach/
+https://subota.online/rizdvianyi-pavuk-zi-solomy-zhytomyr/
+https://folkart.kiev.ua/maister-klasy/yak-zrobyty-pavuka-zi-solomy/
+https://times.zt.ua/solom-iani-pavuky-baklushi-hendziur-ta-kerohaz-u-zhytomyri-vidnovyly-turystychnyy-muzey-mystetske-polissia-foto/
+https://spadok.org.ua/narodni-zvychayi-i-obryady/rizdvyani-prykrasy-ukrayintsiv-solom-yanyy-pavuk-goluby-yizhachky
+https://vsn.ua/news/volinske-solomopletinnya-vnesli-do-kulturnoyi-spadschini-ukrayini-7443
+https://uk.wikipedia.org/wiki/%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B0%D0%B2%D1%83%D0%BA

@@ -1,0 +1,250 @@
+{
+  "key": "iza-wicker",
+  "title": {
+    "en": "Iza wickerwork",
+    "uk": "Ізянське лозоплетіння",
+    "sources": [
+      "list",
+      "haiova"
+    ]
+  },
+  "label": {
+    "en": "Iza wicker",
+    "uk": "Ізянська лоза",
+    "sources": [
+      "list",
+      "haiova"
+    ]
+  },
+  "craft": {
+    "en": "Wickerwork",
+    "uk": "Лозоплетіння",
+    "sources": [
+      "list",
+      "haiova"
+    ]
+  },
+  "region": {
+    "en": "Transcarpathia",
+    "uk": "Закарпаття",
+    "sources": [
+      "haiova",
+      "esu"
+    ]
+  },
+  "oblast": {
+    "en": "Zakarpattia",
+    "uk": "Закарпатська",
+    "sources": [
+      "list",
+      "haiova"
+    ]
+  },
+  "place": {
+    "en": "Iza, Zakarpattia oblast",
+    "uk": "Іза, Закарпатська область",
+    "sources": [
+      "list",
+      "haiova"
+    ]
+  },
+  "lat": 48.21,
+  "lon": 23.33,
+  "description": {
+    "en": "Willow rods go over and under one another and make a wall, a flower, a little window or lace. In the village of Iza whole families weave baskets.",
+    "uk": "Вербові прутики лягають один на один і творять стінку, квітку, віконце або мереживо. У селі Іза кошики плетуть цілими родинами.",
+    "sources": [
+      "haiova",
+      "esu"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The craft spread through Iza at the end of the 19th century. People wove what the house needed: baskets, cradles, spoon racks.",
+      "uk": "Ремесло поширилося в Ізі наприкінці 19 століття. Плели те, що треба в господі: коші, колиски, ложечники.",
+      "sources": [
+        "haiova",
+        "hub"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Until the 1940s baskets were plain, only now and then tinted brown with lime. In the 1940s weavers began to use bright dyes and to weave a raised lace pattern along the top.",
+      "uk": "До 1940-х кошики були однотонні, хіба що інколи лозу підфарбовували вапном на коричневе. У 1940-х майстри почали фарбувати її яскравіше й виплітати вгорі рельєфне мереживо.",
+      "sources": [
+        "haiova"
+      ]
+    },
+    {
+      "year": 2022,
+      "en": "Wickerwork of Iza was added to the national list of intangible cultural heritage as number 36.",
+      "uk": "Лозоплетіння Ізи внесли до Національного переліку нематеріальної культурної спадщини під номером 36.",
+      "sources": [
+        "list"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "A basket starts from a small cross of rods. The base grows round it, then the rods are turned up and the wall is woven. Weaves have names: little windows, in teeth, in bone, in circles, a cord.",
+    "uk": "Кошик починають із маленького хрестика з прутів. Довкола нього росте денце, потім прути загинають угору й заплітають стінку. Плетіння мають назви: «віконці», «в зубці», «в кістку», «в кружки», «мотузок».",
+    "sources": [
+      "haiova",
+      "esu"
+    ]
+  },
+  "usage": {
+    "en": "Baskets for the harvest, fish, bread and firewood, cradles, furniture, toys. Baskets for Easter are a separate, dressy kind, and before the feast they are sold in Kyiv too.",
+    "uk": "Кошики для врожаю, риби, хліба й дров, колиски, меблі, іграшки. Окремий, ошатний різновид — великодні кошики. Перед святом їх продають навіть у Києві.",
+    "sources": [
+      "haiova"
+    ]
+  },
+  "colors": {
+    "en": "Rods cut in summer are pale yellow, boiled autumn rods are brown. Dyes add dark red, ginger and brown. The green ground is ours, like a willow bank.",
+    "uk": "Літня лоза світло-жовта, варена осіння — коричнева. Барвники додають бордового, рудого й коричневого. Зелене тло додали ми, воно наче вербовий берег.",
+    "sources": [
+      "haiova"
+    ]
+  },
+  "pen": "cut",
+  "palettes": [
+    {
+      "ground": "#1c4a39",
+      "main": "#ecc774",
+      "second": "#b0692c",
+      "accent": "#fff2cc",
+      "line": "#d0452a"
+    },
+    {
+      "ground": "#5a1e1c",
+      "main": "#efca7c",
+      "second": "#c07a35",
+      "accent": "#fff2cf",
+      "line": "#8fb37a"
+    }
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat",
+    "Axis"
+  ],
+  "schemeSources": [
+    "haiova",
+    "esu"
+  ],
+  "layout": {
+    "central": [
+      0
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0
+      ],
+      "Bands": [
+        1
+      ],
+      "Repeat": [
+        2,
+        4
+      ],
+      "Axis": [
+        3
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "recorded",
+    "object": "wood",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1949,
+      "en": "Coloured rods and the lace pattern of the 1940s are described by the ethnologist Yevheniia Haiova in 2019. We have not found an older dated basket or picture of the pattern.",
+      "uk": "Кольорову лозу й мереживне плетіння 1940-х описала етнологиня Євгенія Гайова 2019 року. Давнішого датованого кошика чи зображення візерунка ми не знайшли.",
+      "sources": [
+        "haiova"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "haiova",
+      "title": "Етнодизайн – важливий засіб самовираження та самоідентифікації сучасної етнокультури в матеріальному світі людини",
+      "english": {
+        "title": "Ethnic Design as an Important Means of Self-Expression and Self-Identification of Modern Ethnic Culture",
+        "author": "Yevheniia Haiova"
+      },
+      "author": "Євгенія Гайова",
+      "year": 2019,
+      "kind": "Article",
+      "url": "https://mue.etnolog.org.ua/uploads/2019/18_21/pdf/122.pdf",
+      "supports": {
+        "en": "Beginnings of the craft, plain and dyed rods, lace weave of the 1940s, the cross in the base, Easter baskets, pp. 122–129",
+        "uk": "Початки ремесла, проста й фарбована лоза, мереживо 1940-х, хрестик у денці, великодні кошики, с. 122–129"
+      }
+    },
+    {
+      "id": "esu",
+      "title": "Лозоплетіння",
+      "english": {
+        "title": "Wickerwork",
+        "author": "M. Selivachov"
+      },
+      "author": "М. Р. Селівачов",
+      "year": 2016,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-56290",
+      "supports": {
+        "en": "Names of weaves, openwork, flowers on basket walls, Iza as the main centre in Transcarpathia",
+        "uk": "Назви плетінь, ажур, квіти на стінках кошиків, Іза як головний осередок Закарпаття"
+      }
+    },
+    {
+      "id": "list",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+      "english": {
+        "title": "National List of Elements of the Intangible Cultural Heritage of Ukraine",
+        "author": "Ministry of Culture and Information Policy of Ukraine"
+      },
+      "author": "Міністерство культури та інформаційної політики України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=11",
+      "supports": {
+        "en": "Entry 36, order of 6 July 2022, village of Iza",
+        "uk": "Позиція 36, наказ від 6 липня 2022 року, село Іза"
+      }
+    },
+    {
+      "id": "hub",
+      "title": "Ізянське лозоплетиво",
+      "english": {
+        "title": "Iza Wickerwork"
+      },
+      "author": null,
+      "year": 2019,
+      "kind": "Website",
+      "url": "https://nks.zakfolkcenter.info/lozopletinnya-iza/",
+      "supports": {
+        "en": "The craft since the 19th century, families of weavers, furniture and baskets",
+        "uk": "Ремесло від 19 століття, родини майстрів, меблі й кошики"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Iza, Ukraine",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iza,_Ukraine",
+      "supports": {
+        "en": "The village and its baskets",
+        "uk": "Село та його кошики"
+      }
+    }
+  ]
+}

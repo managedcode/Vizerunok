@@ -1,0 +1,27 @@
+“Lviv” · Wedding loaf of Zelenkivka
+Historical pattern · Zelenkivka, Romny district, Sumy oblast
+The tradition was written down in 2019.
+
+Olena Khasanova wrote that in the villages of the Kharkiv region the top of a wedding loaf was covered with little cones, doves and ducklings of dough, and dressed with viburnum and periwinkle. In February 2019 a woman from Zelenkivka, born in 1935, told how the loaf was baked for a wedding. In her speech it was called korovhai. In Derkachivka, a village of the same former district, two older women remembered little flowers and ducklings of dough with viburnum on top. Viktoriia Havrylenko described a tall wedding bread from the village of Khukhra with little dough birds, viburnum, periwinkle and ears of rye.
+Ducklings were cut out of dough, and pretzels were made to go with them. When the loaf was baked, viburnum was set on it and the ducklings were smeared with the berries.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Korovhai (wedding loaf). The loaf from above. Two strands of dough twine round the edge, and six ducklings walk round a flower.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f6e6c1, the main colours are #a85b21 and #a4100c, with #fff6de for accents and #5d6f33 for outlines.
+Lightness adjusted for visibility #b2241c → #a4100c.
+Traditional palette · Brown baked dough and red viburnum come from the story. The green of the leaves is our addition.
+Colour check in five views passed. Minimum contrast 3.76∶1, minimum OKLab distance 0.090.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school zelenkivka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://cnt.sumy.ua/doslidzhennia/5/
+https://cnt.sumy.ua/vesilnyi-chyn/
+https://nte.etnolog.org.ua/uploads/2019/3/publications/52.pdf
+https://museum.kh.ua/doslidzhennia/publikatsii/482/
+https://uk.wikipedia.org/wiki/%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D0%BA%D1%96%D0%B2%D0%BA%D0%B0_(%D0%A0%D0%BE%D0%BC%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)

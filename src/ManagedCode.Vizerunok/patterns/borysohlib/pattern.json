@@ -1,0 +1,254 @@
+{
+  "key": "borysohlib",
+  "title": {
+    "en": "Stone carving of the Borys and Hlib Cathedral",
+    "uk": "Різьблений камінь Борисоглібського собору",
+    "sources": [
+      "vue",
+      "eiu"
+    ]
+  },
+  "label": {
+    "en": "Borys and Hlib Cathedral",
+    "uk": "Борисоглібський собор",
+    "sources": [
+      "vue"
+    ]
+  },
+  "craft": {
+    "en": "Stone carving",
+    "uk": "Різьблення на камені",
+    "sources": [
+      "vue"
+    ]
+  },
+  "region": {
+    "en": "Chernihiv Siveria",
+    "uk": "Чернігівська Сіверщина",
+    "sources": [
+      "eiu"
+    ]
+  },
+  "oblast": {
+    "en": "Chernihiv",
+    "uk": "Чернігівська",
+    "sources": [
+      "esu"
+    ]
+  },
+  "place": {
+    "en": "Borys and Hlib Cathedral, Chernihiv",
+    "uk": "Борисоглібський собор, Чернігів",
+    "sources": [
+      "esu",
+      "vue"
+    ]
+  },
+  "lat": 51.489,
+  "lon": 31.308,
+  "description": {
+    "en": "Stone ribbons weave over and under one another, sprout leaves and close into knots. Among them live a winged beast with a snake’s tail and a big bird that turns its head to a branch.",
+    "uk": "Кам’яні стрічки проходять одна над одною й одна під одною, пускають листя й замикаються у вузли. Між ними живуть крилатий звір зі зміїним хвостом і великий птах, що обернувся до гілки.",
+    "sources": [
+      "vue",
+      "tsarenok"
+    ]
+  },
+  "history": [
+    {
+      "year": 1123,
+      "en": "Prince Davyd Sviatoslavych built the cathedral, and in 1123 he was buried in it. Some scholars date the building to about 1170.",
+      "uk": "Собор звів князь Давид Святославич, тут його й поховали 1123 року. Дехто з учених датує будівлю часом близько 1170 року.",
+      "sources": [
+        "vue",
+        "esu"
+      ]
+    },
+    {
+      "year": 1948,
+      "en": "Researchers of the ruined cathedral found the stone with the bird and the winged beast. People now call it the Chernihiv beast.",
+      "uk": "Під час дослідження зруйнованого собору знайшли камінь із птахом і крилатим звіром. Тепер його всі знають як чернігівського звіра.",
+      "sources": [
+        "tsarenok"
+      ]
+    },
+    {
+      "year": 1957,
+      "en": "The cathedral rose again after the war to Mykola Kholostenko’s design. Carved capitals and corner stones were found here in the 1950s. The Encyclopedia of Modern Ukraine says their exact origin and date are not settled.",
+      "uk": "Після війни собор відбудували за проєктом Миколи Холостенка. У 1950-х тут знайшли різьблені капітелі й наріжні камені. Енциклопедія Сучасної України зазначає, що їхнє точне походження й час не встановлені.",
+      "sources": [
+        "esu"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Scholars read the beast in different ways. Some see the winged Symarhl of old Slavic belief, others a dragon or a parable from the Bible.",
+      "uk": "Учені тлумачать звіра по-різному. Одні бачать у ньому крилатого Симаргла давніх слов’ян, інші дракона або біблійну притчу.",
+      "sources": [
+        "tsarenok"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The ground was cut away so that the ribbons and beasts stood out from the white limestone. A groove along the ribbon makes it look like two cords.",
+    "uk": "Тло вибирали вглиб, і стрічки та звірі виступали з білого вапняку. Жолобок уздовж стрічки робить її схожою на два шнури.",
+    "sources": [
+      "eiu",
+      "tsarenok"
+    ]
+  },
+  "usage": {
+    "en": "Carved capitals crowned the half-columns on the outer walls, and carved stones stood at the corners. The old pieces are now in the museum inside the cathedral.",
+    "uk": "Різьблені капітелі завершували півколони на зовнішніх стінах, а на кутах стояли наріжні камені. Давні уламки тепер у музеї всередині собору.",
+    "sources": [
+      "eiu",
+      "vue",
+      "travel"
+    ]
+  },
+  "colors": {
+    "en": "White limestone. The dark ground here stands for the shadow in the cut stone, and the honey colour for the sides of the stone.",
+    "uk": "Білий вапняк. Темне тло тут передає тінь у вирізаному камені, а медовий колір бічні грані каменю.",
+    "sources": [
+      "eiu"
+    ]
+  },
+  "pen": "carve",
+  "palettes": [
+    {
+      "ground": "#25343f",
+      "main": "#f6efdd",
+      "second": "#dba65a",
+      "accent": "#8fb3b5",
+      "line": "#121b22"
+    },
+    {
+      "ground": "#6a2c1f",
+      "main": "#f8eeda",
+      "second": "#e0ab5c",
+      "accent": "#2a100b",
+      "line": "#2a100b"
+    }
+  ],
+  "schemeSources": [
+    "vue",
+    "tsarenok"
+  ],
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Medallion"
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "walls",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1200,
+      "en": "Carved stones of the 12th-century Borys and Hlib Cathedral in Chernihiv, with interlace, a bird and a winged beast.",
+      "uk": "Різьблені камені Борисоглібського собору дванадцятого століття в Чернігові, з плетінкою, птахом і крилатим звіром.",
+      "sources": [
+        "vue",
+        "tsarenok"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "vue",
+      "kind": "Encyclopedia",
+      "title": "Борисоглібський собор у Чернігові",
+      "english": {
+        "title": "Borys and Hlib Cathedral in Chernihiv, Great Ukrainian Encyclopedia",
+        "author": "Viktor Vecherskyi"
+      },
+      "author": "Віктор Вечерський",
+      "year": null,
+      "url": "https://vue.gov.ua/%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%BE%D0%B3%D0%BB%D1%96%D0%B1%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D1%83_%D0%A7%D0%B5%D1%80%D0%BD%D1%96%D0%B3%D0%BE%D0%B2%D1%96",
+      "supports": {
+        "en": "Capitals and corner stones with interlace, a bird, a dragon and lions, the arcaded frieze, the dates",
+        "uk": "Капітелі й наріжні камені з плетінкою, птахом, драконом і левами, аркатурний фриз, дати"
+      }
+    },
+    {
+      "id": "eiu",
+      "kind": "Encyclopedia",
+      "title": "Борисоглібський собор у Чернігові",
+      "english": {
+        "title": "Borys and Hlib Cathedral in Chernihiv, Encyclopedia of the History of Ukraine",
+        "author": "Volodymyr Kovalenko"
+      },
+      "author": "Володимир Коваленко",
+      "year": 2003,
+      "url": "https://resource.history.org.ua/cgi-bin/eiu/history.exe?Z21ID=&I21DBN=DOP&P21DBN=EIU&S21STN=1&S21REF=10&S21FMT=eiu_all&C21COM=S&S21CNR=20&S21P01=0&S21P02=0&S21P03=TRN%3D&S21COLORTERMS=0&S21STR=Borysohlibskyj_sobor",
+      "supports": {
+        "en": "Half-columns with white-stone capitals carved with strange animals and birds",
+        "uk": "Півколони з білокам’яними капітелями, на яких вирізані химерні звірі та птахи"
+      }
+    },
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Борисоглібський собор",
+      "english": {
+        "title": "Borys and Hlib Cathedral, Encyclopedia of Modern Ukraine",
+        "author": "Viktor Vecherskyi"
+      },
+      "author": "Віктор Вечерський",
+      "year": 2004,
+      "url": "https://esu.com.ua/article-37194",
+      "supports": {
+        "en": "Finds of the 1950s, their unsettled date, the arcaded belt and the rebuilding",
+        "uk": "Знахідки 1950-х років, їхнє невстановлене датування, аркатурний пояс і відбудова"
+      }
+    },
+    {
+      "id": "tsarenok",
+      "kind": "Article",
+      "title": "Старозавітна притча та рельєфне зображення з Чернігівського Борисоглібського собору",
+      "english": {
+        "title": "The Old Testament Parable and the Relief Picture from Chernihiv Saints Borys and Hlib Cathedral",
+        "author": "Andrii Tsarenok"
+      },
+      "author": "Андрій Царенок",
+      "year": 2024,
+      "url": "https://skhodoznavstvo.org.ua/index.php/journal/article/download/317/314",
+      "supports": {
+        "en": "The stone found in 1948 described part by part, pp. 109–111, and the readings of the beast",
+        "uk": "Докладний опис каменя, знайденого 1948 року, с. 109–111, і тлумачення звіра"
+      }
+    },
+    {
+      "id": "travel",
+      "kind": "Website",
+      "title": "Борисоглібський собор",
+      "english": {
+        "title": "Borys and Hlib Cathedral, Chernihiv travel guide"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://chernihiv.travel/ua/place/borisoglibskij-sobor",
+      "supports": {
+        "en": "Half-columns, modern copies of the capitals and the old pieces in the museum",
+        "uk": "Півколони, сучасні копії капітелей і давні уламки в музеї"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Борисоглібський собор (Чернігів)",
+      "english": {
+        "title": "Borys and Hlib Cathedral (Chernihiv)"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%BE%D0%B3%D0%BB%D1%96%D0%B1%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_(%D0%A7%D0%B5%D1%80%D0%BD%D1%96%D0%B3%D1%96%D0%B2)",
+      "supports": {
+        "en": "The cathedral, further reading",
+        "uk": "Собор, для додаткового читання"
+      }
+    }
+  ]
+}

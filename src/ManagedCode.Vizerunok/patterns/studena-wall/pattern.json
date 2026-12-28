@@ -1,0 +1,238 @@
+{
+  "key": "studena-wall",
+  "title": {
+    "en": "Egg patterns on the walls of Studena",
+    "uk": "Писанкові візерунки на стінах Студеної",
+    "sources": [
+      "history",
+      "album"
+    ]
+  },
+  "label": {
+    "en": "Studena walls",
+    "uk": "Стіни Студеної",
+    "sources": [
+      "history"
+    ]
+  },
+  "craft": {
+    "en": "House painting",
+    "uk": "Хатній розпис",
+    "sources": [
+      "history",
+      "album",
+      "esu"
+    ]
+  },
+  "region": {
+    "en": "Eastern Podillia",
+    "uk": "Східне Поділля",
+    "sources": [
+      "history",
+      "album"
+    ]
+  },
+  "oblast": {
+    "en": "Vinnytsia",
+    "uk": "Вінницька",
+    "sources": [
+      "album"
+    ]
+  },
+  "place": {
+    "en": "Studena, Vinnytsia oblast",
+    "uk": "Студена, Вінницька область",
+    "sources": [
+      "history",
+      "album"
+    ]
+  },
+  "lat": 48.143,
+  "lon": 28.854,
+  "description": {
+    "en": "The rose, the sun, the little rake and the ram horns came to the wall from the Easter egg and grew large. Black, red and yellow figures stand on grey plaster, each in a clear white outline.",
+    "uk": "Рожа, сонце, грабельки й баранячі ріжки перейшли на стіну з писанки й виросли. Чорні, червоні та жовті фігури стоять на сірому тлі, кожна в чіткій білій обводці.",
+    "sources": [
+      "history",
+      "album"
+    ]
+  },
+  "history": [
+    {
+      "year": 1924,
+      "en": "H. Verbytskyi traced wall paintings in Studena onto paper. They are kept in the ethnographic museum in Saint Petersburg. In the same year Arkadii Zarembskyi photographed houses of the village and Hanna Babchenko, who painted walls there.",
+      "uk": "Г. Вербицький перевів на кальку настінні розписи Студеної. Ці кальки зберігаються в етнографічному музеї в Санкт-Петербурзі. Того самого року Аркадій Зарембський сфотографував хати села й Ганну Бабченко, яка розмальовувала там стіни.",
+      "sources": [
+        "album",
+        "history",
+        "zarembskyi"
+      ]
+    },
+    {
+      "year": 1967,
+      "en": "Five of these tracings were printed in colour in a Kyiv album of Ukrainian folk painting.",
+      "uk": "П’ять цих кальок надрукували в київському альбомі українського народного живопису.",
+      "sources": [
+        "album"
+      ]
+    },
+    {
+      "year": 2011,
+      "en": "The history of Ukrainian decorative art set the walls of Studena and its neighbours beside their eggs and named the shared motifs.",
+      "uk": "Історія декоративного мистецтва України поставила стіни Студеної й сусідніх сіл поруч із їхніми писанками й назвала спільні мотиви.",
+      "sources": [
+        "history"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "A figure was drawn with a clear outline, as on an egg, and then filled with colour. Some walls had only a black or white line. A vazon could be a metre high.",
+    "uk": "Фігуру обводили чіткою лінією, як на писанці, а тоді заповнювали кольором. На деяких стінах була сама чорна або біла лінія. Вазон міг бути заввишки з метр.",
+    "sources": [
+      "history",
+      "album"
+    ]
+  },
+  "usage": {
+    "en": "The painting stood in the hallway, in rooms and above windows. In Podillia walls were painted anew for Easter, Trinity, Pokrova and Christmas. For Studena itself we found no separate note of the day.",
+    "uk": "Розпис був у сінях, у кімнатах і над вікнами. На Поділлі стіни розмальовували заново до Великодня, Трійці, Покрови та Різдва. Окремої згадки про день саме для Студеної ми не знайшли.",
+    "sources": [
+      "album",
+      "history"
+    ]
+  },
+  "colors": {
+    "en": "Painters in Vinnytsia villages often took a medium grey ground and used white as a colour. With it go black, red and ochre. Some of the tracings also have green, which we left out.",
+    "uk": "У вінницьких селах часто брали сіре тло середньої сили, а біле було на ньому окремою фарбою. До нього йдуть чорне, червоне й вохристе. На деяких кальках є ще й зелене, його ми не взяли.",
+    "sources": [
+      "album"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#a9a698",
+      "main": "#262423",
+      "second": "#c23a22",
+      "accent": "#fbf6e8",
+      "line": "#e6b04a"
+    },
+    {
+      "ground": "#cfc9b9",
+      "main": "#2a2725",
+      "second": "#a83320",
+      "accent": "#fdfaf1",
+      "line": "#d9992f"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "history",
+    "album"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "walls",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1924,
+      "en": "The tracings printed in 1967 as numbers 77–81 are dated 1924 and named after Studena. We used only the shared motifs and did not copy the walls of Hanna Babchenko and other named villagers.",
+      "uk": "Кальки, надруковані 1967 року під номерами 77–81, датовано 1924 роком і підписано назвою села. Ми взяли лише спільні мотиви й не копіювали стін Ганни Бабченко та інших названих селян.",
+      "sources": [
+        "album"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Історія декоративного мистецтва України, том 4, розділ «Хатнє малювання»",
+      "english": {
+        "title": "History of the Decorative Art of Ukraine, volume 4, chapter on house painting",
+        "author": "Maksym Rylskyi Institute of Art Studies, Folklore and Ethnology"
+      },
+      "author": "Інститут мистецтвознавства, фольклористики та етнології імені Максима Рильського",
+      "year": 2011,
+      "kind": "Book",
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=379",
+      "supports": {
+        "en": "Egg motifs on the walls of Studena, Pishchanka and Novi Popeliukhy, their names, the metre-high vazon (page 275), feasts of renewal (page 266)",
+        "uk": "Писанкові мотиви на стінах Студеної, Піщанки й Нових Попелюх, їхні назви, вазон заввишки з метр (сторінка 275), свята поновлення (сторінка 266)"
+      }
+    },
+    {
+      "id": "album",
+      "title": "Українське народне мистецтво. Живопис",
+      "english": {
+        "title": "Ukrainian Folk Art. Painting",
+        "author": "Borys Butnyk-Siverskyi, Vasyl Nahai, Viktor Samoilovych"
+      },
+      "author": "Борис Бутник-Сіверський, Василь Нагай, Віктор Самойлович",
+      "year": 1967,
+      "kind": "Book",
+      "url": "https://www.etnolog.org.ua/pdf/e-biblioteka/mystectv/obraz/butniksiverskii_b_s_nagai_v_g_samoilovich_v_p_ukrainske_naro.pdf#page=47",
+      "supports": {
+        "en": "Tracings of 1924 from Studena, captions 77–81, grey grounds and white used as a colour",
+        "uk": "Кальки 1924 року зі Студеної, підписи 77–81, сіре тло й біла фарба"
+      }
+    },
+    {
+      "id": "eggs",
+      "title": "Місцеві назви традиційних подільських писанок",
+      "english": {
+        "title": "Local names of traditional Podillia Easter eggs",
+        "author": "Tetiana Pirus"
+      },
+      "author": "Тетяна Пірус",
+      "year": null,
+      "kind": "Article",
+      "url": "https://dspace.vspu.edu.ua/server/api/core/bitstreams/b5d37f80-dedd-4516-85cf-64449820714e/content",
+      "supports": {
+        "en": "Local names of eggs collected in the 1920s in Pishchanka and Studena",
+        "uk": "Місцеві назви писанок, зібраних у 1920-х роках у Піщанці та Студеній"
+      }
+    },
+    {
+      "id": "zarembskyi",
+      "title": "Поділля 1920-х років на світлинах Аркадія Зарембського",
+      "english": {
+        "title": "Podillia of the 1920s in the photographs of Arkadii Zarembskyi",
+        "author": "Oksana Kosmina"
+      },
+      "author": "Оксана Косміна",
+      "year": 2023,
+      "kind": "Article",
+      "url": "https://localhistory.org.ua/rubrics/strii/podillia-1920-kh-rokiv-na-svitlinakh-arkadiia-zarembskogo/",
+      "supports": {
+        "en": "Photographs of 1924 from Studena, among them houses and the wall painter Hanna Babchenko",
+        "uk": "Світлини 1924 року зі Студеної, зокрема хати й малювальниця стін Ганна Бабченко"
+      }
+    },
+    {
+      "id": "esu",
+      "title": "Настінний розпис",
+      "english": {
+        "title": "Wall painting, Encyclopedia of Modern Ukraine",
+        "author": "Natalia Studenets"
+      },
+      "author": "Наталя Студенець",
+      "year": 2020,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-70767",
+      "supports": {
+        "en": "Wall painting in Ukraine and its regions",
+        "uk": "Настінний розпис в Україні та його осередки"
+      }
+    }
+  ]
+}

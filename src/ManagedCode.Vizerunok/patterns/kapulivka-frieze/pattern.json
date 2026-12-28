@@ -1,0 +1,272 @@
+{
+  "key": "kapulivka-frieze",
+  "title": {
+    "en": "Painted houses of Kapulivka",
+    "uk": "Мальовані хати Капулівки",
+    "sources": [
+      "district",
+      "register"
+    ]
+  },
+  "label": {
+    "en": "Kapulivka walls",
+    "uk": "Капулівські стіни",
+    "sources": [
+      "district"
+    ]
+  },
+  "craft": {
+    "en": "House painting",
+    "uk": "Хатній розпис",
+    "sources": [
+      "district",
+      "yard"
+    ]
+  },
+  "region": {
+    "en": "Lower Dnipro",
+    "uk": "Нижня Наддніпрянщина",
+    "sources": [
+      "district"
+    ]
+  },
+  "oblast": {
+    "en": "Dnipropetrovsk",
+    "uk": "Дніпропетровська",
+    "sources": [
+      "textile"
+    ]
+  },
+  "place": {
+    "en": "Kapulivka, Dnipropetrovsk oblast",
+    "uk": "Капулівка, Дніпропетровська область",
+    "sources": [
+      "district",
+      "textile"
+    ]
+  },
+  "lat": 47.549,
+  "lon": 34.228,
+  "description": {
+    "en": "White bouquets, wheels and garlands with touches of red and yellow clay on a deep blue or soot-black wall. Women of Kapulivka painted such carpets right on the plaster, over the bed.",
+    "uk": "Білі букети, колеса й ґірлянди з плямами червоної та жовтої глини на густо-синій або чорній від сажі стіні. Капулівські господині малювали такі килими просто на стіні, над ліжком.",
+    "sources": [
+      "carpet",
+      "register",
+      "textile"
+    ]
+  },
+  "history": [
+    {
+      "year": 1924,
+      "en": "Yevheniia Berchenko began to visit Kapulivka and copy its walls. She came back several times, the last time in 1928.",
+      "uk": "Євгенія Берченко почала їздити до Капулівки й перемальовувати її стіни. Вона поверталася туди кілька разів, востаннє 1928 року.",
+      "sources": [
+        "district"
+      ]
+    },
+    {
+      "year": 1928,
+      "en": "The painters had taken a great liking to laundry blue, called lazorka. Three years earlier the paints were still made from plants and clays.",
+      "uk": "Малювальниці дуже вподобали синю фарбу «лазорку». Ще за три роки до того фарби були з рослин і глин.",
+      "sources": [
+        "district",
+        "carpet"
+      ]
+    },
+    {
+      "year": 1930,
+      "en": "Berchenko's book on house painting came out. At least seventeen of its plates show Kapulivka: walls, a painted shed, windows, stoves and carpets.",
+      "uk": "Вийшла книга Берченко про настінне малювання. Щонайменше сімнадцять її таблиць присвячено Капулівці. Там стіни, розмальована повітка, вікна, печі й килими.",
+      "sources": [
+        "register"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The wall was first covered with coloured clay, soot or blue. The pattern was then laid on with white clay and a few bright spots. Women made the brushes from horsehair and cut stamps from a potato. Egg yolk held the paint.",
+    "uk": "Спершу стіну вкривали кольоровою глиною, сажею або синькою. Тоді клали візерунок білою глиною й додавали кілька яскравих плям. Пензлі жінки робили з кінського волосу, а штампики вирізали з картоплини. Фарбу тримав яєчний жовток.",
+    "sources": [
+      "materials",
+      "carpet"
+    ]
+  },
+  "usage": {
+    "en": "Housewives painted their own homes: a frieze under the roof, frames round windows and doors, the plinth, the stove and a carpet over the bed. In this region the painting was renewed about four times a year, for Christmas, Easter, Trinity and the feast of Pokrova, and also for a wedding.",
+    "uk": "Господині розмальовували свої хати самі: фриз під стріхою, облямівки вікон і дверей, призьбу, піч і килим над ліжком. На Дніпропетровщині малювання поновлювали здебільшого чотири рази на рік, на Різдво, Великдень, Зелені свята й Покрову, а ще на весілля.",
+    "sources": [
+      "district",
+      "yard",
+      "materials",
+      "history"
+    ]
+  },
+  "colors": {
+    "en": "Dark blue that looks like velvet, black soot, light blue, grey and brown grounds, with white, red and yellow clay on top. One shed also had a rose-coloured strip. We left that colour out and took red clay in its place.",
+    "uk": "Темно-синє, схоже на оксамит, чорне із сажі, блакитне, сіре й буре тло, а на ньому біла, червона й жовта глина. На одній повітці була ще й рожева смуга. Цього кольору ми не взяли, замість нього в нас червона глина.",
+    "sources": [
+      "carpet",
+      "register"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#234a7d",
+      "main": "#f8f1e1",
+      "second": "#c4572f",
+      "accent": "#e6ad48",
+      "line": "#9fbcd8"
+    },
+    {
+      "ground": "#2c2522",
+      "main": "#f6eedc",
+      "second": "#bd4f2b",
+      "accent": "#dfa541",
+      "line": "#8fa9bf"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "carpet",
+    "yard"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "walls",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1930,
+      "en": "Berchenko's book of 1930 lists the Kapulivka plates by number. She collected the material on her journeys of 1924–1928.",
+      "uk": "Книга Берченко 1930 року перелічує капулівські таблиці за номерами. Матеріал вона зібрала в поїздках 1924–1928 років.",
+      "sources": [
+        "register",
+        "district"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "register",
+      "title": "Настінне малювання українських хат та господарських будівель при них. Зошит 1. Реєстр таблиць",
+      "english": {
+        "title": "Wall painting of Ukrainian houses, part 1, list of plates",
+        "author": "Yevheniia Berchenko"
+      },
+      "author": "Євгенія Берченко",
+      "year": 1930,
+      "kind": "Book",
+      "url": "https://uk.wikisource.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B5_%D0%BC%D0%B0%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%85%D0%B0%D1%82._%D0%97%D0%BE%D1%88%D0%B8%D1%82_1._%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0/%D0%A0%D0%B5%D1%94%D1%81%D1%82%D1%80_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D1%8C",
+      "supports": {
+        "en": "The list of plates with the villages, the parts of the house and the paints",
+        "uk": "Перелік таблиць із назвами сіл, частинами хати й фарбами"
+      }
+    },
+    {
+      "id": "district",
+      "title": "Настінне малювання українських хат. Зошит 1. Криворізька округа",
+      "english": {
+        "title": "Wall painting of Ukrainian houses, part 1, Kryvyi Rih district",
+        "author": "Yevheniia Berchenko"
+      },
+      "author": "Євгенія Берченко",
+      "year": 1930,
+      "kind": "Book",
+      "url": "https://uk.wikisource.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B5_%D0%BC%D0%B0%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%85%D0%B0%D1%82._%D0%97%D0%BE%D1%88%D0%B8%D1%82_1._%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0/%D0%9A%D1%80%D0%B8%D0%B2%D0%BE%D1%80%D1%96%D0%B7%D1%8C%D0%BA%D0%B0_%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B0",
+      "supports": {
+        "en": "Visits to Kapulivka, the housewives who painted, the change of paints",
+        "uk": "Поїздки до Капулівки, господині, що малювали самі, зміна фарб"
+      }
+    },
+    {
+      "id": "carpet",
+      "title": "Настінне малювання українських хат. Зошит 1. Мальовання під настінний килим",
+      "english": {
+        "title": "Wall painting of Ukrainian houses, part 1, painting made to look like a wall carpet",
+        "author": "Yevheniia Berchenko"
+      },
+      "author": "Євгенія Берченко",
+      "year": 1930,
+      "kind": "Book",
+      "url": "https://uk.wikisource.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B5_%D0%BC%D0%B0%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%85%D0%B0%D1%82._%D0%97%D0%BE%D1%88%D0%B8%D1%82_1._%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0/%D0%9C%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D0%BF%D1%96%D0%B4_%D0%BD%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B8%D0%B9_%D0%BA%D0%B8%D0%BB%D0%B8%D0%BC",
+      "supports": {
+        "en": "Painted carpets of Kapulivka, their grounds, rows of bouquets and potato stamps",
+        "uk": "Мальовані килими Капулівки, їхнє тло, рядки букетів і картопляні штампики"
+      }
+    },
+    {
+      "id": "yard",
+      "title": "Настінне малювання українських хат. Зошит 1. Різнобарвне мастіння надвірніх стін",
+      "english": {
+        "title": "Wall painting of Ukrainian houses, part 1, coloured outer walls",
+        "author": "Yevheniia Berchenko"
+      },
+      "author": "Євгенія Берченко",
+      "year": 1930,
+      "kind": "Book",
+      "url": "https://uk.wikisource.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B5_%D0%BC%D0%B0%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%85%D0%B0%D1%82._%D0%97%D0%BE%D1%88%D0%B8%D1%82_1._%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0/%D0%A0%D1%96%D0%B7%D0%BD%D0%BE%D0%B1%D0%B0%D1%80%D0%B2%D0%BD%D0%B5_%D0%BC%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D1%8F_%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B5_%D0%BE%D0%B7%D0%B4%D0%BE%D0%B1%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D0%BD%D0%B0%D0%B4%D0%B2%D1%96%D1%80%D0%BD%D1%96%D1%85",
+      "supports": {
+        "en": "Coloured outer walls, the closing band, the garland, the frieze under the roof",
+        "uk": "Кольорові надвірні стіни, стяжка, ґірлянда, фриз під стріхою"
+      }
+    },
+    {
+      "id": "materials",
+      "title": "Настінне малювання українських хат. Зошит 1. Матеріяли",
+      "english": {
+        "title": "Wall painting of Ukrainian houses, part 1, materials",
+        "author": "Yevheniia Berchenko"
+      },
+      "author": "Євгенія Берченко",
+      "year": 1930,
+      "kind": "Book",
+      "url": "https://uk.wikisource.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B5_%D0%BC%D0%B0%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%85%D0%B0%D1%82._%D0%97%D0%BE%D1%88%D0%B8%D1%82_1._%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0/%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D1%96%D1%8F%D0%BB%D0%B8%2C_%D1%89%D0%BE_%D0%B2%D0%B6%D0%B8%D0%B2%D0%B0%D1%8E%D1%82%D1%8C_%D1%97%D1%85_%D0%BD%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F",
+      "supports": {
+        "en": "Clays, brushes, potato stamps, egg yolk, renewal before four feasts",
+        "uk": "Глини, пензлі, картопляні штампики, жовток, поновлення до чотирьох свят"
+      }
+    },
+    {
+      "id": "textile",
+      "title": "Текстильні імітації в українських хатніх розписах",
+      "english": {
+        "title": "Imitations of cloth in Ukrainian house painting",
+        "author": "Natalia Studenets"
+      },
+      "author": "Наталя Студенець",
+      "year": 2019,
+      "kind": "Article",
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2019/dekor.pdf",
+      "supports": {
+        "en": "Painted carpets of Kapulivka, the wheel, the wreath and the vazon, a photograph of a carpet from the district (pages 200–202)",
+        "uk": "Мальовані килими Капулівки, «колесо», вінок і вазон, світлина килима з цієї округи (сторінки 200–202)"
+      }
+    },
+    {
+      "id": "history",
+      "title": "Історія декоративного мистецтва України, том 4, розділ «Хатнє малювання»",
+      "english": {
+        "title": "History of the Decorative Art of Ukraine, volume 4, chapter on house painting",
+        "author": "Maksym Rylskyi Institute of Art Studies, Folklore and Ethnology"
+      },
+      "author": "Інститут мистецтвознавства, фольклористики та етнології імені Максима Рильського",
+      "year": 2011,
+      "kind": "Book",
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=362",
+      "supports": {
+        "en": "Houses of the region put in order for four feasts and for a wedding (page 258)",
+        "uk": "Хати цього краю чепурили на чотири свята й на весілля (сторінка 258)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+“Lviv” · Ritual breads of the Azov Greeks
+Historical pattern · Mariupol and the Greek villages around it, Donetsk oblast
+
+Khartakhai’s dictionary of the Mariupol Greek language explains psatyr as a special kind of pie. Markov described the Easter breads of the Mariupol Greeks and tried to learn what the name psatyr meant, but nobody could tell him. In 1928–1930 the photographer M. N. Ulakhov took pictures of 24 breads for the Mariupol museum. Sixteen photographs are known. The original photographs were lost in Mariupol during the Russian attack and occupation. Copies made in 2012 survive. In March the bread and its customs were added to the national list of intangible cultural heritage.
+Dough is rolled into ropes, plaited, bent into a ring and cut with a knife. Balls and little cones are set on top. Lines are pressed with a comb or fork, and circles with a thimble.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Psatyr. An Easter ring. Four horned crescents and four rounded cuts sit on the outside, two half circles meet back to back inside, and a dyed egg stands in each opening.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #2f3530, the main colours are #dfa556 and #c9442c, with #fbeccb for accents and #7a4218 for outlines.
+Traditional palette · The old photographs are black and white. We chose the gold of a baked crust, light dough and a dark cloth like the one under the breads. The red comes from Easter eggs.
+Colour check in five views passed. Minimum contrast 5.21∶1, minimum OKLab distance 0.102.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school azov-psatyr --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://skhodoznavstvo.org.ua/index.php/journal/article/download/336/334
+https://www.ukrinform.ua/rubric-culture/4009037-psatir-ak-simvol-duhovnoi-spadsini-nadazovskih-grekiv.html
+https://www.radiosvoboda.org/a/873645.html
+https://uk.wikipedia.org/wiki/%D0%9F%D1%81%D0%B0%D1%82%D0%B8%D1%80

@@ -1,0 +1,25 @@
+“Lviv” · Centipedes and crayfish on the eggs of Sushno
+Historical pattern · Sushno and Ordiv near Radekhiv, and neighbouring villages of the old Kamianka Strumylova county
+
+Myron Korduba collected eggs and the names of their patterns in the villages. The preface to his study is signed in Sushno on 11 August. He thanks Vol. Lisikevych of Sushno for eggs. The study came out in Lviv with 13 plates showing 154 eggs. Korduba wrote that he saw animals only in Kamianka county, mostly in its north, and none in the other counties. Tania Osadtsa wrote about more than 150 patterns from the Sokal area next door. Animals were rare there too.
+The lines are drawn with melted wax. White comes first, then the egg goes into yellow, red and black dye. At the end the wax is melted off in hot water. A girl who drew a crayfish kept its shell as a model.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Centipedes (stonohamy). Four long ovals without heads, with little legs on both sides, are joined into a cross. Two are red and two are yellow. Lines with dots divide the shell into fields.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #17130f, the main colours are #fbf0d2 and #eeb02a, with #cf281c for accents and #b87333 for outlines.
+Traditional palette · Black ground, white and yellow lines, red bodies. The centipedes were now red, now yellow. The thin brown line stands for the bronze dye that was used now and then in Kamianka county. The colour of the storks is not described, so their white is our choice.
+Colour check in five views passed. Minimum contrast 16.06∶1, minimum OKLab distance 0.166.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school sushne-stonohy --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://file.lib.in.ua/pdf/korduba-myron-pysanky-na-halytskii-volyni.pdf#page=37
+https://archive.org/details/etmol0gi
+https://pysanky.info/Sokal/Korduba.html
+https://unwla.org/media/magazine/our-life/199x/1999-04-april-magazine-Our-Life.pdf
+https://uk.wikipedia.org/wiki/%D0%A1%D1%83%D1%88%D0%BD%D0%BE_(%D0%A8%D0%B5%D0%BF%D1%82%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)
+https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%B4%D1%96%D0%B2

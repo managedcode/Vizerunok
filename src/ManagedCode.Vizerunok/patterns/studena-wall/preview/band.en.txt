@@ -1,0 +1,27 @@
+“Lviv” · Egg patterns on the walls of Studena
+Historical pattern · Studena, Vinnytsia oblast
+
+H. Verbytskyi traced wall paintings in Studena onto paper. They are kept in the ethnographic museum in Saint Petersburg. In the same year Arkadii Zarembskyi photographed houses of the village and Hanna Babchenko, who painted walls there. Five of these tracings were printed in colour in a Kyiv album of Ukrainian folk painting. The history of Ukrainian decorative art set the walls of Studena and its neighbours beside their eggs and named the shared motifs.
+A figure was drawn with a clear outline, as on an egg, and then filled with colour. Some walls had only a black or white line. A vazon could be a metre high.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Vazon (potted plant). A tall plant in a black pot. It has straight stems, toothed flowers, berries and a star flower on top.
+A black wave with red curls and small stars, and below it a row of three-petalled flowers.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #a9a698, the main colours are #262423 and #c23a22, with #fbf6e8 for accents and #edb651 for outlines.
+Lightness adjusted for visibility #e6b04a → #edb651.
+Traditional palette · Painters in Vinnytsia villages often took a medium grey ground and used white as a colour. With it go black, red and ochre. Some of the tracings also have green, which we left out.
+Colour check in five views passed. Minimum contrast 6.29∶1, minimum OKLab distance 0.080.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school studena-wall --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=379
+https://www.etnolog.org.ua/pdf/e-biblioteka/mystectv/obraz/butniksiverskii_b_s_nagai_v_g_samoilovich_v_p_ukrainske_naro.pdf#page=47
+https://dspace.vspu.edu.ua/server/api/core/bitstreams/b5d37f80-dedd-4516-85cf-64449820714e/content
+https://localhistory.org.ua/rubrics/strii/podillia-1920-kh-rokiv-na-svitlinakh-arkadiia-zarembskogo/
+https://esu.com.ua/article-70767

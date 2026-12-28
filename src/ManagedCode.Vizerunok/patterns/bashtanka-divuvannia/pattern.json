@@ -1,0 +1,228 @@
+{
+  "key": "bashtanka-divuvannia",
+  "title": {
+    "en": "Bashtanka wedding biscuits on threads",
+    "uk": "Баштанське дівування: весільне печиво на нитках",
+    "sources": [
+      "mincult",
+      "inshe"
+    ]
+  },
+  "label": {
+    "en": "Bashtanka wedding biscuits",
+    "uk": "Баштанське дівування",
+    "sources": [
+      "mincult",
+      "babel"
+    ]
+  },
+  "craft": {
+    "en": "Wedding baking",
+    "uk": "Весільне печиво",
+    "sources": [
+      "mincult",
+      "inshe"
+    ]
+  },
+  "region": {
+    "en": "Southern Ukraine",
+    "uk": "Південь України",
+    "sources": [
+      "mincult",
+      "wiki"
+    ]
+  },
+  "oblast": {
+    "en": "Mykolaiv",
+    "uk": "Миколаївська",
+    "sources": [
+      "mincult",
+      "babel"
+    ]
+  },
+  "place": {
+    "en": "Bashtanka",
+    "uk": "Баштанка",
+    "sources": [
+      "mincult",
+      "babel"
+    ]
+  },
+  "lat": 47.4053,
+  "lon": 32.4344,
+  "description": {
+    "en": "Hearts, bows, eights and flowers of thin dough, strung on threads around a frame like a barrel. Paper flowers, ribbons and foil shine between them.",
+    "uk": "Сердечка, бантики, вісімки й квіти з тонкого тіста, нанизані на нитки довкола каркаса, схожого на бочку. Поміж ними паперові квіти, стрічки та фольга.",
+    "sources": [
+      "mincult",
+      "inshe"
+    ]
+  },
+  "history": [
+    {
+      "year": 1970,
+      "en": "From the 1970s a bottle of champagne with two spoons tied to it is put in the middle of the wedding loaf. This is what people recall today, we know of no record from that time.",
+      "uk": "Із 1970-х у центр короваю ставлять пляшку шампанського, до якої прив’язано дві ложки. Так розповідають нині, а запису з тих років ми не знаємо.",
+      "sources": [
+        "mincult"
+      ]
+    },
+    {
+      "year": 2025,
+      "en": "On 25 June the Bashtanka custom was added to the National List of intangible cultural heritage.",
+      "uk": "25 червня баштанський звичай внесли до Національного переліку нематеріальної культурної спадщини.",
+      "sources": [
+        "mincult",
+        "inshe",
+        "babel"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The dough is rolled thin and cut into strips with a wavy wheel. The strips are bent into shapes with holes, baked and strung on strong threads. The threads are stretched between metal rings, sometimes up to two metres high.",
+    "uk": "Тісто тонко розкачують і ріжуть на смужки коліщатком із хвилястим краєм. Смужки згинають у фігурки з дірочками, печуть і нанизують на міцні нитки. Нитки натягують між металевими обручами, часом заввишки до двох метрів.",
+    "sources": [
+      "inshe",
+      "mincult"
+    ]
+  },
+  "usage": {
+    "en": "This is a wedding decoration. Happily married women bake it together and hang it up a day or two before the wedding. On the second day it is cut down and handed out, first to the couple, then to unmarried friends and the other guests.",
+    "uk": "Це весільна окраса. Печиво гуртом печуть жінки, щасливі у шлюбі, а розвішують за день чи два до весілля. На другий день його зрізають і роздають, спершу молодим, далі неодруженим та решті гостей.",
+    "sources": [
+      "mincult"
+    ]
+  },
+  "colors": {
+    "en": "The dough stays golden. Paper flowers are of many colours and no source names fixed ones. We took red ribbons with blue or green flowers on a pale ground.",
+    "uk": "Тісто лишається золотистим. Паперові квіти бувають різнобарвні, сталих кольорів не називає жодне джерело. Ми взяли червоні стрічки та сині або зелені квіти на світлому тлі.",
+    "sources": [
+      "mincult",
+      "inshe",
+      "babel"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#fbf3e1",
+      "main": "#b3281f",
+      "second": "#1f5d8c",
+      "accent": "#e9b765",
+      "line": "#87491b"
+    },
+    {
+      "ground": "#f7ecd4",
+      "main": "#a3271f",
+      "second": "#2f6b46",
+      "accent": "#e4ae58",
+      "line": "#7b4218"
+    }
+  ],
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Medallion"
+  ],
+  "schemeSources": [
+    "mincult",
+    "inshe"
+  ],
+  "layout": {
+    "focus": {
+      "Bands": [
+        1,
+        5
+      ],
+      "Repeat": [
+        0,
+        2,
+        3
+      ],
+      "Medallion": [
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "recorded",
+    "object": "gingerbread",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 2025,
+      "en": "The oldest description we could open is from June 2025, when the custom entered the National List. It passes on memories of weddings 50 to 60 years ago, so the custom is older than its record. How old, we do not know.",
+      "uk": "Найдавніший опис, який нам вдалося відкрити, з червня 2025 року, коли звичай внесли до Національного переліку. Там переказано спогади про весілля 50–60 років тому, отже звичай старший за свій запис. Наскільки старший, ми не знаємо.",
+      "sources": [
+        "inshe",
+        "mincult"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "mincult",
+      "kind": "Register",
+      "title": "Обряд «Дівування» у м. Баштанка Миколаївської області внесли до Нацпереліку нематеріальної культурної спадщини",
+      "english": {
+        "title": "The Bashtanka custom of Divuvannia added to the National List of intangible cultural heritage",
+        "author": "Ministry of Culture of Ukraine"
+      },
+      "author": "Міністерство культури України",
+      "year": 2025,
+      "url": "https://mincult.gov.ua/news/obryad-divuvannya-u-m-bashtanka-mykolayivskoyi-oblasti-vnesly-do-naczpereliku-nematerialnoyi-kulturnoyi-spadshhyny/",
+      "supports": {
+        "en": "The shapes, who bakes, when the biscuits are hung and shared, the National List",
+        "uk": "Форми печива, хто пече, коли вішають і роздають, Національний перелік"
+      }
+    },
+    {
+      "id": "inshe",
+      "kind": "News",
+      "title": "Обряд «Дівування» у м. Баштанка Миколаївської області внесено до Національного переліку нематеріальної спадщини",
+      "english": {
+        "title": "The Bashtanka custom of Divuvannia entered in the National List of intangible heritage",
+        "author": "Inshe TV"
+      },
+      "author": "Інше ТВ",
+      "year": 2025,
+      "url": "https://inshe.tv/mykolayv/2025-06-26/935480/",
+      "supports": {
+        "en": "How the dough is cut and strung, the barrel frame, memories of older weddings",
+        "uk": "Як ріжуть і нанизують тісто, каркас бочкою, спогади про давніші весілля"
+      }
+    },
+    {
+      "id": "babel",
+      "kind": "News",
+      "title": "Обряд «Дівування» у Баштанці й мосяжні традиції Гуцульщини офіційно визнали культурною спадщиною України",
+      "english": {
+        "title": "The Bashtanka divuvannia custom and Hutsul brass traditions officially recognised as cultural heritage of Ukraine",
+        "author": "Liza Brovko"
+      },
+      "author": "Ліза Бровко",
+      "year": 2025,
+      "url": "https://babel.ua/news/119190-obryad-divuvannya-u-bashtanci-y-mosyazhni-tradiciji-guculshchini-oficiyno-viznali-kulturnoyu-spadshchinoyu-ukrajini",
+      "supports": {
+        "en": "Bows, flowers, hearts, eights and doves, the decision of 2025",
+        "uk": "Бантики, квіти, серця, вісімки й голуби, рішення 2025 року"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Дівування",
+      "english": {
+        "title": "Divuvannia"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%96%D0%B2%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F",
+      "supports": {
+        "en": "Butterflies and round biscuits",
+        "uk": "Метелики й кружечки"
+      }
+    }
+  ]
+}

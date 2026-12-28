@@ -1,0 +1,23 @@
+“Lviv” · Bukovynian wedding wreath with feather grass
+Historical pattern · Mamaivtsi, Chernivtsi oblast
+
+A wedding wreath made in the 1920s in the village of Bridok is kept in the Chernivtsi Art Museum, number T-102. It has beaded bands, flowers with glass beads in the middle and a row of coins. A family photograph shows a wedding in Mamaivtsi and a wreath with feather grass. Halyna Ukrainets found more wedding pictures from the village, taken in 1920–1935. The Bukovynian festive wreath with feather grass was added to the national list of intangible cultural heritage. In Mamaivtsi such wreaths lived on thanks to Malanka, the New Year masquerade.
+Coins, a gold ribbon, rows of small flowers and strings of beads were sewn to a stiff round base. Flowers were rolled from paper or cloth. Undyed feather grass was tied in many small bunches.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+A big flower rolled from a strip, with beads in the middle. Small flowers stand round it in a ring, and feather grass comes in from the corners.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #18454d, the main colours are #f5ecd4 and #c92a1e, with #f1b930 for accents and #7cad49 for outlines.
+Traditional palette · Flowers repeated the bright colours of Bukovynian embroidery. Beadwork of the time loved red, yellow, green, blue and white. The feather grass kept its natural pale colour. We chose the dark blue-green ground ourselves.
+Colour check in five views passed. Minimum contrast 8.34∶1, minimum OKLab distance 0.085.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school mamaivtsi-kovyla --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://suspilne.media/chernivtsi/1184484-u-cas-vijni-nemae-pisnih-vesil-ale-tradiciu-treba-zberegti-ak-na-bukovini-stvoruut-vinki-z-kovilou-ziva-spadsina/
+https://bukcentre.cv.ua/index.php/tradytsiina-kultura/zvychai-ta-obriady/6445-bukovynskyy-urochystyy-vinok-vidteper-element-natsionalnoyi-kulturnoyi-spadshchyny.html
+https://nz.lviv.ua/archiv/2014-5/21.pdf
+https://www.ukrinform.ua/rubric-culture/3839580-obradovij-vinok-so-tancue.html

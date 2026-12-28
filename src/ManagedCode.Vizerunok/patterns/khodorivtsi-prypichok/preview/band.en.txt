@@ -1,0 +1,27 @@
+“Lviv” · Easter stoves and beams of Khodorivtsi
+Historical pattern · Khodorivtsi, Khmelnytskyi oblast
+
+Mariia Shchepotieva came to Khodorivtsi in the autumn and again in the spring of 1927. She wrote down how the girls mixed paints and in what order they painted. Her book on the painted houses of Khodorivtsi was printed in Kyiv. A large history of Ukrainian decorative art still draws on it.
+Powder paints were mixed with milk and egg, and each colour had its own brush. First came the long wavy stem, then the shoots, then all the blue flowers and after them the red ones. Berries were dabbed with a finger. A room took about half a day.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+A stem climbs the stove. Roses, a fuchsia, little pears, berries and thin curls hang on its side shoots.
+Rozha (rose). A red rose with eight branches spreading around it. Blue lilies stand at the corners and small blue flowers at the sides.
+Kvitky (flowers). Slanting twigs with a fuchsia, a rose, a bunch of grapes and lilies of the valley.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f6f4ea, the main colours are #b93220 and #1e4b91, with #e4ac33 for accents and #588d5e for outlines.
+Lightness adjusted for visibility #27549b → #1e4b91, #44784a → #588d5e.
+Traditional palette · Red, green and blue, seldom yellow, with no more than three colours on one branch. The ground was whitewash, and a stove was sometimes made light blue with laundry blue. The hearth ledge itself was yellow or grey with a red clay edge.
+Colour check in five views passed. Minimum contrast 4.62∶1, minimum OKLab distance 0.081.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school khodorivtsi-prypichok --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://podolyanin.com.ua/culture/70127/
+https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=376
+https://zaxid.net/yak_ozdoblyuvali_hati_podillya_n1587710
+https://esu.com.ua/article-70767

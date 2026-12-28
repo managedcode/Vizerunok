@@ -1,0 +1,232 @@
+{
+  "$schema": "../pattern.schema.json",
+  "key": "mamaivtsi-kovyla",
+  "title": {
+    "en": "Bukovynian wedding wreath with feather grass",
+    "uk": "Буковинський весільний вінок з ковилою",
+    "sources": [
+      "suspilne",
+      "bukcentre"
+    ]
+  },
+  "label": {
+    "en": "Mamaivtsi",
+    "uk": "Мамаївці",
+    "sources": [
+      "suspilne",
+      "bukcentre"
+    ]
+  },
+  "craft": {
+    "en": "Wedding headdress with flowers and beads",
+    "uk": "Весільний головний убір із квітами та бісером",
+    "sources": [
+      "bukcentre",
+      "fedorchuk"
+    ]
+  },
+  "region": {
+    "en": "Bukovyna",
+    "uk": "Буковина",
+    "sources": [
+      "bukcentre",
+      "fedorchuk"
+    ]
+  },
+  "oblast": {
+    "en": "Chernivtsi",
+    "uk": "Чернівецька",
+    "sources": [
+      "suspilne",
+      "bukcentre"
+    ]
+  },
+  "place": {
+    "en": "Mamaivtsi, Chernivtsi oblast",
+    "uk": "Мамаївці, Чернівецька область",
+    "sources": [
+      "suspilne",
+      "bukcentre"
+    ]
+  },
+  "lat": 48.34722,
+  "lon": 25.8275,
+  "description": {
+    "en": "A tall wreath with rows of bright flowers and beaded bands. Silver coins run along the lower edge, and a light bunch of feather grass sways above.",
+    "uk": "Високий вінок із рядами яскравих квітів і бісерних смужок. По нижньому краю йдуть срібні монетки, а вгорі гойдається легкий пучок ковили.",
+    "sources": [
+      "bukcentre",
+      "fedorchuk",
+      "ukrinform"
+    ]
+  },
+  "history": [
+    {
+      "year": 1929,
+      "en": "A wedding wreath made in the 1920s in the village of Bridok is kept in the Chernivtsi Art Museum, number T-102. It has beaded bands, flowers with glass beads in the middle and a row of coins.",
+      "uk": "У Чернівецькому художньому музеї зберігається весільний вінок 1920-х років із села Брідок, номер Т-102. На ньому бісерні смужки, квіти зі скляними намистинами всередині та ряд монеток.",
+      "sources": [
+        "fedorchuk"
+      ]
+    },
+    {
+      "year": 1934,
+      "en": "A family photograph shows a wedding in Mamaivtsi and a wreath with feather grass. Halyna Ukrainets found more wedding pictures from the village, taken in 1920–1935.",
+      "uk": "На родинній світлині видно весілля в Мамаївцях і вінок з ковилою. Галина Українець знайшла й інші весільні знімки з села, зроблені в 1920–1935 роках.",
+      "sources": [
+        "suspilne"
+      ]
+    },
+    {
+      "year": 2023,
+      "en": "The Bukovynian festive wreath with feather grass was added to the national list of intangible cultural heritage. In Mamaivtsi such wreaths lived on thanks to Malanka, the New Year masquerade.",
+      "uk": "Буковинський урочистий вінок з ковилою внесли до Національного переліку нематеріальної культурної спадщини. У Мамаївцях такі вінки зберегла Маланка, новорічне дійство з перевдяганням.",
+      "sources": [
+        "bukcentre",
+        "suspilne",
+        "ukrinform"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Coins, a gold ribbon, rows of small flowers and strings of beads were sewn to a stiff round base. Flowers were rolled from paper or cloth. Undyed feather grass was tied in many small bunches.",
+    "uk": "До твердої круглої основи пришивали монетки, золоту стрічку, рядки дрібних квітів і бісерні силянки. Квіти скручували з паперу чи тканини. Нефарбовану ковилу в’язали багатьма маленькими пучками.",
+    "sources": [
+      "bukcentre",
+      "fedorchuk"
+    ]
+  },
+  "usage": {
+    "en": "The bride and her friends wore the wreath when they went to invite guests to the wedding. In Mamaivtsi it was sewn on the Thursday before the wedding, and the amount of feather grass showed the wealth of the family.",
+    "uk": "Наречена з дружками вдягали вінок, коли йшли запрошувати на весілля. У Мамаївцях його шили в четвер перед весіллям, а за кількістю ковили судили про статки родини.",
+    "sources": [
+      "bukcentre",
+      "suspilne"
+    ]
+  },
+  "colors": {
+    "en": "Flowers repeated the bright colours of Bukovynian embroidery. Beadwork of the time loved red, yellow, green, blue and white. The feather grass kept its natural pale colour. We chose the dark blue-green ground ourselves.",
+    "uk": "Квіти повторювали яскраві барви буковинської вишивки. У бісері тих часів любили червоне, жовте, зелене, синє й біле. Ковила лишалася природно світлою. Темне синьо-зелене тло обрали ми.",
+    "sources": [
+      "bukcentre",
+      "fedorchuk"
+    ]
+  },
+  "pen": "bead",
+  "palettes": [
+    {
+      "ground": "#18454d",
+      "main": "#f5ecd4",
+      "second": "#c92a1e",
+      "accent": "#f1b930",
+      "line": "#7cad49"
+    }
+  ],
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Medallion"
+  ],
+  "schemeSources": [
+    "bukcentre",
+    "fedorchuk"
+  ],
+  "layout": {
+    "focus": {
+      "Bands": [
+        0,
+        2,
+        5
+      ],
+      "Repeat": [
+        3,
+        4
+      ],
+      "Medallion": [
+        1
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "kerchiefs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1934,
+      "en": "A family photograph of 1934 shows a Mamaivtsi wedding and a wreath with feather grass. A similar wreath from Bridok, made in the 1920s, is in the Chernivtsi Art Museum.",
+      "uk": "Родинна світлина 1934 року показує весілля в Мамаївцях і вінок з ковилою. Схожий вінок 1920-х років із села Брідок є в Чернівецькому художньому музеї.",
+      "sources": [
+        "suspilne",
+        "fedorchuk"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "suspilne",
+      "title": "Вінок з ковилою на Буковині: як зберігають традицію у проєкті Суспільного «Жива спадщина»",
+      "english": {
+        "title": "The wreath with feather grass in Bukovyna: how the tradition is kept, from the Suspilne project “Living Heritage”",
+        "author": "Suspilne Chernivtsi"
+      },
+      "author": "Суспільне Чернівці",
+      "year": 2025,
+      "kind": "News",
+      "url": "https://suspilne.media/chernivtsi/1184484-u-cas-vijni-nemae-pisnih-vesil-ale-tradiciu-treba-zberegti-ak-na-bukovini-stvoruut-vinki-z-kovilou-ziva-spadsina/",
+      "supports": {
+        "en": "Mamaivtsi photographs of 1920–1935, the wedding of 1934, how the wreath was sewn and worn",
+        "uk": "Світлини з Мамаївців 1920–1935 років, весілля 1934 року, як вінок шили й носили"
+      }
+    },
+    {
+      "id": "bukcentre",
+      "title": "Буковинський урочистий вінок відтепер — елемент національної культурної спадщини",
+      "english": {
+        "title": "The Bukovynian festive wreath is now an element of the national cultural heritage",
+        "author": "Bukovynian Centre of Culture and Art"
+      },
+      "author": "Буковинський центр культури і мистецтва",
+      "year": 2023,
+      "kind": "Website",
+      "url": "https://bukcentre.cv.ua/index.php/tradytsiina-kultura/zvychai-ta-obriady/6445-bukovynskyy-urochystyy-vinok-vidteper-element-natsionalnoyi-kulturnoyi-spadshchyny.html",
+      "supports": {
+        "en": "Coins, gold ribbon, rows of flowers, beads, ribbons plaited in rhombuses, feather grass, villages including Mamaivtsi",
+        "uk": "Монетки, золота стрічка, рядки квітів, силянки, стрічки, сплетені ромбами, ковила, села, серед них Мамаївці"
+      }
+    },
+    {
+      "id": "fedorchuk",
+      "title": "Бісерний декор народного одягу Буковини першої половини XX ст. (Народознавчі зошити, № 5)",
+      "english": {
+        "title": "Bead decoration of Bukovynian folk dress in the first half of the 20th century (The Ethnology Notebooks, no. 5)",
+        "author": "Olena Fedorchuk"
+      },
+      "author": "Олена Федорчук",
+      "year": 2014,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2014-5/21.pdf",
+      "supports": {
+        "en": "Pages 987–988 and figure 7, the wreath from Bridok, bead motifs and colours",
+        "uk": "С. 987–988 і рис. 7, вінок із Брідка, мотиви й кольори бісеру"
+      }
+    },
+    {
+      "id": "ukrinform",
+      "title": "Обрядовий вінок, що танцює",
+      "english": {
+        "title": "The ritual wreath that dances",
+        "author": "Vitalii Oliinyk"
+      },
+      "author": "Віталій Олійник",
+      "year": 2024,
+      "kind": "News",
+      "url": "https://www.ukrinform.ua/rubric-culture/3839580-obradovij-vinok-so-tancue.html",
+      "supports": {
+        "en": "Feather grass, ribbons, Malanka and the villages that kept the wreath",
+        "uk": "Ковила, стрічки, Маланка й села, де вінок зберегли"
+      }
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "key": "baturyn-kakhli",
+  "title": {
+    "en": "Stove tiles of Baturyn",
+    "uk": "Батуринські пічні кахлі",
+    "sources": [
+      "mezentsev",
+      "zaxid"
+    ]
+  },
+  "label": {
+    "en": "Baturyn",
+    "uk": "Батурин",
+    "sources": [
+      "mezentsev"
+    ]
+  },
+  "craft": {
+    "en": "Relief stove tiles",
+    "uk": "Рельєфні кахлі",
+    "sources": [
+      "mezentsev",
+      "zaxid"
+    ]
+  },
+  "region": {
+    "en": "Chernihiv Siveria",
+    "uk": "Чернігівська Сіверщина",
+    "sources": [
+      "zaxid"
+    ]
+  },
+  "oblast": {
+    "en": "Chernihiv",
+    "uk": "Чернігівська",
+    "sources": [
+      "zaxid"
+    ]
+  },
+  "place": {
+    "en": "Baturyn and its Honcharivka suburb, Nizhyn district, Chernihiv oblast",
+    "uk": "Батурин і його передмістя Гончарівка, Ніжинський район, Чернігівська область",
+    "sources": [
+      "mezentsev",
+      "zaxid"
+    ]
+  },
+  "lat": 51.34,
+  "lon": 32.88,
+  "description": {
+    "en": "Leaves, rosettes and fruit rise from the clay in soft relief. Dark hollows lie between them, and the edges catch the light. A cornice sets two kinds of rosettes between ribbed blocks, with a row of acanthus leaves below.",
+    "uk": "З глини м’яко виступають листя, розети й плоди. Між ними лежать темні заглибини, а краї ловлять світло. На карнизі два види розет чергуються з ребристими тригліфами, а нижче стоїть ряд листя аканта.",
+    "sources": [
+      "mezentsev",
+      "zaxid"
+    ]
+  },
+  "history": [
+    {
+      "year": 1700,
+      "en": "Hetman Ivan Mazepa had a brick palace in Honcharivka by 1700. Relief tiles lined its stoves, and round glazed rosettes ran along the friezes outside.",
+      "uk": "До 1700 року гетьман Іван Мазепа мав у Гончарівці мурований палац. Печі там вкривали рельєфні кахлі, а зовні по фризах тягнулися круглі полив’яні розети.",
+      "sources": [
+        "weiss",
+        "mezentsev"
+      ]
+    },
+    {
+      "year": 1708,
+      "en": "On 2 November 1708 Russian troops took Baturyn and destroyed it. Many tiles come to us as pieces from burned houses.",
+      "uk": "2 листопада 1708 року російське військо взяло Батурин і знищило його. Багато кахель дійшло до нас уламками зі спалених будинків.",
+      "sources": [
+        "weiss",
+        "mezentsev"
+      ]
+    },
+    {
+      "year": 2019,
+      "en": "In 2019 archaeologists found pieces of cornice tiles in a tunnel of the Honcharivka manor. Serhii Dmytriienko drew how three of them may have looked whole.",
+      "uk": "У 2019 році археологи знайшли в підземному ході гончарівської садиби уламки карнизних кахель. Сергій Дмитрієнко намалював, якими цілими могли бути три з них.",
+      "sources": [
+        "mezentsev"
+      ]
+    },
+    {
+      "year": 2021,
+      "en": "By then the Baturyn museum held more than 8,500 tiles and fragments of the 17th and 18th centuries. Yurii Sytyi counts 353 types and subtypes of ornament among them.",
+      "uk": "На той час батуринський музей мав понад 8500 кахель і уламків сімнадцятого й вісімнадцятого століть. Юрій Ситий налічує серед них 353 типи й підтипи орнаменту.",
+      "sources": [
+        "mezentsev"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "A carver cut the pattern into a wooden mould, and clay was pressed into it. Simple tiles stayed bare or were whitewashed, dearer ones were glazed in one colour or several.",
+    "uk": "Візерунок вирізали в дерев’яній формі, а тоді притискали до неї глину. Прості кахлі лишали без поливи або білили, дорожчі вкривали поливою в один чи кілька кольорів.",
+    "sources": [
+      "arms",
+      "mezentsev"
+    ]
+  },
+  "usage": {
+    "en": "Tiles faced the stoves in the homes of the hetman, his officers and ordinary Cossacks. Square ones covered the walls of the stove, and long ones made its cornice.",
+    "uk": "Кахлями обкладали печі в домах гетьмана, старшини й простих козаків. Квадратні йшли на стінки печі, а довгі складали її карниз.",
+    "sources": [
+      "mezentsev",
+      "zaxid"
+    ]
+  },
+  "colors": {
+    "en": "Green glaze or bare clay. Dearer tiles and rosettes were white, yellow, green, turquoise and blue. The light and dark greens here show how glaze lies on relief.",
+    "uk": "Зелена полива або гола глина. Дорожчі кахлі й розети були білі, жовті, зелені, бірюзові й сині. Світла й темна зелень тут показують, як полива лягає на рельєф.",
+    "sources": [
+      "mezentsev",
+      "weiss",
+      "myronenko",
+      "zaxid"
+    ]
+  },
+  "pen": "glaze",
+  "palettes": [
+    {
+      "ground": "#0f4a3a",
+      "main": "#7fbf7a",
+      "second": "#3b9470",
+      "accent": "#f3e6a8",
+      "line": "#06231b"
+    },
+    {
+      "ground": "#f5efdd",
+      "main": "#2f7f4f",
+      "second": "#2b8f9c",
+      "accent": "#f0bd45",
+      "line": "#143a2b"
+    }
+  ],
+  "schemeSources": [
+    "mezentsev"
+  ],
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Medallion"
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "stoves",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1708,
+      "en": "Relief tiles from the stoves of Mazepa’s palace in Honcharivka, made before Baturyn was destroyed in 1708.",
+      "uk": "Рельєфні кахлі з печей Мазепиного палацу в Гончарівці, зроблені до знищення Батурина 1708 року.",
+      "sources": [
+        "mezentsev",
+        "weiss"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "mezentsev",
+      "kind": "Article",
+      "title": "Excavations at Baturyn, Ukraine, in 2020 and Reconstructions of the Stove Tiles",
+      "author": "Volodymyr Mezentsev, Yurii Sytyi",
+      "year": 2021,
+      "url": "https://site.ua/natalka.ivanchenko/33597/",
+      "supports": {
+        "en": "Cornice tiles with two kinds of rosettes, curved triglyphs and acanthus, the museum count and the glazes",
+        "uk": "Карнизні кахлі з двома видами розет, вигнутими тригліфами й акантом, підрахунок музею та поливи"
+      }
+    },
+    {
+      "id": "arms",
+      "kind": "Article",
+      "title": "Baturyn Excavations in 2019 and Reconstructions of the Coat of Arms of Ivan Mazepa",
+      "author": "Volodymyr Mezentsev, Yurii Sytyi, Yurii Kovalenko",
+      "year": 2020,
+      "url": "https://site.ua/viktor.trygub/baturyn-excavations-in-2019-and-reconstructions-of-the-coat-of-arms-of-ivan-mazepa-i06qq2k",
+      "supports": {
+        "en": "Wooden moulds cut by Baturyn tile-makers, green glaze on a white ground",
+        "uk": "Дерев’яні форми, які різали батуринські кахлярі, зелена полива на білому тлі"
+      }
+    },
+    {
+      "id": "weiss",
+      "kind": "Article",
+      "title": "Ukraine’s Lost Capital",
+      "author": "Daniel Weiss",
+      "year": 2023,
+      "url": "https://archaeology.org/issues/september-october-2023/features/ukraine-baturyn-cossack-capital/",
+      "supports": {
+        "en": "The palace, its stoves, the coloured rosettes and the fall of the town in 1708",
+        "uk": "Палац, його печі, кольорові розети й загибель міста 1708 року"
+      }
+    },
+    {
+      "id": "zaxid",
+      "kind": "News",
+      "title": "Кахлі з гетьманської столиці: яким був інтер’єр будинків Мазепи та старшини у Батурині",
+      "english": {
+        "title": "Tiles from the hetman’s capital: the interiors of Mazepa and his officers in Baturyn",
+        "author": "Orysia Shyian"
+      },
+      "author": "Орися Шиян",
+      "year": 2026,
+      "url": "https://zaxid.net/baturin_yak_viglyadali_interyeri_getmanskoyi_stolitsi_kahli_iz_kolektsiyi_zapovidnika_n1630075",
+      "supports": {
+        "en": "Acanthus, palmette and pomegranate on tiles of the Baturyn reserve, rare blue glazes",
+        "uk": "Акант, пальмета й гранат на кахлях батуринського заповідника, рідкісні сині поливи"
+      }
+    },
+    {
+      "id": "myronenko",
+      "kind": "Article",
+      "title": "Батуринські кахлі кінця ХVІІ – початку ХVIII ст. із зображеннями піших воїнів та вершників як додаткове джерело до вивчення вбрання та озброєння гетьманського війська",
+      "english": {
+        "title": "Baturyn tiles of the late 17th and early 18th centuries with foot soldiers and horsemen as a source on the dress and arms of the hetman’s army",
+        "author": "Liudmyla Myronenko"
+      },
+      "author": "Людмила Мироненко",
+      "year": 2013,
+      "url": "https://ekmair.ukma.edu.ua/handle/123456789/20075",
+      "supports": {
+        "en": "Green and rare turquoise glazes, frames and flowers on tiles, pp. 58–63",
+        "uk": "Зелена й рідкісна бірюзова поливи, рамки та квіти на кахлях, с. 58–63"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Батурин",
+      "english": {
+        "title": "Baturyn"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%82%D1%83%D1%80%D0%B8%D0%BD",
+      "supports": {
+        "en": "The town, further reading",
+        "uk": "Місто, для додаткового читання"
+      }
+    }
+  ]
+}

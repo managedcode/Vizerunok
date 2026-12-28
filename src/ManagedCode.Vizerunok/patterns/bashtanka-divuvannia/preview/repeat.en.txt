@@ -1,0 +1,27 @@
+“Lviv” · Bashtanka wedding biscuits on threads
+Historical pattern · Bashtanka
+The tradition was written down in 2025.
+
+From the 1970s a bottle of champagne with two spoons tied to it is put in the middle of the wedding loaf. This is what people recall today, we know of no record from that time. On 25 June the Bashtanka custom was added to the National List of intangible cultural heritage.
+The dough is rolled thin and cut into strips with a wavy wheel. The strips are bent into shapes with holes, baked and strung on strong threads. The threads are stretched between metal rings, sometimes up to two metres high.
+
+You chose the school. The name determines the details of the design.
+The motifs alternate across each row and down each column, like squares on a chessboard. The drawing is a free modern interpretation of the tradition.
+Dough flower. Eight loops of dough open around a paper flower. Small round biscuits hang at the corners.
+Row of eights. Biscuits like the figure eight hang in a row between two rings wound with ribbon, as on the side of the barrel.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f7ecd4, the main colours are #a3271f and #448059, with #e4ae58 for accents and #5a2900 for outlines.
+Lightness adjusted for visibility #2f6b46 → #448059, #7b4218 → #5a2900.
+Traditional palette · The dough stays golden. Paper flowers are of many colours and no source names fixed ones. We took red ribbons with blue or green flowers on a pale ground.
+Colour check in five views passed. Minimum contrast 5.45∶1, minimum OKLab distance 0.082.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school bashtanka-divuvannia --scheme repeat --grid 4 --variety 2 --arrangement checkerboard --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://mincult.gov.ua/news/obryad-divuvannya-u-m-bashtanka-mykolayivskoyi-oblasti-vnesly-do-naczpereliku-nematerialnoyi-kulturnoyi-spadshhyny/
+https://inshe.tv/mykolayv/2025-06-26/935480/
+https://babel.ua/news/119190-obryad-divuvannya-u-bashtanci-y-mosyazhni-tradiciji-guculshchini-oficiyno-viznali-kulturnoyu-spadshchinoyu-ukrajini
+https://uk.wikipedia.org/wiki/%D0%94%D1%96%D0%B2%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F

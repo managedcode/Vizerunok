@@ -1,0 +1,27 @@
+“Lviv” · Stone carving of the Borys and Hlib Cathedral
+Historical pattern · Borys and Hlib Cathedral, Chernihiv
+
+Prince Davyd Sviatoslavych built the cathedral, and in 1123 he was buried in it. Some scholars date the building to about 1170. Researchers of the ruined cathedral found the stone with the bird and the winged beast. People now call it the Chernihiv beast. The cathedral rose again after the war to Mykola Kholostenko’s design. Carved capitals and corner stones were found here in the 1950s. The Encyclopedia of Modern Ukraine says their exact origin and date are not settled. Scholars read the beast in different ways. Some see the winged Symarhl of old Slavic belief, others a dragon or a parable from the Bible.
+The ground was cut away so that the ribbons and beasts stood out from the white limestone. A groove along the ribbon makes it look like two cords.
+
+You chose the school. The name determines the details of the design.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+Plaited border. Two ribbons cross in waves and leave an eye for a small leafy tree each time. A tight plait of three cords runs below.
+Winged beast. The Chernihiv beast has a dog’s head, a wing and a scaly tail like a snake. A vine from its jaws winds round the tail.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #25343f, the main colours are #f6efdd and #dba65a, with #8fb3b5 for accents and #121b22 for outlines.
+Traditional palette · White limestone. The dark ground here stands for the shadow in the cut stone, and the honey colour for the sides of the stone.
+Colour check in five views passed. Minimum contrast 10.76∶1, minimum OKLab distance 0.099.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school borysohlib --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://vue.gov.ua/%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%BE%D0%B3%D0%BB%D1%96%D0%B1%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D1%83_%D0%A7%D0%B5%D1%80%D0%BD%D1%96%D0%B3%D0%BE%D0%B2%D1%96
+https://resource.history.org.ua/cgi-bin/eiu/history.exe?Z21ID=&I21DBN=DOP&P21DBN=EIU&S21STN=1&S21REF=10&S21FMT=eiu_all&C21COM=S&S21CNR=20&S21P01=0&S21P02=0&S21P03=TRN%3D&S21COLORTERMS=0&S21STR=Borysohlibskyj_sobor
+https://esu.com.ua/article-37194
+https://skhodoznavstvo.org.ua/index.php/journal/article/download/317/314
+https://chernihiv.travel/ua/place/borisoglibskij-sobor
+https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%BE%D0%B3%D0%BB%D1%96%D0%B1%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_(%D0%A7%D0%B5%D1%80%D0%BD%D1%96%D0%B3%D1%96%D0%B2)

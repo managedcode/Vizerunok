@@ -1,0 +1,26 @@
+“Lviv” · Turiisk straw plaiting
+Historical pattern · Tulychiv, Kupychiv and Turiisk, Volyn oblast
+The tradition was written down in 1949.
+
+In the late 1930s and in the 1940s village homes around Turiisk still had straw boxes, straw barrels for grain and straw spiders under the ceiling. This was written down only in 2022. Mariia Kravchuk saw a shining straw box on a bus, found the man who had made it and learned from him. He was Oleksandr Koptiuk, born in 1916 in the village of Kustychi. A museum of straw art called “Straw Wonder” opened at the school in Kupychiv. Straw plaiting of the Turiisk community was added to the national list of intangible cultural heritage as number 41.
+Straw is cut between the knots and sorted by thickness. It is soaked in hot water, so that it bends and does not break, and then plaited, sometimes split into thin strips first.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Didukh. A sheaf of rye is tied with three red bands. Ears spread above it, two plaited bells hang at the sides, and a braid runs below.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #7a1f24, the main colours are #f4d16a and #d4943a, with #928766 for accents and #ffefd2 for outlines.
+Lightness adjusted for visibility #fff3cf → #928766, #f3e2c2 → #ffefd2.
+Traditional palette · The colour of ripe straw, from pale gold to amber. The blue ground and the red flowers are our choice, so that the straw shines.
+Colour check in five views passed. Minimum contrast 6.43∶1, minimum OKLab distance 0.083.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school turiisk-straw --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://vsn.ua/news/volinske-solomopletinnya-vnesli-do-kulturnoyi-spadschini-ukrayini-7443
+https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=12
+https://nte.etnolog.org.ua/uploads/2019/1/publications/81.pdf
+https://vsn.ua/news/muzey-solomyanogo-mistetstva-solomyane-divo-93184
+https://esu.com.ua/article-2602

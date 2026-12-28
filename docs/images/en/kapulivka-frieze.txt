@@ -1,0 +1,26 @@
+“Lviv” · Painted houses of Kapulivka
+Historical pattern · Kapulivka, Dnipropetrovsk oblast
+
+Yevheniia Berchenko began to visit Kapulivka and copy its walls. She came back several times, the last time in 1928. The painters had taken a great liking to laundry blue, called lazorka. Three years earlier the paints were still made from plants and clays. Berchenko's book on house painting came out. At least seventeen of its plates show Kapulivka: walls, a painted shed, windows, stoves and carpets.
+The wall was first covered with coloured clay, soot or blue. The pattern was then laid on with white clay and a few bright spots. Women made the brushes from horsehair and cut stamps from a potato. Egg yolk held the paint.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Koleso (wheel). A white ring with a leafy fringe. Inside it stands a bouquet tied with a bow.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #234a7d, the main colours are #f8f1e1 and #c4572f, with #e6ad48 for accents and #9fbcd8 for outlines.
+Traditional palette · Dark blue that looks like velvet, black soot, light blue, grey and brown grounds, with white, red and yellow clay on top. One shed also had a rose-coloured strip. We left that colour out and took red clay in its place.
+Colour check in five views passed. Minimum contrast 7.29∶1, minimum OKLab distance 0.166.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kapulivka-frieze --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikisource.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B5_%D0%BC%D0%B0%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%85%D0%B0%D1%82._%D0%97%D0%BE%D1%88%D0%B8%D1%82_1._%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0/%D0%A0%D0%B5%D1%94%D1%81%D1%82%D1%80_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D1%8C
+https://uk.wikisource.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B5_%D0%BC%D0%B0%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%85%D0%B0%D1%82._%D0%97%D0%BE%D1%88%D0%B8%D1%82_1._%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0/%D0%9A%D1%80%D0%B8%D0%B2%D0%BE%D1%80%D1%96%D0%B7%D1%8C%D0%BA%D0%B0_%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B0
+https://uk.wikisource.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B5_%D0%BC%D0%B0%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%85%D0%B0%D1%82._%D0%97%D0%BE%D1%88%D0%B8%D1%82_1._%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0/%D0%9C%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D0%BF%D1%96%D0%B4_%D0%BD%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B8%D0%B9_%D0%BA%D0%B8%D0%BB%D0%B8%D0%BC
+https://uk.wikisource.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B5_%D0%BC%D0%B0%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%85%D0%B0%D1%82._%D0%97%D0%BE%D1%88%D0%B8%D1%82_1._%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0/%D0%A0%D1%96%D0%B7%D0%BD%D0%BE%D0%B1%D0%B0%D1%80%D0%B2%D0%BD%D0%B5_%D0%BC%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D1%8F_%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B5_%D0%BE%D0%B7%D0%B4%D0%BE%D0%B1%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D0%BD%D0%B0%D0%B4%D0%B2%D1%96%D1%80%D0%BD%D1%96%D1%85
+https://uk.wikisource.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%96%D0%BD%D0%BD%D0%B5_%D0%BC%D0%B0%D0%BB%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%85%D0%B0%D1%82._%D0%97%D0%BE%D1%88%D0%B8%D1%82_1._%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0/%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D1%96%D1%8F%D0%BB%D0%B8%2C_%D1%89%D0%BE_%D0%B2%D0%B6%D0%B8%D0%B2%D0%B0%D1%8E%D1%82%D1%8C_%D1%97%D1%85_%D0%BD%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F
+https://www.etnolog.org.ua/pdf/stories/monografiji/2019/dekor.pdf
+https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=362

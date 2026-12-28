@@ -1,0 +1,29 @@
+“Lviv” · Wedding loaf of Zelenkivka
+Historical pattern · Zelenkivka, Romny district, Sumy oblast
+The tradition was written down in 2019.
+
+Olena Khasanova wrote that in the villages of the Kharkiv region the top of a wedding loaf was covered with little cones, doves and ducklings of dough, and dressed with viburnum and periwinkle. In February 2019 a woman from Zelenkivka, born in 1935, told how the loaf was baked for a wedding. In her speech it was called korovhai. In Derkachivka, a village of the same former district, two older women remembered little flowers and ducklings of dough with viburnum on top. Viktoriia Havrylenko described a tall wedding bread from the village of Khukhra with little dough birds, viburnum, periwinkle and ears of rye.
+Ducklings were cut out of dough, and pretzels were made to go with them. When the loaf was baked, viburnum was set on it and the ducklings were smeared with the berries.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Krendeli (pretzels). Four pretzels lie in a circle round viburnum berries. Leaves and small bunches stand between them.
+Kalyna (viburnum). Bunches of viburnum hang under pairs of cut leaves. Little dough flowers lie between them.
+Two strands of dough twist into a chain. Flowers and berries lie in its links, and viburnum runs between the rows.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f6e6c1, the main colours are #a85b21 and #ee6051, with #d4cbb4 for accents and #425215 for outlines.
+Lightness adjusted for visibility #b2241c → #ee6051, #fff6de → #d4cbb4, #5d6f33 → #425215.
+Traditional palette · Brown baked dough and red viburnum come from the story. The green of the leaves is our addition.
+Colour check in five views passed. Minimum contrast 3.76∶1, minimum OKLab distance 0.084.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school zelenkivka --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://cnt.sumy.ua/doslidzhennia/5/
+https://cnt.sumy.ua/vesilnyi-chyn/
+https://nte.etnolog.org.ua/uploads/2019/3/publications/52.pdf
+https://museum.kh.ua/doslidzhennia/publikatsii/482/
+https://uk.wikipedia.org/wiki/%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D0%BA%D1%96%D0%B2%D0%BA%D0%B0_(%D0%A0%D0%BE%D0%BC%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)

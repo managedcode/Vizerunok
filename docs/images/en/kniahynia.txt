@@ -1,0 +1,25 @@
+“Lviv” · Kniahynia doll
+Historical pattern · Subotiv, Cherkasy oblast
+
+In the 1900s the priest Marko Hrushevskyi collected dolls in the village of Subotiv. Seven or eight of them have survived. The researchers Oleksandr Naiden and Liudmyla Orlova found women in Dumantsi who still made such dolls for their grandchildren. Village women made the dolls until the 1970s. The old dolls were shown at an exhibition in Vinnytsia.
+The doll is wound and tied, without a needle. Threads are laid crosswise over the head, one colour after another, until a rhombus, a square or a stepped pyramid appears in the middle.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Cross with a square. Where the threads meet, squares lie one inside another. Flowers bloom between the arms of the cross.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #f4e8cf, the main colours are #b3221d and #22202a, with #e5a634 for accents and #134877 for outlines.
+Lightness adjusted for visibility #2c5f8f → #134877.
+Traditional palette · Threads of up to seven colours cross on linen. Farther from the Dnipro the crosses are black, or black and red. The cloth was dyed with beetroot, elderberry and nightshade.
+Colour check in five views passed. Minimum contrast 4.69∶1, minimum OKLab distance 0.083.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kniahynia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://ridivira.com/uk/suspilstvo/narodni-lialky-serednoi-naddniprianshchyny
+https://nte.etnolog.org.ua/uploads/2013/5/nte_5_2013.pdf#page=130
+https://esu.com.ua/article-60025
+https://spadok.org.ua/starozhytnosti/lyalka-motanka-istoriya-pokhodzhennya
+https://museum.vinnytsia.ua/exhibitions/2014/folk-dolls

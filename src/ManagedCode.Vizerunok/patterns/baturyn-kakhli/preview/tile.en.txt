@@ -1,0 +1,26 @@
+“Lviv” · Stove tiles of Baturyn
+Historical pattern · Baturyn and its Honcharivka suburb, Nizhyn district, Chernihiv oblast
+
+Hetman Ivan Mazepa had a brick palace in Honcharivka by 1700. Relief tiles lined its stoves, and round glazed rosettes ran along the friezes outside. On 2 November 1708 Russian troops took Baturyn and destroyed it. Many tiles come to us as pieces from burned houses. In 2019 archaeologists found pieces of cornice tiles in a tunnel of the Honcharivka manor. Serhii Dmytriienko drew how three of them may have looked whole. By then the Baturyn museum held more than 8,500 tiles and fragments of the 17th and 18th centuries. Yurii Sytyi counts 353 types and subtypes of ornament among them.
+A carver cut the pattern into a wooden mould, and clay was pressed into it. Simple tiles stayed bare or were whitewashed, dearer ones were glazed in one colour or several.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Rosettes in quatrefoils. Round-lobed frames stand in a net. A flower and a cross of leaves take turns inside, and faceted bosses sit between the frames.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #0f4a3a, the main colours are #7fbf7a and #3b9470, with #f3e6a8 for accents and #06231b for outlines.
+Traditional palette · Green glaze or bare clay. Dearer tiles and rosettes were white, yellow, green, turquoise and blue. The light and dark greens here show how glaze lies on relief.
+Colour check in five views passed. Minimum contrast 4.58∶1, minimum OKLab distance 0.136.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school baturyn-kakhli --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://site.ua/natalka.ivanchenko/33597/
+https://site.ua/viktor.trygub/baturyn-excavations-in-2019-and-reconstructions-of-the-coat-of-arms-of-ivan-mazepa-i06qq2k
+https://archaeology.org/issues/september-october-2023/features/ukraine-baturyn-cossack-capital/
+https://zaxid.net/baturin_yak_viglyadali_interyeri_getmanskoyi_stolitsi_kahli_iz_kolektsiyi_zapovidnika_n1630075
+https://ekmair.ukma.edu.ua/handle/123456789/20075
+https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%82%D1%83%D1%80%D0%B8%D0%BD

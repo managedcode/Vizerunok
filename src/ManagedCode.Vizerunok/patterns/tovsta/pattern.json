@@ -1,0 +1,229 @@
+{
+  "key": "tovsta",
+  "title": {
+    "en": "Friezes of the pectoral from Tovsta Mohyla",
+    "uk": "Фризи пекторалі з Товстої Могили",
+    "sources": [
+      "treasury",
+      "google"
+    ]
+  },
+  "label": {
+    "en": "Pectoral",
+    "uk": "Пектораль",
+    "sources": [
+      "treasury"
+    ]
+  },
+  "craft": {
+    "en": "Jewellery",
+    "uk": "Ювелірство",
+    "sources": [
+      "treasury",
+      "google"
+    ]
+  },
+  "region": {
+    "en": "Lower Dnipro",
+    "uk": "Нижня Наддніпрянщина",
+    "sources": [
+      "treasury"
+    ]
+  },
+  "oblast": {
+    "en": "Dnipropetrovsk",
+    "uk": "Дніпропетровська",
+    "sources": [
+      "treasury"
+    ]
+  },
+  "place": {
+    "en": "Pokrov",
+    "uk": "Покров",
+    "sources": [
+      "treasury",
+      "wiki"
+    ]
+  },
+  "lat": 47.6725,
+  "lon": 34.1322,
+  "description": {
+    "en": "Golden shoots, blue enamel flowers, griffins, lions, hounds and hares from the famous Scythian pectoral. It lay in the mound of Tovsta Mohyla for more than two thousand years.",
+    "uk": "Золоті пагони, квітки з синьою емаллю, грифони, леви, гончаки й зайці зі славетної скіфської пекторалі. Вона пролежала в кургані Товста Могила понад дві тисячі років.",
+    "sources": [
+      "treasury",
+      "google"
+    ]
+  },
+  "history": [
+    {
+      "year": -350,
+      "en": "The museum dates the pectoral to about the middle of the fourth century BCE.",
+      "uk": "Музей датує пектораль приблизно серединою четвертого століття до нашої ери.",
+      "sources": [
+        "treasury"
+      ]
+    },
+    {
+      "year": 1971,
+      "en": "Borys Mozolevskyi and his expedition found it on 21 June in a mound near the present town of Pokrov.",
+      "uk": "Борис Мозолевський зі своєю експедицією знайшов її 21 червня в кургані біля теперішнього Покрова.",
+      "sources": [
+        "treasury",
+        "google"
+      ]
+    },
+    {
+      "year": 2020,
+      "en": "Leonid Babenko compared its shoots, palmettes and acanthus leaves with jewellery from Macedonia and Thrace.",
+      "uk": "Леонід Бабенко порівняв її пагони, пальмети й листя аканта з прикрасами Македонії та Фракії.",
+      "sources": [
+        "babenko"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The frame is four hollow rods made to look like twisted cords. The small figures were cast from wax models and soldered on. Shoots were rolled into spirals, and some petals were covered with blue enamel.",
+    "uk": "Основу складають чотири порожнисті трубки, схожі на кручені джгути. Дрібні фігурки відливали за восковими моделями й припаювали. Пагони закручували спіралями, а деякі пелюстки вкривали синьою емаллю.",
+    "sources": [
+      "digital",
+      "google",
+      "babenko"
+    ]
+  },
+  "usage": {
+    "en": "A Scythian ruler wore it on the chest as a sign of power. It was found near the entrance to the central tomb of the mound.",
+    "uk": "Її носив на грудях скіфський правитель як знак влади. Знайшли її біля входу до центральної гробниці кургану.",
+    "sources": [
+      "treasury",
+      "google",
+      "digital"
+    ]
+  },
+  "colors": {
+    "en": "Gold in several tones, light blue enamel and dark earth. The second set turns this round, dark lines on gold.",
+    "uk": "Золото кількох відтінків, блакитна емаль і темна земля. У другому наборі навпаки, темні лінії на золоті.",
+    "sources": [
+      "treasury",
+      "babenko"
+    ]
+  },
+  "pen": "carve",
+  "palettes": [
+    {
+      "ground": "#33200f",
+      "main": "#e2ac3e",
+      "second": "#fbe9a8",
+      "accent": "#74b5d6",
+      "line": "#a5692a"
+    },
+    {
+      "ground": "#e9c264",
+      "main": "#4a2c10",
+      "second": "#9a5f1f",
+      "accent": "#2c7ba3",
+      "line": "#fff3c9"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "treasury",
+    "google"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "metal",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": -350,
+      "en": "The Treasury of the National Museum of the History of Ukraine dates the pectoral to about the middle of the fourth century BCE.",
+      "uk": "Скарбниця Національного музею історії України датує пектораль приблизно серединою четвертого століття до нашої ери.",
+      "sources": [
+        "treasury"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "treasury",
+      "title": "Пектораль",
+      "english": {
+        "title": "Pectoral",
+        "author": "Treasury of the National Museum of the History of Ukraine"
+      },
+      "author": "Скарбниця Національного музею історії України",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://nmiu.org/exhibits/treasury/arch/240",
+      "supports": {
+        "en": "The date, find of 1971, twisted cords, three tiers, griffins, hounds and hares, lion heads",
+        "uk": "Дата, знахідка 1971 року, кручені джгути, три яруси, грифони, гончаки й зайці, левові голови"
+      }
+    },
+    {
+      "id": "digital",
+      "title": "Pectoral, museum-digital",
+      "author": "National Museum of the History of Ukraine",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://global.museum-digital.org/object/2614420",
+      "supports": {
+        "en": "The inventory number, size, burial, plant tier with birds and techniques",
+        "uk": "Інвентарний номер, розмір, поховання, рослинний ярус із птахами й техніки"
+      }
+    },
+    {
+      "id": "google",
+      "title": "The golden pectoral from Tovsta Mohyla",
+      "author": "Google Arts & Culture",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://artsandculture.google.com/story/pwXRxnYztYpqiA",
+      "supports": {
+        "en": "The day of the find, acanthus with spiral shoots, blue enamel flowers and birds",
+        "uk": "День знахідки, акант зі спіральними пагонами, квітки з синьою емаллю та птахи"
+      }
+    },
+    {
+      "id": "babenko",
+      "title": "Восточнобалканские корни пекторали из Толстой Могилы",
+      "english": {
+        "title": "Eastern Balkan roots of the pectoral from the Tovsta Mohyla",
+        "author": "Leonid Babenko"
+      },
+      "author": "Леонид Бабенко",
+      "year": 2020,
+      "kind": "Article",
+      "url": "https://periodicals.karazin.ua/drinov/article/view/16468",
+      "supports": {
+        "en": "Spirals, acanthus, palmettes, rosettes, enamel and likenesses from Macedonia and Thrace",
+        "uk": "Спіралі, акант, пальмети, розетки, емаль і схожі речі з Македонії та Фракії"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Товста Могила",
+      "english": {
+        "title": "Tovsta Mohyla"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%BE%D0%B2%D1%81%D1%82%D0%B0_%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D0%B0",
+      "supports": {
+        "en": "The place of the mound and its coordinates",
+        "uk": "Місце кургану та його координати"
+      }
+    }
+  ]
+}

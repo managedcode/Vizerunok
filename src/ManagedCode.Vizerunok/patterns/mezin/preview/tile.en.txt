@@ -1,0 +1,26 @@
+“Lviv” · Ornament of the Mezyn site
+Historical pattern · Mezyn
+
+The site was found in the village of Mezyn. Digging began the next year. Fedir Vovk and Levko Chykalenko found the wide bracelet with the meander. An international team studied 18 figures from Mezyn. The researchers think that the carvers followed the natural lines inside the tusk.
+The tusk was split into a thin plate and ground smooth, then the lines were cut. The museum thinks that the pattern repeats the natural net seen in a cut tusk.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Bracelet plates. Narrow plates stand side by side. Each has two holes at every end, a herringbone and a lozenge in the middle.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #e9d6ae, the main colours are #46301f and #a83c22, with #fffaf0 for accents and #8c8872 for outlines.
+Traditional palette · Yellowed ivory, dark cuts and red ochre. The second set is dark, with light lines, as if the bone lay in the earth.
+Colour check in five views passed. Minimum contrast 8.55∶1, minimum OKLab distance 0.123.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school mezin --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.nmiu.org/exhibits/museum/arch/1579
+https://kyiv.ua.museum-digital.org/object/12740?navlang=en
+https://epub.chnpu.edu.ua/jspui/handle/123456789/4091
+https://museumkiev.org/paleontology/mezin.html
+https://www.york.ac.uk/news-and-events/news/2026/research/ice-age-carvers-mammoth-tusk-patterns/
+https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B7%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BA%D0%B0

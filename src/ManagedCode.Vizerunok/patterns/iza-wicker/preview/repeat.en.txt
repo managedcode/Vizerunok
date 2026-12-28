@@ -1,0 +1,28 @@
+“Lviv” · Iza wickerwork
+Historical pattern · Iza, Zakarpattia oblast
+The tradition was written down in 1949.
+
+The craft spread through Iza at the end of the 19th century. People wove what the house needed: baskets, cradles, spoon racks. Until the 1940s baskets were plain, only now and then tinted brown with lime. In the 1940s weavers began to use bright dyes and to weave a raised lace pattern along the top. Wickerwork of Iza was added to the national list of intangible cultural heritage as number 36.
+A basket starts from a small cross of rods. The base grows round it, then the rods are turned up and the wall is woven. Weaves have names: little windows, in teeth, in bone, in circles, a cord.
+
+You chose the school. The name determines the details of the design.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Easter basket. A basket with a twisted handle holds three daisies. A coloured lozenge is woven into its wall, and a willow shoot stands beside it.
+In circles. Big rings of double rods pass through one another. Inside them small woven rounds take turns with sunflowers of bent rods.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #1c4a39, the main colours are #ecc774 and #b0692c, with #fff2cc for accents and #fe7053 for outlines.
+Lightness adjusted for visibility #d0452a → #fe7053.
+Traditional palette · Rods cut in summer are pale yellow, boiled autumn rods are brown. Dyes add dark red, ginger and brown. The green ground is ours, like a willow bank.
+Colour check in five views passed. Minimum contrast 5.59∶1, minimum OKLab distance 0.085.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school iza-wicker --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://mue.etnolog.org.ua/uploads/2019/18_21/pdf/122.pdf
+https://esu.com.ua/article-56290
+https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=11
+https://nks.zakfolkcenter.info/lozopletinnya-iza/
+https://en.wikipedia.org/wiki/Iza,_Ukraine

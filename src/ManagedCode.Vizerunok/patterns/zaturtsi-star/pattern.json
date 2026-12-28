@@ -1,0 +1,304 @@
+{
+  "$schema": "../pattern.schema.json",
+  "key": "zaturtsi-star",
+  "title": {
+    "en": "Carollers’ Christmas star",
+    "uk": "Різдвяна зірка колядників",
+    "sources": [
+      "museum",
+      "volynpost"
+    ]
+  },
+  "label": {
+    "en": "Carol star",
+    "uk": "Звізда",
+    "sources": [
+      "volynpost"
+    ]
+  },
+  "craft": {
+    "en": "Star of paper, film and metal",
+    "uk": "Зірка з паперу, плівки й металу",
+    "sources": [
+      "museum",
+      "folkart",
+      "wiki"
+    ]
+  },
+  "region": {
+    "en": "Volyn",
+    "uk": "Волинь",
+    "sources": [
+      "museum",
+      "volynpost"
+    ]
+  },
+  "oblast": {
+    "en": "Volyn",
+    "uk": "Волинська",
+    "sources": [
+      "museum"
+    ]
+  },
+  "place": {
+    "en": "Zaturtsi, Volyn oblast",
+    "uk": "Затурці, Волинська область",
+    "sources": [
+      "museum",
+      "blog"
+    ]
+  },
+  "lat": 50.78224,
+  "lon": 24.85036,
+  "description": {
+    "en": "A big star on a pole, with a round middle and eight bright rays. Paper fringe, ribbons and bells move and ring as the star turns.",
+    "uk": "Велика зірка на держаку, з круглою серединою та вісьмома яскравими променями. Зірка крутиться, і разом із нею рухаються паперова бахрома, стрічки та дзвоники.",
+    "sources": [
+      "museum",
+      "folkart",
+      "svoboda"
+    ]
+  },
+  "history": [
+    {
+      "year": 1949,
+      "en": "A photograph from the 1940s shows five carollers in Volyn, and one of them holds a star. Neither the village nor the pattern of the star is named.",
+      "uk": "На світлині 1940-х років п’ятеро колядників на Волині, і один тримає зірку. Ні села, ні візерунка зірки в підписі не названо.",
+      "sources": [
+        "konkurent"
+      ]
+    },
+    {
+      "year": 2008,
+      "en": "Carollers’ stars from villages came to a contest in Volyn. The article speaks of a strong pole and many bells, and says that the star had to stand taller than the tallest man in the village.",
+      "uk": "На конкурс на Волині привезли зірки з різних сіл. У статті йдеться про міцний держак і багато дзвоників, а сама зірка мала бути вища за найвищого чоловіка в селі.",
+      "sources": [
+        "svoboda"
+      ]
+    },
+    {
+      "year": 2012,
+      "en": "The star from Zaturtsi, now in the Volyn museum, was made. It is 130 cm high, has eight rays and turns. Vitalii Kushnir made it from a cake tin, metal strips and coloured film.",
+      "uk": "З’явилася зірка із Затурців, яка тепер у Волинському музеї. Вона 130 сантиметрів заввишки, має вісім променів і крутиться. Віталій Кушнір зробив її з форми для торта, металевих смужок і кольорової плівки.",
+      "sources": [
+        "museum",
+        "blog"
+      ]
+    },
+    {
+      "year": 2019,
+      "en": "Liudmyla Miroshnychenko-Husak of the Volyn museum explained that the older star, zvizda, was made on the hoop of a sieve. It had an icon in the middle and a candle inside, and it could turn.",
+      "uk": "Людмила Мірошниченко-Гусак із Волинського музею розповіла, що давнішу зірку, звізду, робили на обичайці від сита. Посередині була ікона, всередині свічка, і зірка могла крутитися.",
+      "sources": [
+        "volynpost"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Rays are fixed to a round base, a sieve hoop or a tin, and covered with coloured paper or film. Tissue paper is cut into fringe for the gaps, and tassels were made even from old newspapers. A light inside makes the colours glow.",
+    "uk": "До круглої основи, обичайки від сита чи бляшаної форми, кріплять промені й обтягують їх кольоровим папером або плівкою. Тонкий папір нарізають бахромою для проміжків, а китиці робили навіть зі старих газет. Світло всередині запалює барви.",
+    "sources": [
+      "museum",
+      "volynpost",
+      "folkart",
+      "ukrinform"
+    ]
+  },
+  "usage": {
+    "en": "The star is carried in front of the carollers at Christmas. The Zaturtsi star was used in nativity plays and for Christmas and New Year greetings.",
+    "uk": "На Різдво зірку несуть попереду колядників. Із зіркою із Затурців показували вертеп і вітали з Різдвом та Новим роком.",
+    "sources": [
+      "museum",
+      "blog"
+    ]
+  },
+  "colors": {
+    "en": "The Zaturtsi star has a brick-red centre and yellow, light green and violet rays. We took these colours, and the violet became the evening sky.",
+    "uk": "У зірки із Затурців цегляна середина та жовті, салатові й фіолетові промені. Ми взяли ці барви, а фіолетова стала вечірнім небом.",
+    "sources": [
+      "museum"
+    ]
+  },
+  "pen": "cut",
+  "palettes": [
+    {
+      "ground": "#453a73",
+      "main": "#f7edd4",
+      "second": "#c2522c",
+      "accent": "#f3c33e",
+      "line": "#86a94a"
+    }
+  ],
+  "schemes": [
+    "Repeat",
+    "Bands",
+    "Medallion",
+    "Radial"
+  ],
+  "schemeSources": [
+    "museum",
+    "folkart"
+  ],
+  "layout": {
+    "focus": {
+      "Repeat": [
+        2,
+        3,
+        4
+      ],
+      "Bands": [
+        1,
+        5
+      ],
+      "Medallion": [
+        0
+      ],
+      "Radial": [
+        0,
+        2
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "recorded",
+    "object": "paper",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 2008,
+      "en": "An article of 2008 tells about village stars at a contest in Volyn, their poles and bells. The museum star from Zaturtsi was made in 2012. The custom is older, and a photograph from the 1940s shows a Volyn caroller with a star, but we found no old description of its pattern.",
+      "uk": "Стаття 2008 року розповідає про сільські зірки на конкурсі на Волині, їхні держаки та дзвоники. Музейну зірку із Затурців зробили 2012 року. Звичай давніший, і на світлині 1940-х років волинський колядник стоїть із зіркою, але давнього опису її візерунка ми не знайшли.",
+      "sources": [
+        "svoboda",
+        "museum",
+        "konkurent"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "museum",
+      "title": "Зірка різдвяна (Волинський краєзнавчий музей)",
+      "english": {
+        "title": "Christmas star (Volyn Museum of Local Lore)"
+      },
+      "author": null,
+      "year": 2012,
+      "kind": "Museum",
+      "url": "https://museum.mincult.gov.ua/collections/zirka-rizdvyana",
+      "supports": {
+        "en": "The star from Zaturtsi, 2012, its size, materials, eight rays and colours",
+        "uk": "Зірка із Затурців, 2012 рік, розміри, матеріали, вісім променів і кольори"
+      }
+    },
+    {
+      "id": "blog",
+      "title": "Різдво в музейних колекціях: вертеп, дідух і зимові обряди",
+      "english": {
+        "title": "Christmas in museum collections: nativity play, didukh and winter customs"
+      },
+      "author": null,
+      "year": 2026,
+      "kind": "Article",
+      "url": "https://museum.mincult.gov.ua/blog/cristmas-in-museums-collections",
+      "supports": {
+        "en": "The Zaturtsi star and the star carried before the carollers",
+        "uk": "Зірка із Затурців і зірка, яку несли перед колядниками"
+      }
+    },
+    {
+      "id": "volynpost",
+      "title": "Як на Волині святкували Різдво у давні часи",
+      "english": {
+        "title": "How Christmas was kept in Volyn in the old days"
+      },
+      "author": null,
+      "year": 2019,
+      "kind": "News",
+      "url": "https://www.volynpost.com/news/129225-iak-na-volyni-sviatkuvaly-rizdvo-u-davni-chasy",
+      "supports": {
+        "en": "The museum ethnographer on the star from a sieve hoop with an icon and a candle",
+        "uk": "Етнографиня музею про зірку з обичайки від сита, з іконою та свічкою"
+      }
+    },
+    {
+      "id": "svoboda",
+      "title": "Шостий конкурс різдвяної атрибутики завершився сьогодні на Волині",
+      "english": {
+        "title": "The sixth contest of Christmas objects ended today in Volyn",
+        "author": "Valentyna Odarchenko"
+      },
+      "author": "Валентина Одарченко",
+      "year": 2008,
+      "kind": "News",
+      "url": "https://www.radiosvoboda.org/a/975848.html",
+      "supports": {
+        "en": "Tall stars, strong poles and many bells",
+        "uk": "Високі зірки, міцні держаки й багато дзвоників"
+      }
+    },
+    {
+      "id": "konkurent",
+      "title": "«Зі звіздою»: якими були колядники на Волині майже століття тому",
+      "english": {
+        "title": "“With the star”: carollers in Volyn almost a century ago"
+      },
+      "author": null,
+      "year": 2024,
+      "kind": "News",
+      "url": "https://konkurent.ua/publication/149068/zi-zvizdou-yakimi-buli-kolyadniki-na-volini-mayzhe-stolittya-tomu-foto/",
+      "supports": {
+        "en": "Photograph of the 1940s, five carollers, one with a star",
+        "uk": "Світлина 1940-х років, п’ятеро колядників, один із зіркою"
+      }
+    },
+    {
+      "id": "folkart",
+      "title": "Різдвяна зірка для колядників: як зробити своїми руками",
+      "english": {
+        "title": "A Christmas star for carollers: how to make it yourself",
+        "author": "Kateryna Levchenko"
+      },
+      "author": "Катерина Левченко",
+      "year": 2026,
+      "kind": "Website",
+      "url": "https://folkart.kiev.ua/maister-klasy/rizdviana-zirka-dlia-koliadnykiv/",
+      "supports": {
+        "en": "Eight paper rays in changing colours, fringe between them, tassels, ribbons and a bell",
+        "uk": "Вісім паперових променів різного кольору, бахрома між ними, китички, стрічки та дзвоник"
+      }
+    },
+    {
+      "id": "ukrinform",
+      "title": "Як українці «притягнули» небесне світило до хати",
+      "english": {
+        "title": "How Ukrainians brought a star of the sky into the house",
+        "author": "Iryna Druzhuk"
+      },
+      "author": "Ірина Дружук",
+      "year": 2026,
+      "kind": "News",
+      "url": "https://ukrinform.ua/rubric-culture/4196411-ak-ukrainci-pritagnuli-nebesne-svitilo-do-hati.html",
+      "supports": {
+        "en": "Tassels cut from old newspapers, ribbons and a candle",
+        "uk": "Китиці зі старих газет, стрічки та свічка"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Різдвяна зірка",
+      "english": {
+        "title": "Christmas star"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B0_%D0%B7%D1%96%D1%80%D0%BA%D0%B0",
+      "supports": {
+        "en": "Overview of shapes and materials",
+        "uk": "Огляд форм і матеріалів"
+      }
+    }
+  ]
+}

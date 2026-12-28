@@ -1,0 +1,257 @@
+{
+  "key": "zelenkivka",
+  "title": {
+    "en": "Wedding loaf of Zelenkivka",
+    "uk": "Весільний коровай із Зеленківки",
+    "sources": [
+      "cnt"
+    ]
+  },
+  "label": {
+    "en": "Zelenkivka",
+    "uk": "Зеленківка",
+    "sources": [
+      "cnt"
+    ]
+  },
+  "craft": {
+    "en": "Ritual baking",
+    "uk": "Обрядове печиво",
+    "sources": [
+      "cnt"
+    ]
+  },
+  "region": {
+    "en": "Sumy region",
+    "uk": "Сумщина",
+    "sources": [
+      "cnt",
+      "nte"
+    ]
+  },
+  "oblast": {
+    "en": "Sumy",
+    "uk": "Сумська",
+    "sources": [
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Zelenkivka, Romny district, Sumy oblast",
+    "uk": "Зеленківка, Роменський район, Сумська область",
+    "sources": [
+      "cnt",
+      "wiki"
+    ]
+  },
+  "lat": 50.853,
+  "lon": 34.116,
+  "description": {
+    "en": "Ducklings and pretzels of dough with red viburnum berries. This is how the wedding loaf was dressed in Zelenkivka.",
+    "uk": "Утятка й кренделі з тіста та червона калина. Так у Зеленківці прикрашали весільний коровай.",
+    "sources": [
+      "cnt"
+    ]
+  },
+  "history": [
+    {
+      "year": 2004,
+      "en": "Olena Khasanova wrote that in the villages of the Kharkiv region the top of a wedding loaf was covered with little cones, doves and ducklings of dough, and dressed with viburnum and periwinkle.",
+      "uk": "Олена Хасанова писала, що в селах Харківщини верх короваю вкривали шишечками, голубками й качечками з тіста, а ще прибирали калиною та барвінком.",
+      "sources": [
+        "khasanova"
+      ]
+    },
+    {
+      "year": 2019,
+      "en": "In February 2019 a woman from Zelenkivka, born in 1935, told how the loaf was baked for a wedding. In her speech it was called korovhai.",
+      "uk": "У лютому 2019 року жителька Зеленківки, яка народилася 1935 року, розповіла, як пекли хліб на весілля. У її вимові він звався «коровгай».",
+      "sources": [
+        "cnt"
+      ]
+    },
+    {
+      "year": 2019,
+      "en": "In Derkachivka, a village of the same former district, two older women remembered little flowers and ducklings of dough with viburnum on top.",
+      "uk": "У Деркачівці, селі того самого колишнього району, дві старші жінки пригадали квіточки й утяток із тіста, а зверху калину.",
+      "sources": [
+        "derkachivka"
+      ]
+    },
+    {
+      "year": 2019,
+      "en": "Viktoriia Havrylenko described a tall wedding bread from the village of Khukhra with little dough birds, viburnum, periwinkle and ears of rye.",
+      "uk": "Вікторія Гавриленко описала високий весільний калач із села Хухра з пташечками з тіста, калиною, барвінком і житніми колосками.",
+      "sources": [
+        "nte"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Ducklings were cut out of dough, and pretzels were made to go with them. When the loaf was baked, viburnum was set on it and the ducklings were smeared with the berries.",
+    "uk": "Утяток вирізали з тіста, до них робили кренделі. Коли коровай спікся, на нього ставили калину і нею ж мазали утяток.",
+    "sources": [
+      "cnt"
+    ]
+  },
+  "usage": {
+    "en": "The loaf was baked on Friday or Saturday for a wedding. The groom’s side brought it, and the bride’s family gave one in return.",
+    "uk": "Коровай пекли в п’ятницю або суботу на весілля. Його привозили від молодого, а родина молодої давала свій навзаєм.",
+    "sources": [
+      "cnt"
+    ]
+  },
+  "colors": {
+    "en": "Brown baked dough and red viburnum come from the story. The green of the leaves is our addition.",
+    "uk": "Коричневе печене тісто й червона калина відомі з розповіді. Зелень листя додали ми.",
+    "sources": [
+      "cnt"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#f6e6c1",
+      "main": "#a85b21",
+      "second": "#b2241c",
+      "accent": "#fff6de",
+      "line": "#5d6f33"
+    },
+    {
+      "ground": "#fbf5e6",
+      "main": "#8f4a1a",
+      "second": "#a51d18",
+      "accent": "#fffdf6",
+      "line": "#4c5f2a"
+    }
+  ],
+  "schemeSources": [
+    "cnt",
+    "derkachivka"
+  ],
+  "schemes": [
+    "Medallion",
+    "Bands",
+    "Repeat",
+    "Axis"
+  ],
+  "layout": {
+    "central": [
+      0,
+      3
+    ],
+    "edgeToEdge": true,
+    "focus": {
+      "Medallion": [
+        0,
+        3
+      ],
+      "Bands": [
+        1,
+        4
+      ],
+      "Repeat": [
+        5,
+        0
+      ],
+      "Axis": [
+        2
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "recorded",
+    "object": "gingerbread",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 2019,
+      "en": "The oldest record we found is the story written down in Zelenkivka on 8 February 2019. The woman who told it was born in 1935 and spoke of older times, but gave no year. A museum study describes the same dough ducklings on loaves of the neighbouring Kharkiv region.",
+      "uk": "Найдавніший запис, який ми знайшли, це розповідь із Зеленківки від 8 лютого 2019 року. Жінка, яка її розповіла, народилася 1935 року й говорила про давніші часи, але року не назвала. Музейна стаття описує таких самих качечок із тіста на короваях сусідньої Харківщини.",
+      "sources": [
+        "cnt",
+        "khasanova"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "cnt",
+      "kind": "Website",
+      "title": "Весільні звичаї",
+      "english": {
+        "title": "Wedding customs"
+      },
+      "author": null,
+      "year": 2019,
+      "url": "https://cnt.sumy.ua/doslidzhennia/5/",
+      "supports": {
+        "en": "The story from Zelenkivka: pretzels, ducklings cut out of dough and viburnum",
+        "uk": "Розповідь із Зеленківки: кренделі, утятка, вирізані з тіста, й калина"
+      }
+    },
+    {
+      "id": "derkachivka",
+      "kind": "Website",
+      "title": "Проєкт «Весільний чин»",
+      "english": {
+        "title": "Project “The wedding rite”"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://cnt.sumy.ua/vesilnyi-chyn/",
+      "supports": {
+        "en": "The story from Derkachivka: little flowers and ducklings on the loaf, then viburnum",
+        "uk": "Розповідь із Деркачівки: на короваї квіточки й утята, а тоді калина"
+      }
+    },
+    {
+      "id": "nte",
+      "kind": "Article",
+      "title": "Окремі звичаї післянедільного святкування весілля на Сумщині (середина – третя чверть ХХ століття)",
+      "english": {
+        "title": "Some customs of the wedding days after Sunday in the Sumy region (mid to third quarter of the 20th century)",
+        "author": "Viktoriia Havrylenko"
+      },
+      "author": "Вікторія Гавриленко",
+      "year": 2019,
+      "url": "https://nte.etnolog.org.ua/uploads/2019/3/publications/52.pdf",
+      "supports": {
+        "en": "Wedding bread from Khukhra with dough birds, viburnum, periwinkle and rye",
+        "uk": "Весільний калач із Хухри з пташечками, калиною, барвінком і житом"
+      }
+    },
+    {
+      "id": "khasanova",
+      "kind": "Museum",
+      "title": "Весільний коровайний обряд в українських та російських селах Харківщини (кінця 18 – початку 20 ст.)",
+      "english": {
+        "title": "The wedding loaf rite in Ukrainian and Russian villages of the Kharkiv region (late 18th to early 20th century)",
+        "author": "Olena Khasanova"
+      },
+      "author": "Олена Хасанова",
+      "year": 2004,
+      "url": "https://museum.kh.ua/doslidzhennia/publikatsii/482/",
+      "supports": {
+        "en": "A study of the Kharkiv Historical Museum on dough cones, doves and ducklings of the Kharkiv region",
+        "uk": "Стаття Харківського історичного музею про шишечки, голубків і качечок на Харківщині"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Зеленківка (Роменський район)",
+      "english": {
+        "title": "Zelenkivka (Romny district)"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D0%BA%D1%96%D0%B2%D0%BA%D0%B0_(%D0%A0%D0%BE%D0%BC%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+      "supports": {
+        "en": "Where the village is",
+        "uk": "Де розташоване село"
+      }
+    }
+  ]
+}

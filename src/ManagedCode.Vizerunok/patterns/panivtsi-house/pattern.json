@@ -1,0 +1,250 @@
+{
+  "key": "panivtsi-house",
+  "title": {
+    "en": "Painted house of Verkhni Panivtsi",
+    "uk": "Мальована хата Верхніх Панівців",
+    "sources": [
+      "diary",
+      "history"
+    ]
+  },
+  "label": {
+    "en": "Panivtsi wreaths",
+    "uk": "Панівецькі вінки",
+    "sources": [
+      "diary",
+      "history"
+    ]
+  },
+  "craft": {
+    "en": "House painting",
+    "uk": "Хатній розпис",
+    "sources": [
+      "diary",
+      "history"
+    ]
+  },
+  "region": {
+    "en": "Podillia",
+    "uk": "Поділля",
+    "sources": [
+      "diary"
+    ]
+  },
+  "oblast": {
+    "en": "Khmelnytskyi",
+    "uk": "Хмельницька",
+    "sources": [
+      "diary"
+    ]
+  },
+  "place": {
+    "en": "Panivtsi, once Verkhni Panivtsi, Khmelnytskyi oblast",
+    "uk": "Панівці, колишні Верхні Панівці, Хмельницька область",
+    "sources": [
+      "diary",
+      "wiki"
+    ]
+  },
+  "lat": 48.617,
+  "lon": 26.616,
+  "description": {
+    "en": "Blue zigzags and broken stems, small red flowers and olive leaves on a grey-green wall. Wreaths were painted beside the windows, and little belts ran along the stove.",
+    "uk": "Сині кривульки й ламані стебла, дрібні червоні квітки та оливкове листя на сіро-зеленій стіні. Біля вікон малювали вінки, а вздовж печі йшли пояски.",
+    "sources": [
+      "diary",
+      "history"
+    ]
+  },
+  "history": [
+    {
+      "year": 1924,
+      "en": "Stefan Taranushenko and Kh. Kokhan photographed and described painted houses of the village. In one of them the painter was a daughter of the family, sixteen years old.",
+      "uk": "Стефан Таранушенко й Х. Кохан фотографували та описували мальовані хати села. В одній із них розписувала донька господаря, якій було шістнадцять років.",
+      "sources": [
+        "diary"
+      ]
+    },
+    {
+      "year": 1967,
+      "en": "Verkhni Panivtsi became part of the village of Panivtsi.",
+      "uk": "Верхні Панівці увійшли до складу села Панівці.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "year": 2011,
+      "en": "The history of Ukrainian decorative art noted that painted wreaths were once found in almost every house of Verkhni Panivtsi and Tsybulivka.",
+      "uk": "Історія декоративного мистецтва України зазначила, що мальовані вінки траплялися колись майже в кожній хаті Верхніх Панівців і Цибулівки.",
+      "sources": [
+        "history"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The wall was covered with whitewash, laundry blue or tinted clay and then painted with a brush. In Podillia paints were made from clays, soot and onion skins and mixed with egg, starch or milk.",
+    "uk": "Стіну білили, підсинювали або мастили підфарбованою глиною, а тоді малювали пензлем. На Поділлі фарби робили з глини, сажі й цибулиння та розводили яйцем, крохмалем чи молоком.",
+    "sources": [
+      "diary",
+      "zaxid"
+    ]
+  },
+  "usage": {
+    "en": "People painted the gable wall, the corners, the space above windows, the stove and even the shed. In Podillia the painting was renewed for Easter, Trinity, Pokrova and Christmas. The diary of 1924 does not say on what day it was done in this village.",
+    "uk": "Розмальовували причілок, кути, місце над вікнами, піч і навіть хлів. На Поділлі розпис поновлювали до Великодня, Трійці, Покрови та Різдва. На який день це робили саме тут, щоденник 1924 року не каже.",
+    "sources": [
+      "diary",
+      "history"
+    ]
+  },
+  "colors": {
+    "en": "A shed of 1924 was grey-green with a deep blue base and white trim, blue zigzags, red flowers and olive leaves. The red was a sharp factory fuchsine. We took a calm brick red instead.",
+    "uk": "Хлів 1924 року був сіро-зелений, із густо-синім підведенням і білою лиштвою, синіми кривульками, червоними квітками та оливковим листям. Червоне там було різке, фабричний фуксин. Ми взяли спокійне цегляне.",
+    "sources": [
+      "diary"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#c6cdb4",
+      "main": "#214a89",
+      "second": "#ab3524",
+      "accent": "#fcf8ec",
+      "line": "#5a6b2e"
+    },
+    {
+      "ground": "#b3bfa0",
+      "main": "#1c3f78",
+      "second": "#98291a",
+      "accent": "#fcf8ec",
+      "line": "#47581f"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "diary"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "walls",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1924,
+      "en": "Taranushenko's diary entry of October 1924 and his photographs from the same year describe painted houses and a shed in Verkhni Panivtsi. They were published in 2015.",
+      "uk": "Запис у щоденнику Таранушенка за жовтень 1924 року й світлини того самого року описують мальовані хати та хлів у Верхніх Панівцях. Їх опубліковано 2015 року.",
+      "sources": [
+        "diary",
+        "svoboda"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "diary",
+      "title": "Матеріали з історії хатнього настінного розпису в архіві Стефана Таранушенка",
+      "english": {
+        "title": "Materials on the history of house painting in the archive of Stefan Taranushenko",
+        "author": "Natalia Studenets"
+      },
+      "author": "Наталя Студенець",
+      "year": 2015,
+      "kind": "Article",
+      "url": "https://sm.etnolog.org.ua/zmist/2015/4/109.pdf",
+      "supports": {
+        "en": "Photographs and diary notes of 1924 from Verkhni Panivtsi: wreaths, flowers, zigzags, buds, little belts and colours",
+        "uk": "Світлини й щоденникові записи 1924 року з Верхніх Панівців: вінки, квітки, кривульки, пуп’янки, пояски та кольори"
+      }
+    },
+    {
+      "id": "history",
+      "title": "Історія декоративного мистецтва України, том 4, розділ «Хатнє малювання»",
+      "english": {
+        "title": "History of the Decorative Art of Ukraine, volume 4, chapter on house painting",
+        "author": "Maksym Rylskyi Institute of Art Studies, Folklore and Ethnology"
+      },
+      "author": "Інститут мистецтвознавства, фольклористики та етнології імені Максима Рильського",
+      "year": 2011,
+      "kind": "Book",
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=378",
+      "supports": {
+        "en": "Wreaths in almost every house of Verkhni Panivtsi (page 274), feasts of renewal (page 266)",
+        "uk": "Вінки майже в кожній хаті Верхніх Панівців (сторінка 274), свята поновлення (сторінка 266)"
+      }
+    },
+    {
+      "id": "podolyanin",
+      "title": "Про веселі великодні хати на Кам’янеччині",
+      "english": {
+        "title": "The merry Easter houses of the Kamianets area",
+        "author": "Iryna Pustynnikova"
+      },
+      "author": "Ірина Пустиннікова",
+      "year": 2024,
+      "kind": "News",
+      "url": "https://podolyanin.com.ua/culture/70127/",
+      "supports": {
+        "en": "Old photographs of painted houses and stoves of the Kamianets area, Panivtsi among them",
+        "uk": "Давні світлини мальованих хат і печей Кам’янеччини, зокрема з Панівців"
+      }
+    },
+    {
+      "id": "svoboda",
+      "title": "Хатні розписи у давнину: «чіпірната, лапата квітка» в інтер’єрі",
+      "english": {
+        "title": "House paintings of old times, a shaggy, broad-petalled flower indoors",
+        "author": "Halyna Tereshchuk"
+      },
+      "author": "Галина Терещук",
+      "year": 2026,
+      "kind": "News",
+      "url": "https://www.radiosvoboda.org/a/folklor-ukraina-tradytsya-rozpys-khata/33842606.html",
+      "supports": {
+        "en": "Taranushenko's photograph of a painted stove from Verkhni Panivtsi, 1924",
+        "uk": "Світлина Таранушенка з мальованою піччю з Верхніх Панівців, 1924 рік"
+      }
+    },
+    {
+      "id": "zaxid",
+      "title": "Квіти, хмелики, вази: як оздоблювали хати Поділля",
+      "english": {
+        "title": "Flowers, hop shoots and vases, how the houses of Podillia were decorated",
+        "author": "Iryna Kovalenko"
+      },
+      "author": "Ірина Коваленко",
+      "year": 2024,
+      "kind": "News",
+      "url": "https://zaxid.net/yak_ozdoblyuvali_hati_podillya_n1587710",
+      "supports": {
+        "en": "Paints of Podillia and what they were mixed with",
+        "uk": "Подільські фарби й те, чим їх розводили"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Панівці (Кам’янець-Подільський район)",
+      "english": {
+        "title": "Panivtsi, Kamianets-Podilskyi district"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%96%D0%B2%D1%86%D1%96_%28%D0%9A%D0%B0%D0%BC%27%D1%8F%D0%BD%D0%B5%D1%86%D1%8C-%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%29",
+      "supports": {
+        "en": "Verkhni Panivtsi joined to Panivtsi in 1967",
+        "uk": "Приєднання Верхніх Панівців до Панівців 1967 року"
+      }
+    }
+  ]
+}

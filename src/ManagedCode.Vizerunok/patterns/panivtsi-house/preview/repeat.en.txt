@@ -1,0 +1,28 @@
+“Lviv” · Painted house of Verkhni Panivtsi
+Historical pattern · Panivtsi, once Verkhni Panivtsi, Khmelnytskyi oblast
+
+Stefan Taranushenko and Kh. Kokhan photographed and described painted houses of the village. In one of them the painter was a daughter of the family, sixteen years old. Verkhni Panivtsi became part of the village of Panivtsi. The history of Ukrainian decorative art noted that painted wreaths were once found in almost every house of Verkhni Panivtsi and Tsybulivka.
+The wall was covered with whitewash, laundry blue or tinted clay and then painted with a brush. In Podillia paints were made from clays, soot and onion skins and mixed with egg, starch or milk.
+
+You chose the school. The name determines the details of the design.
+Every other row shifts sideways by half a tile. The drawing is a free modern interpretation of the tradition.
+Pupianky (buds). Broken blue shoots climb the wall with open flowers, half-open ones and closed buds.
+Kvitky (flowers). Bunches with five red flowers and two buds, with small blue flowers between them.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #c6cdb4, the main colours are #214a89 and #ae3827, with #fcf8ec for accents and #76894b for outlines.
+Lightness adjusted for visibility #ab3524 → #ae3827, #5a6b2e → #76894b.
+Traditional palette · A shed of 1924 was grey-green with a deep blue base and white trim, blue zigzags, red flowers and olive leaves. The red was a sharp factory fuchsine. We took a calm brick red instead.
+Colour check in five views passed. Minimum contrast 4.87∶1, minimum OKLab distance 0.080.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school panivtsi-house --scheme repeat --grid 4 --variety 2 --arrangement brick --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://sm.etnolog.org.ua/zmist/2015/4/109.pdf
+https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=378
+https://podolyanin.com.ua/culture/70127/
+https://www.radiosvoboda.org/a/folklor-ukraina-tradytsya-rozpys-khata/33842606.html
+https://zaxid.net/yak_ozdoblyuvali_hati_podillya_n1587710
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%96%D0%B2%D1%86%D1%96_%28%D0%9A%D0%B0%D0%BC%27%D1%8F%D0%BD%D0%B5%D1%86%D1%8C-%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%29

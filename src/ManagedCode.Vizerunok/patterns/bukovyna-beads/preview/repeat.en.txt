@@ -1,0 +1,27 @@
+“Lviv” · Gerdany, bead strips of Bukovyna
+Historical pattern · Ispas, Vyzhnytsia district, Chernivtsi oblast
+
+In the 19th century a rhombus with horns stood on most of the beaded wedding headdresses that the researcher has seen. The regional museum in Chernivtsi keeps a woven bead strip from Ispas, made in the early 20th century. In Verenchanka in the 1920s a netted strip and a beaded flower for a hat were made. Both are in the museum of folk architecture in Chernivtsi. When beads began to be woven on a warp, stepped plants came into use, first of all the flowering twig, and birds after it. Bukovyna gerdany were added to the national list of intangible cultural heritage.
+Beads are threaded into a net or woven on threads. A net gives slanting lines and rhombuses, weaving gives stepped flowers and birds.
+
+You chose the school. The name determines the details of the design.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Zigzag. Coloured zigzags run one under another. Rhombuses split by a cross, with seeds inside, fill the wide places.
+Horned rhombus. Rhombuses with a smaller one inside stand in a row, and their sides run on as horns. A narrow band with a zigzag goes below.
+Two birds sit on a flowering bush and look at each other. Buds hang under the branches, and rosettes stand between the bushes.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #1c1a22, the main colours are #e64336 and #4db672, with #f5efe0 for accents and #efb722 for outlines.
+Lightness adjusted for visibility #d02b22 → #e64336, #2b9a57 → #4db672.
+Traditional palette · In the 19th century the beads were mostly white with quiet green, red and blue. In the 20th century they became bright: red, yellow, green, blue, black and white.
+Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.084.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school bukovyna-beads --scheme repeat --grid 3 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nz.lviv.ua/archiv/2014-5/21.pdf
+https://bukinfo.com.ua/narodni-tradyciji/bukovynski-gerdany-vnesly-do-nacionalnogo-pereliku-nematerialnoji-kulturnoji-spadshchyny-ukrajiny
+https://cvnews.cv.ua/post/view/bukovynskyj-gerdan-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-kulturnoyi-spadshhyny/
+https://uk.wikipedia.org/wiki/%D0%86%D1%81%D0%BF%D0%B0%D1%81

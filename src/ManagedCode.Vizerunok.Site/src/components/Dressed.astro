@@ -1,5 +1,6 @@
 ---
 import { edition } from "../lib/site.js";
+import Zoom from "./Zoom.astro";
 const { lang } = Astro.props;
 const { t, home, page, find } = edition(lang);
 const { BASE_URL } = import.meta.env;
@@ -10,12 +11,13 @@ const cuts = [["women", t("Women’s", "Жіноча")], ["men", t("Men’s", "�
 <section id="model" class="worn-shirt">
   <div class="fitting">
     <h2>{t("Try it on a vyshyvanka", "Приміряй на вишиванку")}</h2>
-    <p>{t("Your pattern lies on the sleeves, the collar and the cuffs. Turn the shirt with your finger or mouse.",
-      "Твій візерунок лягає на рукави, комір і манжети. Крути сорочку пальцем або мишею.")}</p>
+    <p>{t("Your pattern lies on the sleeves, the collar and the cuffs. Turn the shirt with your finger or mouse, zoom in with two fingers, the wheel or the buttons.",
+      "Твій візерунок лягає на рукави, комір і манжети. Крути сорочку пальцем або мишею, наближай двома пальцями, коліщатком чи кнопками.")}</p>
     <fieldset class="tabs"><legend class="hidden">{t("Cut", "Крій")}</legend>{cuts.map(([value, label], i) => <label><input type="radio" name="garment" value={value} checked={!i}><span>{label}</span></label>)}</fieldset>
     <input type="radio" name="linen" value="#fbfaf6" checked hidden>
     <p class="worn">{worn.map(s => <a hidden href={page(s.key)} data-strip={`${home}pictures/${s.key}/shirt.svg`}>{t("On the shirt", "На сорочці")}: <b>{s.title}</b></a>)}</p>
   </div>
-  <canvas tabindex="0" role="img" aria-label={t("A 3D embroidered shirt. Turn it with the arrow keys.", "Об’ємна вишиванка. Повертай її стрілками.")}></canvas>
+  <canvas tabindex="0" role="img" aria-label={t("A 3D embroidered shirt. Turn it with the arrow keys, zoom with plus and minus.", "Об’ємна вишиванка. Повертай її стрілками, наближай плюсом і мінусом.")}></canvas>
+  <Zoom {lang} />
   <img class="spare" loading="lazy" src={BASE_URL + "shirt/pair.webp"} alt="" width="1600" height="1029">
 </section>

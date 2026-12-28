@@ -1,0 +1,247 @@
+{
+  "$schema": "../pattern.schema.json",
+  "key": "kharkiv-museum-carpets",
+  "title": {
+    "en": "Sloboda carpets of the Kharkiv museum",
+    "uk": "Слобожанські килими Харківського музею",
+    "sources": [
+      "khasanova"
+    ]
+  },
+  "label": {
+    "en": "Kharkiv carpets",
+    "uk": "Харківські килими",
+    "sources": [
+      "khasanova",
+      "bulychova"
+    ]
+  },
+  "craft": {
+    "en": "Carpet weaving",
+    "uk": "Килимарство",
+    "sources": [
+      "khasanova",
+      "esu"
+    ]
+  },
+  "region": {
+    "en": "Sloboda Ukraine",
+    "uk": "Слобожанщина",
+    "sources": [
+      "khasanova"
+    ]
+  },
+  "oblast": {
+    "en": "Kharkiv",
+    "uk": "Харківська",
+    "sources": [
+      "khasanova"
+    ]
+  },
+  "place": {
+    "en": "Kharkiv, Mykola Sumtsov Historical Museum",
+    "uk": "Харків, Історичний музей імені Миколи Сумцова",
+    "sources": [
+      "khasanova",
+      "bulychova"
+    ]
+  },
+  "lat": 49.98177,
+  "lon": 36.25475,
+  "description": {
+    "en": "Smooth woven carpets of two kinds. Some have stripes and rhombuses, others have flat bouquets tied with a ribbon and a border with a wave or a flowering garland.",
+    "uk": "Гладкі ткані килими двох видів. На одних смуги та ромби, на інших пласкі букети, перев’язані стрічкою, і кайма з хвилею або квітучою гірляндою.",
+    "sources": [
+      "khasanova",
+      "bulychova"
+    ]
+  },
+  "history": [
+    {
+      "year": 1850,
+      "en": "In the first half of the 19th century carpets were also woven in workshops at Marynske and Mykytivka. In the middle of the century Kharkiv made about 25,000 kilims and horse blankets a year.",
+      "uk": "У першій половині ХІХ століття килими ткали й на мануфактурах у Маринському та Микитівці. У середині століття Харків давав близько 25 тисяч килимів і попон на рік.",
+      "sources": [
+        "khasanova",
+        "encyclopedia"
+      ]
+    },
+    {
+      "year": 1902,
+      "en": "Carpet no. 558 with stripes and rhombuses came to the museum before the archaeological congress held in Kharkiv that year. It is one of the oldest in the collection.",
+      "uk": "Килим № 558 зі смугами й ромбами потрапив до музею ще до археологічного з’їзду, який того року відбувся в Харкові. Він один із найдавніших у збірці.",
+      "sources": [
+        "khasanova"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Carpet no. 7847 with rhombuses and stripes belonged to the painter Serhii Vasylkivskyi.",
+      "uk": "Килим № 7847 із ромбами та смугами належав художникові Сергієві Васильківському.",
+      "sources": [
+        "khasanova"
+      ]
+    },
+    {
+      "year": 2001,
+      "en": "Olena Khasanova described the Sloboda carpets of the museum at a conference. The museum keeps almost 90 carpets, Kharkiv pile kotsy among them.",
+      "uk": "Олена Хасанова розповіла про слобожанські килими музею на конференції. У музеї майже 90 килимових виробів, серед них і ворсисті харківські коци.",
+      "sources": [
+        "khasanova",
+        "bulychova"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Weavers worked on upright and flat looms, mostly from memory, so hardly any two carpets were the same. Counted threads gave straight and stepped shapes, and work with a comb gave rounded flowers.",
+    "uk": "Ткали на вертикальних і горизонтальних верстатах, здебільшого з пам’яті, тож двох однакових килимів майже не було. Лічильна техніка давала прямі та східчасті обриси, а гребінкова заокруглені квіти.",
+    "sources": [
+      "khasanova",
+      "trubchaninov"
+    ]
+  },
+  "usage": {
+    "en": "Kilims adorned walls and covered floors. Thick Kharkiv kotsy were also laid on chests and beds and in sledges.",
+    "uk": "Килимами прикрашали стіни й застеляли підлогу. Товсті харківські коци клали ще на скрині, ліжка та в сани.",
+    "sources": [
+      "encyclopedia",
+      "trubchaninov"
+    ]
+  },
+  "colors": {
+    "en": "Carpet no. 558 is woven in black, green, red and blue. We took these four colours and added the snow white named for flowered carpets. The colours were few but very rich.",
+    "uk": "Килим № 558 витканий чорним, зеленим, червоним і синім. Ми взяли ці чотири барви й додали сніжно-білу, яку згадують у квіткових килимах. Кольорів було небагато, зате дуже насичені.",
+    "sources": [
+      "khasanova",
+      "trubchaninov"
+    ]
+  },
+  "pen": "weave",
+  "palettes": [
+    {
+      "ground": "#8fb3c4",
+      "main": "#941f1a",
+      "second": "#1e221c",
+      "accent": "#f8f0dc",
+      "line": "#4b7849"
+    }
+  ],
+  "schemes": [
+    "Repeat",
+    "Bands",
+    "Medallion"
+  ],
+  "schemeSources": [
+    "khasanova"
+  ],
+  "layout": {
+    "focus": {
+      "Repeat": [
+        0,
+        5
+      ],
+      "Bands": [
+        1,
+        3,
+        4
+      ],
+      "Medallion": [
+        2,
+        0
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "carpets",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1902,
+      "en": "Carpet no. 558 with stripes and rhombuses entered the museum before the archaeological congress of 1902 in Kharkiv. The article has no pictures, so our drawings follow its words.",
+      "uk": "Килим № 558 зі смугами й ромбами потрапив до музею до археологічного з’їзду 1902 року в Харкові. У статті немає світлин, тому малюнки зроблено за описом.",
+      "sources": [
+        "khasanova"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "khasanova",
+      "title": "Українські слобожанські килими в колекції Харківського історичного музею",
+      "english": {
+        "title": "Ukrainian Sloboda carpets in the collection of the Kharkiv Historical Museum",
+        "author": "Olena Khasanova"
+      },
+      "author": "Олена Хасанова",
+      "year": 2002,
+      "kind": "Article",
+      "url": "https://museum.kh.ua/academic/publications.html?n=703",
+      "supports": {
+        "en": "Carpets nos 558, 7847, 608, 559, 532, 563, 720 and 561, their motifs and colours",
+        "uk": "Килими № 558, 7847, 608, 559, 532, 563, 720 і 561, їхні мотиви та кольори"
+      }
+    },
+    {
+      "id": "bulychova",
+      "title": "Музейні предмети з тканин та шкіри у колекції Харківського історичного музею та їх використання в експозиційній та виставковій роботі",
+      "english": {
+        "title": "Textile and leather objects in the collection of the Kharkiv Historical Museum and their use in exhibitions",
+        "author": "Viktoriia Bulychova"
+      },
+      "author": "Вікторія Буличова",
+      "year": 2012,
+      "kind": "Article",
+      "url": "https://museum.kh.ua/academic/publications.html?n=42",
+      "supports": {
+        "en": "Almost 90 carpets, pile kotsy and smooth carpets with geometric and plant ornament",
+        "uk": "Майже 90 килимових виробів, коци та гладкі килими з геометричним і рослинним орнаментом"
+      }
+    },
+    {
+      "id": "trubchaninov",
+      "title": "Розвиток кустарного килимарства та коцарства в слободах і селах Слобідської України у другій половині XIX – на початку XX століття",
+      "english": {
+        "title": "The development of artisanal carpet weaving in the settlements and villages of Sloboda Ukraine in the second half of the 19th and early 20th centuries",
+        "author": "Mykola Trubchaninov"
+      },
+      "author": "Микола Трубчанінов",
+      "year": 2025,
+      "kind": "Article",
+      "url": "https://www.aphn-journal.in.ua/archive/83_2025/part_3/83-3_2025.pdf#page=32",
+      "supports": {
+        "en": "Pages 30–35 of the journal issue, looms, techniques, flowers, dyes and colours",
+        "uk": "С. 30–35 випуску, верстати, техніки, квіти, барвники та кольори"
+      }
+    },
+    {
+      "id": "encyclopedia",
+      "title": "Kilim weaving",
+      "author": "Bohdan Medwidsky",
+      "year": 1988,
+      "kind": "Encyclopedia",
+      "url": "https://www.encyclopediaofukraine.com/pages%5CK%5CI%5CKilimweaving.htm",
+      "supports": {
+        "en": "Kharkiv production in the 19th century and the use of kilims",
+        "uk": "Харківське виробництво в ХІХ столітті та вжиток килимів"
+      }
+    },
+    {
+      "id": "esu",
+      "title": "Килимарство (Енциклопедія Сучасної України)",
+      "english": {
+        "title": "Carpet weaving (Encyclopedia of Modern Ukraine)",
+        "author": "T. V. Kara-Vasylieva"
+      },
+      "author": "Т. В. Кара-Васильєва",
+      "year": 2013,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-6261",
+      "supports": {
+        "en": "Carpet weaving in the regions of Ukraine, workshops of the Kharkiv governorate",
+        "uk": "Килимарство в різних краях України, мануфактури Харківської губернії"
+      }
+    }
+  ]
+}

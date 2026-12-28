@@ -22,7 +22,7 @@ const CUTS = {
     tall: .737
   }
 };
-const WIDE = .78, AIR = .07;
+const WIDE = .78, AIR = .07, CLOSEST = 5;
 const SHEET = 200, TILE = 27, CELL = 480;
 const luminance = color => [1, 3, 5].reduce((sum, at, i) => sum + parseInt(color.slice(at, at + 2), 16) / 255 * [.3, .59, .11][i], 0);
 const chroma = color => {
@@ -222,7 +222,7 @@ export function mount(section, ui) {
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = PCFSoftShadowMap;
   const small = matchMedia("(width < 760px)").matches;
-  const size = Math.min(small ? 2048 : 3072, renderer.capabilities.maxTextureSize), sharp = renderer.capabilities.getMaxAnisotropy();
+  const size = Math.min(small ? 3072 : 4096, renderer.capabilities.maxTextureSize), sharp = renderer.capabilities.getMaxAnisotropy();
   const sheets = [0, 1].map(() => {
     const texture = new CanvasTexture(sheet(size));
     texture.flipY = false;
@@ -274,6 +274,8 @@ export function mount(section, ui) {
   const models = {}, still = matchMedia("(prefers-reduced-motion: reduce)");
   let kind, front = 0, drawn, version = 0, visible = false, frame = 0, last = 0;
   let yaw = -2.4, speed = 0, lag = 0, pull = 0, drag = null, touched = false, clock = 0;
+  // Where the eye is and where it goes: how near, and how far from the middle of the shirt.
+  const eye = { zoom: 1, x: 0, y: 0 }, goal = { ...eye }, half = { w: 1, h: 1 };
   const chosen = name => section.querySelector("[name=" + name + "]:checked").value;
 
   async function sew() {
@@ -317,8 +319,32 @@ export function mount(section, ui) {
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
     const { tall } = CUTS[kind || "women"], high = Math.max(tall + 2 * AIR, WIDE / camera.aspect);
-    camera.position.set(0, tall / 2, high / 2 / Math.tan(camera.fov * Math.PI / 360));
+    half.h = high / 2;
+    half.w = half.h * camera.aspect;
+    camera.position.z = half.h / Math.tan(camera.fov * Math.PI / 360);
+    look();
+    run();
+  }
+
+  function look() {
+    camera.zoom = eye.zoom;
+    camera.position.x = eye.x;
+    camera.position.y = CUTS[kind || "women"].tall / 2 + eye.y;
     camera.updateProjectionMatrix();
+  }
+
+  /** Comes nearer to a point of the picture (from -1 to 1 both ways), which stays under the finger. */
+  function approach(zoom, [x, y] = [0, .3], [dx, dy] = [0, 0], at = false) {
+    const next = Math.max(1, Math.min(CLOSEST, zoom)), step = 1 / goal.zoom - 1 / next, room = 1 - 1 / next;
+    goal.zoom = next;
+    for (const [axis, size, point, move] of [["x", half.w, x, dx], ["y", half.h, y, dy]]) {
+      goal[axis] = Math.max(-size * room, Math.min(size * room, goal[axis] + size * (point * step - move / next)));
+    }
+    if (at || still.matches) Object.assign(eye, goal);
+    touched = true;
+    section.classList.toggle("near", next > 1);
+    for (const button of buttons) button.disabled = Number(button.dataset.zoom) > 0 ? next === CLOSEST : next === 1;
+    look();
     run();
   }
 
@@ -343,38 +369,95 @@ export function mount(section, ui) {
       uniforms.now.value += dt;
     }
     uniforms.swing.value = [Math.max(-.07, Math.min(.07, lag * .22)), .002 + Math.min(.05, Math.abs(speed) * .009 + Math.abs(lag) * .03), quiet ? 0 : .008 + Math.min(.02, Math.abs(speed) * .004)];
+    if (eye.zoom !== goal.zoom || eye.x !== goal.x || eye.y !== goal.y) {
+      const part = 1 - Math.exp(-11 * dt);
+      for (const key in goal) eye[key] = Math.abs(goal[key] - eye[key]) < .0005 ? goal[key] : eye[key] + (goal[key] - eye[key]) * part;
+      look();
+    }
     const step = front - uniforms.turn.value;
     if (step) uniforms.turn.value += Math.sign(step) * Math.min(Math.abs(step), dt / .55);
     shirt.rotation.y = yaw;
     renderer.render(scene, camera);
     canvas.dataset.yaw = yaw.toFixed(3);
-    if (visible && (!quiet || drag || Math.abs(speed) > .01)) run(); else last = 0;
+    if (visible && (!quiet || drag || step || Math.abs(speed) > .01)) run(); else last = 0;
   }
   function run() { if (visible && drawn && !frame) frame = requestAnimationFrame(render); }
 
+  const buttons = section.querySelectorAll("[data-zoom]"), fingers = new Map();
+  const place = ({ clientX, clientY }) => {
+    const box = canvas.getBoundingClientRect();
+    return [(clientX - box.left) / box.width * 2 - 1, 1 - (clientY - box.top) / box.height * 2];
+  };
+  const grip = () => {
+    const [a, b] = [...fingers.values()];
+    return { clientX: (a.clientX + b.clientX) / 2, clientY: (a.clientY + b.clientY) / 2, gap: Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY) };
+  };
+  let pinch = null, tap = null;
+  const hold = ({ clientX, clientY, timeStamp }) => ({ x: clientX, y: clientY, time: timeStamp });
+
+  // One finger turns the shirt, and moves along it when it is near. Two fingers bring it nearer.
   canvas.addEventListener("pointerdown", event => {
-    if (!event.isPrimary || event.button) return;
-    drag = { x: event.clientX, time: event.timeStamp };
+    if (event.button || fingers.size > 1) return;
+    fingers.set(event.pointerId, event);
+    canvas.setPointerCapture(event.pointerId);
     touched = true;
     speed = 0;
-    canvas.setPointerCapture(event.pointerId);
+    pinch = fingers.size > 1 ? grip() : null;
+    drag = pinch ? null : hold(event);
+    tap = pinch ? null : { ...hold(event), before: tap };
     run();
   });
   canvas.addEventListener("pointermove", event => {
-    if (!drag) return;
-    const turn = (event.clientX - drag.x) / canvas.clientWidth * 5.2;
-    yaw += turn;
-    speed = speed * .6 + turn / Math.max(.008, (event.timeStamp - drag.time) / 1000) * .4;
-    speed = Math.max(-9, Math.min(9, speed));
-    drag = { x: event.clientX, time: event.timeStamp };
+    if (!fingers.has(event.pointerId)) return;
+    fingers.set(event.pointerId, event);
+    const { clientWidth: w, clientHeight: h } = canvas;
+    if (pinch) {
+      const now = grip();
+      approach(goal.zoom * now.gap / Math.max(1, pinch.gap), place(now), [(now.clientX - pinch.clientX) / w * 2, (pinch.clientY - now.clientY) / h * 2], true);
+      pinch = now;
+    } else if (drag) {
+      const turn = (event.clientX - drag.x) / w * 5.2 / goal.zoom;
+      yaw += turn;
+      speed = speed * .6 + turn / Math.max(.008, (event.timeStamp - drag.time) / 1000) * .4;
+      speed = Math.max(-9, Math.min(9, speed));
+      if (goal.zoom > 1) approach(goal.zoom, [0, 0], [0, (drag.y - event.clientY) / h * 2], true);
+      drag = hold(event);
+    }
   });
   for (const type of ["pointerup", "pointercancel", "lostpointercapture"]) {
     canvas.addEventListener(type, event => {
+      if (!fingers.delete(event.pointerId)) return;
       if (drag && event.timeStamp - drag.time > 90) speed = 0;
-      drag = null;
+      const [rest] = fingers.values();
+      drag = rest ? hold(rest) : null;
+      pinch = null;
+      // Two quick taps in one place come near, two more go back.
+      const same = other => other && Math.hypot(event.clientX - other.x, event.clientY - other.y) < 24;
+      if (type !== "pointerup" || rest || !same(tap) || event.timeStamp - tap.time > 260) tap = null;
+      else if (same(tap.before) && tap.time - tap.before.time < 420) {
+        tap = null;
+        approach(goal.zoom > 1 ? 1 : 2.6, place(event));
+      } else delete tap.before;
     });
   }
+  canvas.addEventListener("touchmove", event => { if (event.touches.length > 1 || goal.zoom > 1) event.preventDefault(); }, { passive: false });
+  // A pinch on a touchpad always works. The wheel does after a click on the shirt, so the page still scrolls past it.
+  canvas.addEventListener("wheel", event => {
+    const away = event.deltaY * (event.deltaMode ? 16 : 1);
+    if (!event.ctrlKey && (document.activeElement !== canvas || goal.zoom === 1 && away > 0)) return;
+    event.preventDefault();
+    approach(goal.zoom * Math.exp(-away * (event.ctrlKey ? .012 : .0022)), place(event));
+  }, { passive: false });
+  let begun = 1;
+  canvas.addEventListener("gesturestart", event => { event.preventDefault(); begun = goal.zoom; });
+  canvas.addEventListener("gesturechange", event => {
+    event.preventDefault();
+    if (!fingers.size) approach(begun * event.scale, place(event), [0, 0], true);
+  });
+  for (const button of buttons) button.onclick = () => approach(goal.zoom * 1.6 ** Number(button.dataset.zoom));
   canvas.addEventListener("keydown", event => {
+    const nearer = { "+": 1.6, "=": 1.6, "-": 1 / 1.6, 0: 0 }[event.key];
+    if (nearer !== undefined && !event.metaKey && !event.ctrlKey) { event.preventDefault(); return approach(goal.zoom * nearer); }
     const step = { ArrowLeft: -1.6, ArrowRight: 1.6 }[event.key];
     if (!step) return;
     event.preventDefault();
@@ -385,6 +468,11 @@ export function mount(section, ui) {
   section.addEventListener("change", sew);
   document.addEventListener("pattern", sew);
   new ResizeObserver(fit).observe(canvas);
-  new IntersectionObserver(entries => { visible = entries.at(-1).isIntersecting; run(); }).observe(canvas);
+  new IntersectionObserver(entries => {
+    visible = entries.at(-1).isIntersecting;
+    // Out of sight the shirt steps back again.
+    if (!visible && goal.zoom > 1) approach(1, [0, 0], [0, 0], true);
+    run();
+  }).observe(canvas);
   return sew();
 }
