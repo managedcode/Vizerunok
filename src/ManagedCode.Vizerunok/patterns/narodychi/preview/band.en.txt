@@ -5,10 +5,9 @@ The museum calls this design u kozaky. In the region, households hung long towel
 The museum lists pick-up and inlaid weaving.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-White eight-pointed stars with black hearts take turns with black arches. Thin stripes and small teeth part the rows.
-White jagged ovals stand in rows with curled red horns and a black eye inside. Black toothed trees fill the gaps.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Rows of black serrated rhombuses with a white eye sit in broken white rings. White teeth and a thin black line part the rows.
+Small white crescents close around black rhombuses with a light dot. Thin lines and black and white teeth run between the rows.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +16,7 @@ Traditional palette · White and black on red.
 Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.184.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school narodychi --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school narodychi --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA

@@ -6,7 +6,7 @@ internal static class Groups
 {
     private const int Neighbours = 12;
 
-    private sealed record Entry(string Name, School? Fixed, IReadOnlyList<School> Candidates);
+    private sealed record Entry(string Name, School? Fixed, PatternOptions Options, IReadOnlyList<School> Candidates);
 
     internal static Dictionary<string, IReadOnlyList<School>> Assign(IEnumerable<(string Key, PatternOptions Options)> requests)
     {
@@ -23,13 +23,26 @@ internal static class Groups
             var lead = pinned.GetValueOrDefault(group.Key)?[0];
             var figures = group.Select(r => r.Options.Figure).Where(f => f != PatternFigure.Any).Distinct().ToArray();
             if (lead is null && figures.Length > 1) throw new ArgumentException($"Conflicting figures for '{group.Key}'");
-            return new Entry(group.Key, lead, Schools.Matching(figures.FirstOrDefault()));
+            var subjects = group.Select(r => r.Options.Subject).Where(s => s != PatternSubject.Any).Distinct().ToArray();
+            var mixes = group.Select(r => r.Options.Mix).Where(m => m != PatternMix.One).Distinct().ToArray();
+            var counts = group.Select(r => r.Options.Styles).OfType<int>().Distinct().ToArray();
+            if (lead is null && (subjects.Length > 1 || mixes.Length > 1 || counts.Length > 1))
+                throw new ArgumentException($"Conflicting subjects or mixes for '{group.Key}'");
+            var options = group.First().Options with
+            {
+                Figure = figures.FirstOrDefault(),
+                Subject = subjects.FirstOrDefault(),
+                Mix = mixes.FirstOrDefault(),
+                Styles = counts.Length == 0 ? null : counts[0],
+            };
+            return new Entry(group.Key, lead, options, Schools.Leads(options, Schools.Matching(options)));
         }).ToArray();
 
         var leads = entries.Length <= Schools.Matching(PatternFigure.Any).Count ? AssignOnce(entries) : AssignNeighbours(entries);
-        foreach (var (name, lead) in leads)
+        foreach (var entry in entries)
         {
-            if (!pinned.ContainsKey(name)) pinned.Add(name, [lead]);
+            if (entry.Fixed is null)
+                pinned.Add(entry.Name, Schools.Select(entry.Name, entry.Options, leads[entry.Name]));
         }
         return pinned;
     }

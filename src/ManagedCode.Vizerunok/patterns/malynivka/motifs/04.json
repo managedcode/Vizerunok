@@ -5,6 +5,7 @@
     "uk": "Чорний подвійний завиток зі скрученими кінцями й червоною жилкою, над ним і під ним червоні листки, по краях пунктир."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["detail", "item"],
   "provenance": {
     "kind": "interpretation",

@@ -9,10 +9,27 @@ namespace ManagedCode.Vizerunok.Color;
 // Masks are local to motifs, independent of their palette and display size.
 internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePairs)
 {
-    internal static int Bit(int i, int j) => i == j ? 0 : 1 << (5 * Math.Min(i, j) + Math.Max(i, j));
+    internal bool Horizontal { get; private init; }
+    internal bool Vertical { get; private init; }
+    internal bool Seamless { get; private init; }
 
-    internal Contacts Union(Contacts other) =>
-        new(Pairs | other.Pairs, Area.Zip(other.Area, (a, b) => a + b).ToArray(), Overflow || other.Overflow, EdgePairs | other.EdgePairs);
+    // Opposite sides coincide on a closed stamp. Store each axis in both
+    // directions so rotations and reflections never need a second raster.
+    private byte[][] Edges { get; init; } = [];
+
+    internal ReadOnlySpan<byte> Edge(bool vertical, bool flip, int turn)
+    {
+        var reverse = turn is 180 or 270;
+        if (turn is 90 or 270)
+        {
+            reverse ^= !vertical;
+            vertical = !vertical;
+        }
+        if (flip && !vertical) reverse = !reverse;
+        return Edges[(vertical ? 2 : 0) + (reverse ? 1 : 0)];
+    }
+
+    internal static int Bit(int i, int j) => i == j ? 0 : 1 << (5 * Math.Min(i, j) + Math.Max(i, j));
 
     internal static Contacts Measure(string paths) => Rasterize(paths).Read();
 
@@ -39,6 +56,20 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
         private const int Size = 24;
         internal const int N = 192;
         internal byte this[int x, int y] => _image[y * N + x];
+        internal ReadOnlySpan<byte> Pixels => _image;
+
+        internal Mask Reflect(int dx, int dy)
+        {
+            var result = new Mask();
+            for (var y = 0; y < N; y++)
+            {
+                var row = (Math.Min(y, N - 1 - y) + dy * N / Size) % N;
+                for (var x = 0; x < N; x++)
+                    result._image[y * N + x] = this[(Math.Min(x, N - 1 - x) + dx * N / Size) % N, row];
+            }
+            return result;
+        }
+
         private readonly byte[] _image = new byte[N * N];
         private readonly List<(double X, int Sign)>?[] _rows = new List<(double, int)>[N];
         private bool _overflow;
@@ -128,11 +159,34 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
             }
 
             var edgePairs = 0;
-            for (var y = 0; y < N; y++)
-                edgePairs |= Bit(0, _image[y * N]) | Bit(0, _image[y * N + N - 1]);
-            for (var x = 0; x < N; x++)
-                edgePairs |= Bit(0, _image[x]) | Bit(0, _image[(N - 1) * N + x]);
-            return new(pairs, area, _overflow, edgePairs);
+            var left = false;
+            var right = false;
+            var top = false;
+            var bottom = false;
+            var seamless = true;
+            byte[][] edges = [new byte[N], new byte[N], new byte[N], new byte[N]];
+            for (var i = 0; i < N; i++)
+            {
+                var a = this[0, i];
+                var b = this[N - 1, i];
+                var c = this[i, 0];
+                var d = this[i, N - 1];
+                edges[0][i] = edges[1][N - 1 - i] = c;
+                edges[2][i] = edges[3][N - 1 - i] = a;
+                edgePairs |= Bit(0, a) | Bit(0, b) | Bit(0, c) | Bit(0, d);
+                left |= a != 0;
+                right |= b != 0;
+                top |= c != 0;
+                bottom |= d != 0;
+                seamless &= a == b && c == d;
+            }
+            return new(pairs, area, _overflow, edgePairs)
+            {
+                Horizontal = left && right,
+                Vertical = top && bottom,
+                Seamless = seamless,
+                Edges = edges,
+            };
         }
     }
 

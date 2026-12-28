@@ -5,9 +5,10 @@ Village families decorated their homes with paper cutouts in the 19th century. S
 Paper is folded in two, four or eight and cut with scissors or a knife, so the pattern comes out symmetrical when it is opened.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Derevo (tree). A tree with a notched trunk and slit leaves. Small birds sit on its branches, a flower opens at the top.
+Rozetka (rosette). A round lace with a toothed rim. Eight windows hold leaves with cut veins, narrow slits run between them.
 Ptashky (birds). Two birds with fan tails face each other under a large flower. Fine cuts show the feathers, the wings and the veins of the leaves.
-Vazon (potted plant). A round vase with a cut flower on its side. Five flowers, berries and toothed leaves grow from it on bent stems.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -16,7 +17,7 @@ Traditional palette · Cutouts may be monochrome or combine several colours of p
 Colour check in five views passed. Minimum contrast 4.88∶1, minimum OKLab distance 0.463.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school vytynanka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school vytynanka --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0

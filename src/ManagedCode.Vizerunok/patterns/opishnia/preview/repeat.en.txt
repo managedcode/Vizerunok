@@ -5,9 +5,9 @@ The Honchar Museum keeps painted bowls made in Opishnia in the late 19th and ear
 The Honchar Museum identifies slip painting on the bowls.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-A flower of thin cream and green strokes pulled out from the middle. A wavy line runs round the rim.
-A running line with six feathered scrolls and a pulled flower in the middle.
+Every other row shifts sideways by half a tile. The drawing is a free modern interpretation of the tradition.
+A wreath of curled feathery leaves. Four bent strokes lie inside, one under another.
+Rows of loops with a green leaf in each, under a twisted rope.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -16,7 +16,7 @@ Traditional palette · Cream and green slip with dark strokes on red-brown clay,
 Colour check in five views passed. Minimum contrast 4.65∶1, minimum OKLab distance 0.204.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school opishnia --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school opishnia --scheme repeat --grid 4 --variety 2 --arrangement brick --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0

@@ -5,9 +5,8 @@ According to the museum researcher interviewed by Ukrinform, nearly 500 eggs wer
 Wax covers the lines that should stay white as the egg goes into successively darker dyes.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-A little tree with a trunk of small ovals. A flower opens at the top, leaves and buds with red rays sit on the branches.
-A striped flower with short lashes grows on a thin stem. Buds with red and light rays sit on bent branches beside it.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+Two flowers mirror each other across a chain of small ovals with a red rhombus in the middle.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -16,7 +15,7 @@ Traditional palette · The cards show pale outlines, red and yellow against a da
 Colour check in five views passed. Minimum contrast 12.09∶1, minimum OKLab distance 0.132.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school ikanycha --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school ikanycha --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515

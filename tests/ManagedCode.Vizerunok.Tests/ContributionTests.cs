@@ -207,6 +207,8 @@ public sealed class ContributionTests : IDisposable
     [Arguments("extra", "unknown field")]
     [Arguments("transcription", "inventory")]
     [Arguments("motif", "unknown source")]
+    [Arguments("subject", "subject")]
+    [Arguments("any", "subject")]
     [Arguments("grid", "cell")]
     [Arguments("vector", "shape")]
     public async Task BadContributionsFailWithLocation(string problem, string expected)
@@ -214,12 +216,14 @@ public sealed class ContributionTests : IDisposable
         var folder = Example();
         var pattern = Path.Combine(folder, "pattern.json");
         var motif = Path.Combine(folder, "motifs", "01.json");
-        var file = problem is "mismatch" or "provenance" or "extra" or "transcription" or "motif" or "grid" or "vector" ? motif : pattern;
+        var file = problem is "mismatch" or "provenance" or "extra" or "transcription" or "motif" or "grid" or "vector" or "subject" or "any" ? motif : pattern;
         if (problem == "missing") File.Delete(motif);
         else Edit(file, node =>
         {
             switch (problem)
             {
+                case "subject": node.AsObject().Remove("subject"); break;
+                case "any": node["subject"] = "Any"; break;
                 case "sources": node["sources"] = new JsonArray(); break;
                 case "single":
                     node["sources"]!.AsArray().RemoveAt(3);
@@ -494,18 +498,17 @@ public sealed class ContributionTests : IDisposable
     }
 
     [Test]
-    [Arguments("Geometric", MotifSubject.Geometric)]
-    [Arguments("Plants", MotifSubject.Plants)]
-    [Arguments("Animals", MotifSubject.Animals)]
-    [Arguments("Things", MotifSubject.Things)]
-    public async Task ASubjectIsOptionalAndIndependentOfFigure(string subject, MotifSubject expected)
+    [Arguments("Geometric", PatternSubject.Geometric)]
+    [Arguments("Plants", PatternSubject.Plants)]
+    [Arguments("Animals", PatternSubject.Animals)]
+    [Arguments("Things", PatternSubject.Things)]
+    public async Task ASubjectIsIndependentOfFigure(string subject, PatternSubject expected)
     {
         var path = Example();
         Edit(Path.Combine(path, "motifs", "01.json"), motif => motif["subject"] = subject);
         var motifs = PatternReader.Folder(path).Motifs;
         await Assert.That(motifs[0].Figure).IsEqualTo(PatternFigure.Triangular);
         await Assert.That(motifs[0].Subject).IsEqualTo(expected);
-        await Assert.That(motifs[1].Subject).IsNull();
     }
 
     [Test]

@@ -45,5 +45,61 @@ foreach (var (style, selection, shape) in cases)
         string[] expected = [art.Svg, art.Pattern.School.Key, art.Text, .. art.Pattern.Accessibility.Results.Select(result =>
             FormattableString.Invariant($"{result.Vision} {result.ShapeContrast:F2} {result.ColorDifference:F3} {result.Passes}"))];
         Console.WriteLine(JsonSerializer.Serialize(new { request, expected }));
+
+        var pattern = art.Pattern;
+        var resolved = pattern.Options;
+        var settings = new
+        {
+            scheme = resolved.Scheme?.ToString(),
+            grid = resolved.Grid,
+            variety = resolved.Variety,
+            arrangement = resolved.Arrangement?.ToString(),
+        };
+        request = [.. request, settings];
+        Extended(request, expected, pattern);
     }
+}
+
+foreach (var mix in Enum.GetValues<PatternMix>())
+{
+    foreach (var subject in Enum.GetValues<PatternSubject>())
+    {
+        foreach (var language in Enum.GetValues<PatternLanguage>())
+        {
+            var uk = language == PatternLanguage.Ukrainian;
+            var options = new PatternOptions
+            {
+                Shape = PatternShape.Cover,
+                Mix = mix,
+                Styles = mix == PatternMix.Blend ? 3 : null,
+                Subject = subject,
+                Invent = !uk,
+                Roundness = 0,
+            };
+            const string Name = "№ 18";
+            var art = Artwork.Draw(Name, options, language);
+            var settings = new
+            {
+                mix = mix.ToString().ToLowerInvariant(),
+                styles = options.Styles,
+                subject = subject.ToString().ToLowerInvariant(),
+                invent = options.Invent,
+            };
+            object[] request = [Name, "", "cover", "abstract", "any", 0, 0, "", "", uk, settings];
+            string[] fields = [art.Svg, art.Pattern.School.Key, art.Text, .. art.Pattern.Accessibility.Results.Select(result =>
+                FormattableString.Invariant($"{result.Vision} {result.ShapeContrast:F2} {result.ColorDifference:F3} {result.Passes}"))];
+            Extended(request, fields, art.Pattern);
+        }
+    }
+}
+
+static void Extended(object[] request, string[] fields, Pattern pattern)
+{
+    var resolved = pattern.Options;
+    string[] expected = [.. fields, resolved.Scheme?.ToString().ToLowerInvariant() ?? "", FormattableString.Invariant($"{resolved.Grid}"),
+        FormattableString.Invariant($"{resolved.Variety}"), resolved.Arrangement?.ToString().ToLowerInvariant() ?? "",
+        string.Join(' ', pattern.Motifs.Select(m => FormattableString.Invariant($"{m.School.Key}/{m.Number}") +
+            (m.Offset is { } offset ? FormattableString.Invariant($"~{offset.X},{offset.Y}") : ""))),
+        pattern.IsSeamless ? "true" : "false", .. pattern.Schools.Select(s => s.Key)];
+    Console.WriteLine(JsonSerializer.Serialize(new { request, expected }));
 }

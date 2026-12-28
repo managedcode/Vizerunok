@@ -5,6 +5,7 @@
     "uk": "Ромби, схожі на око, і крилаті фігури стоять між двома хвилями з чорними гронами в кожному вигині."
   },
   "figure": "Any",
+  "subject": "Geometric",
   "sources": ["object1"],
   "provenance": {
     "kind": "interpretation",

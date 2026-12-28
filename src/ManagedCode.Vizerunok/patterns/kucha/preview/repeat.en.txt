@@ -5,9 +5,9 @@ Three more women’s shirts from Kucha are dated 1901–1915. Two have flowers, 
 The shirts are hemp or mixed hemp and cotton homespun, embroidered by hand in black wool and cotton. The black thread stands in thick relief on the cloth.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Single sprigs in rows, each with a four-lobed flower, a green centre and three leaves with red veins. Every second row is turned the other way.
 Ropes, dots and three-knot clusters of black thread, with knotted chains and small cones below.
-Four-lobed flowers sit in the bends of a thin wavy stem, with red-veined leaves beside them. A row of small sprigs stands below.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -16,7 +16,7 @@ Traditional palette · Black dominates. Red, pink, violet, blue and green appear
 Colour check in five views passed. Minimum contrast 13.21∶1, minimum OKLab distance 0.100.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school kucha --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school kucha --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D1%87%D0%B0

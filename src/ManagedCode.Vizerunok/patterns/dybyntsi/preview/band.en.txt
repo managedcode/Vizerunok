@@ -5,20 +5,19 @@ In the late 17th century the potters of Dybyntsi and the villages around it had 
 The bowl was covered with white or red-ochre slip. The painter drew at once, without a pencil sketch, letting liquid clay run from a cow’s horn. First came the contour, then the colours, then the glaze.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Bunches of grapes and fan-shaped flowers hang on wandering stems with small leaves.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+A bird spreads its tail like a fan. A flower opens above its back, and combs run round the rim.
+Four large petals make a cross, and curled shoots grow between them. A light wavy line runs along the green rim, and short combs hang below it.
 A bent branch carries a tulip, fan flowers and a bunch of grapes. Such an uneven branch was often drawn on the bottom of a bowl.
-Combs, or hen’s pearls. Combs of slanted strokes hang from the upper line. In Dybyntsi they were also called hen’s pearls. A branch with grapes and tulips winds below, and a wavy line closes the border.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #f1e2ba, the main colours are #a63f22 and #688950, with #dca43c for accents and #2e1a12 for outlines.
-Lightness adjusted for visibility #4c6b34 → #688950.
+On #f1e2ba, the main colours are #a63f22 and #4c6b34, with #dca43c for accents and #2e1a12 for outlines.
 Traditional palette · Red ochre, green and yellow with a dark brown line on a white or red-ochre ground.
-Colour check in five views passed. Minimum contrast 4.36∶1, minimum OKLab distance 0.082.
+Colour check in five views passed. Minimum contrast 4.36∶1, minimum OKLab distance 0.166.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school dybyntsi --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school dybyntsi --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://honchar.org.ua/collections/detail/2269

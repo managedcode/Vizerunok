@@ -32,6 +32,7 @@ for (var i = 0; i < 2000; i++)
     for (var j = 0; j < grids.Length; j++)
     {
         var mix = i % 11 == 0 && j != 1;
+        var grid = grids[(i + j) % grids.Length];
         var options = new PatternOptions
         {
             Schools = mix ? [keys[i % 36], keys[(i + 7) % 36]] : null,
@@ -42,7 +43,13 @@ for (var i = 0; i < 2000; i++)
             Theme = (PatternTheme)((i + i / 36 + j * 7) % 24),
             Calm = (i * 17 + j * 31) % 101 / 100d,
             Roundness = (i * 11 + j * 5) % 101 / 100d,
-            Grid = j == 0 ? null : grids[(i + j) % grids.Length],
+            Grid = j switch
+            {
+                0 => null,
+                2 when grid == 1 => 2,
+                5 when grid % 2 == 1 => 2,
+                _ => grid,
+            },
             Figure = (PatternFigure)((i / 36 + j) % 4),
         };
         var pattern = PatternGenerator.Generate(name, options);

@@ -5,20 +5,19 @@ Oleksandr Prusevych’s survey counted 36 pottery households with 37 potters in 
 Potters threw the bowls on a wheel, painted them with liquid clay and covered them with glaze. On one bowl the wet colours were combed into scallops.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Rows of green and orange dots widen upwards inside a triangle. Two three-leaf branches rise from its point.
-A bird with open triangular wings and a comb-like tail stands among green leaves.
-A straight stem carries pairs of round cream leaves. Clusters of green and orange dots stand on both sides.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Coloured rings surround a dark centre. Three dotted triangles and three dotted rosettes alternate inside it.
+Orange combed scallops and a brown wave run between green rings. Ten dark dots circle a small star.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #2b1813, the main colours are #f3e7c8 and #1c6b38, with #cf6a38 for accents and #4a2c22 for outlines.
-Lightness adjusted for visibility #2e7a46 → #1c6b38, #3a1d14 → #4a2c22.
+On #2b1813, the main colours are #f3e7c8 and #2e7a46, with #e07948 for accents and #3a1d14 for outlines.
+Lightness adjusted for visibility #cf6a38 → #e07948.
 Traditional palette · Cream, green, orange-red and dark brown.
-Colour check in five views passed. Minimum contrast 13.68∶1, minimum OKLab distance 0.083.
+Colour check in five views passed. Minimum contrast 13.68∶1, minimum OKLab distance 0.081.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school smotrych --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school smotrych --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%87_(%D1%81%D0%B5%D0%BB%D0%B8%D1%89%D0%B5)

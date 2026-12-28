@@ -5,6 +5,7 @@
     "uk": "Манжет: червона смуга з трикутників і гребінців, чорні зубчасті лінії, а між білими вишитими кутиками зубчасті ромби."
   },
   "figure": "Any",
+  "subject": "Geometric",
   "sources": ["detail", "item"],
   "provenance": {
     "kind": "interpretation",

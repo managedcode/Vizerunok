@@ -5,6 +5,7 @@
     "uk": "Пташки обернені одна до одної через гілочки з ягодами та пуп’янками. Під ними йде тонка гілка."
   },
   "figure": "Any",
+  "subject": "Animals",
   "sources": ["item"],
   "provenance": {
     "kind": "interpretation",

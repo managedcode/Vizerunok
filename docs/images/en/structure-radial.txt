@@ -5,10 +5,9 @@ Some clasps on Hutsul necklaces measure seven centimetres across.
 Metalworkers ornament the two plates of a clasp by chasing or cutting openwork into the metal.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a central disc encircled by 12 rays and a rim. The drawing is a free modern interpretation of the tradition.
+Twelve square tiles form a ring around the centre. The drawing is a free modern interpretation of the tradition.
 Ruzha (rosette). A rosette with six pointed arms inside a ring of twisted wire. Little horseshoes stand round the edge.
-Sontse (sun). An openwork wheel with eight spokes. A drop-shaped hole lies between each two spokes, small knobs run round the rim.
-Ochkate (ringed dots). Ringed dots of several sizes. Four small ones stand round each large one, with a circle of fine dots about them.
+Hrabelky (little rakes). Rows of little rakes with three teeth. Between them runs a chain of rhombuses with ringed dots and small hooks.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #221513, the main colours are #f6ac2a and #ba6922, with #fff2ae for accents and #ffcc46 for outlines.
@@ -16,7 +15,7 @@ Traditional palette · Brass, later also nickel silver.
 Colour check in five views passed. Minimum contrast 8.23∶1, minimum OKLab distance 0.166.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school mosiazh --scheme radial --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school mosiazh --scheme radial --grid 3 --variety 2 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://ntp.kolomyya.org/museum/publications/05.htm

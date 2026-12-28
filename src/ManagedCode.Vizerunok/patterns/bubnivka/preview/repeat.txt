@@ -5,7 +5,7 @@
 За описом Укрінформу, гончар малює кольоровими ангобами з ріжка з пером і протягує лінії по вологому розпису.
 
 Школу обрано вручну. Від імені залежать деталі композиції.
-Композиція — сітка з 4 × 4 клітинок, сусідні клітинки попарно віддзеркалено. Це вільна сучасна інтерпретація традиції.
+У кожному ряду повторюється один мотив. Тонка лінія розділяє ряди з різними мотивами. Це вільна сучасна інтерпретація традиції.
 «Вилоги». Ліроподібна квітка із закрученими кінцями. Усередині перистий листок, над ним ягоди.
 Кругла квітка з кольорових крапель, розтягнутих колючкою в кучері. Довкола крапки й темні гілочки.
 
@@ -16,7 +16,7 @@
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 6,92∶1, найменша відстань в OKLab — 0,206.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
-vizerunok generate --school bubnivka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
+vizerunok generate --school bubnivka --scheme repeat --grid 3 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела
 https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html

@@ -5,10 +5,10 @@ Ivan Franko recorded the names of the designs in 1904. A museum collection also 
 Carved blocks transfer a repeating pattern to cloth. The motif names here come from western Ukraine. The Chernihiv collection offers a comparison.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Ustrikania (small motifs in strips). Tiny diamonds line up in narrow strips, with small flowers between the strips.
-Dziabkania (dots). Dots gather into small flowers and little crosses.
 Barvinkania (flower). A flower of eight veined petals, with thin leaves and dots around it.
+Dziabkania (dots). Dots gather into small flowers and little crosses.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +17,7 @@ Traditional palette · Dark blue or black paint on linen, sometimes both.
 Colour check in five views passed. Minimum contrast 8.64∶1, minimum OKLab distance 0.580.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school vybiika --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school vybiika --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://nz.lviv.ua/archiv/2020-4/11.pdf

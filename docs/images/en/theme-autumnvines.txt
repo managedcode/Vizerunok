@@ -5,9 +5,8 @@ A piece of early 20th-century embroidery labelled “Pistyn” is kept in the St
 It is cross-stitch in black cotton and red wool.
 
 Each historical school gets a score based on its key and the name. The highest score wins.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Hrushechky hexagons. Small hexagons stand one on another in straight rows. Red ones alternate with black.
-Slanting hexagons. The hexagons lean over and run slantwise across the whole sleeve.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Black shoulder inset. Black crosses lie in large diamonds amid close slanting lines. A shirt with a black inset was worn in mourning.
 Cuff. Diamonds gather in a ring around a cross. The round figures stand close together.
 
 The style is abstract, with roundness 0 and calm 0. The palette is Autumn Vines.
@@ -17,7 +16,7 @@ Traditional palette · Red and black on linen, and black alone for mourning.
 Colour check in five views passed. Minimum contrast 7.45∶1, minimum OKLab distance 0.115.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --scheme bands --grid 1 --variety 3 --shape card --style abstract --roundness 0 --calm 0 --theme autumn-vines --language english -- 'Lviv'
+vizerunok generate --scheme bands --grid 2 --variety 2 --shape card --style abstract --roundness 0 --calm 0 --theme autumn-vines --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%81%D1%82%D0%B8%D0%BD%D1%8C

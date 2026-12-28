@@ -1,6 +1,7 @@
 {
   "unnamed": true,
   "description": { "en": "Petal.", "uk": "Пелюстка." },
+  "subject": "Plants",
   "figure": "Triangular",
   "sources": ["plant"],
   "provenance": { "kind": "original", "url": "https://example.org/cherry" },

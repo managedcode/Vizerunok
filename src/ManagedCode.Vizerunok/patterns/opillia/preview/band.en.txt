@@ -5,10 +5,9 @@ Until the late 19th century Opillia shirts were embroidered white on white. Then
 Women worked in cross-stitch and nyzynka (a counted stitch), and also in surface and satin stitch.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Tablytsia square. Squares in toothed frames alternate like a chequerboard, each holding a star or a flower.
-Rozha rose. A winding branch carries large cherry-red roses. Buds and green leaves grow on the other side.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Star pattern. Eight-petalled stars shine on a black band. Little hearts and flowers run along both sides.
+Tablytsia square. Squares in toothed frames alternate like a chequerboard, each holding a star or a flower.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -18,7 +17,7 @@ Traditional palette · In Dubivtsi women combined black, cherry red, green and y
 Colour check in five views passed. Minimum contrast 7.89∶1, minimum OKLab distance 0.085.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school opillia --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school opillia --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D0%BB%D0%BB%D1%8F

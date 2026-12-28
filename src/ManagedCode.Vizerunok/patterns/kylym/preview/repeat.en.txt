@@ -5,9 +5,9 @@ In the 1930s the Reshetylivka workshop wove a nearly square carpet after a folk 
 Poltava weavers use kruhliannia, a comb weaving technique, for curving plant designs.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+A winding stem with flowers, buds and leaves runs along the border.
 Three stems rise from one root and open into round, bell and fan-shaped flowers.
-One great flower with rows of pointed petals fills the middle, small sprigs hang and climb beside it.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

@@ -5,6 +5,7 @@
     "uk": "Квіти з вісьмома обведеними пелюстками чергуються з дрібними ромбічними між двома ланцюжками з петель."
   },
   "figure": "Square",
+  "subject": "Plants",
   "sources": ["s3"],
   "provenance": {
     "kind": "interpretation",

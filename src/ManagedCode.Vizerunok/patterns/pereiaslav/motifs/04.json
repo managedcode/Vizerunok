@@ -8,6 +8,7 @@
     "uk": "Кривульки обабіч, а між ними розетка, дві малі зірки, ромб і два хрестики."
   },
   "figure": "Any",
+  "subject": "Geometric",
   "sources": ["item", "article"],
   "provenance": {
     "kind": "interpretation",

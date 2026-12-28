@@ -1,4 +1,3 @@
-using System.Xml.Linq;
 using ManagedCode.Vizerunok.Drawing;
 
 namespace ManagedCode.Vizerunok.Tests;
@@ -100,7 +99,7 @@ public sealed class FigureTests
                                 Calm = calm,
                                 Roundness = calm,
                             });
-                            var index = tile.Drawing.Design.Main;
+                            var index = tile.Motifs.Single().Number - 1;
                             var expected = school.Art.Draw[index].Label;
                             await Assert.That(tile.Drawing.Notes.Single()).IsEqualTo(expected);
                             await Assert.That(tile.Accessibility.Passes).IsTrue().Because($"{key}, {index}, {style}, {theme}, {calm}");
@@ -129,7 +128,7 @@ public sealed class FigureTests
             await Assert.That(pattern.Svg).IsEqualTo(PatternGenerator.Generate(name, options with { Roundness = rounding }).Svg);
             var natural = PatternGenerator.Generate(name, options with { Style = PatternStyle.Natural });
             await Assert.That(natural.School).IsEqualTo(pattern.School);
-            await Assert.That(natural.Drawing.Design.Main).IsEqualTo(pattern.Drawing.Design.Main);
+            await Assert.That(natural.Motifs.SequenceEqual(pattern.Motifs)).IsTrue();
         }
 
         foreach (var (key, codes) in Figures)
@@ -152,12 +151,12 @@ public sealed class FigureTests
                 foreach (var shape in Enum.GetValues<PatternShape>())
                 {
                     var pattern = PatternGenerator.Generate("Лада", options with { Shape = shape });
-                    var drawn = ReadMotifs(pattern);
+                    var drawn = pattern.Motifs.Select(m => m.Number - 1).ToArray();
                     await Assert.That(drawn.Length).IsGreaterThan(0);
                     await Assert.That(drawn.All(m => codes[m] == code)).IsTrue().Because($"{key}, {figure}, {shape}");
                 }
                 var centre = PatternGenerator.Generate("Лада", options with { Style = PatternStyle.Natural });
-                await Assert.That(codes[centre.Drawing.Design.Main]).IsEqualTo(code);
+                await Assert.That(codes[centre.Motifs.Single().Number - 1]).IsEqualTo(code);
             }
         }
     }
@@ -182,7 +181,7 @@ public sealed class FigureTests
     }
 
     [Test]
-    public async Task CalmCardsShowThreeDifferentMotifsWhenAvailableWithoutQuarterCrops()
+    public async Task CalmCardsUseOnlyAllowedMotifs()
     {
         foreach (var school in Schools.All)
         {
@@ -192,46 +191,11 @@ public sealed class FigureTests
             {
                 var options = new PatternOptions { School = key, Shape = PatternShape.Card, Calm = 0.6, Roundness = 1 };
                 var card = PatternGenerator.Generate(name, options);
-                var drawn = ReadMotifs(card);
-                await Assert.That(drawn.Distinct().Count()).IsEqualTo(Math.Min(3, alphabet.Calm.Length)).Because($"{key} card for {name}");
+                var drawn = card.Motifs.Select(m => m.Number - 1).ToArray();
+                await Assert.That(drawn.Distinct().Count()).IsEqualTo(Math.Min(card.Options.Variety!.Value, alphabet.Calm.Length)).Because($"{key} card for {name}");
                 await Assert.That(drawn.All(alphabet.Calm.Contains)).IsTrue();
-                ReadMotifs(PatternGenerator.Generate(name, options with { Shape = PatternShape.Cover }));
             }
         }
-    }
-
-    // Match indexed motif paths independently of colour, border strokes and story labels.
-    private static int[] ReadMotifs(Pattern pattern)
-    {
-        var key = pattern.School.Key;
-        var alphabet = Schools.Get(key).Art;
-        var options = pattern.Options;
-        var root = XElement.Parse(pattern.Svg);
-        var ns = root.Name.Namespace;
-        static string Paths(XElement group) => string.Join('|', group.Elements().Attributes("d").Select(a => a.Value));
-        var paths = new Dictionary<string, int>(StringComparer.Ordinal);
-        for (var i = 0; i < alphabet.Draw.Length; i++)
-        {
-            var calm = options.Grid == 4 ? Math.Max(0.55, options.Calm) : options.Calm;
-            var body = Abstract.Tile(key, i, options.EffectiveRoundness, calm);
-            if (key == "plakhta" && options.Scheme.HasValue)
-            {
-                var canvas = new Canvas(options.EffectiveRoundness);
-                alphabet.Draw[i].Render(canvas, calm, false, alphabet.Pen, "even");
-                body = canvas.Body();
-            }
-            paths.TryAdd(Paths(XElement.Parse($"<g>{body}</g>")), i);
-        }
-        foreach (var clip in root.Descendants(ns + "clipPath"))
-            if (Paths(clip) != "M-12 -12h24v24h-24z") throw new InvalidOperationException($"Unexpected crop in {key}.");
-        if (alphabet.Layout.Band == "chevrons" && options.Shape == PatternShape.Cover)
-        {
-            // The continuous chevrons are all triangular and have no separate stamps.
-            if (root.Descendants(ns + "path").Count() < 3 || Figures[key].Any(c => c != 'T'))
-                throw new InvalidOperationException("Missing Boiko zigzag bands.");
-            return [pattern.Drawing.Design.Main];
-        }
-        return [.. root.Descendants(ns + "g").Where(g => g.Attribute("data-trim") is null).Select(g => paths[Paths(g)])];
     }
 
     [Test]
@@ -249,7 +213,7 @@ public sealed class FigureTests
             {
                 var options = new PatternOptions { School = school, Theme = theme, Calm = 0.6, Roundness = roundness };
                 var tile = PatternGenerator.Generate(name, options);
-                await Assert.That(tile.Drawing.Design.Main).IsEqualTo(3);
+                await Assert.That(tile.Motifs.Single().Number - 1).IsEqualTo(3);
                 await Assert.That(tile.Drawing.Notes.Count).IsGreaterThan(0);
                 await Assert.That(tile.Accessibility.Results.Count).IsEqualTo(5);
                 foreach (var view in tile.Accessibility.Results)

@@ -5,9 +5,8 @@ The museum numbers ten bands. Some stitches recur in several of them.
 Cutwork with windows, satin stitch, retiaz and cross-stitch.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-A ring of red points and black corners between two fans, with cutwork windows inside it. Small two-coloured squares stand beside it, and rows of leaves run along the edges.
-Narrow rows of red flowers with a black cross inside and black branching figures, with a thin wavy line between the rows.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+A slanting cross of small red flowers in black outlines, with groups of cutwork windows between its arms. Fans of four leaves stand above and below.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -16,7 +15,7 @@ Traditional palette · Red and black on white linen, with white openwork. The wa
 Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.184.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school subotiv --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school subotiv --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA

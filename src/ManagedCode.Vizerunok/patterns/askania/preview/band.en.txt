@@ -7,10 +7,10 @@ Friedrich Falz-Fein set aside a private reserve in the virgin steppe. The Red Bo
 Petals and leaves carry fine strokes in the colour of the ground. The grass is drawn in thin curved lines with short hairs.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges.
+A border with a wavy stem, tulips in its bends, feather grass and two edges of white beads.
+Bundles of feather grass made of thin curved lines, bent one way, with tulips at the foot.
 An open tulip from above, with six veined petals and a white and dark blue star, and small tulips at the corners.
-Small tulips turned up and down by turns, with a blade of feather grass on each side.
-Tulips stand in staggered rows, with wavy veined leaves, blades of feather grass and small tulips between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is the designer’s own.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -19,7 +19,7 @@ Designer’s palette · Red flowers, blue-grey leaves and white grass come from 
 Colour check in five views passed. Minimum contrast 3.52∶1, minimum OKLab distance 0.083.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school askania --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school askania --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://redbook-ua.org/item/tulipa-schrenkii-regel/

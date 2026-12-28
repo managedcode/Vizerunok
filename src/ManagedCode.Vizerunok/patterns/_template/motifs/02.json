@@ -7,6 +7,7 @@
     "uk": "Два ромби зі спільним центром."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["s1"],
   "provenance": {
     "kind": "interpretation",

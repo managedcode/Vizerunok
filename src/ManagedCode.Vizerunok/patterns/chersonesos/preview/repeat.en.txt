@@ -7,18 +7,18 @@ Dorian Greeks founded Chersonesos in the 5th century BC. In the second half of t
 Leaves built from petals, full circles for grapes.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with straight rows.
-A wreath of vine leaves and bunches of grapes around a flower.
+Each pair of columns shows a motif and its mirror image.
+A vine leaf with light veins, tendrils and grapes in the corners.
 
 The style is natural, with roundness 0 and calm 0. The palette is the designer’s own.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #fbf4e4, the main colours are #c4482a and #54987e, with #5a1038 for accents and #9fc02c for outlines.
-Lightness adjusted for visibility #0c5a43 → #54987e.
+On #fbf4e4, the main colours are #c4482a and #01543e, with #5a1038 for accents and #9fc02c for outlines.
+Lightness adjusted for visibility #0c5a43 → #01543e.
 Designer’s palette · White for limestone, terracotta for soil, green for vines and dark purple for wine. The sources name no colours, so the choice is ours.
-Colour check in five views passed. Minimum contrast 3.89∶1, minimum OKLab distance 0.088.
+Colour check in five views passed. Minimum contrast 3.89∶1, minimum OKLab distance 0.085.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school chersonesos --scheme repeat --grid 4 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school chersonesos --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://whc.unesco.org/en/list/1411/

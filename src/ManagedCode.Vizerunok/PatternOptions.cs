@@ -32,6 +32,32 @@ public enum PatternFigure
     Triangular,
 }
 
+/// <summary>What the main motif shows.</summary>
+public enum PatternSubject
+{
+    /// <summary>No restriction.</summary>
+    Any,
+    /// <summary>Geometric ornament.</summary>
+    Geometric,
+    /// <summary>Flowers, leaves, fruit and trees.</summary>
+    Plants,
+    /// <summary>Birds and other animals.</summary>
+    Animals,
+    /// <summary>Objects.</summary>
+    Things,
+}
+
+/// <summary>How to choose schools and compose their motifs.</summary>
+public enum PatternMix
+{
+    /// <summary>One historical school.</summary>
+    One,
+    /// <summary>Two or three historical schools, led by the first.</summary>
+    Blend,
+    /// <summary>Any school, layout and checked palette, with optional invention.</summary>
+    Free,
+}
+
 /// <summary>How close a pattern stays to the handmade original.</summary>
 public enum PatternStyle
 {
@@ -130,11 +156,23 @@ public sealed record PatternOptions
     /// </summary>
     public IReadOnlyList<string>? Schools { get; init; }
 
+    /// <summary>What to depict. A subject takes priority over a figure.</summary>
+    public PatternSubject Subject { get; init; }
+
+    /// <summary>Choose schools automatically. Free also opens layouts and colours for explicit schools.</summary>
+    public PatternMix Mix { get; init; }
+
+    /// <summary>Fix the number of schools in a blend at two or three.</summary>
+    public int? Styles { get; init; }
+
+    /// <summary>Try mirrored fragments alongside whole motifs. By default only Free sometimes does this.</summary>
+    public bool? Invent { get; init; }
+
     /// <summary>The structure of a square. Cards and strips default to bands and also accept a repeat.
     /// Omit all designer settings to keep a single tile or let the lead school compose a cover.</summary>
     public PatternScheme? Scheme { get; init; }
 
-    /// <summary>Cells across the short side (1, 2, 3, 4, 6 or 8). In a centred design this sets the spacing of the frame.
+    /// <summary>Main tiles across a repeat or centre (1, 2, 3, 4, 6 or 8).
     /// Specifying a grid alone selects a repeat on a square.</summary>
     public int? Grid { get; init; }
 
@@ -146,7 +184,9 @@ public sealed record PatternOptions
     public PatternArrangement? Arrangement { get; init; }
 
     /// <summary>The composition to draw.</summary>
-    public PatternShape Shape { get; init; } = PatternShape.Tile;
+    public PatternShape Shape { get => SelectedShape ?? PatternShape.Tile; init => SelectedShape = value; }
+
+    internal PatternShape? SelectedShape { get; private init; }
 
     /// <summary>
     /// Selects motifs and, by default, a school with at least two matches.
@@ -173,7 +213,10 @@ public sealed record PatternOptions
     public double Calm { get; init; }
 
     /// <summary>The colors to use when <see cref="Color"/> is not set.</summary>
-    public PatternTheme Theme { get; init; } = PatternTheme.Traditional;
+    public PatternTheme Theme { get => SelectedTheme ?? PatternTheme.Traditional; init => SelectedTheme = value; }
+
+    internal PatternTheme? SelectedTheme { get; private init; }
+    internal School? PaletteSchool { get; init; }
 
     /// <summary>A brand color such as <c>#512bd4</c>. The generator builds a readable palette from it.</summary>
     public string? Color { get; init; }

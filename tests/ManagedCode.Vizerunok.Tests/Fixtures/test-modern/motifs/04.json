@@ -1,6 +1,7 @@
 {
   "unnamed": true,
   "description": { "en": "Stem.", "uk": "Стебло." },
+  "subject": "Plants",
   "figure": "Square",
   "sources": ["plant"],
   "provenance": { "kind": "original", "url": "https://example.org/cherry" },

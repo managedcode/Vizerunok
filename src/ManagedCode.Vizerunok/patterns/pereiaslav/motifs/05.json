@@ -8,6 +8,7 @@
     "uk": "Ряди восьмипелюсткових розеток, під ними дрібні зірочки й ромбики, а між рядами крапчаста лінія."
   },
   "figure": "Any",
+  "subject": "Geometric",
   "sources": ["item", "article"],
   "provenance": {
     "kind": "interpretation",

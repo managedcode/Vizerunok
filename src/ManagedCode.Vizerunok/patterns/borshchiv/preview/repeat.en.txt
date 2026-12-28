@@ -5,9 +5,8 @@ The Borshchiv museum collection includes a late 19th-century shirt from Horoshov
 Counted wool stitches lie side by side and hide the cloth: cross-stitch, satin stitch, nyz and the raised verkhoplut. Glass beads were sewn on top.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
 Sleeve in dense black wool. Down the middle run rhombuses with rays, beside them white and red lines, small squares and bead flowers.
-Strips down the sleeve: small blue and red flowers take turns, with golden stars and sequins between black openwork edges.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -16,7 +15,7 @@ Traditional palette · Black predominates. Accents are red, cherry, blue, yellow
 Colour check in five views passed. Minimum contrast 16.06∶1, minimum OKLab distance 0.152.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school borshchiv --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school borshchiv --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0

@@ -5,6 +5,7 @@
     "uk": "Дрібні тюльпани, повернуті по черзі вгору й донизу, з пір’їною ковили з кожного боку."
   },
   "figure": "Any",
+  "subject": "Plants",
   "sources": ["tulip", "stipa"],
   "provenance": {
     "kind": "original",

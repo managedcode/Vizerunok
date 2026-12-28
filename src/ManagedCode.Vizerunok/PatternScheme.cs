@@ -5,13 +5,13 @@ public enum PatternScheme
 {
     /// <summary>A periodic field of equally spaced cells.</summary>
     Repeat,
-    /// <summary>Horizontal rows between narrow borders.</summary>
+    /// <summary>Horizontal bands of square tiles.</summary>
     Bands,
-    /// <summary>A large centre, four corners and a frame.</summary>
+    /// <summary>A square centre with a narrow frame of tiles.</summary>
     Medallion,
-    /// <summary>A centre with concentric rings of rays.</summary>
+    /// <summary>A square centre surrounded by twelve tiles.</summary>
     Radial,
-    /// <summary>Pairs reflected across a vertical axis.</summary>
+    /// <summary>Mirrored columns between two side borders.</summary>
     Axis,
 }
 
@@ -20,7 +20,7 @@ public enum PatternArrangement
 {
     /// <summary>Aligned rows.</summary>
     Straight,
-    /// <summary>Alternate large and small cells on both axes. Requires an even grid.</summary>
+    /// <summary>Alternate motifs or reflections on both axes. Requires an even grid.</summary>
     Checkerboard,
     /// <summary>Shift alternate rows by half a cell. Requires an even grid.</summary>
     Brick,

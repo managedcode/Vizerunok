@@ -5,9 +5,8 @@ A piece of early 20th-century embroidery labelled “Pistyn” is kept in the St
 It is cross-stitch in black cotton and red wool.
 
 Each historical school gets a score based on its key and the name. The highest score wins.
-The design takes the form of paired motifs reflected across an upright stem. The drawing is a free modern interpretation of the tradition.
-Slanting hexagons. The hexagons lean over and run slantwise across the whole sleeve.
-Hrushechky hexagons. Small hexagons stand one on another in straight rows. Red ones alternate with black.
+The two halves of the runner mirror each other between narrow side borders. The drawing is a free modern interpretation of the tradition.
+Black shoulder inset. Black crosses lie in large diamonds amid close slanting lines. A shirt with a black inset was worn in mourning.
 Cuff. Diamonds gather in a ring around a cross. The round figures stand close together.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
@@ -16,7 +15,7 @@ Traditional palette · Red and black on linen, and black alone for mourning.
 Colour check in five views passed. Minimum contrast 5.76∶1, minimum OKLab distance 0.197.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --scheme axis --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --scheme axis --grid 3 --variety 2 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%81%D1%82%D0%B8%D0%BD%D1%8C
@@ -34,10 +33,10 @@ To lay out a ruzha, a carver draws a circle with a compass and divides it into f
 Carvers cut triangular notches and fill the spaces between them with close parallel strokes.
 
 Each historical school gets a score based on its key and the name. The highest score wins.
-The design takes the form of a central disc encircled by 12 rays and a rim. The drawing is a free modern interpretation of the tradition.
-Drabynky (little ladders). Ladders with close rungs run beside leafy stems.
+Twelve square tiles form a ring around the centre. The drawing is a free modern interpretation of the tradition.
+Zubtsi (teeth). Two rings of thin teeth, each with a round head.
+Kruzhechky (little circles). Small inlaid circles sit in a chain of arcs.
 Ruzha (rosette). Petals drawn with a compass form a net of small rosettes inside two circles.
-Ilchaste pysmo (fine hatching). Short parallel cuts line the sides of a rhombus around a flower.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #3a1a0e, the main colours are #efcf9b and #120703, with #d98f3a for accents and #120703 for outlines.
@@ -45,7 +44,7 @@ Traditional palette · The red-brown wood and dark cuts follow a chest in the Iv
 Colour check in five views passed. Minimum contrast 10.49∶1, minimum OKLab distance 0.103.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --scheme radial --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kyiv'
+vizerunok generate --scheme radial --grid 2 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kyiv'
 
 Sources
 https://nz.lviv.ua/archiv/2012-1/13.pdf
@@ -55,33 +54,36 @@ https://nz.lviv.ua/archiv/2018-5/13.pdf
 https://kolomyya.org/museum/wood.htm
 https://uk.wikipedia.org/wiki/%D0%A8%D0%BA%D1%80%D1%96%D0%B1%D0%BB%D1%8F%D0%BA%D0%B8
 
-“Odesa” · Örnek
-Historical pattern · Crimea, Ukraine
+“Odesa” · Carpets of the Ternivka Bulgarians
+Historical pattern · Ternivka, now a part of the city of Mykolaiv
+The tradition was written down in 1987.
 
-A velvet pouch from Crimea, dated 1800–1900, is kept in the National Museum of the History of Ukraine. Its embroidery is the model for these motifs. After her return to Crimea, Zuleikha Bekirova (1913–1999) taught a first group of twelve girls. UNESCO inscribed Örnek in 2021.
-A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wood carving and painting on glass and walls; plant shapes dominate, while in weaving they become geometric.
+Bulgarians settled in Ternivka near Mykolaiv. The 114 families of the colony had 52 looms. There were 173 looms for 173 houses, one for each. Valerii Malyna published a study of the folk art of the Bulgarians of southern Ukraine. Volodymyr Hamza from Mykolaiv described the weaving and embroidery of the Ternivka Bulgarians.
+Women wove and dyed cloth and carpets on home looms. Wool goods were the main kind of weaving here, because the settlers kept sheep.
 
 Each historical school gets a score based on its key and the name. The highest score wins.
-The design takes the form of a central medallion with four matching corners inside a patterned frame. The drawing is a free modern interpretation of the tradition.
-A star flower of eight long petals with small rounded ones between them.
-Myhdal (almond). An almond between two flowering branches. Örnek makers often read the almond as an unmarried girl.
-Troianda (rose). A round rose with twelve broad petals and a scalloped middle. Örnek makers often read the rose as a married woman.
+Horizontal bands run across the cloth. The bands above and below the middle mirror each other. The drawing is a free modern interpretation of the tradition.
+Round medallions with eight petals inside and pointed teeth along the edge. Smaller circles lie between them.
+A stepped cross in every square. Black squares take turns with bluish green ones.
+Large diamonds with stepped edges. Several smaller ones of other colours sit inside.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #17364f, the main colours are #f3e8cd and #d3a950, with #c4504a for accents and #6c9ab2 for outlines.
-Lightness adjusted for visibility #6f9db5 → #6c9ab2.
-Traditional palette · Gold thread on dark velvet with small red beads, as on the museum pouch. The sets on cream and on blue are our choice.
-Colour check in five views passed. Minimum contrast 9.63∶1, minimum OKLab distance 0.088.
+On #96291b, the main colours are #f0dfb8 and #1d1715, with #96291b for accents and #f0dfb8 for outlines.
+Traditional palette · The embroidery of Ternivka is red and black, gold also appears in the costume. Old carpets from Chiprovtsi in Bulgaria are red, blue and green. We chose dark red, black, gold, cream and a bluish green.
+Colour check in five views passed. Minimum contrast 5.40∶1, minimum OKLab distance 0.177.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --scheme medallion --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Odesa'
+vizerunok generate --scheme bands --grid 6 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Odesa'
 
 Sources
-https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601
-https://www.ornek-crimea.com/about-ornek-en
-https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BD%D0%B5%D0%BA_(%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82)
-https://www.nmiu.org/exhibits/museum/landmarks/1476
-https://doi.org/10.15407/orientw2025.02.099
+https://nnpi.nuos.edu.ua/wp-content/uploads/2015/03/72.pdf
+https://file.lib.in.ua/pdf/kraieznavstvo-2005-n1-4.pdf
+https://www.up.mk.ua/mainpage/show_item/61889
+https://www.abcdar.com/magazine/XXXIV/Dzl_2026_br34_07_Olga_Kolot_Leksika_i_simvolika_na_narodnia_kostum_na_ternivskite_bulgari.pdf
+https://resource.history.org.ua/cgi-bin/eiu/history.exe?I21DBN=EIU&P21DBN=EIU&S21STN=1&S21REF=10&S21FMT=eiu_all&C21COM=S&S21CNR=20&S21P01=0&S21P02=0&S21P03=TRN%3D&S21COLORTERMS=0&S21STR=1.14.+1
+https://fnoi.uni-sofia.bg/wp-content/uploads/2021/11/13.-%D0%9C%D0%B0%D1%80%D0%B8%D0%B5%D1%82%D0%B0-%D0%A1%D0%B0%D0%B2%D1%87%D0%B5%D0%B2%D0%B0.pdf
+https://dspace.chmnu.edu.ua/jspui/bitstream/123456789/957/1/%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F.%20%D0%95%D1%82%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F.%20%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0%2C%202019.pdf
+https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BD%D1%96%D0%B2%D0%BA%D0%B0_(%D0%9C%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D1%97%D0%B2)
 
 “Kharkiv” · Shirtfront from Kozatska Sloboda
 Historical pattern · Kozatska Sloboda, formerly Kniaze-Hryhorivka, Kherson oblast
@@ -90,9 +92,9 @@ The catalogue uses Kniaze-Hryhorivka. The community records the change to Kozats
 The caption lists nyzynka, counted satin stitch and shtapivka for the shirt.
 
 Each historical school gets a score based on its key and the name. The highest score wins.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Every other row shifts sideways by half a tile. The drawing is a free modern interpretation of the tradition.
+Cuff: a red band of triangles and combs, black toothed lines, and toothed lozenges between white embroidered chevrons.
 Centre of the shirtfront: nine small lozenges inside a large one, paired hooks around it and black toothed lines along the edges.
-Rows of the cuff: triangles between slanting combs, a black toothed line and small red lozenges with grey crosses.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #fffaf2, the main colours are #ae142f and #191621, with #a89a86 for accents and #191621 for outlines.
@@ -100,7 +102,7 @@ Traditional palette · Red and black on white. Part of the embroidery is white o
 Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.292.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kharkiv'
+vizerunok generate --scheme repeat --grid 4 --variety 2 --arrangement brick --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kharkiv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0

@@ -5,6 +5,7 @@
     "uk": "Зірка з восьми розщеплених пелюсток вміщена в рамку з пунктирним краєм."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["s3"],
   "provenance": {
     "kind": "interpretation",

@@ -5,9 +5,8 @@ A craftswoman from Shuliavka made 34 eggs for the museum in Lubny. The order cam
 Lines are drawn on the egg with melted wax, then the egg goes into dye. The first dye is yellow, then comes red, and the darkest is last.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Round berries sit on thin stalks that spread like a fan, up and down from a white line. The egg without a name, no. 630, comes from the Kaniv area.
-Kvitky (flowers). A star of eight petals and two buds grow from a dotted flowerpot. Little combs stand on both sides. An egg with this name, no. 670, comes from the village of Vyrlook.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+Pavuky v sakvakh (spiders in saddlebags). A spider with eight curled legs sits in a double ring. The ring hangs on a strap, like a bag. The name is in the book of 1925, where many eggs seem to come from the Skvyra area.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +16,7 @@ Traditional palette · Eggs from Holubiatyn are green with red, yellow and white
 Colour check in five views passed. Minimum contrast 8.39∶1, minimum OKLab distance 0.084.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school kyiv-pysanka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school kyiv-pysanka --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf

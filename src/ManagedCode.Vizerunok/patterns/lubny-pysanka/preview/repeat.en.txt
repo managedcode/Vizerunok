@@ -5,9 +5,8 @@ Kateryna Skarzhynska got her first 23 pysanky in Lubny. Ten years later her coll
 The lines are drawn on the egg with melted wax, then the egg goes into dye. Wax keeps the colour below it. Museum records of these eggs name the same way of work.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
 Sosonka (horsetail). Tall twigs with thin needles stand between belts that look like ladders. One twig points up, the next one down. Eggs with this name, nos. 470 and 488, come from Nyzhnii Bulatets.
-Pavuchky (little spiders). A spider with eight pairs of thin curled legs sits in a round web. An egg with this name, no. 498, comes from Nyzhnii Bulatets.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -16,7 +15,7 @@ Traditional palette · Dark brown with red, yellow and white, as on the magpie e
 Colour check in five views passed. Minimum contrast 13.04∶1, minimum OKLab distance 0.109.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school lubny-pysanka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school lubny-pysanka --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf

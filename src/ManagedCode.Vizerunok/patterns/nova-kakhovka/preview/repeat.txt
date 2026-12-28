@@ -7,8 +7,10 @@
 Два пласкі рівні, біла фігура й кольорове тло, як у рельєфі, прорізаному по вогкому тиньку.
 
 Школу обрано вручну. Від імені залежать деталі композиції.
-Композиція — сітка з 4 × 4 клітинок, клітинки вишикувано в рівні ряди.
+У кожному ряду повторюється один мотив. Тонка лінія розділяє ряди з різними мотивами.
 Смуга квіток і гілочок між двома крученими шнурами.
+Три колоски, зведені в малому ромбі.
+Звивиста гілка з листям і квіткою в кожному вигині.
 
 Стиль природний. Округлість — 0, спокій — 0. Палітра авторська.
 Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
@@ -17,7 +19,7 @@
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 7,72∶1, найменша відстань в OKLab — 0,086.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
-vizerunok generate --school nova-kakhovka --scheme repeat --grid 4 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
+vizerunok generate --school nova-kakhovka --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела
 https://zaxid.net/nova_kahovka_kamyani_vishivanki_mista_istoriya_foto_n1545830

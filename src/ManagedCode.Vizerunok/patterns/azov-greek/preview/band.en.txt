@@ -5,10 +5,10 @@ The resettlement of Greeks from Crimea began. They founded Mariupol and 19 villa
 Some towels have a woven pattern. Others are linen embroidered with wool, silk and metal thread.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Two red lozenges with a blue and gold middle stand in a dark blue band. White hooks run along their edges, slanting dashes border the band above and below.
+A bush in a small pot: two arched gold branches, fans of petals and toothed leaves. A large red flower stands in the middle, two blue ones above it.
 A row of small houses with walls of dots and a gold square inside. Each has a pointed roof with a lozenge on top, and a narrow border runs below.
-A flower with four pairs of blue petals and a gold middle. Toothed leaves grow from it on the slants, small round flowers stand on thin stems between them.
-Light bands with small horned figures and hooks in pairs alternate with red bands sprinkled with white, blue and gold dashes.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +17,7 @@ Traditional palette · Red, two blues and cream come from the woven towels, ochr
 Colour check in five views passed. Minimum contrast 4.62∶1, minimum OKLab distance 0.094.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school azov-greek --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school azov-greek --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B4%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D1%96_%D0%B3%D1%80%D0%B5%D0%BA%D0%B8

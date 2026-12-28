@@ -91,7 +91,7 @@ internal static class Reports
             {
                 Shape = PatternShape.Cover,
                 Scheme = scheme,
-                Grid = i == 0 ? 8 : 3,
+                Grid = scheme switch { PatternScheme.Repeat => 8, PatternScheme.Axis => 2, _ => 3 },
                 Variety = 4,
                 Arrangement = scheme == PatternScheme.Repeat ? PatternArrangement.Brick : null,
             }).Accessibility)).ToArray();

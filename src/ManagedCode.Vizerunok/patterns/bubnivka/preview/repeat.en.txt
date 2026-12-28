@@ -5,7 +5,7 @@ Brothers Yakym and Yakiv Herasymenko made Bubnivka bowls famous far beyond the v
 In the Ukrinform account the potter draws in coloured slip with a horn and quill, then pulls lines through the wet slip.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
 Vylohy (lyre-shaped flowers). A lyre-shaped flower with curled ends. A feathered leaf stands inside, berries above it.
 A round flower of coloured drops pulled into curls with a thorn. Rows of dots and dark sprigs surround it.
 
@@ -16,7 +16,7 @@ Traditional palette · Cream, green and dark brown slip on red-brown clay. The o
 Colour check in five views passed. Minimum contrast 6.92∶1, minimum OKLab distance 0.206.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school bubnivka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school bubnivka --scheme repeat --grid 3 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html

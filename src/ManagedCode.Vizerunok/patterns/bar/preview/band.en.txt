@@ -5,10 +5,10 @@ The Poltava Local History Museum dates a bowl from Bar with a cuckoo among flowe
 The potter covered the clay with white slip, drew the outline in brown with a brush or a cow’s horn and filled it with colour. Then the dish was glazed and fired.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Little wreath. An eight-petalled flower lies in the middle. A wreath of green flowers joined by ochre leaves goes round it.
-Vazon (plant in a pot). A tall branching plant with bell flowers and round flowers grows out of a triangular hill.
 Hare’s ears. Rows of arches with a drop of colour inside each. Bar potters call them hare’s ears and put them on the shoulders of jugs. A broad wavy line with green leaves runs below.
+Vazon (plant in a pot). A tall branching plant with bell flowers and round flowers grows out of a triangular hill.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -18,7 +18,7 @@ Traditional palette · White ground, brown outline, large spots of green and och
 Colour check in five views passed. Minimum contrast 3.41∶1, minimum OKLab distance 0.080.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school bar --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school bar --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://www.pyrohiv.com/upload/product/1719964800/file_668504f8f0248.pdf

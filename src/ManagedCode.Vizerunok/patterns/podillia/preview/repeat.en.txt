@@ -5,8 +5,9 @@ Ukrinform attributes an account of Klembivka embroiderers preparing for the Chic
 The account of the Klembivka shirt on Wikipedia describes nyz, a counted stitch worked from the reverse of the cloth.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Strip down the shirtfront: stars with split rays on both sides of a chain of dotted rhombuses.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Kvitka (flower). The Klembivka flower: two rhombuses run into each other. Toothed edges, ram’s-horn curls and combs inside, a small cross in the middle.
+Shoulder inset: rhombuses with a curl on one side and a comb on the other, turned over in turn. Toothed dividers and fir-like edges.
 Shirtfront: a band of open rhombuses with combs and coloured curls, beside it a yellow strip with small lozenges and toothed edges.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
@@ -16,7 +17,7 @@ Traditional palette · The shirt with the flower is worked in one green. The wed
 Colour check in five views passed. Minimum contrast 17.68∶1, minimum OKLab distance 0.158.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school podillia --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school podillia --scheme repeat --grid 3 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0

@@ -5,6 +5,7 @@
     "uk": "Ряди картатих ромбиків і дрібних жовтих хрестиків. Між ними йдуть зубчаста лінія та смужка мережки."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["item"],
   "provenance": {
     "kind": "interpretation",

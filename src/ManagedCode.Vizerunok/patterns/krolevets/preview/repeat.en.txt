@@ -5,8 +5,8 @@ The 1765–1769 survey records 34 weaving households in the guild. Dated towels 
 Woven on a hand loom with four treadles and a shuttle; the red pattern is made in the weaving itself, not embroidered on top.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Povna rozha (full rose). A star of eight split petals with a small cross in the middle. Toothed rhombuses fill the corners.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+A row of toothed rhombuses and little trees runs between two leafy vines.
 Two birds with combed tails face a small tree. A toothed rhombus hangs above them, and a comb runs under their feet.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.

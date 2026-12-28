@@ -7,6 +7,7 @@
     "uk": "Вісім пелюсток навколо цятки."
   },
   "figure": "Round",
+  "subject": "Geometric",
   "sources": ["s1"],
   "provenance": {
     "kind": "interpretation",

@@ -5,10 +5,9 @@ The KNUKiM library illustrates a painted stove tile dated 1840. The Honchar Muse
 Local grey clay is covered with white clay, the drawing is scratched through it with a metal point, then the piece is fired, coloured with metal oxides, glazed and fired again.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-A bowl with a ten-pointed green ribbon. Short dark strokes fill the rim, fir twigs meet in the middle.
-A tall tulip with a scaly green bud, two berries and curled leaves. Fir twigs stand on both sides.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Rows of sprigs, each with a green bud between two dark lobes, and hatched points between them.
+A tall tulip with a scaly green bud, two berries and curled leaves. Fir twigs stand on both sides.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +16,7 @@ Traditional palette · Green, yellow and brown on a white or cream ground; somet
 Colour check in five views passed. Minimum contrast 13.81∶1, minimum OKLab distance 0.182.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school kosiv --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school kosiv --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456

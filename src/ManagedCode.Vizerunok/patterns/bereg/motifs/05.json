@@ -5,6 +5,7 @@
     "uk": "Під деревом із тюльпанами стоять двоє птахів, унизу вузька облямівка."
   },
   "figure": "Any",
+  "subject": "Animals",
   "sources": ["s1", "s3"],
   "provenance": {
     "kind": "interpretation",

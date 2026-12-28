@@ -5,19 +5,18 @@ An egg from the villages around Nemyriv is called “Sorok klynciw”, forty wed
 White lines are drawn first with melted wax and divide the egg into wedges. Then the egg goes into dyes from light to dark, and new wax lines are added in between.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Pointed ovals made of eight wedges with thin stripes, red at the tips and green at the sides. Small twigs stand between them.
-Klynchasta ruzha (star of wedges). The wedges gather into a star with eight points. Inside are stripes and dots, in the points a net and stripes. Green fir twigs grow between them.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Klyntsi (wedges). Rows of wedges with a fine net, yellow in one row and white in the next. Short stripes, teeth and dots fill the gaps.
+Klynchyky (little wedges). A belt of red wedges with a yellow net, point to point. Ladders run along its edges, with small wedges and fir twigs beyond.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #3a1c12, the main colours are #fbf1d8 and #e6a92f, with #b23a22 for accents and #7f9c3c for outlines.
 Traditional palette · The Poltava egg has green and red striped wedges with white lines. Others are drawn in white or yellow on black, brown or dark red.
-Colour check in five views passed. Minimum contrast 13.50∶1, minimum OKLab distance 0.191.
+Colour check in five views passed. Minimum contrast 13.50∶1, minimum OKLab distance 0.084.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school sorokoklyn --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school sorokoklyn --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://pkm.poltava.ua/uk/collection/view/1412

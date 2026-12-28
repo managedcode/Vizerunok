@@ -5,10 +5,10 @@ Usein Bodaninskyi described the old kilims of the Bakhchysarai palace. They had 
 Women spun wool and wove smooth kilims without pile on a horizontal loom. Coloured threads turn back at the edge of each figure, so small slits remain there. Narrow strips were sewn together.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Gül (rose). A stepped rose lies in a dark cell with a white edge. Small toothed diamonds fill the blue field between the cells.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Köbek (navel, centre). A diamond with a toothed edge glows between two orange combs. Beside it runs a dark strip of small “thin waists”.
-Selbi (poplar). Slender trees made of a trunk and even teeth stand in columns. A small diamond sits on each top.
+Arslan ağız (lion’s mouth). Two slits cut a rounded diamond, so it looks like an open mouth. The rows turn now one way, now the other.
+Nalbant tezyası (anvil). Four broad ends widen from a diamond in the middle. Orange and blue “anvils” stand close together, with small diamonds between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -18,7 +18,7 @@ Traditional palette · Dark blue, light blue, brown, yellow, orange and white, o
 Colour check in five views passed. Minimum contrast 3.10∶1, minimum OKLab distance 0.082.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school ornek-kilim --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school ornek-kilim --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://en.wikipedia.org/wiki/Dachne,_Sudak_Municipality

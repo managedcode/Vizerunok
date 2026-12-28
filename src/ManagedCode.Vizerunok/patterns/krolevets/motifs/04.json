@@ -8,6 +8,7 @@
     "uk": "Зірка з восьми розділених пелюсток із хрестиком посередині. По кутах ромби із зубчиками."
   },
   "figure": "Round",
+  "subject": "Geometric",
   "sources": ["object2", "s1"],
   "provenance": {
     "kind": "interpretation",

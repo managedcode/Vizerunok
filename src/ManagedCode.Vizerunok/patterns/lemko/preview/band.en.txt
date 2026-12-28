@@ -5,10 +5,9 @@ The museum dates the Chornoriky examples to 1913 and the two from Lukavytsia to 
 A pin draws short drops of wax before dyeing. This technique also occurs in the Boiko and Sian regions.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Twigs with leaves made of slanted drops, like little fir trees. Small rosettes stand between them, rows of drops hang above and below.
 A cross whose arms are bundles of drops, with a fan of thin drops in every corner. Small rosettes lie along the edges.
-Sontse (sun). Thin drops spread from the middle like rays. Rings of dots and short strokes follow, and parts of smaller suns sit in the corners.
-Two latticed fans, one above and one below, with long rays on both sides. Rows of drops run along the edges.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +16,7 @@ Traditional palette · On pin-drawn museum eggs of 1913–1928 the ground is usu
 Colour check in five views passed. Minimum contrast 5.40∶1, minimum OKLab distance 0.466.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school lemko --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school lemko --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html

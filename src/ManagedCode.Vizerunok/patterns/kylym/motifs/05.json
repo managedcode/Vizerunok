@@ -5,6 +5,7 @@
     "uk": "Вигнуті гілочки з трьома квітами стоять у шаховому порядку, між ними поодинокі квітки."
   },
   "figure": "Any",
+  "subject": "Plants",
   "sources": ["s2rows", "s1"],
   "provenance": {
     "kind": "interpretation",

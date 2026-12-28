@@ -5,9 +5,9 @@ Until the late 19th century Opillia shirts were embroidered white on white. Then
 Women worked in cross-stitch and nyzynka (a counted stitch), and also in surface and satin stitch.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+Star pattern. Eight-petalled stars shine on a black band. Little hearts and flowers run along both sides.
 Tablytsia square. Squares in toothed frames alternate like a chequerboard, each holding a star or a flower.
-Rozha rose. A winding branch carries large cherry-red roses. Buds and green leaves grow on the other side.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

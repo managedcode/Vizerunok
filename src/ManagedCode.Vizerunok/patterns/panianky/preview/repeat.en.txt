@@ -6,9 +6,10 @@ Painted gingerbread was once baked in almost every part of Ukraine. Collectors g
 The dough is cut with handmade tin shapes and coloured with beet juice. After baking, a thin stream of icing is squeezed from a paper cone.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Pivnyky (roosters). Roosters turn one way and the other, with big flowers between them.
-Zavytushky (curls). A long icing curl runs across, with small flowers, scallops and dots in rows below it.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Zirky y misiatsi (stars and moons). A big star with eight points holds an icing flower. Crescent moons and small stars fill the space around it.
+Konyky (little horses). Horses meet head to head at a small tree. A running curl with leaves and yellow dots goes beneath them.
+Panianky (ladies). Ladies with their hands on their hips stand in a row. Icing draws curls, beads and hems on their wide skirts, and flowers grow between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +18,7 @@ Traditional palette · Beet juice colours the dough from pink to red, and the ic
 Colour check in five views passed. Minimum contrast 4.37∶1, minimum OKLab distance 0.110.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school panianky --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school panianky --scheme repeat --grid 3 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/

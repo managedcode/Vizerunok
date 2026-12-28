@@ -5,6 +5,7 @@
     "uk": "Тонкі жовті смуги перетинаються клітинкою з пунктирними фіолетовими лініями. У віконцях малі ромбики."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["item"],
   "provenance": {
     "kind": "interpretation",

@@ -7,8 +7,9 @@ Orchards have grown around Melitopol since the early 19th century. A horticultur
 Round fruit with fine shading strokes and one white highlight. Stalks are thin, and the leaves have white veins.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with straight rows.
+Each row repeats one motif. A fine line separates rows with different motifs.
 A garland with cherries and blossom in its bends, between two edges of beads.
+Pairs of cherries on long thin stalks, with toothed veined leaves, white blossom and buds.
 
 The style is natural, with roundness 0 and calm 0. The palette is the designer’s own.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +18,7 @@ Designer’s palette · Two reds follow the skin of the fruit, from red to dark 
 Colour check in five views passed. Minimum contrast 5.34∶1, minimum OKLab distance 0.088.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school melitopol --scheme repeat --grid 4 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school melitopol --scheme repeat --grid 3 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://ukrpatent.org/atachs/3119.pdf

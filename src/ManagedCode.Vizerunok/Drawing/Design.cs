@@ -1,9 +1,17 @@
 namespace ManagedCode.Vizerunok.Drawing;
 
-// Choose the three motif roles before style, dimensions or paints are known.
-// The natural pen can have several brush or stitch variants for a single role.
-internal readonly record struct Design(int Main, int Side, int Detail)
+// Keep the original seed sequence for plain tiles and their mixed frames.
+internal readonly record struct Design(int Main, int Side)
 {
+    internal static Design Choose(School school, string name, PatternOptions options)
+    {
+        if (options.Subject == PatternSubject.Any) return Choose(school, name, options.Calm >= 0.5, options.Figure);
+        var order = Enumerable.Range(0, school.Motifs.Count)
+            .OrderBy(i => Alphabet.Rank(school.Motifs[i], options))
+            .ThenByDescending(i => Seed.Score(FormattableString.Invariant($"{school.Key}/motif/{i}/{name}"))).ToArray();
+        return new(order[0], order[1]);
+    }
+
     internal static Design Choose(string school, string name, bool calm, PatternFigure figure = PatternFigure.Any)
         => Choose(Schools.Get(school), name, calm, figure);
 
@@ -17,22 +25,12 @@ internal readonly record struct Design(int Main, int Side, int Detail)
         {
             var first = seed.Next(n);
             var second = (first + 1 + seed.Next(Math.Max(1, n - 1))) % n;
-            var third = (second + 1 + seed.Next(Math.Max(1, n - 1))) % n;
-            return new(set[first], set[second], set[third]);
+            return new(set[first], set[second]);
         }
 
         seed.Skip(6);
         var a = set[seed.Next(n)];
         var rest = set.Where(i => i != a).DefaultIfEmpty(a).ToArray();
-        var b = seed.Pick<int>(rest);
-        var c = seed.Pick<int>(rest.Where(i => i != b).DefaultIfEmpty(a).ToArray());
-        // Reserve lot 10 for the third colour even when the palette has only two.
-        seed.Skip(1);
-        if (!alphabet.Central.Contains(a) && !alphabet.Central.Contains(b) && !alphabet.Central.Contains(c))
-        {
-            var central = alphabet.Central.Intersect(set).ToArray();
-            if (central.Length > 0) c = central[seed.Next(central.Length)];
-        }
-        return new(a, b, c);
+        return new(a, seed.Pick<int>(rest));
     }
 }

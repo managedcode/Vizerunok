@@ -1,0 +1,128 @@
+using ManagedCode.Vizerunok.Color;
+
+namespace ManagedCode.Vizerunok.Drawing;
+
+internal static class TileJoints
+{
+    private static readonly Cache<string, string> Joined = new(512);
+
+    internal static (string Body, double Calm) Tile(DrawnMotif motif, PatternOptions options, double size)
+    {
+        if (motif.Invented) return (Kaleidoscope.Source(motif, options), options.Calm);
+        var index = motif.Number - 1;
+        var school = motif.School;
+        var natural = options.Style == PatternStyle.Natural;
+        var round = options.EffectiveRoundness;
+        var calm = Math.Max(options.Calm, size <= 3 ? 1 : size <= 4 ? 0.55 : 0);
+        var body = Abstract.Tile(school, index, round, calm, natural, size <= 3 ? "small" : "tile");
+        if (Scene.Mask(body).Seamless) return (body, calm);
+
+        // A simplified version may have lost one end of a stroke. Go back to
+        // the complete motif before deciding where to cut the repeat.
+        if (size <= 3 || calm > 0)
+        {
+            calm = 0;
+            body = Abstract.Tile(school, index, round, calm, natural);
+            if (Scene.Mask(body).Seamless) return (body, calm);
+        }
+        if (school.Art.Draw[index].Pictures["tile"].Parts.Any(p => p.Cells is not null))
+        {
+            // The first and last stitches in a period are neighbours, not
+            // duplicates. Cut through the first stitch and wrap its other half.
+            body = Abstract.Tile(school, index, round, calm, natural, split: true);
+            if (Scene.Mask(body).Seamless) return (body, calm);
+        }
+        return (Joined.Get(body, WrapInk), calm);
+    }
+
+    // Paint each shared edge once more above the clips. A little over half a
+    // pixel on either side at 500 px covers even cuts between device pixels.
+    private static readonly Cache<(Contacts Mask, double Width), string> Overlaps = new(2048);
+
+    internal static string Overlap(Contacts mask, double width) =>
+        Overlaps.Get((mask, width), static key =>
+        {
+            var canvas = new Canvas();
+            var half = key.Width;
+            for (var axis = 0; axis < 2; axis++)
+            {
+                var edge = key.Mask.Edge(axis == 1, false, 0);
+                for (var i = 0; i < edge.Length;)
+                {
+                    var next = i + 1;
+                    while (next < edge.Length && edge[next] == edge[i]) next++;
+                    var from = Math.Max(-12 + half, 24d * i / edge.Length - 12);
+                    var to = Math.Min(12 - half, 24d * next / edge.Length - 12);
+                    if (from < to)
+                    {
+                        for (var side = -12; side <= 12; side += 24)
+                        {
+                            if (axis == 1) Bar(edge[i], side - half, from, side + half, to);
+                            else Bar(edge[i], from, side - half, to, side + half);
+                        }
+                    }
+                    i = next;
+                }
+            }
+
+            // Do not let a perpendicular stroke overwrite the shared corner.
+            var corner = key.Mask.Edge(false, false, 0)[0];
+            for (var x = -12; x <= 12; x += 24)
+                for (var y = -12; y <= 12; y += 24)
+                    Bar(corner, x - half, y - half, x + half, y + half);
+            return canvas.Body();
+
+            void Bar(byte ink, double x, double y, double right, double bottom) =>
+                canvas.Add($"fill=\"{Part.Inks[ink]}\"", FormattableString.Invariant($"M{x:0.###} {y:0.###}H{right:0.###}V{bottom:0.###}H{x:0.###}z"));
+        });
+
+    // Continue the ink of a cut curve on the opposite edge. Only the outer
+    // sample of the indexed mask belongs to the join. Keep the interior paths
+    // intact, and give the four copies of the shared corner the same colour.
+    private static string WrapInk(string body)
+    {
+        const int N = Contacts.Mask.N;
+        const int Last = N - 1;
+        const double Step = 24d / N;
+        var mask = Contacts.Rasterize(body);
+        var canvas = new Canvas();
+        var tile = new T(canvas, 0, 0);
+        var corner = First(First(mask[0, 0], mask[Last, 0]), First(mask[0, Last], mask[Last, Last]));
+        for (var side = 0; side <= Last; side += Last)
+        {
+            Wrap(side, vertical: false);
+            Wrap(side, vertical: true);
+        }
+        return body + canvas.Body();
+
+        static byte First(byte a, byte b) => a == 0 ? b : a;
+
+        void Wrap(int side, bool vertical)
+        {
+            byte At(int edge, int i) => vertical ? mask[edge, i] : mask[i, edge];
+            byte Ink(int i)
+            {
+                var ink = i is 0 or Last ? corner : First(At(0, i), At(Last, i));
+                return ink == At(side, i) ? (byte)0 : ink;
+            }
+
+            var start = vertical ? 1 : 0;
+            var end = vertical ? Last : N;
+            while (start < end)
+            {
+                var ink = Ink(start);
+                var next = start + 1;
+                while (next < end && Ink(next) == ink) next++;
+                if (ink != 0)
+                {
+                    var x = side * Step - 12;
+                    var y = start * Step - 12;
+                    var length = (next - start) * Step;
+                    if (vertical) tile.Bar(Part.Inks[ink], x, y, Step, length);
+                    else tile.Bar(Part.Inks[ink], y, x, length, Step);
+                }
+                start = next;
+            }
+        }
+    }
+}

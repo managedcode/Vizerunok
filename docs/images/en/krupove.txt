@@ -1,0 +1,24 @@
+“Lviv” · Serpanok of Krupove
+Historical pattern · Krupove, Sarny district, Rivne oblast
+
+In the 1920s and 1930s women in Krupove wove whole festive outfits of serpanok. Museums in Sarny and Rivne keep them. Nina Demianets from Krupove began to weave serpanok clothes with blue patterns. Weavers in Krupove have kept the craft alive to this day. Serpanok weaving was added to the National List of Intangible Cultural Heritage of Ukraine.
+The weaver did not beat the threads down hard, so the cloth stayed airy. Every four metres she wove a red patterned stripe called zatykane. The finished linen was smoothed with a glass ball or a stone.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Kvadraty (squares). Squares with a slanting cross take turns with squares divided in four.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #f8f5ec, the main colours are #b3211f and #2b2426, with #dfca93 for accents and #2b2426 for outlines.
+Traditional palette · The cloth is white or the colour of raw linen. Red leads in the pattern, with a little black.
+Colour check in five views passed. Minimum contrast 5.19∶1, minimum OKLab distance 0.127.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school krupove --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nz.lviv.ua/archiv/2020-4/5.pdf
+https://pyrohiv.com/upload/product/1753833600/file_6889c22711a71.pdf
+https://www.aphn-journal.in.ua/archive/77_2024/part_2/22.pdf
+https://mincult.gov.ua/news/tradycziya-serpankovogo-tkacztva-vidteper-u-naczionalnomu-pereliku-elementiv-nematerialnoyi-kulturnoyi-spadshhyny-ukrayiny/
+https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D1%83%D0%BF%D0%BE%D0%B2%D0%B5

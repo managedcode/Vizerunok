@@ -5,18 +5,18 @@ The Pyrohiv museum shows shirts of the early 20th century from Veselynove and Pi
 The shirts have cross-stitch, cutwork and counted satin stitch. The rushnyk is worked with white homespun thread on homespun linen.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Straight stem with slanting branches and curled hooks below them. Two brown stars with eight petals sit beside the stem.
+The motifs alternate across each row and down each column, like squares on a chessboard. The drawing is a free modern interpretation of the tradition.
 White lozenges in double lines with a small flower inside, and half flowers along the edges.
+Upright stems with drooping bells on both sides, black and red in turn. Small two-coloured crosses stand between the stems.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #fbf8f1, the main colours are #b8182e and #1e1a20, with #96673c for accents and #8f8678 for outlines.
 Traditional palette · Red and black on white, light brown on the man’s shirt. The rushnyk is white on white. We darkened its ground so that the thread can be seen.
-Colour check in five views passed. Minimum contrast 5.21∶1, minimum OKLab distance 0.124.
+Colour check in five views passed. Minimum contrast 5.21∶1, minimum OKLab distance 0.185.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school mykolaiv --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school mykolaiv --scheme repeat --grid 4 --variety 2 --arrangement checkerboard --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D1%81%D0%B5%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D0%B5

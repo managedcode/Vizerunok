@@ -1,6 +1,7 @@
 {
   "unnamed": true,
   "description": { "en": "Leaf.", "uk": "Листок." },
+  "subject": "Plants",
   "figure": "Square",
   "sources": ["plant"],
   "provenance": { "kind": "original", "url": "https://example.org/cherry" },

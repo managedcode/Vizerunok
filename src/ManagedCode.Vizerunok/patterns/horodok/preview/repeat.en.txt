@@ -5,9 +5,9 @@ Rows of "moons" can be seen on shirts in photographs from a Ternopil exhibition 
 Not one stitch but a fixed set: chain and buttonhole stitches make openwork "ladders", and dense satin stitch makes raised shapes between them.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-A wavy vine with a small flower in every bend and a pair of leaves on its back. A band of chevrons and split squares runs between two vines.
-Palmetka (palmette). A thick upright stem with four tightly wound curls. The flowers stand in a row on a red line, with a ladder below.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Misiachyky (little moons). A shoulder inset of narrow rows: round rosettes, half moons and tall loops of satin thread. White-barred ladders with dark knots divide them.
+Polovynkovi misiachyky (half moons). Half moons rise over the edge of a solid red inset. Below them run dotted dark lines, small rosettes with white wedges and one white row of loops.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -16,7 +16,7 @@ Traditional palette · Mostly red, with white lines and a little black or blue.
 Colour check in five views passed. Minimum contrast 5.87∶1, minimum OKLab distance 0.198.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school horodok --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school horodok --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://nz.lviv.ua/archiv/2020-4/6.pdf

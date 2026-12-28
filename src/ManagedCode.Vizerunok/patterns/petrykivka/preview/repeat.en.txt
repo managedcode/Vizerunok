@@ -5,19 +5,18 @@ In 1913 Yevheniia Evenbakh copied the paintings of the village. Four of the moti
 Painters work freehand without a preliminary outline. A fine brush draws the stems.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-A red flower rests in the bend of a green stem. Yellow and blue flowers hang at its sides.
-A large flower painted in three rows of single strokes. Buds and feathery leaves stand round it.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+Kalyna (guelder rose). Four clusters of red berries on thin stalks, with lobed leaves and a yellow flower between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #ffffff, the main colours are #2f529c and #e3a52c, with #820011 for accents and #4b7942 for outlines.
-Lightness adjusted for visibility #b3262b → #820011, #43703a → #4b7942.
+On #ffffff, the main colours are #2f529c and #e3a52c, with #b3262b for accents and #4b7942 for outlines.
+Lightness adjusted for visibility #43703a → #4b7942.
 Traditional palette · The 1913 copies show red, yellow and blue flowers with olive leaves on a light ground. We made the greens cooler and replaced the pink with blue. The colour set led by blue is our choice.
 Colour check in five views passed. Minimum contrast 6.83∶1, minimum OKLab distance 0.082.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school petrykivka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school petrykivka --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893

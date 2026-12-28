@@ -5,9 +5,9 @@ The oldest example in the Chernihiv collection dates to the late 18th century. W
 Coloured warp and weft bands cross to form checks. Weavers fill the checks with small geometric motifs.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with a checkerboard rhythm. The drawing is a free modern interpretation of the tradition.
+The motifs alternate across each row and down each column, like squares on a chessboard. The drawing is a free modern interpretation of the tradition.
+Kartky (checks). Nine small checks hold flowers and little rhombuses in turn.
 Zirka (star). A star of eight thin rays, white and mustard, with small crosses between them.
-Small outlined rosettes, white and red in turn, with little rhombuses where the dotted bands cross.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #7d1426, the main colours are #fbf1dc and #e8ad3a, with #172558 for accents and #4e0b17 for outlines.

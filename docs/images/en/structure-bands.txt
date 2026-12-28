@@ -5,10 +5,10 @@ Shukhevych’s embroidery samples entered the National Museum in Lviv in 1912–
 Nyz or nyzynka is worked from the reverse, usually over an odd number of threads. Other colours fill the spaces. Fine cross-stitch predominates in Kosmach.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+Horizontal bands run across the cloth. The bands above and below the middle mirror each other. The drawing is a free modern interpretation of the tradition.
+White-edged diamonds on black, each with a round medallion of split petals. Rows of small ringed flowers run aslant between them.
 Bands from the edge of a shoulder inset. Ringed and four-petalled flowers take turns between red lines, half medallions swell on both sides, and dark teeth bite into the linen.
 A shoulder inset with a green speckled net. A small flower sits in each window, a dashed cord runs above and below, and hooked teeth in red and green finish the edges.
-Fourteen dark squares with white centres surround a small flower. Everything lies on orange; a dashed line and a narrow band of crosslets close the edge.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #15100f, the main colours are #e92e3c and #205bcf, with #ffe9c2 for accents and #ffb01f for outlines.
@@ -17,7 +17,7 @@ Traditional palette · The Verkhovyna shirt sets red, green, white and yellow, w
 Colour check in five views passed. Minimum contrast 3.05∶1, minimum OKLab distance 0.084.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school hutsul --scheme bands --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school hutsul --scheme bands --grid 4 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641

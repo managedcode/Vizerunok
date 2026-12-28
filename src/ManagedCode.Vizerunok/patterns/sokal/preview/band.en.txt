@@ -5,10 +5,9 @@ The Ivan Honchar Museum keeps a flask with a plant ornament made in Sokal in 186
 The potter covers the vessel with white slip, scratches the outline and fires it. Then the drawing is filled with coloured glazes and the vessel is fired again.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Tall branches with large leaves, sunflowers and full buds grow beside one another. The veins are scratched through to the white ground.
 Rosette. An eight-petalled rosette fills a stove tile. A quarter of a smaller flower sits in each corner, so four tiles together make one more flower.
-A winding branch runs along the rim. Large flowers open in its bends, one up and one down, between broad stripes.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -18,7 +17,7 @@ Traditional palette · Green, yellow and brown on a white ground.
 Colour check in five views passed. Minimum contrast 4.72∶1, minimum OKLab distance 0.084.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school sokal --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school sokal --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://honchar.org.ua/collections/detail/462

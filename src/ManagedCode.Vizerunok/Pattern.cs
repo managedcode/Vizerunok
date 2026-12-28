@@ -2,6 +2,23 @@ using System.Text;
 
 namespace ManagedCode.Vizerunok;
 
+/// <summary>A motif drawn from a school's numbered catalogue.</summary>
+/// <param name="School">The school that owns the drawing.</param>
+/// <param name="Number">The one-based file number in its motifs folder.</param>
+public sealed record DrawnMotif(School School, int Number)
+{
+    /// <summary>The window origin in tile units, or null for a whole motif.</summary>
+    public (int X, int Y)? Offset { get; internal init; }
+
+    /// <summary>True for a new design made from a mirrored fragment.</summary>
+    public bool Invented => Offset.HasValue;
+
+    internal bool Diagonal { get; init; }
+
+    /// <summary>The catalogue entry, including its provenance and sources.</summary>
+    public PatternMotif Motif => School.Motifs[Number - 1];
+}
+
 /// <summary>A generated pattern with its story.</summary>
 public sealed class Pattern
 {
@@ -29,11 +46,17 @@ public sealed class Pattern
     /// <summary>The lead followed by any partners in stable key order.</summary>
     public IReadOnlyList<School> Schools { get; }
 
+    /// <summary>The motifs actually drawn, main motif first, followed by its companions in role order.</summary>
+    public IReadOnlyList<DrawnMotif> Motifs => Drawing.Motifs;
+
     /// <summary>The settings used to draw the picture, including the resolved structure, roundness and any school assigned by a group.</summary>
     public PatternOptions Options { get; }
 
     /// <summary>The picture, a complete SVG document.</summary>
     public string Svg { get; }
+
+    /// <summary>Whether the edges of the drawing meet when repeated in both directions.</summary>
+    public bool IsSeamless => Drawing.IsSeamless;
 
     /// <summary>The result of the color check.</summary>
     public AccessibilityReport Accessibility { get; }

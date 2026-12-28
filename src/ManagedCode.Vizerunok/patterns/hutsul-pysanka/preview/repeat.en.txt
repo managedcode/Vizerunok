@@ -5,8 +5,7 @@ The two eggs of 1911 are recorded only to Kosiv county. The wedge designs on pla
 Wax lines made with a stylus reserve successive colours.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Bands cross in the middle, dotted lines run between them. Small yellow triangles are filled with a net, white leaves with dots.
+One square motif fills the pattern from edge to edge. The drawing is a free modern interpretation of the tradition.
 Two deer with branching antlers face each other inside a white ring of waves. A fir twig stands between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
@@ -16,7 +15,7 @@ Traditional palette · White lines, yellow, orange and green on a dark red groun
 Colour check in five views passed. Minimum contrast 9.31∶1, minimum OKLab distance 0.148.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school hutsul-pysanka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school hutsul-pysanka --scheme repeat --grid 3 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0

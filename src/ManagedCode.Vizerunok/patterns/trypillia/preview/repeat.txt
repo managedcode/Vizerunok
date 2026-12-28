@@ -5,9 +5,8 @@
 Розпис кераміки відтворено за опублікованими схемами.
 
 Школу обрано вручну. Від імені залежать деталі композиції.
-Композиція — сітка з 4 × 4 клітинок, сусідні клітинки попарно віддзеркалено. Це вільна сучасна інтерпретація традиції.
+У кожній парі стовпчиків другий дзеркально відтворює перший. Це вільна сучасна інтерпретація традиції.
 Дві лінії, темна й червона, разом закручуються у спіраль і біжать до наступної.
-Петлі з чотирьох тонких ліній розвернуті одна від одної, у кожній є цятка.
 
 Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
 Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
@@ -16,7 +15,7 @@
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 6,71∶1, найменша відстань в OKLab — 0,157.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
-vizerunok generate --school trypillia --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
+vizerunok generate --school trypillia --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела
 https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm

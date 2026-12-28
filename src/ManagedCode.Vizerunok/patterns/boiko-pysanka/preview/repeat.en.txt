@@ -5,8 +5,9 @@ The museum in Lviv keeps an egg of this year from Bitlia near Turka. Its stars a
 Boikos draw with melted wax in two ways. A stylus gives an even line, a pin gives short drops. These motifs are drawn with the stylus line.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
 Smereky (fir twigs). Large hoops cross one another. Fir twigs lie where they overlap, and a combed diamond stands inside every hoop.
+Kolos (ear of grain). Belts one above the other. A plaited ear of grain runs in the middle, then little combs, a zigzag with fans, a hoop of rings and a chain.
 Plants stand upright on a combed belt. Round flowers with rays take turns with stalks of three open loops.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
@@ -16,7 +17,7 @@ Traditional palette · White on onion brown or on black, as on museum eggs from 
 Colour check in five views passed. Minimum contrast 16.16∶1, minimum OKLab distance 0.136.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school boiko-pysanka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school boiko-pysanka --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://pysanky.info/Boiko/Skoryk.html

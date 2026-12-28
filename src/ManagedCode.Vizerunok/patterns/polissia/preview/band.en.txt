@@ -5,10 +5,10 @@ The shirt from Hlynne dates to the late 19th century, the one from Kysorychi to 
 In zavolikannia, the embroiderer counts the threads of the linen and draws a red thread through them with a needle.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Eight-petalled red stars with a light blue cross stand in a net of rhombuses. Small red and blue flowers fill the spaces between them.
+Red rhombuses with an eye in the middle and combs on both sides stand in staggered rows. Wavy red lines run between broken black ones.
 Red rhombuses with a white stem and white veins lie between two light blue threads. Below runs a chain of small open rhombuses.
-Red double lines cross in a net. Its rhombuses hold small stars and toothed rings, and a chain of tiny rhombuses runs below between black lines.
-A red rhombus with toothed edges and smaller rhombuses inside. Between such rhombuses stand little stars with four twigs and four small rhombuses around them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +17,7 @@ Traditional palette · Red on white, with thin black or light blue lines.
 Colour check in five views passed. Minimum contrast 5.90∶1, minimum OKLab distance 0.193.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school polissia --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school polissia --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F

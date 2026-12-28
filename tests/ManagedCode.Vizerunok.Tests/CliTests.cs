@@ -304,6 +304,31 @@ public sealed class CliTests : IDisposable
     }
 
     [Test]
+    public async Task SurpriseAndBatchShareTheGeneratorsChoices()
+    {
+        var result = await RunAsync(["surprise", "--mix", "blend", "--styles", "2", "--subject", "plants", "--invent", "false", "--output", Output]);
+        await Assert.That(result.Code).IsEqualTo(0);
+        var name = result.Output.Trim();
+        await Assert.That(name).StartsWith("№ ");
+        var expected = PatternGenerator.Generate(name, new()
+        {
+            Shape = PatternShape.Cover,
+            Mix = PatternMix.Blend,
+            Styles = 2,
+            Subject = PatternSubject.Plants,
+            Invent = false,
+        });
+        await Assert.That(File.ReadAllText(_directory.GetFiles("*.svg").Single().FullName)).IsEqualTo(expected.Svg);
+        var batch = await RunAsync(["batch", "-", "--json"], $$"""
+            [{"name":"{{name}}","shape":"cover","mix":"blend","styles":2,"subject":"plants","invent":false}]
+            """);
+        await Assert.That(batch.Code).IsEqualTo(0);
+        using var json = JsonDocument.Parse(batch.Output);
+        await Assert.That(json.RootElement[0].GetProperty("svg").GetString()).IsEqualTo(expected.Svg);
+        await Assert.That(json.RootElement[0].GetProperty("seamless").GetBoolean()).IsTrue();
+    }
+
+    [Test]
     public async Task JsonBatchPreservesIdsCyrillicAndStyles()
     {
         const string input = """
@@ -558,7 +583,7 @@ public sealed class CliTests : IDisposable
                     {
                         Shape = PatternShape.Cover,
                         Scheme = scheme,
-                        Grid = i == 0 ? 8 : 3,
+                        Grid = scheme switch { PatternScheme.Repeat => 8, PatternScheme.Axis => 2, _ => 3 },
                         Variety = 4,
                         Arrangement = scheme == PatternScheme.Repeat ? PatternArrangement.Brick : null,
                     }).Accessibility)).ToArray();

@@ -33,19 +33,10 @@ internal sealed class Pen(Canvas canvas, double x, double y, double scale = 1, d
         canvas.Add(Fill(color), $"M{Points(Local(0, 0))}C{Points(Local(t1, s1), Local(t2, s2), Local(1, 0))}C{Points(Local(t2, -s2), Local(t1, -s1), Local(0, 0))}z");
     }
 
-    /// <summary>A petal with an outline, the way potters draw it.</summary>
-    public void Leaf(string line, string color, double angle, double start, double end, double width, double cx = 0, double cy = 0, bool pointed = true)
-    {
-        Petal(line, angle, start, end, width, pointed, cx, cy);
-        Petal(color, angle, start + (0.12 * (end - start)), end - (0.09 * (end - start)), width * 0.6, pointed, cx, cy);
-    }
-
     public void Dot(string color, double cx, double cy, double radius)
     {
         if (radius >= canvas.Calm * 1.15) canvas.Add(Fill(color), Circle(cx, cy, radius));
     }
-
-    public void Dot(string color, (double X, double Y) center, double radius) => Dot(color, center.X, center.Y, radius);
 
     public void Ring(string color, double radius, double width) => canvas.Add(Stroke(color, width, "round"), Circle(0, 0, radius));
 
@@ -68,63 +59,9 @@ internal sealed class Pen(Canvas canvas, double x, double y, double scale = 1, d
         canvas.Add($"fill=\"{color}\" stroke=\"{color}\" stroke-width=\".15\" stroke-linejoin=\"round\"", path);
     }
 
-    /// <summary>A polygon and its reflections in the four quarters of the square.</summary>
-    public void Fold(string color, params ReadOnlySpan<(double X, double Y)> points)
-    {
-        var copy = new (double X, double Y)[points.Length];
-        foreach (var (sx, sy) in new[] { (1, 1), (-1, 1), (-1, -1), (1, -1) })
-        {
-            for (var index = 0; index < points.Length; index++)
-            {
-                copy[index] = (points[index].X * sx, points[index].Y * sy);
-            }
-
-            Polygon(color, copy);
-        }
-    }
-
-    public void Rhombus(string color, double radius, double cx = 0, double cy = 0) =>
-        Polygon(color, (cx, cy - radius), (cx + radius, cy), (cx, cy + radius), (cx - radius, cy));
-
-    /// <summary>Triangles in the four corners. Neighbor tiles join them into rhombuses.</summary>
-    public void Corners(string color, double size) => Fold(color, (12, 12), (12 - size, 12), (12, 12 - size));
-
     /// <summary>A line with sharp corners.</summary>
     public void Line(string color, double width, params ReadOnlySpan<(double X, double Y)> points) =>
         canvas.Add(Stroke(color, width, canvas.Roundness > 0 ? "round" : "square"), $"M{Points(points)}");
-
-    // Let the two edges of the ribbon meet the next unit exactly. Rounding
-    // affects the peaks, never the seam. A stroked line would add end caps.
-    public void Ribbon(string color, double y, double thickness, int peaks = 0, double rise = 0)
-    {
-        var path = new StringBuilder("M").Append(Points((0, y)));
-        if (peaks == 0)
-        {
-            path.Append('L').Append(Points((24, y), (24, y + thickness), (0, y + thickness)));
-        }
-        else
-        {
-            var step = 12d / peaks;
-            var handle = step * canvas.Roundness * 0.53;
-            Edge(0, y, 1);
-            path.Append('L').Append(Points((24, y + thickness)));
-            Edge(24, y + thickness, -1);
-
-            void Edge(double x, double start, int direction)
-            {
-                for (var i = 0; i < peaks * 2; i++)
-                {
-                    var end = x + step * direction;
-                    var from = start + (i % 2 == 0 ? 0 : rise);
-                    var to = start + (i % 2 == 0 ? rise : 0);
-                    if (handle == 0) path.Append('L').Append(Points((end, to)));
-                    else path.Append('C').Append(Points((x + direction * handle, from), (end - direction * handle, to), (end, to)));
-                    x = end;
-                }
-            }
-        }
-        canvas.Add(Fill(color), path.Append('z').ToString());
-    }
 
     /// <summary>A smooth line: a start point and any number of cubic segments.</summary>
     public void Curve(string color, double width, params ReadOnlySpan<(double X, double Y)> points) =>

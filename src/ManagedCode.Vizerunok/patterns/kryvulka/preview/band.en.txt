@@ -5,9 +5,8 @@ After deportation Lemko communities in Ternopil and Lviv oblasts kept the craft 
 Small beads form a broad curved network with a narrow neckband and a decorated lower edge.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Contrasting dots pick out the rows of diamonds.
-A broken line winds through the beadwork.
 Rows of beads form triangular points.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
@@ -18,7 +17,7 @@ Traditional palette · Red stands out among the multicoloured beads.
 Colour check in five views passed. Minimum contrast 3.44∶1, minimum OKLab distance 0.084.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school kryvulka --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school kryvulka --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33

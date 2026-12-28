@@ -5,6 +5,7 @@
     "uk": "Пучки ковили з тонких вигнутих ліній, нахилені в один бік, біля підніжжя тюльпани."
   },
   "figure": "Any",
+  "subject": "Plants",
   "sources": ["stipa", "tulip"],
   "provenance": {
     "kind": "original",

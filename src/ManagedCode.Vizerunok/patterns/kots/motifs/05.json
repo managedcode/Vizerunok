@@ -5,6 +5,7 @@
     "uk": "Цілий малий коц: картатий край, червона облямівка із зірками, біла рамка й квітка посередині."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["motley", "s2"],
   "provenance": {
     "kind": "interpretation",

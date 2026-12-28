@@ -1,0 +1,24 @@
+“Lviv” · Flowers on the glass paintings of Pokuttia
+Historical pattern · Sniatyn, Bohorodchany and villages around them, Ivano-Frankivsk oblast
+
+The Lviv museum of ethnography keeps a painting on glass from Pokuttia and the Hutsul region with the year 1867 on it. Its number is EP 42671. Another one is dated 1875. In the second half of the 19th century the Nimchyk family painted on glass in Bohorodchany. The son remembered how the father filled the free places with lilies, roses and leaves. Paintings from Zavallia, Stetseva and Krasnostavtsi near Sniatyn are now in the same Lviv museum. In all it has 34 works from Pokuttia and the Hutsul region.
+The picture is painted on the back of the glass, so the fine lines come first and the large colour fields last. Dark strokes run round the heart of a flower and in short lines along the petals.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Bells and stars. Red and yellow bell flowers with wavy hems hang from leafy twigs. White and yellow stars are scattered between them.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #fbf5e4, the main colours are #1f5490 and #c23a1b, with #e8aa38 for accents and #749a45 for outlines.
+Traditional palette · A few plain colours: red-orange, light blue, green and yellow with gilding, and white and black strokes. We took a deep blue ground, and yellow stands in for gold. The second set has a white ground, which some works have too.
+Colour check in five views passed. Minimum contrast 6.37∶1, minimum OKLab distance 0.084.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school pokuttia-sklo --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nz.lviv.ua/archiv/2017-5/7.pdf
+https://nz.lviv.ua/archiv/2011-4/22.pdf
+https://nz.lviv.ua/archiv/2012-4/13.pdf
+https://journals.ur.edu.pl/setde/article/download/9520/8675/18490
+https://esu.com.ua/article-13027

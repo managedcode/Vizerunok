@@ -5,6 +5,7 @@
     "uk": "Каймою в’ється стебло з квітами, пуп’янками та листям."
   },
   "figure": "Any",
+  "subject": "Plants",
   "sources": ["s2basket", "s1"],
   "provenance": {
     "kind": "interpretation",

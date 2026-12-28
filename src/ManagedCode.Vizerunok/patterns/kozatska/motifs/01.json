@@ -5,6 +5,7 @@
     "uk": "Середина манишки: дев’ять малих ромбів у великому, довкола парні гачки, а по краях чорні зубчасті лінії."
   },
   "figure": "Any",
+  "subject": "Geometric",
   "sources": ["detail", "item"],
   "provenance": {
     "kind": "interpretation",

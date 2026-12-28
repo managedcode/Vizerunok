@@ -7,8 +7,9 @@ The Striltsivskyi Steppe reserve was founded. The peony is in the Red Book of Uk
 Petals with thin veins against sheaves of narrow leaves.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with straight rows.
+Each row repeats one motif. A fine line separates rows with different motifs.
 Peonies in staggered rows, with green sprigs between them.
+An open peony with two rows of veined petals, golden stamens and leaves as fine as threads.
 
 The style is natural, with roundness 0 and calm 0. The palette is the designer’s own.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -18,7 +19,7 @@ Designer’s palette · Red petals, yellow stamens and green leaves come from th
 Colour check in five views passed. Minimum contrast 5.30∶1, minimum OKLab distance 0.089.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school pivoniia --scheme repeat --grid 4 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school pivoniia --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://redbook-ua.org/item/paeonia-tenuifolia-l/

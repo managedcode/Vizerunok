@@ -5,8 +5,9 @@ A velvet pouch from Crimea, dated 1800–1900, is kept in the National Museum of
 A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wood carving and painting on glass and walls; plant shapes dominate, while in weaving they become geometric.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Troianda (rose). A round rose with twelve broad petals and a scalloped middle. Örnek makers often read the rose as a married woman.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Myhdal (almond). An almond between two flowering branches. Örnek makers often read the almond as an unmarried girl.
+A flowerpot with a tall stem: a round rose on top, star flowers at the sides. Heart shapes with feather tails hang from curved branches.
 A star flower of eight long petals with small rounded ones between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
@@ -17,7 +18,7 @@ Traditional palette · Gold thread on dark velvet with small red beads, as on th
 Colour check in five views passed. Minimum contrast 6.09∶1, minimum OKLab distance 0.080.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school ornek --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school ornek --scheme repeat --grid 3 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601

@@ -5,6 +5,7 @@
     "uk": "Чотири серця з квітами всередині складають квадратну розету, у кути спрямоване розсічене листя."
   },
   "figure": "Square",
+  "subject": "Plants",
   "sources": ["kmmi", "s1"],
   "provenance": {
     "kind": "interpretation",

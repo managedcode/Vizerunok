@@ -5,19 +5,18 @@ The catalogue uses Kniaze-Hryhorivka. The community records the change to Kozats
 The caption lists nyzynka, counted satin stitch and shtapivka for the shirt.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Rows of the cuff: triangles between slanting combs, a black toothed line and small red lozenges with grey crosses.
-Centre of the shirtfront: nine small lozenges inside a large one, paired hooks around it and black toothed lines along the edges.
-Cuff: a red band of triangles and combs, black toothed lines, and toothed lozenges between white embroidered chevrons.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Red toothed lozenge with a white ring inside, set amid white embroidery shown in grey.
+Looped red flowers between pairs of black toothed lines.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #fffaf2, the main colours are #ae142f and #191621, with #a89a86 for accents and #191621 for outlines.
 Traditional palette · Red and black on white. Part of the embroidery is white on white. Our drawings show it in warm grey.
-Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.184.
+Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.292.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school kozatska --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school kozatska --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0

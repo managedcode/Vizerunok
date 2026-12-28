@@ -5,6 +5,7 @@
     "uk": "Три кільця різної товщини, у колі всередині хвилясті скісні смуги."
   },
   "figure": "Round",
+  "subject": "Geometric",
   "sources": ["object1", "paper"],
   "provenance": {
     "kind": "interpretation",

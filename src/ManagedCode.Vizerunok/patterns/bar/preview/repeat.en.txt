@@ -5,9 +5,8 @@ The Poltava Local History Museum dates a bowl from Bar with a cuckoo among flowe
 The potter covered the clay with white slip, drew the outline in brown with a brush or a cow’s horn and filled it with colour. Then the dish was glazed and fired.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
 Little wreath. An eight-petalled flower lies in the middle. A wreath of green flowers joined by ochre leaves goes round it.
-Vazon (plant in a pot). A tall branching plant with bell flowers and round flowers grows out of a triangular hill.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +16,7 @@ Traditional palette · White ground, brown outline, large spots of green and och
 Colour check in five views passed. Minimum contrast 3.41∶1, minimum OKLab distance 0.081.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school bar --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school bar --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://www.pyrohiv.com/upload/product/1719964800/file_668504f8f0248.pdf

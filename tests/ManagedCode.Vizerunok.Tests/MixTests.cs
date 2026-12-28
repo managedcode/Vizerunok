@@ -1,4 +1,3 @@
-using System.Globalization;
 using System.Xml.Linq;
 using ManagedCode.Vizerunok.Color;
 using ManagedCode.Vizerunok.Drawing;
@@ -80,7 +79,7 @@ public sealed class MixTests
                 await Assert.That(first.Explain()).IsEqualTo(other.Explain());
                 await Assert.That(first.School).IsEqualTo(first.Schools[0]);
                 await Assert.That(first.School.Key).IsEqualTo("kryvulka");
-                await Assert.That(first.Drawing.Design).IsEqualTo(pair.Drawing.Design);
+                await Assert.That(first.Motifs[0]).IsEqualTo(pair.Motifs[0]);
                 await Assert.That(first.Drawing.Palettes.Single().Original).IsEqualTo(pair.Drawing.Palettes.Single().Original);
                 await Assert.That(first.Svg).IsNotEqualTo(swapped.Svg);
                 await Assert.That(Ids(first).Intersect(Ids(pair)).Any()).IsFalse();
@@ -91,7 +90,7 @@ public sealed class MixTests
     }
 
     [Test]
-    public async Task EachPenContributesActualPathsAndTheLeadOwnsTheLargestRepeat()
+    public async Task EverySchoolContributesItsOwnMotifInRoleOrder()
     {
         string[] keys = ["kryvulka", "kosiv", "krolevets"];
         foreach (var style in Enum.GetValues<PatternStyle>())
@@ -102,30 +101,18 @@ public sealed class MixTests
                 {
                     var options = new PatternOptions { Schools = keys, Style = style, Shape = shape, Figure = PatternFigure.Square, Calm = calm, Roundness = 0.3 };
                     var mixed = PatternGenerator.Generate("Лада", options);
-                    var root = XElement.Parse(mixed.Svg);
-                    var ns = root.Name.Namespace;
-                    var stamps = root.Descendants(ns + "g").ToDictionary(Paths, g => "#" + g.Attribute("id")!.Value, StringComparer.Ordinal);
-                    var uses = root.Elements(ns + "use").ToArray();
-                    var sizes = new List<double>();
-                    foreach (var key in keys)
+                    await Assert.That(mixed.Motifs.Take(3).Select(m => m.School.Key).SequenceEqual(keys)).IsTrue();
+                    if (shape == PatternShape.Tile)
                     {
-                        var single = PatternGenerator.Generate("Лада", options with { School = key, Schools = null, Shape = PatternShape.Tile });
-                        var main = Paths(XElement.Parse(single.Svg).Descendants(ns + "g").Single());
-                        await Assert.That(stamps.ContainsKey(main)).IsTrue().Because($"{key}, {style}, {shape}, {calm}");
-                        sizes.Add(uses.Where(u => u.Attribute("href")!.Value == stamps[main]).Max(Scale));
+                        foreach (var motif in mixed.Motifs.Take(3))
+                        {
+                            var single = PatternGenerator.Generate("Лада", options with { School = motif.School.Key, Schools = null });
+                            await Assert.That(motif).IsEqualTo(single.Motifs.Single());
+                        }
                     }
-                    await Assert.That(sizes[0]).IsGreaterThan(Math.Max(sizes[1], sizes[2]));
-                    await Assert.That(stamps.Keys.Count).IsGreaterThanOrEqualTo(3);
+                    else CompositionTests.CheckDrawing(mixed);
                 }
             }
-        }
-
-        static string Paths(XElement group) => string.Join('|', group.Elements().Attributes("d").Select(a => a.Value));
-        static double Scale(XElement use)
-        {
-            var transform = use.Attribute("transform")!.Value;
-            var scale = transform.Split("scale(")[1].Split(' ', ')')[0];
-            return Math.Abs(double.Parse(scale, CultureInfo.InvariantCulture));
         }
     }
 

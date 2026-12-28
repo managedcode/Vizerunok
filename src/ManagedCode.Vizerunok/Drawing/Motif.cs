@@ -60,7 +60,7 @@ internal sealed record Part(string Shape, string Role, double[] Args, double[]? 
         switch (Shape)
         {
             case "grid":
-                if (natural && pen is "stitch" or "bead" or "weave") Counted(p, pen, Cells!);
+                if (natural && pen is "stitch" or "bead" or "weave") Counted(p, pen, Cells!, canvas.SplitStitches);
                 else tile.Cells(Cells!);
                 break;
             case "weave": new T(canvas, canvas.Roundness * 0.36, 0).Cells(Cells!); break;
@@ -124,17 +124,21 @@ internal sealed record Part(string Shape, string Role, double[] Args, double[]? 
         return points;
     }
 
-    private static void Counted(Pen p, string pen, string[] cells)
+    private static void Counted(Pen p, string pen, string[] cells, bool split)
     {
         var n = (int)Math.Sqrt(cells.Length);
         var step = 24d / n;
         var r = step * 0.34;
-        for (var i = 0; i < cells.Length; i++)
+        var width = split ? n + 1 : n;
+        var offset = split ? 0 : 0.5;
+        for (var i = 0; i < width * width; i++)
         {
-            var color = cells[i];
+            var col = i % width;
+            var row = i / width;
+            var color = cells[row % n * n + col % n];
             if (color == "@0") continue;
-            var x = (i % n + 0.5) * step - 12;
-            var y = (i / n + 0.5) * step - 12;
+            var x = (col + offset) * step - 12;
+            var y = (row + offset) * step - 12;
             if (pen == "bead") p.Dot(color, x, y, step * 0.46);
             else if (pen == "weave") p.Line(color, step * 0.8, (x - step * 0.1, y), (x + step * 0.1, y));
             else

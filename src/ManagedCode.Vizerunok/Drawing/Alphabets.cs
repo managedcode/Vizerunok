@@ -1,9 +1,5 @@
 namespace ManagedCode.Vizerunok.Drawing;
 
-internal sealed record Layout(PatternArrangement Arrangement, int RepeatVariety, int? BandVariety, string? Band,
-    string? Rays, bool Close, bool EdgeToEdge, bool Checks, bool Pairs, bool PairFirst,
-    Dictionary<PatternScheme, int[]> Focus);
-
 internal sealed class Alphabet
 {
     internal int Order { get; init; }
@@ -12,7 +8,7 @@ internal sealed class Alphabet
     internal required int[] Calm { get; init; }
     internal required int[] Central { get; init; }
     internal required int[] Sharp { get; init; }
-    internal required Layout Layout { get; init; }
+    internal required Dictionary<PatternScheme, int[]> Focus { get; init; }
     internal required string Pen { get; init; }
     internal required Paint[] Palettes { get; init; }
     internal Paint[]? Natural { get; init; }
@@ -23,6 +19,15 @@ internal sealed class Alphabet
     internal bool Outlined { get; init; }
 
     internal int Count(PatternFigure figure) => figure == PatternFigure.Any ? 0 : Draw.Count(m => m.Info.Figure == figure);
+
+    // A named school may have no match. Its own geometric motifs then make
+    // the quietest companions. Keep a requested subject even outside the calm set.
+    internal static int Rank(PatternMotif motif, PatternOptions options)
+    {
+        if (options.Subject == PatternSubject.Any) return 0;
+        if (motif.Subject != options.Subject) return motif.Subject == PatternSubject.Geometric ? 2 : 3;
+        return options.Figure == PatternFigure.Any || motif.Figure == options.Figure ? 0 : 1;
+    }
 
     internal int[] Allowed(PatternFigure figure, bool isCalm)
     {

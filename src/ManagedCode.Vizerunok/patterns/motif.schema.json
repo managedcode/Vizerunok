@@ -4,7 +4,7 @@
   "description": "Use validate to check the school group and the limit of 160 polygon points across drawing, versions and variants.",
   "additionalProperties": false,
   "type": "object",
-  "required": ["description", "figure", "sources", "provenance", "drawing"],
+  "required": ["description", "figure", "subject", "sources", "provenance", "drawing"],
   "oneOf": [
     { "required": ["name"], "properties": { "unnamed": { "const": false } } },
     { "required": ["unnamed"], "properties": { "unnamed": { "const": true } }, "not": { "required": ["name"] } }
@@ -24,6 +24,7 @@
     "name": { "$ref": "pattern.schema.json#/$defs/bilingual" },
     "description": { "$ref": "pattern.schema.json#/$defs/bilingual" },
     "meaning": { "$ref": "pattern.schema.json#/$defs/bilingual" },
+    "subject": { "enum": ["Geometric", "Plants", "Animals", "Things"] },
     "figure": { "enum": ["Round", "Square", "Triangular", "Any"] },
     "subject": { "enum": ["Geometric", "Plants", "Animals", "Things"] },
     "sources": { "$ref": "pattern.schema.json#/$defs/ids" },

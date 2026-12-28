@@ -11,10 +11,10 @@ internal sealed class Mix
     private readonly int _paint;
     private readonly Dictionary<(int Owner, bool Side), string> _bodies = [];
     private readonly List<LocalizedText>[] _notes;
+    private readonly List<DrawnMotif> _motifs = [];
     private School Lead => _schools[0];
     private int LastPartner => _schools.Count - 1;
     private bool Natural => _options.Style == PatternStyle.Natural;
-    private bool Calm => _options.Calm >= 0.5;
 
     private Mix(IReadOnlyList<School> schools, string name, PatternOptions options)
     {
@@ -34,18 +34,24 @@ internal sealed class Mix
         var layout = mix.Frame(12, 6);
         for (var i = 0; i < schools.Count; i++)
             mix._scene.Notes.Add(Labels.Credit(schools[i], mix._notes[i]));
-        return mix._scene.Finish(layout, schools);
+        return mix._scene.Finish(layout, schools, [.. mix._motifs]);
     }
 
     private string Body(int owner, bool side)
     {
         var key = _schools[owner];
-        var design = owner == 0 ? _scene.Design : Design.Choose(key, _name, Calm, _options.Figure);
+        var design = owner == 0 ? _scene.Design : Design.Choose(key, _name, _options);
+        var motif = side ? design.Side : design.Main;
+        var drawn = new DrawnMotif(key, motif + 1);
+        if (!_motifs.Contains(drawn))
+        {
+            if (side) _motifs.Add(drawn);
+            else _motifs.Insert(owner, drawn);
+        }
         var notes = _notes[owner];
         if (Natural && !key.Art.Whole)
             return Painted.DrawMotif(key, _name, design, _options, notes, side);
 
-        var motif = side ? design.Side : design.Main;
         Labels.Abstract(notes, key, motif);
         var body = Abstract.Tile(key, motif, _options.EffectiveRoundness, _options.Calm, Natural);
         var paint = _scene.Paints[_paint];

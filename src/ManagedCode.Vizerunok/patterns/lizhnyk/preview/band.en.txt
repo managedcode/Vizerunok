@@ -5,20 +5,20 @@ Yavoriv weavers began making patterned blankets in the late 19th and early 20th 
 Thick sheep's wool yarn is woven on a hand loom, then the blanket is beaten for hours by falling water in a wooden tub until it becomes dense and fluffy.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Medallions with white combed edges stand in rows on black wool. Small diamonds and crosses fill the dark field between them.
-Klyntsi (wedges). Rows of comb-edged wedges point up and down, each with a light line and a gold middle. Belts of short slanting steps and thin stripes run between the rows.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Ochkatyi (with little eyes). Diamonds with a toothed black outline and a little eye in the middle hang in upright chains. Smaller bright diamonds sit in the gaps between the chains.
+Veselkovyi (rainbow). Three narrow upright zigzags in red, gold, white and green run over black wool. Their white edges are toothed like a comb, and small diamonds sit in the bends.
+Klyntsi (wedges). Rows of comb-edged wedges point up and down, each with a light line and a gold middle. Belts of short slanting steps and thin stripes run between the rows.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #f3ede2, the main colours are #2a2624 and #d62828, with #48a562 for accents and #f1a432 for outlines.
-Lightness adjusted for visibility #2f8f4e → #48a562, #d98e04 → #f1a432.
+On #f3ede2, the main colours are #2a2624 and #bb0012, with #2f8f4e for accents and #dc910f for outlines.
+Lightness adjusted for visibility #d62828 → #bb0012, #d98e04 → #dc910f.
 Traditional palette · Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours. The photos we drew from are black and white, so we chose the shades ourselves.
-Colour check in five views passed. Minimum contrast 12.83∶1, minimum OKLab distance 0.083.
+Colour check in five views passed. Minimum contrast 12.83∶1, minimum OKLab distance 0.081.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school lizhnyk --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school lizhnyk --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://nz.lviv.ua/archiv/2018-5/6.pdf

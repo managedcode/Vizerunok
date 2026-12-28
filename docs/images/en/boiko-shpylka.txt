@@ -1,0 +1,25 @@
+“Lviv” · Boiko eggs drawn with a pin
+Historical pattern · Sambir, Turka and Drohobych with the villages around them
+
+The Lviv museum has pin-drawn eggs of this year from the Boiko region. One from Sambir county has upright rows of bird signs. Mykhailo Skoryk wrote that such an egg seems to turn and move. The Boiko pysanka tradition, pin included, was put on the national heritage list.
+The round head of a pin is dipped in hot wax and touched to the egg. Then it is pulled aside, and the drop gets a tail. After that the egg goes into dye.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Roses. Two bent drops meet at the tips and make one petal. Eight petals make a rose, and white roses stand beside coloured ones.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #33224f, the main colours are #fbf0d6 and #e4502f, with #e4502f for accents and #fbf0d6 for outlines.
+Traditional palette · Most eggs have one colour of drops on onion brown. There are also red, violet and mustard ones. An egg from Drohobych county has white and red drops on violet.
+Colour check in five views passed. Minimum contrast 12.21∶1, minimum OKLab distance 0.292.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school boiko-shpylka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nz.lviv.ua/archiv/2024-5/24.pdf
+https://dyvys.info/2025/04/18/pysankarstvo-na-bojkivshhyni/
+https://pysanky.info/Drop-Pull/Drop-Pull.html
+https://pysanky.info/Boiko/Skoryk.html
+https://www.kmu.gov.ua/news/mkip-vneslo-tradytsiiu-stvorennia-boikivskoi-pysanky-do-natspereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny
+https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0

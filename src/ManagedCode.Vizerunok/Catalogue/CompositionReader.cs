@@ -11,6 +11,16 @@ internal sealed partial class PatternReader
         if (root.Has("layout"))
             root["layout"].Only("arrangement", "repeatVariety", "bandVariety", "band", "rays", "close", "edgeToEdge",
                 "checks", "pairs", "pairFirst", "focus", "calm", "central", "sharp", "side", "woven", "outlined");
+        // Older files still declare these fields. Validate them on input, but
+        // the size and rhythm now come from the selected composition plan.
+        settings.Optional("arrangement")?.EnumValue<PatternArrangement>();
+        settings.Optional("repeatVariety")?.Int(1, 4);
+        settings.Optional("bandVariety")?.Int(1, 4);
+        settings.Optional("band")?.OneOf("chevrons", "collar", "sea");
+        settings.Optional("rays")?.OneOf("carved", "wedges");
+        foreach (var flag in new[] { "close", "edgeToEdge", "checks", "pairs", "pairFirst" })
+            settings.Flag(flag);
+
         var all = Enumerable.Range(0, motifs.Length).ToArray();
         int[] Indices(Field f)
         {
@@ -52,11 +62,7 @@ internal sealed partial class PatternReader
             Side = settings.Flag("side"),
             Woven = settings.Flag("woven"),
             Outlined = settings.Flag("outlined"),
-            Layout = new(settings.Optional("arrangement")?.EnumValue<PatternArrangement>() ?? PatternArrangement.Mirror,
-                settings.Optional("repeatVariety")?.Int(1, 4) ?? 2, settings.Optional("bandVariety")?.Int(1, 4),
-                settings.Optional("band")?.OneOf("chevrons", "collar", "sea"), settings.Optional("rays")?.OneOf("carved", "wedges"),
-                settings.Flag("close"), settings.Flag("edgeToEdge"), settings.Flag("checks"), settings.Flag("pairs"),
-                settings.Flag("pairFirst"), focus),
+            Focus = focus,
         };
     }
 

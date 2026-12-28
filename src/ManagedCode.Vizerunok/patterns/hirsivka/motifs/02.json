@@ -5,6 +5,7 @@
     "uk": "Крилаті дракони стоять дибки з випущеними пазурами й закрученим язиком. Біля ніг у них малий ромбик."
   },
   "figure": "Any",
+  "subject": "Animals",
   "sources": ["item"],
   "provenance": {
     "kind": "interpretation",

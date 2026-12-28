@@ -5,6 +5,7 @@
     "uk": "Ряди чорних зубчастих ромбів із білим оком стоять у ламаних білих кільцях. Між рядами йдуть білі зубчики й тонка чорна лінія."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["item"],
   "provenance": {
     "kind": "interpretation",

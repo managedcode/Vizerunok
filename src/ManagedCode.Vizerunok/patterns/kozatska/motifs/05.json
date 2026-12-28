@@ -5,6 +5,7 @@
     "uk": "Ряди з манжета: трикутники між скісними гребінцями, чорна зубчаста лінія та малі червоні ромби із сірими хрестиками."
   },
   "figure": "Any",
+  "subject": "Geometric",
   "sources": ["detail", "item"],
   "provenance": {
     "kind": "interpretation",

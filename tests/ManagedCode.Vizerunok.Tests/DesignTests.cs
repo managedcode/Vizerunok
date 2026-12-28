@@ -56,7 +56,7 @@ public sealed class DesignTests
     }
 
     [Test]
-    public async Task StyleColorAndSizeDoNotRedrawLots()
+    public async Task StyleAndColorDoNotChangeTheMotifSelection()
     {
         foreach (var calm in new[] { 0, 0.49, 0.5, 1 })
         {
@@ -75,7 +75,8 @@ public sealed class DesignTests
                         Color = "#002244",
                     });
                     await Assert.That(p.School).IsEqualTo(standard.School);
-                    await Assert.That(p.Drawing.Design).IsEqualTo(standard.Drawing.Design);
+                    var sameShape = PatternGenerator.Generate("Мальва", new() { Calm = calm, Shape = shape });
+                    await Assert.That(p.Motifs.SequenceEqual(sameShape.Motifs)).IsTrue();
                 }
             }
         }
@@ -106,37 +107,6 @@ public sealed class DesignTests
                 var middle = Abstract.Tile(key, i, 0.5, 0);
                 await Assert.That(middle).Contains("Q");
                 await Assert.That(Abstract.Tile(key, i, 0.51, 0)).IsNotEqualTo(middle);
-            }
-        }
-    }
-
-    [Test]
-    public async Task MedallionCornersAreReflectionsAndCannotBeRotationOnly()
-    {
-        foreach (var school in Schools.All)
-        {
-            foreach (var calm in new[] { 0, 0.6 })
-            {
-                var pattern = PatternGenerator.Generate("Лада", new()
-                {
-                    School = school.Key,
-                    Shape = PatternShape.Cover,
-                    Scheme = PatternScheme.Medallion,
-                    Calm = calm,
-                });
-                var root = XElement.Parse(pattern.Svg);
-                var corners = root.Elements(root.Name.Namespace + "use").Where(use =>
-                    new[] { "12 12", "60 12", "12 60", "60 60" }.Any(x =>
-                        use.Attribute("transform")!.Value.StartsWith($"translate({x})", StringComparison.Ordinal))).ToArray();
-                await Assert.That(corners.Length).IsEqualTo(4);
-                await Assert.That(corners.Select(x => x.Attribute("href")!.Value).Distinct().Count()).IsEqualTo(1);
-                foreach (var corner in corners)
-                {
-                    var transform = corner.Attribute("transform")!.Value;
-                    await Assert.That(transform).DoesNotContain("rotate");
-                    await Assert.That(transform.Contains("scale(-", StringComparison.Ordinal))
-                        .IsEqualTo(transform.StartsWith("translate(60 ", StringComparison.Ordinal));
-                }
             }
         }
     }

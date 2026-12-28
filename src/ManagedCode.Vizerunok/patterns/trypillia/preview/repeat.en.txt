@@ -5,9 +5,8 @@ The village of Trypillia in Kyiv oblast gave the culture its name. The five shap
 Painted pottery, redrawn here after published diagrams.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
 Two lines, dark and red, wind together into a spiral and run on to the next one.
-Loops of four thin lines face away from each other, each around a spot.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -16,7 +15,7 @@ Traditional palette · The plate is monochrome. The screen colours are modern ch
 Colour check in five views passed. Minimum contrast 6.71∶1, minimum OKLab distance 0.157.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school trypillia --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school trypillia --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm

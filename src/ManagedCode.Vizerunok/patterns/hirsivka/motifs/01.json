@@ -5,6 +5,7 @@
     "uk": "Ромби з тонким хвилястим краєм, у кожному квітка й чотири круглі вічка. Між ними картаті ромбики та дрібні хрестики."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["item"],
   "provenance": {
     "kind": "interpretation",

@@ -5,19 +5,18 @@ Volodymyr Yastrebov, a teacher in Yelysavethrad, began to collect pysanky with h
 Lines are drawn on the egg with melted wax, then the egg goes into dye. Wax keeps the colour below it. Green can be put on with a small brush.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Soiashnyk (sunflower). Long petals, red and yellow by turns, spread from a round middle with seeds. Egg no. 788 with this name comes from the village of Katerynivka in the former Ananiv county.
-Klenovyi lyst (maple leaf). Red waves with hooked ends bend over toothed maple leaves, first up, then down from the white middle line. Egg no. 789 with this name comes from the village of Katerynivka in the former Ananiv county.
 Zastuptsi (little spades). Crosses with arms like spades stand in a white net. One is black on red, the next is red on black. Egg no. 823 with this name comes from the village of Sofiivka in the former Yelysavethrad county.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #19171a, the main colours are #f8f0dd and #c02b22, with #ecb02f for accents and #5e9a47 for outlines.
 Traditional palette · The ground is black or red. The figures are red, yellow and green with white outlines.
-Colour check in five views passed. Minimum contrast 15.52∶1, minimum OKLab distance 0.086.
+Colour check in five views passed. Minimum contrast 15.52∶1, minimum OKLab distance 0.168.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school kherson-pysanka --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school kherson-pysanka --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf

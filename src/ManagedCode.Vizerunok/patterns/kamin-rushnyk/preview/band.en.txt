@@ -5,19 +5,18 @@ A towel from Vorokomle was woven around 1901–1915 from white, red and black li
 Linen and cotton are woven on a hand loom. The herringbone comes from the crossing of the threads. The flowers are picked by hand so that they show on both sides.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Romby (diamonds). White and grey diamonds. Some hold a flower of eight petals, others a small twig.
-Yalynka (little fir tree). Herringbone cloth crossed by red and black stripes of different widths. A pale wavy line runs along the broad one.
-A checked cloth of grey and white linen with dark and red stripes across it.
+A broad band of red and black flowers. Narrow stripes and a strip of herringbone lie below it.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #f4efe2, the main colours are #a52a2c and #8b7f6d, with #25211f for accents and #25211f for outlines.
 Traditional palette · White and grey linen with red and black. Many towels woven after the 1950s also have green, blue or yellow.
-Colour check in five views passed. Minimum contrast 5.37∶1, minimum OKLab distance 0.121.
+Colour check in five views passed. Minimum contrast 5.37∶1, minimum OKLab distance 0.155.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school kamin-rushnyk --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school kamin-rushnyk --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://kyiv.ua.museum-digital.org/object/2312?navlang=uk

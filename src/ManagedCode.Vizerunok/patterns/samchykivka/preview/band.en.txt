@@ -6,10 +6,9 @@ The painting is thought to have taken shape in the late 19th or early 20th centu
 Large toothed shapes that look a little like tapestry. The paint is laid flat, without soft changes of colour inside a stroke. Petals lie in layers, with fine lines, veins and dots on top.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Endless wave. A blue wave with a yellow core, a red flower in every bend, clusters of berries and small blue flowers.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Prickles. Red and blue pointed petals with yellow tongues stand on both sides of bands with white flowers.
-A layered flower: four red lobed petals with fine strokes and yellow tongues, blue petals over them and green leaves at the corners.
+Endless wave. A blue wave with a yellow core, a red flower in every bend, clusters of berries and small blue flowers.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -18,7 +17,7 @@ Traditional palette · Yellow, green, blue and red are the main colours. Violet,
 Colour check in five views passed. Minimum contrast 4.78∶1, minimum OKLab distance 0.090.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school samchykivka --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school samchykivka --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://dspace.vspu.edu.ua/bitstreams/abffad20-c3cc-4c1b-a764-e0625f1a571c/download

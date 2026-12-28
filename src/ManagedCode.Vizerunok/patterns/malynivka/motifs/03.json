@@ -5,6 +5,7 @@
     "uk": "Галузка з шестипелюстковою квіткою, пуп’янком на бічному стеблі, чорним листям і червоними кінчиками."
   },
   "figure": "Any",
+  "subject": "Plants",
   "sources": ["detail", "item"],
   "provenance": {
     "kind": "interpretation",

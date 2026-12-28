@@ -5,10 +5,9 @@ A toy-making school opened in Yavoriv in 1896. In the Yavoriv area the painted w
 Makers shape soft wood and paint the toy by hand.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 A long sprig runs from corner to corner, dark dotted leaves on one side and red ones on the other. Flowers fill the free corners.
-Sonechko (little sun). A solid red circle inside the rings, with a white flower on it. Pointed rays with white dots spread round it.
-Kolko (ring). Rings one inside another with rows of short red and green strokes. A small flower sits in the middle, dotted petals round it.
+Verbivka (willow twig). Bent stems with drop-shaped leaves grow from a pot. Round flowers bloom at their ends.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -18,7 +17,7 @@ Traditional palette · Red and green on a yellow ground, with white dots and dar
 Colour check in five views passed. Minimum contrast 7.23∶1, minimum OKLab distance 0.089.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school yavoriv --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school yavoriv --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727

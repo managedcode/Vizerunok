@@ -5,10 +5,9 @@ To lay out a ruzha, a carver draws a circle with a compass and divides it into f
 Carvers cut triangular notches and fill the spaces between them with close parallel strokes.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Ruzha (rosette). Petals drawn with a compass form a net of small rosettes inside two circles.
-Drabynky (little ladders). Ladders with close rungs run beside leafy stems.
-Ilchaste pysmo (fine hatching). Short parallel cuts line the sides of a rhombus around a flower.
+Zubtsi (teeth). Two rings of thin teeth, each with a round head.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +16,7 @@ Traditional palette · The red-brown wood and dark cuts follow a chest in the Iv
 Colour check in five views passed. Minimum contrast 7.11∶1, minimum OKLab distance 0.138.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school rizba --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school rizba --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://nz.lviv.ua/archiv/2012-1/13.pdf

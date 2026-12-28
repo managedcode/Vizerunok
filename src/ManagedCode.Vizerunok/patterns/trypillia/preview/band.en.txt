@@ -5,9 +5,9 @@ The village of Trypillia in Kyiv oblast gave the culture its name. The five shap
 Painted pottery, redrawn here after published diagrams.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Two lines, dark and red, wind together into a spiral and run on to the next one.
-Loops of four thin lines face away from each other, each around a spot.
+A light double scroll on a dark field, with nested pointed ovals on either side.
 Three rings of different width hold a circle filled with wavy slanted stripes.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
@@ -17,7 +17,7 @@ Traditional palette · The plate is monochrome. The screen colours are modern ch
 Colour check in five views passed. Minimum contrast 6.71∶1, minimum OKLab distance 0.157.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school trypillia --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school trypillia --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm

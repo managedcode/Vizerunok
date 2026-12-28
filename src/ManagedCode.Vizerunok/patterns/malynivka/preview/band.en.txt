@@ -5,10 +5,9 @@ Photo 19 groups shirts from three villages. The caption dates those from Chubari
 Cross-stitch on homespun cloth.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Upright bouquet with a large open bud on a black stem, curled side sprigs and toothed leaves. Small three-petalled sprigs stand between the bouquets.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Black S-shaped scroll with coiled ends and a red vein, a red leaf above and below, dotted edges.
-Red roses with black veins stand in two rows, with crossed black twigs between them.
+A wavy black stem with red roses and leaves on thin stalks, between red toothed edges with black tips.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +16,7 @@ Traditional palette · Red and black on pale cloth.
 Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.184.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school malynivka --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school malynivka --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0

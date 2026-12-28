@@ -5,6 +5,7 @@
     "uk": "Уставка: ромби із завитком з одного боку й гребінцем з другого, щоразу перевернуті. Між смугами зубчики, по краях ялинки."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["flower"],
   "provenance": {
     "kind": "interpretation",

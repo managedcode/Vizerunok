@@ -5,10 +5,10 @@ In the late 19th century Yavoriv hapt was called the “glorious yavorivka”. T
 Satin stitch, locally hapt, fills the flowers, and stem stitch draws the twigs. Older patterns were worked in back stitch, cross-stitch and nyzynka.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-The cloth is divided into squares by cross-stitched lines. A rose or a sprig of blue berries fills each one.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Sosonky (little pines). Little pines in rows, with stars and a fine broken line between them.
+Red teeth face each other, with small lozenges between them. Little hearts stand in a row beyond.
 Kytets (nosegay). A nosegay with a rose on top, buds and blue flowers on bending twigs.
-Ruzha (rose). A wide-open red rose with yellow inner petals. Four buds, leaves and berries spread round it, with blue flowers at the corners.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -18,7 +18,7 @@ Traditional palette · Red often leads, with yellow, green and blue beside it. T
 Colour check in five views passed. Minimum contrast 4.47∶1, minimum OKLab distance 0.083.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school yavoriv-hapt --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school yavoriv-hapt --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0

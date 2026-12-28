@@ -5,20 +5,19 @@ Carpet T-233 is 440 cm long. At the top a woman treats soldiers to food, and the
 These are flat carpets without pile. They were woven row by row on a horizontal loom, from homemade woollen thread, some with hemp. Wide ones were sewn from two or three strips.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Bezkonechnyk (endless line). A wavy stem runs along a dark border. Red and light flowers hang on it in turn, with toothed leaves beside them.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+A peacock sits on top of a flowering stem that grows from a jug. The stems stand in light and dark strips.
 Toothed diamonds stand in columns, one inside another. The neighbouring column is shifted by half a step.
-Riders in tall hats go one after another. Under them runs a dark band with flowers and small trees.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #e3c88d, the main colours are #a8322b and #231f29, with #828047 for accents and #6ea09e for outlines.
-Lightness adjusted for visibility #7f7d44 → #828047, #4d7f7d → #6ea09e.
+On #e3c88d, the main colours are #a8322b and #231f29, with #828047 for accents and #3c6d6c for outlines.
+Lightness adjusted for visibility #7f7d44 → #828047, #4d7f7d → #3c6d6c.
 Traditional palette · The background is sandy or almost black. On it are red, olive, grey-blue and dark blue. The old carpets also have a faded lilac and a rosy tone, which we left out.
 Colour check in five views passed. Minimum contrast 3.66∶1, minimum OKLab distance 0.085.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school podil-zalavnyk --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school podil-zalavnyk --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%9E%D0%BB%D1%8C%D0%B3%D0%BE%D0%BF%D1%96%D0%BB%D1%8C_(%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%B0_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C)

@@ -5,10 +5,10 @@ The oldest shirt of the Baba Yelka ethnolab comes from Tsvitne. It belonged to a
 Small cross-stitch, gathers and little stitched teeth. The hem is cutwork.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Bunches of grapes made of red and black berries hang under a carved leaf. Thin tendrils curl between them.
-Straight sprigs with berries on thin branches and a pair of large leaves below. The rows are shifted by half a step.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Thin lines and red dots divide the cloth into diamonds. In each is a cross of four twigs with berries and leaves.
+Yellow openwork windows form stepped diamonds. Black stars stand between them, and a ladder of thread runs along the edge.
+Bunches of grapes made of red and black berries hang under a carved leaf. Thin tendrils curl between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +17,7 @@ Traditional palette · Shirts of the region most often join red with black or gr
 Colour check in five views passed. Minimum contrast 6.04∶1, minimum OKLab distance 0.156.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school tsvitne --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school tsvitne --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%A6%D0%B2%D1%96%D1%82%D0%BD%D0%B5

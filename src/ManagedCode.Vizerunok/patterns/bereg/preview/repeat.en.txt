@@ -5,9 +5,8 @@ The regional association describes red and blue or red and black embroidery on t
 Weavers pick out patterns in bands. Some of the same plant motifs also appear in cross-stitch.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
 Four hearts with flowers inside form a square rosette, and split leaves point to the corners.
-Flowers with eight outlined petals alternate with small rhombic flowers between two chains of loops.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -16,7 +15,7 @@ Traditional palette · Red and blue are the oldest pairing reported by the museu
 Colour check in five views passed. Minimum contrast 5.04∶1, minimum OKLab distance 0.104.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school bereg --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school bereg --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/

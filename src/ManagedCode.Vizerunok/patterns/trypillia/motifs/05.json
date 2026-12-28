@@ -5,6 +5,7 @@
     "uk": "Гострі овали вкладено один в один, довкола них вигинаються пучки дуг."
   },
   "figure": "Any",
+  "subject": "Geometric",
   "sources": ["object2", "object1", "paper"],
   "provenance": {
     "kind": "interpretation",

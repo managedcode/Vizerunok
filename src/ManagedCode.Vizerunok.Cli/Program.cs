@@ -29,7 +29,7 @@ internal static class Program
         var shape = new Option<string>("--shape").AcceptOnlyFromAmong("tile", "card", "cover", "strip");
         var scheme = new Option<string>("--scheme") { Description = "Square structure (cards and strips use bands or repeat)." }
             .AcceptOnlyFromAmong("repeat", "bands", "medallion", "radial", "axis");
-        var grid = new Option<int?>("--grid") { HelpName = "1|2|3|4|6|8", Description = "Cells on the short side. A grid alone repeats a square." };
+        var grid = new Option<int?>("--grid") { HelpName = "1|2|3|4|6|8", Description = "Main tiles across. A grid alone repeats a square." };
         var variety = new Option<int?>("--variety") { HelpName = "1..4", Description = "Maximum motifs, at least one per school." };
         var arrangement = new Option<string>("--arrangement") { Description = "Repeat only. Use straight on odd grids." }
             .AcceptOnlyFromAmong("straight", "checkerboard", "brick", "mirror");
@@ -37,6 +37,12 @@ internal static class Program
         {
             Description = "Match the motifs to a figure (default any). A named school with no match keeps its own motifs.",
         }.AcceptOnlyFromAmong("any", "round", "square", "triangular");
+        var subject = new Option<string>("--subject") { Description = "What the main motif shows." }
+            .AcceptOnlyFromAmong("any", "geometric", "plants", "animals", "things");
+        var mix = new Option<string>("--mix") { Description = "One school, a historical blend or a free fantasy." }
+            .AcceptOnlyFromAmong("one", "blend", "free");
+        var styles = new Option<int?>("--styles") { HelpName = "2|3", Description = "Schools in an automatic blend." };
+        var invent = new Option<bool?>("--invent") { Description = "Try mirrored pieces of motifs. Use false to keep every motif whole." };
         var theme = new Option<string>("--theme")
         {
             Description = string.Join(", ", Enum.GetValues<PatternTheme>().Select(Key)),
@@ -60,10 +66,12 @@ internal static class Program
 
         const string Example = "vizerunok generate Lviv --shape cover --scheme repeat --grid 4 --variety 2 --arrangement brick";
         var generate = new Command("generate", "Draw a pattern for each name. Example: " + Example)
-            { names, school, shape, scheme, grid, variety, arrangement, figure, style, roundness, calm, theme, color, harmony, ground, css, language, output };
+            { names, school, shape, scheme, grid, variety, arrangement, figure, subject, mix, styles, invent, style, roundness, calm, theme, color, harmony, ground, css, language, output };
+        var surprise = new Command("surprise", "Draw a random numbered pattern. Defaults to a cover.")
+            { school, shape, scheme, grid, variety, arrangement, figure, subject, mix, styles, invent, style, roundness, calm, theme, color, harmony, ground, css, language, output };
         var badge = new Command("badge", "Draw a badge with an optional value")
-            { label, value, school, shape, scheme, grid, variety, arrangement, figure, style, roundness, calm, theme, color, harmony, ground, css, language, output };
-        var batch = new Command("batch", "Read a JSON array from a file or stdin (-). Each item needs a name and accepts scheme, grid, variety and arrangement. Optional figure selects any, round, square or triangular motifs. Give neighbours the same group string to spread schools across names.")
+            { label, value, school, shape, scheme, grid, variety, arrangement, figure, subject, mix, styles, invent, style, roundness, calm, theme, color, harmony, ground, css, language, output };
+        var batch = new Command("batch", "Read a JSON array from a file or stdin (-). Each item needs a name and accepts subject, mix, styles, invent, scheme, grid, variety and arrangement. Optional figure selects any, round, square or triangular motifs. Give neighbours the same group string to spread schools across names.")
             { input, output, json, language };
         var group = new Option<PatternGroup?>("--group") { Description = "List just one pattern group." }
             .AcceptOnlyFromAmong("historical", "modern");
@@ -80,7 +88,7 @@ internal static class Program
         preview.SetAction(result => Contributions.Run(preview.Name, result.GetRequiredValue(target), stdout, stderr));
         tables.SetAction(_ => Contributions.Run(tables.Name, null, stdout, stderr));
         var root = new Command("vizerunok", "Give a name its own Ukrainian folk pattern. Example: " + Example)
-            { new HelpOption { Recursive = true }, new VersionOption(), generate, badge, batch, schools, palettes, check, validate, preview, tables };
+            { new HelpOption { Recursive = true }, new VersionOption(), generate, surprise, badge, batch, schools, palettes, check, validate, preview, tables };
 
         string? SchoolKeys(ParseResult result) =>
             result.GetValue(school) is { Length: > 0 } keys ? string.Join('+', keys) : null;
@@ -89,7 +97,8 @@ internal static class Program
             result.GetValue(theme), result.GetValue(color), result.GetValue(css), result.GetValue(style),
             Number(result.GetValue(roundness), "roundness"), Number(result.GetValue(calm), "calm") ?? 0, result.GetValue(figure),
             harmony: result.GetValue(harmony), ground: result.GetValue(ground),
-            scheme: result.GetValue(scheme), grid: result.GetValue(grid), variety: result.GetValue(variety), arrangement: result.GetValue(arrangement));
+            scheme: result.GetValue(scheme), grid: result.GetValue(grid), variety: result.GetValue(variety), arrangement: result.GetValue(arrangement),
+            subject: result.GetValue(subject), mix: result.GetValue(mix), styles: result.GetValue(styles), invent: result.GetValue(invent));
 
         generate.SetAction(result =>
         {
@@ -99,6 +108,12 @@ internal static class Program
             {
                 files.Write(PatternGenerator.Generate(name, options), result.GetValue(language));
             }
+        });
+        surprise.SetAction(result =>
+        {
+            var pattern = PatternGenerator.Surprise(Style(result));
+            new PictureFiles(result.GetValue(output) ?? ".").Write(pattern, result.GetValue(language));
+            stdout.WriteLine(pattern.Name);
         });
         badge.SetAction(result =>
         {
@@ -164,7 +179,8 @@ internal static class Program
     internal static PatternOptions Options(string? school, string? shape, string? theme, string? color, string? cssClass = null,
         string? style = null, double? roundness = null, double calm = 0, string? figure = null, string[]? schools = null,
         string? harmony = null, string? ground = null,
-        string? scheme = null, int? grid = null, int? variety = null, string? arrangement = null)
+        string? scheme = null, int? grid = null, int? variety = null, string? arrangement = null,
+        string? subject = null, string? mix = null, int? styles = null, bool? invent = null)
     {
         if (color is not null && (color.Length != 7 || color[0] != '#' || !color.Skip(1).All(char.IsAsciiHexDigit)))
         {
@@ -177,7 +193,7 @@ internal static class Program
             schools = school.Split('+');
             school = null;
         }
-        return new PatternOptions
+        var options = new PatternOptions
         {
             School = school,
             Schools = schools,
@@ -186,8 +202,10 @@ internal static class Program
             Variety = variety,
             Arrangement = arrangement is null ? null : Choice<PatternArrangement>(arrangement, "arrangement"),
             Figure = Choice<PatternFigure>(figure, "figure"),
-            Shape = Choice<PatternShape>(shape, "shape"),
-            Theme = PaletteChoice<PatternTheme>(theme, "theme"),
+            Subject = Choice<PatternSubject>(subject, "subject"),
+            Mix = Choice<PatternMix>(mix, "mix"),
+            Styles = styles,
+            Invent = invent,
             Harmony = harmony is null ? null : PaletteChoice<PaletteHarmony>(harmony, "harmony"),
             Ground = ground is null ? null : Choice<PaletteGround>(ground, "ground"),
             Style = Choice<PatternStyle>(style, "style"),
@@ -196,6 +214,8 @@ internal static class Program
             Color = color,
             CssClass = cssClass,
         };
+        if (shape is not null) options = options with { Shape = Choice<PatternShape>(shape, "shape") };
+        return theme is null ? options : options with { Theme = PaletteChoice<PatternTheme>(theme, "theme") };
     }
 
     internal static string Key<T>(T value) where T : struct, Enum =>

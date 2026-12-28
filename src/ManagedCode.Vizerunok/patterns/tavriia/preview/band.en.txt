@@ -6,10 +6,9 @@ In the 1950s the journalist Yevheniia Bondarenko travelled along the coast and b
 Thick paint mixed with lime was laid in short strokes with small wisps. The strokes have names: wave, little boat, little cloud, drop, hook. The ornament stays airy, with the light wall showing between the strokes.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Runner of waves. A row of rolling waves between two lines. Above and below run little boats, drops and small flowers.
-Swans on the waves. Two swans meet under a flower. Blue waves with ochre dots bend round every pair.
-Grapevine. Winding vines rise side by side. Bunches of grapes, leaves and tendrils fill every bend.
+Bouquet with grapes. A bush with a star flower on top, two buds, two bunches of grapes and red berries.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -19,7 +18,7 @@ Traditional palette · White, misty blue and many blues up to a very dark one. Y
 Colour check in five views passed. Minimum contrast 7.36∶1, minimum OKLab distance 0.091.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school tavriia --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school tavriia --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://repository.moippo.mk.ua/upload/18-05-22_20096986.pdf

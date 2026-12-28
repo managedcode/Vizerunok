@@ -5,6 +5,7 @@
     "uk": "Червоний зубчастий ромб із білим кільцем усередині, довкола біла вишивка, передана сірим."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["detail", "item"],
   "provenance": {
     "kind": "interpretation",

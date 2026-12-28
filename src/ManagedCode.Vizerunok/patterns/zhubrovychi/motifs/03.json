@@ -5,6 +5,7 @@
     "uk": "Світлі лінії креслять на червоному шестикутну фігуру з ромбиками всередині. Смугу замикають перервані чорні лінії."
   },
   "figure": "Any",
+  "subject": "Geometric",
   "sources": ["other"],
   "provenance": {
     "kind": "interpretation",

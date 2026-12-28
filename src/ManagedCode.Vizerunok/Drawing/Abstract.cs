@@ -2,16 +2,16 @@ namespace ManagedCode.Vizerunok.Drawing;
 
 internal static class Abstract
 {
-    private static readonly Cache<(Alphabet School, int Motif, double Round, double Calm, bool Natural), string> Tiles = new(1024);
+    private static readonly Cache<(Alphabet School, int Motif, double Round, double Calm, bool Natural, string Form, bool Split), string> Tiles = new(1024);
 
     internal static string Tile(string school, int index, double roundness, double calm, bool natural = false) =>
         Tile(Schools.Get(school), index, roundness, calm, natural);
 
-    internal static string Tile(School school, int index, double roundness, double calm, bool natural = false) =>
-        Tiles.Get((school.Art, index, roundness, calm, natural), static key =>
+    internal static string Tile(School school, int index, double roundness, double calm, bool natural = false, string form = "tile", bool split = false) =>
+        Tiles.Get((school.Art, index, roundness, calm, natural, form, split), static key =>
         {
-            var canvas = new Canvas(key.Round);
-            key.School.Draw[key.Motif].Render(canvas, key.Calm, key.Natural, key.School.Pen);
+            var canvas = new Canvas(key.Round) { SplitStitches = key.Split };
+            key.School.Draw[key.Motif].Render(canvas, key.Calm, key.Natural, key.School.Pen, key.Form);
             return canvas.Body();
         });
 

@@ -65,9 +65,9 @@ Tetiana Pata taught at the decorative painting school. The heritage portal dates
 1. [Petrykivka decorative painting (UNESCO ICH)](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>) — Heritage listing
 2. [Petrykivka painting](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>) — Overview and terminology
 3. [The history of Petrykivka decorative painting in the collection of the Dnipro National Historical Museum](<https://www.museum.dp.ua/uk/petrikovka/>) — The museum holds copies of wall paintings made in 1913.
-4. [Petrykivka painting · Authentic Ukraine](<https://authenticukraine.com.ua/blog/petrikivskij-rozpis>) — School opening in 1935
-5. [Petrykivka painting · Internet Encyclopedia of Ukraine](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPetrykivkapainting.htm>) — School opening in 1936 and freehand brushwork
-6. [Petrykivka in 1913 · petrykivka.org · sheets 1–10 · 1913](<https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/>) — Flower from a running border
+4. [Petrykivka painting, Ukrainian decorative painting of the 19th–21st centuries](<https://authenticukraine.com.ua/blog/petrikivskij-rozpis>) — School opening in 1935
+5. [Petrykivka painting](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPetrykivkapainting.htm>) — School opening in 1936 and freehand brushwork
+6. [Petrykivka in 1913. Drawings by Yevheniia Evenbakh](<https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/>) — Flower from a running border
 
 <a id="krolevets"></a>
 
@@ -204,7 +204,7 @@ The village of Trypillia in Kyiv oblast gave the culture its name. All five shap
 1. [Trypillia culture (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm>) — Historical and regional context
 2. [Ya. Yakovyshyna. Painted ornament on pottery of the Zalishchyky group of Trypillia (2012)](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>) — Regional history and technique
 3. [Trypillia culture](<https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0>) — Overview and terminology
-4. [T. Tkachuk · Contacts between Eneolithic cultures and their local groups](<https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4>) — Zalishchyky group chronology
+4. [Contacts of Eneolithic cultures and their local groups](<https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4>) — Zalishchyky group chronology
 5. [Ya. Yakovyshyna · MDAPV 16 (2012) · plate 8 · II.3 · p. 133](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11>) — Painted vessel, plate element
 
 <a id="podillia"></a>

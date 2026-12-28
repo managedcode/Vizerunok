@@ -5,6 +5,7 @@
     "uk": "Червоні восьмипелюсткові зірки з блакитним хрестиком стоять у сітці ромбів. Проміжки заповнюють дрібні червоно-блакитні квітки."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["object2", "early"],
   "provenance": {
     "kind": "interpretation",

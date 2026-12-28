@@ -5,6 +5,7 @@
     "uk": "З вази росте дерево. Три гілки увінчані ромбами із зубчиками, а внизу стоять дві чубаті птахи."
   },
   "figure": "Any",
+  "subject": "Animals",
   "sources": ["object1"],
   "provenance": {
     "kind": "interpretation",

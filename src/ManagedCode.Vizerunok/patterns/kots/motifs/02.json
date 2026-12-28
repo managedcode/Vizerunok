@@ -5,6 +5,7 @@
     "uk": "Край коца: картата смужка, червона смуга із зірками, біла лінія та квіти в сітці."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["motley", "s2"],
   "provenance": {
     "kind": "interpretation",

@@ -5,6 +5,7 @@
     "uk": "Гострі червоні пелюстки з білим вічком сходяться в прозору сітку. У її проміжках стоять дрібні червоно-чорні зірочки."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["object2", "early"],
   "provenance": {
     "kind": "interpretation",

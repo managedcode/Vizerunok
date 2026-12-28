@@ -5,9 +5,8 @@ The shirt from Sniatyn county is dated to about 1901–1915 and listed as festiv
 The Honchar Museum names dovbanka, nastyl and kuriachyi brid. For a dovbanka the embroiderer cuts one crossing of threads and stitches round the hole.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Rows of tiny eyelets cross and form rhombuses. A star or a small stitched rhombus sits in each one.
-Upright seams with openings run down the sleeve. Eyelets climb from them on slanting twigs.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+Several narrow rows lie one above another: teeth, eyelets and a chain of rhombuses. A thin red line frames them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -16,7 +15,7 @@ Traditional palette · White, unbleached and pale yellow. Thread rubbed with bee
 Colour check in five views passed. Minimum contrast 4.80∶1, minimum OKLab distance 0.085.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school sniatyn-white --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school sniatyn-white --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0

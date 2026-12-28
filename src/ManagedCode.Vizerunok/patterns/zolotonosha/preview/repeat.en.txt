@@ -5,9 +5,9 @@ KN-681 comes from the town. The second towel, KN-677, comes from Veremiivka in t
 Cotton thread fills the shapes with rushnyk stitches on hemp cloth.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Tall tree in a brick-patterned pot, with a big flower on top, paired side flowers and hanging berries.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
 Winding vine with three-lobed leaves and grapes between two stepped lines.
+Upright sprig with two star flowers, pointed leaves and hanging bunches of berries.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

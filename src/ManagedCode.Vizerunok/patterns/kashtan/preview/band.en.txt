@@ -7,9 +7,9 @@ The first mention of chestnuts in Kyiv dates from 1798–1799 and concerns garde
 Built of petals, thin stems, veins and dots. The ground shows through between them as a fine line.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders.
-A running branch with leaves, candles, small flowers and closed spiny shells.
-Tall candles of small flowers with yellow and red spots, with single sprigs between their tips.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges.
+A rosette of eight veined leaflets around a white flower, with small flowers on thin stalks.
+A red-brown nut lies in an open spiny shell, and sprigs with flowers fill the gaps.
 Chestnut leaves with seven veined leaflets alternate with candles of small white flowers.
 
 The style is natural, with roundness 0 and calm 0. The palette is the designer’s own.
@@ -19,7 +19,7 @@ Designer’s palette · White petals with yellow and red spots and green leaves 
 Colour check in five views passed. Minimum contrast 4.51∶1, minimum OKLab distance 0.094.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school kashtan --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school kashtan --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://plantdatabase.uconn.edu/detail.php?pid=37

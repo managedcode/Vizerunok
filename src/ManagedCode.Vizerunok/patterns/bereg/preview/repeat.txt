@@ -5,9 +5,8 @@
 Перебірні узори тчуть смугами. Деякі з тих самих рослинних мотивів вишивають хрестиком.
 
 Школу обрано вручну. Від імені залежать деталі композиції.
-Композиція — сітка з 4 × 4 клітинок, сусідні клітинки попарно віддзеркалено. Це вільна сучасна інтерпретація традиції.
+У кожній парі стовпчиків другий дзеркально відтворює перший. Це вільна сучасна інтерпретація традиції.
 Чотири серця з квітами всередині складають квадратну розету, у кути спрямоване розсічене листя.
-Квіти з вісьмома обведеними пелюстками чергуються з дрібними ромбічними між двома ланцюжками з петель.
 
 Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
 Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
@@ -16,7 +15,7 @@
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,04∶1, найменша відстань в OKLab — 0,104.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
-vizerunok generate --school bereg --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
+vizerunok generate --school bereg --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела
 https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/

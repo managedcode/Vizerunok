@@ -6,9 +6,9 @@ In the first third of the 20th century Kobolchyn had about 200 potters. That is 
 The potter rubs lines on the dry clay with something smooth and rolls a toothed wheel over it. During firing the chimney is closed, so the smoke turns the clay black. The rubbed lines stay shiny.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-A net of twisted wire, like the one that holds a mended pot together. Every opening shows a burnished curl.
-Long lines fan out from the top and cross into a net below. Fir twigs stand in the gaps.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Spiral. A long spiral winds to the middle of the bowl. Between its shining lines run the marks of a toothed wheel, and a looped line circles the rim.
+Three shining stripes stand upright. Ovals and long chains of hanging loops fill the space between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +17,7 @@ Traditional palette · Smoked clay ranges from deep black to metallic grey. The 
 Colour check in five views passed. Minimum contrast 8.83∶1, minimum OKLab distance 0.132.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school kobolchyn --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school kobolchyn --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://ethnology.ich.md/wp-content/uploads/3.Motili_REC.Vol_.31.2022-3.pdf

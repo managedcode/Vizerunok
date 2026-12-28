@@ -10,6 +10,7 @@
     "uk": "Восьмикутна зірка на ліченій сітці."
   },
   "figure": "Triangular",
+  "subject": "Geometric",
   "sources": ["s1"],
   "provenance": {
     "kind": "interpretation",

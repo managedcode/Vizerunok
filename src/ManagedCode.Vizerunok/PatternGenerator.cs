@@ -18,8 +18,17 @@ public static class PatternGenerator
         options ??= new();
         Validate(options);
         var normalized = NameKey.Normalize(name);
-        var schools = Schools.Requested(options) ?? [Schools.Choose(normalized, Schools.Matching(options.Figure))];
+        var schools = Schools.Requested(options) ?? Schools.Select(normalized, options);
         return Draw(name, normalized, schools, options, grouped: false);
+    }
+
+    /// <summary>Draws a numbered pattern. Pass its name and settings to Generate to repeat it.
+    /// Surprises default to a cover.</summary>
+    public static Pattern Surprise(PatternOptions? options = null)
+    {
+        options ??= new();
+        var number = System.Security.Cryptography.RandomNumberGenerator.GetInt32(1, 1_000_000_000);
+        return Generate(FormattableString.Invariant($"№ {number}"), options with { Shape = options.SelectedShape ?? PatternShape.Cover });
     }
 
     /// <summary>
@@ -46,7 +55,7 @@ public static class PatternGenerator
     internal static Pattern Draw(string name, string normalized, IReadOnlyList<School> schools, PatternOptions options, bool grouped)
     {
         var school = schools[0];
-        if (grouped || options.Roundness is null || options.Schools is not null)
+        if (grouped || options.Roundness is null || options.Schools is not null || schools.Count > 1)
         {
             options = options with
             {
@@ -55,6 +64,19 @@ public static class PatternGenerator
                     ? Array.AsReadOnly(schools.Select(s => s.Key).ToArray()) : null,
                 Roundness = options.EffectiveRoundness,
             };
+        }
+        if (options.PaletteSchool is not null) options = options with { PaletteSchool = null };
+        if (options.Mix == PatternMix.Free)
+        {
+            var seed = new Seed(school.Key + "/fantasy/" + normalized);
+            var invent = seed.Next(2) == 0;
+            options = options with { Invent = options.Invent ?? invent };
+            if (options.Color is null && !options.SelectedTheme.HasValue)
+            {
+                var choice = seed.Next(schools.Count > 1 ? 3 : 2);
+                if (choice == 1) options = options with { Theme = (PatternTheme)(1 + seed.Next(Enum.GetValues<PatternTheme>().Length - 1)) };
+                if (choice == 2) options = options with { PaletteSchool = schools[1 + seed.Next(schools.Count - 1)] };
+            }
         }
         options = Composition.Resolve(schools, normalized, options);
         var drawing = options.Style switch
@@ -86,6 +108,10 @@ public static class PatternGenerator
 
     private static void Validate(PatternOptions options)
     {
+        if (!Enum.IsDefined(options.Mix) || !Enum.IsDefined(options.Subject))
+            throw new ArgumentOutOfRangeException(nameof(options));
+        if (options.Styles is not (null or 2 or 3))
+            throw new ArgumentOutOfRangeException(nameof(options), "Styles must be 2 or 3.");
         if (options.Grid is not (null or 1 or 2 or 3 or 4 or 6 or 8))
             throw new ArgumentOutOfRangeException(nameof(options), "Grid must be 1, 2, 3, 4, 6 or 8.");
         if (options.Variety is < 1 or > 4)

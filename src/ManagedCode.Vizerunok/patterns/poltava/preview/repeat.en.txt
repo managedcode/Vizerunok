@@ -5,9 +5,10 @@ The library dates the Reshetylivka workshop to 1905. The historic shirt cited he
 White thread on white cloth, with five to seven techniques in one piece: satin stitch, drawn-thread work, cutwork and small eyelets.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Sleeve band: drawn-thread lines, a double zigzag with small satin leaves, cut windows and little flowers in its bends, and a row of sprigs above.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
 Four split petals with small windows at every crossing of a slanting dotted lattice, and four eyelets inside each lozenge.
+White sleeve: eyelet rosettes in angular frames grow one above another, with fir twigs at the sides and small sprigs between them.
+Sleeve band: drawn-thread lines, a double zigzag with small satin leaves, cut windows and little flowers in its bends, and a row of sprigs above.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -16,7 +17,7 @@ Traditional palette · White on white, sometimes with unbleached or ash-grey thr
 Colour check in five views passed. Minimum contrast 6.18∶1, minimum OKLab distance 0.184.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school poltava --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school poltava --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0

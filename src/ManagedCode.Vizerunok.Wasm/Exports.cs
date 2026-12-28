@@ -110,7 +110,10 @@ internal static unsafe class Exports
             Figure = Enum.Parse<PatternFigure>(args[4].GetString()!, true),
             Roundness = args[5].GetDouble(),
             Calm = args[6].GetDouble(),
-            Theme = Enum.Parse<PatternTheme>(args[7].GetString()!, true),
+            Mix = Choice<PatternMix>("mix") ?? PatternMix.One,
+            Styles = Number("styles"),
+            Subject = Choice<PatternSubject>("subject") ?? PatternSubject.Any,
+            Invent = extended && settings.TryGetProperty("invent", out var invent) ? invent.GetBoolean() : null,
             Color = color.Length == 0 ? null : color,
             Harmony = Choice<PaletteHarmony>("harmony"),
             Ground = Choice<PaletteGround>("ground"),
@@ -119,6 +122,8 @@ internal static unsafe class Exports
             Variety = Number("variety"),
             Arrangement = Choice<PatternArrangement>("arrangement"),
         };
+        if (args[7].GetString() is { Length: > 0 } theme)
+            options = options with { Theme = Enum.Parse<PatternTheme>(theme, true) };
         var art = Artwork.Draw(args[0].GetString()!, options, Language(args[9].GetBoolean()), shape == "badge");
         var pattern = art.Pattern;
         string[] fields = [art.Svg, pattern.School.Key, art.Text, .. pattern.Accessibility.Results.Select(result =>
@@ -128,6 +133,9 @@ internal static unsafe class Exports
         var resolved = pattern.Options;
         return [.. fields, resolved.Scheme.ToString()!.ToLowerInvariant(), FormattableString.Invariant($"{resolved.Grid}"),
             FormattableString.Invariant($"{resolved.Variety}"), resolved.Arrangement.ToString()!.ToLowerInvariant(),
+            string.Join(' ', pattern.Motifs.Select(m => FormattableString.Invariant($"{m.School.Key}/{m.Number}") +
+                (m.Offset is { } offset ? FormattableString.Invariant($"~{offset.X},{offset.Y}") : ""))),
+            pattern.IsSeamless ? "true" : "false",
             .. pattern.Schools.Select(s => s.Key)];
     }
 }

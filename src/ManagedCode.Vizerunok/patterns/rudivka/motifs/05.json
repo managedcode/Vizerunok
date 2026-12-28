@@ -5,6 +5,7 @@
     "uk": "Галузки вздовж шва. Обидві лінії й листки змінюють колір із червоного на синій."
   },
   "figure": "Any",
+  "subject": "Plants",
   "sources": ["item"],
   "provenance": {
     "kind": "interpretation",

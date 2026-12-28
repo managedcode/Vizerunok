@@ -5,8 +5,7 @@ Usein Bodaninskyi described the old kilims of the Bakhchysarai palace. They had 
 Women spun wool and wove smooth kilims without pile on a horizontal loom. Coloured threads turn back at the edge of each figure, so small slits remain there. Narrow strips were sewn together.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Gül (rose). A stepped rose lies in a dark cell with a white edge. Small toothed diamonds fill the blue field between the cells.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
 Köbek (navel, centre). A diamond with a toothed edge glows between two orange combs. Beside it runs a dark strip of small “thin waists”.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
@@ -17,7 +16,7 @@ Traditional palette · Dark blue, light blue, brown, yellow, orange and white, o
 Colour check in five views passed. Minimum contrast 3.10∶1, minimum OKLab distance 0.082.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school ornek-kilim --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school ornek-kilim --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://en.wikipedia.org/wiki/Dachne,_Sudak_Municipality

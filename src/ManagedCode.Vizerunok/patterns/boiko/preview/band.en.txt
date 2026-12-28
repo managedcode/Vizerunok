@@ -5,10 +5,9 @@ In the Boiko villages of the Rozhniativ and Dolyna areas, geometric designs in h
 Stitches are laid over small pleats of gathered cloth, so the seam holds the pleats and makes the pattern at the same time; the nyzynka stitch is also common.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Upright bands from a sleeve. Small stepped diamonds run in chains between thin upright lines, and fir-like twigs reach out over the cloth.
-A thin dark net from a shirt front. Each window holds a stepped frame and small bright squares set corner to corner, and the frames change colour.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Small red octagons with dark edges, two hearts in each meeting at a blue middle. White-edged flowers and checked rounds fill the gaps between them.
+The side border of a shirt front. Small striped fans open towards a dotted red line, with little dark triangles between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -18,7 +17,7 @@ Traditional palette · Mostly red, often with blue or black. The two older photo
 Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.087.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school boiko --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school boiko --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641

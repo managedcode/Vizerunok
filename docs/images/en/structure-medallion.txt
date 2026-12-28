@@ -5,10 +5,9 @@ In the 1930s the Reshetylivka workshop wove a nearly square carpet after a folk 
 Poltava weavers use kruhliannia, a comb weaving technique, for curving plant designs.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a central medallion with four matching corners inside a patterned frame. The drawing is a free modern interpretation of the tradition.
-Three stems rise from one root and open into round, bell and fan-shaped flowers.
-One great flower with rows of pointed petals fills the middle, small sprigs hang and climb beside it.
+A narrow border of square tiles frames the central medallion. The drawing is a free modern interpretation of the tradition.
 A winding stem with flowers, buds and leaves runs along the border.
+Three stems rise from one root and open into round, bell and fan-shaped flowers.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #1b3a5e, the main colours are #f0b745 and #cf4a30, with #fdf3dc for accents and #8dac67 for outlines.
@@ -17,7 +16,7 @@ Traditional palette · Dark brown or black grounds go with red, golden ochre, bl
 Colour check in five views passed. Minimum contrast 5.48∶1, minimum OKLab distance 0.086.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school kylym --scheme medallion --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school kylym --scheme medallion --grid 3 --variety 2 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm

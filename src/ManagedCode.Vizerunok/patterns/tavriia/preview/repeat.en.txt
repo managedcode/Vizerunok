@@ -6,17 +6,19 @@ In the 1950s the journalist Yevheniia Bondarenko travelled along the coast and b
 Thick paint mixed with lime was laid in short strokes with small wisps. The strokes have names: wave, little boat, little cloud, drop, hook. The ornament stays airy, with the light wall showing between the strokes.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with straight rows. The drawing is a free modern interpretation of the tradition.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
 Runner of waves. A row of rolling waves between two lines. Above and below run little boats, drops and small flowers.
+Bouquet with grapes. A bush with a star flower on top, two buds, two bunches of grapes and red berries.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #fcfaf3, the main colours are #23479c and #6db3e0, with #dfa433 for accents and #b5452b for outlines.
+On #fcfaf3, the main colours are #23479c and #6db3e0, with #fabe52 for accents and #b5452b for outlines.
+Lightness adjusted for visibility #dfa433 → #fabe52.
 Traditional palette · White, misty blue and many blues up to a very dark one. Yellow and red from clay appear only as small touches. The blue came from laundry blue or from the blue stone used in vineyards.
-Colour check in five views passed. Minimum contrast 7.36∶1, minimum OKLab distance 0.232.
+Colour check in five views passed. Minimum contrast 7.36∶1, minimum OKLab distance 0.091.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school tavriia --scheme repeat --grid 4 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school tavriia --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://repository.moippo.mk.ua/upload/18-05-22_20096986.pdf

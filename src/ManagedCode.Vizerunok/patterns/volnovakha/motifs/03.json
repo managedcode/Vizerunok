@@ -5,6 +5,7 @@
     "uk": "Ряди дрібних червоних квіток із чорними листочками, між ними сітка з тонких червоних ромбів."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["detail", "item"],
   "provenance": {
     "kind": "interpretation",

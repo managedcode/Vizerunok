@@ -7,6 +7,7 @@
     "uk": "Ромб із контрастною серединою."
   },
   "figure": "Square",
+  "subject": "Geometric",
   "sources": ["s1"],
   "provenance": {
     "kind": "interpretation",

@@ -5,8 +5,9 @@ In the late 17th century the potters of Dybyntsi and the villages around it had 
 The bowl was covered with white or red-ochre slip. The painter drew at once, without a pencil sketch, letting liquid clay run from a cow’s horn. First came the contour, then the colours, then the glaze.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Bunches of grapes and fan-shaped flowers hang on wandering stems with small leaves.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+A bird spreads its tail like a fan. A flower opens above its back, and combs run round the rim.
+Four large petals make a cross, and curled shoots grow between them. A light wavy line runs along the green rim, and short combs hang below it.
 A bent branch carries a tulip, fan flowers and a bunch of grapes. Such an uneven branch was often drawn on the bottom of a bowl.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
@@ -16,7 +17,7 @@ Traditional palette · Red ochre, green and yellow with a dark brown line on a w
 Colour check in five views passed. Minimum contrast 4.36∶1, minimum OKLab distance 0.166.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school dybyntsi --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school dybyntsi --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://honchar.org.ua/collections/detail/2269

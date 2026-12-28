@@ -2,129 +2,79 @@ namespace ManagedCode.Vizerunok.Drawing;
 
 internal sealed partial class Composition
 {
-    private LocalizedText Field()
+    // Walk back through the companions, e.g. A B C B for four rows.
+    private int Stripe(int index)
+    {
+        if (Count == 1) return 0;
+        var period = 2 * (Count - 1);
+        var position = index % period;
+        return Math.Min(position, period - position);
+    }
+
+    private void Field()
     {
         var step = 24d / Grid;
-        var columns = Length * Grid;
-        var arrangement = _options.Arrangement!.Value;
+        var columns = Width * Grid / 24;
+        var arrangement = _options.Arrangement;
+        var checker = arrangement == PatternArrangement.Checkerboard;
         for (var row = 0; row < Grid; row++)
         {
-            var brick = arrangement == PatternArrangement.Brick && row % 2 == 1;
+            var shifted = arrangement == PatternArrangement.Brick && row % 2 == 1;
+            var y = (row + 0.5) * step;
             for (var col = 0; col < columns; col++)
             {
-                var odd = col % 2 == 1;
-                var checker = arrangement == PatternArrangement.Checkerboard;
-                var mirror = arrangement == PatternArrangement.Mirror;
-                var alternate = checker ? (col + row) % 2 == 1 : mirror ? row % 2 == 1 : odd;
-                var role = Count switch
-                {
-                    1 => 0,
-                    2 when Grid == 3 => (col + row) % 3 == 0 ? 0 : 1,
-                    2 => alternate ? 1 : 0,
-                    _ when Grid == 3 => (col + row) % 3 == 0 ? 0 : Count == 4 && row == 1 && col % 3 == 1 ? 3 : (col + row) % 3,
-                    _ when Grid == 1 => col % (Count == 4 ? 6 : Count) % Count,
-                    _ when mirror && Grid >= 4 => row % 2 + 2 * ((Grid == 6 ? Math.Min(col % 6, 5 - col % 6) : col) / 2 % 2),
-                    _ => (alternate ? 1 : 0) + (mirror ? col : row) % 2 * 2,
-                };
-                if (role == Count) role = 0;
-                var close = Layout.Close;
-                var breadth = 0.85 + 0.02 * (_phase % 5);
-                var secondary = 0.68 - Calm * 0.12;
-                var size = step * (close && _schools.Count == 1 ? 0.99 : (checker ? !alternate : role == 0) ? breadth : secondary);
-                if (Layout.EdgeToEdge && Count == 1 && !checker && arrangement != PatternArrangement.Brick) size = step;
-                if (checker && alternate && (Count == 1 || role == 0)) size = step * 0.54;
-                var y = (row + 0.5) * step;
-                Place(role, (col + (brick ? 0 : 0.5)) * step, y, size, mirror && odd);
-                // The halves at x=0 and x=width are translations of the same stamp.
-                if (brick && col == 0) Place(role, Length * 24, y, size);
+                var role = checker ? (row + col) % Count : Stripe(Grid == 1 ? col : row);
+                var flip = checker ? Count == 1 && (row + col) % 2 == 1 :
+                    arrangement == PatternArrangement.Mirror && col % 2 == 1;
+                Place(role, (col + (shifted ? 0 : 0.5)) * step, y, step, flip);
+                if (shifted && col == 0) Place(role, Width, y, step);
             }
         }
-        var rule = arrangement switch
+
+        for (var row = 0; row <= Grid; row++)
         {
-            PatternArrangement.Brick => new LocalizedText("alternate rows shifted by half a cell", "кожен другий ряд зсунуто на пів клітинки"),
-            PatternArrangement.Mirror => new("neighbours reflected in pairs", "сусідні клітинки попарно віддзеркалено"),
-            PatternArrangement.Checkerboard => new("a checkerboard rhythm", "клітинки чергуються в шаховому порядку"),
-            _ => new("straight rows", "клітинки вишикувано в рівні ряди"),
+            if (checker || arrangement == PatternArrangement.Brick || Changes(row, Grid))
+                Horizontal(row * step);
+        }
+        if (checker || Grid == 1)
+        {
+            for (var col = 0; col <= columns; col++)
+                if (checker || Changes(col, columns)) Vertical(col * step);
+        }
+
+        bool Changes(int at, int length) => Stripe((at + length - 1) % length) != Stripe(at % length);
+    }
+
+    private void Rows()
+    {
+        const int A = 0, B = 1, C = 2;
+        ReadOnlySpan<(int Role, int Size)> bands = (Grid, Count >= 3) switch
+        {
+            (1, _) when Count == 1 => [(A, 24)],
+            (1 or 2, false) => [(B, 6), (A, 12), (B, 6)],
+            (1 or 2, true) => [(C, 3), (B, 3), (A, 12), (B, 3), (C, 3)],
+            (3, false) => [(B, 4), (A, 8), (A, 8), (B, 4)],
+            (3, true) => [(C, 4), (B, 4), (A, 8), (B, 4), (C, 4)],
+            (4, false) => [(B, 6), (A, 6), (A, 6), (B, 6)],
+            (4, true) => [(C, 3), (B, 3), (A, 6), (A, 6), (B, 3), (C, 3)],
+            (6, false) => [(B, 4), (A, 4), (A, 4), (A, 4), (A, 4), (B, 4)],
+            (6, true) => [(C, 4), (B, 4), (A, 4), (A, 4), (B, 4), (C, 4)],
+            (8, false) => [(B, 6), (A, 3), (A, 3), (A, 3), (A, 3), (B, 6)],
+            (8, true) => [(C, 3), (B, 6), (A, 3), (A, 3), (B, 6), (C, 3)],
+            _ => throw new InvalidOperationException(),
         };
-        return new($"a repeating grid of {columns} × {Grid} cells with {rule.English}",
-            $"сітка з {columns} × {Grid} клітинок, {rule.Ukrainian}");
-    }
-
-    private LocalizedText Rows()
-    {
-        if (CoastalScene) return Sea();
-        if (Length == 1 && Grid == 3 && _schools.Count == 1)
+        var top = 0;
+        for (var row = 0; row < bands.Length; row++)
         {
-            if (Layout.Band == "chevrons") return Chevrons();
-            if (Layout.Band == "collar" && Count == 1) return Collar();
-        }
-
-        if (Grid == 1)
-        {
-            // The card is one phrase. Six phrases close the long border.
-            var phrases = Length == 1 ? 1 : Length / 3;
-            var width = Length * 24d / phrases;
-            for (var i = 0; i < phrases; i++)
+            var (role, size) = bands[row];
+            if (row > 0 && (bands[row - 1].Size != size || Count > 1 && bands[row - 1].Role != role))
+                Horizontal(top);
+            for (var col = 0; col < Width / size; col++)
             {
-                var x = (i + 0.5) * width;
-                var size = Length == 1 ? 9 : 18;
-                Place(0, x, 12, size);
-                for (var side = -1; side <= 1; side += 2)
-                {
-                    Place(Count == 3 && side == 1 ? 2 : 1, x + width * (Count == 4 ? 0.28 : 0.31) * side, 12, size * (Count == 4 && Length == 1 ? 0.45 : 0.61), side == 1);
-                    if (Count == 4) Place(side < 0 ? 2 : 3, x + width * 0.44 * side, 12, width * 0.09, side == 1);
-                }
+                var alternate = role == A && Count == 4 && col % 2 == 1;
+                Place(alternate ? 3 : role, (col + 0.5) * size, top + size / 2d, size);
             }
-        }
-        else
-        {
-            var pitch = 24d / Grid;
-            for (var row = 0; row < Grid; row++)
-            {
-                var rank = Math.Min(row, Grid - row - 1);
-                var main = rank == (Grid - 1) / 2;
-                var cells = main ? Grid : Grid * 2;
-                var y = (row + 0.5) * pitch;
-                for (var i = 0; i < cells * Length; i++)
-                {
-                    var lane = i % cells;
-                    var middle = Math.Abs(lane * 2 + 1 - cells) < 2;
-                    var role = main ? middle || Count == 1 ? 0 : 1 :
-                        Count == 1 ? 0 : 1 + (Math.Min(lane, cells - 1 - lane) + rank + _phase) % (Count - 1);
-                    if (Grid == 2) role = (row * 2 + i % 2) % Count;
-                    var size = pitch * (main ? role == 0 ? 0.97 : 0.72 : 0.38);
-                    if (Grid == 2) size = pitch * (role == 0 ? 0.69 : 0.53);
-                    if (Grid == 3 && Length == 1)
-                    {
-                        y = main ? 12 : row == 0 ? 3.55 : 20.45;
-                        size = main ? middle ? 11.6 : 4.65 : 3.25;
-                    }
-                    var x = (i + 0.5) * 24 / cells;
-                    if (Grid == 3 && Length == 1 && main && !middle) x = lane == 0 ? 3 : 21;
-                    Place(role, x, y, size, lane >= (cells + 1) / 2);
-                }
-            }
-        }
-        for (var i = 0; i < Length; i++) Trim(Rails, 12 + i * 24);
-        return new("a horizontal band with a repeating centre between two narrow borders",
-            "горизонтальна смуга з повторюваними мотивами між двома вузькими облямівками");
-    }
-
-    private void Rails(Pen p)
-    {
-        var inset = Grid == 1 ? 1.15 : 2.4 / Grid;
-        foreach (var sign in new[] { -1, 1 })
-        {
-            var y = 12 + sign * (12 - inset);
-            p.Ribbon(Ink, y - 0.18, 0.36);
-            if (Grid == 3 && Length == 1 && Layout.Band != "chevrons")
-                p.Ribbon(Ink, 12 + sign * 6.35 - 0.12, 0.24);
-            if (Calm < 0.75 && Grid <= 4)
-            {
-                var ticks = 8 + 2 * (_phase % 4);
-                for (var i = 0; i < ticks; i++)
-                    p.Rhombus((i + _phase) % 2 == 0 ? Ink : "@2", 0.42, (i + 0.5) * 24 / ticks, y);
-            }
+            top += size;
         }
     }
 }

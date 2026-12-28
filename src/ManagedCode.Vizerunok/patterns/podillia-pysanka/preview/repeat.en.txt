@@ -5,9 +5,9 @@ Kulzhynskyi’s catalogue of the Skarzhynska collection is printed. The collecti
 Lines are drawn with melted wax and a small tool called a pysachok. Then the egg goes into dyes from light to dark. In Novyi Dashiv yellow dye was made from buckwheat chaff.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Hrabli z lystkamy (rakes with leaves). Rakes with teeth at both ends, and leaves on the handle. The catalogue shows this egg from the Nemyriv area on plate 17, no. 13.
-Ryba z hrebintsiamy (fish with combs). Fish with fine scales swim in rows. Their fins look like combs, and the belts have teeth too. The catalogue shows this egg from the Nemyriv area on plate 15, no. 4.
+The motifs alternate across each row and down each column, like squares on a chessboard. The drawing is a free modern interpretation of the tradition.
+Kachyni shyiky z hrabelkamy (ducks’ necks with little rakes). Ducks’ necks bend out in pairs from the middle, with a little rake between them. The catalogue shows this egg from the Nemyriv area on plate 18, no. 11.
+Vynohrad (grapes). A vine with bunches, leaves and thin tendrils climbs between toothed belts. The catalogue shows this egg from Trostianets on plate 20, no. 14.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -16,7 +16,7 @@ Traditional palette · Dark red, black, golden yellow and white, as on the eggs 
 Colour check in five views passed. Minimum contrast 7.93∶1, minimum OKLab distance 0.162.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school podillia-pysanka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school podillia-pysanka --scheme repeat --grid 4 --variety 2 --arrangement checkerboard --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208

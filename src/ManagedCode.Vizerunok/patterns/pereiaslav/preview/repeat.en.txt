@@ -5,9 +5,9 @@ The museum counts the years of use from 1880. The rushnyk was woven at home. The
 Plain weave with a pattern picked up by hand. In Pereiaslav people said the cloth was woven “pereborom”.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Rozha (rose). Rows of eight-petalled rosettes, under them small stars and lozenges, with a dotted line between the rows.
-Thin stepped branches cross into lozenges. A large rosette and a small one stand in them by turns, with slanting leaves and little squares around them.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+Kryvulky (zigzags). Zigzags along both edges, with a rosette, two small stars, a lozenge and two crosses between them.
+Bubny (diamonds). Narrow bands with two rows of small openwork lozenges linked by steps, under thin red stripes.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

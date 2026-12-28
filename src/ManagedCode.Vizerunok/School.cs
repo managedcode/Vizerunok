@@ -6,7 +6,7 @@ public sealed record School
     /// <summary>A stable key such as <c>petrykivka</c>.</summary>
     public required string Key { get; init; }
 
-    /// <summary>Only historical schools participate in automatic name selection.</summary>
+    /// <summary>The historical pool is used for automatic selection unless the mix is Free.</summary>
     public PatternGroup Group => Evidence?.Status == "modern" ? PatternGroup.Modern : PatternGroup.Historical;
 
     /// <summary>The schemes used for automatic covers from this school.</summary>

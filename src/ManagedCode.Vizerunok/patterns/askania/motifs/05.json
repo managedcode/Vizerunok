@@ -5,6 +5,7 @@
     "uk": "Кайма з хвилястим стеблом, тюльпанами у вигинах, ковилою та двома крайками з білих намистин."
   },
   "figure": "Any",
+  "subject": "Plants",
   "sources": ["tulip", "stipa"],
   "provenance": {
     "kind": "original",

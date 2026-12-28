@@ -5,8 +5,9 @@ About 26,000 kots rugs were made in Kharkiv. By 1879 the number had fallen to 4,
 Weavers tie long tufts of wool in rows and separate the rows with bands of plain weave.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with straight rows. The drawing is a free modern interpretation of the tradition.
-Sharp waves with small flowers between them run in rows, separated by motley bands.
+The motifs alternate across each row and down each column, like squares on a chessboard. The drawing is a free modern interpretation of the tradition.
+Flowers with split petals, yellow and white in turn, sit in a red and yellow net on green.
+The edge of a rug: checks, a red band with stars, a white line and flowers in a net.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -15,7 +16,7 @@ Traditional palette · Blue, red, white and green were the usual colours. The mo
 Colour check in five views passed. Minimum contrast 5.41∶1, minimum OKLab distance 0.080.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school kots --scheme repeat --grid 4 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school kots --scheme repeat --grid 4 --variety 2 --arrangement checkerboard --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://museum.kh.ua/doslidzhennia/publikatsii/481/

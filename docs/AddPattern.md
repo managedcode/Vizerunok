@@ -51,7 +51,7 @@ Write each fact in `en` and `uk` with its own `sources` list. Keep the English f
 | `description`, `history` | Explain what the ornament looks like. Give each historical fact a separate entry with `year` and sources. Use `null` for an undated account. |
 | `technique`, `usage` | Explain how a person made it, then name the object, the part decorated and how the design sits there. |
 | `colors`, `palettes` | Describe the documented colours in words. Choose screen equivalents for each role below. |
-| `schemes`, `schemeSources` | Choose the closest layouts and cite the objects or descriptions that informed the choice. Use `Bands` for strips, `Repeat` for a field, `Medallion` for a centre, `Radial` for rays or `Axis` for a design along a stem. |
+| `schemes`, `schemeSources` | Choose the closest layouts and cite the objects or descriptions that informed the choice. Use `Repeat` for a field, `Bands` for horizontal rows, `Medallion` for a centre in a narrow frame, `Radial` for a ring of twelve tiles or `Axis` for mirrored columns between side borders. |
 
 **What the ornament decorates.** For every status, choose one `acceptance.object` key from `shirts`, `rushnyky`, `carpets`, `runners`, `kerchiefs`, `belts`, `cloth`, `blankets`, `collars`, `pottery`, `wood`, `metal`, `eggs`, `walls`, `stoves`, `paper`, `facades` or `gingerbread`.
 
@@ -69,7 +69,7 @@ Keep at least five distinct files in `motifs/`. Name them `01.json`, `02.json` a
 
 - Use the local `name` as published, with transliteration and a short translation in English. If the source gives no name, remove `name` and write `"unnamed": true`. Describe the visible shapes in `description`. Add `meaning` only with published support and qualify it as “often read as”.
 - Choose `Round`, `Square` or `Triangular` for `figure` according to the overall shape. Use `Any` for an unclassified plant or bird.
-- After `figure` you may add `subject` to say what the motif depicts. Use exactly `Geometric`, `Plants`, `Animals` or `Things`. Omit the field if the subject is unknown.
+- Set the required `subject` to `Geometric`, `Plants`, `Animals` or `Things` according to what the motif shows. A round flower can have `"figure": "Round", "subject": "Plants"`. Only a request can use `Any` as a subject.
 - Put the supporting IDs in `sources` and copy one of their exact URLs into `provenance.url`. Use `interpretation` for your own rendering from a description, including the sample drawings here. Use `transcription` only after comparing the drawing directly with an object or plate. Supply `museum` and `inventory`, or `publication` and `plate`, plus bilingual `date` and `place` in `provenance`. Record any uncertain or damaged area honestly.
 - Only in a modern pattern, use `original` for a motif drawn for Vizerunok. Its cited `url` must document the subject of the drawing.
 - Set `pen` once in `pattern.json`. Counted work uses `stitch`, `weave` or `bead`. For drawn work choose `brush`, `glaze`, `carve`, `print`, `cut` or `wax`. The natural style uses this technique for the marks.
@@ -105,6 +105,8 @@ For `polygon` write pairs of horizontal and vertical positions around the edge. 
 
 **Replacing an older interpretation.** Keep the file position and any `term` index. Replace `drawing` and remove obsolete `versions`, `variants`, `choices`, `cutout` and `flatSmall` from that file. Update the description, sources and provenance. The exported versions preserve size, technique and calm settings. The choice lists select among the original natural variations. A simple grid or list of parts suffices for a new transcription. Three special parts calculate geometry as it changes. `spiral` takes width, centre, radius, turns, start angle and direction (1 or −1). `beads` takes an arc design number from 0 to 5. `wedges` takes an empty list and rounds adjoining wedges together.
 
+Try `vizerunok surprise --mix blend --styles 2 --subject plants`. One selects a single historical school and Blend selects two or three. Also try `vizerunok surprise --mix free --invent true`. Free allows modern schools, any scheme and checked palettes. Check that the story distinguishes mirrored fragments from whole motifs.
+
 ## 4. Check the folder and generate the pictures
 
 These commands read files directly. With an installed tool that includes these commands, `vizerunok validate patterns/my-key` is the short form of the first command.
@@ -117,7 +119,7 @@ dotnet run --project src/ManagedCode.Vizerunok.Cli -c Release --no-build -- tabl
 
 A failure gives the file and field. Fix it and repeat. Exit code 0 means the checks passed. Omit the folder after `validate` to check every entry. The colour check considers five kinds of colour vision. The tool can adjust inks to keep touching shapes legible.
 
-Open `preview/tile.svg`, `band.svg` and `repeat.svg`. Each has a Ukrainian `.txt` and an English `.en.txt`. Put four copies of the repeat in a two-by-two square and look at the joins. Regenerate after edits.
+Open `preview/tile.svg`, `band.svg` and `repeat.svg`. Each has a Ukrainian `.txt` and an English `.en.txt`. Lay out four copies of each band and repeat in a two-by-two square. Check that the motifs meet at both joins. A motif that reaches both side edges is a good candidate for a border. Check small tiles in both styles. Regenerate after edits.
 
 ## 5. Review and submit
 

@@ -1,0 +1,28 @@
+“Lviv” · Leaves on Sloboda pysanky
+Historical pattern · Ostroverkhivka near Chuhuiv
+
+The scholar Mykola Sumtsov showed 263 eggs at a public lecture in Kharkiv. People had sent them after he asked for them in 1889. Kulzhynskyi’s catalogue came out. It includes five eggs from Ostroverkhivka near Kharkiv, which Sumtsov had sent as drawings. More than a thousand eggs were in the Kharkiv museum before the Second World War. Only 429 were left after it. A museum study says that oak, ash and sycamore leaves are typical of Kharkiv eggs. The oak leaf is often read as a wish for a long life.
+Lines are drawn on the egg with melted wax, then the egg goes into dye. Wax keeps the colour below it, so the work goes from light dyes to dark ones.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Leaves in a curved net. Curved lines with small teeth make a net. An oak leaf, a tulip and ash leaves sit in its fields.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #4e1a1a, the main colours are #f6ebc9 and #e7b43a, with #d2682c for accents and #86aa55 for outlines.
+Traditional palette · Green is the main colour. There are also black and burgundy grounds, with white, yellow and red lines.
+Colour check in five views passed. Minimum contrast 11.35∶1, minimum OKLab distance 0.147.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school slobozhanska-pysanka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://museum.kh.ua/doslidzhennia/publikatsii/654/
+https://museum.kh.ua/doslidzhennia/publikatsii/704/
+https://www.pysanky.info/Patterns/Kharkiv.html
+https://radio.nakypilo.ua/slobozhanska-pysanka/
+https://dovkola.media/heohrafiia-ukrainskoi-pysanky/
+https://periodicals.karazin.ua/uahistory/article/view/23629
+https://uk.wikipedia.org/wiki/%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D1%85%D1%96%D0%B2%D0%BA%D0%B0_(%D0%A7%D1%83%D0%B3%D1%83%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)
+https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0

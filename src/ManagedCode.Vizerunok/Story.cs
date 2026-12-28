@@ -43,7 +43,13 @@ internal static class Story
         var selection = uk
             ? "За іменем і ключем кожної історичної школи програма обчислює число. Виграє школа з найбільшим числом."
             : "Each historical school gets a score based on its key and the name. The highest score wins.";
-        if (pattern.Schools.Count > 1)
+        if (options.Mix == PatternMix.Free)
+        {
+            selection = uk
+                ? "Це вільна фантазія, а не традиційний візерунок. Програма може поєднувати історичні й сучасні орнаменти та вільно обирати композицію."
+                : "This is a free fantasy, not a traditional pattern. The program can combine historical and modern ornaments in any layout.";
+        }
+        else if (pattern.Schools.Count > 1)
         {
             var partners = Join(pattern.Schools.Skip(1).Select(s => s.Title.In(language)).ToList(), uk);
             var traditional = options.Color is null && options.Theme == PatternTheme.Traditional;
@@ -65,13 +71,35 @@ internal static class Story
             selection = uk ? "Школу обрано вручну. Від імені залежать деталі композиції."
                            : "You chose the school. The name determines the details of the design.";
         }
+        else if (options.Subject != PatternSubject.Any)
+        {
+            selection = uk ? "Програма обрала за іменем історичну школу з потрібним мотивом."
+                           : "The name selected a historical school with the requested subject.";
+        }
         else if (options.Figure != PatternFigure.Any)
         {
             selection = uk ? "Спершу програма добирає історичні школи, які мають хоча б два мотиви потрібної форми. З них обирає ту, що отримала за іменем найбільше число."
                            : "Only historical schools with at least two motifs of the requested shape take part. The school with the highest score for this name wins.";
         }
         Line(selection);
-        if (options.Figure != PatternFigure.Any)
+        if (options.Subject != PatternSubject.Any)
+        {
+            var subject = options.Subject switch
+            {
+                PatternSubject.Plants => uk ? "рослини" : "plants",
+                PatternSubject.Animals => uk ? "тварини" : "animals",
+                PatternSubject.Things => uk ? "предмети" : "objects",
+                _ => uk ? "геометричні фігури" : "geometric shapes",
+            };
+            Line(uk ? $"Тема головного мотиву за запитом — {subject}." : $"You asked for a main motif showing {subject}.");
+            foreach (var entry in pattern.Schools.Where(s => s.Motifs.All(m => m.Subject != options.Subject)))
+                Line(uk ? $"«{entry.Title.Ukrainian}». У цієї школи таких немає, тож використано її власні мотиви."
+                        : $"{entry.Title.English}. This school has none, so the pattern keeps the school's own motifs.");
+        }
+        if (options.Figure != PatternFigure.Any && options.Subject != PatternSubject.Any)
+            Line(uk ? "Якщо форма й тема не збігаються, перевагу має тема."
+                    : "When no motif matches both the shape and the subject, the subject comes first.");
+        else if (options.Figure != PatternFigure.Any)
         {
             var figure = options.Figure switch
             {
@@ -93,10 +121,27 @@ internal static class Story
                     : $"You asked for {figure} motifs. " + (matches ? "This guides the choice of the main motif." : "This school has none, so the pattern keeps the school's own motifs."));
             }
         }
-        var composition = uk ? $"Композиція — {drawing.Layout.Ukrainian}." : $"The design takes the form of {drawing.Layout.English}.";
-        if (pattern.Schools.All(s => s.Group == PatternGroup.Historical))
+        var composition = options.Scheme.HasValue ? drawing.Layout.In(language)
+            : uk ? $"Композиція — {drawing.Layout.Ukrainian}." : $"The design takes the form of {drawing.Layout.English}.";
+        if (options.Mix != PatternMix.Free && pattern.Schools.All(s => s.Group == PatternGroup.Historical))
             composition += uk ? " Це вільна сучасна інтерпретація традиції." : " The drawing is a free modern interpretation of the tradition.";
         Line(composition);
+
+        if (options.Invent == true || options.Mix != PatternMix.One)
+        {
+            foreach (var motif in pattern.Motifs)
+            {
+                var title = motif.School.Title.In(language);
+                var number = motif.Number.ToString(CultureInfo.InvariantCulture);
+                var label = motif.Motif.Name?.In(language);
+                var source = label is null ? $"{title} № {number}" : $"{title} № {number} ({label})";
+                if (motif.Invented)
+                    Line(uk ? $"Цей мотив вигаданий: програма взяла шматок мотиву «{source}» і віддзеркалила його. У джерелах такого немає."
+                            : $"This motif is invented: the program took a piece of {source} and mirrored it. You will not find it in the sources.");
+                else
+                    Line(uk ? $"Мотив «{source}» використано цілком." : $"The pattern uses the whole motif from {source}.");
+            }
+        }
 
         var details = new List<string>();
         foreach (var note in drawing.Notes)
@@ -108,11 +153,13 @@ internal static class Story
         if (details.Count > 0) Line((uk ? "У візерунку є " : "Look for ") + Join(details, uk) + ".");
 
         Line();
-        var theme = Key(options.Theme);
+        var theme = options.Mix == PatternMix.Free && options.SelectedTheme is null ? "" : " --theme " + Key(options.Theme);
         var modern = school.Group == PatternGroup.Modern;
         var palette = options.Color is null ? ThemeName(options.Theme, uk) : (uk ? $"за кольором {options.Color}" : $"based on {options.Color}");
         if (modern && options.Color is null && options.Theme == PatternTheme.Traditional)
             palette = uk ? "авторська" : "the designer’s own";
+        if (options.PaletteSchool is { } partner)
+            palette = uk ? $"зі школи «{partner.Title.Ukrainian}»" : $"from {partner.Title.English}";
         var round = options.EffectiveRoundness.ToString("R", CultureInfo.InvariantCulture);
         var calm = options.Calm.ToString("R", CultureInfo.InvariantCulture);
         var natural = options.Style == PatternStyle.Natural;
@@ -139,8 +186,9 @@ internal static class Story
                 Line((uk ? "Для кращої видимості змінено світлоту " : "Lightness adjusted for visibility ") + string.Join(", ", changes) + ".");
             }
         }
-        var colorsLabel = modern ? (uk ? "Авторські барви" : "Designer’s palette") : (uk ? "Традиційні барви" : "Traditional palette");
-        Line(colorsLabel + " · " + school.Colors.In(language));
+        var colorSchool = options.PaletteSchool ?? school;
+        var colorsLabel = colorSchool.Group == PatternGroup.Modern ? (uk ? "Авторські барви" : "Designer’s palette") : (uk ? "Традиційні барви" : "Traditional palette");
+        Line(colorsLabel + " · " + colorSchool.Colors.In(language));
         var report = pattern.Accessibility;
         var contrast = report.Results.Min(r => r.ShapeContrast).ToString("F2", CultureInfo.InvariantCulture);
         var difference = report.Results.Min(r => r.ColorDifference).ToString("F3", CultureInfo.InvariantCulture);
@@ -154,6 +202,10 @@ internal static class Story
         var css = options.CssClass is null ? "" : " --css-class " + Quote(options.CssClass);
         var selected = options.School is null && options.Schools is null
             ? "" : " --school " + string.Join('+', pattern.Schools.Select(s => s.Key));
+        if (options.Mix != PatternMix.One) selected += " --mix " + Key(options.Mix);
+        if (options.Styles is { } styles) selected += FormattableString.Invariant($" --styles {styles}");
+        if (options.Subject != PatternSubject.Any) selected += " --subject " + Key(options.Subject);
+        if (options.Invent is { } invent) selected += invent ? " --invent true" : " --invent false";
         if (options.Figure != PatternFigure.Any) selected += " --figure " + options.Figure.ToString().ToLowerInvariant();
         if (options.Scheme is { } scheme)
         {
@@ -163,13 +215,59 @@ internal static class Story
         var command = badge is null ? "generate" : "badge";
         var shape = badge?.Shape ?? options.Shape;
         var value = badge?.Value is { } badgeValue ? " " + Quote(badgeValue) : "";
-        Line($"vizerunok {command}{selected} --shape {shape.ToString().ToLowerInvariant()} --style {(natural ? "natural" : "abstract")} --roundness {round} --calm {calm} --theme {theme}{color}{css} --language {language.ToString().ToLowerInvariant()} -- {Quote(pattern.Name)}{value}");
+        Line($"vizerunok {command}{selected} --shape {shape.ToString().ToLowerInvariant()} --style {(natural ? "natural" : "abstract")} --roundness {round} --calm {calm}{theme}{color}{css} --language {language.ToString().ToLowerInvariant()} -- {Quote(pattern.Name)}{value}");
         Line();
         Line(uk ? "Джерела" : "Sources");
         foreach (var source in pattern.Schools.SelectMany(s => s.Sources).Select(s => s.OriginalString).Distinct(StringComparer.Ordinal))
             Line(source);
         return story.ToString();
     }
+
+    internal static LocalizedText Layout(PatternOptions options, int count) => options.Scheme switch
+    {
+        PatternScheme.Bands when count == 1 => new(
+            "The same motif repeats in bands across the cloth.",
+            "Той самий мотив повторюється смугами впоперек полотна."),
+        PatternScheme.Bands when options.Grid is 1 or 2 or 3 => new(
+            "A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges.",
+            "Посередині полотна пролягає широка смуга. Уздовж верхнього й нижнього країв повторюються дрібніші мотиви."),
+        PatternScheme.Bands => new(
+            "Horizontal bands run across the cloth. The bands above and below the middle mirror each other.",
+            "Смуги простягаються впоперек полотна. Від середини до обох країв мотиви йдуть в однаковому порядку."),
+        PatternScheme.Medallion => new(
+            "A narrow border of square tiles frames the central medallion.",
+            "Вузька облямівка з квадратних плиток обрамляє центральний медальйон."),
+        PatternScheme.Radial => new(
+            "Twelve square tiles form a ring around the centre.",
+            "Дванадцять квадратних плиток утворюють облямівку навколо середини."),
+        PatternScheme.Axis => new(
+            "The two halves of the runner mirror each other between narrow side borders.",
+            "Між двома вузькими бічними смугами одна половина доріжки дзеркально відтворює другу."),
+        _ => options.Arrangement switch
+        {
+            PatternArrangement.Brick => new(
+                "Every other row shifts sideways by half a tile.",
+                "Кожен другий ряд зсунуто вбік на пів плитки."),
+            PatternArrangement.Mirror => new(
+                "Each pair of columns shows a motif and its mirror image.",
+                "У кожній парі стовпчиків другий дзеркально відтворює перший."),
+            PatternArrangement.Checkerboard when count == 1 => new(
+                "The motif alternates with its reflection like the light and dark squares of a chessboard.",
+                "Мотив і його дзеркальне відображення чергуються в шаховому порядку."),
+            PatternArrangement.Checkerboard => new(
+                "The motifs alternate across each row and down each column, like squares on a chessboard.",
+                "Мотиви чергуються в шаховому порядку і в рядах, і в стовпчиках."),
+            _ when count == 1 => new(
+                "One square motif fills the pattern from edge to edge.",
+                "Один квадратний мотив заповнює візерунок від краю до краю."),
+            _ when options.Grid == 1 => new(
+                "The motifs follow one another in a single row.",
+                "Мотиви змінюють один одного в одному ряду."),
+            _ => new(
+                "Each row repeats one motif. A fine line separates rows with different motifs.",
+                "У кожному ряду повторюється один мотив. Тонка лінія розділяє ряди з різними мотивами."),
+        },
+    };
 
     private static string Quote(string text) => "'" + text.Replace("'", "'\\''", StringComparison.Ordinal) + "'";
 

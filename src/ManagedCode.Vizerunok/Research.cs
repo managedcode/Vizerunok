@@ -102,23 +102,6 @@ public sealed record PatternEvidence(string Status, string ObjectType, PatternFa
 public sealed record MotifProvenance(string Kind, Uri Url, string? Museum, string? Inventory, string? Publication,
     string? Plate, LocalizedText? Date, LocalizedText? Place);
 
-/// <summary>What a motif depicts, independent of its shape.</summary>
-public enum MotifSubject
-{
-    /// <summary>Geometric forms.</summary>
-    Geometric,
-    /// <summary>Plants and their parts.</summary>
-    Plants,
-    /// <summary>Animals, including birds.</summary>
-    Animals,
-    /// <summary>Objects.</summary>
-    Things,
-}
-
 /// <summary>One drawing. The name is absent if the source supplies no local name.</summary>
 public sealed record PatternMotif(string Id, LocalizedText? Name, LocalizedText Description, LocalizedText? Meaning,
-    PatternFigure Figure, MotifProvenance Provenance, IReadOnlyList<string> Sources)
-{
-    /// <summary>What the drawing depicts, or null when the motif file omits the subject.</summary>
-    public MotifSubject? Subject { get; init; }
-}
+    PatternFigure Figure, PatternSubject Subject, MotifProvenance Provenance, IReadOnlyList<string> Sources);

@@ -5,10 +5,9 @@ The Ivan Honchar Museum keeps embroidered towels made in Obukhiv. Two of them, K
 Raised rolls of satin stitch, called kachalochky, alternate with flat two-sided towel stitches.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Lamani hilky (broken branches). Broken branches run along the cloth. Trefoil leaves and small stars stand between them.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Kutasyky (tassels). The end of a towel: an endless wave, large leaves with stars between them and a row of tassels.
-Tsar-kvitka (tsar flower). A large flower of ten pointed petals with a dot at each tip. Stems with leaves make a ring round it, and small flowers stand between the rings.
+A wavy stem with large guelder-rose leaves, ochre flowers and dots. Slanted raised stitches separate the rows.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +16,7 @@ Traditional palette · Mostly red, with ochre of different shades. Yellow, green
 Colour check in five views passed. Minimum contrast 5.03∶1, minimum OKLab distance 0.103.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school obukhiv --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school obukhiv --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://honchar.org.ua/collections/detail/2083

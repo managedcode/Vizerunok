@@ -5,6 +5,7 @@
     "uk": "Горщик із цегляним візерунком на короткій ніжці, обабіч звисають ягоди."
   },
   "figure": "Square",
+  "subject": "Things",
   "sources": ["item"],
   "provenance": {
     "kind": "interpretation",

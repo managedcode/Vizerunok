@@ -45,15 +45,59 @@ public static class Schools
 
     internal static IReadOnlyList<School> Matching(PatternFigure figure) => ByFigure[figure];
 
+    internal static IReadOnlyList<School> Matching(PatternOptions options)
+    {
+        if (options.Subject == PatternSubject.Any && options.Mix == PatternMix.One) return Matching(options.Figure);
+        return All.Where(s => (options.Mix == PatternMix.Free || s.Group == PatternGroup.Historical) &&
+            (options.Subject == PatternSubject.Any
+                ? options.Figure == PatternFigure.Any || s.Art.Count(options.Figure) > 0
+                : s.Motifs.Any(m => m.Subject == options.Subject))).ToArray();
+    }
+
+    internal static IReadOnlyList<School> Leads(PatternOptions options, IReadOnlyList<School> pool)
+    {
+        if (options.Figure == PatternFigure.Any || options.Subject == PatternSubject.Any) return pool;
+        var both = pool.Where(s => s.Motifs.Any(m => m.Subject == options.Subject && m.Figure == options.Figure)).ToArray();
+        return both.Length == 0 ? pool : both;
+    }
+
+    internal static IReadOnlyList<School> Select(string name, PatternOptions options, School? lead = null)
+    {
+        var pool = Matching(options);
+        lead ??= Choose(name, Leads(options, pool), options.Mix == PatternMix.Free);
+        if (options.Mix == PatternMix.One) return [lead];
+
+        var seed = new Seed(lead.Key + "/partners/" + name);
+        var blend = options.Mix == PatternMix.Blend;
+        var count = blend ? options.Styles ?? 2 + seed.Next(2) : 1 + seed.Next(3);
+        if (options.Grid == 1 && options.Shape is PatternShape.Cover or PatternShape.Tile &&
+            options.Scheme is null or PatternScheme.Repeat && !blend) count = 1;
+        if (options.Grid == 2 && options.Arrangement is PatternArrangement.Straight or PatternArrangement.Mirror or PatternArrangement.Brick &&
+            (!blend || options.Styles is null)) count = Math.Min(2, count);
+
+        static bool Counted(School school) => school.Art.Pen is "stitch" or "weave" or "bead";
+        var partners = pool.Where(s => s != lead).ToList();
+        var chosen = new List<School>();
+        while (chosen.Count < count - 1 && partners.Count > 0)
+        {
+            var family = blend && seed.Next(3) != 0 ? partners.FindAll(s => Counted(s) == Counted(lead)) : [];
+            var choices = family.Count > 0 ? family : partners;
+            var partner = choices[seed.Next(choices.Count)];
+            chosen.Add(partner);
+            partners.Remove(partner);
+        }
+        return Array.AsReadOnly<School>([lead, .. chosen.OrderBy(s => s.Key, StringComparer.Ordinal)]);
+    }
+
     // Highest unsigned big-endian prefix of SHA-256(UTF8(key + "/" + name)).
     // A tie goes to the ordinally earlier key, independent of catalogue order.
-    internal static School Choose(string normalized, IReadOnlyList<School> schools)
+    internal static School Choose(string normalized, IReadOnlyList<School> schools, bool includeModern = false)
     {
         School? winner = null;
         ulong best = 0;
         foreach (var candidate in schools)
         {
-            if (candidate.Group != PatternGroup.Historical) continue;
+            if (!includeModern && candidate.Group != PatternGroup.Historical) continue;
             var score = Seed.Score(candidate.Key + "/" + normalized);
             if (winner is null || score > best || (score == best && string.CompareOrdinal(candidate.Key, winner.Key) < 0))
             {

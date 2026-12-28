@@ -5,10 +5,10 @@ In 1913 Yevheniia Evenbakh copied the paintings of the village. Four of the moti
 Painters work freehand without a preliminary outline. A fine brush draws the stems.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-A red flower rests in the bend of a green stem. Yellow and blue flowers hang at its sides.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Kalyna (guelder rose). Four clusters of red berries on thin stalks, with lobed leaves and a yellow flower between them.
 A large flower painted in three rows of single strokes. Buds and feathery leaves stand round it.
-A red bird inside a wreath of eight flowers, with toothed leaves between them.
+A red flower rests in the bend of a green stem. Yellow and blue flowers hang at its sides.
 
 The style is abstract, with roundness 0 and calm 0. The palette is based on #195bbb.
 Triadic hues on a light ground.
@@ -17,7 +17,7 @@ Traditional palette · The 1913 copies show red, yellow and blue flowers with ol
 Colour check in five views passed. Minimum contrast 5.21∶1, minimum OKLab distance 0.112.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school petrykivka --scheme bands --grid 1 --variety 3 --shape card --style abstract --roundness 0 --calm 0 --theme traditional --color '#195bbb' --harmony triadic --ground light --language english -- 'Lviv'
+vizerunok generate --school petrykivka --scheme bands --grid 2 --variety 3 --shape card --style abstract --roundness 0 --calm 0 --theme traditional --color '#195bbb' --harmony triadic --ground light --language english -- 'Lviv'
 
 Sources
 https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893

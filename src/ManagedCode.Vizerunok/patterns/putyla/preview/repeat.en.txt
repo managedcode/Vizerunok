@@ -5,18 +5,17 @@ Erich Kolbenheyer collected and drew embroidery in the villages of Bukovyna. The
 The motifs follow the thread count of homespun cloth. The album draws them square by square. A later shirt from the district is embroidered by hand with factory-made thread.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Ruzhi boikivski (Boiko roses). Broad four-part roses stand between black fields with small yellow crosses.
-Hvozdychky (carnations). Yellow and red carnations alternate like a chessboard, with a blue-green figure at every joint.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+Slyvove (plum-like). Yellow plum shapes lean towards a common point, with eight-leaved stars between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #f8f2e4, the main colours are #ad1f2d and #1c1a1e, with #e3b32a for accents and #2b7c7d for outlines.
 Traditional palette · Red and orange cover most of the band. Black outlines them. Yellow and blue-green mark the centres.
-Colour check in five views passed. Minimum contrast 5.36∶1, minimum OKLab distance 0.175.
+Colour check in five views passed. Minimum contrast 5.36∶1, minimum OKLab distance 0.082.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school putyla --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school putyla --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%9F%D1%83%D1%82%D0%B8%D0%BB%D0%B0_(%D1%81%D0%BC%D1%82)

@@ -5,6 +5,7 @@
     "uk": "У плетеному кошику букет із десяти квітів, по кутах дрібні квіточки."
   },
   "figure": "Any",
+  "subject": "Things",
   "sources": ["s2basket", "s1"],
   "provenance": {
     "kind": "interpretation",

@@ -5,20 +5,20 @@ using static ManagedCode.Vizerunok.Drawing.Canvas;
 
 namespace ManagedCode.Vizerunok.Drawing;
 
-internal sealed record DrawingResult(Design Design, string Body, LocalizedText Layout, List<LocalizedText> Notes, Palette[] Palettes, AccessibilityReport Report);
+internal sealed record DrawingResult(IReadOnlyList<DrawnMotif> Motifs, string Body, LocalizedText Layout, List<LocalizedText> Notes, Palette[] Palettes, AccessibilityReport Report, bool IsSeamless);
 
 internal sealed class Scene(School key, string normalized, PatternOptions options)
 {
     internal Scene(string key, string normalized, PatternOptions options) : this(Schools.Get(key), normalized, options) { }
 
-    internal Design Design { get; } = Design.Choose(key, normalized, options.Calm >= 0.5, options.Figure);
+    internal Design Design { get; } = options.Scheme.HasValue ? default : Design.Choose(key, normalized, options);
     internal int Width { get; } = options.Shape switch { PatternShape.Tile => 24, PatternShape.Strip => 432, _ => 72 };
     internal int Height { get; } = options.Shape == PatternShape.Cover ? 72 : 24;
     internal Paint[] Paints { get; } = SelectPaints(key, options);
 
     private static Paint[] SelectPaints(School key, PatternOptions options)
     {
-        var paints = Palettes.For(key, options);
+        var paints = Palettes.For(options.PaletteSchool ?? key, options);
         if (options.Grid is not (6 or 8)) return paints;
         return paints.Select(p =>
         {
@@ -33,34 +33,57 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
     internal static bool Outlined(School school) => school.Art.Outlined;
     private readonly List<Placement> _placements = [];
     private static readonly Cache<string, Contacts> Masks = new(2048);
-    private sealed record Placement(string Body, string Transform, bool Clip, bool Trim);
+    private readonly List<Stamp> _stamps = [];
+    private sealed record Stamp(string Body, Contacts Contacts, bool Trim, (int X, int Y)? Window);
+    private static readonly Cache<(string Body, int X, int Y), Contacts> Windows = new(256);
+    private readonly record struct Placement(int Stamp, string Transform, bool Clip, double Scale);
 
     internal static Contacts Mask(string body) => Masks.Get(body, static b => Contacts.Measure(b));
 
+    private bool _singleOrInset = true;
     private int _paint;
-    private Contacts? _contacts;
+    private readonly int[] _area = new int[5];
+    private int _pairs;
 
-    internal void Add(string body, int paint, double x, double y, double scale = 1, bool flip = false, int turn = 0,
-        bool clip = false, bool trim = false)
+    internal Contacts Add(string body, int paint, double x, double y, double scale = 1, bool flip = false, int turn = 0,
+        bool clip = false, bool trim = false, (int X, int Y)? window = null)
     {
-        if (_contacts is not null && _paint != paint) throw new InvalidOperationException("Keep one palette across the piece.");
+        if (_placements.Count > 0 && _paint != paint) throw new InvalidOperationException("Keep one palette across the piece.");
         _paint = paint;
-        var contacts = Mask(body);
-        // Every exposed stamp edge meets the same ground, including the
-        // two translated copies that meet across a brick repeat.
-        if (Mixed || options.Scheme.HasValue) contacts = contacts with { Pairs = contacts.Pairs | contacts.EdgePairs };
-        _contacts = _contacts?.Union(contacts) ?? contacts;
-        string Scale(double n) => options.Scheme is null ? Number(n) : n.ToString("0.#####", CultureInfo.InvariantCulture);
-        var transform = $"translate({Number(x)} {Number(y)})";
+
+        // A strip can reuse a large stitch drawing more than a thousand times.
+        // Look up its few distinct stamps without hashing every path on every use.
+        var index = 0;
+        while (index < _stamps.Count && (_stamps[index].Body != body || _stamps[index].Window != window)) index++;
+        if (index == _stamps.Count)
+        {
+            var mask = window is { } offset ? Windows.Get((body, offset.X, offset.Y),
+                static k => Contacts.Rasterize(k.Body).Reflect(k.X, k.Y).Read()) : Mask(body);
+            _stamps.Add(new(body, mask, trim, window));
+            _pairs |= mask.Pairs;
+            if (Mixed || options.Scheme.HasValue) _pairs |= mask.EdgePairs;
+        }
+        var contacts = _stamps[index].Contacts;
+        if (!options.Scheme.HasValue)
+        {
+            // The original mixed frame has a ground margin around every
+            // stamp. A full-size standalone tile has to close on its own.
+            var inset = scale < 1 && (clip || !contacts.Overflow);
+            _singleOrInset &= Mixed ? inset : inset || contacts.Seamless;
+        }
+        for (var i = 0; i < contacts.Area.Length; i++) _area[i] += contacts.Area[i];
+        string Coordinate(double n) => options.Scheme is null ? Number(n) : n.ToString("0.###############", CultureInfo.InvariantCulture);
+        var transform = $"translate({Coordinate(x)} {Coordinate(y)})";
         if (turn != 0) transform += FormattableString.Invariant($" rotate({turn})");
-        if (flip) transform += $" scale({Scale(-scale)} {Scale(scale)})";
-        else if (scale != 1) transform += $" scale({Scale(scale)})";
-        _placements.Add(new(body, transform, clip && contacts.Overflow, trim));
+        if (flip) transform += $" scale({Coordinate(-scale)} {Coordinate(scale)})";
+        else if (scale != 1) transform += $" scale({Coordinate(scale)})";
+        _placements.Add(new(index, transform, clip && contacts.Overflow, scale));
+        return contacts;
     }
 
-    internal DrawingResult Finish(LocalizedText layout, IReadOnlyList<School>? schools = null)
+    internal DrawingResult Finish(LocalizedText layout, IReadOnlyList<School>? schools = null, DrawnMotif[]? motifs = null, bool? seamless = null)
     {
-        var palette = Palette.Resolve(Paints[_paint], _contacts!, Outlined(key));
+        var palette = Palette.Resolve(Paints[_paint], new Contacts(_pairs, _area, false, 0), Outlined(key));
 
         // All internal references are scoped by the normalized request. Single-school
         // tiles contain no IDs. The ground is uninterrupted under all cut edges.
@@ -69,38 +92,65 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
         var figure = guided ? "/" + options.Figure : "";
         if (options.Scheme.HasValue)
             identity += FormattableString.Invariant($"/{options.Scheme}/{options.Grid}/{options.Variety}/{options.Arrangement}");
+        if (options.Subject != PatternSubject.Any || options.Invent == true || options.PaletteSchool is not null)
+            identity += $"/{options.Subject}/{options.Invent}/{options.PaletteSchool?.Key}";
         var prefix = "v" + Seed.Score(string.Create(CultureInfo.InvariantCulture,
             $"{identity}/{normalized}/{options.Shape}/{options.Style}/{options.Theme}/{options.ColorKey}/{options.Calm:R}/{options.EffectiveRoundness:R}/{options.CssClass}{figure}")).ToString("x16", CultureInfo.InvariantCulture);
         var svg = new StringBuilder();
         var defs = new StringBuilder();
-        var drawn = new Dictionary<string, string>(StringComparer.Ordinal);
+        var joins = new StringBuilder();
+        var strokes = new Dictionary<(int Stamp, double Scale), string>();
+        var drawn = new string?[_stamps.Count];
         string? clip = null;
         var colors = palette.Colors;
         svg.Append(FormattableString.Invariant($"<path fill=\"{colors[0]}\" d=\"M0 0h{Width}v{Height}h{-Width}z\"/>"));
         var repeated = options.Scheme.HasValue || _placements.Count > 1;
         foreach (var item in _placements)
         {
-            var stamp = item.Body;
-            if (!drawn.TryGetValue(stamp, out var id))
+            var id = drawn[item.Stamp];
+            if (id is null)
             {
-                var painted = new StringBuilder(item.Body);
-                for (var i = 0; i < 5; i++)
-                {
-                    painted.Replace("@" + (char)('0' + i), colors[i]);
-                }
-
+                var stamp = _stamps[item.Stamp];
                 if (!repeated)
                 {
-                    svg.Append($"<g transform=\"{item.Transform}\">{painted}</g>");
+                    svg.Append($"<g transform=\"{item.Transform}\">");
+                    PaintBody(svg, stamp.Body, colors);
+                    svg.Append("</g>");
                     continue;
                 }
 
-                id = prefix + "m" + drawn.Count.ToString(CultureInfo.InvariantCulture);
-                drawn[stamp] = id;
-                var kind = item.Trim ? " data-trim=\"true\"" : "";
-                defs.Append($"<g{kind} id=\"{id}\">{painted}</g>");
+                id = prefix + "m" + item.Stamp.ToString(CultureInfo.InvariantCulture);
+                drawn[item.Stamp] = id;
+                var kind = stamp.Trim ? " data-trim=\"true\" shape-rendering=\"crispEdges\"" : "";
+                if (stamp.Window is { } window)
+                {
+                    defs.Append($"<svg id=\"{id}s\" width=\"24\" height=\"24\" viewBox=\"-12 -12 24 24\" overflow=\"hidden\">");
+                    PaintBody(defs, stamp.Body, colors);
+                    defs.Append("</svg>");
+                    Kaleidoscope.Write(defs, id, window);
+                }
+                else
+                {
+                    defs.Append($"<g{kind} id=\"{id}\">");
+                    PaintBody(defs, stamp.Body, colors);
+                    defs.Append("</g>");
+                }
             }
 
+            if (options.Scheme.HasValue && !_stamps[item.Stamp].Trim)
+            {
+                if (!strokes.TryGetValue((item.Stamp, item.Scale), out var edge))
+                {
+                    edge = prefix + "e" + strokes.Count.ToString(CultureInfo.InvariantCulture);
+                    strokes.Add((item.Stamp, item.Scale), edge);
+                    var width = Height / (800 * item.Scale);
+                    defs.Append($"<g id=\"{edge}\" shape-rendering=\"crispEdges\">");
+                    PaintBody(defs, TileJoints.Overlap(_stamps[item.Stamp].Contacts, width), colors);
+                    defs.Append("</g>");
+                }
+                joins.Append($"<use href=\"#{edge}\" transform=\"{item.Transform}\"/>");
+            }
+            else FlushJoins();
             svg.Append($"<use href=\"#{id}\" transform=\"{item.Transform}\"");
             if (item.Clip)
             {
@@ -114,7 +164,25 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
             svg.Append("/>");
         }
 
+        void FlushJoins()
+        {
+            if (joins.Length == 0) return;
+            svg.Append($"<g id=\"{prefix}j\">").Append(joins).Append("</g>");
+            joins.Clear();
+        }
+        FlushJoins();
         var content = defs.Length == 0 ? svg.ToString() : $"<defs>{defs}</defs>{svg}";
-        return new(Design, content, layout, Notes, [palette], new(Array.AsReadOnly(palette.Results)));
+        return new(Array.AsReadOnly(motifs ?? [new(key, Design.Main + 1)]), content, layout, Notes, [palette], new(Array.AsReadOnly(palette.Results)),
+            seamless ?? _singleOrInset);
+    }
+
+    private static void PaintBody(StringBuilder output, ReadOnlySpan<char> body, string[] colors)
+    {
+        while (body.IndexOf('@') is >= 0 and var at)
+        {
+            output.Append(body[..at]).Append(colors[body[at + 1] - '0']);
+            body = body[(at + 2)..];
+        }
+        output.Append(body);
     }
 }

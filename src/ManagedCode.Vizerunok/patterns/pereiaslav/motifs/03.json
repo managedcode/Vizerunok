@@ -8,6 +8,7 @@
     "uk": "Вузькі смуги з двома рядами дрібних ажурних ромбів, з’єднаних сходинками, під тонкими червоними пружками."
   },
   "figure": "Any",
+  "subject": "Geometric",
   "sources": ["item", "article"],
   "provenance": {
     "kind": "interpretation",

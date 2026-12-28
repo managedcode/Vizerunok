@@ -5,10 +5,10 @@ In June 1981 the regional museum bought four towels in Hirsivka. Their weaving l
 Homespun silk with drawn threads, embroidery and handmade lace.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Lozenges with a thin wavy edge hold a flower and four round eyes. Chequered lozenges and tiny crosses stand between them.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
 Thin yellow stripes cross in a check with dotted purple lines. Small lozenges sit in the windows.
-Winged dragons rear up with bared claws and a curling tongue. A small lozenge lies at their feet.
+Rows of chequered lozenges and small yellow crosses. A toothed line and a band of openwork run between them.
+Lozenges with a thin wavy edge hold a flower and four round eyes. Chequered lozenges and tiny crosses stand between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +17,7 @@ Traditional palette · Cream silk and brownish ends on Etn-460, white and yellow
 Colour check in five views passed. Minimum contrast 12.99∶1, minimum OKLab distance 0.166.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school hirsivka --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school hirsivka --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA

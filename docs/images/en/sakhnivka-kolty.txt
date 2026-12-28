@@ -1,0 +1,28 @@
+“Lviv” · Sakhnivka kolty
+Historical pattern · Sakhnivka, Cherkasy oblast
+
+The jewellery was made in the 12th century. Scholars link the diadem with a workshop in Kyiv where local and Greek masters worked together. The hoard was found by chance near Sakhnivka, on the Divych-Hora hillfort. Bohdan and Varvara Khanenko bought most of it and gave the diadem to the museum in Kyiv.
+Thin gold strips were soldered on a gold plate to make tiny cells. The cells were filled with coloured glass powder, fired and polished. This work is called cloisonné enamel. Silver jewellery of the same time was often darkened with niello, a black metal paste.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Four-lobed plaques. Rows of plaques with four lobes, joined by small rings. Stepped teeth run between the rows.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #e3b552, the main colours are #173a7a and #9b2a25, with #fdf6e4 for accents and #1f7f78 for outlines.
+Lightness adjusted for visibility #94231f → #9b2a25.
+Traditional palette · Gold, blue, red, white and turquoise, with a little green, yellow and black. We also show silver with black niello.
+Colour check in five views passed. Minimum contrast 4.87∶1, minimum OKLab distance 0.085.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school sakhnivka-kolty --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nmiu.org/exhibits/treasury/arch/517
+https://kyiv.ua.museum-digital.org/object/12993
+https://esu.com.ua/article-889952
+https://artsandculture.google.com/story/UQWh1KmSWYa0MA
+https://www.aphn-journal.in.ua/archive/84_2025/part_2/17.pdf
+https://kyiv.ua.museum-digital.org/object/12996
+https://lvivhistoricalclub.com/2024/11/25/yuvelirne_mystetstvo_v_kyiivskii_rusi/
+https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D1%85%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BA%D0%B0%D1%80%D0%B1

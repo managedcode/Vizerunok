@@ -5,6 +5,7 @@
     "uk": "Червоні троянди з чорними прожилками стоять у два ряди, між ними схрещені чорні гілочки."
   },
   "figure": "Square",
+  "subject": "Plants",
   "sources": ["detail", "item"],
   "provenance": {
     "kind": "interpretation",

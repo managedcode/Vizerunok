@@ -5,6 +5,7 @@
     "uk": "Дві птахи з гребінчастими хвостами дивляться на деревце. Над ними ромб із зубчиками, під ногами тягнеться гребінець."
   },
   "figure": "Any",
+  "subject": "Animals",
   "sources": ["object1"],
   "provenance": {
     "kind": "interpretation",

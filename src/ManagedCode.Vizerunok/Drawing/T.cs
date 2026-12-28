@@ -203,13 +203,15 @@ internal sealed class T(Canvas canvas, double roundness, double calm)
     // separate the loops. Removing collinear points lets long edges round as one.
     internal void Cells(string[] grid)
     {
-        var n = (int)Math.Sqrt(grid.Length);
-        var size = 24d / n;
+        var period = (int)Math.Sqrt(grid.Length);
+        var size = 24d / period;
+        var n = canvas.SplitStitches ? period + 1 : period;
+        var offset = canvas.SplitStitches ? 0.5 : 0;
         foreach (var paint in grid.Distinct(StringComparer.Ordinal))
         {
             var edges = new Dictionary<int, List<int>>();
             var stride = n + 1;
-            bool Same(int x, int y) => x >= 0 && x < n && y >= 0 && y < n && grid[y * n + x] == paint;
+            bool Same(int x, int y) => x >= 0 && x < n && y >= 0 && y < n && grid[y % period * period + x % period] == paint;
             void Edge(int from, int to)
             {
                 if (!edges.TryGetValue(from, out var next))
@@ -261,7 +263,7 @@ internal sealed class T(Canvas canvas, double roundness, double calm)
                     var p = loop[i];
                     if (loop[(i + loop.Count - 1) % loop.Count] + loop[(i + 1) % loop.Count] != 2 * p)
                     {
-                        corners.Add((p % stride * size - 12, p / stride * size - 12));
+                        corners.Add(((p % stride - offset) * size - 12, (p / stride - offset) * size - 12));
                     }
                 }
 

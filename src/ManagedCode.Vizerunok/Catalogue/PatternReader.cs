@@ -262,11 +262,8 @@ internal sealed partial class PatternReader
         var description = f["description"].Bilingual();
         var meaning = f.Optional("meaning")?.Bilingual();
         var figure = f["figure"].EnumValue<PatternFigure>();
+        var subject = Enum.Parse<PatternSubject>(f["subject"].OneOf("Geometric", "Plants", "Animals", "Things"));
         var label = name is null ? description : AddTerm(f, name, description);
-        var info = new PatternMotif(id, name, description, meaning, figure, provenance, refs)
-        {
-            Subject = f.Has("subject") ? Enum.Parse<MotifSubject>(f["subject"].OneOf(Enum.GetNames<MotifSubject>())) : null,
-        };
-        return GeometryReader.Read(f, info, label);
+        return GeometryReader.Read(f, new(id, name, description, meaning, figure, subject, provenance, refs), label);
     }
 }

@@ -5,10 +5,9 @@ The shirt at right in photo 7 has a red and blue sleeve. Other examples on the s
 Counted crosses on a shirt made from three widths of cloth.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Two-colour flowers in a line beside a stem with red and blue branches.
-Pairs of toothed branches rise from a stem. Red pairs alternate with blue ones, and the stem changes colour too.
-Sprigs along a seam. The two lines and the leaves change from red to blue.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Shoulder band: an eight-petalled red flower, a small flower between blue corners, dotted edges and a row of sprigs.
+Band across the sleeve. Red flowers and blue leaves grow both ways from one stem, with small sprigs along the edges.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +16,7 @@ Traditional palette · Blue and red on light cloth.
 Colour check in five views passed. Minimum contrast 5.86∶1, minimum OKLab distance 0.110.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school rudivka --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school rudivka --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0

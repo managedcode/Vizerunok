@@ -5,10 +5,10 @@ Olha Kosach, known as Olena Pchilka, printed 23 drawings of eggs from Novohrad-V
 A line of melted wax is drawn with a “kystka”, a small tin tube on a birch twig. White lines come first, then the egg goes into yellow, red and black dye in turn.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Dubovyi lyst (oak leaf). Five oak leaves open like a fan. The stalk ends in a spiral, with rows of dots beside it.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Drabynky (little ladders). Four petals with combed edges stand crosswise. Small ladders point to them from the ends of the dividing lines, and stars of twigs fill the corners.
 Metelykamy (with butterflies). Four long leaves meet at a point like butterfly wings, red ones next to open ones. Hatched wedges stand between the rows.
-Husiachymy lapkamy (with goose feet). Red goose feet with three toes come out of every crossing of the lines. Their edges are white in one field and yellow in the next.
+Rizhkamy (with little horns). Combed horns curl up and down from a belt. In the belt stand stars of twigs and panels of red and yellow corners.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +17,7 @@ Traditional palette · Korduba writes that the ground is mostly black, with whit
 Colour check in five views passed. Minimum contrast 16.06∶1, minimum OKLab distance 0.188.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school volyn-pysanka --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school volyn-pysanka --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://savchook.com/wp-content/uploads/2025/12/Vybrane_korduba.pdf

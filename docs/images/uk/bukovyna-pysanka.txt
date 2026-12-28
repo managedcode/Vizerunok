@@ -1,0 +1,27 @@
+«Київ» · Буковинські писанки
+Історичний візерунок · Підгірські села біля Вижниці, серед них Чорногузи, Мигове й Виженка
+
+У львівському музеї є буковинська писанка з хвилею, що біжить по колу. Таку хвилю називають безконечником. Ще одна писанка того самого року походить із Мигового біля Вижниці. На ній великі й малі ромби з сіткою. На давніх писанках із Барбівців та інших сіл є вазон із квітами й звивистими гілками. Малюнок розкривається поступово, коли яйце обертаєш. Багато візерунків мають домашні назви. Це грабельки, драбинки, гребінці, заячі вушка, церковці й дзвінички.
+Розтопленим воском пишуть лінії на яйці, потім занурюють його у фарбу. Віск береже колір під собою, тому йдуть від світлих фарб до темних.
+
+Школу обрано вручну. Від імені залежать деталі композиції.
+Композиція — один квадрат. Це вільна сучасна інтерпретація традиції.
+«Грабельки». Чотири грабельки стоять навколо зірки, між ними ялинкові гілочки. Поля ділять драбинки.
+
+Стиль абстрактний. Округлість — 0, спокій — 0. Палітра традиційна.
+Тло #1b1412, основні барви #f8ebcb і #e2a033, акцент #6f9440, контур #b8432a.
+Традиційні барви · Тло переважно бордове, брунатне, чорне або червоне. Лінії білі, жовті, помаранчеві й зелені, зрідка трохи синього.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 15,15∶1, найменша відстань в OKLab — 0,087.
+
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+vizerunok generate --school bukovyna-pysanka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
+
+Джерела
+https://nz.lviv.ua/archiv/2024-5/24.pdf#page=22
+https://bukcentre.cv.ua/index.php/myttsi-bukovyny/5228-regional-ni-osoblivosti-znakiv-simvoliv-bukovins-kikh-pisanok-tvorcha-manera-voskovogo-rozpisu-vasilya-bezhenarya.html
+https://honchar.org.ua/collections/detail/3019
+https://pysanky.info/Bukovyna/Pysanky.html
+https://pysanky.info/Bukovyna/Roztoky/Pages/Churches.html
+https://molbuk.ua/chernivtsi_news/355247-ne-ia-vybrala-pysanku-a-vona-mene-bukovynski-pysankarky-pro-velykodnii-symvol.html
+https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0
