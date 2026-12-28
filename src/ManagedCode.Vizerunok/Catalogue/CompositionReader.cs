@@ -5,7 +5,7 @@ namespace ManagedCode.Vizerunok;
 
 internal sealed partial class PatternReader
 {
-    private Alphabet Alphabet(Field root, Motif[] motifs)
+    private Alphabet Alphabet(Field root, MotifEntry[] motifs, Lazy<Motif[]> drawings)
     {
         var settings = root.Optional("layout") ?? default;
         if (root.Has("layout"))
@@ -51,7 +51,8 @@ internal sealed partial class PatternReader
         {
             Order = root.Optional("order")?.Int(0, int.MaxValue) ?? int.MaxValue,
             Pen = pen,
-            Draw = motifs,
+            Entries = motifs,
+            Drawings = drawings,
             Notes = _terms.Values.Select(t => t.Label).ToArray(),
             Palettes = Paints(root["palettes"], counted),
             Natural = root.Has("naturalPalettes") ? Paints(root["naturalPalettes"], counted) : null,

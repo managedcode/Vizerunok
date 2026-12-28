@@ -14,10 +14,8 @@
     <InternalsVisibleTo Include="ManagedCode.Vizerunok.Tests" />
     <EmbeddedResource Include="Data/Unicode.bin" />
     <EmbeddedResource Include="names.json" />
-    <EmbeddedResource Include="patterns/*/pattern.json;patterns/*/motifs/*.json" Exclude="patterns/_template/**">
-      <LogicalName>%(Identity)</LogicalName>
-      <WithCulture>false</WithCulture>
-    </EmbeddedResource>
+    <Compile Remove="Catalogue/PackPatterns.cs" />
+    <PatternFile Include="patterns/*/pattern.json;patterns/*/motifs/*.json" Exclude="patterns/_template/**" />
     <None Include="../../README.md" Pack="true" PackagePath="/" Visible="false" />
   </ItemGroup>
   <Target Name="WriteLibraryVersion" BeforeTargets="CoreCompile">
@@ -28,5 +26,21 @@
       <Compile Include="$(IntermediateOutputPath)LibraryVersion.g.cs" />
     </ItemGroup>
   </Target>
-  <Import Project="Catalogue/Prerender.targets" />
+  <!-- Track the file list as well as timestamps so a deletion also invalidates the pack. -->
+  <Target Name="IncludePatternPack" BeforeTargets="AssignTargetPaths">
+    <ItemGroup>
+      <EmbeddedResource Include="$(IntermediateOutputPath)Patterns.bin" LogicalName="ManagedCode.Vizerunok.Patterns.bin" WithCulture="false" />
+      <FileWrites Include="$(IntermediateOutputPath)Patterns.bin;$(IntermediateOutputPath)Patterns.list;$(IntermediateOutputPath)PackPatterns.dll" />
+    </ItemGroup>
+    <WriteLinesToFile File="$(IntermediateOutputPath)Patterns.list" Lines="@(PatternFile)" Overwrite="true" WriteOnlyWhenDifferent="true" />
+  </Target>
+  <Target Name="PackPatterns" BeforeTargets="CoreCompile" DependsOnTargets="IncludePatternPack"
+          Condition="'$(DesignTimeBuild)' != 'true'"
+          Inputs="@(PatternFile);$(IntermediateOutputPath)Patterns.list;Catalogue/PackPatterns.cs;$(MSBuildProjectFullPath)"
+          Outputs="$(IntermediateOutputPath)Patterns.bin">
+    <Csc Sources="Catalogue/PackPatterns.cs" References="@(ReferencePathWithRefAssemblies)"
+         OutputAssembly="$(IntermediateOutputPath)PackPatterns.dll" TargetType="Exe"
+         NoStandardLib="true" NoConfig="true" LangVersion="$(LangVersion)" Nullable="enable" TreatWarningsAsErrors="true" />
+    <Exec Command="dotnet exec --runtimeconfig &quot;$(MSBuildToolsPath)/MSBuild.runtimeconfig.json&quot; &quot;$(IntermediateOutputPath)PackPatterns.dll&quot; &quot;$(IntermediateOutputPath)Patterns.list&quot; &quot;$(IntermediateOutputPath)Patterns.bin&quot;" />
+  </Target>
 </Project>

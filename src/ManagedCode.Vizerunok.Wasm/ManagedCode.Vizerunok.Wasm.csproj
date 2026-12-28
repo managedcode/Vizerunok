@@ -26,6 +26,15 @@
     <PackageReference Include="Microsoft.DotNet.ILCompiler.LLVM" VersionOverride="[$(LLVMVersion)]" />
     <PackageReference Include="runtime.linux-x64.Microsoft.DotNet.ILCompiler.LLVM" VersionOverride="[$(LLVMVersion)]" />
     <PackageReference Include="runtime.browser-wasm.Microsoft.DotNet.ILCompiler.LLVM" VersionOverride="[$(LLVMVersion)]" />
+    <DirectPInvoke Include="libSystem.IO.Compression.Native" />
     <LinkerArg Include="-Oz;-sMODULARIZE=1;-sEXPORT_ES6=1;-sENVIRONMENT=worker;-sDYNAMIC_EXECUTION=0;-sFILESYSTEM=0" />
   </ItemGroup>
+
+  <!-- The LLVM runtime ships the DEFLATE shim and zlib but does not link them by default. -->
+  <Target Name="LinkPatternCompression" AfterTargets="SetupProperties" Condition="'$(RuntimeIdentifier)' == 'browser-wasm'">
+    <ItemGroup>
+      <NativeLibrary Include="$(IlcFrameworkNativePath)libSystem.IO.Compression.Native.a" />
+      <NativeLibrary Include="$(IlcFrameworkNativePath)libz.a" />
+    </ItemGroup>
+  </Target>
 </Project>
