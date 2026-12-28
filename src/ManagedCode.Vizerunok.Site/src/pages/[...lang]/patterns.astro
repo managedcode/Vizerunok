@@ -1,0 +1,63 @@
+---
+import { edition, languages } from "../../lib/site.js";
+import Page from "../../layouts/Page.astro";
+import Sorting from "../../components/Sorting.astro";
+import Swatch from "../../components/Swatch.astro";
+import Take from "../../components/Take.astro";
+import Answers from "../../components/Answers.astro";
+
+export const getStaticPaths = languages;
+const { lang } = Astro.props;
+const { t, brand, social, home, page, schools, patterns } = edition(lang);
+const n = schools.length;
+const name = t("Ukrainian Patterns: Free Seamless SVG and PNG", "Українські патерни: безшовні візерунки в SVG і PNG");
+const description = t(`${n} seamless graphic patterns drawn after Ukrainian ornaments: geometric, floral, with birds and animals. Free SVG and PNG for personal and business use.`,
+  `${n} графічних патернів за українськими орнаментами: геометричні, квіткові, з птахами й звірами. Безшовні SVG і PNG, безплатно для себе й для бізнесу.`);
+const keywords = t("Ukrainian patterns, seamless patterns SVG, graphic patterns, geometric patterns, floral patterns, folk patterns, vector pattern free",
+  "українські патерни, графічні патерни, безшовні патерни, геометричні патерни, квіткові патерни, патерни svg, векторні візерунки, українські візерунки");
+const items = [
+  [t("What is a seamless pattern?", "Що таке безшовний патерн?"), t("A square piece of a drawing whose edges match. Lay as many copies side by side as you like, and no seam shows.",
+    "Це квадратний шматок малюнка, краї якого збігаються. Поклади поруч скільки завгодно копій, і стику не буде видно.")],
+  [t("Can I use these patterns in business?", "Чи можна брати патерни для бізнесу?"), t("Yes, for free: on packaging, clothes, a website or a poster. You do not have to ask us or name us.",
+    "Так, безплатно: на пакування, одяг, сайт чи плакат. Питати дозволу або згадувати нас не обов’язково.")],
+  [t("SVG or PNG?", "SVG чи PNG?"), t("SVG stays sharp at any size, so it suits print, cutting and websites. PNG opens everywhere, and ours is 2400 pixels wide.",
+    "SVG чіткий за будь-якого розміру, тому пасує до друку, різання й сайтів. PNG відкривається всюди, наш має 2400 пікселів завширшки.")],
+  [t("How do I fill a background?", "Як укрити патерном тло?"), t("Add the file to your graphics editor as a pattern fill. On a website it is the background image of a block, and it repeats by itself.",
+    "У графічному редакторі додай файл як заливку візерунком. На сайті постав його фоновим зображенням блока, і він повториться сам.")],
+  [t("Can I change the colours?", "Чи можна змінити кольори?"), t("Yes. Open the generator, choose the same ornament and take a ready palette or your own colour.",
+    "Так. Відкрий генератор, обери той самий орнамент і візьми готову палітру або свій колір.")],
+  [t("Where do these patterns come from?", "Звідки ці візерунки?"), t("From embroidery, carpets, pysanky, pottery and painted houses. The drawings are ours, and the name under each one leads to its history and sources. New ornaments carry the word “Modern”.",
+    "З вишивки, килимів, писанок, посуду й розписаних хат. Малюнки наші, а назва під кожним веде до його історії та джерел. Нові орнаменти позначено словом «Сучасний».")],
+];
+const schema = (url: string, image: string) => ({ "@type": "CollectionPage", name, description, url, inLanguage: lang, image, isAccessibleForFree: true, license: new URL(home + "terms/", Astro.site).href });
+---
+<Page {lang} path="patterns/" title={`${name} | ${brand}`} {description} {keywords} social={social["patterns/"]} {schema}>
+  <section class="page-top wrap">
+    <h1>{t("Ukrainian patterns", "Українські патерни")}</h1>
+    <p class="lead">{t(`${n} seamless graphic patterns drawn after Ukrainian ornaments. Take SVG or PNG for free: for a website, packaging, cloth or wallpaper.`,
+      `${n} безшовних графічних візерунків за українськими орнаментами. Бери SVG або PNG безплатно: на сайт, пакування, тканину чи шпалери.`)}</p>
+    <Sorting {lang} path="patterns/" />
+    <p class="own"><a class="solid" href={home + "create/"}>{t("Make your own in the generator", "Створити свій у генераторі")} →</a></p>
+  </section>
+  <nav class="regions wrap" aria-label={t("Patterns", "Патерни")}>{patterns.map(g => <a href={"#" + g.key}>{g.title} <b>{g.schools.length}</b></a>)}</nav>
+  <div class="shelves wrap">
+    {patterns.map(g => (
+      <section class="shelf" id={g.key}>
+        <h2>{g.title} <b>{g.schools.length}</b></h2>
+        <div class="cards swatches">{g.schools.map(school => (
+          <div>
+            <a class="card" data-school={school.key} data-land={school.land} href={page(school.key)}>
+              <Swatch {lang} {school} />
+              <span class="name"><strong>{school.title}</strong><span class="where">{school.craft}. {school.region}</span></span>
+            </a>
+            <Take {lang} {school} />
+          </div>
+        ))}</div>
+      </section>
+    ))}
+  </div>
+  <Answers title={t("Questions about patterns", "Запитання про патерни")} {items}>
+    <p><a href={home + "create/"}>{t("Pattern generator", "Генератор патернів")} →</a></p>
+    <p><a href={home + "terms/"}>{t("Terms of use", "Умови користування")} →</a></p>
+  </Answers>
+</Page>

@@ -1,0 +1,9 @@
+---
+// One seamless tile as a drawing or as a picture.
+import { edition } from "../lib/site.js";
+const { lang, school } = Astro.props;
+const { t, seamless } = edition(lang);
+const file = seamless(school.key);
+const name = (type: string) => t(`Download ${type}: ${school.title}`, `Завантажити ${type}: ${school.title}`);
+---
+<span class="take"><a href={file} download aria-label={name("SVG")}>SVG</a><button type="button" data-png={file} aria-label={name("PNG")}>PNG</button></span>

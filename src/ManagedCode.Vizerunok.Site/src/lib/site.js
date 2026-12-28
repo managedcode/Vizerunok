@@ -2,6 +2,7 @@ import en from "../data/en.json";
 import uk from "../data/uk.json";
 import { museum } from "./names.js";
 import occasions from "./occasions.json";
+import looks from "./patterns.json";
 
 const editions = { en, uk };
 export const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
@@ -64,11 +65,15 @@ export function edition(lang) {
   }));
   const lands = collect(oblasts.map(([code, , english, ukrainian]) => [code, english, ukrainian]), (s, code) => homes[s.key].includes(code)).sort((a, b) => a.title.localeCompare(b.title, lang));
   const shelves = collect(kinds, (s, key, parts) => parts.includes(s.thing) || occasions[s.key]?.[key]);
+  // What the seamless tile of an ornament shows. An ornament that nobody has sorted yet counts as geometric.
+  const patterns = [["geometric", "Geometric patterns", "Геометричні патерни"], ["floral", "Floral patterns", "Квіткові й рослинні патерни"], ["figures", "Birds, animals and figures", "Птахи, звірі й фігури"]]
+    .map(([key, english, ukrainian]) => ({ key, title: t(english, ukrainian), schools: data.schools.filter(s => key === (looks.floral.includes(s.key) ? "floral" : looks.figures.includes(s.key) ? "figures" : "geometric")) }));
   const brand = t("Vizerunok", "Візерунок");
   const year = n => n < 0 ? t(`${-n} BC`, `${-n} до н. е.`) : String(n);
-  return { ...data, lang, uk, t, home, plural, historical, modern, lands, shelves, occasions, brand, year,
+  return { ...data, lang, uk, t, home, plural, historical, modern, lands, shelves, patterns, occasions, brand, year,
     page: key => `${home}schools/${key}/`,
     tile: key => `${home}schools/${key}.svg`,
+    seamless: key => `${home}patterns/${key}.svg`,
     find: key => data.schools.find(s => s.key === key) };
 }
 
@@ -79,16 +84,17 @@ export function kindName(kind, t) {
   }[kind];
 }
 
-/** The way our constructor puts the motifs together, in words. */
+/** The way our generator puts the motifs together, in words. */
 export function composition(schemes, t) {
   const names = {
     bands: t("in bands, like a towel or a sleeve", "смугами, як на рушнику чи рукаві"),
     repeat: t("in an even grid", "у рівній сітці"),
     radial: t("in rays from the middle", "променями від середини"),
-    medallion: t("one large motif in the middle and a border around it", "великий мотив посередині й облямівка довкола"),
+    medallion: t("around one large motif in the middle", "довкола одного великого посередині"),
     axis: t("in two mirrored halves, like a tree", "двома дзеркальними половинами, як дерево"),
   };
-  return schemes.map(s => names[s]).join(t(", or ", " або "));
+  // A comparison closes with a comma before the next way.
+  return schemes.map(s => names[s]).reduce((all, next) => all + t(", or ", all.includes(", як") ? ", або " : " або ") + next);
 }
 
 /** Author, title and year. Some titles already carry the other two. */

@@ -40,12 +40,17 @@ internal sealed class ShareCard : IDisposable
                 Draw(tile(column + columns, row), (Width - size) / 2 + column * size, row * size, size);
     }
 
-    internal void Words(string brand, string title, string caption)
+    /// <summary>Writes the title between the brand and a caption. The first page has the brand itself as its title.</summary>
+    internal void Words(string? brand, string title, string caption)
     {
         canvas.Add(new XElement(Svg + "rect", new XAttribute("x", Left), new XAttribute("y", Top),
             new XAttribute("width", Panel), new XAttribute("height", Panel), new XAttribute("fill", "#ffffff")));
-        Draw(Edition.Icon, Left + Inset - 4, Top + Inset - 6, 46);
-        canvas.Add(Text(brand, Left + Inset + 48, Top + Inset + 29, 32, 900));
+        if (brand is null) Draw(Edition.Icon, Left + Inset - 10, Top + Inset - 10, 120);
+        else
+        {
+            Draw(Edition.Icon, Left + Inset - 4, Top + Inset - 6, 46);
+            canvas.Add(Text(brand, Left + Inset + 48, Top + Inset + 29, 32, 900));
+        }
 
         var words = title.Split(' ');
         var (size, lines) = Splits(words).Select(split => (Math.Min(92, Math.Min(Measure / split.Max(line => TextWidth(line, 900)), 262d / split.Length)), split))

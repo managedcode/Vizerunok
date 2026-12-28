@@ -5,12 +5,14 @@ import Page from "../../../layouts/Page.astro";
 import Card from "../../../components/Card.astro";
 import Refs from "../../../components/Refs.astro";
 import Locator from "../../../components/Locator.astro";
+import Swatch from "../../../components/Swatch.astro";
+import Take from "../../../components/Take.astro";
 
 export const getStaticPaths = () => languages().flatMap(({ params, props }) =>
   edition(props.lang).schools.map(school => ({ params: { ...params, key: school.key }, props: { ...props, school } })));
 
 const { lang, school } = Astro.props;
-const { t, uk, home, page, brand, year, schools, map, occasions } = edition(lang);
+const { t, uk, home, page, seamless, brand, year, schools, map, occasions } = edition(lang);
 const index = schools.indexOf(school);
 const previous = schools[(index + schools.length - 1) % schools.length], next = schools[(index + 1) % schools.length];
 const folder = `${home}pictures/${school.key}/`;
@@ -44,14 +46,19 @@ const origin = (m: any) => [keeper(m.origin, uk), m.place, m.date].filter(Boolea
 // When every drawing was made in the same way, this is said once.
 const drawn = new Set(school.motifs.map(m => m.kind)).size === 1 && kinds[school.motifs[0].kind];
 
-const heading = t(`${school.title}: motifs, colors, history`, `${school.title}: мотиви, кольори, історія`);
+// A search engine cuts a title after some 65 signs, so a long name keeps only what fits.
+const heading = `${school.title}: ${t("patterns and history", "візерунки й історія")}`;
+const title = [`${heading} | ${brand}`, heading, `${school.title} | ${brand}`].find(text => text.length <= 65) ?? school.title;
+const description = schools.some(s => s !== school && s.summary === school.summary) ? school.description.text : school.summary;
 const schema = (url: string, image: string) => ({ "@graph": [
-  { "@type": "Article", headline: school.title, url, inLanguage: lang, image, description: school.summary, citation: school.sources.map(s => s.url) },
+  { "@type": "Article", headline: school.title, url, inLanguage: lang, image, description, citation: school.sources.map(s => s.url) },
+  { "@type": "ImageObject", name: t(`Seamless pattern: ${school.title}`, `Безшовний патерн: ${school.title}`), contentUrl: new URL(seamless(school.key), Astro.site).href, encodingFormat: "image/svg+xml",
+    license: new URL(home + "terms/", Astro.site).href, acquireLicensePage: url, creditText: brand, creator: { "@type": "Organization", name: "Managed Code", url: "https://managed-code.com" } },
   { "@type": "BreadcrumbList", itemListElement: [[brand, home], [t("Ornaments", "Орнаменти"), home + "schools/"], [school.title, page(school.key)]].map(([name, path], i) =>
     ({ "@type": "ListItem", position: i + 1, name, item: new URL(path, Astro.site).href })) },
 ] });
 ---
-<Page {lang} path={`schools/${school.key}/`} type="article" title={`${heading} | ${brand}`} description={school.summary}
+<Page {lang} path={`schools/${school.key}/`} type="article" {title} {description}
   keywords={`${school.title}, ${school.place.text}, ${school.motifNames}`} social={school.social} {schema} {school}>
   <article>
     <section class:list={["story-top", { new: school.modern }]}>
@@ -60,7 +67,7 @@ const schema = (url: string, image: string) => ({ "@graph": [
         <h1>{school.title}</h1>
         <p class="lead">{school.description.text}<Refs refs={school.description.refs} /></p>
       </div>
-      <div class="big-cloth"><img src={folder + "cover.svg"} alt={school.title} width="760" height="760"></div>
+      <div class="big-cloth"><img src={folder + "cover.svg"} alt={t(`Pattern: ${school.title}`, `Візерунок: ${school.title}`)} width="760" height="760"></div>
     </section>
     <section class="facts">
       {school.code && <figure><Locator {lang} codes={[school.code]} /><figcaption>{map.full[school.code]}</figcaption></figure>}
@@ -91,12 +98,14 @@ const schema = (url: string, image: string) => ({ "@graph": [
         ))}
       </ol>
       <div class="words composition"><h2>{t("How we compose it", "Як ми його складаємо")}</h2>
-      <p>{t(`Our constructor lays these motifs ${composition(school.schemes, t)}. This arrangement and the exact screen colours are ours and modern.`,
-        `Конструктор викладає ці мотиви ${composition(school.schemes, t)}. Така побудова й точні екранні барви наші, сучасні.`)}</p></div>
+      <p>{t(`Our generator lays these motifs ${composition(school.schemes, t)}. This arrangement and the exact screen colours are ours and modern.`,
+        `Генератор викладає ці мотиви ${composition(school.schemes, t)}. Така побудова й точні екранні барви наші, сучасні.`)}</p></div>
     </section>
     <section class="try">
-      <h2>{t("Make your own from this ornament", "Збери свій візерунок із цього орнаменту")}</h2>
-      <a class="solid" href={`${home}create/#school=${school.key}`}>{t("Open the constructor", "Відкрити конструктор")} →</a>
+      <Swatch {lang} {school} />
+      <div><h2>{t("A seamless pattern from this ornament", "Безшовний патерн із цього орнаменту")}</h2>
+      <p>{t("This tile repeats on all sides without a seam. Take it as it is, or change its colours and layout in the generator.", "Ця плитка повторюється на всі боки без шва. Бери її готовою або зміни барви й розклад у генераторі.")}</p>
+      <p class="ways-out"><Take {lang} {school} /><a class="solid" href={`${home}create/#school=${school.key}`}>{t("Open in the generator", "Відкрити в генераторі")} →</a></p></div>
     </section>
     <section class="proof wrap">
       <div><h2>{t("Sources", "Джерела")}</h2>

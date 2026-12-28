@@ -46,13 +46,13 @@ const designs = [
 <section class="maker" id="editor" data-way="name">
   <div class="maker-side">
     <div class="maker-top">
-      <h1>{t("A pattern from your name", "Візерунок із твого імені")}</h1>
+      <h1>{t("Ukrainian pattern generator", "Генератор візерунків")}</h1>
       <div class="field">
         <label for="name">{t("Type a name", "Введи ім’я")}</label>
         <input id="name" type="text" dir="auto" placeholder={names[0]} autocomplete="off" spellcheck="false" aria-describedby="status">
         <button type="button" id="shuffle">{t("Another name", "Інше ім’я")}</button>
       </div>
-      <p id="status" role="status" data-unavailable={t("The constructor could not load. Refresh the page to try again.", "Не вдалося завантажити конструктор. Онови сторінку.")}
+      <p id="status" role="status" data-unavailable={t("The generator could not load. Refresh the page to try again.", "Не вдалося завантажити генератор. Онови сторінку.")}
         data-error={t("Please try again.", "Спробуй ще раз.")} data-copied={t("Link copied", "Посилання скопійовано")}></p>
       <noscript>{t("Enable JavaScript to draw your name.", "Увімкни JavaScript, щоб намалювати візерунок імені.")}</noscript>
     </div>

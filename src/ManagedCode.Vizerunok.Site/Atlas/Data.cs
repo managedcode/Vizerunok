@@ -15,7 +15,6 @@ internal sealed partial class Edition
         """;
 
     private string Brand => T("Vizerunok", "Візерунок");
-    private string[] HomeLines => language == PatternLanguage.English ? ["Ornaments", "of Ukraine"] : ["Орнаменти", "України"];
     private string[] HubLines => language == PatternLanguage.English ? ["Ornaments", "by region"] : ["Орнаменти", "за регіонами"];
     private string HubTitle => string.Join(' ', HubLines);
     private string Count => $"{schools.Count} {Plural(schools.Count, "ornaments", "орнамент", "орнаменти", "орнаментів")}";
@@ -51,7 +50,7 @@ internal sealed partial class Edition
     /// <summary>Everything the pages say in this language. Astro only lays it out.</summary>
     private void WriteData()
     {
-        var social = new[] { "", "schools/", "kinds/", "create/", "about/", "sources/", "terms/" }.ToDictionary(path => path, path => Preview(path, null));
+        var social = new[] { "", "schools/", "kinds/", "patterns/", "create/", "about/", "sources/", "terms/" }.ToDictionary(path => path, path => Preview(path, null));
         Directory.CreateDirectory(data);
         File.WriteAllText(Path.Combine(data, Lang + ".json"), Json(new
         {

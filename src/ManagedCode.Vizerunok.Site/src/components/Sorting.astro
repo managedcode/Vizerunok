@@ -2,6 +2,6 @@
 import { edition } from "../lib/site.js";
 const { lang, path } = Astro.props;
 const { t, home } = edition(lang);
-const pages = [["schools/", t("By oblast", "За областями")], ["kinds/", t("By kind", "За речами")]];
+const pages = [["schools/", t("By oblast", "За областями")], ["kinds/", t("By kind", "За речами")], ["patterns/", t("Patterns", "Патерни")]];
 ---
 <nav class="sorting" aria-label={t("Order", "Порядок")}>{pages.map(([to, label]) => <a href={home + to} aria-current={to === path ? "page" : undefined}>{label}</a>)}</nav>

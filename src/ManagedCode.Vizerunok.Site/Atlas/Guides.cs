@@ -13,7 +13,7 @@ internal sealed partial class Edition
         Write("llms.txt", $"""
             # {Brand}
 
-            > {T("Make a Ukrainian folk pattern from a name and save the SVG with its story.", "Створи український візерунок з імені й збережи SVG разом з його історією.")}
+            > {T("A Ukrainian pattern generator, ready seamless patterns and an atlas of ornaments with sources. Make a pattern from a name and save the SVG with its story.", "Генератор українських візерунків, готові безшовні патерни й атлас орнаментів із джерелами. Створи візерунок з імені й збережи SVG разом з його історією.")}
 
             ## {generator}
 
@@ -27,6 +27,7 @@ internal sealed partial class Edition
             - [{T("Map", "Мапа")}]({BaseUrl})
             - [{T("All ornaments by region", "Усі орнаменти за регіонами")}]({BaseUrl}schools/)
             - [{T("All ornaments by kind", "Усі орнаменти за речами")}]({BaseUrl}kinds/)
+            - [{T("Ready seamless patterns, SVG", "Готові безшовні патерни, SVG")}]({BaseUrl}patterns/) — {T("one tile per ornament", "плитка до кожного орнаменту")}: {BaseUrl}patterns/{schools[0].Key}.svg
             - [{T("All school facts", "Повні відомості про школи")}]({BaseUrl}llms-full.txt)
             {string.Join('\n', index)}
 

@@ -1,5 +1,6 @@
 ---
 import { edition } from "../lib/site.js";
+import Answers from "./Answers.astro";
 const { lang } = Astro.props;
 const { t, home } = edition(lang);
 const items = [
@@ -15,9 +16,7 @@ const items = [
   [t("Where does my name go?", "Куди потрапляє моє ім’я?"), t("Nowhere. The pattern is drawn in your browser. We count visits, but the counter does not get the name.", "Нікуди. Візерунок малюється у твоєму браузері. Ми рахуємо відвідування, але імені лічильник не отримує.")],
 ];
 ---
-<section class="faq wrap">
-  <div><h2>{t("Questions and answers", "Запитання й відповіді")}</h2>
+<Answers title={t("Questions and answers", "Запитання й відповіді")} {items}>
   <p><a href={home + "about/"}>{t("How we check ornaments", "Як ми перевіряємо орнаменти")} →</a></p>
-  <p><a href={home + "terms/"}>{t("Terms of use", "Умови користування")} →</a></p></div>
-  <dl>{items.map(([question, answer]) => <div><dt>{question}</dt><dd>{answer}</dd></div>)}</dl>
-</section>
+  <p><a href={home + "terms/"}>{t("Terms of use", "Умови користування")} →</a></p>
+</Answers>

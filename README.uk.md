@@ -12,7 +12,7 @@
 
 [![Чотири назви — Київ, Львів, Одеса, Харків](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/vizerunok.svg)](https://vizerunok.managed-code.com/uk/)
 
-[Створити свій візерунок](https://vizerunok.managed-code.com/uk/) · [Усі школи і джерела](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md)
+[Створити свій візерунок](https://vizerunok.managed-code.com/uk/) · [Генератор візерунків](https://vizerunok.managed-code.com/uk/create/) · [Готові безшовні патерни](https://vizerunok.managed-code.com/uk/patterns/) · [Усі школи і джерела](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md)
 
 ## Що це
 

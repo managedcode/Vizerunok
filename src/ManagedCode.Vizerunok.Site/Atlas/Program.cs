@@ -5,7 +5,7 @@ using ManagedCode.Vizerunok;
 // Writes what the pages are built from: pictures with their explanations, and one JSON file per language.
 var (root, data) = (args[0], args[1]);
 var url = new Uri(args[2]).AbsoluteUri.TrimEnd('/') + "/";
-foreach (var folder in new[] { "schools", "pictures", "names", "create", "about", "sources", "terms", "uk" }.Select(name => Path.Combine(root, name)).Where(Directory.Exists))
+foreach (var folder in new[] { "schools", "kinds", "patterns", "pictures", "names", "create", "about", "sources", "terms", "uk" }.Select(name => Path.Combine(root, name)).Where(Directory.Exists))
     Directory.Delete(folder, true);
 
 var editions = new[]

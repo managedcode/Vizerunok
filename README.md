@@ -12,7 +12,7 @@
 
 [![Four patterns for Lviv, Kyiv, Odesa and Kharkiv](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/vizerunok.svg)](https://vizerunok.managed-code.com/)
 
-[Try your name](https://vizerunok.managed-code.com/) · [Українською](https://vizerunok.managed-code.com/uk/) · [Explore the schools and sources](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md)
+[Try your name](https://vizerunok.managed-code.com/) · [Pattern generator](https://vizerunok.managed-code.com/create/) · [Ready seamless patterns](https://vizerunok.managed-code.com/patterns/) · [Українською](https://vizerunok.managed-code.com/uk/) · [Explore the schools and sources](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md)
 
 ## What it is
 

@@ -28,7 +28,7 @@ internal sealed partial class Edition(string root, string data, string url, Patt
     private string Prefix => T("", "uk/");
     internal string Lang => T("en", "uk");
     internal string BaseUrl => url + Prefix;
-    internal IEnumerable<string> Paths => ["", "schools/", "kinds/", "create/", "about/", "sources/", "terms/", .. schools.Select(s => $"schools/{s.Key}/")];
+    internal IEnumerable<string> Paths => ["", "schools/", "kinds/", "patterns/", "create/", "about/", "sources/", "terms/", .. schools.Select(s => $"schools/{s.Key}/")];
 
     private string T(string en, string uk) => language == PatternLanguage.English ? en : uk;
 
@@ -101,7 +101,10 @@ internal sealed partial class Edition(string root, string data, string url, Patt
             var name = Names(label).Take(200).FirstOrDefault(n =>
                 First(PatternGenerator.Generate(n, new PatternOptions { School = key, Shape = PatternShape.Cover }), inks)) ?? label;
             Picture(path + "cover", name, PatternShape.Cover, key);
-            Picture(path + "tile", name, PatternShape.Tile, key);
+            // Both languages offer the same seamless tile, so its name is the key of the ornament.
+            var repeated = Enumerable.Range(1, 200).Select(n => n == 1 ? key : $"{key} {n}").FirstOrDefault(n =>
+                First(PatternGenerator.Generate(n, new PatternOptions { School = key, Shape = PatternShape.Tile }), inks)) ?? key;
+            Picture($"patterns/{key}", repeated, PatternShape.Tile, key);
             Picture(path + "strip", name, PatternShape.Strip, key);
             var repeat = Artwork.Draw(name, new() { School = key, Shape = PatternShape.Cover, Scheme = PatternScheme.Repeat }, language);
             Write(path + "repeat.svg", repeat.Svg);

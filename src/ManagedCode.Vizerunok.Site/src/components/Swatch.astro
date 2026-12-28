@@ -1,0 +1,8 @@
+---
+// A seamless tile laid out as cloth. The picture itself is one tile; when it has loaded, its copies cover the ground.
+import { edition } from "../lib/site.js";
+const { lang, school } = Astro.props;
+const { t, seamless } = edition(lang);
+---
+<span class="cloth"><img loading="lazy" src={seamless(school.key)} alt={t(`Seamless pattern: ${school.title}`, `Безшовний патерн: ${school.title}`)} width="240" height="240"
+  onload="this.parentNode.style.backgroundImage=`url(${this.src})`">{school.modern && <em>{t("Modern", "Сучасний")}</em>}</span>

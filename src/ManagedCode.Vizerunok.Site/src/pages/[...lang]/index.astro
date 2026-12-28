@@ -14,13 +14,13 @@ const { t, brand, social, home, find, schools } = edition(lang);
 // Different crafts from different ends of the country. The rest is one click away.
 const chosen = ["hutsul", "petrykivka", "zastavna", "horodetske-wall", "kots", "tovsta", "kashtan", "borshchiv", "kosiv", "mezin", "krolevets", "ornek", "straw-pavuk", "odesa-kylym", "plakhta", "lemko"].map(find);
 const lines = t(["Ornaments", "of Ukraine"], ["Орнаменти", "України"]);
-const description = t("Browse Ukrainian ornaments by region, read their stories and make a pattern from a name. Save the drawing and its story.",
-  "Досліджуй українські орнаменти за регіонами, читай їхні історії та створи візерунок з імені. Збережи малюнок разом із поясненням.");
-const keywords = t("Ukrainian pattern generator, Ukrainian embroidery pattern, vyshyvanka pattern, Ukrainian folk art, name pattern, Petrykivka painting, pysanka pattern, Ukrainian ornament SVG",
-  "український візерунок, український орнамент, генератор орнаменту, генератор візерунка, вишиванка, ім’я у вишивці, орнамент за іменем, петриківський розпис, писанка, вишивка, орнамент svg");
+const description = t("Ukrainian ornaments by region with their stories and sources, free seamless patterns in SVG, and a generator that turns a name into a pattern.",
+  "Українські орнаменти за областями з історіями та джерелами, безплатні безшовні патерни в SVG і генератор візерунка з твого імені.");
+const keywords = t("Ukrainian ornaments, Ukrainian patterns, Ukrainian pattern generator, Ukrainian embroidery pattern, vyshyvanka pattern, Ukrainian folk art, name pattern, Petrykivka painting, pysanka pattern, Ukrainian ornament SVG",
+  "українські орнаменти, українські візерунки, українські патерни, генератор візерунків, генератор патернів, вишиванка, ім’я у вишивці, орнамент за іменем, петриківський розпис, писанка, вишивка, орнамент svg");
 const schema = (url: string, image: string) => ({ "@type": "WebSite", name: brand, url, image, description, inLanguage: lang, publisher: { "@type": "Organization", name: "Managed Code", url: "https://managed-code.com" } });
 ---
-<Page {lang} path="" title={t("Atlas of Ukrainian Ornaments and Pattern Constructor | Vizerunok", "Атлас українських орнаментів і конструктор | Візерунок")} {description} {keywords} social={social[""]} {schema}>
+<Page {lang} path="" title={t("Ukrainian Ornaments and Pattern Generator | Vizerunok", "Українські орнаменти й генератор візерунків | Візерунок")} {description} {keywords} social={social[""]} {schema}>
   <section class="hero">
     <div class="hero-text">
       <h1>{lines.map(line => <span>{line} </span>)}</h1>
@@ -37,7 +37,8 @@ const schema = (url: string, image: string) => ({ "@type": "WebSite", name: bran
     <Legend {lang} />
     <div class="cards">{chosen.map(school => <Card {lang} {school} />)}</div>
     <div class="more"><a class="solid" href={home + "schools/"}>{t(`All ${schools.length} by oblast`, `Усі ${schools.length} за областями`)} <span aria-hidden="true">→</span></a>
-    <a class="quiet" href={home + "kinds/"}>{t("Shirts, carpets, pysanky …", "Вишиванки, килими, писанки…")} <span aria-hidden="true">→</span></a></div>
+    <a class="quiet" href={home + "kinds/"}>{t("Shirts, carpets, pysanky …", "Вишиванки, килими, писанки…")} <span aria-hidden="true">→</span></a>
+    <a class="quiet" href={home + "patterns/"}>{t("Seamless patterns in SVG", "Безшовні патерни в SVG")} <span aria-hidden="true">→</span></a></div>
   </section>
   <Questions {lang} />
 </Page>

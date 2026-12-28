@@ -21,7 +21,7 @@ const linked = () => {
 };
 const shuffled = list => list.map(item => [Math.random(), item]).sort(([a], [b]) => a - b).map(([, item]) => item);
 
-function constructor(section) {
+function generator(section) {
   const all = shuffled(names().filter(name => name !== field.placeholder));
   let editor, turn = 0;
   const another = () => all[turn++ % all.length];
@@ -127,11 +127,12 @@ for (const dialog of document.querySelectorAll("dialog")) {
   dialog.addEventListener("click", event => { if (started && outside(event)) dialog.close(); });
 }
 
-if ($("studio") && linked()) location.replace(home + "create/" + location.hash); // Links from before the constructor had a page
+if ($("studio") && linked()) location.replace(home + "create/" + location.hash); // Links from before the generator had a page
 else {
   if ($("map")) connectMap($("map"));
   if ($("search")) connectSearch($("search"));
   if ($("studio")) model($("model"), import("./studio.js").then(({ studio }) => studio($("studio"))));
-  if ($("editor")) constructor($("editor"));
+  if ($("editor")) generator($("editor"));
+  if (document.querySelector("[data-png]")) import("./png.js");
   music($("music"));
 }

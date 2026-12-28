@@ -1,0 +1,8 @@
+---
+// Questions and answers beside a heading. The slot holds the links under the heading.
+const { title, items } = Astro.props;
+---
+<section class="faq wrap">
+  <div><h2>{title}</h2><slot /></div>
+  <dl>{items.map(([question, answer]) => <div><dt>{question}</dt><dd>{answer}</dd></div>)}</dl>
+</section>
