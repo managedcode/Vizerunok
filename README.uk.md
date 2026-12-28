@@ -21,7 +21,7 @@
 ## Як це працює
 
 1. **Введи ім’я.** Регістр і пробіли по краях не впливають на малюнок.
-2. **Поглянь, яку школу обрало ім’я.** Можна також вибрати одну зі шкіл на мапі.
+2. **Поглянь, яку історичну школу обрало ім’я.** Будь-яку школу можна вибрати за ключем.
 3. **Зміни форму й барви.** Якщо зафіксувати версію, те саме ім’я з тими самими налаштуваннями завжди дає однаковий візерунок.
 
 **У версії 0.8.0 те саме ім’я може отримати інший візерунок.** Тепер у каталозі 40 записів. Ми вилучили сім ключів, додали одинадцять і переглянули малюнки та барви. Навіть якщо вказати школу, малюнок може змінитися. Щоб відтворити давніший візерунок, зафіксуйте попередню версію. Перегляньте [джерела та зміни](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#changes).
@@ -39,7 +39,7 @@ dotnet tool install --global Vizerunok
 vizerunok generate Київ --shape cover
 ```
 
-У поточній папці з’являться `Київ-cover.svg` і `Київ-cover.txt`. Щоб побачити ключі шкіл і назви українською, виконай `vizerunok schools --language ukrainian`. Без цього параметра список буде англійською.
+У поточній папці з’являться `Київ-cover.svg` і `Київ-cover.txt`. Щоб побачити ключі шкіл і назви українською, виконай `vizerunok schools --language ukrainian`. Без цього параметра список буде англійською. Фільтруй список за допомогою `vizerunok schools --group historical` або `vizerunok schools --group modern`. У списку JSON групу вказано в полі `group`, а в C# — у `School.Group`.
 
 ### C# · .NET 10 і 11
 
@@ -157,18 +157,20 @@ vizerunok generate Київ --school hutsul+kosiv --shape cover
 ## Як додати візерунок
 
 1. Скопіюйте папку `patterns/_template` і дайте копії коротку назву латинкою.
-2. У `pattern.json` опишіть традицію обома мовами. Наведіть джерела й датований місцевий зразок до 1950 року.
+2. Вкажіть місце й два джерела поза Вікіпедією. Для `documented` засвідчіть місцеве побутування до 1950 року. Для `modern` вкажіть авторство, рік, основу й підставу для публікації.
 3. У `motifs/` створіть по файлу на кожен із щонайменше п’яти мотивів. Вкажіть джерело та спосіб відтворення.
-4. Перевірте папку командою `vizerunok validate patterns/my-key`. Виконайте `vizerunok preview patterns/my-key` і `vizerunok tables`.
+4. Виконайте `vizerunok validate patterns/my-key` і `./eng/regenerate.sh`.
 5. Перегляньте малюнки й тексти та відкрийте запит на злиття з папкою й оновленими таблицями.
 
 [Покрокова інструкція з прикладами](https://github.com/managedcode/Vizerunok/blob/main/docs/AddPattern.uk.md)
 
 ## Школи орнаменту
 
-Натисніть на зображення, щоб прочитати розповідь, або на назву, щоб переглянути джерела. У [довіднику](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md) наведено найдавніші свідчення, джерела малюнків і пояснення, як їх відтворено. Трипільський орнамент позначено як археологічний.
+За іменем програма добирає історичний візерунок. Новий чи осучаснений орнамент оберіть за ключем `--school KEY`. Натисніть на зображення, щоб прочитати розповідь, або на назву, щоб переглянути джерела. У [довіднику](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md) наведено найдавніші свідчення, джерела малюнків і пояснення, як їх відтворено. Трипільський орнамент позначено як археологічний.
 
 <!-- patterns:start -->
+
+### Історичні візерунки
 
 | Візерунок | Школа | Регіон | Застосування |
 | --- | --- | --- | --- |
@@ -213,11 +215,15 @@ vizerunok generate Київ --school hutsul+kosiv --shape cover
 | [<img width="80" alt="Сорочки з Жубровичів із тканими подолами" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/src/ManagedCode.Vizerunok/patterns/zhubrovychi/preview/tile.svg">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/src/ManagedCode.Vizerunok/patterns/zhubrovychi/preview/tile.txt) | [Сорочки з Жубровичів із тканими подолами](https://github.com/managedcode/Vizerunok/blob/main/src/ManagedCode.Vizerunok/patterns/zhubrovychi/pattern.json) | Середнє Полісся | Широкому полю на рукаві відповідає вузька смуга на подолі. |
 | [<img width="80" alt="Золотоніські рушники з червоним деревом" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/src/ManagedCode.Vizerunok/patterns/zolotonosha/preview/tile.svg">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/src/ManagedCode.Vizerunok/patterns/zolotonosha/preview/tile.txt) | [Золотоніські рушники з червоним деревом](https://github.com/managedcode/Vizerunok/blob/main/src/ManagedCode.Vizerunok/patterns/zolotonosha/pattern.json) | Середня Наддніпрянщина | Середнє стебло здіймається між двома вузькими квітчастими облямівками. |
 
+### Сучасні візерунки
+
+Поки що немає записів.
+
 <!-- patterns:end -->
 
 ## Чому саме такий візерунок?
 
-Програма обчислює число для кожної школи за її ключем та іменем. Перемагає школа з найбільшим числом. Для назви **Київ** це [гуцульська вишивка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#hutsul). У файлі TXT поруч із кожним малюнком описано мотиви й пояснено вибір школи.
+Програма обчислює число для кожної історичної школи за її ключем та іменем. Перемагає школа з найбільшим числом. Для назви **Київ** це [гуцульська вишивка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#hutsul). У файлі TXT поруч із кожним малюнком описано мотиви й пояснено вибір школи.
 
 Зв’язок імені з орнаментом придумали ми. [Що засвідчують джерела, а що є сучасною інтерпретацією](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#interpretation).
 
@@ -245,9 +251,11 @@ dotnet publish src/ManagedCode.Vizerunok.Site -c Release -warnaserror
 
 Розмісти вміст папки `src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot` на localhost або на сервері з HTTPS. Для модуля вкажи тип `application/wasm`. Тоді браузер зможе компілювати модуль під час завантаження й перевірити його контрольну суму SHA-256 перед запуском.
 
+Запит `{"schools":true}` до модуля WebAssembly повертає один рядок JSON із масивом записів `{key, en, uk, group}`. Порожній запит, як і раніше, повертає трійки `key, en, uk` для редактора.
+
 ## Як оновити приклади
 
-Для цього потрібен SDK .NET 11. У кореневій папці проєкту виконай `dotnet run --file docs/DrawExamples.cs -c Release`. Програма збереже малюнки й тексти в папках `docs/images/uk` і `docs/images/en`. Для початку кожного опису вона об’єднає чотири обкладинки в одне зображення.
+Встанови SDK .NET 10 і 11 та виконай `./eng/regenerate.sh` у кореневій папці проєкту. Скрипт оновить таблиці в обох README, усі попередні перегляди, еталонні хеші SVG, а також ілюстрації й тексти до документації обома мовами.
 
 ## Джерела
 

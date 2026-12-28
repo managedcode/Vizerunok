@@ -34,13 +34,14 @@ public static class Schools
         return Array.AsReadOnly(schools);
     }
 
-    /// <summary>Finds the school that a name leads to. Every school draws a lot for the name, and the highest lot wins.</summary>
+    /// <summary>Finds the historical school with the highest score for a name. Use <see cref="Get"/> for a modern design.</summary>
     public static School For(string name) => Choose(NameKey.Normalize(name), All);
 
     private static readonly Dictionary<PatternFigure, IReadOnlyList<School>> ByFigure =
-        Enum.GetValues<PatternFigure>().ToDictionary(figure => figure, figure => figure == PatternFigure.Any
-            ? All
-            : All.Where(s => s.Art.Count(figure) >= 2).ToArray());
+        Enum.GetValues<PatternFigure>().ToDictionary(figure => figure, figure => Candidates(All, figure));
+
+    internal static IReadOnlyList<School> Candidates(IEnumerable<School> schools, PatternFigure figure) =>
+        schools.Where(s => s.Group == PatternGroup.Historical && (figure == PatternFigure.Any || s.Art.Count(figure) >= 2)).ToArray();
 
     internal static IReadOnlyList<School> Matching(PatternFigure figure) => ByFigure[figure];
 
@@ -48,18 +49,19 @@ public static class Schools
     // A tie goes to the ordinally earlier key, independent of catalogue order.
     internal static School Choose(string normalized, IReadOnlyList<School> schools)
     {
-        var winner = schools[0];
+        School? winner = null;
         ulong best = 0;
         foreach (var candidate in schools)
         {
+            if (candidate.Group != PatternGroup.Historical) continue;
             var score = Seed.Score(candidate.Key + "/" + normalized);
-            if (score > best || (score == best && string.CompareOrdinal(candidate.Key, winner.Key) < 0))
+            if (winner is null || score > best || (score == best && string.CompareOrdinal(candidate.Key, winner.Key) < 0))
             {
                 winner = candidate;
                 best = score;
             }
         }
 
-        return winner;
+        return winner ?? throw new InvalidOperationException("No historical school matches the requested figure.");
     }
 }

@@ -1,6 +1,12 @@
 [Ukrainian guide](Schools.uk.md) · [Vizerunok](../README.md)
 
-# 40 entries in the ornament catalogue
+# Ornament catalogue
+
+## Two groups
+
+**Historical patterns** have evidence of local use before 1950. A name alone chooses from this group. All 40 entries below are historical.
+
+**Modern patterns** are new or modernised designs. Each credits the author, year, place and inspiration and explains why we may publish it. Find their keys with `vizerunok schools --group modern` and choose one with `--school KEY`. Adding them leaves name selection unchanged.
 
 <a id="interpretation"></a>
 
@@ -24,7 +30,7 @@ Seven keys were removed. The dates and drawings below explain how we distinguish
 
 The report on [`tsvitne`](<https://babayelka.kr.ua/news/82-traditsiini-vishiti-sorochki-kirovohradschini-istoriia-ta-elementi>) describes a shirt assembled from two parts. It gives no secure date for the berry embroidery. The [Holovanivsk district shirt](#holovanivsk) has a museum date. [Trypillia](#trypillia) remains a separately labelled archaeological entry.
 
-## Index
+## Historical patterns
 
 [Petrykivka painting](#petrykivka) · [Krolevets weaving](#krolevets) · [Kosiv ceramics](#kosiv) · [Hutsul embroidery](#hutsul) · [Trypillia archaeological ornament](#trypillia) · [Klembivka nyz embroidery](#podillia) · [Örnek](#ornek) · [Boiko embroidery](#boiko) · [Yavoriv toy painting](#yavoriv) · [Volyn embroidery](#volyn) · [Borshchiv embroidery](#borshchiv) · [Opishnia ceramics](#opishnia) · [Polissia embroidery](#polissia) · [Vytynanka paper cutting](#vytynanka) · [Chernihiv embroidery](#chernihiv) · [Poltava embroidery](#poltava) · [Bubnivka ceramics](#bubnivka) · [Poltava floral carpets of Reshetylivka](#kylym) · [Lemko pysanka](#lemko) · [Horodok stitch](#horodok) · [Lizhnyk wool weaving](#lizhnyk) · [Ikanycha pysanka](#ikanycha) · [Lemko bead collar](#kryvulka) · [Hutsul wood carving](#rizba) · [Hutsul brasswork](#mosiazh) · [Plakhty of Chernihiv region](#plakhta) · [Kharkiv kots carpets](#kots) · [Bereg weaving and cross-stitch](#bereg) · [Vybiika block printing](#vybiika) · [Azov Bulgarian silk towels](#hirsivka) · [Bird motifs of Holovanivsk district](#holovanivsk) · [Hutsul pysanky of the Kosiv area](#hutsul-pysanka) · [Shirtfront from Kozatska Sloboda](#kozatska) · [Zaporizhzhia scroll bands](#malynivka) · [Narodychi woven icon towels](#narodychi) · [Rudivka sleeve, 1914](#rudivka) · [Embroidered towels of Subotiv](#subotiv) · [Rose sleeves from the Volnovakha area](#volnovakha) · [Zhubrovychi shirts with woven hems](#zhubrovychi) · [Red tree rushnyky of Zolotonosha](#zolotonosha)
 

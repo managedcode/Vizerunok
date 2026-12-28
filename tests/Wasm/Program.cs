@@ -11,7 +11,13 @@ var cases = from style in Enum.GetValues<PatternStyle>()
             from shape in Enum.GetNames<PatternShape>().Append("badge")
             select (style, selection, shape);
 
-Console.WriteLine(JsonSerializer.Serialize(Schools.All.SelectMany(s => new[] { s.Key, s.Title.English, s.Title.Ukrainian })));
+Console.WriteLine(JsonSerializer.Serialize(Schools.All.Select(s => new
+{
+    key = s.Key,
+    en = s.Title.English,
+    uk = s.Title.Ukrainian,
+    group = s.Group.ToString().ToLowerInvariant(),
+})));
 var count = 0;
 foreach (var (style, selection, shape) in cases)
 {

@@ -506,15 +506,31 @@ public sealed class CliTests : IDisposable
             var school = Schools.Get(row.GetProperty("key").GetString()!);
             await Assert.That(row.GetProperty("title").GetString()).IsEqualTo(school.Title.Ukrainian);
             await Assert.That(row.GetProperty("place").GetString()).IsEqualTo(school.Place.Ukrainian);
+            await Assert.That(row.GetProperty("group").GetString()).IsEqualTo(school.Group.ToString().ToLowerInvariant());
         }
 
         var table = await RunAsync(["schools"]);
+        await Assert.That(table.Output).Contains("Historical patterns");
+        await Assert.That(table.Output).Contains("Modern patterns");
         await Assert.That(table.Output).IsEqualTo((await RunAsync(["schools", "--language", "english"])).Output);
         foreach (var school in Schools.All)
         {
             await Assert.That(table.Output).Contains($"{school.Key}\t{school.Title.English}\t{school.Place.English}");
             await Assert.That(table.Output).DoesNotContain(school.Title.Ukrainian);
         }
+    }
+
+    [Test]
+    public async Task SchoolsFilterUsesPatternGroupsOnly()
+    {
+        var modern = await RunAsync(["schools", "--group", "modern", "--json"]);
+        await Assert.That(modern.Code).IsEqualTo(0);
+        using var rows = JsonDocument.Parse(modern.Output);
+        await Assert.That(rows.RootElement.GetArrayLength()).IsEqualTo(Schools.All.Count(s => s.Group == PatternGroup.Modern));
+        var historical = await RunAsync(["schools", "--group", "historical", "--language", "ukrainian"]);
+        await Assert.That(historical.Output).Contains("Історичні візерунки");
+        await Assert.That(historical.Output).DoesNotContain("Сучасні візерунки");
+        await Assert.That((await RunAsync(["schools", "--group", "documented"])).Code).IsEqualTo(2);
     }
 
     [Test]

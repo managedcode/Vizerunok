@@ -13,7 +13,7 @@ public sealed class DesignTests
     [Test]
     public async Task RendezvousIsUniformAndRemovalOnlyReroutesTheWinners()
     {
-        var schools = Schools.All;
+        var schools = Schools.Matching(PatternFigure.Any);
         const int ExpectedPerSchool = 500;
         var counts = schools.ToDictionary(s => s.Key, _ => 0, StringComparer.Ordinal);
         var remaining = schools.Skip(1).Reverse().ToArray();

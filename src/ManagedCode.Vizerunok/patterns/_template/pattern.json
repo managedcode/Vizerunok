@@ -1,6 +1,6 @@
 {
   "$schema": "../pattern.schema.json",
-  "_comment": "Copy this folder. Change key to the folder name. Replace every example, including sources and earliest evidence.",
+  "_comment": "Set key to the folder name. Replace all examples. For historical patterns keep documented and cite pre-1950 evidence. For modern patterns replace acceptance with only status (modern), object, repeatable (true), author, year, basis and rights. Cite place in both groups.",
   "key": "volyn-example",
   "title": {
     "en": "Volyn embroidery",

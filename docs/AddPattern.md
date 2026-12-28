@@ -2,15 +2,16 @@
 
 [Українською](AddPattern.uk.md) · [Copy the example](../src/ManagedCode.Vizerunok/patterns/_template) · [See the Volyn folder](../src/ManagedCode.Vizerunok/patterns/volyn)
 
-A pattern is one regional tradition. The tool calls it a *school*. A motif is one small design that can be repeated, like a star on a cuff. You can make the whole contribution in a text editor. Keep the files in UTF-8.
+One folder describes one pattern, called a *school* in the tool. A motif is a repeatable element such as a star on a cuff. Save all files as UTF-8.
 
 ## 1. Check the evidence and copy the example
 
-Find two independent pages a reader can open. Start with a museum object, a scholarly study or an illustrated book. At least one must show the ornament on a traditional object **in the region before 1950**. A recent publication can describe an old shirt. Record both dates separately.
+Both groups need a cited place, at least five distinct motifs and two independent pages besides Wikipedia. Use direct links. Include a relevant Wikipedia article as extra reading. Distinguish the place of manufacture from the collecting locality.
 
-Look for a repeated ornament shared by a community. A listing in a heritage register needs historical evidence alongside it. For a revival, trace the pattern back to documented historical objects. Leave out single scenes, one person's style and recent inventions. If the date, region or connection is uncertain, collect more evidence before submitting. Every folder needs `documented` status and at least five distinct motifs. Link to Wikipedia when an article exists, in addition to the two sources. Use the exact page or inventory link in the drawing and its source entry. Record a collection place separately from a place of manufacture.
+- **Historical** (`documented`). A museum record, study or book must show a repeated community ornament on a local object before 1950. Keep the date of the object separate from the publication year. A register entry alone is insufficient. A revival must continue documented objects. Exclude individual artworks, personal styles and recent inventions from this group.
+- **Modern** (`modern`). Credit a new or modernised design to its author. Document where and when it was made, what inspired it and why it may be published. Choose it by key with `--school my-key`. A name alone selects a historical school.
 
-Open a terminal in the folder containing `Vizerunok.slnx`. With the .NET 10 SDK, build the local tool once **before editing**.
+Open a terminal in the folder containing `Vizerunok.slnx`. With the .NET 10 and 11 SDKs, build the local tool once **before editing**.
 
 ```sh
 dotnet build src/ManagedCode.Vizerunok.Cli -c Release
@@ -26,7 +27,7 @@ Use a lowercase Latin letter first, followed by lowercase letters, digits or hyp
 
 ## 2. Fill in the research in pattern.json
 
-Keep the double quotes, square brackets and commas of the example. There is no comma after the last item. When using the examples below, replace the whole field inside the existing file. Leave the outer braces in place. Keep the `$schema` links for editors that can check JSON as you type. Use `_comment` for an explanation to the next editor. Replace all the example material, including the Volyn references.
+Keep the double quotes, square brackets and commas of the example. There is no comma after the last item. When using the examples below, replace the whole field inside the existing file. Leave the outer braces in place. Keep the `$schema` links for editors that can check JSON as you type. Use a top-level `_comment` for an explanation to the next editor. Replace all the example material, including the Volyn references.
 
 **Start with `sources`.** Give each source a short, unique `id` such as `s1`. Copy the published `title`, `author`, publication `year` and direct `url`. Use `null` without quotes for an unknown author or year. Choose `Museum` for an object record, `Article` for research, `Book` for an album or book, `Register`, `Encyclopedia`, `Wikipedia` or `News`. Use `Website` for other supporting material. In `supports`, say exactly what the reader will find and give a page, inventory number or figure where possible.
 
@@ -49,9 +50,11 @@ Write each fact in `en` and `uk` with its own `sources` list. Keep the English f
 | `colors`, `palettes` | Describe the documented colours in words. Choose screen equivalents for each role below. |
 | `schemes`, `schemeSources` | Choose the closest layouts and cite the objects or descriptions that informed the choice. Use `Bands` for strips, `Repeat` for a field, `Medallion` for a centre, `Radial` for rays or `Axis` for a design along a stem. |
 
-In `acceptance`, keep `repeatable` true, `singleAuthor` and `recentInvention` false only when the evidence warrants it. Choose the object from `shirts`, `rushnyky`, `carpets`, `runners`, `kerchiefs`, `belts`, `cloth`, `blankets`, `collars`, `pottery`, `wood`, `metal`, `eggs`, `walls`, `stoves` or `paper`. For a revival add `"revival": true` and `"continuesHistoricalObjects": true` with the link explained in the history.
+**Historical.** Set `acceptance.status` to `documented`. In `acceptance`, keep `repeatable` true, `singleAuthor` and `recentInvention` false only when the evidence warrants it. Choose the object from `shirts`, `rushnyky`, `carpets`, `runners`, `kerchiefs`, `belts`, `cloth`, `blankets`, `collars`, `pottery`, `wood`, `metal`, `eggs`, `walls`, `stoves` or `paper`. For a revival add `"revival": true` and `"continuesHistoricalObjects": true` with the link explained in the history.
 
 In `earliest` describe the oldest evidence you found. Cite the museum record, study or book. Preserve the wording of a date range in both languages and use its last possible year as the numeric bound, for example `1900` for the late nineteenth century. Use negative years for BCE. Never turn an uncertain period into an exact date in the text.
+
+**Modern.** Replace the whole `acceptance` object. Use exactly `status` (`modern`), `object` (same list plus `facades`), `repeatable` (`true`), `author`, `year`, `basis` and `rights`. Write `author` and `basis` as `{en, uk, sources}`. Identify the older ornament, plant or place behind the design. Give the creation year as an integer. In `rights` use only `en` and `uk` to explain permission to publish the drawing. Keep the cited `place` at the top level. See the [fictional example](../tests/ManagedCode.Vizerunok.Tests/Fixtures/test-modern/pattern.json).
 
 ## 3. Draw one motif per file
 
@@ -60,11 +63,12 @@ Keep at least five distinct files in `motifs/`. Name them `01.json`, `02.json` a
 - Use the local `name` as published, with transliteration and a short translation in English. If the source gives no name, remove `name` and write `"unnamed": true`. Describe the visible shapes in `description`. Add `meaning` only with published support and qualify it as “often read as”.
 - Choose `Round`, `Square` or `Triangular` for `figure` according to the overall shape. Use `Any` for an unclassified plant or bird.
 - Put the supporting IDs in `sources` and copy one of their exact URLs into `provenance.url`. Use `interpretation` for your own rendering from a description, including the sample drawings here. Use `transcription` only after comparing the drawing directly with an object or plate. Supply `museum` and `inventory`, or `publication` and `plate`, plus bilingual `date` and `place` in `provenance`. Record any uncertain or damaged area honestly.
+- Only in a modern pattern, use `original` for a motif drawn for Vizerunok. Its cited `url` must document the subject of the drawing.
 - Set `pen` once in `pattern.json`. Counted work uses `stitch`, `weave` or `bead`. For drawn work choose `brush`, `glaze`, `carve`, `print`, `cut` or `wax`. The natural style uses this technique for the marks.
 
 ### Counted work
 
-Find the shortest complete repeat. Count the threads, squares or beads across and down. Copy one row at a time from the top left. Use the same number of rows and columns, up to 96. Pad a short side with background cells and check the spacing in the repeat. Preserve leading zeros by keeping each row inside quotes.
+Find the shortest complete repeat. Count the threads, squares or beads across and down. Copy one row at a time from the top left. Use the same number of rows and columns, up to 96. Pad a short side with background cells and check the spacing in the repeat. Preserve leading zeros by keeping each row inside quotes. Avoid hooked arms that repeat every quarter-turn without mirror symmetry. The validator rejects these grids because they can resemble a swastika.
 
 In counted embroidery, weaving and beadwork use solid colours. Never put a pale intermediate tint between neighbouring colours. For example, use red and thin black or blue details on white for Polissia. Roles can touch across repeats, so the validator checks every combination in the traditional, natural and managed palettes. It rejects a colour with OKLab lightness of at least 0.70 within 0.05 of the blend of two other colours at that lightness when the endpoints differ by at least 0.25 in lightness.
 
@@ -78,7 +82,7 @@ In `palettes`, choose five `#RRGGBB` colours. Each digit points to one role. `0`
 
 ### Free-hand work
 
-Trace the outline on a square divided into 24 units each way. The centre is `[0,0]`. Left and top are −12, right and bottom are 12. Draw large areas first and details last. Each part uses a colour `role` and an ordered list of numbers called `args`. This practice drawing puts a dot over a diamond.
+Construct the motif from simple shapes. Never trace a photograph. Use at most 48 points per polygon and 160 polygon points in the entire motif, including `versions` and `variants`. The limit covers `polygon`, `flat` and `eye`. Draw on a square divided into 24 units each way. The centre is `[0,0]`. Left and top are −12, right and bottom are 12. Draw large areas first and details last. Each part uses a colour `role` and an ordered list of numbers called `args`. This practice drawing puts a dot over a diamond.
 
 ```json
 "drawing": {
@@ -105,14 +109,13 @@ dotnet run --project src/ManagedCode.Vizerunok.Cli -c Release --no-build -- tabl
 
 A failure gives the file and field. Fix it and repeat. Exit code 0 means the checks passed. Omit the folder after `validate` to check every entry. The colour check considers five kinds of colour vision. The tool can adjust inks to keep touching shapes legible.
 
-Open `preview/tile.svg`, `band.svg` and `repeat.svg`. Each has a Ukrainian `.txt` and an English `.en.txt`. Put four copies of the repeat in a two-by-two square and look at the joins. Regenerate after edits. The `tables` command updates both READMEs.
+Open `preview/tile.svg`, `band.svg` and `repeat.svg`. Each has a Ukrainian `.txt` and an English `.en.txt`. Put four copies of the repeat in a two-by-two square and look at the joins. Regenerate after edits.
 
 ## 5. Review and submit
 
-The first three commands read the folder as you edit. The school list, generator and full theme check use the data from the most recent build. Rebuild, then check every theme for your key.
+From the repository root run `./eng/regenerate.sh` to rebuild the catalogue, refresh both README tables and all previews, write the SVG golden hashes and draw the documentation pictures with their stories. Review the diff, especially any changed hashes. Regeneration is separate from `validate`. Check every theme for your key after rebuilding.
 
 ```sh
-dotnet build src/ManagedCode.Vizerunok.Cli -c Release
 dotnet run --project src/ManagedCode.Vizerunok.Cli -c Release --no-build -- check --school my-key
 ```
 

@@ -2,7 +2,14 @@ using System.Buffers.Binary;
 using System.Runtime.InteropServices;
 using System.Text;
 using System.Text.Json;
+using System.Text.Json.Serialization;
 using ManagedCode.Vizerunok;
+
+internal sealed record SchoolEntry(string Key, string En, string Uk, string Group);
+
+[JsonSourceGenerationOptions(PropertyNamingPolicy = JsonKnownNamingPolicy.CamelCase)]
+[JsonSerializable(typeof(SchoolEntry[]))]
+internal sealed partial class CatalogueJson : JsonSerializerContext;
 
 internal static unsafe class Exports
 {
@@ -29,7 +36,7 @@ internal static unsafe class Exports
     {
         try
         {
-            // An empty request lists schools. Generate accepts the existing worker argument array.
+            // The installed editor consumes the empty request in triples.
             if (length == 0)
                 return Write([.. Schools.All.SelectMany(s => new[] { s.Key, s.Title.English, s.Title.Ukrainian })]);
 
@@ -38,7 +45,15 @@ internal static unsafe class Exports
             using var request = JsonDocument.ParseValue(ref reader);
             var args = request.RootElement;
             if (args.ValueKind == JsonValueKind.Object)
+            {
+                if (args.TryGetProperty("schools", out var schools) && schools.ValueKind == JsonValueKind.True)
+                {
+                    var entries = Schools.All.Select(s => new SchoolEntry(s.Key, s.Title.English, s.Title.Ukrainian,
+                        s.Group.ToString().ToLowerInvariant())).ToArray();
+                    return Write([JsonSerializer.Serialize(entries, CatalogueJson.Default.SchoolEntryArray)]);
+                }
                 return Write(Palettes(args.GetProperty("color").GetString()!, Language(args.GetProperty("uk").GetBoolean())));
+            }
             return Write(Generate(args));
         }
         catch (Exception error)

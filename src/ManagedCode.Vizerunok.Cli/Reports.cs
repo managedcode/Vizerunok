@@ -5,18 +5,26 @@ namespace ManagedCode.Vizerunok.Cli;
 
 internal static class Reports
 {
-    internal static void ListSchools(TextWriter output, PatternLanguage language, bool json)
+    internal static string Heading(PatternGroup group, PatternLanguage language) => language == PatternLanguage.Ukrainian
+        ? group == PatternGroup.Historical ? "Історичні візерунки" : "Сучасні візерунки"
+        : group == PatternGroup.Historical ? "Historical patterns" : "Modern patterns";
+
+    internal static void ListSchools(TextWriter output, IReadOnlyList<School> schools, PatternLanguage language, bool json, PatternGroup? filter)
     {
-        var rows = Schools.All.Select(s => new SchoolRow(s.Key, s.Title.In(language), s.Place.In(language))).ToArray();
+        var selected = schools.Where(s => filter is null || s.Group == filter);
         if (json)
         {
+            var rows = selected.OrderBy(s => s.Group)
+                .Select(s => new SchoolRow(s.Key, s.Title.In(language), s.Place.In(language), Program.Key(s.Group))).ToArray();
             output.WriteLine(JsonSerializer.Serialize(rows, CliJson.Context.SchoolRowArray));
             return;
         }
 
-        foreach (var row in rows)
+        foreach (var group in Enum.GetValues<PatternGroup>().Where(g => filter is null || g == filter))
         {
-            output.WriteLine($"{row.Key}\t{row.Title}\t{row.Place}");
+            output.WriteLine(Heading(group, language));
+            foreach (var school in selected.Where(s => s.Group == group))
+                output.WriteLine($"{school.Key}\t{school.Title.In(language)}\t{school.Place.In(language)}");
         }
     }
 

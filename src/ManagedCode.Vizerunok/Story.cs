@@ -15,14 +15,28 @@ internal static class Story
         var story = new StringBuilder();
         void Line(string text = "") => story.Append(text).Append('\n');
         Line(uk ? $"«{pattern.Name}» · {school.Title.Ukrainian}" : $"“{pattern.Name}” · {school.Title.English}");
-        Line(school.Place.In(language));
+        foreach (var entry in pattern.Schools)
+        {
+            var title = pattern.Schools.Count > 1 ? entry.Title.In(language) + " · " : "";
+            var place = entry.Place.In(language);
+            if (entry.Group == PatternGroup.Historical)
+            {
+                Line(title + (uk ? $"Історичний візерунок · {place}" : $"Historical pattern · {place}"));
+                continue;
+            }
+            var evidence = entry.Evidence;
+            Line(title + (uk ? $"Сучасний візерунок · {place}" : $"Modern pattern · {place}"));
+            Line(uk ? $"Авторство — {evidence.Author!.Ukrainian}, {evidence.Created} р."
+                    : $"Designed by {evidence.Author!.English} in {evidence.Created}.");
+            Line((uk ? "Основа — " : "Inspiration — ") + evidence.Basis!.In(language));
+        }
         Line();
         Line(school.Story.In(language));
         Line(school.Technique.In(language));
         Line();
         var selection = uk
-            ? "За іменем і ключем кожної школи програма обчислює число. Виграє школа з найбільшим числом. За однакового набору шкіл результат для того самого імені завжди однаковий."
-            : "Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.";
+            ? "За іменем і ключем кожної історичної школи програма обчислює число. Виграє школа з найбільшим числом."
+            : "Each historical school gets a score based on its key and the name. The highest score wins.";
         if (pattern.Schools.Count > 1)
         {
             var partners = Join(pattern.Schools.Skip(1).Select(s => s.Title.In(language)).ToList(), uk);
@@ -47,8 +61,8 @@ internal static class Story
         }
         else if (options.Figure != PatternFigure.Any)
         {
-            selection = uk ? "Спершу програма добирає школи, які мають хоча б два мотиви потрібної форми. З них обирає ту, що отримала за іменем найбільше число."
-                           : "Only schools with at least two motifs of the requested shape take part. The school with the highest score for this name wins.";
+            selection = uk ? "Спершу програма добирає історичні школи, які мають хоча б два мотиви потрібної форми. З них обирає ту, що отримала за іменем найбільше число."
+                           : "Only historical schools with at least two motifs of the requested shape take part. The school with the highest score for this name wins.";
         }
         Line(selection);
         if (options.Figure != PatternFigure.Any)
@@ -73,8 +87,10 @@ internal static class Story
                     : $"You asked for {figure} motifs. " + (matches ? "This guides the choice of the main motif." : "This school has none, so the pattern keeps the school's own motifs."));
             }
         }
-        Line(uk ? $"Композиція — {drawing.Layout.Ukrainian}. Це вільна сучасна інтерпретація традиції."
-                : $"The design takes the form of {drawing.Layout.English}. The drawing is a free modern interpretation of the tradition.");
+        var composition = uk ? $"Композиція — {drawing.Layout.Ukrainian}." : $"The design takes the form of {drawing.Layout.English}.";
+        if (pattern.Schools.All(s => s.Group == PatternGroup.Historical))
+            composition += uk ? " Це вільна сучасна інтерпретація традиції." : " The drawing is a free modern interpretation of the tradition.";
+        Line(composition);
 
         var details = new List<string>();
         foreach (var note in drawing.Notes)
@@ -87,7 +103,10 @@ internal static class Story
 
         Line();
         var theme = Key(options.Theme);
+        var modern = school.Group == PatternGroup.Modern;
         var palette = options.Color is null ? ThemeName(options.Theme, uk) : (uk ? $"за кольором {options.Color}" : $"based on {options.Color}");
+        if (modern && options.Color is null && options.Theme == PatternTheme.Traditional)
+            palette = uk ? "авторська" : "the designer’s own";
         var round = options.EffectiveRoundness.ToString("R", CultureInfo.InvariantCulture);
         var calm = options.Calm.ToString("R", CultureInfo.InvariantCulture);
         var natural = options.Style == PatternStyle.Natural;
@@ -114,7 +133,8 @@ internal static class Story
                 Line((uk ? "Для кращої видимості змінено світлоту " : "Lightness adjusted for visibility ") + string.Join(", ", changes) + ".");
             }
         }
-        Line((uk ? "Традиційні барви · " : "Traditional palette · ") + school.Colors.In(language));
+        var colorsLabel = modern ? (uk ? "Авторські барви" : "Designer’s palette") : (uk ? "Традиційні барви" : "Traditional palette");
+        Line(colorsLabel + " · " + school.Colors.In(language));
         var report = pattern.Accessibility;
         var contrast = report.Results.Min(r => r.ShapeContrast).ToString("F2", CultureInfo.InvariantCulture);
         var difference = report.Results.Min(r => r.ColorDifference).ToString("F3", CultureInfo.InvariantCulture);

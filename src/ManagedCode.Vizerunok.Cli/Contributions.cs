@@ -20,12 +20,12 @@ internal static class Contributions
         {
             try
             {
-                var school = PatternReader.Folder(path);
+                // Rendering is also used to review drawings that still need simplifying.
+                var school = PatternReader.Folder(path, validateConstruction: action == "validate");
                 CheckColors(school);
                 if (action == "preview") Preview(school, path);
                 schools.Add(school);
-                var status = school.Evidence.Reason is { } reason ? $"historical review pending — {reason.English}" : "documented";
-                output.WriteLine($"{school.Key}: {school.Motifs.Count} motifs, {status}");
+                output.WriteLine($"{school.Key}: {school.Motifs.Count} motifs, {school.Evidence.Status}");
             }
             catch (Exception ex) when (ex is InvalidDataException or IOException or UnauthorizedAccessException)
             {
@@ -39,7 +39,7 @@ internal static class Contributions
             Table("README.md", sorted, PatternLanguage.English);
             Table("README.uk.md", sorted, PatternLanguage.Ukrainian);
         }
-        output.WriteLine($"{schools.Count} checked, {schools.Count(s => s.Evidence.Status == "review")} awaiting historical review.");
+        output.WriteLine($"{schools.Count(s => s.Group == PatternGroup.Historical)} historical, {schools.Count(s => s.Group == PatternGroup.Modern)} modern.");
         return 0;
     }
 
@@ -119,21 +119,32 @@ internal static class Contributions
         var last = original.IndexOf(end, StringComparison.Ordinal);
         if (first < 0 || last <= first) throw new InvalidDataException($"{file}: missing pattern table markers");
         var uk = language == PatternLanguage.Ukrainian;
-        var table = new StringBuilder(original[..first]).Append(start).Append("\n\n")
-            .Append(uk ? "| Візерунок | Школа | Регіон | Застосування |" : "| Pattern | School | Region | Use |")
-            .Append("\n| --- | --- | --- | --- |\n");
+        var table = new StringBuilder(original[..first]).Append(start).Append("\n\n");
         string Cell(LocalizedText value) => WebUtility.HtmlEncode(value.In(language)).Replace("|", "&#124;", StringComparison.Ordinal)
             .ReplaceLineEndings(" ");
-        foreach (var school in schools)
+        foreach (var group in Enum.GetValues<PatternGroup>())
         {
-            var path = $"src/ManagedCode.Vizerunok/patterns/{school.Key}";
-            var tile = $"https://raw.githubusercontent.com/managedcode/Vizerunok/main/{path}/preview/tile";
-            var link = $"https://github.com/managedcode/Vizerunok/blob/main/{path}/pattern.json";
-            var title = Cell(school.Title);
-            var note = school.Evidence.Status == "review" ? (uk ? " (триває перевірка)" : " (under review)") : "";
-            table.Append($"| [<img width=\"80\" alt=\"{title}\" src=\"{tile}.svg\">]({tile}{(uk ? "" : ".en")}.txt) | ")
-                .Append($"[{title}]({link}){note} | {Cell(school.Region)} | {Cell(school.Usage)} |\n");
+            table.Append("### ").Append(Reports.Heading(group, language)).Append("\n\n");
+            var entries = schools.Where(s => s.Group == group).ToArray();
+            if (entries.Length == 0)
+            {
+                table.Append(uk ? "Поки що немає записів.\n\n" : "No entries yet.\n\n");
+                continue;
+            }
+            table.Append(uk ? "| Візерунок | Школа | Регіон | Застосування |" : "| Pattern | School | Region | Use |")
+                .Append("\n| --- | --- | --- | --- |\n");
+            foreach (var school in entries)
+            {
+                var path = $"src/ManagedCode.Vizerunok/patterns/{school.Key}";
+                var tile = $"https://raw.githubusercontent.com/managedcode/Vizerunok/main/{path}/preview/tile";
+                var link = $"https://github.com/managedcode/Vizerunok/blob/main/{path}/pattern.json";
+                var title = Cell(school.Title);
+                var credit = school.Evidence.Author is { } author ? $" · {Cell(author)}, {school.Evidence.Created}" : "";
+                table.Append($"| [<img width=\"80\" alt=\"{title}\" src=\"{tile}.svg\">]({tile}{(uk ? "" : ".en")}.txt) | ")
+                    .Append($"[{title}]({link}){credit} | {Cell(school.Region)} | {Cell(school.Usage)} |\n");
+            }
+            table.Append('\n');
         }
-        File.WriteAllText(file, table.Append('\n').Append(original.AsSpan(last)).ToString());
+        File.WriteAllText(file, table.Append(original.AsSpan(last)).ToString());
     }
 }

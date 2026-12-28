@@ -26,7 +26,7 @@ internal static class Groups
             return new Entry(group.Key, lead, Schools.Matching(figures.FirstOrDefault()));
         }).ToArray();
 
-        var leads = entries.Length <= Schools.All.Count ? AssignOnce(entries) : AssignNeighbours(entries);
+        var leads = entries.Length <= Schools.Matching(PatternFigure.Any).Count ? AssignOnce(entries) : AssignNeighbours(entries);
         foreach (var (name, lead) in leads)
         {
             if (!pinned.ContainsKey(name)) pinned.Add(name, [lead]);

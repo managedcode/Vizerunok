@@ -34,7 +34,7 @@ internal sealed class Mix
         var layout = mix.Frame(12, 6);
         for (var i = 0; i < schools.Count; i++)
             mix._scene.Notes.Add(Labels.Credit(schools[i], mix._notes[i]));
-        return mix._scene.Finish(layout);
+        return mix._scene.Finish(layout, schools);
     }
 
     private string Body(int owner, bool side)

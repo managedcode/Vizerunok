@@ -1,0 +1,8 @@
+{
+  "unnamed": true,
+  "description": { "en": "Bud.", "uk": "Пуп’янок." },
+  "figure": "Round",
+  "sources": ["plant"],
+  "provenance": { "kind": "original", "url": "https://example.org/cherry" },
+  "drawing": { "grid": ["01110", "11111", "11111", "01110", "00100"] }
+}

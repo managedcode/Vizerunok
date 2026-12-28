@@ -8,10 +8,12 @@ public sealed class GroupTests
     [Test]
     public async Task SmallGroupsDrawTheHighestLotsIndependentlyOfOrder()
     {
-        var names = Enumerable.Range(0, Schools.All.Count).Select(i => FormattableString.Invariant($"n{i}")).ToArray();
+        var count = Schools.All.Count(s => s.Group == PatternGroup.Historical);
+        var names = Enumerable.Range(0, count).Select(i => FormattableString.Invariant($"n{i}")).ToArray();
         var patterns = Group(names);
         await Assert.That(patterns.Select(p => p.Name).SequenceEqual(names)).IsTrue();
-        await Assert.That(patterns.Select(p => p.School).Distinct().Count()).IsEqualTo(Schools.All.Count);
+        await Assert.That(patterns.Select(p => p.School).Distinct().Count()).IsEqualTo(count);
+        await Assert.That(patterns.All(p => p.School.Group == PatternGroup.Historical)).IsTrue();
         await Assert.That(Group(names.Reverse()).Reverse().Select(p => p.School).SequenceEqual(patterns.Select(p => p.School))).IsTrue();
 
         var sample = Group(["Лада", "Ірина", "Мрія", "Дніпро", "Львів"]);
@@ -37,7 +39,7 @@ public sealed class GroupTests
             await Assert.That(previous.Contains(patterns[i].School)).IsFalse();
         }
         await Assert.That(patterns[0].School.Key).IsEqualTo("vybiika");
-        await Assert.That(patterns[Schools.All.Count].School.Key).IsEqualTo("podillia");
+        await Assert.That(patterns[Schools.Matching(PatternFigure.Any).Count].School.Key).IsEqualTo("podillia");
     }
 
     [Test]
