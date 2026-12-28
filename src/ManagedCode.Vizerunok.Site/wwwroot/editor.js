@@ -10,17 +10,18 @@ const sliderIds = ["roundness", "calm"];
 const groups = ["style", "figure", "shape"];
 const selected = group => document.querySelector('input[name="' + group + '"]:checked');
 const currentName = () => field.value.trim();
-const samplePath = index => index ? "names/" + index + ".svg" : "cover.svg";
 const wall = $("wall");
 const map = $("map");
 const choice = $("choice");
 const swatches = $("colors-row");
-const random = (...except) => {
-  const candidates = names.filter(name => !except.includes(name));
-  return candidates[Math.floor(Math.random() * candidates.length)];
-};
+const pickOne = items => items[Math.floor(Math.random() * items.length)];
 
-function examples() {
+function random(previous, theme, name) {
+  return pickOne(names.filter(item => item !== previous && item.name !== name &&
+    item.theme !== previous?.theme && item.theme !== theme));
+}
+
+function examples(pick, display) {
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
   let timer, stopped = motion.matches || !!currentName() || !!choice.value || document.activeElement === field;
   function stop() {
@@ -29,13 +30,11 @@ function examples() {
   }
   async function next() {
     if (stopped || document.hidden) return;
-    const name = random(field.placeholder);
-    const i = names.indexOf(name);
+    const example = pick();
     try {
-      const image = await picture(samplePath(i), name);
+      const image = await picture(example.src, example.name);
       if (stopped || document.hidden) return;
-      field.placeholder = name;
-      paint($("sample"), surface(image));
+      display(example, surface(image));
     } catch {
       stop(); // Keep the last complete example if the next image is unavailable.
     } finally {
@@ -49,34 +48,25 @@ function examples() {
     clearTimeout(timer);
     if (!document.hidden && !stopped) timer = setTimeout(next, 4000);
   });
-  if (stopped) {
-    // Keep the static example for reduced motion, with the same pixel alignment as the editor.
-    const art = $("art");
-    const src = svgUrl(art.firstElementChild.outerHTML);
-    picture(src, field.placeholder).then(image => art.replaceWith(surface(image)), stop)
-      .finally(() => URL.revokeObjectURL(src));
-  } else next();
+  if (!stopped) timer = setTimeout(next, 4000);
   return stop;
 }
 
-function readHash() {
-  const hash = new URLSearchParams(location.hash.slice(1));
+function readSettings(hash = new URLSearchParams()) {
+  $("settings").reset();
   field.value = hash.get("name")?.trim() || "";
   const school = hash.get("school");
   choice.value = Object.hasOwn(schools, school) ? school : "";
   for (const group of groups) {
-    const radios = [...document.getElementsByName(group)];
-    const radio = radios.find(item => item.value === hash.get(group)) || radios.find(item => item.defaultChecked);
-    radio.checked = true;
+    const radio = [...document.getElementsByName(group)].find(item => item.value === hash.get(group));
+    if (radio) radio.checked = true;
   }
   for (const id of sliderIds) $(id).value = Number(hash.get(id)) || 0;
   const theme = hash.get("theme");
   swatches.dataset.theme = themes.includes(theme) ? theme : "traditional";
   const color = hash.get("color");
-  if (/^#[0-9a-f]{6}$/i.test(color)) {
-    $("color").value = color;
-    swatches.dataset.custom = color;
-  } else swatches.dataset.custom = "";
+  swatches.dataset.custom = /^#[0-9a-f]{6}$/i.test(color) ? color : "";
+  if (swatches.dataset.custom) $("color").value = color;
 }
 
 function settings() {
@@ -89,9 +79,9 @@ function settings() {
   };
 }
 
-function share(options) {
+function fragment(options) {
   const entries = Object.entries(options).filter(([, value]) => value !== "");
-  return location.href.split("#")[0] + "#" + new URLSearchParams(entries);
+  return "#" + new URLSearchParams(entries);
 }
 
 function controls(options) {
@@ -118,15 +108,16 @@ function chip(hex) {
   return node;
 }
 
-function highlight(key) {
+function highlight(key, preview) {
   const school = schools[key];
   $("caption").textContent = school?.title || "";
   for (const button of map.querySelectorAll("button")) button.setAttribute("aria-pressed", button.value === key);
   map.querySelector(".selected")?.classList.remove("selected");
   $("to-" + key)?.classList.add("selected");
-  if (school && swatches.dataset.school !== key) {
-    swatches.dataset.school = key;
-    swatches.firstElementChild.replaceChildren(...school.palette.map(chip));
+  const source = key || preview;
+  if (source && swatches.dataset.school !== source) {
+    swatches.dataset.school = source;
+    swatches.firstElementChild.replaceChildren(...schools[source].palette.map(chip));
   }
 }
 
@@ -172,11 +163,8 @@ function details(drawing, lang) {
 export function start(lang, syncLanguage) {
   let ready = false, drawing, version = 0, busy = false, timer;
   const initialCommand = $("command").textContent;
-  let placeholder = field.placeholder, lastRandom, previewIndex = -1;
-  const initialInput = field.value;
-  readHash();
-  if (initialInput) field.value = initialInput;
-  const stop = examples();
+  let example, shuffled = false;
+  const pick = () => random(example, swatches.dataset.theme, currentName());
   let call;
   function onReady() {
     ready = true;
@@ -189,7 +177,6 @@ export function start(lang, syncLanguage) {
     document.body.classList.add("unavailable");
     fallback();
   }
-  try { call = engine(onReady, onFailure); } catch { onFailure(); }
 
   async function generate({ name, school = "", shape = "cover", style = "abstract", figure = "any",
     roundness = 0, calm = 0, theme = "traditional", color = "" }) {
@@ -199,17 +186,16 @@ export function start(lang, syncLanguage) {
   }
 
   async function fallback() {
-    const school = choice.value;
+    const { school, name, theme, color } = settings();
     // A typed value must never select a network resource, even if it matches an example.
-    if (!school && previewIndex < 0) {
-      document.body.classList.remove("painted");
-      wall.inert = false;
-      return;
-    }
+    const schoolCover = school && !name && theme === "traditional";
+    const sample = shuffled && !school && theme === example.theme;
+    document.body.classList.remove("painted");
+    if (color || !(schoolCover || sample)) return;
     const revision = version;
-    const src = school ? "pictures/" + school + "/cover.svg" : samplePath(previewIndex);
+    const src = schoolCover ? "pictures/" + school + "/cover.svg" : example.src;
     try {
-      const image = await picture(src, schools[school]?.title || names[previewIndex]);
+      const image = await picture(src, schools[school]?.title || example.name);
       if (!ready && revision === version) show(surface(image));
     } catch { showError(); }
   }
@@ -220,42 +206,56 @@ export function start(lang, syncLanguage) {
     document.body.classList.add("painted");
   }
 
-  // Slider input can fire faster than browsers permit history writes.
-  let saved;
-  function saveSettings(options) {
-    clearTimeout(saved);
-    const url = options.name || options.school ? share(options) : location.href.split("#")[0];
-    const save = () => {
-      saved = null;
-      history.replaceState(null, "", url);
-      syncLanguage();
-    };
-    if (document.activeElement?.type === "range" && document.activeElement.matches(":active")) saved = setTimeout(save, 80);
-    else save();
+  function display(next, canvas, fill = false) {
+    example = next;
+    shuffled = fill;
+    field.value = fill ? next.name : "";
+    choice.value = "";
+    swatches.dataset.theme = next.theme;
+    swatches.dataset.custom = "";
+    return update(false, canvas);
   }
 
-  function update(edit = true) {
+  async function preview(next, canvas) {
+    const sample = $("sample");
+    if (canvas) paint(sample, canvas);
+    else {
+      sample.replaceChildren();
+      if (!next) return;
+      try {
+        const image = await picture(next.src, next.name);
+        if (example === next) sample.replaceChildren(surface(image));
+      } catch { showError(); }
+    }
+  }
+
+  function update(edit = true, canvas) {
     version++;
     clearTimeout(timer);
     const options = settings();
-    if (edit) {
-      stop();
-      saveSettings(options);
+    if (edit) stop();
+    const active = options.name || options.school;
+    syncLanguage(active ? fragment(options) : "");
+    // Backspacing through an edit keeps the palette, even when the previous cover no longer fits.
+    if (!active && edit && (!example || example.theme !== options.theme || options.color)) {
+      example = options.color ? undefined : pickOne(names.filter(item => item.theme === options.theme));
     }
+    const shown = names.find(item => item.name === options.name) || example;
+    const index = names.indexOf(shown);
+    if (history.state?.example !== index || history.state?.theme !== options.theme)
+      history.replaceState({ ...history.state, example: index, theme: options.theme }, "");
     if (ready) status.textContent = "";
     controls(options);
     $("actions").disabled = $("svg").disabled = $("cli").disabled = true;
-    if (!field.dataset.school) placeholder = field.placeholder;
-    field.dataset.school = options.school;
-    field.placeholder = schools[options.school]?.label || placeholder;
-    if (!options.name || options.school) highlight(options.school);
-    if (!options.name && !options.school) {
+    field.placeholder = schools[options.school]?.label || example?.name || "";
+    if (!options.name || options.school) highlight(options.school, example?.school);
+    if (!active) {
       document.body.classList.remove("painted");
       $("command").textContent = initialCommand;
-      return;
+      return preview(example, canvas);
     }
     if (ready) draw();
-    else if (options.school || document.body.classList.contains("unavailable")) fallback();
+    else fallback();
   }
 
   async function draw() {
@@ -315,14 +315,27 @@ export function start(lang, syncLanguage) {
     $("editor").scrollIntoView();
   }
 
-  window.addEventListener("hashchange", () => {
-    if (location.hash && !location.hash.includes("=")) return;
-    clearTimeout(saved);
-    previewIndex = -1;
-    readHash();
-    stop();
-    update(false);
-  });
+  function openPattern(initial = false) {
+    const hash = new URLSearchParams(location.hash.slice(1));
+    const linked = hash.has("name") || hash.has("school");
+    if (!initial && !linked) return;
+    if (linked) history.replaceState(history.state, "", location.href.split("#")[0]);
+    const reload = initial && performance.getEntriesByType("navigation")[0]?.type === "reload";
+    readSettings(linked && !reload ? hash : undefined);
+    shuffled = false;
+    if (!currentName() && !choice.value) {
+      const previous = names[history.state?.example];
+      const theme = linked ? hash.get("theme") || "traditional" : history.state?.theme;
+      return display(random(previous, theme, hash.get("name")));
+    }
+    example = undefined;
+    update(!initial);
+  }
+  Promise.all([openPattern(true), document.fonts.ready]).then(() => $("editor").classList.add("ready"));
+  const stop = examples(pick, display);
+  try { call = engine(onReady, onFailure); } catch { onFailure(); }
+  window.addEventListener("hashchange", () => openPattern());
+  window.addEventListener("pageshow", event => { if (event.persisted) openPattern(); });
   for (const link of document.querySelectorAll('a[href^="#"], a.dev')) {
     link.onclick = event => {
       const section = $(link.hash.slice(1));
@@ -337,24 +350,19 @@ export function start(lang, syncLanguage) {
   }
   choice.onclick = () => selectSchool("");
   field.oninput = () => {
-    previewIndex = -1;
+    shuffled = false;
     update();
   };
   $("shuffle").onclick = () => {
-    lastRandom = random(field.placeholder, lastRandom);
-    previewIndex = names.indexOf(lastRandom);
-    field.value = lastRandom;
-    update();
+    stop();
+    display(pick(), null, true);
     field.focus({ preventScroll: true });
   };
   $("clear").onclick = () => {
-    previewIndex = -1;
-    field.value = "";
-    choice.value = "";
-    update();
+    stop();
+    display(pick());
     field.focus({ preventScroll: true });
   };
-  $("settings").onchange = () => { if (saved) saveSettings(settings()); };
   $("settings").oninput = event => {
     if (event.target === $("color")) swatches.dataset.custom = event.target.value;
     update();
@@ -372,10 +380,11 @@ export function start(lang, syncLanguage) {
   for (const id of ["link", "svg", "cli"]) {
     $(id).onclick = async () => {
       try {
-        await navigator.clipboard.writeText(id === "link" ? share(settings()) : id === "svg" ? drawing.svg : $("command").textContent);
+        const text = id === "link" ? location.href.split("#")[0] + fragment(settings())
+          : id === "svg" ? drawing.svg : $("command").textContent;
+        await navigator.clipboard.writeText(text);
         status.textContent = status.dataset.copied;
       } catch { showError(); }
     };
   }
-  update(false);
 }

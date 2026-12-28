@@ -7,6 +7,7 @@ using ManagedCode.Vizerunok;
 namespace Prerender;
 
 internal sealed record Motif(string Name, string Description);
+internal sealed record Example(string Name, string Theme, string School, string Src);
 internal sealed record Tradition(School Data, string Label, Motif[] Motifs, string[] Palette)
 {
     public string Key => Data.Key;
@@ -40,9 +41,10 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
         File.WriteAllText(file, content);
     }
 
-    private Artwork Picture(string path, string name, PatternShape shape, string? school = null, bool badge = false)
+    private Artwork Picture(string path, string name, PatternShape shape, string? school = null, bool badge = false,
+        PatternTheme theme = PatternTheme.Traditional)
     {
-        var art = Artwork.Draw(name, new() { School = school, Shape = shape }, language, badge);
+        var art = Artwork.Draw(name, new() { School = school, Shape = shape, Theme = theme }, language, badge);
         Write(path + ".svg", art.Svg);
         Write(path + ".txt", art.Text);
         return art;
@@ -52,9 +54,29 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
     {
         using var samples = JsonDocument.Parse(File.ReadAllText("Prerender/names.json"));
         names = samples.RootElement.GetProperty(Lang).EnumerateArray().Select(n => n.GetString()!).ToArray();
-        var opening = Picture("cover", names[0], PatternShape.Cover);
+        var themes = Enum.GetValues<PatternTheme>().Where(t => t != PatternTheme.Mono).ToArray();
+        var random = new Random(42);
+        var examples = new List<Example>(names.Length);
+        Artwork DrawExample(int i)
+        {
+            var theme = themes[i % themes.Length];
+            var path = i == 0 ? "cover" : $"names/{i}";
+            var art = Picture(path, names[i], PatternShape.Cover, theme: theme);
+            examples.Add(new(names[i], theme.ToString().ToLowerInvariant(), art.Pattern.School.Key, path + ".svg"));
+            return art;
+        }
+
+        var opening = DrawExample(0);
         for (var i = 1; i < names.Length; i++)
-            Picture($"names/{i}", names[i], PatternShape.Cover);
+        {
+            // Keep the static cover traditional. Mix each following set reproducibly.
+            if (i % themes.Length == 0)
+            {
+                var previous = themes[^1];
+                do random.Shuffle(themes); while (themes[0] == previous);
+            }
+            DrawExample(i);
+        }
 
         ReadSchools();
         foreach (var theme in Enum.GetValues<PatternTheme>())
@@ -62,9 +84,9 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
             var sample = PatternGenerator.Generate("Леся", new PatternOptions { Shape = PatternShape.Cover, Theme = theme });
             palettes.Add(theme.ToString().ToLowerInvariant(), Colors(sample.Svg));
         }
-        palettes["traditional"] = schools.Single(s => s.Key == opening.Pattern.School.Key).Palette;
+        palettes["traditional"] = schools.Single(s => s.Key == examples[0].School).Palette;
 
-        Page("", HomeTitle, Description, Keywords, Home(opening), Application());
+        Page("", HomeTitle, Description, Keywords, Home(opening, examples), Application());
         Page("schools/", $"{HubTitle} | {Brand}", HubLead, Keywords, Hub());
         foreach (var school in schools)
         {

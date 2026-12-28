@@ -40,7 +40,7 @@ internal sealed partial class Edition
     {
         var label = ThemeName(key);
         var stripes = string.Concat(palettes[key].Select(c => $"<i style=\"background:{c}\"></i>"));
-        return $"<button value=\"{key}\" title=\"{label}\" aria-label=\"{label}\" aria-pressed=\"{(key == "traditional" ? "true" : "false")}\">{stripes}</button>";
+        return $"<button type=\"button\" value=\"{key}\" title=\"{label}\" aria-label=\"{label}\" aria-pressed=\"{(key == "traditional" ? "true" : "false")}\">{stripes}</button>";
     }
 
     private string Settings()
@@ -49,7 +49,7 @@ internal sealed partial class Edition
         var custom = T("Custom color", "Свій колір");
         string Shape(string key, string path) => Radio("shape", key, ShapeName(key), path);
         return $"""
-            <div id="settings">
+            <form id="settings" autocomplete="off">
               <div class="style" role="radiogroup" aria-labelledby="style-label">
                 <b id="style-label">{T("Style", "Стиль")}</b>
                 <div class="pick words">{Radio("style", "abstract", T("Abstract", "Абстрактний"))}{Radio("style", "natural", T("Natural", "Природний"))}</div>
@@ -87,11 +87,11 @@ internal sealed partial class Edition
                 </div>
               </div>
               <fieldset id="actions" disabled>
-                <button id="download" class="primary" title="{T("Download ZIP with SVG and TXT", "Завантажити ZIP із SVG і TXT")}">{T("Download", "Завантажити")}</button>
-                <button id="png">{T("PNG only", "Лише PNG")}</button>
-                <button id="link">{T("Copy link", "Посилання")}</button>
+                <button type="button" id="download" class="primary" title="{T("Download ZIP with SVG and TXT", "Завантажити ZIP із SVG і TXT")}">{T("Download", "Завантажити")}</button>
+                <button type="button" id="png">{T("PNG only", "Лише PNG")}</button>
+                <button type="button" id="link">{T("Copy link", "Посилання")}</button>
               </fieldset>
-            </div>
+            </form>
             """;
     }
 }

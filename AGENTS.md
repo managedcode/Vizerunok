@@ -57,7 +57,8 @@ Use `.codex/skills` for the work in hand. Use `modern-csharp` for C#, `tunit` fo
 - Every picture has a matching TXT. Keep the SVG and its story together.
 - Always run the color check. Every palette must pass for every kind of color vision.
 - Aim for the feel of a real vyshyvanka with a stylish, modern cut. Use white space and strong Onest type. Keep the interface ink (#17120f) on white. Reserve color for patterns, swatches, the logo star and the caret. Only the shirt panel takes its color from the pattern. Check text contrast at 4.5∶1 or better.
-- Start with an empty field and rotating examples in the page language. Stop on interaction and respect reduced motion.
+- Start each visit and reload with an empty field and a random example in the page language. Change both name and palette each time. Use all seven color themes, never black and white. Stop rotation on interaction or reduced motion.
+- Keep the address clean while editing. Apply shared patterns once and remove the fragment. Ignore old pattern links on reload. Carry chosen settings across language changes.
 - Publish one language per page, English at `/` and Ukrainian at `/uk/`. Prerender every readable text in static HTML. Use only engine data for school facts. Pass the page language to `Explain`.
 - Keep Figure and Format alongside Style (Abstract or Natural), Roundness (Sharp to Round) and Calm (Busy to Calm). Keep palette swatches fixed. Only the school changes the traditional swatch. Offer national and multicolor palettes and a custom color.
 - Keep the site static, with relative assets, no tracking, no cookies and no CDN. Change `SiteUrl` in `src/ManagedCode.Vizerunok.Site/ManagedCode.Vizerunok.Site.csproj` for a new domain. Publish regenerates the canonical URL, social metadata, JSON-LD, sitemap, robots and llms.txt.

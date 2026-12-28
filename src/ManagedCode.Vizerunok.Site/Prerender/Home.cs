@@ -7,11 +7,11 @@ internal sealed partial class Edition
 {
     private int RingSide => (schools.Count + 3) / 4;
 
-    private string Home(Artwork opening)
+    private string Home(Artwork opening, List<Example> examples)
     {
         var catalog = new
         {
-            names,
+            names = examples,
             schools = schools.ToDictionary(s => s.Key, s => new
             {
                 s.Label,
@@ -167,7 +167,7 @@ internal sealed partial class Edition
     private string Check()
     {
         string View(string id, string label) => $"""
-            <figure id="view-{id}"><img alt=""><b>{label}</b><div></div><strong>{T("Pass", "Пройдено")}</strong><strong hidden>{T("Fail", "Не пройдено")}</strong></figure>
+            <figure id="view-{id}"><img alt="" loading="lazy" src="cover.svg"><b>{label}</b><div></div><strong>{T("Pass", "Пройдено")}</strong><strong hidden>{T("Fail", "Не пройдено")}</strong></figure>
             """;
         return $"""
             <section class="wrap" id="check">

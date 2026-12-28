@@ -3,8 +3,8 @@ const target = language.getAttribute("href");
 const isHome = !!document.getElementById("editor");
 const lang = document.documentElement.lang;
 
-function syncLanguage() {
-  language.href = target + location.hash;
+function syncLanguage(hash) {
+  language.href = target + hash;
 }
 
 function redirect() {
@@ -12,15 +12,18 @@ function redirect() {
   try {
     if (localStorage.getItem("language")) return false;
     localStorage.setItem("language", "uk");
-    location.replace(language.href);
+    // Let Firefox finish the Cyrillic font request shared by both pages.
+    document.fonts.ready.then(() => location.replace(target + location.hash));
     return true;
   } catch {
     return false;
   }
 }
 
-syncLanguage();
-window.addEventListener("hashchange", syncLanguage);
+if (!isHome) {
+  syncLanguage(location.hash);
+  window.addEventListener("hashchange", () => syncLanguage(location.hash));
+}
 language.addEventListener("click", () => {
   try { localStorage.setItem("language", language.hreflang); } catch { /* Storage is optional. */ }
 });
