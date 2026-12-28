@@ -22,6 +22,63 @@ public sealed class CliTests : IDisposable
     }
 
     [Test]
+    public async Task ListedPalettesReplayThroughBatchAndThePrintedCommand()
+    {
+        const string color = "#512bd4";
+        var listing = await RunAsync(["palettes", "--color", color, "--json"]);
+        await Assert.That(listing.Code).IsEqualTo(0);
+        using var rows = JsonDocument.Parse(listing.Output);
+        var palettes = PaletteGenerator.Generate(color);
+        await Assert.That(rows.RootElement.GetArrayLength()).IsEqualTo(palettes.Count);
+        var text = await RunAsync(["palettes", "--color", color, "--language", "ukrainian"]);
+        for (var i = 0; i < palettes.Count; i++)
+        {
+            var p = palettes[i];
+            var row = rows.RootElement[i];
+            var harmony = row.GetProperty("harmony").GetString();
+            var ground = row.GetProperty("ground").GetString();
+            await Assert.That(row.GetProperty("main").GetString()).IsEqualTo(p.Main);
+            await Assert.That(row.GetProperty("adjusted").GetBoolean()).IsEqualTo(p.Adjusted);
+            await Assert.That(text.Output).Contains(p.Describe(PatternLanguage.Ukrainian));
+            var expected = PatternGenerator.Generate("Stryi", new()
+            {
+                Color = color,
+                Harmony = p.Harmony,
+                Ground = p.Ground,
+                Shape = PatternShape.Cover,
+            });
+            var batch = await RunAsync(["batch", "-", "--json"], $$"""
+                [{"name":"Stryi","shape":"cover","color":"{{color}}","harmony":"{{harmony}}","ground":"{{ground}}"}]
+                """);
+            await Assert.That(batch.Code).IsEqualTo(0);
+            using var data = JsonDocument.Parse(batch.Output);
+            await Assert.That(data.RootElement[0].GetProperty("svg").GetString()).IsEqualTo(expected.Svg);
+            var story = expected.Explain();
+            await Assert.That(story).Contains($"--harmony {harmony} --ground {ground}");
+            var command = story.Split('\n').Single(line => line.StartsWith("vizerunok ", StringComparison.Ordinal));
+            var args = command.Split(' ').Skip(2).Select(a => a.Trim('\''));
+            var replay = await RunAsync(["generate", "--output", Output, .. args]);
+            await Assert.That(replay.Code).IsEqualTo(0);
+            await Assert.That(File.ReadAllText(Path.Combine(Output, "Stryi-cover.svg"))).IsEqualTo(expected.Svg);
+            await Assert.That(File.ReadAllText(Path.Combine(Output, "Stryi-cover.txt"))).IsEqualTo(story);
+        }
+    }
+
+    [Test]
+    public async Task NewThemeCommandsSelectTheSameColorsAsTheLibrary()
+    {
+        foreach (var theme in Enum.GetValues<PatternTheme>().Skip(8))
+        {
+            var expected = PatternGenerator.Generate("Стрий", new() { Theme = theme });
+            var key = JsonNamingPolicy.KebabCaseLower.ConvertName(theme.ToString());
+            await Assert.That(expected.Explain()).Contains($"--theme {key} ");
+            var result = await RunAsync(["generate", "Стрий", "--theme", key, "--output", Output]);
+            await Assert.That(result.Code).IsEqualTo(0);
+            await Assert.That(File.ReadAllText(Path.Combine(Output, "Стрий.svg"))).IsEqualTo(expected.Svg);
+        }
+    }
+
+    [Test]
     public async Task RepeatedSchoolOptionsAndPrintedMixCommandReproduceTheSameFiles()
     {
         var help = await RunAsync(["generate", "--help"]);
@@ -322,6 +379,8 @@ public sealed class CliTests : IDisposable
     [Arguments("""{"name":"x","schools":["kosiv",null]}""")]
     [Arguments("""{"name":"x","school":"missing"}""")]
     [Arguments("""{"name":"x","color":"invalid"}""")]
+    [Arguments("""{"name":"x","harmony":"triadic"}""")]
+    [Arguments("""{"name":"x","color":"#512bd4","ground":"primary"}""")]
     [Arguments("broken")]
     public async Task BadBatchItemReportsItsZeroBasedIndex(string item)
     {
@@ -361,6 +420,13 @@ public sealed class CliTests : IDisposable
     [Arguments("generate A --unknown")]
     [Arguments("generate A --shape circle")]
     [Arguments("badge A --color violet")]
+    [Arguments("palettes")]
+    [Arguments("palettes --color #123")]
+    [Arguments("generate A --harmony analogous")]
+    [Arguments("generate A --color #112233 --ground light")]
+    [Arguments("generate A --color #112233 --harmony 1")]
+    [Arguments("generate A --color #112233 --harmony triadic --ground sunset")]
+    [Arguments("generate A --color #e80b26 --harmony triadic --ground primary")]
     [Arguments("schools --language other")]
     [Arguments("generate A --language both")]
     [Arguments("badge A --language both")]

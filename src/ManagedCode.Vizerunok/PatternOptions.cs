@@ -68,6 +68,54 @@ public enum PatternTheme
 
     /// <summary>Black and white only.</summary>
     Mono,
+
+    /// <summary>Viburnum.</summary>
+    Viburnum,
+
+    /// <summary>Sunflower.</summary>
+    Sunflower,
+
+    /// <summary>Lavender.</summary>
+    Lavender,
+
+    /// <summary>Flax in Bloom.</summary>
+    Flax,
+
+    /// <summary>Cherry Orchard.</summary>
+    CherryOrchard,
+
+    /// <summary>Black Sea.</summary>
+    BlackSea,
+
+    /// <summary>Dnipro Reeds.</summary>
+    DniproReeds,
+
+    /// <summary>Snow on Hoverla.</summary>
+    Hoverla,
+
+    /// <summary>Linen.</summary>
+    Linen,
+
+    /// <summary>Fired Clay.</summary>
+    FiredClay,
+
+    /// <summary>Indigo.</summary>
+    Indigo,
+
+    /// <summary>Brass.</summary>
+    Brass,
+
+    /// <summary>Kyiv Neon.</summary>
+    KyivNeon,
+
+    /// <summary>Odesa Dawn.</summary>
+    OdesaDawn,
+
+    /// <summary>Autumn Vines.</summary>
+    AutumnVines,
+
+    /// <summary>Salt Lakes.</summary>
+    SaltLakes,
 }
 
 /// <summary>Settings of one pattern. The defaults draw a tile in the traditional colors of the school that the name leads to.</summary>
@@ -114,6 +162,15 @@ public sealed record PatternOptions
 
     /// <summary>A brand color such as <c>#512bd4</c>. The generator builds a readable palette from it.</summary>
     public string? Color { get; init; }
+
+    /// <summary>Choose a harmony for <see cref="Color"/>. Omit it to keep the original brand palette.</summary>
+    public PaletteHarmony? Harmony { get; init; }
+
+    /// <summary>Ground for a harmony. Defaults to light when a harmony is selected.</summary>
+    public PaletteGround? Ground { get; init; }
+
+    // Inline SVGs for different harmonies must not share colored <use> targets.
+    internal string? ColorKey => Harmony is null ? Color : $"{Color}/{Harmony}/{Ground ?? PaletteGround.Light}";
 
     /// <summary>An optional value for the <c>class</c> attribute of the <c>svg</c> element.</summary>
     public string? CssClass { get; init; }

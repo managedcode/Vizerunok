@@ -32,7 +32,7 @@ internal static class Batch
                 }
 
                 var options = Program.Options(item.School, item.Shape, item.Theme, item.Color, item.CssClass,
-                    item.Style, item.Roundness, item.Calm, item.Figure, item.Schools);
+                    item.Style, item.Roundness, item.Calm, item.Figure, item.Schools, item.Harmony, item.Ground);
                 // Only a group needs lookahead. Buffer requests from the first group onward,
                 // never rendered pictures, so interleaved groups keep the input order.
                 if (item.Group is null && pending.Count == 0)

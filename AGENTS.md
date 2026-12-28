@@ -58,9 +58,9 @@ Use `.codex/skills` for the work in hand. Use `modern-csharp` for C#, `tunit` fo
 - A pinned version always gives a name the same pattern. Before 1.0, adding schools may change the automatic choice. Changing an existing name’s output requires new golden files and a major version after 1.0.
 - In a mix of two or three schools, the first sets the composition, rhythm and traditional palette. Treat partners as a set, draw each school with its own pen and credit every motif and source.
 - Every picture has a matching TXT. Keep the SVG and its story together.
-- Always run the color check. Every palette must pass for every kind of color vision.
+- Always run the color check. Every named palette and generated harmony must pass in all five views. Keep `Color` alone stable and report primary ink adjustments in both story languages.
 - Aim for the feel of a real vyshyvanka with a stylish, modern cut. Use white space and strong Onest type. Keep the interface ink (#17120f) on white. Reserve color for patterns, swatches, the logo star and the caret. Only the shirt panel takes its color from the pattern. Check text contrast at 4.5∶1 or better.
-- Start each visit and reload with an empty field and a random example in the page language. Change both name and palette each time. Use all seven color themes, never black and white. Stop rotation on interaction or reduced motion.
+- Start each visit and reload with an empty field and a random example in the page language. Change both name and palette each time. Use all color themes, never black and white. Stop rotation on interaction or reduced motion.
 - Keep the address clean while editing. Apply shared patterns once and remove the fragment. Ignore old pattern links on reload. Carry chosen settings across language changes.
 - Publish one language per page, English at `/` and Ukrainian at `/uk/`. Prerender every readable text in static HTML. Use only engine data for school facts. Pass the page language to `Explain`.
 - Keep Figure and Format alongside Style (Abstract or Natural), Roundness (Sharp to Round) and Calm (Busy to Calm). Keep palette swatches fixed. Only the school changes the traditional swatch. Offer national and multicolor palettes and a custom color.

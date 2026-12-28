@@ -75,15 +75,46 @@ File.WriteAllText("Київ-cover.txt", pattern.Explain());
 
 **Стиль** змінює характер малюнка. У природному стилі видно дрібні штрихи й облямівку. **Округлість** (`Roundness`) пом’якшує кути, а **спокій** (`Calm`) прибирає дрібні деталі. Обидва параметри змінюються від 0 до 1.
 
-### Палітри
+### 24 палітри
 
-| Традиційна | Фірмова | Пастельна | Купальська ніч |
-| --- | --- | --- | --- |
-| ![Традиційна](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-traditional.svg) | ![Фірмова](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-managedcode.svg) | ![Пастельна](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-managedcodesoft.svg) | ![Купальська ніч](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-kupalanight.svg) |
-| Степ і небо | Маки | Карпатський ліс | Чорно-біла |
-| ![Степ і небо](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-steppeandsky.svg) | ![Маки](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-poppies.svg) | ![Карпатський ліс](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-carpathianforest.svg) | ![Чорно-біла](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-mono.svg) |
+| [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-traditional.svg" alt="Традиційна" title="--theme traditional">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-traditional.txt)<br>Традиційна | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-managedcode.svg" alt="Фірмова" title="--theme managed-code">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-managedcode.txt)<br>Фірмова | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-managedcodesoft.svg" alt="Пастельна" title="--theme managed-code-soft">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-managedcodesoft.txt)<br>Пастельна | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-kupalanight.svg" alt="Купальська ніч" title="--theme kupala-night">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-kupalanight.txt)<br>Купальська ніч |
+| :---: | :---: | :---: | :---: |
+| [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-steppeandsky.svg" alt="Степ і небо" title="--theme steppe-and-sky">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-steppeandsky.txt)<br>Степ і небо | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-poppies.svg" alt="Маки" title="--theme poppies">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-poppies.txt)<br>Маки | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-carpathianforest.svg" alt="Карпатський ліс" title="--theme carpathian-forest">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-carpathianforest.txt)<br>Карпатський ліс | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-mono.svg" alt="Чорно-біла" title="--theme mono">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-mono.txt)<br>Чорно-біла |
+| [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-viburnum.svg" alt="Калина" title="--theme viburnum">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-viburnum.txt)<br>Калина | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-sunflower.svg" alt="Соняшник" title="--theme sunflower">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-sunflower.txt)<br>Соняшник | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-lavender.svg" alt="Лаванда" title="--theme lavender">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-lavender.txt)<br>Лаванда | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-flax.svg" alt="Цвіт льону" title="--theme flax">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-flax.txt)<br>Цвіт льону |
+| [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-cherryorchard.svg" alt="Вишневий сад" title="--theme cherry-orchard">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-cherryorchard.txt)<br>Вишневий сад | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-blacksea.svg" alt="Чорне море" title="--theme black-sea">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-blacksea.txt)<br>Чорне море | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-dniproreeds.svg" alt="Дніпрові очерети" title="--theme dnipro-reeds">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-dniproreeds.txt)<br>Дніпрові очерети | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-hoverla.svg" alt="Сніг на Говерлі" title="--theme hoverla">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-hoverla.txt)<br>Сніг на Говерлі |
+| [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-linen.svg" alt="Льон" title="--theme linen">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-linen.txt)<br>Льон | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-firedclay.svg" alt="Випалена глина" title="--theme fired-clay">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-firedclay.txt)<br>Випалена глина | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-indigo.svg" alt="Індиго" title="--theme indigo">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-indigo.txt)<br>Індиго | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-brass.svg" alt="Латунь" title="--theme brass">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-brass.txt)<br>Латунь |
+| [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-kyivneon.svg" alt="Київський неон" title="--theme kyiv-neon">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-kyivneon.txt)<br>Київський неон | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-odesadawn.svg" alt="Світанок в Одесі" title="--theme odesa-dawn">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-odesadawn.txt)<br>Світанок в Одесі | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-autumnvines.svg" alt="Осінні виноградники" title="--theme autumn-vines">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-autumnvines.txt)<br>Осінні виноградники | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-saltlakes.svg" alt="Солоні озера" title="--theme salt-lakes">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/theme-saltlakes.txt)<br>Солоні озера |
 
-Для власної палітри задай колір бренду, наприклад `Color = "#195bbb"`.
+Натисни на зразок, щоб прочитати історію й скопіювати команду. Для вишневого саду задай `--theme cherry-orchard` або `Theme = PatternTheme.CherryOrchard`.
+
+### Палітри з одного кольору
+
+Так виглядає **Київ** у петриківському розписі з тріадою на основі `#195bbb`.
+
+| Світле тло | Темне тло | Основний колір тла |
+| :---: | :---: | :---: |
+| [<img width="188" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/triadic-light.svg" alt="Світле тло" title="--ground light">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/triadic-light.txt) | [<img width="188" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/triadic-dark.svg" alt="Темне тло" title="--ground dark">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/triadic-dark.txt) | [<img width="188" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/triadic-primary.svg" alt="Основний колір тла" title="--ground primary">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/triadic-primary.txt) |
+
+Вибери монохромну палітру, сусідні або доповняльні кольори, розділено-доповняльну палітру, тріаду чи поєднання з нейтральними відтінками. Кожне поєднання має світлий і темний варіанти. Основний колір можна взяти за тло, якщо вистачає контрасту для нитки й контуру.
+
+Генератор працює в OKLCH і перевіряє всі пари кольорів для п’яти типів зору. Якщо для контрасту треба змінити світлоту основної барви, у TXT буде вказано обидва значення. Сам параметр `Color` без `Harmony` працює як раніше.
+
+```sh
+vizerunok palettes --color '#195bbb' --json
+vizerunok generate Київ --school petrykivka --shape card --color '#195bbb' --harmony triadic --ground dark
+```
+
+```csharp
+var palettes = PaletteGenerator.Generate("#195bbb");
+var choice = palettes.Single(p => p.Harmony == PaletteHarmony.Triadic && p.Ground == PaletteGround.Dark);
+var card = PatternGenerator.Generate("Київ", new()
+{
+    School = "petrykivka", Shape = PatternShape.Card,
+    Color = choice.Primary, Harmony = choice.Harmony, Ground = choice.Ground
+});
+```
+
+Для пакетної генерації вкажи ті самі поля `[{"name":"Київ","color":"#195bbb","harmony":"triadic","ground":"dark"}]`.
 
 ## Як поєднати школи
 
@@ -153,7 +184,7 @@ vizerunok generate Київ --school hutsul+kosiv --shape cover
 
 Для кожного малюнка перевіряємо контраст контуру з тлом (щонайменше 3∶1) і різницю між сусідніми кольорами (від 0,08). На сайті можна порівняти оригінал із виглядом за протанопії, дейтеранопії, тританопії та у відтінках сірого.
 
-Перевірити всі палітри можна командою `vizerunok check`. У C# результат доступний через `pattern.Accessibility`.
+Перевірити всі 24 іменовані палітри можна командою `vizerunok check`. У C# результат доступний через `pattern.Accessibility`.
 
 ## Що у файлі TXT
 

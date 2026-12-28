@@ -3,6 +3,7 @@ using System.CommandLine.Help;
 using System.CommandLine.Parsing;
 using System.Globalization;
 using System.Text;
+using System.Text.Json;
 
 namespace ManagedCode.Vizerunok.Cli;
 
@@ -32,13 +33,18 @@ internal static class Program
         }.AcceptOnlyFromAmong("any", "round", "square", "triangular");
         var theme = new Option<string>("--theme")
         {
-            Description = "traditional, managed-code, managed-code-soft, kupala-night, steppe-and-sky, poppies, carpathian-forest, mono",
+            Description = string.Join(", ", Enum.GetValues<PatternTheme>().Select(Key)),
         };
         var style = new Option<string>("--style").AcceptOnlyFromAmong("abstract", "natural");
         var roundness = new Option<string>("--roundness") { HelpName = "0..1", Description = "Defaults to 1 for round and 0 otherwise" };
         var calm = new Option<string>("--calm") { HelpName = "0..1" };
         var css = new Option<string>("--css-class");
         var color = new Option<string>("--color") { HelpName = "#RRGGBB" };
+        var harmony = new Option<string>("--harmony")
+        {
+            Description = "With --color. " + string.Join(", ", Enum.GetValues<PaletteHarmony>().Select(Key)),
+        };
+        var ground = new Option<string>("--ground") { Description = "With --harmony. Light (default), dark or primary." };
         var language = new Option<PatternLanguage?>("--language")
         {
             Description = "Story language. Defaults to Ukrainian for names with a Cyrillic letter and English otherwise. Schools default to English.",
@@ -47,22 +53,25 @@ internal static class Program
         var json = new Option<bool>("--json") { Description = "Write JSON to standard output" };
 
         var generate = new Command("generate", "Draw a pattern for each name")
-            { names, school, shape, figure, style, roundness, calm, theme, color, css, language, output };
+            { names, school, shape, figure, style, roundness, calm, theme, color, harmony, ground, css, language, output };
         var badge = new Command("badge", "Draw a badge with an optional value")
-            { label, value, school, shape, figure, style, roundness, calm, theme, color, css, language, output };
+            { label, value, school, shape, figure, style, roundness, calm, theme, color, harmony, ground, css, language, output };
         var batch = new Command("batch", "Read a JSON array from a file or stdin (-). Each item needs a name. Optional figure selects any, round, square or triangular motifs. Give neighbours the same group string to spread schools across names.")
             { input, output, json, language };
         var schools = new Command("schools", $"List all {Schools.All.Count} schools with their keys and places") { json, language };
+        var palettes = new Command("palettes", "List checked palettes for one primary color")
+            { color, json, language };
         var check = new Command("check", "Check palette contrast for every theme") { school, json };
         var root = new Command("vizerunok", "Give a name its own Ukrainian folk pattern.")
-            { new HelpOption { Recursive = true }, new VersionOption(), generate, badge, batch, schools, check };
+            { new HelpOption { Recursive = true }, new VersionOption(), generate, badge, batch, schools, palettes, check };
 
         string? SchoolKeys(ParseResult result) =>
             result.GetValue(school) is { Length: > 0 } keys ? string.Join('+', keys) : null;
 
         PatternOptions Style(ParseResult result) => Options(SchoolKeys(result), result.GetValue(shape),
             result.GetValue(theme), result.GetValue(color), result.GetValue(css), result.GetValue(style),
-            Number(result.GetValue(roundness), "roundness"), Number(result.GetValue(calm), "calm") ?? 0, result.GetValue(figure));
+            Number(result.GetValue(roundness), "roundness"), Number(result.GetValue(calm), "calm") ?? 0, result.GetValue(figure),
+            harmony: result.GetValue(harmony), ground: result.GetValue(ground));
 
         generate.SetAction(result =>
         {
@@ -92,6 +101,9 @@ internal static class Program
             return Batch.RunAsync(result.GetRequiredValue(input), directory, result.GetValue(language), stdin, stdout, token);
         });
         schools.SetAction(result => Reports.ListSchools(stdout, result.GetValue(language) ?? PatternLanguage.English, result.GetValue(json)));
+        palettes.SetAction(result => Reports.ListPalettes(stdout,
+            result.GetValue(color) ?? throw new ArgumentException("Specify --color '#RRGGBB'"),
+            result.GetValue(language) ?? PatternLanguage.English, result.GetValue(json)));
         check.SetAction(result => Reports.Check(stdout, SchoolKeys(result), result.GetValue(json)));
 
         try
@@ -130,7 +142,8 @@ internal static class Program
             : throw new ArgumentException($"Use a number from 0 to 1 for {field}");
 
     internal static PatternOptions Options(string? school, string? shape, string? theme, string? color, string? cssClass = null,
-        string? style = null, double? roundness = null, double calm = 0, string? figure = null, string[]? schools = null)
+        string? style = null, double? roundness = null, double calm = 0, string? figure = null, string[]? schools = null,
+        string? harmony = null, string? ground = null)
     {
         if (color is not null && (color.Length != 7 || color[0] != '#' || !color.Skip(1).All(char.IsAsciiHexDigit)))
         {
@@ -149,21 +162,28 @@ internal static class Program
             Schools = schools,
             Figure = Choice<PatternFigure>(figure, "figure"),
             Shape = Choice<PatternShape>(shape, "shape"),
-            Theme = Choice<PatternTheme>(theme?.ToLowerInvariant() switch
-            {
-                "managed-code" => "managedcode",
-                "managed-code-soft" => "managedcodesoft",
-                "kupala-night" => "kupalanight",
-                "steppe-and-sky" => "steppeandsky",
-                "carpathian-forest" => "carpathianforest",
-                _ => theme,
-            }, "theme"),
+            Theme = PaletteChoice<PatternTheme>(theme, "theme"),
+            Harmony = harmony is null ? null : PaletteChoice<PaletteHarmony>(harmony, "harmony"),
+            Ground = ground is null ? null : Choice<PaletteGround>(ground, "ground"),
             Style = Choice<PatternStyle>(style, "style"),
             Roundness = roundness,
             Calm = calm,
             Color = color,
             CssClass = cssClass,
         };
+    }
+
+    internal static string Key<T>(T value) where T : struct, Enum =>
+        JsonNamingPolicy.KebabCaseLower.ConvertName(value.ToString());
+
+    private static T PaletteChoice<T>(string? text, string field) where T : struct, Enum
+    {
+        if (text?.Contains('-') == true)
+        {
+            foreach (var value in Enum.GetValues<T>())
+                if (Key(value).Equals(text, StringComparison.OrdinalIgnoreCase)) return value;
+        }
+        return Choice<T>(text, field);
     }
 
     internal static T Choice<T>(string? text, string field) where T : struct, Enum =>

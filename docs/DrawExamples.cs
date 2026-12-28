@@ -7,9 +7,26 @@ using ManagedCode.Vizerunok;
 Draw("en", PatternLanguage.English, ["Lviv", "Kyiv", "Odesa", "Kharkiv"]);
 Draw("uk", PatternLanguage.Ukrainian, ["Київ", "Львів", "Одеса", "Харків"]);
 
-static void Draw(string folder, PatternLanguage language, string[] names)
+void Draw(string folder, PatternLanguage language, string[] names)
 {
     var output = Directory.CreateDirectory(Path.Combine("docs", "images", folder));
+    foreach (var theme in Enum.GetValues<PatternTheme>())
+    {
+        Example("theme-" + theme.ToString().ToLowerInvariant(), new() { Shape = PatternShape.Card, Theme = theme });
+    }
+    foreach (var palette in PaletteGenerator.Generate("#195bbb").Where(p => p.Harmony == PaletteHarmony.Triadic))
+    {
+        Example("triadic-" + palette.Ground.ToString().ToLowerInvariant(), new()
+        {
+            School = "petrykivka",
+            Shape = PatternShape.Card,
+            Color = palette.Primary,
+            Harmony = palette.Harmony,
+            Ground = palette.Ground,
+        });
+    }
+    if (args.Contains("--palettes", StringComparer.Ordinal)) return;
+
     var cover = new PatternOptions { Shape = PatternShape.Cover };
     var covers = names.Select(name => PatternGenerator.Generate(name, cover)).ToArray();
     var banner = new StringBuilder("""<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400">""");
@@ -28,10 +45,6 @@ static void Draw(string folder, PatternLanguage language, string[] names)
     Example("mix-petrykivka-ruzha", natural with { Schools = ["petrykivka", "ruzha"] });
     Example("mix-kryvulka-rizba", natural with { Schools = ["kryvulka", "rizba"] });
     Example("mix-vybiika-lemko-poltava", natural with { Schools = ["vybiika", "lemko", "poltava"] });
-    foreach (var theme in Enum.GetValues<PatternTheme>())
-    {
-        Example("theme-" + theme.ToString().ToLowerInvariant(), new() { Shape = PatternShape.Card, Theme = theme });
-    }
     foreach (var school in Schools.All)
     {
         Example(school.Key, new() { School = school.Key });

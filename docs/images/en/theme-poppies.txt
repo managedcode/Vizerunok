@@ -19,7 +19,7 @@ On #ffc2d6, the main colours are #d00f3a and #8a0f3f, with #ffffff for accents a
 Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
 Colour check in five views passed. Minimum contrast 3.94∶1, minimum OKLab distance 0.085.
 
-To draw this again, use Vizerunok 0.5.0.
+To draw this again, use Vizerunok 0.6.0.
 vizerunok generate --shape card --style abstract --roundness 0 --calm 0 --theme poppies --language english -- 'Lviv'
 
 Sources

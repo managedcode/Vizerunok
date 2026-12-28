@@ -75,15 +75,46 @@ All four covers show **Lviv** in the style of Yavoriv toy painting. Each cover a
 
 **Style** switches between bold shapes and finer strokes with borders. **Roundness** softens corners. **Calm** leaves more space for the main motif. Both sliders run from 0 to 1.
 
-### Palettes
+### 24 palettes
 
-| Traditional | Managed Code | Soft tones | Kupala night |
-| --- | --- | --- | --- |
-| ![Traditional](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-traditional.svg) | ![Managed Code](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-managedcode.svg) | ![Soft tones](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-managedcodesoft.svg) | ![Kupala night](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-kupalanight.svg) |
-| Steppe and sky | Poppies | Carpathian forest | Black and white |
-| ![Steppe and sky](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-steppeandsky.svg) | ![Poppies](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-poppies.svg) | ![Carpathian forest](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-carpathianforest.svg) | ![Black and white](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-mono.svg) |
+| [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-traditional.svg" alt="Traditional" title="--theme traditional">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-traditional.txt)<br>Traditional | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-managedcode.svg" alt="Managed Code" title="--theme managed-code">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-managedcode.txt)<br>Managed Code | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-managedcodesoft.svg" alt="Soft tones" title="--theme managed-code-soft">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-managedcodesoft.txt)<br>Soft tones | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-kupalanight.svg" alt="Kupala Night" title="--theme kupala-night">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-kupalanight.txt)<br>Kupala Night |
+| :---: | :---: | :---: | :---: |
+| [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-steppeandsky.svg" alt="Steppe and Sky" title="--theme steppe-and-sky">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-steppeandsky.txt)<br>Steppe and Sky | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-poppies.svg" alt="Poppies" title="--theme poppies">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-poppies.txt)<br>Poppies | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-carpathianforest.svg" alt="Carpathian Forest" title="--theme carpathian-forest">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-carpathianforest.txt)<br>Carpathian Forest | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-mono.svg" alt="Black and White" title="--theme mono">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-mono.txt)<br>Black and White |
+| [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-viburnum.svg" alt="Viburnum" title="--theme viburnum">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-viburnum.txt)<br>Viburnum | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-sunflower.svg" alt="Sunflower" title="--theme sunflower">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-sunflower.txt)<br>Sunflower | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-lavender.svg" alt="Lavender" title="--theme lavender">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-lavender.txt)<br>Lavender | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-flax.svg" alt="Flax in Bloom" title="--theme flax">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-flax.txt)<br>Flax in Bloom |
+| [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-cherryorchard.svg" alt="Cherry Orchard" title="--theme cherry-orchard">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-cherryorchard.txt)<br>Cherry Orchard | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-blacksea.svg" alt="Black Sea" title="--theme black-sea">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-blacksea.txt)<br>Black Sea | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-dniproreeds.svg" alt="Dnipro Reeds" title="--theme dnipro-reeds">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-dniproreeds.txt)<br>Dnipro Reeds | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-hoverla.svg" alt="Snow on Hoverla" title="--theme hoverla">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-hoverla.txt)<br>Snow on Hoverla |
+| [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-linen.svg" alt="Linen" title="--theme linen">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-linen.txt)<br>Linen | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-firedclay.svg" alt="Fired Clay" title="--theme fired-clay">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-firedclay.txt)<br>Fired Clay | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-indigo.svg" alt="Indigo" title="--theme indigo">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-indigo.txt)<br>Indigo | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-brass.svg" alt="Brass" title="--theme brass">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-brass.txt)<br>Brass |
+| [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-kyivneon.svg" alt="Kyiv Neon" title="--theme kyiv-neon">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-kyivneon.txt)<br>Kyiv Neon | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-odesadawn.svg" alt="Odesa Dawn" title="--theme odesa-dawn">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-odesadawn.txt)<br>Odesa Dawn | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-autumnvines.svg" alt="Autumn Vines" title="--theme autumn-vines">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-autumnvines.txt)<br>Autumn Vines | [<img width="152" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-saltlakes.svg" alt="Salt Lakes" title="--theme salt-lakes">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/theme-saltlakes.txt)<br>Salt Lakes |
 
-To use your brand color, set `Color = "#195bbb"`.
+Open a sample for its story and command. To draw Cherry Orchard, use `--theme cherry-orchard` or `Theme = PatternTheme.CherryOrchard`.
+
+### Palettes from one color
+
+Here is **Lviv** in Petrykivka painting with a triad built around `#195bbb`.
+
+| Light ground | Dark ground | Primary as ground |
+| :---: | :---: | :---: |
+| [<img width="188" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/triadic-light.svg" alt="Light ground" title="--ground light">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/triadic-light.txt) | [<img width="188" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/triadic-dark.svg" alt="Dark ground" title="--ground dark">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/triadic-dark.txt) | [<img width="188" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/triadic-primary.svg" alt="Primary as ground" title="--ground primary">](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/triadic-primary.txt) |
+
+Choose monochrome, analogous, complementary, split-complementary, triadic or a mix with neutrals. Each comes on light and dark grounds. The primary itself can serve as the ground when both thread and outline have enough contrast.
+
+The generator works in OKLCH and checks every color pair in five views. If the primary ink needs a lightness adjustment, the TXT gives both values. Using `Color` alone keeps the original behavior.
+
+```sh
+vizerunok palettes --color '#195bbb' --json
+vizerunok generate Lviv --school petrykivka --shape card --color '#195bbb' --harmony triadic --ground dark
+```
+
+```csharp
+var palettes = PaletteGenerator.Generate("#195bbb");
+var choice = palettes.Single(p => p.Harmony == PaletteHarmony.Triadic && p.Ground == PaletteGround.Dark);
+var card = PatternGenerator.Generate("Lviv", new()
+{
+    School = "petrykivka", Shape = PatternShape.Card,
+    Color = choice.Primary, Harmony = choice.Harmony, Ground = choice.Ground
+});
+```
+
+Use the same fields in a batch `[{"name":"Lviv","color":"#195bbb","harmony":"triadic","ground":"dark"}]`.
 
 ## Mix schools
 
@@ -153,7 +184,7 @@ The link between a name and a tradition is our invention. [See what is documente
 
 Every drawing gets two checks. The outline needs at least 3∶1 contrast against the background, and adjacent colors need a difference of at least 0.08. Compare full color, protanopia, deuteranopia, tritanopia and grayscale on the site.
 
-Run `vizerunok check` to check all palettes. In C#, inspect `pattern.Accessibility`.
+Run `vizerunok check` to check all 24 named palettes. In C#, inspect `pattern.Accessibility`.
 
 ## Inside the TXT
 

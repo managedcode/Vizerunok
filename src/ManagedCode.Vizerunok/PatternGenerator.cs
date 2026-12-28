@@ -75,14 +75,26 @@ public static class PatternGenerator
 
     private static readonly System.Buffers.SearchValues<char> HexDigits = System.Buffers.SearchValues.Create("0123456789abcdefABCDEF");
 
+    internal static void ValidateColor(string hex)
+    {
+        ArgumentNullException.ThrowIfNull(hex);
+        if (hex.Length != 7 || hex[0] != '#' || hex.AsSpan(1).ContainsAnyExcept(HexDigits))
+            throw new ArgumentException("Use a color in #RRGGBB format.", nameof(hex));
+    }
+
     private static void Validate(PatternOptions options)
     {
         if (options.EffectiveRoundness is not (>= 0 and <= 1)) throw new ArgumentOutOfRangeException(nameof(options), "Roundness must be between 0 and 1.");
         if (options.Calm is not (>= 0 and <= 1)) throw new ArgumentOutOfRangeException(nameof(options), "Calm must be between 0 and 1.");
         if (!Enum.IsDefined(options.Figure) || !Enum.IsDefined(options.Style) || !Enum.IsDefined(options.Theme) || !Enum.IsDefined(options.Shape))
             throw new ArgumentOutOfRangeException(nameof(options));
-        if (options.Color is { } hex && (hex.Length != 7 || hex[0] != '#' || hex.AsSpan(1).ContainsAnyExcept(HexDigits)))
-            throw new ArgumentException("Use a color in #RRGGBB format.", nameof(options));
+        if (options.Color is { } hex) ValidateColor(hex);
+        if (options.Harmony is { } harmony && !Enum.IsDefined(harmony) || options.Ground is { } ground && !Enum.IsDefined(ground))
+            throw new ArgumentOutOfRangeException(nameof(options));
+        if (options.Harmony is not null && options.Color is null)
+            throw new ArgumentException("A harmony requires a color.", nameof(options));
+        if (options.Ground is not null && options.Harmony is null)
+            throw new ArgumentException("A ground requires a harmony.", nameof(options));
     }
 
     private static string Class(PatternOptions options) => options.CssClass is { } css ? $" class=\"{Escape(css)}\"" : "";

@@ -1,0 +1,27 @@
+“Lviv” · Yavoriv toy painting
+Yavoriv, Lviv oblast
+
+Local people call these toys "zabavka", from the word for amusing a child, not "ihrashka". A toy-making school opened in Yavoriv in 1886. In 2011 wooden birds, angels and stars from Yavoriv decorated a Christmas tree in the Vatican.
+Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.
+
+Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
+The design takes the form of a patchwork of enlarged details. The drawing is a free modern interpretation of the tradition.
+Kolko (ring). Several circles one inside another, edged with short red and green dashes.
+Sonechko (little sun). A filled circle in the middle of the rings.
+Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
+
+The style is abstract, with roundness 0 and calm 0. The palette is Lavender.
+Rows of violet run down a sunlit slope to a strip of silver sage.
+On #c7b9f4, the main colours are #402875 and #7854c7, with #f5faec for accents and #1a0f33 for outlines.
+On #c7b9f4, the main colours are #402875 and #f5faec, with #7854c7 for accents and #1a0f33 for outlines.
+Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
+Colour check in five views passed. Minimum contrast 6.38∶1, minimum OKLab distance 0.139.
+
+To draw this again, use Vizerunok 0.6.0.
+vizerunok generate --shape card --style abstract --roundness 0 --calm 0 --theme lavender --language english -- 'Lviv'
+
+Sources
+https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727
+https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0
+https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf

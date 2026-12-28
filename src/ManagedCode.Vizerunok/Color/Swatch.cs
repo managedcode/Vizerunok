@@ -11,10 +11,13 @@ internal readonly record struct Lab(double L, double A, double B)
     }
 
     // Fix the OKLCH hue. Reduce chroma only as far as the sRGB gamut requires.
-    internal string At(double lightness, double chromaScale = 1)
+    internal string At(double lightness, double chromaScale = 1) => At(lightness, out _, chromaScale);
+
+    internal string At(double lightness, out bool reducedChroma, double chromaScale = 1)
     {
         var low = 0d;
         var high = chromaScale;
+        reducedChroma = false;
         var rgb = Linear(lightness, 0, 0);
         for (var i = 0; i < 16; i++)
         {
@@ -28,6 +31,7 @@ internal readonly record struct Lab(double L, double A, double B)
             }
             else
             {
+                reducedChroma = true;
                 high = scale;
             }
         }
@@ -72,6 +76,22 @@ internal sealed class Swatch
 {
     internal string Hex { get; }
     internal Sample[] Views { get; }
+
+    internal double MinimumContrast(Swatch other)
+    {
+        var contrast = double.PositiveInfinity;
+        for (var i = 0; i < Views.Length; i++)
+            contrast = Math.Min(contrast, Views[i].Contrast(other.Views[i]));
+        return contrast;
+    }
+
+    internal bool SeparateFrom(ReadOnlySpan<Swatch> neighbors, double minimum = AccessibilityReport.MinimumColorDifference)
+    {
+        foreach (var other in neighbors)
+            for (var i = 0; i < Views.Length; i++)
+                if (Views[i].Lab.Distance(other.Views[i].Lab) < minimum) return false;
+        return true;
+    }
 
     internal Swatch(string hex)
     {

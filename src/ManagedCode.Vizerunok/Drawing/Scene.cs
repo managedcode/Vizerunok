@@ -81,7 +81,7 @@ internal sealed class Scene(string key, string normalized, PatternOptions option
             (Mixed && options.Schools!.Skip(1).Any(k => Motifs.Schools[k].Count(options.Figure) > 0));
         var figure = guided ? "/" + options.Figure : "";
         var prefix = "v" + Seed.Score(string.Create(CultureInfo.InvariantCulture,
-            $"{identity}/{normalized}/{options.Shape}/{options.Style}/{options.Theme}/{options.Color}/{options.Calm:R}/{options.EffectiveRoundness:R}/{options.CssClass}{figure}")).ToString("x16", CultureInfo.InvariantCulture);
+            $"{identity}/{normalized}/{options.Shape}/{options.Style}/{options.Theme}/{options.ColorKey}/{options.Calm:R}/{options.EffectiveRoundness:R}/{options.CssClass}{figure}")).ToString("x16", CultureInfo.InvariantCulture);
         var svg = new StringBuilder();
         var defs = new StringBuilder();
         var drawn = new Dictionary<(string Body, int Paint), string>();

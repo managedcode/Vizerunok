@@ -6,7 +6,7 @@ namespace ManagedCode.Vizerunok.Cli;
 
 internal sealed record BatchItem(string? Name, string? School, string? Shape, string? Theme,
     string? Color, string? CssClass, JsonElement? Id, string? Style, double? Roundness, double Calm, string? Figure, string? Group,
-    string? Language, string[]? Schools);
+    string? Language, string[]? Schools, string? Harmony, string? Ground);
 
 internal sealed record BatchResult(JsonElement? Id, string Name, string School, string Figure, string? Group, double Roundness, string Svg,
     string Language, LocalizedText Explanation, AccessibilitySummary Accessibility,
@@ -16,6 +16,9 @@ internal sealed record AccessibilitySummary(bool Passes);
 
 internal sealed record SchoolRow(string Key, string Title, string Place);
 
+internal sealed record PaletteRow(string Primary, string Harmony, string Ground, string Background, string Main,
+    string Second, string Accent, string Outline, bool Adjusted, string Description);
+
 internal sealed record StyleCheck(string Style, Dictionary<string, double?> Contrast, Dictionary<string, double> ColorDifference, bool Passes);
 
 internal sealed record CheckRow(string School, string Theme, Dictionary<string, double?> Contrast, bool Passes, StyleCheck[] Styles);
@@ -24,6 +27,7 @@ internal sealed record CheckRow(string School, string Theme, Dictionary<string, 
 [JsonSerializable(typeof(BatchItem))]
 [JsonSerializable(typeof(BatchResult))]
 [JsonSerializable(typeof(SchoolRow[]))]
+[JsonSerializable(typeof(PaletteRow[]))]
 [JsonSerializable(typeof(CheckRow[]))]
 internal sealed partial class CliJson : JsonSerializerContext
 {

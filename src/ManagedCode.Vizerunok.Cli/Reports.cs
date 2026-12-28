@@ -20,6 +20,20 @@ internal static class Reports
         }
     }
 
+    internal static void ListPalettes(TextWriter output, string color, PatternLanguage language, bool json)
+    {
+        var rows = PaletteGenerator.Generate(color).Select(p => new PaletteRow(p.Primary, Program.Key(p.Harmony),
+            Program.Key(p.Ground), p.Background, p.Main, p.Second, p.Accent, p.Outline, p.Adjusted, p.Describe(language))).ToArray();
+        if (json)
+        {
+            output.WriteLine(JsonSerializer.Serialize(rows, CliJson.Context.PaletteRowArray));
+            return;
+        }
+
+        foreach (var row in rows)
+            output.WriteLine($"{row.Harmony}\t{row.Ground}\t{row.Background} {row.Main} {row.Second} {row.Accent} {row.Outline}\t{row.Description}");
+    }
+
     internal static int Check(TextWriter output, string? key, bool json)
     {
         var schools = key is null ? Schools.All.Select(s => s.Key) : [string.Join('+', key.Split('+').Select(k => Schools.Get(k).Key))];

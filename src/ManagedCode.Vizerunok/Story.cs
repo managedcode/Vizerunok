@@ -86,13 +86,17 @@ internal static class Story
         if (details.Count > 0) Line((uk ? "У візерунку є " : "Look for ") + Join(details, uk) + ".");
 
         Line();
-        var (theme, english, ukrainian) = Theme(options.Theme);
-        var palette = options.Color is null ? (uk ? ukrainian : english) : (uk ? $"за кольором {options.Color}" : $"based on {options.Color}");
+        var theme = Key(options.Theme);
+        var palette = options.Color is null ? ThemeName(options.Theme, uk) : (uk ? $"за кольором {options.Color}" : $"based on {options.Color}");
         var round = options.EffectiveRoundness.ToString("R", CultureInfo.InvariantCulture);
         var calm = options.Calm.ToString("R", CultureInfo.InvariantCulture);
         var natural = options.Style == PatternStyle.Natural;
         Line(uk ? $"Стиль {(natural ? "природний" : "абстрактний")}. Округлість — {Number(round)}, спокій — {Number(calm)}. Палітра {palette}."
                 : $"The style is {(natural ? "natural" : "abstract")}, with roundness {round} and calm {calm}. The palette is {palette}.");
+        if (options.Harmony is not null)
+            Line(PaletteGenerator.Select(options).Describe(language));
+        else if (options.Color is null && Color.NamedPalette.All.TryGetValue(options.Theme, out var named))
+            Line(named.Story.In(language));
         if (natural)
         {
             Line(uk ? "Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку."
@@ -119,6 +123,8 @@ internal static class Story
         Line();
         Line(uk ? $"Щоб відтворити малюнок, виконай цю команду у Vizerunok {LibraryVersion.Value}." : $"To draw this again, use Vizerunok {LibraryVersion.Value}.");
         var color = options.Color is null ? "" : " --color " + Quote(options.Color);
+        if (options.Harmony is { } harmony)
+            color += $" --harmony {Key(harmony)} --ground {Key(options.Ground ?? PaletteGround.Light)}";
         var css = options.CssClass is null ? "" : " --css-class " + Quote(options.CssClass);
         var selected = options.School is null && options.Schools is null
             ? "" : " --school " + string.Join('+', pattern.Schools.Select(s => s.Key));
@@ -137,15 +143,14 @@ internal static class Story
         ? details[0]
         : string.Join(", ", details.Take(details.Count - 1)) + (uk ? " і " : " and ") + details[^1];
 
-    private static (string Command, string English, string Ukrainian) Theme(PatternTheme theme) => theme switch
+    private static string Key<T>(T value) where T : struct, Enum =>
+        System.Text.Json.JsonNamingPolicy.KebabCaseLower.ConvertName(value.ToString());
+
+    private static string ThemeName(PatternTheme theme, bool uk)
     {
-        PatternTheme.ManagedCode => ("managed-code", "Managed Code", "фірмова"),
-        PatternTheme.ManagedCodeSoft => ("managed-code-soft", "Soft tones", "пастельна"),
-        PatternTheme.KupalaNight => ("kupala-night", "Kupala Night", "«Купальська ніч»"),
-        PatternTheme.SteppeAndSky => ("steppe-and-sky", "Steppe and Sky", "«Степ і небо»"),
-        PatternTheme.Poppies => ("poppies", "Poppies", "«Маки»"),
-        PatternTheme.CarpathianForest => ("carpathian-forest", "Carpathian Forest", "«Карпатський ліс»"),
-        PatternTheme.Mono => ("mono", "black and white", "чорно-біла"),
-        _ => ("traditional", "traditional", "традиційна"),
-    };
+        var name = PatternThemes.Name(theme);
+        if (!uk) return theme is PatternTheme.Traditional or PatternTheme.Mono ? name.English.ToLowerInvariant() : name.English;
+        return theme is PatternTheme.Traditional or PatternTheme.ManagedCode or PatternTheme.ManagedCodeSoft or PatternTheme.Mono
+            ? name.Ukrainian.ToLowerInvariant() : $"«{name.Ukrainian}»";
+    }
 }

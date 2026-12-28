@@ -4,11 +4,15 @@ internal sealed record Paint(string Ground, string Main, string Second, string A
 {
     internal static readonly Paint Roles = new("@0", "@1", "@2", "@3", "@4");
     internal string[] Colors => [Ground, Main, Second, Accent, Line];
+
+    // Alternate the details on adjacent tiles without changing the ground or silhouette.
+    internal Paint[] Variations() => [this, this with { Second = Accent, Accent = Second }];
 }
 
 internal static class Palettes
 {
     internal static Paint[] For(string school, PatternOptions options) =>
+        options.Harmony is not null ? PaletteGenerator.Select(options).Paints :
         options.Color is { } brand ? Color.Palette.Brand(brand) : options.Theme switch
         {
             PatternTheme.Traditional when options.Style == PatternStyle.Natural && Natural.TryGetValue(school, out var paints) => paints,
@@ -21,7 +25,7 @@ internal static class Palettes
             PatternTheme.Poppies => Poppies,
             PatternTheme.CarpathianForest => CarpathianForest,
             PatternTheme.Mono => Mono,
-            _ => throw new ArgumentOutOfRangeException(nameof(options)),
+            _ => Color.NamedPalette.All[options.Theme].Paints,
         };
 
     private static readonly Paint[] Mono =
