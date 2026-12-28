@@ -6,11 +6,12 @@ using ManagedCode.Vizerunok;
 
 namespace Prerender;
 
-internal sealed record Motif(string Name, string Description);
-internal sealed record Example(string Name, string Theme, string School, string Src);
-internal sealed record Tradition(School Data, string Label, Motif[] Motifs, string[] Palette, string PinColor)
+internal sealed record Motif(string Name, string Description, string Symbol, int[] References);
+internal sealed record Tradition(School Data, string Label, Motif[] Motifs, string[] Palette,
+    string Region, string Oblast, string Craft, string? Usage, Uri[] Sources, Dictionary<string, int[]> References)
 {
-    public string Key => Data.Key;
+    internal string Key => Data.Key;
+    internal bool Located => Oblast.Length > 0;
 }
 
 internal sealed partial class Edition(string root, string url, PatternLanguage language)
@@ -54,39 +55,25 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
     {
         using var samples = JsonDocument.Parse(File.ReadAllText("Prerender/names.json"));
         names = samples.RootElement.GetProperty(Lang).EnumerateArray().Select(n => n.GetString()!).ToArray();
-        var themes = Enum.GetValues<PatternTheme>().Where(t => t != PatternTheme.Mono).ToArray();
-        var random = new Random(42);
-        var examples = new List<Example>(names.Length);
-        Artwork DrawExample(int i)
-        {
-            var theme = themes[i % themes.Length];
-            var path = i == 0 ? "cover" : $"names/{i}";
-            var art = Picture(path, names[i], PatternShape.Cover, theme: theme);
-            examples.Add(new(names[i], theme.ToString().ToLowerInvariant(), art.Pattern.School.Key, path + ".svg"));
-            return art;
-        }
-
-        var opening = DrawExample(0);
-        for (var i = 1; i < names.Length; i++)
-        {
-            // Keep the static cover traditional. Mix each following set reproducibly.
-            if (i % themes.Length == 0)
-            {
-                var previous = themes[^1];
-                do random.Shuffle(themes); while (themes[0] == previous);
-            }
-            DrawExample(i);
-        }
+        for (var i = 0; i < names.Length; i++)
+            Picture(i == 0 ? "cover" : $"names/{i}", names[i], PatternShape.Cover);
 
         ReadSchools();
         foreach (var theme in Enum.GetValues<PatternTheme>())
         {
-            var sample = PatternGenerator.Generate("Леся", new PatternOptions { Shape = PatternShape.Cover, Theme = theme });
-            palettes.Add(theme.ToString().ToLowerInvariant(), Colors(sample.Svg));
+            var sample = PatternGenerator.Generate("Stryi", new PatternOptions { School = "volyn", Shape = PatternShape.Cover, Theme = theme });
+            palettes.Add(theme.ToString().ToLowerInvariant(), Inks(sample));
         }
-        palettes["traditional"] = schools.Single(s => s.Key == examples[0].School).Palette;
+        Write("catalog.json", Json(schools.ToDictionary(s => s.Key, s => new
+        {
+            s.Label,
+            title = s.Data.Title.In(language),
+            s.Palette,
+            schemes = s.Data.Schemes.Select(v => v.ToString().ToLowerInvariant()),
+            sources = s.Sources.Select(uri => new { name = SourceName(uri), url = uri.AbsoluteUri }),
+        })));
 
-        Page("", HomeTitle, Description, Keywords, Home(opening, examples));
+        Page("", HomeTitle, Description, Keywords, Home());
         Page("schools/", $"{HubTitle} | {Brand}", HubLead, Keywords, Hub());
         foreach (var school in schools)
         {
@@ -103,32 +90,52 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
         using var labels = JsonDocument.Parse(File.ReadAllText("Prerender/schools.json"));
         using var stream = typeof(Schools).Assembly.GetManifestResourceStream("ManagedCode.Vizerunok.Data.Facts.json")!;
         using var facts = JsonDocument.Parse(stream);
-        foreach (var data in Schools.All)
+        using var regions = JsonDocument.Parse(File.ReadAllText("Prerender/regions.json"));
+        var index = new Dictionary<string, int>(StringComparer.Ordinal);
+        foreach (var entry in regions.RootElement.EnumerateObject()) index.Add(entry.Name, index.Count);
+        foreach (var data in Schools.All.OrderBy(s => index[s.Key]))
         {
             var key = data.Key;
-            var label = labels.RootElement.TryGetProperty(key, out var item) ? item.GetProperty(Lang).GetString()! : data.Title.In(language);
-            var motifs = facts.RootElement.GetProperty("traditions").GetProperty(key).GetProperty("motifs")
-                .EnumerateArray().Select(m => new Motif(m.GetProperty(Lang).GetString()!,
-                    m.GetProperty("description").GetProperty(Lang).GetString()!)).ToArray();
+            var region = regions.RootElement.GetProperty(key);
+            string Local(string part) => region.GetProperty(part)[language == PatternLanguage.English ? 0 : 1].GetString()!;
+            var label = labels.RootElement.GetProperty(key).GetProperty(Lang).GetString()!;
+            var fact = facts.RootElement.GetProperty("traditions").GetProperty(key);
+            var sources = data.Sources.ToList();
+            if (fact.TryGetProperty("wikipedia", out var wiki))
+            {
+                var value = wiki.ValueKind == JsonValueKind.String ? wiki.GetString() :
+                    wiki.TryGetProperty(Lang, out var link) ? link.GetString() : null;
+                if (Uri.TryCreate(value, UriKind.Absolute, out var uri) && uri.Scheme == "https" && !sources.Contains(uri))
+                    sources.Add(uri);
+            }
+            int[] Numbers(JsonElement list) => list.EnumerateArray().Select(n => n.GetInt32())
+                .Where(n => n >= 1 && n <= sources.Count).Distinct().ToArray();
+            var references = new Dictionary<string, int[]>(StringComparer.Ordinal);
+            if (fact.TryGetProperty("references", out var claims))
+                foreach (var claim in claims.EnumerateObject()) references.Add(claim.Name, Numbers(claim.Value));
+            var usage = fact.TryGetProperty("usage", out var uses) && uses.TryGetProperty(Lang, out var details)
+                ? details.GetString() : null;
+            var motifs = fact.GetProperty("motifs").EnumerateArray().Select((m, i) =>
+                new Motif(data.MotifNames[i].In(language), m.GetProperty("description").GetProperty(Lang).GetString()!,
+                    m.GetProperty("en").GetString()!, m.TryGetProperty("references", out var refs) ? Numbers(refs) : [])).ToArray();
 
             // The approved border uses the same seed in both languages.
-            var tile = Picture($"schools/{key}", "Леся", PatternShape.Tile, key);
+            Picture($"schools/{key}", "Леся", PatternShape.Tile, key);
             var path = $"pictures/{key}/";
-            Picture(path + "cover", label, PatternShape.Cover, key);
+            var cover = Picture(path + "cover", label, PatternShape.Cover, key);
             Picture(path + "tile", label, PatternShape.Tile, key);
-            Picture(path + "card", label, PatternShape.Card, key);
             Picture(path + "strip", label, PatternShape.Strip, key);
-            Picture(path + "badge", label, PatternShape.Tile, key, badge: true);
-            var sample = PatternGenerator.Generate(key, new PatternOptions { Shape = PatternShape.Cover, School = key });
-            // Use the tile's ground color unless it is very light, then use its first contrasting thread.
-            var colors = Colors(tile.Svg);
-            var pin = colors.FirstOrDefault(c => Convert.FromHexString(c[1..]).Min() < 150) ?? colors[0];
-            schools.Add(new(data, label, motifs, Colors(sample.Svg), pin));
+            var repeat = Artwork.Draw(label, new() { School = key, Shape = PatternShape.Cover, Scheme = PatternScheme.Repeat }, language);
+            Write(path + "repeat.svg", repeat.Svg);
+            Write(path + "repeat.txt", repeat.Text);
+            schools.Add(new(data, label, motifs, Inks(cover.Pattern), Local("region"), Local("oblast"), Local("craft"),
+                usage, [.. sources], references));
         }
     }
 
-    private static string[] Colors(string svg) => Regex.Matches(svg, "(?<=\")#[a-fA-F0-9]{6}(?=\")")
-        .Select(match => match.Value).Distinct(StringComparer.Ordinal).Take(5).ToArray();
+    // The engine reports the full five ink roles, including inks absent from a particular drawing.
+    private static string[] Inks(Pattern pattern) => Regex.Matches(pattern.Explain(PatternLanguage.English), "#[a-fA-F0-9]{6}")
+        .Select(match => match.Value).Take(5).ToArray();
 
     private string Summary(Tradition school, bool two = false)
     {

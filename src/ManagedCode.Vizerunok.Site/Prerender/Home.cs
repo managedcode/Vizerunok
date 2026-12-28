@@ -7,76 +7,49 @@ internal sealed partial class Edition
 {
     private int RingSide => (schools.Count + 3) / 4;
 
-    private string Home(Artwork opening, List<Example> examples)
-    {
-        var heading = HomeLines;
-        var catalog = new
-        {
-            names = examples,
-            schools = schools.ToDictionary(s => s.Key, s => new
-            {
-                s.Label,
-                title = s.Data.Title.In(language),
-                s.Palette,
-                place = s.Data.Place.In(language),
-                history = s.Data.Story.In(language),
-                technique = s.Data.Technique.In(language),
-                motifs = Motifs(s),
-                colors = s.Data.Colors.In(language),
-                sources = s.Data.Sources.Select(uri => new { name = SourceName(uri), url = uri.AbsoluteUri }),
-            }),
-            themes = palettes.Keys,
-        };
-        return $"""
-            <section class="split" id="editor">
-              <div class="side">
-                {Header("")}
-                <div class="intro">
-                  <h1>{heading[0]} {heading[1]} {T(heading[2], $"<span>{heading[2]}</span>")}</h1>
-                  <p class="lead">{T(
-                      $"Type a name, and the generator draws a pattern for it in one of {schools.Count} folk schools, from Volyn embroidery to Petrykivka painting.",
-                      $"Введи ім’я, і генератор складе для нього орнамент в одній із {schools.Count} народних шкіл, від волинської вишивки до петриківського розпису.")}</p>
-                </div>
-                {Entry()}
-                {Settings()}
-              </div>
-              <div class="picture">
-                <div id="wall" inert style="--frame:{RingSide + 1}">
-                  {Border()}
-                  <p class="offline">{T("Only school examples are available while the editor is offline.", "Поки редактор недоступний, можна переглянути приклади шкіл.")}</p>
-                  <div id="sample"><div id="art" role="img" aria-label="{names[0]}">{opening.Svg}</div></div>
-                </div>
-                <div id="result"></div>
-              </div>
-            </section>
-            {Story()}
-            <section class="wrap" id="schools">
-              <h2>{Count}</h2>
-              <p>{T("Choose a school to see your name in that tradition.", "Вибери школу, щоб побачити своє ім’я в цій традиції.")}</p>
-              {Map(hub: false)}
-              <a class="explore" href="schools/">{HubTitle} →</a>
-            </section>
-            {How()}
-            {Questions()}
-            {Check()}
-            {Project()}
-            <div class="band" aria-hidden="true"></div>
-            <script id="catalog" type="application/json">{Json(catalog)}</script>
-            """;
-    }
+    private string Home() => $"""
+        <section class="split" id="editor">
+          <div class="side">
+            {Header("")}
+            <div class="intro">
+              <h1>{string.Join(' ', HomeLines)}</h1>
+              <p>{T($"Explore {schools.Count} Ukrainian ornaments by region. Type a name to make a pattern in the traditional colours of one of them.",
+              $"В атласі — {schools.Count} орнаментів з різних регіонів України. Введи ім’я, і генератор складе візерунок у традиційних барвах одного з них.")}</p>
+            </div>
+            {Entry()}
+            {Settings()}
+          </div>
+          <div class="picture">
+            <div id="wall" style="--frame:{RingSide + 1}">
+              {Border()}
+              <div id="art"><img src="cover.svg" alt="{names[0]}"></div>
+            </div>
+            <div id="result"></div>
+          </div>
+        </section>
+        {Passport()}
+        {Atlas(false)}
+        {How()}
+        {Questions()}
+        <script id="names" type="application/json">{Json(names)}</script>
+        """;
 
     private string Entry() => $"""
         <div class="entry">
-          <label for="name">{T("Type your name", "Введи своє ім’я")}</label>
+          <label class="k" for="name">{T("Type your name", "Введи своє ім’я")}</label>
           <div class="field">
-            <input id="name" type="text" dir="auto" placeholder="{names[0]}" autocomplete="off" spellcheck="false" aria-describedby="status">
+            <input id="name" disabled type="text" dir="auto" placeholder="{names[0]}" autocomplete="off" spellcheck="false" aria-describedby="status">
             <button id="clear" aria-label="{T("Clear name", "Очистити поле")}" title="{T("Clear name", "Очистити поле")}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M5 19L19 5"/></svg></button>
           </div>
           <p class="hint">
             <button id="shuffle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7H7L17 17H21M3 17H7L10 14M14 10L17 7H21M18 4L21 7L18 10M18 14L21 17L18 20"/></svg>{T("Random name", "Випадкове ім’я")}</button>
             <span>{T("Free, no sign-up", "Безкоштовно, без реєстрації")}</span>
           </p>
-          <p class="answer"><button id="choice" hidden title="{T("Let the name pick a school", "Повернутися до школи імені")}">{T("School", "Школа")}: <span></span> <b aria-hidden="true">×</b></button><strong id="caption" aria-live="polite"></strong><a href="#why">{T("Why this one?", "Чому саме цей?")}</a></p>
+          <div class="answer">
+            <button type="button" id="choose" aria-haspopup="dialog">{T("Ornaments", "Орнаменти")} <span aria-hidden="true">＋</span></button>
+            <a href="#passport">{T("Why this pattern?", "Чому цей візерунок?")}</a>
+          </div>
+          <div id="chips" aria-live="polite"></div>
           <p id="status" role="status" data-unavailable="{T("The editor could not load. Refresh the page to try again.", "Не вдалося завантажити редактор. Онови сторінку.")}"
             data-error="{T("Please try again.", "Спробуй ще раз.")}" data-copied="{T("Copied", "Скопійовано")}"></p>
           <noscript>{T("Enable JavaScript to draw your name.", "Увімкни JavaScript, щоб намалювати візерунок імені.")}</noscript>
@@ -111,36 +84,42 @@ internal sealed partial class Edition
         var tiles = new StringBuilder();
         for (var i = 0; i < side * 4; i++)
         {
-            var step = i % side;
-            // Retain a smaller sample frame on phones so each visible school
-            // still has a full touch target. The map always lists every school.
             var (row, column) = RingCell(i, side);
-            var (smallRow, smallColumn) = RingCell(i, 6);
-            var position = step < 6
-                ? $"style=\"--cell:{row + 1}/{column + 1};--small:{smallRow + 1}/{smallColumn + 1}\""
-                : $"style=\"--cell:{row + 1}/{column + 1}\" class=\"extra\"";
-            if (i >= ring.Length)
-            {
-                tiles.Append($"<div {position}>{Star}</div>");
-                continue;
-            }
             var school = ring[i];
             var title = H(school.Title.In(language));
-            tiles.Append($"<button value=\"{school.Key}\" {position} title=\"{title}\" aria-label=\"{title}\"><img src=\"schools/{school.Key}.svg\" alt=\"\"></button>");
+            tiles.Append($"<a href=\"schools/{school.Key}/\" style=\"grid-area:{row + 1}/{column + 1}\" title=\"{title}\"><img src=\"schools/{school.Key}.svg\" alt=\"{title}\"></a>");
         }
         return tiles.ToString();
     }
 
-    private string Story() => $"""
-        <section class="split" id="why">
-          <div class="story">
-            <h2>{T("Why this pattern?", "Чому саме цей візерунок?")}</h2>
-            <p id="reason"></p><p id="composition"></p>
-            <h3><a id="tradition"></a></h3>
-            <div id="facts">{Facts()}</div>
-            <details><summary>{T("Read the full TXT", "Прочитати весь TXT")}</summary><pre id="text"></pre></details>
+    private string Passport() => $"""
+        <section id="passport" hidden>
+          <div class="band"></div>
+          <div class="pass">
+            <div class="stamp">
+              <div class="initial"><b></b></div>
+              <h2 class="k">{T("Pattern passport", "Паспорт візерунка")}</h2>
+              <p>{T("The same name and settings give the same drawing in this version.", "У цій версії те саме ім’я з тими самими налаштуваннями дає такий самий малюнок.")}</p>
+            </div>
+            <div class="record">
+              <h3 dir="auto" id="owner"></h3>
+              <div><h4 class="k">{T("Ornaments", "Орнаменти")}</h4><div id="traditions"></div></div>
+              <div><h4 class="k">{T("Why this pattern?", "Чому цей візерунок?")}</h4><p id="reason"></p></div>
+              <div><h4 class="k">{T("Style", "Стиль")}</h4><p id="style-note"></p></div>
+              <div><h4 class="k">{T("Colour check", "Перевірка кольорів")}</h4><p id="contrast"></p></div>
+              <div class="wide"><h4 class="k" id="version"></h4><code id="command"></code>
+                <div class="copies">
+                  <button id="cli">{T("Copy command", "Копіювати команду")}</button>
+                  <button id="svg">{T("Copy SVG", "Копіювати SVG")}</button>
+                  <a id="txt" href="cover.txt" download>TXT ↓</a>
+                </div>
+              </div>
+              <div class="wide"><h4 class="k">{T("Sources", "Джерела")}</h4><div id="citations"></div></div>
+            </div>
           </div>
-          <div id="shirt"><h2>{T("On a shirt", "На сорочці")}</h2>{File.ReadAllText("shirt.svg")}</div>
+          <details class="wrap"><summary>{T("Composition and five colour views", "Композиція й п’ять типів зору")}</summary>
+            <p id="composition"></p>{Check()}
+          </details>
         </section>
         """;
 
@@ -166,8 +145,8 @@ internal sealed partial class Edition
           <h2>{T("Questions and answers", "Запитання й відповіді")}</h2>
           <dl>
             <div><dt>{T("Are these patterns authentic?", "Чи справжні ці орнаменти?")}</dt>
-            <dd>{T("Motifs, techniques and colors come from documented traditions, and every school lists its sources. The picture itself is a modern interpretation, not a copy of a museum piece.",
-                "Мотиви, техніки й кольори взяті з описаних традицій, і для кожної школи ми вказуємо джерела. Сам малюнок є сучасною інтерпретацією, а не копією музейної речі.")}</dd></div>
+            <dd>{T("Motifs, techniques and colors come from documented traditions, and every school lists its sources. We compose a new drawing from those motifs.",
+                "Мотиви, техніки й кольори взяті з описаних традицій, і для кожної школи ми вказуємо джерела. Із цих мотивів ми складаємо новий малюнок.")}</dd></div>
             <div><dt>{T("Can I embroider this pattern?", "Чи можна вишити цей візерунок?")}</dt>
             <dd>{T("The SVG file is a vector picture, not a cross-stitch chart. Convert it to a chart first.",
                 "Файл SVG є векторним малюнком, а не схемою хрестиком. Для вишивання його треба спершу перевести у схему.")}</dd></div>
@@ -188,7 +167,7 @@ internal sealed partial class Edition
             <figure id="view-{id}"><img alt="" loading="lazy" src="cover.svg"><b>{label}</b><div></div><strong>{T("Pass", "Пройдено")}</strong><strong hidden>{T("Fail", "Не пройдено")}</strong></figure>
             """;
         return $"""
-            <section class="wrap" id="check">
+            <section id="check">
               <h2>{T("Color check", "Перевірка кольорів")}</h2>
               <p>{T("Compare five views of your pattern. We check the outline against the background (at least 3∶1) and the difference between adjacent colors (at least 0.08).",
                   "Поглянь на візерунок у п’яти варіантах. Перевіряємо контраст контуру з тлом (від 3∶1) і різницю між сусідніми кольорами (від 0,08).")}</p>
@@ -200,33 +179,6 @@ internal sealed partial class Edition
                 {View("Tritanopia", T("Tritanopia", "Тританопія"))}
                 {View("Grayscale", T("Grayscale", "Відтінки сірого"))}
               </div>
-            </section>
-            """;
-    }
-
-    private string Project()
-    {
-        var example = T("Ruta", "Рута");
-        return $"""
-            <section class="wrap" id="project">
-              <h2>{T("For your project", "Для твого проєкту")}</h2>
-              <h3><a href="{Library}">NuGet</a></h3>
-              <div><pre><span>dotnet add package</span> <span>ManagedCode.Vizerunok</span>
-
-            using ManagedCode.Vizerunok;
-
-            var pattern = PatternGenerator.Generate("{example}");
-            File.WriteAllText("{example}.svg", pattern.Svg);
-            File.WriteAllText("{example}.txt", pattern.Explain(<wbr>PatternLanguage.{language}));</pre>
-              <button id="svg">{T("Copy SVG", "Копіювати SVG")}</button></div>
-              <h3><a href="{Tool}">{T("Command line", "Командний рядок")}</a></h3>
-              <div><pre><span>dotnet tool install</span> <span>--global Vizerunok</span>
-            <code id="command"><span>vizerunok generate</span> <span>{example}</span> <span>--shape cover</span></code></pre>
-              <button id="cli">{T("Copy command", "Копіювати команду")}</button></div>
-              <h3>{T("README badge", "Значок для README")}</h3>
-              <pre><span>vizerunok badge</span> <span>{example}</span> <span>--output docs</span>
-
-            ![{example}](docs/{example}.svg)</pre>
             </section>
             """;
     }

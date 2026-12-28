@@ -20,7 +20,7 @@ internal sealed partial class Edition
             - [{generator}]({BaseUrl})
             - [{T("Shared link", "Спільне посилання")}]({example})
             - {T("Use URL-encoded values after #. Only the browser reads the name. Without a name, school selects the school’s own example.", "Значення після # кодуй для URL. Ім’я читає лише браузер. Без імені school показує приклад школи.")}
-            - name ({T("text", "текст")}), school ({T("page key", "ключ сторінки")}), shape (tile, cover, card, strip, badge), style (abstract, natural), figure (any, round, square, triangular), roundness (0–1), calm (0–1), theme ({string.Join(", ", palettes.Keys)}), color (%23RRGGBB).
+            - name ({T("text", "текст")}), school ({T("up to three keys", "до трьох ключів")}, boiko%2Bvolyn%2Bkosiv), shape (tile, cover, card, strip, badge), style (abstract, natural), figure (any, round, square, triangular), roundness (0–1), calm (0–1), theme ({string.Join(", ", palettes.Keys)}), color (%23RRGGBB), harmony (monochrome, analogous, complementary, split-complementary, triadic, with-neutrals), ground (light, dark, primary), scheme (repeat, bands, medallion, radial, axis), grid (1, 2, 3, 4, 6, 8), variety (1–4), arrangement (straight, checkerboard, brick, mirror).
 
             ## {HubTitle}
 
@@ -58,7 +58,7 @@ internal sealed partial class Edition
             {string.Join('\n', s.Motifs.Select(m => $"- {m.Name} — {m.Description}"))}
 
             {T("Sources", "Джерела")}
-            {string.Join('\n', s.Data.Sources.Select(uri => $"- {SourceName(uri)} — {uri.AbsoluteUri}"))}
+            {string.Join('\n', s.Sources.Select(uri => $"- {SourceName(uri)} — {uri.AbsoluteUri}"))}
             """);
         Write("llms-full.txt", $"# {HubTitle}\n\n{interpretation}\n\n{string.Join("\n\n", facts)}\n");
     }

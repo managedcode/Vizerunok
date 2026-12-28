@@ -4,7 +4,13 @@ export function registerTools(schools, themes, generate, call) {
   const choice = values => ({ type: "string", enum: values });
   const schema = (properties, required = Object.keys(properties)) => ({ type: "object", properties, required, additionalProperties: false });
   const input = schema({
-    name: { type: "string", minLength: 1 }, school: choice(Object.keys(schools)),
+    name: { type: "string", minLength: 1 }, school: choice(schools),
+    schools: { type: "array", items: choice(schools), minItems: 1, maxItems: 3, uniqueItems: true },
+    scheme: choice(["repeat", "bands", "medallion", "radial", "axis"]),
+    grid: { type: "integer", enum: [1, 2, 3, 4, 6, 8] }, variety: { type: "integer", minimum: 1, maximum: 4 },
+    arrangement: choice(["straight", "checkerboard", "brick", "mirror"]),
+    harmony: choice(["monochrome", "analogous", "complementary", "split-complementary", "triadic", "with-neutrals"]),
+    ground: choice(["light", "dark", "primary"]),
     style: choice(["abstract", "natural"]), shape: choice(["tile", "card", "cover", "strip", "badge"]),
     figure: choice(["any", "round", "square", "triangular"]), roundness: level, calm: level, theme: choice(themes), color: { type: "string", pattern: "^#[a-fA-F0-9]{6}$" }
   }, ["name"]);

@@ -113,8 +113,8 @@ try {
       if (method === "Bundle") {
         const result = bundle(...args);
         self.postMessage({ id, result }, [result.buffer]);
-      } else if (method === "Generate" || method === "ListSchools") {
-        self.postMessage({ id, result: invoke(module, method === "Generate" ? args : null) });
+      } else if (method === "Generate" || method === "Palettes" || method === "ListSchools") {
+        self.postMessage({ id, result: invoke(module, method === "ListSchools" ? null : args) });
       } else {
         throw new Error("Unknown method");
       }

@@ -22,39 +22,23 @@ export function svgUrl(svg) {
   return URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
 }
 
-export function paint(host, image) {
-  const previous = host.lastElementChild;
-  if (!previous || matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    host.replaceChildren(image);
-    return;
+export async function render(svg, title) {
+  const src = svgUrl(svg);
+  try {
+    const [, width, height] = svg.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/);
+    return surface(await picture(src, title), width / height);
+  } finally {
+    URL.revokeObjectURL(src);
   }
-  host.replaceChildren(previous, image);
-  const fade = image.animate({ opacity: [0, 1] }, 280);
-  fade.finished.then(() => previous.remove());
 }
 
-function rgb(hex) {
-  return hex.slice(1).match(/../g).map(c => parseInt(c, 16));
-}
-
-function strength(hex) {
-  const channels = rgb(hex);
-  return Math.max(...channels) - Math.min(...channels);
-}
-
-function luminance(hex) {
-  const [r, g, b] = rgb(hex).map(x => x / 255).map(v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4);
-  return .2126 * r + .7152 * g + .0722 * b;
-}
-
-export function shirt(panel, colors) {
-  const color = colors.reduce((a, b) => strength(a) >= strength(b) ? a : b);
-  const ink = "#17120f";
-  const light = luminance(color) + .05;
-  const whiteRatio = 1.05 / light;
-  const inkRatio = light / (luminance(ink) + .05);
-  panel.style.backgroundColor = color;
-  panel.style.color = whiteRatio >= inkRatio ? "white" : ink;
-  // A narrow range of midtones needs extra contrast directly behind the title.
-  panel.classList.toggle("backed", Math.max(whiteRatio, inkRatio) < 4.5);
+export function preview(canvas, unit, repeat = 1) {
+  const size = canvas.width / repeat;
+  const height = size * unit.height / unit.width;
+  const context = canvas.getContext("2d");
+  context.clearRect(0, 0, canvas.width, canvas.height);
+  const top = (canvas.height - repeat * height) / 2;
+  for (let y = 0; y < repeat; y++) {
+    for (let x = 0; x < repeat; x++) context.drawImage(unit, x * size, top + y * height, size, height);
+  }
 }

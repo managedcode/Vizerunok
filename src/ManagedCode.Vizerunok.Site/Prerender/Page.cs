@@ -17,12 +17,12 @@ internal sealed partial class Edition
             var n = schools.Count;
             var word = (n % 100, n % 10) switch
             {
-                ( >= 11 and <= 14, _) => "шкіл",
-                (_, 1) => "школа",
-                (_, >= 2 and <= 4) => "школи",
-                _ => "шкіл",
+                ( >= 11 and <= 14, _) => "орнаментів",
+                (_, 1) => "орнамент",
+                (_, >= 2 and <= 4) => "орнаменти",
+                _ => "орнаментів",
             };
-            return T($"{n} schools", $"{n} {word}");
+            return T($"{n} ornaments", $"{n} {word}");
         }
     }
 
@@ -33,12 +33,11 @@ internal sealed partial class Edition
         ? ["Ukrainian", "folk patterns", "by region"]
         : ["Українські", "орнаменти", "за регіонами"];
     private string HubTitle => string.Join(' ', HubLines);
-    private string HubLead => T("Choose a tile to explore the story, motifs, colors and techniques of each school.",
-        "Вибери плитку, щоб дізнатися про історію, мотиви, барви й техніки кожної школи.");
-    private string HomeTitle => T("Ukrainian Pattern Generator from Your Name | Vizerunok", "Генератор українського візерунка за іменем | Візерунок");
-    private string Description => T(
-        $"Type a name and get your own Ukrainian folk pattern: embroidery, painting, pysanka or pottery from one of {schools.Count} regional schools. Download SVG or PNG for free.",
-        $"Введи ім’я і отримай свій український орнамент: вишивка, розпис, писанка чи кераміка однієї з {schools.Count} народних шкіл. Завантаж SVG або PNG безкоштовно.");
+    private string HubLead => T("Explore the places, crafts and motifs behind each ornament. Open a pattern to see its colours, history and sources.",
+        "Знайди орнамент на карті або за регіоном. Відкрий його, щоб роздивитися мотиви й барви, прочитати історію та переглянути джерела.");
+    private string HomeTitle => T("Atlas of Ukrainian Ornaments and Pattern Constructor | Vizerunok", "Атлас українських орнаментів і конструктор | Візерунок");
+    private string Description => T("Browse Ukrainian ornaments by region, read their stories and make a pattern from a name. Save the drawing and its story.",
+        "Досліджуй українські орнаменти за регіонами, читай їхні історії та створи візерунок з імені. Збережи малюнок разом із поясненням.");
     private string Keywords => T(
         "Ukrainian pattern generator, Ukrainian embroidery pattern, vyshyvanka pattern, Ukrainian folk art, name pattern, Petrykivka painting, pysanka pattern, Ukrainian ornament SVG",
         "український візерунок, український орнамент, генератор орнаменту, генератор візерунка, вишиванка, ім’я у вишивці, орнамент за іменем, петриківський розпис, писанка, вишивка, орнамент svg");
@@ -57,8 +56,8 @@ internal sealed partial class Edition
             <header>
               <a class="brand" href="{home}">{Star}{Brand}</a>
               <nav>
-                <a href="{(path.Length == 0 ? "#schools" : home + "schools/")}">{Count}</a>
-                <a class="dev" href="{home}#project">{T("Developers", "Розробникам")}</a>
+                <a href="{home}schools/">{T("Ornaments", "Орнаменти")}</a>
+                <a class="construct" href="{home}#editor">{T("Constructor", "Конструктор")}</a>
                 <a id="language" hreflang="{T("uk", "en")}" href="{other}">{T("Українською", "English")}</a>
               </nav>
             </header>
@@ -111,7 +110,7 @@ internal sealed partial class Edition
               <meta name="twitter:image:alt" content="{H(alt)}">
               <link rel="icon" type="image/svg+xml" href="{assets}favicon.svg">
               <link rel="apple-touch-icon" sizes="180x180" href="{assets}apple-touch-icon.png">
-              <link rel="preload" as="font" type="font/woff2" crossorigin href="{assets}fonts/onest-{T("latin", "cyrillic")}.woff2">
+              <link rel="preload" as="font" type="font/woff2" crossorigin href="{assets}fonts/Arsenal-Bold.woff2">
               <link rel="stylesheet" href="{assets}site.css">
               <script type="application/ld+json">{schema}</script>
               <script type="module" src="{assets}site.js"></script>
@@ -120,10 +119,9 @@ internal sealed partial class Edition
               <main>{content}</main>
               <footer>
                 <a href="https://managed-code.com">© 2026 Managed Code</a>
-                <a href="{Repo}">GitHub</a>
-                <a href="{Repo}/blob/main/LICENSE">MIT</a>
                 <a href="{Sources}">{T("Sources", "Джерела")}</a>
                 <a href="{Sources}#interpretation">{T("Tradition and interpretation", "Традиція й авторська інтерпретація")}</a>
+                <a href="{Repo}">{T("For developers: GitHub", "Розробникам: GitHub")}</a>
               </footer>
             </body>
             </html>
@@ -157,7 +155,7 @@ internal sealed partial class Edition
         return $$"""
             {"@context":"https://schema.org","@graph":[
               {"@type":"Article","headline":{{Json(title)}},"url":{{Json(page)}},"inLanguage":{{Json(Lang)}},
-               "image":{{Json(image)}},"description":{{Json(Summary(school, two: true))}},"citation":{{Json(school.Data.Sources)}} },
+               "image":{{Json(image)}},"description":{{Json(Summary(school, two: true))}},"citation":{{Json(school.Sources)}} },
               {"@type":"BreadcrumbList","itemListElement":{{Json(items)}} }
             ]}
             """;

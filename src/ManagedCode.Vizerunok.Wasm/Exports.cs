@@ -37,9 +37,9 @@ internal static unsafe class Exports
             var reader = new Utf8JsonReader(new ReadOnlySpan<byte>(_buffer, length));
             using var request = JsonDocument.ParseValue(ref reader);
             var args = request.RootElement;
-            return Write(Generate(args[0].GetString()!, args[1].GetString()!, args[2].GetString()!,
-                args[3].GetString()!, args[4].GetString()!, args[5].GetDouble(), args[6].GetDouble(),
-                args[7].GetString()!, args[8].GetString()!, args[9].GetBoolean()));
+            if (args.ValueKind == JsonValueKind.Object)
+                return Write(Palettes(args.GetProperty("color").GetString()!, Language(args.GetProperty("uk").GetBoolean())));
+            return Write(Generate(args));
         }
         catch (Exception error)
         {
@@ -62,24 +62,57 @@ internal static unsafe class Exports
         return _buffer;
     }
 
-    private static string[] Generate(string name, string school, string shape, string style, string figure,
-        double roundness, double calm, string theme, string color, bool ukrainian)
+    private static PatternLanguage Language(bool uk) => uk ? PatternLanguage.Ukrainian : PatternLanguage.English;
+
+    private static string[] Palettes(string color, PatternLanguage language) =>
+        [.. PaletteGenerator.Generate(color).SelectMany(p => new[]
+        {
+            JsonNamingPolicy.KebabCaseLower.ConvertName(p.Harmony.ToString()), p.Ground.ToString().ToLowerInvariant(),
+            p.Background, p.Main, p.Second, p.Accent, p.Outline, p.Describe(language),
+        })];
+
+    private static string[] Generate(JsonElement args)
     {
+        // The ten-position request and its response are also used by the published worker parity gate.
+        var extended = args.GetArrayLength() > 10;
+        var settings = extended ? args[10] : default;
+        T? Choice<T>(string key) where T : struct, Enum =>
+            extended && settings.TryGetProperty(key, out var item) && item.GetString() is { Length: > 0 } value
+                ? Enum.Parse<T>(value.Replace("-", "", StringComparison.Ordinal), true) : null;
+        int? Number(string key) => extended && settings.TryGetProperty(key, out var item) && item.ValueKind == JsonValueKind.Number
+            ? item.GetInt32() : null;
+
+        var keys = args[1].ValueKind == JsonValueKind.Array
+            ? args[1].EnumerateArray().Select(key => key.GetString()!).ToArray()
+            : args[1].GetString()!.Split('+', StringSplitOptions.RemoveEmptyEntries);
+        var shape = args[2].GetString()!;
+        var color = args[8].GetString()!;
         var options = new PatternOptions
         {
-            School = school.Length == 0 || school.Contains('+') ? null : school,
-            Schools = school.Contains('+') ? school.Split('+') : null,
+            Schools = keys.Length == 0 ? null : keys,
             Shape = shape == "badge" ? PatternShape.Tile : Enum.Parse<PatternShape>(shape, true),
-            Style = Enum.Parse<PatternStyle>(style, true),
-            Figure = Enum.Parse<PatternFigure>(figure, true),
-            Roundness = roundness,
-            Calm = calm,
-            Theme = Enum.Parse<PatternTheme>(theme, true),
+            Style = Enum.Parse<PatternStyle>(args[3].GetString()!, true),
+            Figure = Enum.Parse<PatternFigure>(args[4].GetString()!, true),
+            Roundness = args[5].GetDouble(),
+            Calm = args[6].GetDouble(),
+            Theme = Enum.Parse<PatternTheme>(args[7].GetString()!, true),
             Color = color.Length == 0 ? null : color,
+            Harmony = Choice<PaletteHarmony>("harmony"),
+            Ground = Choice<PaletteGround>("ground"),
+            Scheme = Choice<PatternScheme>("scheme"),
+            Grid = Number("grid"),
+            Variety = Number("variety"),
+            Arrangement = Choice<PatternArrangement>("arrangement"),
         };
-        var language = ukrainian ? PatternLanguage.Ukrainian : PatternLanguage.English;
-        var art = Artwork.Draw(name, options, language, shape == "badge");
-        return [art.Svg, art.Pattern.School.Key, art.Text, .. art.Pattern.Accessibility.Results.Select(result =>
+        var art = Artwork.Draw(args[0].GetString()!, options, Language(args[9].GetBoolean()), shape == "badge");
+        var pattern = art.Pattern;
+        string[] fields = [art.Svg, pattern.School.Key, art.Text, .. pattern.Accessibility.Results.Select(result =>
             FormattableString.Invariant($"{result.Vision} {result.ShapeContrast:F2} {result.ColorDifference:F3} {result.Passes}"))];
+        if (!extended) return fields;
+
+        var resolved = pattern.Options;
+        return [.. fields, resolved.Scheme.ToString()!.ToLowerInvariant(), FormattableString.Invariant($"{resolved.Grid}"),
+            FormattableString.Invariant($"{resolved.Variety}"), resolved.Arrangement.ToString()!.ToLowerInvariant(),
+            .. pattern.Schools.Select(s => s.Key)];
     }
 }

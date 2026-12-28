@@ -1,87 +1,87 @@
-// The same pair of links opens an article on the hub or chooses a school
-// in the live editor. Without scripting both links go to the static article.
-export function connectMap(map, choose) {
+export function connectMap(map) {
+  const pins = [...map.querySelectorAll(".pin")];
   const links = [...map.querySelectorAll("a[data-school]")];
-  const atlas = map.querySelector(".atlas");
-  let hovered, focused, tapped, selected;
+  const label = map.querySelector("#map-label");
+  const hint = label.textContent;
+  const dialog = map.querySelector("dialog");
+  let hovered, focused;
+  let region = "", regionLabel = "";
+  const oblasts = [...map.querySelectorAll(".oblasts path")];
+
+  // A small card with the ornament's tile stands by the pin that is pointed at.
+  const land = map.querySelector(".land");
+  const card = document.createElement("div");
+  card.id = "map-card";
+  card.hidden = true;
+  land.append(card);
+  function show(current) {
+    const pin = current && pins.find(item => item.dataset.school === current.dataset.school);
+    card.hidden = !pin;
+    if (!pin) return;
+    const tile = map.querySelector('.map-tile[data-school="' + pin.dataset.school + '"]');
+    const image = new Image();
+    image.src = tile.querySelector("img").src;
+    image.alt = "";
+    const text = document.createElement("span");
+    const region = oblasts.find(shape => shape.id === pin.dataset.oblast)?.querySelector("title").textContent || "";
+    const small = document.createElement("small");
+    small.textContent = region;
+    text.append(pin.ariaLabel, small);
+    card.replaceChildren(image, text);
+    card.style.left = pin.style.left;
+    card.style.top = pin.style.top;
+    card.classList.toggle("below", parseFloat(pin.style.top) < 30);
+  }
 
   function mark() {
-    const current = tapped || hovered || focused;
+    const current = hovered || focused;
+    show(current);
     for (const link of links) {
-      const key = link.dataset.school;
-      const active = key === current || selected === key;
-      link.classList.toggle("marked", active);
-      if (choose) link.setAttribute("aria-pressed", selected === key);
-      if (link.classList.contains("pin")) {
-        document.getElementById("to-" + key).classList.toggle("marked", active);
-        link.classList.toggle("preview", key === current);
-      }
+      link.classList.toggle("marked", current?.dataset.school === link.dataset.school);
     }
-    const label = map.querySelector(".preview span");
-    if (!label || atlas.clientWidth) return;
-    label.style.removeProperty("--nudge");
-    const box = label.getBoundingClientRect();
-    const bounds = map.getBoundingClientRect();
-    label.style.setProperty("--nudge", Math.max(bounds.left - box.left, Math.min(0, bounds.right - box.right)) + "px");
+    for (const shape of oblasts) shape.classList.toggle("marked", shape.id === (current?.dataset.oblast || region));
+    label.textContent = current?.ariaLabel || regionLabel || hint;
+  }
+
+  // An oblast lights up with every ornament that belongs to it.
+  for (const shape of oblasts) {
+    const own = links.filter(link => link.dataset.oblast === shape.id);
+    shape.onpointerenter = () => {
+      region = shape.id;
+      const names = [...new Set(own.map(link => link.ariaLabel))];
+      regionLabel = shape.querySelector("title").textContent + (names.length ? ": " + names.join(", ") : "");
+      mark();
+      for (const link of own) link.classList.add("marked");
+    };
+    shape.onpointerleave = () => { region = regionLabel = ""; mark(); };
   }
 
   for (const link of links) {
-    const key = link.dataset.school;
-    if (choose) {
-      link.setAttribute("role", "button");
-      link.addEventListener("keydown", event => {
-        if (event.key === " ") {
-          event.preventDefault();
-          link.click();
-        }
-      });
-    }
-    link.addEventListener("pointerenter", event => {
-      if (event.pointerType === "touch") return;
-      hovered = key;
-      mark();
-    });
-    link.addEventListener("pointerleave", () => { hovered = null; mark(); });
-    link.addEventListener("focus", () => {
-      hovered = null;
-      focused = key;
-      mark();
-    });
-    link.addEventListener("blur", () => { focused = null; mark(); });
-    link.addEventListener("click", event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      const pin = map.querySelector('.pin[data-school="' + key + '"]');
-      // First tap previews a place. Tap its name or either partner to open it.
-      if (pin && !atlas.clientWidth && event.detail && tapped !== key) {
-        event.preventDefault();
-        tapped = key;
-        mark();
-        const bounds = pin.querySelector("span").getBoundingClientRect();
-        if (bounds.top < 12 || pin.getBoundingClientRect().bottom > innerHeight - 12) {
-          pin.scrollIntoView({ block: "center" });
-        }
-        return;
-      }
-      tapped = null;
-      if (choose) {
-        event.preventDefault();
-        choose(key);
-      }
-    });
+    link.onpointerenter = () => { hovered = link; mark(); };
+    link.onpointerleave = () => { hovered = null; mark(); };
+    link.onfocus = () => { focused = link; mark(); };
+    link.onblur = () => { focused = hovered = null; mark(); };
   }
-  document.addEventListener("pointerdown", event => {
-    if (tapped && event.target.closest("[data-school]")?.dataset.school !== tapped) {
-      tapped = null;
-      mark();
-    }
-  });
-  document.addEventListener("keydown", event => {
-    if (tapped || event.key === "Escape") {
-      tapped = null;
-      if (event.key === "Escape") focused = hovered = null;
-      mark();
-    }
-  });
-  new ResizeObserver(mark).observe(map);
-  return key => { selected = key; mark(); };
+
+  // Let a single tap reach every overlapping target, including co-located traditions.
+  for (const pin of pins) {
+    pin.onclick = event => {
+      if (!event.detail || event.metaKey || event.ctrlKey || event.shiftKey) return;
+      const origin = pin.getBoundingClientRect();
+      const close = pins.filter(other => {
+        const rect = other.getBoundingClientRect();
+        return Math.abs(origin.left - rect.left) < rect.width && Math.abs(origin.top - rect.top) < rect.height;
+      });
+      if (close.length < 2) return;
+      event.preventDefault();
+      const options = close.map(item => {
+        const tile = map.querySelector('.map-tile[data-school="' + item.dataset.school + '"]').cloneNode(true);
+        tile.classList.remove("marked");
+        tile.lastChild.textContent = item.ariaLabel;
+        return tile;
+      });
+      dialog.querySelector(".near-list").replaceChildren(...options);
+      dialog.showModal();
+    };
+  }
 }
