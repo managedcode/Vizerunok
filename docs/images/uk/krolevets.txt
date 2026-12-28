@@ -1,4 +1,4 @@
-«Леся» · Кролевецьке ткацтво
+«Київ» · Кролевецьке ткацтво
 Кролевець, Сумська область
 
 Першу згадку про кролевецьке ткацтво знаходять в описі 1765-1769 років. На Всесвітній виставці в Парижі 1900 року гурт кролевецьких ткачів отримав срібну нагороду. Наречені підперізувалися червоним рушником; цей звичай фіксували ще в 1970-х роках.
@@ -14,7 +14,7 @@
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4,01∶1, найменша відстань в OKLab — 0,421.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.5.0.
-vizerunok generate --school krolevets --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Леся'
+vizerunok generate --school krolevets --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела
 https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8

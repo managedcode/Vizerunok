@@ -1,4 +1,4 @@
-“Lesia” · Vybiika block printing
+“Lviv” · Vybiika block printing
 Drohobych and Sambir, Lviv region
 
 Printers added tiny nails and pieces of wire to wooden blocks to make dots.
@@ -6,9 +6,9 @@ Carved blocks transfer a repeating pattern to cloth. The motif names here come f
 
 You asked for a mix of schools. The lead school is Vybiika block printing. It sets the composition, rhythm and colours. Partners — Lemko pysanka and Poltava embroidery.
 The design takes the form of nine blocks in alternating rows. The drawing is a free modern interpretation of the tradition.
-Vybiika block printing — Dziabkania (dots), Barvinkania (flower).
-Lemko pysanka — Koma (comma).
-Poltava embroidery — a star flower.
+Vybiika block printing — Dziabkania (dots), Ustrikania (small motifs in strips).
+Lemko pysanka — Sosonka (horsetail).
+Poltava embroidery — leaves with openwork centres.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +17,7 @@ Traditional palette · This design uses indigo or black ink on linen, sometimes 
 Colour check in five views passed. Minimum contrast 8.64∶1, minimum OKLab distance 0.580.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school vybiika+lemko+poltava --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school vybiika+lemko+poltava --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://nz.lviv.ua/archiv/2020-4/11.pdf

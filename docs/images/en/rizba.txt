@@ -1,4 +1,4 @@
-“Lesia” · Hutsul wood carving
+“Lviv” · Hutsul wood carving
 Yavoriv, Kosiv district, Ivano-Frankivsk region
 
 To lay out a ruzha, a carver draws a circle with a compass and divides it into five, six or eight parts.
@@ -6,7 +6,7 @@ Carvers cut triangular notches and fill the spaces between them with close paral
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Vosmypromeneva ruzha (eight-ray rosette). Light and dark facets divide eight rays.
+Ilchaste pysmo (fine hatching). Short parallel cuts follow one edge of each tooth.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #cd814a, the main colours are #411807 and #793614, with #ffda91 for accents and #411807 for outlines.
@@ -14,7 +14,7 @@ Traditional palette · Honey and chestnut tones suggest the lit and shaded faces
 Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.136.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school rizba --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school rizba --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://nz.lviv.ua/archiv/2012-1/13.pdf

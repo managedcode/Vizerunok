@@ -1,4 +1,4 @@
-“Lesia” · Poltava embroidery
+“Lviv” · Poltava embroidery
 Reshetylivka, Poltava oblast
 
 The raised white pattern changes with the light: from one side it shines, from another it almost disappears. In 1969 Reshetylivka embroiderers made a dress for the actress Sophia Loren. The technique joined the national heritage list in 2017.
@@ -6,15 +6,15 @@ White thread on white cloth, with five to seven techniques in one piece: satin s
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-A small star nestles inside a larger one.
+Barvinok (periwinkle). A stylised periwinkle.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #3a776c, the main colours are #ffffff and #c3dccf, with #f0b95a for accents and #ffffff for outlines.
+On #c3dccf, the main colours are #2a665c and #ffffff, with #f0b95a for accents and #2a665c for outlines.
 Traditional palette · White on white, sometimes with unbleached or ash-grey thread for contrast.
-Colour check in five views passed. Minimum contrast 4.89∶1, minimum OKLab distance 0.119.
+Colour check in five views passed. Minimum contrast 4.39∶1, minimum OKLab distance 0.119.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school poltava --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school poltava --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0

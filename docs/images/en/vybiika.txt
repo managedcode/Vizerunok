@@ -1,4 +1,4 @@
-“Lesia” · Vybiika block printing
+“Lviv” · Vybiika block printing
 Drohobych and Sambir, Lviv region
 
 Printers added tiny nails and pieces of wire to wooden blocks to make dots.
@@ -6,15 +6,15 @@ Carved blocks transfer a repeating pattern to cloth. The motif names here come f
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Barvinkania (flower). Eight petals surround the centre.
+Ustrikania (small motifs in strips). Tiny diamonds line up in narrow strips.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #f6e8cd, the main colours are #143676 and #143676, with #f6e8cd for accents and #143676 for outlines.
+On #f2e3c9, the main colours are #201e2e and #201e2e, with #f2e3c9 for accents and #201e2e for outlines.
 Traditional palette · This design uses indigo or black ink on linen, sometimes both.
-Colour check in five views passed. Minimum contrast 8.64∶1, minimum OKLab distance 0.580.
+Colour check in five views passed. Minimum contrast 12.58∶1, minimum OKLab distance 0.671.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school vybiika --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school vybiika --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://nz.lviv.ua/archiv/2020-4/11.pdf

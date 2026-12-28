@@ -1,4 +1,4 @@
-«Леся» · Борщівська вишивка
+«Київ» · Борщівська вишивка
 Борщівщина, Тернопільська область
 
 За місцевою легендою, чорною ниткою вишивали на знак жалоби за чоловіками, які загинули під час набігів. А ще на Борщівщині легко було дістати вовну чорних овець.
@@ -15,7 +15,7 @@
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,08∶1, найменша відстань в OKLab — 0,323.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.5.0.
-vizerunok generate --school borshchiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Леся'
+vizerunok generate --school borshchiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела
 https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0

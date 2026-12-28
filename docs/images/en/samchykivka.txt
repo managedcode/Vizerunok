@@ -1,4 +1,4 @@
-“Lesia” · Samchykivka painting
+“Lviv” · Samchykivka painting
 Samchyky, Khmelnytskyi oblast (between Volyn and Podillia)
 
 Painted houses could still be seen in Samchyky in the 1950s, then the custom almost died out. From the 1960s the ethnographer Oleksandr Pazhymskyi and local artists rebuilt it from the few examples left. In 2018 a project painted 10 houses, the school and the bus stops of the village.
@@ -14,7 +14,7 @@ Traditional palette · Mainly yellow, green, blue and red, with violet, brown an
 Colour check in five views passed. Minimum contrast 3.97∶1, minimum OKLab distance 0.104.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school samchykivka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school samchykivka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81

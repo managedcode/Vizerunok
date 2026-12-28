@@ -1,4 +1,4 @@
-“Lesia” · Reshetylivka carpets
+“Lviv” · Reshetylivka carpets
 Reshetylivka, Poltava region
 
 Reshetylivka carpets with plant motifs joined the national heritage list in 2018.
@@ -6,16 +6,15 @@ Wool is woven by hand on a loom; for plant patterns Poltava weavers use "kruhlia
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Stepped bands form a diamond.
+A medallion grows outwards in steps.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #ff8fa0, the main colours are #a10024 and #fff0d2, with #ffc02e for accents and #1b1f52 for outlines.
-Lightness adjusted for visibility #b30d2c → #a10024.
+On #136b45, the main colours are #ffc02e and #ff8fa0, with #fff0d2 for accents and #1b1f52 for outlines.
 Traditional palette · Soft tones of golden yellow, grey-green, pale blue and pink in Poltava carpets. Old dyes were natural: onion skins, cochineal, oak galls, alder bark.
-Colour check in five views passed. Minimum contrast 3.09∶1, minimum OKLab distance 0.082.
+Colour check in five views passed. Minimum contrast 3.37∶1, minimum OKLab distance 0.120.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school kylym --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school kylym --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm

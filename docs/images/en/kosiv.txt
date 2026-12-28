@@ -1,4 +1,4 @@
-“Lesia” · Kosiv ceramics
+“Lviv” · Kosiv ceramics
 Kosiv, Pistyn and Kuty, Ivano-Frankivsk region
 
 In the kiln the green paint runs a little, and potters call these marks "tears". At the Kolomyia exhibition of 1880 Emperor Franz Joseph bought a tiled stove by the Kosiv master Oleksa Bakhmatiuk. UNESCO inscribed the tradition in 2019.
@@ -14,7 +14,7 @@ Traditional palette · Green, yellow and brown on a white or cream ground; somet
 Colour check in five views passed. Minimum contrast 8.80∶1, minimum OKLab distance 0.252.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school kosiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school kosiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456

@@ -1,4 +1,4 @@
-“Lesia” · Ikanycha pysanka
+“Lviv” · Ikanycha pysanka
 Mariupol, Donetsk region, Ukraine · Azov Greeks
 
 Mariupol is under Russian occupation. Makers used surviving photographs to recreate eggs from the city’s museum.
@@ -9,12 +9,13 @@ The design takes the form of a single square. The drawing is a free modern inter
 Kvitka (flower). Petals of unequal length fan out above a chain.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #100e19, the main colours are #f23936 and #ffc427, with #fffced for accents and #fffced for outlines.
+On #100e19, the main colours are #e63539 and #ffce33, with #fffced for accents and #fffced for outlines.
+Lightness adjusted for visibility #d7222c → #e63539.
 Traditional palette · White outlines, red and sometimes yellow on black.
-Colour check in five views passed. Minimum contrast 3.40∶1, minimum OKLab distance 0.142.
+Colour check in five views passed. Minimum contrast 3.13∶1, minimum OKLab distance 0.121.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school ikanycha --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school ikanycha --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515

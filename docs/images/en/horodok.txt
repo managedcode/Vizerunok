@@ -1,4 +1,4 @@
-“Lesia” · Horodok stitch
+“Lviv” · Horodok stitch
 Horodok, Lviv oblast
 
 Rows of "moons" can be seen on shirts in photographs from a Ternopil exhibition of 1887. Later the simpler cross-stitch pushed this embroidery out. The Horodok stitch joined the national heritage list in 2024.
@@ -9,12 +9,12 @@ The design takes the form of a single square. The drawing is a free modern inter
 Misiachyky (little moons). Round raised rosettes worked very densely.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #ffffff, the main colours are #d9102b and #15100f, with #ffb81c for accents and #15100f for outlines.
+On #d9102b, the main colours are #ffffff and #15100f, with #ffb81c for accents and #15100f for outlines.
 Traditional palette · Mostly red, with white lines and a little black or blue.
 Colour check in five views passed. Minimum contrast 4.24∶1, minimum OKLab distance 0.178.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school horodok --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school horodok --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://nz.lviv.ua/archiv/2020-4/6.pdf

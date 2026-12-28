@@ -1,4 +1,4 @@
-“Lesia” · Kharkiv kots carpets
+“Lviv” · Kharkiv kots carpets
 Kharkiv
 
 On a horse blanket in the Kharkiv History Museum, the weaver formed part of the pattern by leaving patches without pile.
@@ -6,7 +6,7 @@ Weavers tie long tufts of wool in rows and separate the rows with bands of plain
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Sitka (lattice). Wide diagonal bands frame a circle.
+Kolo (circle). A disc fills the gap where the bands meet.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #fff1cd, the main colours are #174490 and #cb1436, with #388f75 for accents and #fff1cd for outlines.
@@ -15,7 +15,7 @@ Traditional palette · Blue, red and green against cream in this drawing.
 Colour check in five views passed. Minimum contrast 7.23∶1, minimum OKLab distance 0.087.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school kots --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school kots --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://museum.kh.ua/academic/publications.html?n=481

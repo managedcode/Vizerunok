@@ -1,4 +1,4 @@
-“Lesia” · Boiko embroidery
+“Lviv” · Boiko embroidery
 Boiko region, spanning parts of Lviv, Ivano-Frankivsk and Zakarpattia regions
 
 Boiko embroidery is sparing: sleeves are never fully covered. Until the 1930s it was mostly geometric and made with hand-spun thread in grey, black, red and blue.
@@ -11,10 +11,10 @@ Kryvulka (zigzag). A broken zigzag line, the base of most patterns on pleats.
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #fff8ea, the main colours are #1546b8 and #d8102a, with #ffb81c for accents and #15100f for outlines.
 Traditional palette · Mostly red, often with blue or black.
-Colour check in five views passed. Minimum contrast 6.34∶1, minimum OKLab distance 0.269.
+Colour check in five views passed. Minimum contrast 6.34∶1, minimum OKLab distance 0.413.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school boiko --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school boiko --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641

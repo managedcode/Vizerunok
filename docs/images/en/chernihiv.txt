@@ -1,4 +1,4 @@
-“Lesia” · Chernihiv embroidery
+“Lviv” · Chernihiv embroidery
 Chernihiv region, Chernihiv oblast
 
 The holes of the cutwork make the cloth look light and airy. Plant patterns became common here only in the early 20th century; before that geometric figures prevailed. Vira Zaichenko of the Chernihiv history museum wrote several books and catalogues about this embroidery.
@@ -6,15 +6,15 @@ Counted satin stitch in white thread combined with cutwork: small squares are ed
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Romb (rhombus). A diamond in many variants, the most popular geometric figure here.
+Zirka (star). A geometric star, usually with eight points.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #2f66bd, the main colours are #ffffff and #a9c7f2, with #ffffff for accents and #ffffff for outlines.
+On #c43a52, the main colours are #ffffff and #ffc7cf, with #ffffff for accents and #ffffff for outlines.
 Traditional palette · White on white is most common; the thread could have a grey, bluish or brown tint, and white was also combined with red.
-Colour check in five views passed. Minimum contrast 5.00∶1, minimum OKLab distance 0.175.
+Colour check in five views passed. Minimum contrast 4.45∶1, minimum OKLab distance 0.116.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school chernihiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school chernihiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf

@@ -10,7 +10,7 @@
 
 **Введи ім’я й отримай український візерунок разом з його історією.**
 
-[![Чотири імені й назви — Леся, Олена, Київ, Роман](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/vizerunok.svg)](https://vizerunok.managed-code.com/uk/)
+[![Чотири назви — Київ, Львів, Одеса, Харків](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/vizerunok.svg)](https://vizerunok.managed-code.com/uk/)
 
 [Створити свій візерунок](https://vizerunok.managed-code.com/uk/) · [Усі 36 шкіл і джерела](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md)
 
@@ -34,10 +34,10 @@
 
 ```sh
 dotnet tool install --global Vizerunok
-vizerunok generate Леся --shape cover
+vizerunok generate Київ --shape cover
 ```
 
-У поточній папці з’являться `Леся-cover.svg` і `Леся-cover.txt`. Щоб побачити ключі шкіл і назви українською, виконай `vizerunok schools --language ukrainian`. Без цього параметра список буде англійською.
+У поточній папці з’являться `Київ-cover.svg` і `Київ-cover.txt`. Щоб побачити ключі шкіл і назви українською, виконай `vizerunok schools --language ukrainian`. Без цього параметра список буде англійською.
 
 ### C# · .NET 10
 
@@ -48,13 +48,13 @@ dotnet add package ManagedCode.Vizerunok
 ```csharp
 using ManagedCode.Vizerunok;
 
-var pattern = PatternGenerator.Generate("Леся", new PatternOptions
+var pattern = PatternGenerator.Generate("Київ", new PatternOptions
 {
     Shape = PatternShape.Cover
 });
 
-File.WriteAllText("Леся-cover.svg", pattern.Svg);
-File.WriteAllText("Леся-cover.txt", pattern.Explain());
+File.WriteAllText("Київ-cover.svg", pattern.Svg);
+File.WriteAllText("Київ-cover.txt", pattern.Explain());
 ```
 
 ## Пакети
@@ -66,7 +66,7 @@ File.WriteAllText("Леся-cover.txt", pattern.Explain());
 
 ## Стиль і барви
 
-На всіх чотирьох обкладинках — ім’я **Леся** й волинська вишивка. Порівняй кожну з першою, щоб побачити, як один параметр змінює малюнок.
+На всіх чотирьох обкладинках — назва **Київ** і гуцульська вишивка. Порівняй кожну з першою, щоб побачити, як один параметр змінює малюнок.
 
 | Абстрактний · гострий, рясний | Природний | Округлий | Стриманий |
 | --- | --- | --- | --- |
@@ -95,14 +95,14 @@ File.WriteAllText("Леся-cover.txt", pattern.Explain());
 У версії 0.5.0 можна поєднати дві або три різні школи. Перша задає композицію, ритм і традиційні барви. Решту можна міняти місцями. Вибрана палітра чи власний колір діє на весь візерунок. Натисни на обкладинку, щоб прочитати історію.
 
 ```sh
-vizerunok generate Леся --school hutsul+kosiv --shape cover
+vizerunok generate Київ --school hutsul+kosiv --shape cover
 ```
 
 Так само працює `--school hutsul --school kosiv`. У C# задай `new PatternOptions { Schools = ["hutsul", "kosiv"] }`. У пакетному запиті можна вказати `"school": "hutsul+kosiv"` або `"schools": ["hutsul", "kosiv"]`.
 
 ## 36 шкіл
 
-У кожному рядку те саме ім’я — Леся. Відкрий назву школи, щоб прочитати про техніку й побачити джерела.
+У кожному рядку та сама назва — Київ. Відкрий назву школи, щоб прочитати про техніку й побачити джерела.
 
 | Візерунок | Школа | Місце | Історія |
 | --- | --- | --- | --- |
@@ -143,9 +143,9 @@ vizerunok generate Леся --school hutsul+kosiv --shape cover
 | <img width="80" alt="Вибійка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/vybiika.svg"> | [Вибійка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#vybiika) | Дрогобич і Самбір | Дрібними цвяшками в дерев’яній дошці вибивали цятки на полотні. |
 | <img width="80" alt="Коболчинська кераміка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/kobolchyn.svg"> | [Коболчинська кераміка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#kobolchyn) | Коболчин, Буковина | Зубчастим коліщатком виводили спіралі всередині макітер. |
 
-## Чому в Лесі саме такий візерунок?
+## Чому саме такий візерунок?
 
-Програма обчислює число для кожної школи за її ключем та іменем. Для імені **Леся** найбільше число випадає волинській вишивці. На обкладинці видно восьмипелюсткову рожу й восьмикутну зірку, яку на Волині називали [волинською звіздою](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#volyn).
+Програма обчислює число для кожної школи за її ключем та іменем. Перемагає школа з найбільшим числом. Для назви **Київ** це [гуцульська вишивка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#hutsul). У файлі TXT поруч із кожним малюнком названо школу, мотиви й причину вибору.
 
 Зв’язок імені з орнаментом придумали ми. [Що засвідчують джерела, а що є сучасною інтерпретацією](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#interpretation).
 
@@ -157,7 +157,7 @@ vizerunok generate Леся --school hutsul+kosiv --shape cover
 
 ## Що у файлі TXT
 
-Відкрий [історію Лесі](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/abstract.txt), щоб дізнатися про техніку, мотиви й барви візерунка. Наприкінці є посилання на джерела. На сайті малюнок та історія завантажуються разом у ZIP-архіві. Мова сторінки визначає мову історії та параметр мови в скопійованій команді.
+Відкрий [приклад історії](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/abstract.txt), щоб дізнатися про техніку, мотиви й барви візерунка. Наприкінці є посилання на джерела. На сайті малюнок та історія завантажуються разом у ZIP-архіві. Мова сторінки визначає мову історії та параметр мови в скопійованій команді.
 
 У терміналі та під час виклику `pattern.Explain()` мова залежить від імені. Якщо в ньому є хоча б одна кирилична літера, історія буде українською. В інших випадках — англійською. Вибрати мову можна й самостійно за допомогою `--language ukrainian` чи `--language english`. У коді для цього є `pattern.Explain(PatternLanguage.Ukrainian)` та `pattern.Explain(PatternLanguage.English)`.
 

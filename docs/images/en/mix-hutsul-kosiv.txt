@@ -1,12 +1,12 @@
-“Lesia” · Hutsul embroidery
+“Lviv” · Hutsul embroidery
 Hutsulshchyna
 
 Hutsul embroidery differs from village to village: Kosmach is orange and red, while Vorokhta is blue, violet and black. Some Kosmach shoulder patterns had their own name, "kniahynky", and were made for weddings.
 Nyz, or nyzynka, is a counted running stitch worked from the wrong side of the cloth over an odd number of threads; the gaps are then filled with other colours. Many Kosmach patterns are also made in cross-stitch.
 
 You asked for a mix of schools. The lead school is Hutsul embroidery. It sets the composition, rhythm and colours. Partner — Kosiv ceramics.
-The design takes the form of two large squares on a diagonal and eight small ones. The drawing is a free modern interpretation of the tradition.
-Hutsul embroidery — One diamond fits inside the next. Four diamonds surround a fifth.
+The design takes the form of a central square framed by twelve smaller motifs. The drawing is a free modern interpretation of the tradition.
+Hutsul embroidery — Kryvulka (zigzag). One diamond fits inside the next.
 Kosiv ceramics — Kvity (flowers).
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
@@ -16,7 +16,7 @@ Traditional palette · Kosmach is known for orange and red, with yellow, black, 
 Colour check in five views passed. Minimum contrast 3.10∶1, minimum OKLab distance 0.083.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school hutsul+kosiv --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school hutsul+kosiv --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641

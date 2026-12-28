@@ -1,4 +1,4 @@
-«Леся» · Городоцький стіб
+«Київ» · Городоцький стіб
 Городок, Львівська область
 
 Ряди «місячиків» видно на сорочках на світлинах із тернопільської виставки 1887 року. Згодом цю вишивку витіснив простіший хрестик. «Городоцький шов» внесли до Національного переліку у 2024 році.
@@ -14,7 +14,7 @@
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4,24∶1, найменша відстань в OKLab — 0,178.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.5.0.
-vizerunok generate --school horodok --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Леся'
+vizerunok generate --school horodok --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела
 https://nz.lviv.ua/archiv/2020-4/6.pdf

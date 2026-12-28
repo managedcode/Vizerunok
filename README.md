@@ -10,7 +10,7 @@
 
 **Give a name its own Ukrainian pattern and the story behind it.**
 
-[![Four patterns for Lesia, Olena, Kyiv and Roman](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/vizerunok.svg)](https://vizerunok.managed-code.com/)
+[![Four patterns for Lviv, Kyiv, Odesa and Kharkiv](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/vizerunok.svg)](https://vizerunok.managed-code.com/)
 
 [Try your name](https://vizerunok.managed-code.com/) · [Українською](https://vizerunok.managed-code.com/uk/) · [Explore all 36 schools and sources](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md)
 
@@ -34,10 +34,10 @@ Before 1.0, new versions may add schools. In 0.4.0 about one name in three moved
 
 ```sh
 dotnet tool install --global Vizerunok
-vizerunok generate Lesia --shape cover
+vizerunok generate Lviv --shape cover
 ```
 
-Look for `Lesia-cover.svg` and `Lesia-cover.txt` in the current folder. Run `vizerunok schools` to see the school keys.
+Look for `Lviv-cover.svg` and `Lviv-cover.txt` in the current folder. Run `vizerunok schools` to see the school keys.
 
 ### C# · .NET 10
 
@@ -48,13 +48,13 @@ dotnet add package ManagedCode.Vizerunok
 ```csharp
 using ManagedCode.Vizerunok;
 
-var pattern = PatternGenerator.Generate("Lesia", new PatternOptions
+var pattern = PatternGenerator.Generate("Lviv", new PatternOptions
 {
     Shape = PatternShape.Cover
 });
 
-File.WriteAllText("Lesia-cover.svg", pattern.Svg);
-File.WriteAllText("Lesia-cover.txt", pattern.Explain());
+File.WriteAllText("Lviv-cover.svg", pattern.Svg);
+File.WriteAllText("Lviv-cover.txt", pattern.Explain());
 ```
 
 ## Packages
@@ -66,7 +66,7 @@ File.WriteAllText("Lesia-cover.txt", pattern.Explain());
 
 ## Style and color
 
-All four covers show **Lesia** in the style of Vytynanka paper cutting. Each cover after the first changes one setting.
+All four covers show **Lviv** in the style of Yavoriv toy painting. Each cover after the first changes one setting.
 
 | Abstract · sharp and busy | Natural | Round | Calm |
 | --- | --- | --- | --- |
@@ -95,14 +95,14 @@ To use your brand color, set `Color = "#195bbb"`.
 In 0.5.0 you can mix two or three different schools. The first sets the composition, rhythm and traditional colors. Swap the other two and the picture stays the same. A theme or custom color applies to the whole pattern. Open a cover to read its story.
 
 ```sh
-vizerunok generate Lesia --school hutsul+kosiv --shape cover
+vizerunok generate Lviv --school hutsul+kosiv --shape cover
 ```
 
 You can also repeat the option with `--school hutsul --school kosiv`. In C#, use `new PatternOptions { Schools = ["hutsul", "kosiv"] }`. Batch items accept `"school": "hutsul+kosiv"` or `"schools": ["hutsul", "kosiv"]`.
 
 ## 36 schools
 
-One name, Lesia, drawn in 36 traditions. Follow a school’s name for its techniques and sources.
+One name, Lviv, drawn in 36 traditions. Follow a school’s name for its techniques and sources.
 
 | Pattern | School | Place | Story |
 | --- | --- | --- | --- |
@@ -143,9 +143,9 @@ One name, Lesia, drawn in 36 traditions. Follow a school’s name for its techni
 | <img width="80" alt="Vybiika block printing" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/vybiika.svg"> | [Vybiika block printing](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#vybiika) | Drohobych and Sambir | Tiny nails in a wooden block printed dots on cloth. |
 | <img width="80" alt="Kobolchyn smoked pottery" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/kobolchyn.svg"> | [Kobolchyn smoked pottery](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#kobolchyn) | Kobolchyn, Chernivtsi | A toothed wheel traced spirals inside mixing bowls. |
 
-## Why does Lesia get this pattern?
+## Why this pattern?
 
-Vizerunok gives each school a score based on its key and the name. For **Lesia**, [Vytynanka paper cutting](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#vytynanka) scores highest. On the cover, five small squares frame a larger one. Look for the rosette, the tree and the birds.
+Vizerunok gives each school a score based on its key and the name. The highest score wins. For **Lviv** it is [Yavoriv toy painting](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#yavoriv), a craft from the Lviv region, as it happens. The TXT beside every picture names the school, the motifs and the reason.
 
 The link between a name and a tradition is our invention. [See what is documented and what we interpret](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#interpretation).
 
@@ -157,7 +157,7 @@ Run `vizerunok check` to check all palettes. In C#, inspect `pattern.Accessibili
 
 ## Inside the TXT
 
-[Read the story for Lesia](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/abstract.txt). It explains the design, names the motifs and lists the sources. The website puts the SVG and TXT in one ZIP. The story and the command you copy follow the page language.
+[Read an example story](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/abstract.txt). It explains the design, names the motifs and lists the sources. The website puts the SVG and TXT in one ZIP. The story and the command you copy follow the page language.
 
 The command line and `pattern.Explain()` choose Ukrainian if the name contains a Cyrillic letter and English otherwise. To choose a language yourself, use `--language english` or `--language ukrainian`, or call `pattern.Explain(PatternLanguage.English)` or `pattern.Explain(PatternLanguage.Ukrainian)`. The school list defaults to English.
 

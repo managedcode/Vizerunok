@@ -1,4 +1,4 @@
-«Леся» · Березьке ткацтво
+«Київ» · Березьке ткацтво
 Великі Береги, Закарпаття · Угорська громада
 
 У 1992 році в школі Великих Берегів відкрили музей ткацтва.
@@ -6,7 +6,7 @@
 
 Школу обрано вручну. Від імені залежать деталі композиції.
 Композиція — один квадрат. Це вільна сучасна інтерпретація традиції.
-«Тюльпан». Над двома листками здіймаються три східчасті пелюстки.
+«Жолудь». З-під широкої шапочки визирає загострений жолудь.
 
 Стиль абстрактний. Округлість — 0, спокій — 0. Палітра традиційна.
 Тло #fff8ed, основні барви #d41432 і #1148a2, акцент #fff8ed, контур #d41432.
@@ -14,7 +14,7 @@
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4,18∶1, найменша відстань в OKLab — 0,109.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.5.0.
-vizerunok generate --school bereg --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Леся'
+vizerunok generate --school bereg --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела
 https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/

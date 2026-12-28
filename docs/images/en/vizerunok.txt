@@ -1,53 +1,32 @@
-“Lesia” · Vytynanka paper cutting
-All of Ukraine; Podillia was the main region (example: Sainka, Vinnytsia oblast)
+“Lviv” · Yavoriv toy painting
+Yavoriv, Lviv oblast
 
-Village houses were decorated with cut paper from the mid-19th century: on walls, beams, windows and stoves. In 1969 an exhibition in Kyiv made the cutters of one Podillia village, Sainka, known across the country.
-Paper is folded in two, four or eight and cut with scissors or a knife, so the pattern comes out symmetrical when it is opened.
-
-Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
-The design takes the form of one large square edged by five small ones. The drawing is a free modern interpretation of the tradition.
-Rozetka (rosette). A round openwork star or flower.
-Derevo (tree). A plant built round a vertical line, often with birds on the branches.
-Ptashky (birds). Birds, alone or on the branches of a tree.
-
-The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #ffffff, the main colours are #15100f and #15100f, with #d9102b for accents and #15100f for outlines.
-On #d9102b, the main colours are #ffffff and #ffffff, with #ffc72e for accents and #ffffff for outlines.
-On #1546d8, the main colours are #ffffff and #ffffff, with #ffc72e for accents and #ffffff for outlines.
-Traditional palette · White or one-colour paper; Podillia pieces were usually cut from a single sheet, so they have one colour.
-Colour check in five views passed. Minimum contrast 4.24∶1, minimum OKLab distance 0.271.
-
-To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
-
-Sources
-https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0
-https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download
-https://24tv.ua/nove_zhittya_dlya_ukrayinskih_vitinanok_n1104655
-
-“Olena” · Boiko embroidery
-Boiko region, spanning parts of Lviv, Ivano-Frankivsk and Zakarpattia regions
-
-Boiko embroidery is sparing: sleeves are never fully covered. Until the 1930s it was mostly geometric and made with hand-spun thread in grey, black, red and blue.
-Stitches are laid over small pleats of gathered cloth, so the seam holds the pleats and makes the pattern at the same time; the nyzynka stitch is also common.
+Local people call these toys "zabavka", from the word for amusing a child, not "ihrashka". A toy-making school opened in Yavoriv in 1886. In 2011 wooden birds, angels and stars from Yavoriv decorated a Christmas tree in the Vatican.
+Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
-The design takes the form of a lattice extending beyond the edges. The drawing is a free modern interpretation of the tradition.
-Kryvulka (zigzag). A broken zigzag line, the base of most patterns on pleats.
+The design takes the form of a mirrored pair between narrow bands. The drawing is a free modern interpretation of the tradition.
+Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
+Kolko (ring). Several circles one inside another, edged with short red and green dashes.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #fff8ea, the main colours are #1546b8 and #d8102a, with #ffb81c for accents and #15100f for outlines.
-On #fff8ea, the main colours are #d8102a and #1546b8, with #ffb81c for accents and #15100f for outlines.
-Traditional palette · Mostly red, often with blue or black.
-Colour check in five views passed. Minimum contrast 4.07∶1, minimum OKLab distance 0.102.
+On #fff6df, the main colours are #d9102b and #39a665, with #ffc72e for accents and #0c3b24 for outlines.
+Lightness adjusted for visibility #0b8a4b → #39a665.
+On #ffc72e, the main colours are #c70023 and #fff6df, with #fff6df for accents and #0c4a2b for outlines.
+Lightness adjusted for visibility #d9102b → #c70023.
+On #d9102b, the main colours are #ffd87e and #fffaeb, with #fffaeb for accents and #2b0710 for outlines.
+Lightness adjusted for visibility #ffc72e → #ffd87e, #fff6df → #fffaeb.
+Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
+Colour check in five views passed. Minimum contrast 3.06∶1, minimum OKLab distance 0.086.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Olena'
+vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
-https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
-https://nz.lviv.ua/archiv/2009-5-6/25.pdf
-https://visit-uzhhorod.itc.gov.ua/2022/11/23/strong-zakarpatska-vyshyvka-strong/
+https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727
+https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0
+https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
 
 “Kyiv” · Hutsul wood carving
 Yavoriv, Kosiv district, Ivano-Frankivsk region
@@ -75,29 +54,56 @@ https://nz.lviv.ua/archiv/2012-1/13.pdf
 https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy
 https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
 
-“Roman” · Volyn embroidery
-Volyn: Volyn and Rivne oblasts (centre: Lutsk)
+“Odesa” · Örnek
+Crimea, Ukraine
 
-The eight-pointed star was so common on women's shirts here that it got a local name, the "Volyn star". Researchers show it on a late 19th-century shirt from the Hoshcha area and on a cuff of 1912 from the Zdolbuniv area.
-Counted cross-stitch on dense linen; men's shirts were often worked in satin stitch.
+After the deportation of the Crimean Tatars in 1944 the craft went into decline. After the return to Crimea in 1990 Zuleikha Bekirova, one of the oldest embroiderers, taught a first group of 12 girls. UNESCO inscribed Ornek in 2021.
+A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wood carving and painting on glass and walls; plant shapes dominate, while in weaving they become geometric.
+
+Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
+The design takes the form of a lattice extending beyond the edges. The drawing is a free modern interpretation of the tradition.
+Myhdal (almond). An almond shape or blossom. It is often read as a sign of an unmarried girl.
+Tiulpan (tulip). A tall flower with pointed petals. It is often read as a sign of a young man. A tulip inside a rose is often read as a sign of love or marriage.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #ffd9a8, the main colours are #d8102a and #0a4fb0, with #ffffff for accents and #0b6b4b for outlines.
+On #0a4fb0, the main colours are #ffffff and #5cc8f2, with #ffce7c for accents and #37c99a for outlines.
+Lightness adjusted for visibility #ffb81c → #ffce7c.
+Traditional palette · Flowers and trees are most often shown in shades of pink, green, yellow and blue.
+Colour check in five views passed. Minimum contrast 3.23∶1, minimum OKLab distance 0.081.
+
+To draw this again, use Vizerunok 0.5.0.
+vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Odesa'
+
+Sources
+https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601
+https://www.ornek-crimea.com/about-ornek-en
+https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BD%D0%B5%D0%BA_(%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82)
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+
+“Kharkiv” · Kharkiv kots carpets
+Kharkiv
+
+On a horse blanket in the Kharkiv History Museum, the weaver formed part of the pattern by leaving patches without pile.
+Weavers tie long tufts of wool in rows and separate the rows with bands of plain weave.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
 The design takes the form of a mirrored quilt of sixteen squares. The drawing is a free modern interpretation of the tradition.
-Volynska zvizda, the Volyn star. An eight-pointed star, also called "vitriak" (windmill).
-Rozha (eight-petalled flower). A flower with eight petals.
+Zubtsi (points). Two points face the sides of the square.
+Romb (diamond). A small diamond sits inside a larger one.
+Kuty (angles). Two points face up and down inside a diamond.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #15100f, the main colours are #ffffff and #d8102a, with #ffb81c for accents and #ffffff for outlines.
-On #ffffff, the main colours are #d8102a and #15100f, with #ffb81c for accents and #15100f for outlines.
-On #d8102a, the main colours are #ffffff and #15100f, with #ffffff for accents and #15100f for outlines.
-Traditional palette · Mainly red, often with black.
-Colour check in five views passed. Minimum contrast 4.28∶1, minimum OKLab distance 0.248.
+On #15387b, the main colours are #ff736e and #39a774, with #fff0cd for accents and #15387b for outlines.
+Lightness adjusted for visibility #f23a41 → #ff736e.
+On #fff1cd, the main colours are #174490 and #cb1436, with #388f75 for accents and #fff1cd for outlines.
+Lightness adjusted for visibility #18775e → #388f75.
+Traditional palette · Blue, red and green against cream in this drawing.
+Colour check in five views passed. Minimum contrast 3.07∶1, minimum OKLab distance 0.087.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Roman'
+vizerunok generate --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kharkiv'
 
 Sources
-https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf
-https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
-https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9
-https://isp.pano.pl.ua/article/download/148174/149404
+https://museum.kh.ua/academic/publications.html?n=481
+https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/

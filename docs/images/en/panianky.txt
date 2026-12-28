@@ -1,4 +1,4 @@
-“Lesia” · Sloboda gingerbread
+“Lviv” · Sloboda gingerbread
 Kotelva, Poltava region
 
 In Kotelva, bakers tint Christmas gingerbread pink with beet juice.
@@ -6,15 +6,15 @@ Bakers cut out figures with tin cutters and pipe curls of icing. The rooster and
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Panianka (lady). Two curls decorate a wide skirt.
+Zavytky (curls). Five icing curls circle the centre.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #672044, the main colours are #ff6290 and #2661bd, with #fff5e3 for accents and #ffcc14 for outlines.
 Traditional palette · Pink dough and white icing, with touches of yellow and blue in this drawing.
-Colour check in five views passed. Minimum contrast 3.49∶1, minimum OKLab distance 0.109.
+Colour check in five views passed. Minimum contrast 3.49∶1, minimum OKLab distance 0.180.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school panianky --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school panianky --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/

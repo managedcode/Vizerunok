@@ -1,4 +1,4 @@
-“Lesia” · Lemko bead collar
+“Lviv” · Lemko bead collar
 Lemko region · Present-day centre in Monastyryska, Ternopil region
 
 Lemkos were deported from their homeland. The Lemko Village museum in Monastyryska preserves their heritage.
@@ -6,8 +6,8 @@ Small beads strung in three bands of different widths form a broad, rounded coll
 
 You asked for a mix of schools. The lead school is Lemko bead collar. It sets the composition, rhythm and colours. Partner — Hutsul wood carving.
 The design takes the form of a central square framed by twelve smaller motifs. The drawing is a free modern interpretation of the tradition.
-Lemko bead collar — Pidvisky (pendants), Krapky (dots).
-Hutsul wood carving — Vosmypromeneva ruzha (eight-ray rosette).
+Lemko bead collar — Pidvisky (pendants), Romby (diamonds).
+Hutsul wood carving — Ilchaste pysmo (fine hatching).
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -17,7 +17,7 @@ Traditional palette · Red stands out against contrasting beads. This drawing pa
 Colour check in five views passed. Minimum contrast 3.44∶1, minimum OKLab distance 0.088.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school kryvulka+rizba --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school kryvulka+rizba --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://suspilne.media/ternopil/1209124-dva-elementi-lemkivskoi-kulturi-z-ternopilsini-uvijsli-do-nacionalnogo-pereliku/

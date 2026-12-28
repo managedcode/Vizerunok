@@ -1,4 +1,4 @@
-“Lesia” · Trypillia pottery
+“Lviv” · Trypillia pottery
 Trypillia, Kyiv oblast (the culture covered lands from the Carpathians to the Dnipro)
 
 This is an archaeological culture of about 5000-3000 BC, named after a village near Kyiv where Vikentii Khvoika dug in 1897. About 2,300 of its sites are known in Ukraine. At one of its largest settlements, Talianky, traces of a hundred or more large kilns were found.
@@ -6,15 +6,15 @@ Pots were built by hand, covered with a thin layer of liquid clay, painted with 
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Hirlianda (garland). Hanging arcs repeated in a row under the rim.
+Rays spread from a sun disc.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #a3230f, the main colours are #ffe6c7 and #f58a4b, with #ffe6c7 for accents and #2a0f0a for outlines.
 Traditional palette · White, red, light to dark brown and black, on an orange, reddish or white ground.
-Colour check in five views passed. Minimum contrast 5.44∶1, minimum OKLab distance 0.243.
+Colour check in five views passed. Minimum contrast 5.44∶1, minimum OKLab distance 0.205.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school trypillia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school trypillia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm

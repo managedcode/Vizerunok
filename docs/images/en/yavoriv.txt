@@ -1,4 +1,4 @@
-“Lesia” · Yavoriv toy painting
+“Lviv” · Yavoriv toy painting
 Yavoriv, Lviv oblast
 
 Local people call these toys "zabavka", from the word for amusing a child, not "ihrashka". A toy-making school opened in Yavoriv in 1886. In 2011 wooden birds, angels and stars from Yavoriv decorated a Christmas tree in the Vatican.
@@ -6,16 +6,16 @@ Toys are cut from soft local wood such as aspen, lime or poplar and painted by h
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
+Kolko (ring). Several circles one inside another, edged with short red and green dashes.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #fff6df, the main colours are #d9102b and #39a665, with #ffc72e for accents and #0c3b24 for outlines.
-Lightness adjusted for visibility #0b8a4b → #39a665.
+On #d9102b, the main colours are #ffd87e and #fffaeb, with #fffaeb for accents and #2b0710 for outlines.
+Lightness adjusted for visibility #ffc72e → #ffd87e, #fff6df → #fffaeb.
 Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
-Colour check in five views passed. Minimum contrast 3.97∶1, minimum OKLab distance 0.086.
+Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.089.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school yavoriv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school yavoriv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727

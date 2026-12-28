@@ -1,4 +1,4 @@
-“Lesia” · Örnek
+“Lviv” · Örnek
 Crimea, Ukraine
 
 After the deportation of the Crimean Tatars in 1944 the craft went into decline. After the return to Crimea in 1990 Zuleikha Bekirova, one of the oldest embroiderers, taught a first group of 12 girls. UNESCO inscribed Ornek in 2021.
@@ -6,15 +6,16 @@ A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wo
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Myhdal (almond). An almond shape or blossom. It is often read as a sign of an unmarried girl.
+Tiulpan (tulip). A tall flower with pointed petals. It is often read as a sign of a young man. A tulip inside a rose is often read as a sign of love or marriage.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #ffffff, the main colours are #0a6fd0 and #d9102b, with #ffb81c for accents and #0b7d57 for outlines.
+On #0a4fb0, the main colours are #ffffff and #5cc8f2, with #ffce7c for accents and #37c99a for outlines.
+Lightness adjusted for visibility #ffb81c → #ffce7c.
 Traditional palette · Flowers and trees are most often shown in shades of pink, green, yellow and blue.
-Colour check in five views passed. Minimum contrast 4.30∶1, minimum OKLab distance 0.247.
+Colour check in five views passed. Minimum contrast 6.52∶1, minimum OKLab distance 0.081.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school ornek --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school ornek --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601

@@ -1,24 +1,30 @@
-“Lesia” · Vytynanka paper cutting
-All of Ukraine; Podillia was the main region (example: Sainka, Vinnytsia oblast)
+“Lviv” · Yavoriv toy painting
+Yavoriv, Lviv oblast
 
-Village houses were decorated with cut paper from the mid-19th century: on walls, beams, windows and stoves. In 1969 an exhibition in Kyiv made the cutters of one Podillia village, Sainka, known across the country.
-Paper is folded in two, four or eight and cut with scissors or a knife, so the pattern comes out symmetrical when it is opened.
+Local people call these toys "zabavka", from the word for amusing a child, not "ihrashka". A toy-making school opened in Yavoriv in 1886. In 2011 wooden birds, angels and stars from Yavoriv decorated a Christmas tree in the Vatican.
+Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
-The design takes the form of a row of three with mirrored ends. The drawing is a free modern interpretation of the tradition.
-Rozetka (rosette). A round openwork star or flower.
-Derevo (tree). A plant built round a vertical line, often with birds on the branches.
+The design takes the form of a patchwork of enlarged details. The drawing is a free modern interpretation of the tradition.
+Kolko (ring). Several circles one inside another, edged with short red and green dashes.
+Sonechko (little sun). A filled circle in the middle of the rings.
+Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #ffffff, the main colours are #15100f and #15100f, with #d9102b for accents and #15100f for outlines.
-On #d9102b, the main colours are #ffffff and #ffffff, with #ffc72e for accents and #ffffff for outlines.
-Traditional palette · White or one-colour paper; Podillia pieces were usually cut from a single sheet, so they have one colour.
-Colour check in five views passed. Minimum contrast 4.24∶1, minimum OKLab distance 0.271.
+On #fff6df, the main colours are #d9102b and #39a665, with #ffc72e for accents and #0c3b24 for outlines.
+Lightness adjusted for visibility #0b8a4b → #39a665.
+On #ffc72e, the main colours are #c70023 and #fff6df, with #fff6df for accents and #00391e for outlines.
+Lightness adjusted for visibility #d9102b → #c70023, #0c4a2b → #00391e.
+On #d9102b, the main colours are #ffd87e and #fffaeb, with #fffaeb for accents and #2b0710 for outlines.
+Lightness adjusted for visibility #ffc72e → #ffd87e, #fff6df → #fffaeb.
+Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
+Colour check in five views passed. Minimum contrast 3.06∶1, minimum OKLab distance 0.086.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --shape card --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --shape card --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
-https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0
-https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download
-https://24tv.ua/nove_zhittya_dlya_ukrayinskih_vitinanok_n1104655
+https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727
+https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0
+https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf

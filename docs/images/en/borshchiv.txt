@@ -1,4 +1,4 @@
-“Lesia” · Borshchiv embroidery
+“Lviv” · Borshchiv embroidery
 Borshchiv area, Ternopil region
 
 A local legend links the black thread to mourning for men killed in raids. Wool from black sheep was also easy to find.
@@ -9,12 +9,13 @@ The design takes the form of a single square. The drawing is a free modern inter
 Romb (rhombus). Diamonds in several colours or in black.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #15100f, the main colours are #ffb000 and #d9102b, with #fff0d9 for accents and #fff0d9 for outlines.
+On #15100f, the main colours are #eb2e3b and #fff0d9, with #ffb000 for accents and #fff0d9 for outlines.
+Lightness adjusted for visibility #d9102b → #eb2e3b.
 Traditional palette · Mostly black, with small amounts of brown, dark red, blue, violet or yellow. Red shirts were also made.
-Colour check in five views passed. Minimum contrast 9.13∶1, minimum OKLab distance 0.271.
+Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.323.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school borshchiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school borshchiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0

@@ -1,4 +1,4 @@
-“Lesia” · Bubnivka ceramics
+“Lviv” · Bubnivka ceramics
 Bubnivka, Haisyn raion, Vinnytsia oblast
 
 Brothers Yakym and Yakiv Herasymenko made Bubnivka bowls famous far beyond the village. In 1935 they worked in Kyiv.
@@ -14,7 +14,7 @@ Traditional palette · White, black and green on a red-brown ground.
 Colour check in five views passed. Minimum contrast 8.44∶1, minimum OKLab distance 0.146.
 
 To draw this again, use Vizerunok 0.5.0.
-vizerunok generate --school bubnivka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+vizerunok generate --school bubnivka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html

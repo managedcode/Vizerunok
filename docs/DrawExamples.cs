@@ -4,8 +4,8 @@
 using System.Text;
 using ManagedCode.Vizerunok;
 
-Draw("en", PatternLanguage.English, ["Lesia", "Olena", "Kyiv", "Roman"]);
-Draw("uk", PatternLanguage.Ukrainian, ["Леся", "Олена", "Київ", "Роман"]);
+Draw("en", PatternLanguage.English, ["Lviv", "Kyiv", "Odesa", "Kharkiv"]);
+Draw("uk", PatternLanguage.Ukrainian, ["Київ", "Львів", "Одеса", "Харків"]);
 
 static void Draw(string folder, PatternLanguage language, string[] names)
 {
