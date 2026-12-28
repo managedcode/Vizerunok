@@ -34,7 +34,10 @@ export function command(o, lang) {
   args.push("--theme", themes[o.theme] || o.theme);
   if (o.color) args.push("--color", "'" + o.color + "'");
   args.push("--language", lang === "uk" ? "ukrainian" : "english", "--", "'" + o.name.replaceAll("'", "'\\''") + "'");
-  return args.join(" ");
+  // Keep each option with its value, including the final quoted name.
+  const parts = [];
+  for (let i = 0; i < args.length; i += 2) parts.push(args[i] + " " + args[i + 1]);
+  return parts;
 }
 
 export async function download(drawing, call, png) {

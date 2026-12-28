@@ -5,30 +5,81 @@ namespace Prerender;
 
 internal sealed partial class Edition
 {
+    private Layout? atlas;
+
     private string Map(bool hub)
     {
+        var local = schools.Where(s => s.Key != "sorokoklyn").Select(s => s.Data).ToArray();
+        var layout = atlas ??= new Layout(local);
         var html = new StringBuilder($"""
             <div id="map">
-              <svg viewBox="0 0 1296 850" aria-hidden="true">
-                <defs><path id="diamond" d="M0-4.5L4.5 0 0 4.5-4.5 0Z"/></defs>
-                <g class="ukraine">{Ukraine.Stitches()}<g class="places">{Layout.Places()}</g></g>
+              <svg class="map-defs" width="0" height="0" aria-hidden="true">
+                <defs><g id="land">{Ukraine.Stitches()}</g></defs>
               </svg>
+              <svg class="atlas" viewBox="0 0 {Layout.Width} {layout.Height}" aria-hidden="true">
+                {Land(Layout.Width, layout.Height, 770)}
             """);
-        foreach (var school in schools)
+        foreach (var (key, placement) in layout.Atlas)
+            html.Append($"<polyline id=\"to-{key}\" points=\"{placement.Line}\"/>");
+        html.Append("</svg>");
+
+        // Narrow screens keep the same map, with more room around dense clusters.
+        var positions = local.ToDictionary(s => s.Key, _ => new StringBuilder(), StringComparer.Ordinal);
+        foreach (var (size, width, height) in new[] { ("xs", 288, 368), ("sm", 350, 322), ("md", 480, 368), ("lg", 680, 500) })
+        {
+            var landWidth = width - 18;
+            var anchors = local.Select(s => Layout.Project(s, width, height, landWidth)).ToArray();
+            var pins = Layout.Spread(anchors, width, height);
+            html.Append($"<svg class=\"{size}\" viewBox=\"0 0 {width} {height}\" aria-hidden=\"true\">{Land(width, height, landWidth)}");
+            for (var i = 0; i < pins.Length; i++)
+            {
+                var pin = pins[i];
+                positions[local[i].Key].Append($"--{size}-x:{100 * pin.X / width:0.###}%;--{size}-y:{100 * pin.Y / width:0.###};");
+                if (pin.Distance(anchors[i]) > 6)
+                    html.Append($"<line x1=\"{pin.X:0.##}\" y1=\"{pin.Y:0.##}\" x2=\"{anchors[i].X:0.##}\" y2=\"{anchors[i].Y:0.##}\"/>");
+            }
+            html.Append("</svg>");
+        }
+
+        // Keep pins together in the tab order instead of jumping to the grid
+        // and back across the page for every school.
+        var tiles = new StringBuilder();
+        var prefix = hub ? "" : "schools/";
+        foreach (var school in schools.OrderBy(s => !layout.Atlas.ContainsKey(s.Key)))
         {
             var key = school.Key;
-            var style = Layout.For(key) is { } tile
-                ? $"style=\"--x:{tile.X};--y:{tile.Y}\"" + (tile.Above ? " class=\"above\"" : "")
-                : "class=\"unplaced\"";
-            var label = H(school.Label);
             var title = H(school.Data.Title.In(language));
-            var note = key == "sorokoklyn" ? $"<small>{T("almost all of Ukraine", "майже вся Україна")}</small>" : "";
-            var content = $"<img loading=\"lazy\" src=\"{(hub ? "" : "schools/")}{key}.svg\" alt=\"\"><span>{label}</span>{note}";
-            html.Append(hub
-                ? $"<a href=\"{key}/\" data-school=\"{key}\" {style} title=\"{title}\">{content}</a>"
-                : $"<button value=\"{key}\" {style} title=\"{title}\">{content}</button>");
+            var label = H(school.Label);
+            var target = $"href=\"{prefix}{key}/\" data-school=\"{key}\" aria-label=\"{title}\"";
+            var style = "";
+            var note = "";
+            if (layout.Atlas.TryGetValue(key, out var item))
+            {
+                style = $"style=\"--x:{item.Tile.X:0.###};--y:{item.Tile.Y:0.###};--tile-width:{layout.TileWidth(item.Tile):0.##}\"";
+                html.Append($"""
+                    <a class="pin" {target} style="--x:{item.Pin.X:0.###};--y:{item.Pin.Y:0.###};{positions[key]}--color:{school.PinColor}">
+                      <span>{label} →</span>
+                    </a>
+                    """);
+            }
+            else
+            {
+                note = $"<small>{T("almost all of Ukraine", "майже вся Україна")}</small>";
+            }
+            tiles.Append($"""
+                <a class="map-tile" {target} {style} title="{title}">
+                  <img loading="lazy" src="{prefix}{key}.svg" alt=""><span>{label}</span>{note}
+                </a>
+                """);
         }
-        return html.Append("</div>").ToString();
+
+        var hint = hub
+            ? T("Tap to find a school. Tap again to open it.", "Торкнися школи на карті, а потім ще раз, щоб відкрити її.")
+            : T("Tap to find a school. Tap again to choose it.", "Торкнися школи на карті, а потім ще раз, щоб вибрати її.");
+        return html.Append(tiles).Append($"<p class=\"map-hint\">{hint}</p></div>").ToString();
+
+        static string Land(int width, int height, int landWidth) =>
+            $"<use href=\"#land\" mask=\"url(#{(width < 680 ? "small-stitches" : "stitches")})\" transform=\"translate({width / 2d} {height / 2d}) scale({landWidth / 1000d}) translate(-680 -438)\"/>";
     }
 
     private string Hub() => $"""

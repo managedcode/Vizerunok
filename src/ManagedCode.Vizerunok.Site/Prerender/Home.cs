@@ -40,8 +40,9 @@ internal sealed partial class Edition
                 {Settings()}
               </div>
               <div class="picture">
-                <div id="wall" style="--cells:{RingSide + 1}">
+                <div id="wall" inert style="--frame:{RingSide + 1}">
                   {Border()}
+                  <p class="offline">{T("Only school examples are available while the editor is offline.", "Поки редактор недоступний, можна переглянути приклади шкіл.")}</p>
                   <div id="sample"><div id="art" role="img" aria-label="{names[0]}">{opening.Svg}</div></div>
                 </div>
                 <div id="result"></div>
@@ -50,7 +51,7 @@ internal sealed partial class Edition
             {Story()}
             <section class="wrap" id="schools">
               <h2>{Count}</h2>
-              <p>{T("Choose a tile to see your name in that tradition.", "Вибери плитку, щоб побачити своє ім’я в цій традиції.")}</p>
+              <p>{T("Choose a school to see your name in that tradition.", "Вибери школу, щоб побачити своє ім’я в цій традиції.")}</p>
               {Map(hub: false)}
               <a class="explore" href="schools/">{HubTitle} →</a>
             </section>
@@ -67,14 +68,14 @@ internal sealed partial class Edition
         <div class="entry">
           <label for="name">{T("Type your name", "Введи своє ім’я")}</label>
           <div class="field">
-            <input id="name" type="text" placeholder="{names[0]}" autocomplete="off" spellcheck="false" aria-describedby="status">
+            <input id="name" type="text" dir="auto" placeholder="{names[0]}" autocomplete="off" spellcheck="false" aria-describedby="status">
             <button id="clear" aria-label="{T("Clear name", "Очистити поле")}" title="{T("Clear name", "Очистити поле")}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M5 19L19 5"/></svg></button>
           </div>
           <p class="hint">
             <button id="shuffle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7H7L17 17H21M3 17H7L10 14M14 10L17 7H21M18 4L21 7L18 10M18 14L21 17L18 20"/></svg>{T("Random name", "Випадкове ім’я")}</button>
             <span>{T("Free, no sign-up", "Безкоштовно, без реєстрації")}</span>
           </p>
-          <p class="answer"><button id="choice" hidden title="{T("Let the name pick a school", "Повернутися до школи імені")}">{T("School", "Школа")}: <span></span> ×</button><strong id="caption" aria-live="polite"></strong><a href="#why">{T("Why this one?", "Чому саме цей?")}</a></p>
+          <p class="answer"><button id="choice" hidden title="{T("Let the name pick a school", "Повернутися до школи імені")}">{T("School", "Школа")}: <span></span> <b aria-hidden="true">×</b></button><strong id="caption" aria-live="polite"></strong><a href="#why">{T("Why this one?", "Чому саме цей?")}</a></p>
           <p id="status" role="status" data-unavailable="{T("The editor could not load. Refresh the page to try again.", "Не вдалося завантажити редактор. Онови сторінку.")}"
             data-error="{T("Please try again.", "Спробуй ще раз.")}" data-copied="{T("Copied", "Скопійовано")}"></p>
           <noscript>{T("Enable JavaScript to draw your name.", "Увімкни JavaScript, щоб намалювати візерунок імені.")}</noscript>
@@ -93,17 +94,23 @@ internal sealed partial class Edition
         for (var i = 0; i < side * 4; i++)
         {
             var step = i % side;
-            var (row, column) = (i / side) switch
+            (int Row, int Column) Cell(int size) => (i / side) switch
             {
                 0 => (0, step),
-                1 => (step, side),
-                2 => (side, side - step),
-                _ => (side - step, 0),
+                1 => (step, size),
+                2 => (size, size - step),
+                _ => (size - step, 0),
             };
-            var position = $"style=\"grid-area:{row + 1}/{column + 1}\"";
+            // Retain a smaller sample frame on phones so each visible school
+            // still has a full touch target. The map always lists every school.
+            var (row, column) = Cell(side);
+            var (smallRow, smallColumn) = Cell(6);
+            var position = step < 6
+                ? $"style=\"--cell:{row + 1}/{column + 1};--small:{smallRow + 1}/{smallColumn + 1}\""
+                : $"style=\"--cell:{row + 1}/{column + 1}\" class=\"extra\"";
             if (i >= ring.Length)
             {
-                tiles.Append($"<div class=\"star\" {position}>{Star}</div>");
+                tiles.Append($"<div {position}>{Star}</div>");
                 continue;
             }
             var school = ring[i];
@@ -193,20 +200,20 @@ internal sealed partial class Edition
             <section class="wrap" id="project">
               <h2>{T("For your project", "Для твого проєкту")}</h2>
               <h3><a href="{Library}">NuGet</a></h3>
-              <div><pre>dotnet add package ManagedCode.Vizerunok
+              <div><pre><span>dotnet add package</span> <span>ManagedCode.Vizerunok</span>
 
             using ManagedCode.Vizerunok;
 
             var pattern = PatternGenerator.Generate("{example}");
             File.WriteAllText("{example}.svg", pattern.Svg);
-            File.WriteAllText("{example}.txt", pattern.Explain(PatternLanguage.{language}));</pre>
+            File.WriteAllText("{example}.txt", pattern.Explain(<wbr>PatternLanguage.{language}));</pre>
               <button id="svg">{T("Copy SVG", "Копіювати SVG")}</button></div>
               <h3><a href="{Tool}">{T("Command line", "Командний рядок")}</a></h3>
-              <div><pre>dotnet tool install --global Vizerunok
-            <code id="command">vizerunok generate {example} --shape cover</code></pre>
+              <div><pre><span>dotnet tool install</span> <span>--global Vizerunok</span>
+            <code id="command"><span>vizerunok generate</span> <span>{example}</span> <span>--shape cover</span></code></pre>
               <button id="cli">{T("Copy command", "Копіювати команду")}</button></div>
               <h3>{T("README badge", "Значок для README")}</h3>
-              <pre>vizerunok badge {example} --output docs
+              <pre><span>vizerunok badge</span> <span>{example}</span> <span>--output docs</span>
 
             ![{example}](docs/{example}.svg)</pre>
             </section>

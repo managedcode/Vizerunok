@@ -30,16 +30,14 @@ language.addEventListener("click", () => {
 
 if (!redirect()) {
   const map = document.getElementById("map");
-  for (const tile of map?.querySelectorAll("button, a") ?? []) {
-    const line = document.getElementById("to-" + (tile.value || tile.dataset.school));
-    if (!line) continue;
-    for (const event of ["pointerenter", "pointerleave", "focus", "blur"]) {
-      tile.addEventListener(event, () => line.classList.toggle("highlight", tile.matches(":hover, :focus")));
+  if (map) {
+    const { connectMap } = await import("./map.js");
+    if (isHome) {
+      const { start } = await import("./editor.js");
+      start(lang, syncLanguage, connectMap);
+    } else {
+      connectMap(map);
     }
-  }
-  if (isHome) {
-    const { start } = await import("./editor.js");
-    start(lang, syncLanguage);
   }
 }
 

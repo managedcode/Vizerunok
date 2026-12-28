@@ -11,7 +11,6 @@ const groups = ["style", "figure", "shape"];
 const selected = group => document.querySelector('input[name="' + group + '"]:checked');
 const currentName = () => field.value.trim();
 const wall = $("wall");
-const map = $("map");
 const choice = $("choice");
 const swatches = $("colors-row");
 const pickOne = items => items[Math.floor(Math.random() * items.length)];
@@ -108,19 +107,6 @@ function chip(hex) {
   return node;
 }
 
-function highlight(key, preview) {
-  const school = schools[key];
-  $("caption").textContent = school?.title || "";
-  for (const button of map.querySelectorAll("button")) button.setAttribute("aria-pressed", button.value === key);
-  map.querySelector(".selected")?.classList.remove("selected");
-  $("to-" + key)?.classList.add("selected");
-  const source = key || preview;
-  if (source && swatches.dataset.school !== source) {
-    swatches.dataset.school = source;
-    swatches.firstElementChild.replaceChildren(...schools[source].palette.map(chip));
-  }
-}
-
 function details(drawing, lang) {
   const { key, svg, story, results, src } = drawing;
   const school = schools[key];
@@ -160,9 +146,33 @@ function details(drawing, lang) {
   }
 }
 
-export function start(lang, syncLanguage) {
+export function start(lang, syncLanguage, connectMap) {
+  const markSchool = connectMap($("map"), selectSchool);
   let ready = false, drawing, version = 0, busy = false, timer;
-  const initialCommand = $("command").textContent;
+  const initialCommand = [...$("command").childNodes];
+
+  function highlight(key, preview) {
+    const school = schools[key];
+    $("caption").textContent = school?.title || "";
+    markSchool(key);
+    const source = key || preview;
+    if (source && swatches.dataset.school !== source) {
+      swatches.dataset.school = source;
+      swatches.firstElementChild.replaceChildren(...schools[source].palette.map(chip));
+    }
+  }
+
+  function showCommand(parts) {
+    const nodes = [];
+    for (const part of parts) {
+      const span = document.createElement("span");
+      span.textContent = part;
+      if (nodes.length) nodes.push(" ");
+      nodes.push(span);
+    }
+    $("command").replaceChildren(...nodes);
+  }
+
   let example, shuffled = false;
   const pick = () => random(example, swatches.dataset.theme, currentName());
   let call;
@@ -188,10 +198,13 @@ export function start(lang, syncLanguage) {
   async function fallback() {
     const { school, name, theme, color } = settings();
     // A typed value must never select a network resource, even if it matches an example.
-    const schoolCover = school && !name && theme === "traditional";
-    const sample = shuffled && !school && theme === example.theme;
+    const schoolCover = school && (!name || document.body.classList.contains("unavailable"));
+    const sample = shuffled && !school && theme === example?.theme;
     document.body.classList.remove("painted");
-    if (color || !(schoolCover || sample)) return;
+    if (!schoolCover && (!sample || color)) {
+      if (document.body.classList.contains("unavailable")) wall.inert = false;
+      return;
+    }
     const revision = version;
     const src = schoolCover ? "pictures/" + school + "/cover.svg" : example.src;
     try {
@@ -218,15 +231,11 @@ export function start(lang, syncLanguage) {
 
   async function preview(next, canvas) {
     const sample = $("sample");
-    if (canvas) paint(sample, canvas);
-    else {
-      sample.replaceChildren();
-      if (!next) return;
-      try {
-        const image = await picture(next.src, next.name);
-        if (example === next) sample.replaceChildren(surface(image));
-      } catch { showError(); }
-    }
+    if (canvas) return paint(sample, canvas);
+    try {
+      const image = await picture(next.src, next.name);
+      if (example === next) sample.replaceChildren(surface(image));
+    } catch { showError(); }
   }
 
   function update(edit = true, canvas) {
@@ -236,9 +245,9 @@ export function start(lang, syncLanguage) {
     if (edit) stop();
     const active = options.name || options.school;
     syncLanguage(active ? fragment(options) : "");
-    // Backspacing through an edit keeps the palette, even when the previous cover no longer fits.
+    // Keep the selected palette when backspacing, with a static example until the next edit.
     if (!active && edit && (!example || example.theme !== options.theme || options.color)) {
-      example = options.color ? undefined : pickOne(names.filter(item => item.theme === options.theme));
+      example = pickOne(names.filter(item => item.theme === options.theme)) || pick();
     }
     const shown = names.find(item => item.name === options.name) || example;
     const index = names.indexOf(shown);
@@ -251,7 +260,7 @@ export function start(lang, syncLanguage) {
     if (!options.name || options.school) highlight(options.school, example?.school);
     if (!active) {
       document.body.classList.remove("painted");
-      $("command").textContent = initialCommand;
+      $("command").replaceChildren(...initialCommand);
       return preview(example, canvas);
     }
     if (ready) draw();
@@ -278,7 +287,7 @@ export function start(lang, syncLanguage) {
       drawing = { ...result, options, src, canvas };
       show(canvas);
       highlight(result.key);
-      $("command").textContent = command(options, lang);
+      showCommand(command(options, lang));
       $("actions").disabled = $("svg").disabled = $("cli").disabled = false;
       if (currentName()) {
         details(drawing, lang);
@@ -345,7 +354,7 @@ export function start(lang, syncLanguage) {
       section.scrollIntoView();
     };
   }
-  for (const tile of document.querySelectorAll("#map button, #wall button")) {
+  for (const tile of wall.querySelectorAll("button")) {
     tile.onclick = () => selectSchool(tile.value);
   }
   choice.onclick = () => selectSchool("");

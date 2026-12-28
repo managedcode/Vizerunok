@@ -74,9 +74,13 @@ internal static class Ukraine
               <pattern id="cross" width="{Stitch}" height="{Stitch}" patternUnits="userSpaceOnUse">
                 <path d="M2 2L9.1 9.1M9.1 2L2 9.1" stroke="white" stroke-width="2.3" stroke-linecap="square"/>
               </pattern>
+              <pattern id="coarse" width="{Stitch * 2}" height="{Stitch * 2}" patternUnits="userSpaceOnUse">
+                <path d="M4 4L18.2 18.2M18.2 4L4 18.2" stroke="white" stroke-width="4" stroke-linecap="square"/>
+              </pattern>
+              <mask id="small-stitches"><rect width="1296" height="850" fill="url(#coarse)"/></mask>
               <mask id="stitches"><rect width="1296" height="850" fill="url(#cross)"/></mask>
             </defs>
-            <g mask="url(#stitches)" fill="none">
+            <g fill="none">
               <g transform="scale({Stitch}) translate(0 .5)" shape-rendering="crispEdges">
                 <path stroke="#f3b9bf" d="{land}"/>
                 <path stroke="#7fb4ea" d="{river}"/>

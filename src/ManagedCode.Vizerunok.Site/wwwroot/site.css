@@ -18,13 +18,13 @@
   --muted: #5d5752;
   --paper: #f2f0ee;
   --line: #c9c7c5;
-  --space: clamp(80px, 9vw, 168px);
+  --space: clamp(52px, 5vw, 96px);
   --gutter: clamp(20px, 5vw, 96px);
-  --gap: clamp(28px, 4vw, 72px);
-  --square: min(58vw, 100svh);
+  --gap: clamp(24px, 3.2vw, 60px);
+  --square: min(58vw, 100svh, max(52vw, 100vw - 484px));
   color: var(--ink);
   background: white;
-  font: 420 clamp(16px, 1.15vw, 20px)/1.45 Onest, sans-serif;
+  font: 420 clamp(1rem, 1.15vw, 1.25rem)/1.45 Onest, sans-serif;
   letter-spacing: -.012em;
   scroll-padding: 24px;
 }
@@ -35,70 +35,103 @@ button, input, fieldset {
   color: inherit; font: inherit; letter-spacing: inherit; border-radius: 0;
 }
 button, a, summary, label:has(input), input:not([type=text]) { cursor: pointer; touch-action: manipulation }
-button, a, summary { min-height: 24px }
+button, a, summary { min-height: 44px; min-width: 44px }
+button:disabled, fieldset:disabled button { cursor: not-allowed; opacity: .63 }
+button:enabled:active, a:active { opacity: .72 }
+button, a, p, dd, dt, summary, h1, h2, h3 { overflow-wrap: anywhere }
+:is(header, footer, figcaption, .sources, .answer, .crumb) a, .explore { display: inline-flex; align-items: center }
+a:hover { text-decoration-thickness: 2px }
+main section:focus { outline: none }
+main section:focus-visible h2:first-child { text-decoration: underline; text-underline-offset: .15em }
 a { display: inline-block; color: inherit; text-decoration-thickness: 1px; text-underline-offset: .23em }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px }
 [hidden], body:not(.named) :is(#check, #why, .band, .answer a), .unavailable :is(#check, #why, .band), body:not(.active) .answer, .answer:has(#choice:not([hidden])) strong { display: none }
 h1, h2, h3 { font-weight: 560; line-height: 1; letter-spacing: -.052em; text-wrap: balance }
-h1 { font-size: clamp(44px, 4.7vw, 92px) }
-.intro h1 span { white-space: nowrap }
-h2 { font-size: clamp(38px, 3.7vw, 72px); letter-spacing: -.05em; line-height: 1.02 }
+h1 { font-size: clamp(2.5rem, 4.7vw, 5.75rem) }
+.intro h1 span { display: inline-block; max-width: 100% }
+h2 { font-size: clamp(2.1rem, 3.7vw, 4.5rem); letter-spacing: -.05em; line-height: 1.02 }
 h3 { font-size: 1.65rem; line-height: 1.14; letter-spacing: -.045em }
 .lead { font-size: 1.06rem; max-width: 34em; margin-top: 1.3rem; text-wrap: pretty }
 .wrap, footer { margin-inline: var(--gutter) }
-section.wrap { padding-block: var(--space) }
+section.wrap { padding-top: var(--space) }
+section.wrap + section.wrap { margin-top: var(--space); padding-top: 0 }
+body:not(.named) #schools, .unavailable #schools { margin-top: calc(var(--space) / 2); padding-top: calc(var(--space) / 2) }
+section.wrap + :is(#check, #project) { padding-top: calc(var(--space) / 2); margin-top: calc(var(--space) / 2) }
+#project { padding-bottom: var(--space) }
 header, header nav, .brand, footer { display: flex; align-items: center }
-header { min-height: 96px; gap: .6rem; justify-content: space-between; font-size: .95rem; font-weight: 500 }
+header { min-height: 96px; flex-wrap: wrap; gap: .25rem .6rem; justify-content: space-between; font-size: .95rem; font-weight: 500 }
 header a { text-decoration: none }
-header nav { gap: clamp(.8rem, 1.5vw, 1.5rem) }
-header nav a:hover, #shuffle:hover, .cards a:hover :is(h2,h3) { text-decoration: underline }
+header nav a, #shuffle { text-decoration: underline; text-underline-offset: .23em; text-decoration-thickness: 1px }
+header nav { flex-wrap: wrap; gap: clamp(.8rem, 1.5vw, 1.5rem) }
+header nav a:hover, #shuffle:hover, .cards a:hover :is(h2,h3) { text-decoration-thickness: 2px }
 .brand { font-size: 1.65rem; font-weight: 690; letter-spacing: -.056em; gap: .26em }
-.brand svg { width: 1.6em; margin-left: -.1em }
-.brand svg, .star svg { fill: #d8102a }
+.brand svg { flex: none; width: 1.6em; margin-left: -.1em }
+.brand svg, #wall > div > svg { fill: #d8102a }
 footer { gap: 1em 2em; flex-wrap: wrap; padding: 2.5em 0 }
 footer a:first-child { margin-right: auto }
 
 /* The generator and the school articles share a square, sticky right column. */
 .split { display: grid; grid-template-columns: minmax(0, 1fr) var(--square); align-items: start }
-.side { display: flex; flex-direction: column; min-height: var(--square); padding: 0 var(--gap) 40px var(--gutter) }
+.side { display: flex; flex-direction: column; min-height: var(--square); min-width: 0; padding: 0 var(--gap) 1.5rem var(--gutter) }
 .picture { position: sticky; top: 0; width: 100%; aspect-ratio: 1 }
 .intro { margin-top: auto }
-.entry { margin: clamp(28px, 3.4vw, 60px) 0 auto }
-.entry label { font-weight: 560 }
+.entry { container-type: inline-size; margin: clamp(28px, 3.4vw, 60px) 0 auto }
+.entry label { font-weight: 560; cursor: text }
 .field { position: relative }
 #name {
   display: block; width: 100%; appearance: none; caret-color: #d8102a;
-  border-bottom: 2px solid; padding: .02em 1.1em .1em 0;
-  font-size: clamp(40px, 4.1vw, 76px); line-height: 1.15; font-weight: 560; letter-spacing: -.05em;
+  border-bottom: 2px solid; padding: .04em 46px .1em 0; text-align: left;
+  font-size: clamp(2.5rem, 4.1vw, 4.75rem); line-height: 1.15; font-weight: 560; letter-spacing: -.05em;
 }
-#name::placeholder { opacity: 1; color: #767069; font-weight: 400 }
+#name:dir(rtl) { text-align: right; letter-spacing: normal }
+#name::placeholder { opacity: 1; color: var(--muted); font-weight: 400 }
 #name:focus { outline: none; box-shadow: 0 2px var(--ink) }
-#clear { position: absolute; width: 44px; height: 44px; right: -6px; top: 50%; transform: translateY(-50%) }
+#clear { position: absolute; width: 44px; height: 44px; right: 0; top: 50%; transform: translateY(-50%) }
 .entry svg { display: block; width: 1.3em; margin: auto; fill: none; stroke: currentColor; stroke-width: 1.8 }
-#choice { background: var(--paper); padding: .3em .65em; font-size: .92rem; font-weight: 520 }
-.hint, .answer { display: flex; align-items: center; flex-wrap: wrap; margin-top: .95rem; gap: .6em 1.4em }
+#choice { max-width: 100%; text-align: left; background: var(--paper); padding: .3em .65em; font-size: .92rem; font-weight: 520 }
+.hint, .answer { display: flex; align-items: center; flex-wrap: wrap; margin-top: .45rem; gap: .15em 1em }
 .hint { color: var(--muted); font-size: .95rem }
 #shuffle { display: flex; align-items: center; gap: .5em; padding: .4em 0; color: var(--ink); font-weight: 560 }
-.answer { justify-content: space-between; gap: .35em 1em }
+.answer { justify-content: space-between; flex-wrap: nowrap; gap: .25em .6em; min-height: 44px }
+.answer a { white-space: nowrap; flex: none }
+#choice { position: relative; padding-right: 1.8em; line-height: 1.25 }
+#choice b { position: absolute; right: .6em; top: 50%; transform: translateY(-50%) }
+@container (width < 18em) {
+  .answer { flex-wrap: wrap }
+  .answer a { white-space: normal }
+}
 .answer strong { font-weight: 600 }
 #status:not(:empty), noscript { display: block; margin-top: .7rem; font-weight: 560 }
-.unavailable:not(.active) #status { display: none }
-.active .intro h1 { font-size: clamp(34px, 2.9vw, 58px) }
+#clear:hover, #shuffle:hover { background: var(--paper) }
+.words label:hover input:not(:checked) + span { background: white }
+#choice:hover { text-decoration: underline }
+@media (scripting: none) {
+  .entry > :not(noscript) { display: none }
+  #wall button { pointer-events: none }
+}
+.active .intro h1 { font-size: clamp(2rem, 2.9vw, 3.625rem) }
 .intro h1 { overflow-wrap: anywhere }
 .active .lead, .named .hint span, .unavailable .answer a { display: none }
-.active .entry { margin: 1.6rem 0 0 }
-body:not(.named) .entry { display: flex; flex-direction: column }
-.hint { order: 1 }
+.active .entry { margin: 1.25rem 0 0 }
 
 #wall, #result { position: absolute; inset: 0 }
-#wall { display: grid; grid-template: repeat(var(--cells), minmax(0,1fr)) / repeat(var(--cells), minmax(0,1fr)) }
-#wall button, #sample { position: relative; overflow: hidden; min-height: 0 }
-#wall button:focus-visible { z-index: 1 }
+#editor .picture { container-type: inline-size }
+#wall > :is(button, div:not(#sample)) { grid-area: var(--cell) }
+@container (width < 528px) {
+  #editor #wall { --cells: 7 }
+  #wall > :is(button, div:not(#sample)) { grid-area: var(--small) }
+  #wall .extra { display: none }
+}
+.offline { display: none; grid-area: 2 / 2 / -2 / -2; align-self: center; padding: 1em; text-align: center }
+.unavailable.active .offline { display: block }
+#wall { --cells: var(--frame); display: grid; grid-template: repeat(var(--cells), minmax(0,1fr)) / repeat(var(--cells), minmax(0,1fr)) }
+#wall button, #sample { position: relative; overflow: hidden; min-width: 0; min-height: 0 }
+#wall button:focus-visible { z-index: 1; outline: none }
 #wall button:focus-visible img { transform: scale(.76); outline: 2px solid var(--ink); outline-offset: 3px }
 #wall img, #art svg, #sample > *, #result canvas { display: block; width: 100%; height: 100% }
 #sample { grid-area: 2 / 2 / -2 / -2 }
 @media (scripting: enabled) {
-  #editor:not(.ready), .active #sample { visibility: hidden }
+  .active #sample { visibility: hidden }
 }
 #sample > *, #result canvas { position: absolute; inset: 0 }
 #result { pointer-events: none; opacity: 0; overflow: hidden; background: white }
@@ -116,47 +149,55 @@ body:not(.named) .entry { display: flex; flex-direction: column }
 }
 
 /* Controls */
-#settings { display: none; gap: 1.35rem; margin: 1.7rem 0 auto; font-size: .95rem }
+#settings { container-type: inline-size; display: none; grid-template-columns: minmax(0, 1fr); gap: 1rem; margin: 1.3rem 0 auto; font-size: .95rem }
 .active:not(.unavailable) #settings { display: grid }
 .style, .groups, .pick, .sliders label { display: flex }
-.style, .groups { justify-content: space-between; gap: 1rem; flex-wrap: wrap }
+.style, .groups { justify-content: space-between; gap: .7rem 1rem; flex-wrap: wrap }
 .style { align-items: center }
 #settings b { font-weight: 600 }
 #settings b + span { margin-left: .4em; color: var(--muted) }
 .pick label, #colors-row label { position: relative }
 .pick input, #color { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100% }
-.pick span { display: block }
-.pick :focus-visible + span, #colors-row label:has(:focus-visible) { outline: 2px solid var(--ink); outline-offset: 3px }
-.words { padding: 4px; background: var(--paper) }
-.words span { padding: .42em 1.1em; font-weight: 520; font-size: .97rem }
-.icons { margin: .5rem 0 0 -7px; gap: 2px }
+.pick span { display: grid; place-items: center; min-height: 44px; min-width: 44px }
+.pick :focus-visible + span { outline: 2px solid var(--ink); outline-offset: 3px }
+.words { padding: 4px; background: var(--paper); flex-wrap: wrap; max-width: 100% }
+.words label { flex: auto }
+.words span { padding: .4em .8em; font-weight: 520; font-size: .97rem }
+.icons { margin: .45rem 0 0 }
 .icons span { padding: 7px }
 .icons svg { display: block; width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.7 }
 .icons label:hover span { background: var(--paper) }
 .pick input:checked + span { background: var(--ink); color: white }
-.sliders { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem }
+.sliders { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5em), 1fr)); gap: .8rem 1.8rem }
 .sliders label { justify-content: space-between; flex-wrap: wrap }
 .sliders input {
-  width: 100%; height: 32px; appearance: none;
+  width: 100%; height: 44px; appearance: none;
   background: linear-gradient(var(--ink),var(--ink)) center/100% 2px no-repeat;
 }
 .sliders input::-webkit-slider-thumb { appearance: none; background: var(--ink); width: 20px; height: 20px; border-radius: 50% }
 .sliders input::-moz-range-thumb { background: var(--ink); width: 20px; height: 20px; border-radius: 50%; border: 0 }
-#colors-row { display: grid; grid-template-columns: repeat(9, minmax(0,1fr)); gap: 8px; margin-top: .5rem }
-#colors-row > * { display: grid; grid-auto-rows: 1fr; height: 54px }
-#colors-row button { border: 1px solid #17120f33 }
-#colors-row [aria-pressed=true], #colors-row .chosen { outline: 3px solid var(--ink); outline-offset: 3px }
-#colors-row button:focus-visible, #colors-row label:has(:focus-visible) { box-shadow: 0 0 0 6px white, 0 0 0 8px var(--ink) }
-#colors-row label { place-items: center; background: conic-gradient(#d8102a,#ffb81c,#12834a,#1b57c9,#7a2aa8,#d8102a) }
-#colors-row label::after { content: "+"; background: white; width: 22px; height: 22px; display: grid; place-items: center; font-weight: 600 }
-#actions { display: flex; flex-wrap: wrap; margin-top: .35rem; gap: 8px; font-size: 1rem }
-#actions button, .primary { padding: .5em 1.2em; border: 2px solid var(--ink); font-weight: 600; min-height: 54px }
+/* The gutters between swatches are part of the hit areas. Only the palette
+   scrolls when the available width is less than nine 44px targets. */
+#colors-row {
+  display: grid; grid-template-columns: repeat(9, minmax(44px,1fr)); margin: .35rem -4px 0;
+  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity;
+}
+#colors-row > * { display: grid; grid-auto-rows: 1fr; height: 58px; padding: 5px 4px; scroll-snap-align: start }
+#colors-row button i { border-inline: 1px solid #17120f24 }
+#colors-row button i:first-child { border-top: 1px solid #17120f24 }
+#colors-row button i:last-child { border-bottom: 1px solid #17120f24 }
+#colors-row > :is(:hover, [aria-pressed=true], .chosen, :focus-within) { outline: 2px solid; outline-offset: -2px }
+#colors-row > :is([aria-pressed=true], .chosen) { outline-width: 3px; outline-offset: -3px }
+#colors-row > :focus-within { outline-style: dashed }
+#colors-row label { place-items: center; background: conic-gradient(#d8102a,#ffb81c,#12834a,#1b57c9,#7a2aa8,#d8102a) content-box }
+#colors-row label::after { content: "+"; background: white; width: 22px; height: 22px; font-size: 19px; line-height: 22px; text-align: center; font-weight: 600 }
+#actions { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 8px; font-size: 1rem }
+#actions button, .primary { padding: .6em .4em; border: 2px solid var(--ink); font-weight: 600; min-height: 52px }
 .primary { display: inline-flex; align-items: center; justify-content: center; background: var(--ink); color: white; text-decoration: none }
-.primary:hover { background: #3a322d }
-#actions #download { flex: 1 0 auto; padding-inline: .6em }
-#png:hover { background: var(--paper) }
-#actions #link, #project button, summary { text-decoration: underline; text-underline-offset: .25em; font-weight: 500 }
-#actions #link { border-color: transparent; padding-inline: .4em }
+.primary:enabled:hover, a.primary:hover { background: #3a322d }
+#actions button:not(.primary):enabled:hover { background: var(--paper) }
+#project button, summary { text-decoration: underline; text-underline-offset: .25em; font-weight: 500 }
+#project button:hover, summary:hover { text-decoration-thickness: 2px }
 
 /* Pattern and tradition */
 #why { align-items: stretch }
@@ -170,7 +211,7 @@ dd { margin-top: .25em }
 .swatches span { gap: .4em }
 .swatches i { width: 1.4em; height: 1.4em; outline: 1px solid #17120f24 }
 details { margin-top: 2rem }
-summary { width: fit-content }
+summary { width: fit-content; padding-block: .5em }
 #text { font: inherit; margin-top: 1rem }
 #shirt { display: flex; flex-direction: column; padding: var(--space) var(--gutter) }
 #shirt svg { position: sticky; top: 15vh; margin: auto 0; width: 100%; filter: drop-shadow(0 24px 40px #0000002b) }
@@ -179,51 +220,85 @@ summary { width: fit-content }
 #schools p { font-size: 1.06rem; margin-top: 1rem }
 .explore { margin-top: 1rem; font-weight: 560 }
 
-/* Embroidered map. The original points stay put when the tiles move below. */
-#map { position: relative; container-type: inline-size; margin-top: max(24px, 1.45rem) }
-#map svg { display: block; width: 100%; pointer-events: none }
-.places path { fill: none; stroke: var(--ink); stroke-width: 1.2 }
-.places use { fill: var(--ink) }
-.places :is(.highlight, .selected) { stroke-width: 2.5 }
-.places :is(.highlight, .selected) ~ use { transform: scale(1.55) }
-#map :is(button,a) {
-  display: flex; flex-direction: column; align-items: center;
-  font-weight: 600; line-height: 1.25; text-decoration: none; letter-spacing: normal;
+/* The atlas and the compact maps share one set of links. All coordinates
+   refer to the prerendered SVG above the tile grid. */
+#map {
+  position: relative; container-type: inline-size; margin-top: var(--gap);
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, max(88px, 6em)), 1fr));
+  align-items: start; gap: 1.65rem .65rem;
 }
-#map img { aspect-ratio: 1; outline: 3px solid white; background: white }
-#map [aria-pressed=true] img { outline-color: var(--ink); outline-offset: 3px }
-#map span, #map small { background: white }
-#map span { margin-top: .47em; padding: .07em .4em }
-#map small { font-size: max(12px, .83em); font-weight: 400; text-wrap: balance }
-@media (min-width: 1024px) {
-  #map .unplaced { display: inline-flex; margin: 1.5rem .5rem 0 }
-  #map :is(button,a):where(:not(.unplaced)) {
-    --unit: calc(100cqi / 1296);
+#map svg { display: none; width: 100%; grid-column: 1/-1; pointer-events: none }
+#map .map-defs { display: block; position: absolute; width: 0 }
+#map :is(polyline,line) { fill: none; stroke: var(--ink); stroke-width: 1; opacity: .48; vector-effect: non-scaling-stroke }
+#map polyline.marked { opacity: 1; stroke-width: 2.4 }
+.map-tile, .pin {
+  color: var(--ink); font-size: max(.85rem, 13px); font-weight: 600; text-align: center;
+  text-decoration: none; line-height: 1.2; overflow-wrap: anywhere;
+}
+.map-tile { display: flex; flex-direction: column; align-items: center; gap: .55em }
+.map-tile img { aspect-ratio: 1; width: max(56px, 78%); max-width: 104px }
+.map-tile small { font-size: max(12px, .87em); font-weight: 440; text-wrap: balance }
+.map-tile:has(small) { grid-column: 1/-1; justify-self: center }
+.map-tile:has(small) img { width: clamp(70px, 10cqi, 104px) }
+.map-tile:is(.marked, :hover, :focus-visible) img { outline: 2px solid; outline-offset: 3px }
+.map-tile:focus-visible { outline: none; text-decoration: underline }
+.pin {
+  scroll-margin-block: 3em; position: absolute; width: 44px; height: 44px; transform: translate(-50%,-50%);
+  display: grid; place-items: center; left: var(--xs-x); top: calc(var(--xs-y) * 1cqi);
+}
+.pin::before {
+  content: ""; width: 12px; height: 12px; transform: rotate(45deg);
+  background: var(--color); border: 1px solid var(--ink); box-sizing: border-box;
+}
+.pin:focus-visible { outline: none }
+.pin:is(.marked, :hover, :focus-visible)::before { transform: rotate(45deg) scale(1.45); outline: 1px solid; outline-offset: 2px }
+.pin span {
+  position: absolute; bottom: calc(50% + 15px); display: none; width: max-content; max-width: 80cqi;
+  text-shadow: 0 0 3px white, 0 0 3px white, 0 0 3px white;
+}
+.pin.preview { z-index: 1 }
+.pin.preview span { display: block; translate: var(--nudge, 0) 0; font-weight: 680 }
+.map-hint { display: none }
+@media (scripting: enabled) {
+  #map .map-hint { display: block; grid-column: 1/-1; grid-row: 2; margin: 0; color: var(--muted); font-size: .95rem }
+}
+
+@container (width < 350px) {
+  #map .xs { display: block }
+}
+@container (350px <= width < 480px) {
+  #map .sm { display: block }
+  .pin { left: var(--sm-x); top: calc(var(--sm-y) * 1cqi) }
+}
+@container (480px <= width < 680px) {
+  #map .md { display: block }
+  .pin { left: var(--md-x); top: calc(var(--md-y) * 1cqi) }
+}
+@container (width >= 680px) {
+  #map .lg { display: block }
+  .pin { left: var(--lg-x); top: calc(var(--lg-y) * 1cqi) }
+}
+@container (width >= 990px) and (width >= 58em) {
+  #map .lg, #map .map-hint { display: none }
+  #map .atlas { display: block }
+  .map-tile, .pin {
+    --unit: calc(100cqi / 990);
     position: absolute; left: calc(var(--x) * var(--unit)); top: calc(var(--y) * var(--unit));
-    transform: translate(-50%, calc(-42 * var(--unit))); width: max-content;
-    font-size: max(13px, 15 * var(--unit));
+    font-size: max(12px, 12 * var(--unit));
   }
-  #map img { width: calc(84 * var(--unit, 1px)) }
-  #map .above { flex-direction: column-reverse; transform: translate(-50%, calc(42 * var(--unit) - 100%)) }
-  #map .above span { margin: 0 0 .47em }
-}
-@media (width < 1024px) {
-  #map { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.6rem .5rem; align-items: start }
-  #map svg { grid-column: 1/-1 }
-  .ukraine { transform: translate(-183px, -107px) scale(1.22) }
-  .places path { display: none }
-  .places use { transform: scale(1.4) }
-  .places .selected ~ use { transform: scale(2) }
-  #map :is(button,a) { width: 100%; font-size: clamp(13px, 3.7vw, 16px); overflow-wrap: anywhere }
-  #map img { width: 80% }
-  #map span { margin-top: .65em; padding-inline: 0 }
+  .map-tile { width: calc(var(--tile-width) * var(--unit)); transform: translateX(-50%); letter-spacing: -.04em }
+  .map-tile img { width: calc(58 * var(--unit)) }
+  .map-tile:has(small) { position: static; transform: none; width: auto }
+  .map-tile:has(small) img { width: calc(58 * var(--unit)) }
+  .pin::before { width: 9px; height: 9px; background: var(--ink) }
+  .pin.preview span { display: none }
 }
 
 .how ol, .faq, .faq dl, #project, #visions, .cards, .gallery { display: grid; gap: var(--gap) }
 .how ol { grid-template-columns: repeat(3, 1fr); list-style: none; padding: 0; margin: var(--gap) 0 0 }
 .how li { border-top: 3px solid var(--ink); padding-top: 1.3rem }
 .how p { margin-top: .8rem }
-.faq, #project { grid-template-columns: 1fr minmax(0, 2fr); row-gap: 3rem }
+.faq, #project { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); row-gap: 3rem }
 .faq dl { grid-template-columns: repeat(2, 1fr); row-gap: 2.4rem }
 .faq dt { margin: 0; font-size: 1.2rem; font-weight: 600; letter-spacing: -.02em }
 .faq dd { margin-top: .6rem }
@@ -235,23 +310,26 @@ summary { width: fit-content }
 #project button { margin-top: 1em }
 body:not(.painted) #project button, .unavailable #project button { display: none }
 pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 500 .97rem/1.6 ui-monospace, monospace; letter-spacing: -.03em }
+#project pre { overflow-x: auto; padding-block: .15em }
+#project pre span { white-space: pre; unicode-bidi: isolate }
 .band { aspect-ratio: 24; background: center/100% auto no-repeat }
 
 /* School index and articles */
 .wrap h1 { margin-top: 1em; max-width: 18em }
-.cards { grid-template-columns: repeat(4, minmax(0,1fr)); margin-block: 4rem; gap: 4rem 2rem }
-.cards img { width: 100%; aspect-ratio: 1; margin-bottom: 1rem }
+.cards { grid-template-columns: repeat(4, minmax(0,1fr)); margin-top: var(--gap); gap: var(--gap) 2rem }
+#map + .cards { margin-top: var(--space) }
+.cards img { display: block; width: 100%; aspect-ratio: 1; margin-bottom: 1rem }
 .cards a { text-decoration: none; overflow-wrap: anywhere }
-.cards :is(h2,h3) { font-size: 1.55rem; line-height: 1.1; text-wrap: pretty }
+.cards :is(h2,h3) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; font-size: 1.55rem; line-height: 1.1; text-wrap: balance }
 .cards p { margin-top: .7rem }
 .cards p:first-of-type, .crumb, figcaption { color: var(--muted); font-size: .95rem }
-.crumb { margin: 1.8rem 0; overflow-wrap: anywhere }
-.school h1 { font-size: clamp(36px, 3.65vw, 76px); overflow-wrap: anywhere }
-.school .primary { align-self: start; margin-top: 2rem }
+.crumb { margin: 1rem 0; display: flex; flex-wrap: wrap; gap: 0 .45em; align-items: center }
+.school h1 { font-size: clamp(2.25rem, 3.65vw, 4.75rem); overflow-wrap: anywhere }
+.school .primary { align-self: start; margin-top: 1.5rem; padding-inline: 1.1em }
 .school .picture > :is(img,canvas) { width: 100%; aspect-ratio: 1; display: block }
-figcaption { display: flex; gap: 1em; margin-top: 1rem }
-figcaption a { color: var(--ink); min-width: 24px }
-.gallery { margin-top: 3rem; grid-template-columns: 1fr 3fr; align-items: end }
+figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: .3em 1em; margin-top: .55rem }
+figcaption a { color: var(--ink); justify-content: center }
+.gallery { margin-top: 3rem; grid-template-columns: minmax(0,1fr) minmax(0,3fr); align-items: end }
 .gallery img { width: 100%; display: block }
 .gallery .tile { align-self: center; grid-row: span 2 }
 .gallery .strip { grid-column: 1/-1 }
@@ -259,15 +337,12 @@ figcaption a { color: var(--ink); min-width: 24px }
 @media (max-width: 1420px) {
   .side header .dev { display: none }
   .side { padding-right: 3vw }
-  .words span { padding-inline: .8em }
-  #actions button { padding-inline: .75em }
+  #actions { font-size: .92rem }
 }
 @media (max-width: 1100px) {
   .brand { font-size: 1.35rem }
   .side { padding-inline: 3vw }
-  #colors-row { grid-template-columns: repeat(5, minmax(0,1fr)) }
   .cards { grid-template-columns: repeat(3, minmax(0,1fr)) }
-  #actions #link { flex-basis: 100% }
   #visions { grid-template-columns: repeat(3,minmax(0,1fr)) }
 }
 @media (max-width: 820px) {
@@ -279,37 +354,34 @@ figcaption a { color: var(--ink); min-width: 24px }
   header nav { font-size: .93rem; gap: 1rem }
   header .dev { display: none }
   .intro { margin-top: 1.1rem }
-  h1 { font-size: min(12vw, 64px) }
+  h1 { font-size: clamp(2.6rem, 12vw, 4rem) }
   .lead { font-size: 1rem }
   .active .intro { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
   .active .entry { margin-top: 1rem }
   .entry { margin-bottom: 0 }
-  #name { font-size: min(12vw,60px) }
+  #name { font-size: clamp(2.5rem, 12vw, 3.75rem) }
   #editor .picture { margin-top: 1.6rem }
   .picture { position: relative }
   #shirt svg { position: static }
   #settings { order: 1; margin-top: 1.8rem }
-  .groups { justify-content: start; gap: 1.3rem 2.4rem }
-  .words span { padding-inline: 1.1em }
-  #actions #download { flex: 2 0 auto }
-  #png { flex: 1 0 auto }
+  .groups { justify-content: space-between; gap: 1rem }
   #why { margin-top: var(--space) }
   .story { padding: 0 var(--gutter) var(--space) }
   #shirt { padding: 3rem var(--gutter) }
   #shirt svg { margin-top: 1.5rem }
-  #map { grid-template-columns: repeat(4, minmax(0,1fr)) }
   .how ol, .faq, .faq dl, #project { grid-template-columns: 100% }
   #project { gap: 1.1rem }
   #project h3 { margin-top: 1em }
   .band { aspect-ratio: 9; background-size: 200% auto }
   .cards { grid-template-columns: repeat(2,minmax(0,1fr)) }
   .gallery { grid-template-columns: 100% }
-  .gallery .tile { max-width: 16rem }
+  .gallery .tile { max-width: 22rem }
 }
 @media (max-width: 560px) {
   .brand { font-size: 1.33rem; gap: .18em }
-  #map { grid-template-columns: repeat(3, minmax(0,1fr)) }
-  #map img { width: 88% }
+  .groups > div { width: 100% }
+  .icons { display: grid; grid-template-columns: repeat(5,44px); justify-content: space-between }
+  .sliders { gap: .8rem 1rem }
   #visions { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2rem .8rem }
   .cards { grid-template-columns: 100% }
   footer a:first-child, footer a:last-child { width: 100% }
@@ -319,4 +391,18 @@ figcaption a { color: var(--ink); min-width: 24px }
   .brand { font-size: 1.15rem }
   header nav { gap: .7rem; font-size: .85rem }
   .sliders { gap: 1rem }
+}
+
+@media (width < 436px) {
+  #colors-row { margin-inline: calc(-1 * var(--gutter)) }
+  #colors-row > * { padding-inline: 7px }
+  #colors-row > :first-child { padding-left: 9px }
+  #colors-row > :last-child { padding-right: 11px }
+}
+@media (width < 380px), (820px < width < 1000px) {
+  #actions { font-size: .85rem; gap: 5px }
+  #actions button { padding-inline: .16em }
+}
+@container (width < 20em) {
+  #actions { grid-template-columns: 1fr }
 }

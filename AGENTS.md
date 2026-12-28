@@ -49,7 +49,9 @@ Use `.codex/skills` for the work in hand. Use `modern-csharp` for C#, `tunit` fo
 
 ## Design Rules
 
-- The map always shows Ukraine in its internationally recognized borders, with Crimea.
+- The map always shows Ukraine in its internationally recognized borders, with Crimea. Prerender one coordinate-driven map for the generator and school index. Keep the land visible, labels transparent and leaders clear of one another and of tiles and labels. Keep schools without a single location separate.
+- Pair every pin with its tile for keyboard, pointer and touch input. Keep targets at least 44 px, map tiles at least 56 px and map labels at least 12 px. Check the wide atlas and the narrow map and grid when adding schools.
+- Use one spacing rhythm between sections. Keep commands copyable on one line and wrap only between complete options with their values.
 - One text, one language. Keep every story, caption, tooltip and document in its chosen language. English uses transliterated motif names with their meanings and no Cyrillic. Ukrainian uses Ukrainian motif names and decimal commas. Preserve user input, Vizerunok, school keys, commands, links, color values and standard names. Language links may use their own names. Keep cited titles as published in the English guide.
 - Choose Ukrainian for names containing a Cyrillic letter and English otherwise, unless a language is specified. The site uses the page language for the story, download and command. Test every school, style, figure, shape and theme in both languages.
 - Keep the school count divisible by four so the site can frame all four sides equally.

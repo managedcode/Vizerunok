@@ -8,7 +8,7 @@ namespace Prerender;
 
 internal sealed record Motif(string Name, string Description);
 internal sealed record Example(string Name, string Theme, string School, string Src);
-internal sealed record Tradition(School Data, string Label, Motif[] Motifs, string[] Palette)
+internal sealed record Tradition(School Data, string Label, Motif[] Motifs, string[] Palette, string PinColor)
 {
     public string Key => Data.Key;
 }
@@ -112,7 +112,7 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
                     m.GetProperty("description").GetProperty(Lang).GetString()!)).ToArray();
 
             // The approved border uses the same seed in both languages.
-            Picture($"schools/{key}", "Леся", PatternShape.Tile, key);
+            var tile = Picture($"schools/{key}", "Леся", PatternShape.Tile, key);
             var path = $"pictures/{key}/";
             Picture(path + "cover", label, PatternShape.Cover, key);
             Picture(path + "tile", label, PatternShape.Tile, key);
@@ -120,7 +120,10 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
             Picture(path + "strip", label, PatternShape.Strip, key);
             Picture(path + "badge", label, PatternShape.Tile, key, badge: true);
             var sample = PatternGenerator.Generate(key, new PatternOptions { Shape = PatternShape.Cover, School = key });
-            schools.Add(new(data, label, motifs, Colors(sample.Svg)));
+            // Use the tile's ground color unless it is very light, then use its first contrasting thread.
+            var colors = Colors(tile.Svg);
+            var pin = colors.FirstOrDefault(c => Convert.FromHexString(c[1..]).Min() < 150) ?? colors[0];
+            schools.Add(new(data, label, motifs, Colors(sample.Svg), pin));
         }
     }
 
