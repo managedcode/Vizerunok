@@ -16,6 +16,16 @@ public enum PatternShape
     Strip,
 }
 
+/// <summary>How close a pattern stays to the handmade original.</summary>
+public enum PatternStyle
+{
+    /// <summary>The motifs of the school as large flat shapes that fill the whole square.</summary>
+    Abstract,
+
+    /// <summary>Close to real embroidery, weaving, or painting: fine lines, small stitches, and borders.</summary>
+    Natural,
+}
+
 /// <summary>The colors of a pattern.</summary>
 public enum PatternTheme
 {
@@ -24,6 +34,21 @@ public enum PatternTheme
 
     /// <summary>The violet, magenta, blue, and yellow of Managed Code and .NET.</summary>
     ManagedCode,
+
+    /// <summary>The same hues on light grounds, with fewer colors in one square.</summary>
+    ManagedCodeSoft,
+
+    /// <summary>The fires, flowers, and dark water of the Kupala night.</summary>
+    KupalaNight,
+
+    /// <summary>The blue sky above a yellow field.</summary>
+    SteppeAndSky,
+
+    /// <summary>Red and pink poppies.</summary>
+    Poppies,
+
+    /// <summary>The greens of the Carpathian forest with pink and blue flowers.</summary>
+    CarpathianForest,
 
     /// <summary>Black and white only.</summary>
     Mono,
@@ -37,6 +62,19 @@ public sealed record PatternOptions
 
     /// <summary>The composition to draw.</summary>
     public PatternShape Shape { get; init; } = PatternShape.Tile;
+
+    /// <summary>How close the pattern stays to the handmade original.</summary>
+    public PatternStyle Style { get; init; } = PatternStyle.Abstract;
+
+    /// <summary>
+    /// From 0, sharp geometry, to 1, round shapes: zigzags become waves, stars become petals, and stepped weaving gets soft edges.
+    /// </summary>
+    public double Roundness { get; init; }
+
+    /// <summary>
+    /// From 0, busy, to 1, calm: larger motifs, fewer small details, and fewer changes of color.
+    /// </summary>
+    public double Calm { get; init; }
 
     /// <summary>The colors to use when <see cref="Color"/> is not set.</summary>
     public PatternTheme Theme { get; init; } = PatternTheme.Traditional;

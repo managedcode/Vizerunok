@@ -25,7 +25,14 @@ public static class Schools
 
     private static School Stub(string key, string english, string ukrainian) => new()
     {
-        Key = key, Title = new(english, ukrainian), Place = new("", ""), Technique = new("", ""), Colors = new("", ""),
-        Story = new("", ""), Latitude = 0, Longitude = 0, Sources = [],
+        Key = key,
+        Title = new(english, ukrainian),
+        Place = new("", ""),
+        Technique = new("", ""),
+        Colors = new("", ""),
+        Story = new("", ""),
+        Latitude = 0,
+        Longitude = 0,
+        Sources = [],
     };
 }

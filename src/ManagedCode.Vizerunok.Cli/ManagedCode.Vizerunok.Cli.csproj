@@ -2,7 +2,7 @@
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <PackAsTool>true</PackAsTool>
-    <PackageId>vizerunok</PackageId>
+    <PackageId>Vizerunok</PackageId>
     <ToolCommandName>vizerunok</ToolCommandName>
     <RollForward>Major</RollForward>
     <Description>Draw Ukrainian folk patterns and badges from names, with a story for every SVG.</Description>
