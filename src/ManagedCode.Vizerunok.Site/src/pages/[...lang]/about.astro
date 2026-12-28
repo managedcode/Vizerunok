@@ -4,20 +4,28 @@ import Page from "../../layouts/Page.astro";
 
 export const getStaticPaths = languages;
 const { lang } = Astro.props;
-const { t, brand, social, historical, modern, page, tile, find, home, plural, schools } = edition(lang);
+const { t, brand, social, historical, modern, page, tile, home, plural, schools } = edition(lang);
 const name = t("How we check ornaments", "Як ми перевіряємо орнаменти");
-const lead = t("Two groups, one rule for each, and a source for every statement. Here is how to read the pages of the atlas.",
-  "Дві групи, своє правило для кожної й джерело до кожного твердження. Ось як читати сторінки атласу.");
+const lead = t("Every ornament has a page with a source for every statement. Here is what gets into the atlas and how to read its evidence.",
+  "Кожен орнамент має сторінку з джерелом до кожного твердження. Ось що потрапляє до атласу і як читати його докази.");
 const all = schools.flatMap(s => s.motifs);
 const count = (kind: string) => all.filter(m => m.kind === kind).length;
-const strip = (list: any[]) => list.map(s => s.key);
-const pick = (keys: string[], n: number) => strip(keys.map(find).filter(Boolean)).slice(0, n);
-const old = pick(["volyn", "krolevets", "kosiv", "borshchiv", "lizhnyk", "putyla"], 5), fresh = strip(modern).slice(0, 5);
+const five = (list: any[]) => list.filter((_, i) => i % Math.max(1, Math.floor(list.length / 5)) === 0).slice(0, 5);
+const recorded = historical.filter(s => s.recorded);
+// What kind of evidence an ornament rests on.
+const groups = [
+  [historical.filter(s => !s.recorded), ...Array(3).fill(t("with old evidence", "з давнім доказом")),
+    t("A dated museum object, a field drawing or a book from before 1950 shows the ornament.", "Орнамент показує датована музейна річ, польова замальовка або книжка до 1950 року.")],
+  [recorded, t("recorded later", "записаний пізніше"), t("recorded later", "записані пізніше"), t("recorded later", "записаних пізніше"),
+    t("A folk tradition that researchers, museums or masters described after 1950. The page says when it was written down and by whom.", "Народна традиція, яку дослідники, музеї чи майстри описали після 1950 року. На сторінці сказано, хто й коли її записав.")],
+  [modern, t("modern", "сучасний"), t("modern", "сучасні"), t("modern", "сучасних"),
+    t("A new drawing with an author, a year, a place and the thing it grew from. On its picture stands the word “Modern”.", "Новий малюнок з автором, роком, місцем і тим, з чого він виріс. На картинці стоїть слово «Сучасний».")],
+].filter(([list]) => list.length);
 
 const rules = [
-  [t("It repeats", "Він повторюється"), t("An ornament is a set of motifs that people used again and again. A single picture does not count.", "Орнамент — це набір мотивів, які вживали знову й знову. Окрема картина сюди не входить.")],
+  [t("It repeats", "Він повторюється"), t("An ornament is a set of motifs that people used again and again. A single painting does not count.", "Орнамент — це набір мотивів, які вживали знову й знову. Окрема картина сюди не входить.")],
   [t("It adorned things", "Ним оздоблювали речі"), t("Shirts, towels, carpets, kerchiefs, pottery, wood, brass, Easter eggs, the walls of houses.", "Сорочки, рушники, килими, хустки, посуд, дерево, мосяж, писанки, стіни хат.")],
-  [t("There is evidence from before 1950", "Є доказ до 1950 року"), t("A dated museum object, a field drawing or a publication. Memories written down later are not enough.", "Датована музейна річ, польова замальовка або публікація. Самих пізніших спогадів замало.")],
+  [t("There is evidence", "Є доказ"), t("A museum object, a book, a study or an article that can be opened. The page names it.", "Музейна річ, книжка, дослідження чи стаття, яку можна відкрити. На сторінці її названо.")],
   [t("The place is known", "Відоме місце"), t("A village, a district or a region that the source itself names.", "Село, повіт чи край, які називає саме джерело.")],
 ];
 const reading = [
@@ -25,8 +33,8 @@ const reading = [
     `${count("transcription")} ${plural(count("transcription"), "", "мотив повторює", "мотиви повторюють", "мотивів повторюють")} конкретну річ або таблицю. На сторінці вказано музей, номер і дату. На деяких світлинах видно плями кольору, але не полічити кожного стібка, тому найдрібніші деталі наші.`)],
   [t("Our own drawing after the source", "Наш вільний малюнок за джерелом"), t(`${count("interpretation")} motifs are our own version of what a source describes or shows. We say so under each of them.`,
     `${count("interpretation")} ${plural(count("interpretation"), "", "мотив є", "мотиви є", "мотивів є")} нашою версією того, що описує або показує джерело. Під кожним так і написано.`)],
-  [t("Drawn for Vizerunok", "Намальовано для Візерунка"), t(`${count("original")} motifs of the modern group are new. The link under them leads to the plant, the place or the building they show.`,
-    `${count("original")} ${plural(count("original"), "", "мотив", "мотиви", "мотивів")} сучасної групи створено з нуля. Посилання під ними веде до рослини, місця чи будівлі, яку зображено.`)],
+  [t("Drawn for Vizerunok", "Намальовано для Візерунка"), t(`${count("original")} motifs of the modern ornaments are new. The link under them leads to the plant, the place or the building they show.`,
+    `${count("original")} ${plural(count("original"), "", "мотив", "мотиви", "мотивів")} сучасних орнаментів створено з нуля. Посилання під ними веде до рослини, місця чи будівлі, яку зображено.`)],
   [t("The oldest evidence", "Найдавніший доказ"), t("This is the oldest object or publication that we found. The custom itself may be older. The year when a craft entered a heritage register only tells when it was recognised.",
     "Це найдавніша річ або публікація, яку ми знайшли. Сам звичай може бути старшим. Рік внесення до реєстру спадщини говорить лише про визнання.")],
   [t("The place", "Місце"), t("A museum may have collected a thing far from the workshop where it was made. When the source tells them apart, so do we.",
@@ -40,21 +48,16 @@ const schema = (url: string, image: string) => ({ "@type": "AboutPage", name, ur
 <Page {lang} path="about/" title={`${name} | ${brand}`} description={lead} social={social["about/"]} {schema}>
   <section class="page-top wrap"><h1>{name}</h1><p class="lead">{lead}</p></section>
   <section class="groups wrap" id="groups">
-    <div>
-      <div class="strip">{old.map(key => <a href={page(key)}><img src={tile(key)} alt={find(key).title} width="180" height="180"></a>)}</div>
-      <h2>{t(`${historical.length} historical`, `${historical.length} ${plural(historical.length, "", "історичний", "історичні", "історичних")}`)}</h2>
-      <p>{t("People of a certain place made these ornaments, and an object or a book from before 1950 proves it. A name chooses only from this group.",
-        "Ці орнаменти робили люди в певній місцевості, і це доводить річ або книжка до 1950 року. До імені конструктор добирає візерунок лише звідси.")}</p>
-    </div>
-    <div>
-      <div class="strip round">{fresh.map(key => <a href={page(key)}><img src={tile(key)} alt={find(key).title} width="180" height="180"></a>)}</div>
-      <h2>{t(`${modern.length} modern`, `${modern.length} ${plural(modern.length, "", "сучасний", "сучасні", "сучасних")}`)}</h2>
-      <p>{t("New drawings with an author, a year, a place and the thing they grew from. The page also says why we may publish them. They never pass for old ones.",
-        "Нові малюнки з автором, роком, місцем і тим, з чого вони виросли. На сторінці сказано й те, чому ми маємо право їх показувати. За старовинні ми їх не видаємо.")}</p>
-    </div>
+    {groups.map(([list, one, few, many, text]) => (
+      <div>
+        <div class="strip">{five(list).map(school => <a href={page(school.key)}><img src={tile(school.key)} alt={school.title} width="180" height="180"></a>)}</div>
+        <h2>{list.length} {plural(list.length, one, one, few, many)}</h2>
+        <p>{text}</p>
+      </div>
+    ))}
   </section>
   <section class="rules" id="rules"><div class="wrap">
-    <h2>{t("What gets into the historical group", "Що потрапляє до історичних")}</h2>
+    <h2>{t("What gets into the atlas", "Що потрапляє до атласу")}</h2>
     <ol>{rules.map(([title, text]) => <li><h3>{title}</h3><p>{text}</p></li>)}</ol>
   </div></section>
   <section class="reading wrap" id="interpretation">

@@ -1,8 +1,822 @@
 {
-  "krolevets": {
-    "wedding": {
-      "uk": "Ідучи кликати на весілля, наречена й дружка підперізувалися червоними рушниками.",
-      "en": "When they went to invite guests to the wedding, the bride and her maid girded themselves with red rushnyky."
-    }
+ "azov-greek": {
+  "wedding": {
+   "uk": "В урумських селах перед весіллям розвішували придане нареченої, зокрема рушники.",
+   "en": "In Urum villages the bride’s dowry, towels included, was hung up for show before the wedding.",
+   "url": "https://ponomaryova.org/wp-content/uploads/2022/10/dysertacziya.-greky-pryazovya.pdf#page=266",
+   "source": {
+    "uk": "Греки Приазов’я (дисертація)",
+    "en": "Greeks of the Azov region (dissertation)"
+   }
   }
+ },
+ "bereg": {
+  "wedding": {
+   "uk": "У посагу березької нареченої було щонайменше 24 смугасті рушники.",
+   "en": "A Bereg bride’s dowry held at least 24 striped towels.",
+   "url": "https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/",
+   "source": {
+    "uk": "Березьке ткацтво і музей у Великих Берегах",
+    "en": "Bereg weaving and the museum in Velyki Berehy"
+   }
+  },
+  "feast": {
+   "uk": "На Великдень католики накривали таким рушником кошик з освяченою їжею.",
+   "en": "At Easter Catholics covered the basket of blessed food with such a towel.",
+   "url": "https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/",
+   "source": {
+    "uk": "Музей текстилю імені Каталін Полоні та березького ткацтва",
+    "en": "Katalin Polónyi Museum of Textiles and Bereg weaving"
+   }
+  },
+  "rite": {
+   "uk": "Той самий узор із розмарином ткали й на траурній скатертині.",
+   "en": "The same rosemary pattern was also woven on the mourning tablecloth.",
+   "url": "https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/",
+   "source": {
+    "uk": "Музей текстилю імені Каталін Полоні та березького ткацтва",
+    "en": "Katalin Polónyi Museum of Textiles and Bereg weaving"
+   }
+  }
+ },
+ "boiko": {
+  "feast": {
+   "uk": "Бойкині прикрашали вишивкою святкові спідниці з домотканого полотна.",
+   "en": "Boiko women embroidered their festive skirts of homespun linen.",
+   "url": "https://nz.lviv.ua/archiv/2009-5-6/25.pdf#page=7",
+   "source": {
+    "uk": "Л. Семчук. Вишивка в народному одязі Рожнятівщини та Долинщини",
+    "en": "L. Semchuk. On embroidery in folk clothes of Rozhniativ and Dolyna regions"
+   }
+  }
+ },
+ "borshchiv": {
+  "wedding": {
+   "uk": "Деякі борщівські сорочки вдягали раз у житті, наприклад на весілля.",
+   "en": "Some Borshchiv shirts were worn once in a lifetime, for example at a wedding.",
+   "url": "https://www.radiosvoboda.org/a/festyval-borshchivska-vyshyvanka/29481976.html",
+   "source": {
+    "uk": "Борщівська вишиванка. Радіо Свобода",
+    "en": "The Borshchiv embroidered shirt. Radio Liberty"
+   }
+  },
+  "feast": {
+   "uk": "Давню борщівську сорочку господиня вбирає лише на великі свята.",
+   "en": "The owner of an old Borshchiv shirt wears it only on great feasts.",
+   "url": "https://www.radiosvoboda.org/a/festyval-borshchivska-vyshyvanka/29481976.html",
+   "source": {
+    "uk": "Борщівська вишиванка. Радіо Свобода",
+    "en": "The Borshchiv embroidered shirt. Radio Liberty"
+   }
+  },
+  "rite": {
+   "uk": "На Борщівщині шили й сорочки на смерть, у яких мали поховати людину.",
+   "en": "In the Borshchiv area shirts were also sewn for death, to bury a person in.",
+   "url": "https://www.radiosvoboda.org/a/festyval-borshchivska-vyshyvanka/29481976.html",
+   "source": {
+    "uk": "Борщівська вишиванка. Радіо Свобода",
+    "en": "The Borshchiv embroidered shirt. Radio Liberty"
+   }
+  }
+ },
+ "bubnivka": {
+  "feast": {
+   "uk": "У Бубнівці робили великі миски для різдвяної куті.",
+   "en": "Potters in Bubnivka made large bowls for the Christmas kutia.",
+   "url": "https://rivisteclueb.it/index.php/etnoantropologia/article/download/320/508?inline=1",
+   "source": {
+    "uk": "Г. Івашків. Народна кераміка в календарних обрядах українців",
+    "en": "H. Ivashkiv. Folk earthenware in the calendar rituals of the Ukrainians"
+   }
+  }
+ },
+ "dybyntsi": {
+  "feast": {
+   "uk": "У Дибинцях розписували і святковий посуд.",
+   "en": "Dybyntsi potters painted dishes for feasts too.",
+   "url": "http://icr.org.ua/wp-content/uploads/2025/07/UK30.pdf",
+   "source": {
+    "uk": "Дибинецька кераміка в художній культурі України ХІХ – ХХ століть",
+    "en": "Dybyntsi pottery in the artistic culture of Ukraine of the 19th and 20th centuries"
+   }
+  }
+ },
+ "gagauz": {
+  "wedding": {
+   "uk": "Найбільші килими готували в посаг, на них могли виткати імена подружжя.",
+   "en": "The largest carpets were made for the dowry, sometimes with the names of the couple.",
+   "url": "https://dspace.onu.edu.ua/server/api/core/bitstreams/378621ba-8a80-471f-abd7-b8a786dba36d/content",
+   "source": {
+    "uk": "Ткацькі вироби гагаузів: орнаментика та функціональне призначення",
+    "en": "Gagauz woven goods: ornament and purpose"
+   }
+  }
+ },
+ "horodok": {
+  "feast": {
+   "uk": "На святкових городоцьких сорочках переважав соковитий червоний колір.",
+   "en": "Rich red prevailed on the festive shirts of Horodok.",
+   "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf#page=4",
+   "source": {
+    "uk": "Т. Куцир. Городоцький осередок народної вишивки",
+    "en": "T. Kutsyr. The Horodok centre of folk embroidery"
+   }
+  }
+ },
+ "hutsul": {
+  "wedding": {
+   "uk": "Узори «княгиньки» на Косівщині вишивали на весілля.",
+   "en": "In the Kosiv area patterns called “kniahynky” were embroidered for weddings.",
+   "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641",
+   "source": {
+    "uk": "Українські вишиванки: орнаменти й символи за регіонами. ZAXID.NET",
+    "en": "Ukrainian embroidered shirts: ornaments and symbols by region. ZAXID.NET"
+   }
+  },
+  "feast": {
+   "uk": "У Косівському районі носили святкові сорочки «рукавівки».",
+   "en": "Festive shirts called “rukavivky” were worn in Kosiv district.",
+   "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C",
+   "source": {
+    "uk": "Низь. Вікіпедія",
+    "en": "Nyz embroidery. Ukrainian Wikipedia"
+   }
+  },
+  "rite": {
+   "uk": "Гуцулку ховали в тому самому вбранні, у якому вона вінчалася.",
+   "en": "A Hutsul woman was buried in the same clothes she had been married in.",
+   "url": "https://www.ukrinform.ua/rubric-regions/2735961-sorocka-najblizca-do-tila-gucula.html",
+   "source": {
+    "uk": "Сорочка, найближча до тіла гуцула. Укрінформ",
+    "en": "The shirt closest to a Hutsul’s body. Ukrinform"
+   }
+  }
+ },
+ "hutsul-pysanka": {
+  "feast": {
+   "uk": "У Космачі писанки святять на Великдень, а потім дарують рідним і друзям.",
+   "en": "In Kosmach pysanky are blessed at Easter and then given to family and friends.",
+   "url": "https://www.radiosvoboda.org/a/1609706.html",
+   "source": {
+    "uk": "Писанка: символ Христового Воскресіння і оберіг. Радіо Свобода",
+    "en": "The pysanka: a symbol of the Resurrection and a protective charm. Radio Liberty"
+   }
+  },
+  "rite": {
+   "uk": "У поминальну суботу після Великодня біля могил рідних дають людям писанку й паску.",
+   "en": "On the memorial Saturday after Easter families give people a pysanka and Easter bread by the graves.",
+   "url": "https://authenticukraine.com.ua/blog/tradicia-guculskoi-pisanki",
+   "source": {
+    "uk": "Традиція гуцульської писанки. Автентична Україна",
+    "en": "The Hutsul pysanka tradition. Authentic Ukraine"
+   }
+  }
+ },
+ "ikanycha": {
+  "feast": {
+   "uk": "На Великдень греки Надазов’я христосувалися писанками.",
+   "en": "At Easter the Azov Greeks exchanged pysanky with the Easter greeting.",
+   "url": "https://ponomaryova.org/wp-content/uploads/2022/10/dysertacziya.-greky-pryazovya.pdf#page=237",
+   "source": {
+    "uk": "Греки Приазов’я (дисертація)",
+    "en": "Greeks of the Azov region (dissertation)"
+   }
+  }
+ },
+ "kamin-rushnyk": {
+  "rite": {
+   "uk": "Рушник із Ворокомлого в музейному записі названо обрядовим.",
+   "en": "The museum record calls the towel from Vorokomle a ritual one.",
+   "url": "https://kyiv.ua.museum-digital.org/object/2312?navlang=uk",
+   "source": {
+    "uk": "Рушник тканий КВС0232, колекція «Відкрита скриня»",
+    "en": "Woven Towel KVS0232, Open Chest Collection"
+   }
+  }
+ },
+ "kosiv": {
+  "feast": {
+   "uk": "Пістинський гончар Петро Кошак робив свічники-трійці на Водохреще.",
+   "en": "The Pistyn potter Petro Koshak made triple candlesticks for Epiphany.",
+   "url": "https://rivisteclueb.it/index.php/etnoantropologia/article/download/320/508?inline=1",
+   "source": {
+    "uk": "Г. Івашків. Народна кераміка в календарних обрядах українців",
+    "en": "H. Ivashkiv. Folk earthenware in the calendar rituals of the Ukrainians"
+   }
+  },
+  "rite": {
+   "uk": "Косівський гончар Олекса Бахматюк робив для церкви миски, чаші й глечики на свячену воду.",
+   "en": "The Kosiv potter Oleksa Bakhmatiuk made bowls, chalices and holy water jugs for the church.",
+   "url": "https://nz.lviv.ua/archiv/2012-3/10.pdf#page=13",
+   "source": {
+    "uk": "А. Колупаєва. До історії церковно-обрядової кераміки в Україні",
+    "en": "A. Kolupaieva. On the history of church ritual ceramics in Ukraine"
+   }
+  }
+ },
+ "kots": {
+  "wedding": {
+   "uk": "Харківські коци використовували під час весіль.",
+   "en": "Kharkiv kots rugs were used at weddings.",
+   "url": "https://museum.kh.ua/doslidzhennia/publikatsii/481/",
+   "source": {
+    "uk": "Розвиток коцарства на Харківщині. Харківський історичний музей",
+    "en": "The kots craft in Kharkiv region. Kharkiv Historical Museum"
+   }
+  },
+  "rite": {
+   "uk": "Маленькі коци взимку брали на богослужіння.",
+   "en": "Small kots rugs were taken to church services in winter.",
+   "url": "https://museum.kh.ua/doslidzhennia/publikatsii/481/",
+   "source": {
+    "uk": "Розвиток коцарства на Харківщині. Харківський історичний музей",
+    "en": "The kots craft in Kharkiv region. Kharkiv Historical Museum"
+   }
+  }
+ },
+ "krolevets": {
+  "wedding": {
+   "uk": "Наречена підперізувалася кролевецьким рушником, ним перев’язували й сватів.",
+   "en": "The bride girded herself with a Krolevets towel, and matchmakers were tied with one too.",
+   "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8",
+   "source": {
+    "uk": "Кролевецькі рушники. Вікіпедія",
+    "en": "Krolevets towels. Ukrainian Wikipedia"
+   }
+  }
+ },
+ "kryvulka": {
+  "wedding": {
+   "uk": "Сьогодні до білого весільного вбрання роблять білу кривульку.",
+   "en": "Today a white kryvulka is made to go with a white wedding dress.",
+   "url": "https://nz.lviv.ua/archiv/2024-4/26.pdf#page=2",
+   "source": {
+    "uk": "Лемківська «кривулька». Народознавчі зошити, 2024",
+    "en": "The Lemko “kryvulka”. The Ethnology Notebooks, 2024"
+   }
+  },
+  "feast": {
+   "uk": "До середини XX століття кривульку носили з урочистим вбранням.",
+   "en": "Until the mid-20th century the kryvulka was worn with ceremonial dress.",
+   "url": "https://uk.wikipedia.org/wiki/%D2%90%D0%B5%D1%80%D0%B4%D0%B0%D0%BD",
+   "source": {
+    "uk": "Ґердан. Вікіпедія",
+    "en": "Gerdan. Ukrainian Wikipedia"
+   }
+  },
+  "rite": {
+   "uk": "Для траурних подій роблять кривульки на чорному тлі.",
+   "en": "For mourning, kryvulka collars are made on a black ground.",
+   "url": "https://nz.lviv.ua/archiv/2024-4/26.pdf#page=2",
+   "source": {
+    "uk": "Лемківська «кривулька». Народознавчі зошити, 2024",
+    "en": "The Lemko “kryvulka”. The Ethnology Notebooks, 2024"
+   }
+  }
+ },
+ "kylym": {
+  "wedding": {
+   "uk": "На Полтавщині молодята давали обітницю, стоячи на шлюбному килимі.",
+   "en": "In Poltava region the couple made their vows standing on a wedding carpet.",
+   "url": "https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf#page=79",
+   "source": {
+    "uk": "Є. Харковина. Мистецтво килимарства Полтавщини (дисертація)",
+    "en": "Ye. Kharkovyna. The art of carpet weaving in Poltava region (dissertation)"
+   }
+  },
+  "rite": {
+   "uk": "У XVIII–XIX століттях вузькими довгими килимами накривали труну.",
+   "en": "In the 18th and 19th centuries long narrow carpets covered the coffin.",
+   "url": "https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf#page=79",
+   "source": {
+    "uk": "Є. Харковина. Мистецтво килимарства Полтавщини (дисертація)",
+    "en": "Ye. Kharkovyna. The art of carpet weaving in Poltava region (dissertation)"
+   }
+  }
+ },
+ "lemko": {
+  "feast": {
+   "uk": "Лемківські писанки дарували на Великдень.",
+   "en": "Lemko pysanky were given as gifts at Easter.",
+   "url": "https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html",
+   "source": {
+    "uk": "Лемківська писанка: просто, швидко і стильно. Укрінформ",
+    "en": "The Lemko pysanka: simple, quick and stylish. Ukrinform"
+   }
+  }
+ },
+ "lizhnyk": {
+  "wedding": {
+   "uk": "Ліжники давали нареченій у посаг і стелили молодятам під ноги.",
+   "en": "Lizhnyky went into the bride’s dowry and were laid under the couple’s feet.",
+   "url": "https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html",
+   "source": {
+    "uk": "Гуцульські ліжники, які пасують до зимових свят. Укрінформ",
+    "en": "Hutsul lizhnyky that suit the winter holidays. Ukrinform"
+   }
+  },
+  "rite": {
+   "uk": "Ліжники донедавна використовували і в похоронних обрядах.",
+   "en": "Until recently lizhnyky were also used in funeral rites.",
+   "url": "https://nz.lviv.ua/archiv/2018-5/6.pdf#page=3",
+   "source": {
+    "uk": "О. Никорак. Традиції українського народного ліжникарства",
+    "en": "O. Nykorak. Traditions of Ukrainian folk lizhnyk weaving"
+   }
+  }
+ },
+ "mosiazh": {
+  "feast": {
+   "uk": "Оздоблені мосяжем череси, табівки й топірці належали до святкового вбрання гуцулів.",
+   "en": "Brass-trimmed belts, bags and small axes belonged to Hutsul festive dress.",
+   "url": "https://esu.com.ua/article-69400",
+   "source": {
+    "uk": "Мосяжництво. Енциклопедія Сучасної України",
+    "en": "Brasswork. Encyclopedia of Modern Ukraine"
+   }
+  }
+ },
+ "mykolaiv": {
+  "rite": {
+   "uk": "Музей позначає білий рушник із Вознесенського повіту словом «обрядове».",
+   "en": "The museum tags a white towel from Voznesensk povit as ritual.",
+   "url": "https://kyiv.ua.museum-digital.org/object/1588",
+   "source": {
+    "uk": "Рушник вишитий КВС1085. Відкрита скриня",
+    "en": "Embroidered towel KVS1085. Vidkryta Skrynia collection"
+   }
+  }
+ },
+ "obukhiv": {
+  "wedding": {
+   "uk": "За описом міністерства, на такі рушники ставали молодята. Археологічний музей області вважає цей ужиток недоведеним.",
+   "en": "The ministry writes that newlyweds stood on such towels. The archaeological museum of the oblast considers this use unproven.",
+   "url": "https://mincult.gov.ua/news/vidteper-obuhivskyj-shytyj-rushnyk-sered-elementiv-nematerialnoyi-kulturnoyi-spadshhyny-ukrayiny/",
+   "source": {
+    "uk": "Відтепер Обухівський «шитий» рушник серед елементів нематеріальної культурної спадщини України",
+    "en": "The Obukhiv Stitched Towel Joins the Intangible Cultural Heritage of Ukraine"
+   }
+  }
+ },
+ "opillia": {
+  "feast": {
+   "uk": "Нову сорочку дівчата ховали до Великодня.",
+   "en": "Girls kept a new shirt hidden until Easter.",
+   "url": "https://nz.lviv.ua/archiv/2017-6/13.pdf",
+   "source": {
+    "uk": "Компоненти народного жіночого вбрання Опілля: матеріали, техніки, конструктивні вирішення (кінця ХІХ — першої пол. ХХ ст.)",
+    "en": "Parts of women’s folk dress in Opillia: materials, techniques and cut, late 19th to first half of the 20th century"
+   }
+  },
+  "wedding": {
+   "uk": "Весільну сорочку шили суцільною на всю довжину.",
+   "en": "The wedding shirt was cut in one piece for its whole length.",
+   "url": "https://nz.lviv.ua/archiv/2017-6/13.pdf",
+   "source": {
+    "uk": "Компоненти народного жіночого вбрання Опілля: матеріали, техніки, конструктивні вирішення (кінця ХІХ — першої пол. ХХ ст.)",
+    "en": "Parts of women’s folk dress in Opillia: materials, techniques and cut, late 19th to first half of the 20th century"
+   }
+  },
+  "rite": {
+   "uk": "Так само шили сорочку «на смерть».",
+   "en": "The shirt kept for one’s burial was cut in the same way.",
+   "url": "https://nz.lviv.ua/archiv/2017-6/13.pdf",
+   "source": {
+    "uk": "Компоненти народного жіночого вбрання Опілля: матеріали, техніки, конструктивні вирішення (кінця ХІХ — першої пол. ХХ ст.)",
+    "en": "Parts of women’s folk dress in Opillia: materials, techniques and cut, late 19th to first half of the 20th century"
+   }
+  }
+ },
+ "opishnia": {
+  "feast": {
+   "uk": "В Опішні робили посудини для свяченої води на Водохреще.",
+   "en": "Potters in Opishnia made vessels for holy water at Epiphany.",
+   "url": "https://rivisteclueb.it/index.php/etnoantropologia/article/download/320/508?inline=1",
+   "source": {
+    "uk": "Г. Івашків. Народна кераміка в календарних обрядах українців",
+    "en": "H. Ivashkiv. Folk earthenware in the calendar rituals of the Ukrainians"
+   }
+  },
+  "rite": {
+   "uk": "У 1920-х роках опішненські гончарі робили на замовлення керамічні хрести й чаші.",
+   "en": "In the 1920s Opishnia potters made ceramic crosses and chalices to order.",
+   "url": "https://nz.lviv.ua/archiv/2012-3/10.pdf#page=16",
+   "source": {
+    "uk": "А. Колупаєва. До історії церковно-обрядової кераміки в Україні",
+    "en": "A. Kolupaieva. On the history of church ritual ceramics in Ukraine"
+   }
+  }
+ },
+ "ornek": {
+  "wedding": {
+   "uk": "Кримськотатарська наречена дарувала нареченому вишитий кисет серед дев’яти подарунків.",
+   "en": "A Crimean Tatar bride gave the groom an embroidered pouch among nine gifts.",
+   "url": "https://www.nmiu.org/exhibits/museum/landmarks/1476",
+   "source": {
+    "uk": "Кисет. Нішан кисесі. Національний музей історії України",
+    "en": "Tobacco pouch, nishan kisesi. National Museum of the History of Ukraine"
+   }
+  }
+ },
+ "ornek-kilim": {
+  "wedding": {
+   "uk": "Килим мусив бути в приданому кожної нареченої.",
+   "en": "Every bride’s dowry had to include a kilim.",
+   "url": "https://crimeanreview.ru/wp-content/uploads/2019/12/kio_2018_2.pdf#page=181",
+   "source": {
+    "uk": "Традиционное крымскотатарское килимарство",
+    "en": "Traditional Crimean Tatar kilim weaving"
+   }
+  }
+ },
+ "panianky": {
+  "feast": {
+   "uk": "Пряники печуть раз на рік, перед Різдвом, і дарують дітям.",
+   "en": "The gingerbread is baked once a year before Christmas and given to children.",
+   "url": "https://bit.ua/2021/12/ukrayinskyj-tradytsijnyj-pryanyk-panyanka/",
+   "source": {
+    "uk": "Замість американського імбирного печива: що таке український традиційний пряник «панянка»",
+    "en": "Instead of American gingerbread: what the traditional Ukrainian “panianka” gingerbread is"
+   }
+  }
+ },
+ "pereiaslav": {
+  "wedding": {
+   "uk": "На Переяславщині дівчина перев’язувала старостів рушниками, а староста рушником зв’язував руки пари.",
+   "en": "In the Pereiaslav area the girl tied the matchmakers with towels, and a matchmaker bound the couple’s hands with one.",
+   "url": "https://proslav.info/?p=99971",
+   "source": {
+    "uk": "Як на Переяславщині готувалися до весілля. Proslav.info",
+    "en": "How people prepared for a wedding in the Pereiaslav area. Proslav.info"
+   }
+  },
+  "rite": {
+   "uk": "Рушники із зібрання заповідника «Переяслав» пов’язані з обрядами народження, життя і смерті.",
+   "en": "Towels like those in the Pereiaslav reserve were used in rites of birth, life and death.",
+   "url": "https://ukr-selianyn-ejournal.cdu.edu.ua/article/view/4449",
+   "source": {
+    "uk": "Н. Заїка. Дослідження рушників заповідника «Переяслав»",
+    "en": "N. Zaika. Research of the towel collection of the Pereiaslav reserve"
+   }
+  }
+ },
+ "petrykivka": {
+  "wedding": {
+   "uk": "Петриківським розписом укривали скрині, зокрема весільні.",
+   "en": "Petrykivka painting covered chests, wedding chests among them.",
+   "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81",
+   "source": {
+    "uk": "Петриківський розпис. Вікіпедія",
+    "en": "Petrykivka painting. Ukrainian Wikipedia"
+   }
+  },
+  "feast": {
+   "uk": "Перед великими святами стіни білили й наново розписували квітами.",
+   "en": "Before great feasts the walls were whitewashed and painted with flowers anew.",
+   "url": "https://authenticukraine.com.ua/blog/petrikivskij-rozpis",
+   "source": {
+    "uk": "Петриківський розпис. Автентична Україна",
+    "en": "Petrykivka painting. Authentic Ukraine"
+   }
+  }
+ },
+ "pistyn-sleeve": {
+  "feast": {
+   "uk": "Таку сорочку вдягали на свято.",
+   "en": "People wore such a shirt on feast days.",
+   "url": "https://vyshyvanky-kolomyya-kupyty.blogspot.com/2012/08/blog-post_7291.html",
+   "source": {
+    "uk": "Гуцульська та покутська вишивка",
+    "en": "Hutsul and Pokuttia embroidery"
+   }
+  },
+  "wedding": {
+   "uk": "Вона була і весільною.",
+   "en": "It served as a wedding shirt too.",
+   "url": "https://vyshyvanky-kolomyya-kupyty.blogspot.com/2012/08/blog-post_7291.html",
+   "source": {
+    "uk": "Гуцульська та покутська вишивка",
+    "en": "Hutsul and Pokuttia embroidery"
+   }
+  },
+  "rite": {
+   "uk": "Чорна уставка означала жалобу.",
+   "en": "A black shoulder inset meant mourning.",
+   "url": "https://vyshyvanky-kolomyya-kupyty.blogspot.com/2012/08/blog-post_7291.html",
+   "source": {
+    "uk": "Гуцульська та покутська вишивка",
+    "en": "Hutsul and Pokuttia embroidery"
+   }
+  }
+ },
+ "podil-zalavnyk": {
+  "wedding": {
+   "uk": "У Чечельнику килими ткали найчастіше у придане дочкам.",
+   "en": "In Chechelnyk carpets were mostly woven for the daughters’ dowry.",
+   "url": "https://dspace.vspu.edu.ua/items/cdb3b5ba-6878-4021-aa97-d1698d0793ab",
+   "source": {
+    "uk": "Розвиток ткацтва та килимарства у містечку Чечельник на Південно-Східному Поділлі",
+    "en": "The development of weaving and carpet making in the town of Chechelnyk in south-eastern Podillia"
+   }
+  }
+ },
+ "podillia": {
+  "wedding": {
+   "uk": "У музеї Гончара є чоловіча весільна сорочка з Клембівки.",
+   "en": "The Honchar Museum keeps a man’s wedding shirt from Klembivka.",
+   "url": "https://honchar.org.ua/collections/detail/2488",
+   "source": {
+    "uk": "Сорочка вишита весільна чоловіча КН-199. Музей Івана Гончара",
+    "en": "Man’s embroidered wedding shirt KN-199. Ivan Honchar Museum"
+   }
+  },
+  "feast": {
+   "uk": "Святкові клембівські сорочки називали «святочними», вони мали довгий рукав.",
+   "en": "Festive Klembivka shirts were called “sviatochni” and had long sleeves.",
+   "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0",
+   "source": {
+    "uk": "Клембівська сорочка. Вікіпедія",
+    "en": "The Klembivka shirt. Ukrainian Wikipedia"
+   }
+  },
+  "rite": {
+   "uk": "За словами дослідниці клембівської вишивки, жінку зазвичай ховали в її весільній сорочці.",
+   "en": "A researcher of Klembivka embroidery says a woman was usually buried in her wedding shirt.",
+   "url": "https://www.ukrinform.ua/rubric-culture/3904533-klembivska-kvitka-edina-v-sviti-arhaicna-i-prekrasna.html",
+   "source": {
+    "uk": "Клембівська квітка: єдина в світі, архаїчна і прекрасна. Укрінформ",
+    "en": "The Klembivka flower: one of a kind, archaic and beautiful. Ukrinform"
+   }
+  }
+ },
+ "podillia-pysanka": {
+  "feast": {
+   "uk": "Писанки пишуть жінки й дівчата перед Великоднем.",
+   "en": "Women and girls write pysanky before Easter.",
+   "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf",
+   "source": {
+    "uk": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+    "en": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration"
+   }
+  }
+ },
+ "polissia": {
+  "wedding": {
+   "uk": "У житомирському музеї є вишита весільна сорочка з Овруцького району.",
+   "en": "The Zhytomyr museum has an embroidered wedding shirt from Ovruch district.",
+   "url": "https://www.ukrinform.ua/rubric-culture/2460744-ukraina-visivana-vid-dnipra-do-latorici.html",
+   "source": {
+    "uk": "Україна вишивана: від Дніпра до Латориці. Укрінформ",
+    "en": "Embroidered Ukraine: from the Dnipro to the Latorytsia. Ukrinform"
+   }
+  },
+  "rite": {
+   "uk": "Одну сорочку з Ємільчинського району вишили і на весілля, і на смерть.",
+   "en": "One shirt from Yemilchyne district was embroidered both for the wedding and for burial.",
+   "url": "https://www.ukrinform.ua/rubric-culture/2460744-ukraina-visivana-vid-dnipra-do-latorici.html",
+   "source": {
+    "uk": "Україна вишивана: від Дніпра до Латориці. Укрінформ",
+    "en": "Embroidered Ukraine: from the Dnipro to the Latorytsia. Ukrinform"
+   }
+  }
+ },
+ "poltava": {
+  "wedding": {
+   "uk": "Майстер Юрій Мельничук має весільну сорочку з Лубенщини, вишиту 17 швами.",
+   "en": "The craftsman Yurii Melnychuk owns a wedding shirt from the Lubny area with 17 kinds of stitches.",
+   "url": "https://www.radiosvoboda.org/a/vyshyvanka-sorochka-ukraina-tradytsya-kultura-front/33413368.html",
+   "source": {
+    "uk": "Як обрати вишивану сорочку? Радіо Свобода",
+    "en": "How to choose an embroidered shirt. Radio Liberty"
+   }
+  }
+ },
+ "putyla": {
+  "feast": {
+   "uk": "Буковинські гуцули на свята носили уставкову сорочку, вишиту нитками.",
+   "en": "On feast days the Hutsuls of Bukovyna wore a thread-embroidered shirt with shoulder insets.",
+   "url": "https://nz.lviv.ua/archiv/2014-5/21.pdf#page=10",
+   "source": {
+    "uk": "О. Федорчук. Бісерний декор народного одягу Буковини",
+    "en": "O. Fedorchuk. Bead decoration of Bukovynian folk dress"
+   }
+  }
+ },
+ "rizba": {
+  "wedding": {
+   "uk": "Гуцульські різьбярі робили весільні таці.",
+   "en": "Hutsul carvers made wedding trays.",
+   "url": "https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy",
+   "source": {
+    "uk": "Гуцульське художнє дереворізьблення в Національному переліку. Урядовий портал",
+    "en": "Hutsul wood carving on the National List. Government portal"
+   }
+  },
+  "feast": {
+   "uk": "До Великодня різьбярі робили кошики-пасківники й дерев’яні писанки.",
+   "en": "For Easter carvers made baskets and wooden pysanky.",
+   "url": "https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy",
+   "source": {
+    "uk": "Гуцульське художнє дереворізьблення в Національному переліку. Урядовий портал",
+    "en": "Hutsul wood carving on the National List. Government portal"
+   }
+  },
+  "rite": {
+   "uk": "Гуцульські різьбярі робили й ритуальні речі для церкви.",
+   "en": "Hutsul carvers also made ritual objects for the church.",
+   "url": "https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy",
+   "source": {
+    "uk": "Гуцульське художнє дереворізьблення в Національному переліку. Урядовий портал",
+    "en": "Hutsul wood carving on the National List. Government portal"
+   }
+  }
+ },
+ "rudivka": {
+  "feast": {
+   "uk": "На Луганщині святкова сорочка мала узор на всьому рукаві або на його верхній частині.",
+   "en": "In Luhansk region a festive shirt had ornament over the whole sleeve or its upper part.",
+   "url": "https://v-variant.com.ua/vyshyti-sorochky-luhanshchyny-2/",
+   "source": {
+    "uk": "«Унікальний код регіону»: видання про вишиті сорочки Луганщини",
+    "en": "“A unique code of the region”: a book on the embroidered shirts of Luhansk region"
+   }
+  }
+ },
+ "ryhy-kraika": {
+  "feast": {
+   "uk": "Музейна колекція записує такі крайки до святкового вбрання.",
+   "en": "The collection lists such belts as festive dress.",
+   "url": "https://vskrynia.com.ua/collection/poykvs00542/",
+   "source": {
+    "uk": "Відкрита скриня · Крайка КВС0542",
+    "en": "Open Chest · Belt KVS0542"
+   }
+  }
+ },
+ "sniatyn-white": {
+  "feast": {
+   "uk": "Це жіночі святкові сорочки.",
+   "en": "These are women’s festive shirts.",
+   "url": "https://kyiv.ua.museum-digital.org/object/3072",
+   "source": {
+    "uk": "Сорочка жіноча КВС0193 · «Відкрита скриня»",
+    "en": "Woman’s shirt KVS0193 · Open Chest collection"
+   }
+  }
+ },
+ "sokal": {
+  "wedding": {
+   "uk": "Сокальська кераміка входить у весільні звичаї.",
+   "en": "Sokal pottery has a place in wedding customs.",
+   "url": "https://mincult.gov.ua/news/sokalska-keramika-vidteper-u-naczpereliku-nematerialnoyi-kulturnoyi-spadshhyny/",
+   "source": {
+    "uk": "Сокальська кераміка відтепер у Нацпереліку нематеріальної культурної спадщини",
+    "en": "Sokal pottery is now on the national list of intangible cultural heritage"
+   }
+  },
+  "feast": {
+   "uk": "Посуд виставляли на релігійні свята й родинні події.",
+   "en": "The dishes came out for church feasts and family events.",
+   "url": "https://mincult.gov.ua/news/sokalska-keramika-vidteper-u-naczpereliku-nematerialnoyi-kulturnoyi-spadshhyny/",
+   "source": {
+    "uk": "Сокальська кераміка відтепер у Нацпереліку нематеріальної культурної спадщини",
+    "en": "Sokal pottery is now on the national list of intangible cultural heritage"
+   }
+  },
+  "rite": {
+   "uk": "Кераміку вживали і в календарних обрядах.",
+   "en": "The pottery also served in calendar rites.",
+   "url": "https://mincult.gov.ua/news/sokalska-keramika-vidteper-u-naczpereliku-nematerialnoyi-kulturnoyi-spadshhyny/",
+   "source": {
+    "uk": "Сокальська кераміка відтепер у Нацпереліку нематеріальної культурної спадщини",
+    "en": "Sokal pottery is now on the national list of intangible cultural heritage"
+   }
+  }
+ },
+ "sokal-shirt": {
+  "feast": {
+   "uk": "Лляні сорочки берегли на свято, а конопляні носили в будень.",
+   "en": "Linen shirts were kept for feasts, hemp ones were for working days.",
+   "url": "https://nz.lviv.ua/archiv/2014-5/30.pdf",
+   "source": {
+    "uk": "Особливості традиційної сорочки Сокальщини кінця ХІХ — початку ХХ ст.",
+    "en": "Features of the traditional shirt of the Sokal area, late 19th to early 20th century"
+   }
+  },
+  "wedding": {
+   "uk": "Дівчата готували весільну сорочку собі й нареченому.",
+   "en": "Girls prepared a wedding shirt for themselves and for the groom.",
+   "url": "https://nz.lviv.ua/archiv/2014-5/30.pdf",
+   "source": {
+    "uk": "Особливості традиційної сорочки Сокальщини кінця ХІХ — початку ХХ ст.",
+    "en": "Features of the traditional shirt of the Sokal area, late 19th to early 20th century"
+   }
+  }
+ },
+ "stanytsia": {
+  "wedding": {
+   "uk": "З рушником справляли весілля.",
+   "en": "People used the towel at weddings.",
+   "url": "https://st.kharkov.ua/wp-content/uploads/2022/01/Zbirnyk-ask-rjya.pdf#page=239",
+   "source": {
+    "uk": "Народна вишивка у Станично-Луганському районі Луганської області",
+    "en": "Folk Embroidery in Stanytsia Luhanska District, Luhansk Oblast"
+   }
+  },
+  "rite": {
+   "uk": "З рушником приходили до породіллі й проводжали людину в останню путь.",
+   "en": "People brought the towel to a mother with a newborn and took it on a person’s last journey.",
+   "url": "https://st.kharkov.ua/wp-content/uploads/2022/01/Zbirnyk-ask-rjya.pdf#page=239",
+   "source": {
+    "uk": "Народна вишивка у Станично-Луганському районі Луганської області",
+    "en": "Folk Embroidery in Stanytsia Luhanska District, Luhansk Oblast"
+   }
+  }
+ },
+ "volovets": {
+  "feast": {
+   "uk": "Святкові сорочки вишивали обов’язково, буденні скромно або й зовсім ні.",
+   "en": "Festive shirts were always embroidered, working ones little or not at all.",
+   "url": "https://dspace.uzhnu.edu.ua/handle/lib/28606",
+   "source": {
+    "uk": "Орнаментальні мотиви народної одягової вишивки Закарпаття кінця ХІХ – першої половини ХХ ст.",
+    "en": "Ornamental motifs of folk clothing embroidery in Transcarpathia, late 19th to first half of the 20th century"
+   }
+  },
+  "wedding": {
+   "uk": "Найпишнішими були дівочі та весільні сорочки.",
+   "en": "The shirts of girls and brides were the richest.",
+   "url": "https://dspace.uzhnu.edu.ua/handle/lib/28606",
+   "source": {
+    "uk": "Орнаментальні мотиви народної одягової вишивки Закарпаття кінця ХІХ – першої половини ХХ ст.",
+    "en": "Ornamental motifs of folk clothing embroidery in Transcarpathia, late 19th to first half of the 20th century"
+   }
+  }
+ },
+ "volyn": {
+  "wedding": {
+   "uk": "У рівненському музеї є вишита весільна сорочка із села Майків на Гощанщині.",
+   "en": "The Rivne museum keeps an embroidered wedding shirt from Maikiv in the Hoshcha area.",
+   "url": "https://rivne.ua.museum-digital.org/object/52823",
+   "source": {
+    "uk": "Сорочка жіноча вишита. Рівненський краєзнавчий музей",
+    "en": "Woman’s embroidered shirt. Rivne Regional Local History Museum"
+   }
+  }
+ },
+ "vytynanka": {
+  "feast": {
+   "uk": "Витинанками прикрашають оселю до свят, а сніжинками вікна на Новий рік.",
+   "en": "Paper cut-outs decorate homes for feasts, and snowflakes go on windows at New Year.",
+   "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0",
+   "source": {
+    "uk": "Витинанка. Вікіпедія",
+    "en": "Vytynanka. Ukrainian Wikipedia"
+   }
+  }
+ },
+ "yavoriv": {
+  "feast": {
+   "uk": "Яворівські іграшки продавали на церковних ярмарках, а тепер ними прикрашають ялинки.",
+   "en": "Yavoriv toys were sold at church fairs and now decorate Christmas trees.",
+   "url": "https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html",
+   "source": {
+    "uk": "Яворівська забавка. Радіо Свобода",
+    "en": "The Yavoriv toy. Radio Liberty"
+   }
+  }
+ },
+ "yavoriv-hapt": {
+  "feast": {
+   "uk": "Вишивали здебільшого святковий одяг.",
+   "en": "Mostly festive clothes were embroidered.",
+   "url": "https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727",
+   "source": {
+    "uk": "Яворівська спадщина: народний розпис, забавка, вишивка, пиріг",
+    "en": "Yavoriv heritage: folk painting, toy, embroidery, pie"
+   }
+  }
+ },
+ "zastavna": {
+  "feast": {
+   "uk": "На Буковинському Поділлі святкову сорочку вишивали бісером або нитками.",
+   "en": "In Bukovynian Podillia the festive shirt was embroidered with beads or thread.",
+   "url": "https://nz.lviv.ua/archiv/2014-5/21.pdf#page=8",
+   "source": {
+    "uk": "О. Федорчук. Бісерний декор народного одягу Буковини",
+    "en": "O. Fedorchuk. Bead decoration of Bukovynian folk dress"
+   }
+  }
+ },
+ "zolotonosha": {
+  "rite": {
+   "uk": "Музей позначає червоний рушник із деревом із Золотоніського повіту словом «обрядове».",
+   "en": "The museum tags a red towel with a tree from Zolotonosha povit as ritual.",
+   "url": "https://kyiv.ua.museum-digital.org/object/2872",
+   "source": {
+    "uk": "Рушник вишитий КВС0635. Відкрита скриня",
+    "en": "Embroidered towel KVS0635. Vidkryta Skrynia collection"
+   }
+  }
+ }
 }

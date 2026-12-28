@@ -6,8 +6,9 @@ using ManagedCode.Vizerunok;
 namespace Atlas;
 
 /// <summary>An ornament of the atlas with what the pages need besides its data folder.</summary>
-internal sealed record Tradition(School Data, string Label, string[] Palette, string Land, string Thing)
+internal sealed record Tradition(School Data, string Label, string[] Palette, string Land)
 {
+    internal string Thing => Data.Evidence.ObjectType;
     internal string Key => Data.Key;
     internal bool Modern => Data.Group == PatternGroup.Modern;
 }
@@ -107,8 +108,7 @@ internal sealed partial class Edition(string root, string data, string url, Patt
             var sewn = Artwork.Draw(name, new() { School = key, Shape = PatternShape.Strip, Scheme = PatternScheme.Repeat, Grid = 1, Variety = 3 }, language);
             Write(path + "shirt.svg", sewn.Svg);
             Write(path + "shirt.txt", sewn.Text);
-            var thing = folder.RootElement.GetProperty("acceptance").GetProperty("object").GetString()!;
-            schools.Add(new(entry, label, [.. inks.Distinct()], Land(entry), thing));
+            schools.Add(new(entry, label, [.. inks.Distinct()], Land(entry)));
         }
     }
 

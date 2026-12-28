@@ -76,6 +76,7 @@ internal sealed partial class Edition
             modern = school.Modern,
             land = school.Land,
             thing = school.Thing,
+            recorded = from.Evidence.RecordedLater,
             palette = school.Palette,
             title = from.Title.In(language),
             label = school.Label,

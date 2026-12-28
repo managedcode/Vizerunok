@@ -10,7 +10,7 @@ export const getStaticPaths = () => languages().flatMap(({ params, props }) =>
   edition(props.lang).schools.map(school => ({ params: { ...params, key: school.key }, props: { ...props, school } })));
 
 const { lang, school } = Astro.props;
-const { t, uk, home, page, brand, year, schools, map } = edition(lang);
+const { t, uk, home, page, brand, year, schools, map, occasions } = edition(lang);
 const index = schools.indexOf(school);
 const previous = schools[(index + schools.length - 1) % schools.length], next = schools[(index + 1) % schools.length];
 const folder = `${home}pictures/${school.key}/`;
@@ -26,6 +26,11 @@ const facts = [
   school.author && [t("Author and year", "Автор і рік"), `${school.author.text}, ${school.created}`, school.author.refs],
   school.basis && [t("What it grew from", "З чого виріс"), school.basis.text, school.basis.refs],
 ].filter(Boolean);
+
+// Weddings, feasts and rites, each with its own source.
+const days = [["wedding", t("At a wedding", "На весіллі")], ["feast", t("On a feast day", "На свято")], ["rite", t("In a rite", "В обряді")]]
+  .flatMap(([kind, title]) => occasions[school.key]?.[kind] ? [{ title, ...occasions[school.key][kind] }] : [])
+  .map(day => ({ ...day, ref: school.sources.findIndex(s => s.url === day.url) + 1 }));
 
 /** The object behind a drawing, or an honest word that the drawing is ours. */
 const kinds = {
@@ -55,7 +60,8 @@ const schema = (url: string, image: string) => ({ "@graph": [
     </section>
     <section class="facts">
       {school.code && <figure><Locator {lang} codes={[school.code]} /><figcaption>{map.full[school.code]}</figcaption></figure>}
-      <div class="fact-list">{facts.map(([name, text, refs]) => <div><h2>{name}</h2><p>{text}<Refs {refs} /></p></div>)}</div>
+      <div class="fact-list">{facts.map(([name, text, refs]) => <div><h2>{name}</h2><p>{text}<Refs {refs} /></p></div>)}
+        {days.map(day => <div><h2>{day.title}</h2><p>{day[lang]}{day.ref > 0 && <Refs refs={[day.ref]} />}</p>{!day.ref && <a class="from" href={day.url}>{day.source[lang]} ↗</a>}</div>)}</div>
     </section>
     <section class="story">
       <div>

@@ -394,12 +394,12 @@ summary::-webkit-details-marker { display:none }
 .page-top h1 { font-size:var(--t5); letter-spacing:-.045em; line-height:.95 }
 .lead { font:500 clamp(18px,1.6vw,24px)/1.35 var(--text) }
 .page-top a { display:inline-flex; align-items:center; min-height:44px; margin-top:var(--s1); font-weight:600 }
-.groups { display:grid; grid-template-columns:1fr 1fr; gap:var(--s5) clamp(21px,4vw,55px); padding-bottom:var(--gap) }
+.groups { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:var(--s5) clamp(21px,4vw,55px); padding-bottom:var(--gap) }
 .groups .strip { display:grid; grid-template-columns:repeat(5,1fr); margin-bottom:var(--s3) }
+.groups .strip a:first-child img { border-radius:var(--r1) 0 0 var(--r1) }
+.groups .strip a:last-child img { border-radius:0 var(--r1) var(--r1) 0 }
 .groups .strip img { width:100%; height:auto; aspect-ratio:1; transition:opacity .3s }
 .groups .strip a:hover img { opacity:.8 }
-.groups .strip.round { gap:var(--s2) }
-.groups .round img { border-radius:50% }
 .groups p { margin-top:var(--s2); max-width:34em; font-size:clamp(17px,1.25vw,19px) }
 .rules { padding-block:var(--s5); background:var(--soft) }
 .rules ol { list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:var(--s4) clamp(21px,3vw,55px); margin-top:var(--s4) }
@@ -432,6 +432,7 @@ summary::-webkit-details-marker { display:none }
 .facts figcaption { margin-top:var(--s1); font-weight:600; font-size:16px }
 .fact-list { flex:1; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:var(--s4) clamp(21px,3vw,55px) }
 .facts h2 { color:var(--blue); font:700 17px/1.1 var(--display); letter-spacing:-.01em }
+.facts .from { display:inline-block; margin-top:8px; font:500 14px/1.4 var(--text) }
 .facts p { margin-top:8px; font:500 clamp(17px,1.25vw,19px)/1.42 var(--text) }
 .story { display:grid; grid-template-columns:var(--nedlog); gap:clamp(34px,6vw,89px); padding:var(--gap) var(--gut) }
 .story h2,.motifs h2,.near-by h2,.words h2,.proof h2,.try h2,.reading h2,.rules h2,.groups h2 { font-size:var(--t3) }

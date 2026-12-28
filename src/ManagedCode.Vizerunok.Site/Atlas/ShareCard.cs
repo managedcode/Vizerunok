@@ -95,7 +95,12 @@ internal sealed class ShareCard : IDisposable
     {
         using var document = ResvgDocument.Parse(canvas.ToString(SaveOptions.DisableFormatting), options);
         var image = document.Render(Width, Height, ResvgPixelFormat.Rgba8888);
-        return PngWriter.Encode(image.Pixels, Width, Height, new PngWriteOptions { DiscardAlpha = true });
+        return PngWriter.Encode(image.Pixels, Width, Height, new PngWriteOptions
+        {
+            // Flat inks fit a palette, and messengers skip a preview that is heavier than 300 KB.
+            DiscardAlpha = true,
+            Quantize = new PngQuantizeOptions { MaxColors = 256, Dither = false },
+        });
     }
 
     public void Dispose() => fonts.Dispose();
