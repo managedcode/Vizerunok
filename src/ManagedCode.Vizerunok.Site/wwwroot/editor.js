@@ -151,7 +151,7 @@ export async function start(lang, schools, syncLanguage, fail) {
     const canvas = await render(result.svg, title + ", " + o.name);
     if (id !== version) return;
     drawing = { ...result, options: o, title, canvas };
-    document.dispatchEvent(new Event("pattern"));
+    document.dispatchEvent(new CustomEvent("pattern", { detail: { name: o.name || title, key: result.key, calm: o.calm, roundness: o.roundness } }));
     show(drawing);
     choose(options.schools, drawing.keys);
     palette.update(o, schools[drawing.key].palette);

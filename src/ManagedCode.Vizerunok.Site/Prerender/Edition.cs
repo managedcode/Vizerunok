@@ -8,7 +8,7 @@ namespace Prerender;
 
 internal sealed record Motif(string Name, string Description, string Symbol, int[] References);
 internal sealed record Tradition(School Data, string Label, Motif[] Motifs, string[] Palette,
-    string Region, string Oblast, string Craft, string? Usage, Uri[] Sources, Dictionary<string, int[]> References)
+    string Region, string Oblast, string Craft, string? Usage, Uri[] Sources, Dictionary<string, int[]> References, string Land)
 {
     internal string Key => Data.Key;
     internal bool Located => Oblast.Length > 0;
@@ -135,7 +135,7 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
             Write(path + "repeat.svg", repeat.Svg);
             Write(path + "repeat.txt", repeat.Text);
             schools.Add(new(data, label, motifs, Inks(cover.Pattern), Local("region"), Local("oblast"), Local("craft"),
-                usage, [.. sources], references));
+                usage, [.. sources], references, Land(region.GetProperty("region")[0].GetString()!)));
         }
     }
 

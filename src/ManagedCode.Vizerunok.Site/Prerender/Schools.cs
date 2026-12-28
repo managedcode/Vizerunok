@@ -110,7 +110,7 @@ internal sealed partial class Edition
     }
 
     private string Card(Tradition school, string home) => $"""
-        <a class="card" data-school="{school.Key}" href="{home}schools/{school.Key}/">
+        <a class="card" data-school="{school.Key}" data-land="{school.Land}" href="{home}schools/{school.Key}/">
           <span class="cloth"><img loading="lazy" src="{home}schools/{school.Key}.svg" alt="" width="180" height="180"></span>
           <strong>{H(school.Data.Title.In(language))}</strong>
           <span class="where">{H(school.Data.Place.In(language))}</span>

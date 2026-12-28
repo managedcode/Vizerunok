@@ -244,6 +244,18 @@ legend { padding:0; margin:0 0 12px; font:900 23px/1.05 var(--display); letter-s
 #shirt[data-failed] .sorry { display:block }
 .hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
 
+/* Music */
+#music { position:fixed; right:clamp(12px,1.6vw,26px); bottom:clamp(12px,1.6vw,26px); z-index:9; display:flex; align-items:center; gap:14px; height:64px; padding:0 20px 0 8px; color:white; background:var(--ink); font:700 18px/1 var(--display); box-shadow:0 0 0 3px white }
+#music svg { width:48px; height:48px; fill:var(--pink) }
+#music .bare { opacity:.14 }
+#music:hover,#music[aria-pressed=true] { background:var(--red) }
+#music:hover svg,#music[aria-pressed=true] svg { fill:var(--yellow) }
+@media (width<=760px) {
+  #music { height:56px; padding:0 6px }
+  #music svg { width:44px; height:44px }
+  #music span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+}
+
 /* Why this one */
 #passport { padding-block:var(--gap) clamp(32px,4vw,64px) }
 #passport>div { display:grid; grid-template-columns:5fr 7fr; gap:14px clamp(24px,4vw,80px) }

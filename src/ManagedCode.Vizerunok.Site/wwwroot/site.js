@@ -91,6 +91,22 @@ function home() {
   }
 }
 
+// Music plays only after a press. Its code loads when the pointer comes to the button.
+function music(button) {
+  const lands = Object.fromEntries([...document.querySelectorAll(".card")].map(card => [card.dataset.school, card.dataset.land]));
+  const { school, land } = document.querySelector("main").dataset;
+  const some = Object.keys(lands);
+  let pattern = school ? { name: school, key: school } : { name: document.title, key: some[Math.floor(Math.random() * some.length)] };
+  let player;
+  const prepare = () => player ??= import("./music.js").then(module => {
+    module.load().catch(() => { /* A press tries again. */ });
+    return module.player(button, () => ({ ...pattern, land: school === pattern.key ? land : lands[pattern.key] }));
+  });
+  document.addEventListener("pattern", ({ detail }) => { pattern = detail; }, true);
+  for (const type of ["pointerenter", "pointerdown", "focus"]) button.addEventListener(type, prepare, { once: true });
+  button.onclick = async () => (await prepare()).toggle();
+}
+
 // A click beside a dialog closes it.
 for (const dialog of document.querySelectorAll("dialog")) {
   const outside = ({ clientX: x, clientY: y, target }) => {
@@ -105,4 +121,5 @@ for (const dialog of document.querySelectorAll("dialog")) {
 if (!redirect()) {
   if ($("map")) connectMap($("map"));
   if (field) home();
+  music($("music"));
 }
