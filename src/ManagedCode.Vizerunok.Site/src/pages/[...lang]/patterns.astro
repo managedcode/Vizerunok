@@ -2,6 +2,7 @@
 import { edition, languages } from "../../lib/site.js";
 import Page from "../../layouts/Page.astro";
 import Sorting from "../../components/Sorting.astro";
+import Search from "../../components/Search.astro";
 import Swatch from "../../components/Swatch.astro";
 import Take from "../../components/Take.astro";
 import Answers from "../../components/Answers.astro";
@@ -37,8 +38,9 @@ const schema = (url: string, image: string) => ({ "@type": "CollectionPage", nam
     <p class="lead">{t(`${n} seamless graphic patterns drawn after Ukrainian ornaments. Take SVG or PNG for free: for a website, packaging, cloth or wallpaper.`,
       `${n} безшовних графічних візерунків за українськими орнаментами. Бери SVG або PNG безплатно: на сайт, пакування, тканину чи шпалери.`)}</p>
     <Sorting {lang} path="patterns/" />
-    <p class="own"><a class="solid" href={home + "create/"}>{t("Make your own in the generator", "Створити свій у генераторі")} →</a></p>
+    <Search {lang} />
   </section>
+  <section class="wrap" id="found" aria-live="polite" hidden><h2></h2><div class="cards swatches"></div></section>
   <nav class="regions wrap" aria-label={t("Patterns", "Патерни")}>{patterns.map(g => <a href={"#" + g.key}>{g.title} <b>{g.schools.length}</b></a>)}</nav>
   <div class="shelves wrap">
     {patterns.map(g => (

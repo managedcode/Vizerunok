@@ -45,7 +45,8 @@ export function find(index, query) {
 export function connectSearch(form) {
   const field = form.querySelector("input"), found = document.getElementById("found");
   const [title, cards] = found.children;
-  const shown = new Map([...document.querySelectorAll(".shelf .card")].reverse().map(card => [card.dataset.school, card]));
+  // A ready pattern comes with its download buttons.
+  const shown = new Map([...document.querySelectorAll(".shelf .card")].reverse().map(card => [card.dataset.school, card.closest(".swatches>div") ?? card]));
   let index;
   const load = () => index ??= fetch(form.dataset.index).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(data => Object.entries(data).map(([key, fields]) => [key, fields.map(split)]))

@@ -83,6 +83,10 @@ jobs:
                   assert (language / tile.with_suffix("") / "index.html").is_file(), (language, tile)
           seen = {}
           for page in sorted(Path(".").rglob("*.html")):
+              if "404" in (page.stem, page.parent.name):
+                  text = page.read_text(encoding="utf-8")
+                  assert "noindex" in text and "canonical" not in text, page
+                  continue
               head = Head(page)
               meta = head.meta
               png = page.with_name("social.png")

@@ -342,14 +342,34 @@ legend { padding:0; margin:0 0 10px; font:700 18px/1.05 var(--display); letter-s
 #shirt,.worn-shirt { display:grid; grid-template-columns:var(--golden); align-items:center; background:var(--soft); overflow-x:clip }
 .fitting { padding:var(--gap) 0 var(--gap) var(--gut); z-index:1 }
 .fitting p { margin-top:var(--s3); max-width:23em; font:500 clamp(17px,1.35vw,21px)/1.4 var(--text) }
-.fitting .tabs { margin:var(--s4) 0 0 }
-.fitting .tabs+.tabs { margin-top:var(--s1) }
-.fitting .tabs label input:not(:checked)+span { background:white }
-@media (hover:hover) { .fitting .tabs label:hover input:not(:checked)+span { background:var(--line) } }
+/* Two switches without words: the cut of the shirt, and white or black linen as day and night */
+.switches { display:flex; flex-wrap:wrap; align-items:center; gap:var(--s2); margin-top:var(--s4) }
+.cut { position:relative; display:flex; padding:4px; background:white; border-radius:99px }
+.cut::before { content:""; position:absolute; top:4px; left:4px; width:64px; height:56px; background:var(--blue); border-radius:99px; transition:translate .4s var(--ease) }
+.cut:has([value=men]:checked)::before { translate:64px 0 }
+.cut label { position:relative; display:grid; place-items:center; width:64px; height:56px; border-radius:99px; cursor:pointer }
+.switches input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer }
+.cut svg { width:38px; fill:var(--ink); transition:fill .3s,scale .4s var(--ease) }
+.cut .thread { fill:none; stroke:white; stroke-width:2; stroke-linecap:round; transition:stroke .3s }
+.cut :checked+svg { fill:white; scale:1.08 }
+.cut :checked+svg .thread { stroke:var(--red) }
+.linen-switch { position:relative; display:block; width:128px; height:64px; border-radius:99px; cursor:pointer }
+.linen-switch svg { display:block; width:100%; height:100%; overflow:visible }
+.linen-switch :is(.sky,.disc,.rays) { transition:fill .4s }
+.linen-switch :is(.stars,.orb,.rays,.bite) { transition:translate .5s var(--ease),rotate .5s var(--ease),scale .5s var(--ease),opacity .3s }
+.sky { fill:var(--blue) }
+.stars { stroke:white; stroke-width:2; stroke-linecap:round; opacity:0; translate:0 -14px }
+.rays,.disc { fill:var(--yellow) }
+.rays,.disc { transform-box:view-box; transform-origin:28px 28px }
+.rays { scale:.9 }
+.bite { fill:var(--ink); transform-box:fill-box; transform-origin:100% 0; scale:0 }
+.linen-switch :checked+svg { .sky { fill:var(--ink) } .stars { opacity:1; translate:0 0 } .orb { translate:56px 0 } .rays { rotate:135deg; scale:0 } .disc { fill:white; scale:1.35 } .bite { scale:1 } }
+@media (hover:hover) { .linen-switch:hover .rays { rotate:22.5deg } .linen-switch:hover :checked+svg .rays { rotate:135deg } }
+.switches label:has(:focus-visible) { outline:3px solid var(--yellow); outline-offset:3px }
 .worn-shirt canvas,#shirt canvas { grid-area:1/2; width:100%; height:min(calc(100svh - var(--bar)),890px); max-width:none; cursor:grab; touch-action:pan-y; opacity:0; transition:opacity .8s }
 :is(#shirt,.worn-shirt)[data-ready] canvas { opacity:1 }
 .near canvas { touch-action:none!important; mask:linear-gradient(90deg,#0000,#000 55px) }
-.zoom { grid-area:1/2; place-self:end center; z-index:1; display:flex; gap:2px; margin-bottom:var(--s3); visibility:hidden }
+.zoom { grid-area:1/2; place-self:end center; z-index:1; display:flex; gap:2px; background:var(--line); border-radius:99px; margin-bottom:var(--s3); visibility:hidden }
 [data-ready]>.zoom { visibility:visible }
 .zoom button { width:60px; height:48px; background:white; font:700 26px/1 var(--display); transition:background .3s,color .3s }
 .zoom button:first-child { border-radius:99px 0 0 99px }
@@ -430,10 +450,11 @@ summary::-webkit-details-marker { display:none }
 .search label { display:block; color:var(--muted); font:600 13.5px/1.2 var(--text) }
 .search input { width:100%; min-height:38px; padding:0; color:var(--ink); background:none; border:0; outline:0; font:700 22px/1.2 var(--display) }
 .search input::placeholder { color:var(--muted); font-weight:500; opacity:1 }
-.searching :is(.atlas-top>:not(.page-top),.regions,.shelves,.authors) { display:none }
+.searching :is(.atlas-top>:not(.page-top),.regions,.shelves,.authors,.faq) { display:none }
 #found { min-height:50vh; padding-block:var(--s4) var(--gap) }
 #found h2 { margin-bottom:var(--s3); font-size:var(--t3); line-height:1.1 }
 #found .cards { grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:var(--s3) var(--s2) }
+#found .swatches { grid-template-columns:repeat(auto-fill,minmax(178px,1fr)); gap:var(--s4) var(--s3) }
 .shelves { padding-bottom:var(--gap) }
 .shelf { display:grid; grid-template-columns:clamp(180px,17vw,260px) minmax(0,1fr); gap:var(--s3) clamp(21px,3vw,55px); padding-block:var(--s4); border-top:1px solid var(--line); scroll-margin-top:calc(var(--bar) + 57px) }
 .shelf:first-child { border:0 }
@@ -459,8 +480,6 @@ summary::-webkit-details-marker { display:none }
 .take { display:flex; gap:6px }
 .take>* { display:inline-flex; align-items:center; justify-content:center; min-width:68px; min-height:44px; padding:0 var(--s2); color:var(--blue); background:var(--soft); border-radius:99px; font:700 14.5px/1 var(--display); text-decoration:none; transition:background .3s,color .3s }
 @media (hover:hover) { .take>:hover { color:white; background:var(--blue) } }
-.own { margin:0 }
-.page-top .own .solid { margin:0; min-height:55px }
 .authors { margin-top:var(--gap) }
 .authors h3 { font-size:var(--t3) }
 .authors h3+p { margin-top:var(--s2); max-width:38em }
@@ -660,7 +679,7 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
   nav { gap:clamp(8px,3.4vw,18px); font-size:clamp(12.5px,3.8vw,15.5px) }
   .sliders label { font-size:clamp(12px,3.7vw,15px) }
   .hero h1 { font-size:clamp(34px,10vw,44px) }
-  .hero { gap:var(--s2); padding-bottom:var(--s2) }
+  .hero { gap:var(--s2); padding-top:var(--s3); padding-bottom:var(--s1) }
   .hero-text p { margin-top:var(--s1) }
   .hero-text p span { display:none }
   .hero h1 span { display:block }
@@ -679,10 +698,10 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
   .shelf .card .where { font-size:12px }
   .sorting { width:auto }
   .sorting a { flex:auto; justify-content:center; padding:0 var(--s1); font-size:clamp(13.5px,3.9vw,16px) }
-  .shelf .swatches { grid-template-columns:1fr 1fr; gap:var(--s4) var(--s2) }
+  :is(.shelf,#found) .swatches { grid-template-columns:1fr 1fr; gap:var(--s4) var(--s2) }
   .wheel { grid-template-columns:140px 1fr }
   .choice span { font-size:12.5px; padding-inline:3px }
-  header nav a:nth-child(1),header nav a:nth-child(4) { display:none }
+  header nav a:nth-child(4) { display:none }
   .switch { grid-template-columns:1fr .85fr 1.1fr }
   .switch :is(span,a) { padding:0 6px; font-size:clamp(13px,3.9vw,15.5px) }
   .chips { flex-wrap:nowrap; margin-inline:calc(var(--gut)*-1); padding-inline:var(--gut); overflow-x:auto; scrollbar-width:none }

@@ -11,7 +11,7 @@ const { t, home, brand } = edition(lang);
 const address = (folder: string) => new URL(base + folder + path, Astro.site).href;
 const canonical = address(t("", "uk/"));
 const other = base + t("uk/", "") + path;
-const tabs = [[home + "#map", t("Map", "Мапа")], [home + "schools/", t("Ornaments", "Орнаменти")], [home + "patterns/", t("Patterns", "Патерни")], [home + "about/", t("How we check", "Як перевіряємо")], [home + "create/", t("Generator", "Генератор")]];
+const tabs = [[home + "#map", t("Map", "Мапа")], [home + "schools/", t("Ornaments", "Орнаменти")], [home + "create/", t("Generator", "Генератор")], [home + "about/", t("How we check", "Як перевіряємо")]];
 const picture = { "og:image": social.url, "og:image:alt": social.alt, "og:image:type": "image/png", "og:image:width": "1200", "og:image:height": "630" };
 const graph = { "og:url": canonical, "og:locale": t("en_US", "uk_UA"), "og:locale:alternate": t("uk_UA", "en_US"), "og:site_name": brand, "og:type": type, "og:title": title, "og:description": description, ...picture };
 // The way from the first page to this one. An ornament page brings its own.
@@ -61,7 +61,7 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
   <header>
     <a class="brand" href={home}><Star />{brand}</a>
     <nav>
-      {tabs.map(([href, label]) => <a href={href} aria-current={href === home + path ? "page" : path === "kinds/" && href === home + "schools/" ? "true" : undefined}>{label}</a>)}
+      {tabs.map(([href, label]) => <a href={href} aria-current={href === home + path ? "page" : ["kinds/", "patterns/"].includes(path) && href === home + "schools/" ? "true" : undefined}>{label}</a>)}
       <a id="language" hreflang={t("uk", "en")} href={other}>{t("УКР", "ENG")}</a>
       <a href={repository} aria-label="GitHub" title="GitHub"><GitHub /></a>
     </nav>
@@ -70,6 +70,7 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
   <button id="music" type="button" aria-pressed="false" data-stop={t("Stop", "Вимкнути")} title={t("The tune of this pattern", "Мелодія візерунка")}><Note /><span>{t("Music", "Музика")}</span></button>
   <footer>
     <a class="wordmark" href={home}>{brand}</a>
+    <a href={home + "patterns/"}>{t("Seamless patterns", "Безшовні патерни")}</a>
     <a href={home + "about/"}>{t("How we check ornaments", "Як ми перевіряємо орнаменти")}</a>
     <a href={home + "sources/"}>{t("All sources", "Усі джерела")}</a>
     <a href={home + "terms/"}>{t("Terms of use", "Умови користування")}</a>

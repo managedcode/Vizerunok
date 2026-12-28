@@ -24,6 +24,7 @@ const CUTS = {
 };
 const WIDE = .78, AIR = .07, CLOSEST = 5;
 const SHEET = 200, TILE = 27, CELL = 480;
+const WHITE = "#fbfaf6";
 const luminance = color => [1, 3, 5].reduce((sum, at, i) => sum + parseInt(color.slice(at, at + 2), 16) / 255 * [.3, .59, .11][i], 0);
 const chroma = color => {
   const c = [1, 3, 5].map(at => parseInt(color.slice(at, at + 2), 16));
@@ -276,12 +277,11 @@ export function mount(section, ui) {
   let yaw = -2.4, speed = 0, lag = 0, pull = 0, drag = null, touched = false, clock = 0;
   // Where the eye is and where it goes: how near, and how far from the middle of the shirt.
   const eye = { zoom: 1, x: 0, y: 0 }, goal = { ...eye }, half = { w: 1, h: 1 };
-  const chosen = name => section.querySelector("[name=" + name + "]:checked").value;
 
   async function sew() {
     const id = ++version, drawing = ui.drawing();
     if (!drawing) return;
-    const wear = chosen("garment"), linen = chosen("linen");
+    const wear = section.querySelector("[name=garment]:checked").value, linen = section.querySelector("[name=linen]:checked")?.value ?? WHITE;
     models[wear] ??= model(wear);
     const [{ geometry, scale }, art, [flax, relief]] = await Promise.all([models[wear], thread(drawing.svg, linen), scans]);
     if (id !== version) return;
