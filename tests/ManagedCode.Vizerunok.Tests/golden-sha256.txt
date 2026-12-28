@@ -1,345 +1,345 @@
 7fe26985372b4d2f8705fa4611a78002719e7242a5624e2817d6b52b6c704fc0  Соломія | petrykivka Abstract Tile Traditional - 0 0.6
-2e49f121a8c1e2ab5d753fa6ab7447a37637b87c78fb8eb7efaa9a9268d52bee  Богдан | krolevets Abstract Card ManagedCode - 0.5 0
-4d342ce32c8f8eabe5f5a57d06f75469ffae54a9d12ce6e9802f8772996d88da  Львів | kosiv Abstract Cover ManagedCodeSoft - 1 0
-ca6dce4a86b70f6be09fa2dce8bacf4e84f6057508cc5424eac46f050c42f23c  Соловеї | hutsul Abstract Strip KupalaNight - 0 0
+95850c8476ef29d7cedd8e460aca2a3d52a57b2699cf936fb63fd5918c526dca  Богдан | krolevets Abstract Card ManagedCode - 0.5 0
+314d3cf7453ebbe4f9ef5b27257842eb79c1c7d365078c68f3c99881adbb445f  Львів | kosiv Abstract Cover ManagedCodeSoft - 1 0
+fe62e07d38583e7f7914e37416f8baebf0f7bbc04f187e83d5d716e0da588216  Соловеї | hutsul Abstract Strip KupalaNight - 0 0
 3f8466d88df343e3e58aad2448134bc8080c8b9db8ae83b3a2628e182155c9f3  Мрія | trypillia Abstract Tile SteppeAndSky - 0.5 0
-ee0ea32aba25403ad2eddd93c424c3474316abebfe94a1d03b8ef823be7c3997  Vizerunok | podillia Abstract Card Poppies - 1 0.6
-362e82769a1edd7714748735c934b0af805cd2157e71a5a532a722fe88b9c965  Мар’яна | ornek Abstract Cover CarpathianForest - 0 0
-e1afd51b550cf38879553556483e7cc76acdaf568b564bc908fd4dd8ff0a8248  ManagedCode.Core | boiko Abstract Strip Mono - 0.5 0
+22c9295e403f6b29dc0afcd2cf9da5cb70f79403baed72e99782078edc9bafa9  Vizerunok | podillia Abstract Card Poppies - 1 0.6
+437923d9e389ec86e7e4008ce6e6014678c95def4ee20dabcd8ebd3e1e0d5162  Мар’яна | ornek Abstract Cover CarpathianForest - 0 0
+9fc0466f3b5986fa4549904f296291780dd09a43658024ec8286de34b9c3cd12  ManagedCode.Core | boiko Abstract Strip Mono - 0.5 0
 bcd1286167801bec8c6faf6f190a11b829b8c3d52edca8f2d55e1557b51d0a96  Київ | yavoriv Abstract Tile Traditional - 1 0
-b166155b13cd2c24c522b15007fc4d9e8a44847783fa6e8d9489c532599a1c50  Їжак | volyn Abstract Card ManagedCode - 0 0
-9729d33122f230b7d3f6bc5804eceb3a058cca0683cc69c5769cb1c2d0f9d0b4  Петро | sorokoklyn Abstract Cover ManagedCodeSoft - 0.5 0.6
-79c3fc8449b152cd1661566c14097ae437c1f45473d2e75b5552d83f9310eb52  Тетяна | borshchiv Abstract Strip KupalaNight - 1 0
+8dff4cab20b01357c75d4038e0fe37cedc913a5133503b17d0b9b8b00f5bcc38  Їжак | volyn Abstract Card ManagedCode - 0 0
+c4b17fc907e978bc1bde07e71b42b8fc73d68b942acec1983c5b9b22158610a5  Петро | sorokoklyn Abstract Cover ManagedCodeSoft - 0.5 0.6
+4622ab23760cb29d2e16c675b78c123bef2a1d35e7812d566d6d8b0313357ff8  Тетяна | borshchiv Abstract Strip KupalaNight - 1 0
 e90287b5cf74c1b39bef8525294cb3d5aafa6b9e16d339560373071947ce32e0  X & Y | opishnia Abstract Tile SteppeAndSky - 0 0
-b45abc245bec37cb0fbf5bf7617ba24152061dbf5c7b8fa5b0a5ab6a0cdd4ff2  Лада | polissia Abstract Card Poppies - 0.5 0
-0884836e9e56998bdcfea8ee232fa71a571216eeb0e7debe7dea2393dabe2b21  Софія | vytynanka Abstract Cover CarpathianForest - 1 0
-dc3fee8dc6894fe67e8772943630f91d0afee376bb363899aa122b17fff9137f  O'Brien | chernihiv Abstract Strip Mono - 0 0.6
+eecc4d6f47e9f3054e03868d82115c773581daf158200ce297df081dd6111fa8  Лада | polissia Abstract Card Poppies - 0.5 0
+ede49a915cfc414ddb9787996f8f02214cf34b35065dded3f39f6252d261e87d  Софія | vytynanka Abstract Cover CarpathianForest - 1 0
+a9c105dc0760ea7124dfedd473273603a5284214b603702b87de1a594a31924c  O'Brien | chernihiv Abstract Strip Mono - 0 0.6
 da61cff5a6a6b3d3865454c4585ecce4d9b1a71c436d478f87f6569fd06cfa07  Καλημέρα | ruzha Abstract Tile Traditional - 0.5 0
-ca5fe5e9e8feb998717ef97cc1ef39ec8d1d1bf1f3c98218a1bf9b7d523a6e98  Кропива | poltava Abstract Card ManagedCode - 1 0
-814608b5a408a4bd5f753d35231145eebff7846cef793350a53925afccce697a  Ірина | bubnivka Abstract Cover ManagedCodeSoft - 0 0
-6570af3dc5f9523bd4e2cdcad99e5c44cb56fda65f0f6bead12b11804c3e0ab0  Ганна | kylym Abstract Strip KupalaNight - 0.5 0
+345a9ea603ce4393785da17b37425edcc87f6cc8b8c0e605a5babad2cece778f  Кропива | poltava Abstract Card ManagedCode - 1 0
+ba5c74e8bb61882e152ea960854005eca1f9760ff4d31466ccc6b5f31a149ae4  Ірина | bubnivka Abstract Cover ManagedCodeSoft - 0 0
+4f4bd04bdddb467979b86bc3c8b28b82f9c9410ca8523fac39853794825a0105  Ганна | kylym Abstract Strip KupalaNight - 0.5 0
 ec9e7f48022b02c9f58c7edc0b3f401d348c609b26cb9244c3f1bf6bbcb458d2  Дніпро | lemko Abstract Tile SteppeAndSky - 1 0.6
-245dd706b54b2a437fb02f738126a9bfdc0703d9b7803b07e98ef8d9ab9889a0  Полтава | horodok Abstract Card Poppies - 0 0
-4d257b3300f42553b2c1c09562f42446b33087c5970986c14ed1ba41f1f396fd  Café | lizhnyk Abstract Cover CarpathianForest - 0.5 0
-e7ab7426626dfc5f7920325b06439a9152a3f5cbed819ac9c56a33031e0f3e3f  dotnet | tavriia Abstract Strip Mono - 1 0
-3e67ae19994ea93933602a622add112cafeeb68ea5faa13c98bddd4d19efe1a3  Соломія | petrykivka Natural Card Traditional - 0 0
-ad72dda30cf31bcec4a979ec45f896af56fecc28edd8eb452fa89490cf3eb4d2  Богдан | krolevets Natural Cover ManagedCode - 0.5 0.6
-6e273f382df3cacaad6220bacc89b4d858c3cc26581ee08c9dd670740c6683e9  Львів | kosiv Natural Strip ManagedCodeSoft - 1 0
+1c672a9bafa1595d6c40e8d791271ccdafb6c36aa992090cba17b628a5fe09f5  Полтава | horodok Abstract Card Poppies - 0 0
+ffdeddcbaa45ac220609c22c67cb479fa2d3acb044ed2792c5c60d68db90cc88  Café | lizhnyk Abstract Cover CarpathianForest - 0.5 0
+fc4b061d62c4308aa8127fe20f2a9e6b72a336a585c6c94cd97197665463bdc3  dotnet | tavriia Abstract Strip Mono - 1 0
+03babe9008a05d3380fe1924b03c83becb3e5340f1b8144d7e23cfd0b5891cbb  Соломія | petrykivka Natural Card Traditional - 0 0
+69cf7735996964c9093c7848967bef984448a63741f561f3de1a8006a85df0cf  Богдан | krolevets Natural Cover ManagedCode - 0.5 0.6
+1ccd5a238a1319925eda2c997c1006379b55bad6a6ac05b2fe5cc0548db59278  Львів | kosiv Natural Strip ManagedCodeSoft - 1 0
 beda6e5d68b1b40ee3ed3f5a4ea1ff6839723853f69bc1b24b8b508bcfbc0460  Соловеї | hutsul Natural Tile KupalaNight - 0 0
-db60640446101a39f69256867fbe705584cf0a70babba9db4545b6a434f88fc5  Мрія | trypillia Natural Card SteppeAndSky - 0.5 0
-c5141c9d69d3562de40ebb5c0e6405717d9b0b2e5ccae97b5099f8f3eea3752a  Vizerunok | podillia Natural Cover Poppies - 1 0
-c02c66aa107c3e368a2472481c5268a7c5643121a6f49f890b7e5a0d6d46dba1  Мар’яна | ornek Natural Strip CarpathianForest - 0 0.6
+278d1a49215e08265de7be522ed9d88a1e56b5312490f6df7f8db094f1b91cee  Мрія | trypillia Natural Card SteppeAndSky - 0.5 0
+9f26d4ea49d891798f0ed1392b6b126a4939099bdec97d98739cd4951cd6c5bd  Vizerunok | podillia Natural Cover Poppies - 1 0
+c51b1905d5bd1a56070c97f61c0181e4fd86ec182802a1638362b03d780097b0  Мар’яна | ornek Natural Strip CarpathianForest - 0 0.6
 4cd536c3598539cc0cad580b4a9eee5db7dc3ee78913f5a22a4ebc1540114647  ManagedCode.Core | boiko Natural Tile Mono - 0.5 0
-1425700de71aeb485a0b9f6d9e5a6cae670470aae7947322091509ea358ba87a  Київ | yavoriv Natural Card Traditional - 1 0
-87942c6dc56cedf5caf8cc1f4181fe1fa797ba78ce3834c2e91faaf16c7d7550  Їжак | volyn Natural Cover ManagedCode - 0 0
-048bb294193b1c30fd74471d2dea4ee2897b7ef8f5740705cd44a497cce564a0  Петро | sorokoklyn Natural Strip ManagedCodeSoft - 0.5 0
+63b0dc3eb78a100a6bc4801ad06cf3c4148d0a4068069fee269ed33410d9e0ef  Київ | yavoriv Natural Card Traditional - 1 0
+2fb5c8aa108534aa3b73cbd692f948623e8da56895c7a4901b1b9c20f3a29359  Їжак | volyn Natural Cover ManagedCode - 0 0
+904ba709b6882b5133fbacf2015069299a4324274c46c127f5f35baca0fa5d4d  Петро | sorokoklyn Natural Strip ManagedCodeSoft - 0.5 0
 d16e399827a4954b7386091a591004f86465ddde59021d38e20c7b29865ad708  Тетяна | borshchiv Natural Tile KupalaNight - 1 0.6
-97ab0fffeb33236d22afb4407115eb7645861f96688204c4fa1493fca9dca035  X & Y | opishnia Natural Card SteppeAndSky - 0 0
-d9c9dba7f8393f8e7e9f6d48ff738566a567edf48f20c4e70690d4d978bb60a8  Лада | polissia Natural Cover Poppies - 0.5 0
-8a2f2a0cf475bbd172d71c56a917bf992f5411365de887d38c089a740064a081  Софія | vytynanka Natural Strip CarpathianForest - 1 0
+e8a0f548c0aca2a3a1c679950d2b2e8bf90eb66f1862f14f1bc046d8775d2934  X & Y | opishnia Natural Card SteppeAndSky - 0 0
+c2ce9d9d3bcb8b1c49eef092af7e42b26cd9ac6a0d8a3ece2868246efd0b47e6  Лада | polissia Natural Cover Poppies - 0.5 0
+ddd98411f09a77e911f4a100a7033982d3f5ae18bbb5b88270c47e6c28825d72  Софія | vytynanka Natural Strip CarpathianForest - 1 0
 7e41ae6237858fde53496a165ae3bfb889e6e5e031d9e7d227d0df5db5e890ba  O'Brien | chernihiv Natural Tile Mono - 0 0
-352a6eba7ff262ead8341f4643edb9649545770ab92685d53777e8fd96be8cae  Καλημέρα | ruzha Natural Card Traditional - 0.5 0.6
-f4c1005cc85d51afac1fab6a097a438dfb3f11dd00b72b94611a3a0307c0e3e3  Кропива | poltava Natural Cover ManagedCode - 1 0
-dabe25b6b1c69eea66711923810c9d0a825cb7673e63b96a911f2bc089ff7800  Ірина | bubnivka Natural Strip ManagedCodeSoft - 0 0
+6b4cb15f98d1a9d404be03c540ff6cb6a9e159397202ba512ae69b7ecaaa993b  Καλημέρα | ruzha Natural Card Traditional - 0.5 0.6
+c6f0012c5560add30cf4727d5c64b887edeec8d92381b5a5f6c22c35ca661574  Кропива | poltava Natural Cover ManagedCode - 1 0
+e03d103b64615c1fbfc3c088ef0fa47c4d8b113cbfaa6a56f308a7d23e0ec2f4  Ірина | bubnivka Natural Strip ManagedCodeSoft - 0 0
 56a22519b56a22b2768ecc5ae54b203cde3706bfa408f527f380bd2bf0190277  Ганна | kylym Natural Tile KupalaNight - 0.5 0
-ddc842e67e5c42b179563565c8c5c0b5d772710a1b3f65f750c053c2846d37f3  Дніпро | lemko Natural Card SteppeAndSky - 1 0
-b36bb1e71eac28f9731808201e99798343edffc1aec6b574012f110d2de5e73d  Полтава | horodok Natural Cover Poppies - 0 0.6
-d9872d8944fce9f486bbc022cd657469e25f023cb7273ffbe8af096c40c22900  Café | lizhnyk Natural Strip CarpathianForest - 0.5 0
+8127d8075c58cf95de3f9d0ba055886e958385623fc7b6d583d43454d37535f2  Дніпро | lemko Natural Card SteppeAndSky - 1 0
+308b921001e344207d75ff36688f06ea5cb21ce596f14b5bad08f29536066d6a  Полтава | horodok Natural Cover Poppies - 0 0.6
+7df9ff007eb60898cf123a72d5abe2a1257ec90c2ef85d83b968943c5ebc23c1  Café | lizhnyk Natural Strip CarpathianForest - 0.5 0
 57eccb156ea5f76b11e2fc2b09ed3775282860d06f04f664960faac47a12cbb6  dotnet | tavriia Natural Tile Mono - 1 0
-dff23e0d0e8fdf604c622ac0875d02dddb6df5df6558da5b5aeecb4db36d95ef  Соломія | petrykivka Abstract Cover Traditional - 0 0 Letters
-cb2ff109d7b88dabd6039ee4040d1509fa5e4345b5acba84558be4bb098f0675  Богдан | krolevets Abstract Strip ManagedCode #512bd4 0.5 0 Letters
-7ab426c1867555421fa1466bf8a26dd4ade03892bb2aa838f36cfc0440a689b4  Львів | kosiv Abstract Tile ManagedCodeSoft - 1 0.6 Letters
-2025d7c8607f5dfcd167e7ef6716a6310f2f2476e1ea9690c88ee46fd4048aee  Соловеї | hutsul Abstract Card KupalaNight - 0 0 Letters
-a90cb8124fb6c6745744201e3927f446282f4bb43923b07ab90782f837a5403e  Мрія | trypillia Abstract Cover SteppeAndSky - 0.5 0 Letters
-d5f88a31ba0cf4a6e8281d6b5cab05d181d16b31d358413c8e7592676b13bdf2  Vizerunok | podillia Abstract Strip Poppies - 1 0 Letters
-7bc6682d614aa58c50a8111f4f8632430d6391b77f58764f39764f5c12912285  Мар’яна | ornek Natural Tile CarpathianForest - 0 0 Letters
-b5743a3443f2d4ce5a43c3bf7c5cd5269977fc41d9b7fc81e2cd04718628406f  ManagedCode.Core | boiko Natural Card Mono #512bd4 0.5 0.6 Letters
-070721a3eedeb4f9e822c9c4aa388c3847b3e1b153c3fc5f3ca8035424d4fff2  Київ | yavoriv Natural Cover Traditional - 1 0 Letters
-78883df1f985aa76565113db30c93441022d9f49eea3f17fb750cf69161faa72  Їжак | volyn Natural Strip ManagedCode - 0 0 Letters
-36926375948f6ed41206ed869f658b5e71f990c7990225609f021f219003fd24  Петро | sorokoklyn Natural Tile ManagedCodeSoft - 0.5 0 Letters
-c5e05c75f35d526e25daf8c90c4ca3458807810cbacd997e3ce9f4ca066107e3  Тетяна | borshchiv Natural Card KupalaNight - 1 0 Letters
-02f667729f3180b9889bfd8893127293e4dcdc5548e3a97af74db7dcbde9d908  Анастасія + Ія | volyn Abstract Cover Traditional -  0 Letters
-eea540796d4c7171ed1d2ee6e1ffe9562437a5e71da9c07b201ec72b6adc634a  Соломія Крушельницька | volyn Abstract Cover Traditional -  0 Letters
-9244f04b3a91956507f94484a11fe6cc43422f0f0751f4489a33128578fba391  Соломія | ikanycha Abstract Cover Traditional -  0
-ed51a8a1caccd25639cb3e6258c674507eb7dfb2734842fb077d92b887f166e7  Соломія | ikanycha Natural Cover Traditional -  0
-ecd7075634612c71922021e98c531119bb50fb2c334f8263958610776423a318  Соломія | kryvulka Abstract Cover Traditional -  0
-d7f14b5fe889d6684dab7a3ea819a2e0b777cda1cd47e7cdfb3b217d9872ad5f  Соломія | kryvulka Natural Cover Traditional -  0
-9159742d66d5e5205c7f847a576fbf86c961ab6623bf598a5cb1c80274bf71f0  Соломія | rizba Abstract Cover Traditional -  0
-ce769f9c80a4e9ee7790d3d9b55342e455c431fe3acc2551488c948f11f13691  Соломія | rizba Natural Cover Traditional -  0
-ef92045dbeba099d1571b529436f2512c0c70cc530c158667d443e1f9e5633d0  Соломія | mosiazh Abstract Cover Traditional -  0
-8236fb5ca5ea6afebaf3743db153968f2fefabf85670fedee6180864eb1200d2  Соломія | mosiazh Natural Cover Traditional -  0
-4b82e872a40189b224f2d8c0a86833f8607d724d6c2761fafca2c1114b70ab2a  Соломія | plakhta Abstract Cover Traditional -  0
-f027fdc3dce45ab1673237166749545f3466f317aa47fe96d884cbbb2b7844b9  Соломія | plakhta Natural Cover Traditional -  0
-6c2f3d8246a3dd2b766dd7e493e6bf358361e380ca9eee502accf114b2c25168  Соломія | kots Abstract Cover Traditional -  0
-9cb7b3560a2bb65bcccb99cbf72bb540a76af06392b40c7649e58e8f04db3b7f  Соломія | kots Natural Cover Traditional -  0
-ca12e54737ee11d7285c4ae20d893891d39bf88985d6a9924eb8f9e076aa7c8f  Соломія | panianky Abstract Cover Traditional -  0
-8539a53e646b3ea8b90ab436172fef3d34d83861aab655e44a04b1be752fef01  Соломія | panianky Natural Cover Traditional -  0
-fec93cc5d6dda514e25bcda024e0b155e3ee2f58a5b1b221f3fce5344977a3a0  Соломія | bereg Abstract Cover Traditional -  0
-3200e5588c8e1e0749c1b4b3ac36ab0d8f374df4d00e2c29011f4224aac10104  Соломія | bereg Natural Cover Traditional -  0
-5e63355d0c0596f5aec8a18f3c046c60a05e64670dc19c6d6670f5012ad743b0  Соломія | vybiika Abstract Cover Traditional -  0
-793bf41464746c34db9672c52e0565d2e238b565a7846332cfe8f57020f6ada0  Соломія | vybiika Natural Cover Traditional -  0
-24aa6de3b28a888c97290ed70b5ff8f69386926b4e0e75d16d0d8324d5af7fa8  Соломія | kobolchyn Abstract Cover Traditional -  0
-8e1682004a07c142bef7ba1a3798ef19028db5eff75e5ec38d782c3c64dbeb7e  Соломія | kobolchyn Natural Cover Traditional -  0
-f5ee98746cf8e30cf295c86183c67461000b6ce4e6fa9ad5674b5f5a6770362f  Соломія | kosmach-animals Abstract Cover Traditional -  0
-f2bcbd7db4e74835066e4fbdd2533eb6458b23f2dc9882fe1070f5d5c77acd06  Соломія | kosmach-animals Natural Cover Traditional -  0
-4e71d5311a7d4b0706ee4383505137af50b0841ffefdafbaf19f9a4e7b3d56ce  Соломія | bukovyna-pysanka Abstract Cover Traditional -  0
-1d2f358a6604c3096c08c174e7fc97e5c043fd7be28c11ab470f3ee1c0ce241e  Соломія | bukovyna-pysanka Natural Cover Traditional -  0
-6ade90e719029b09ffd228994c2a846598331c3278aa76fbea3c7e9abb3a0675  Соломія | slobozhanska-pysanka Abstract Cover Traditional -  0
-1cd553480ac3819f31a898dfb3980f99440fcac2b4520286cb76b6fa20f5881a  Соломія | slobozhanska-pysanka Natural Cover Traditional -  0
-70ba107cdfefa65fe0cde215be083322a9aa93112c365e62660d1e5482db328e  Соломія | adamivka-batsutsa Abstract Cover Traditional -  0
-6ad5f7308b87fb49c3521a5eab8b830a8ffbf5bdc63fdaaecbe580cf9c34aa7b  Соломія | adamivka-batsutsa Natural Cover Traditional -  0
-d187acaab473414742f752cc84d016fad5bfce05a21fc09fc11fcc015b36e3d3  Соломія | askania Abstract Cover Traditional -  0
-78f84db6e35345cf021d4ce6391e2c3fb441a7c2169bac1d52c7f6e3a5687c1d  Соломія | askania Natural Cover Traditional -  0
-cab17495de80691313800d207442c536b1a183b4f837323f35c1707ca77a8110  Соломія | azov-greek Abstract Cover Traditional -  0
-e6c8aabc528daed270a96bda506fc2237e4cdae23ccb7877878881ed93ffcd13  Соломія | azov-greek Natural Cover Traditional -  0
-9c372bcd6c9931db94625d69390812cd5f6b8d1aa66a643b974184efb195bf2c  Соломія | azov-psatyr Abstract Cover Traditional -  0
-ed7a36b0d5a8404e62452c00edd19d32fbae586e0cdaa2909ba426fdd8d7eec6  Соломія | azov-psatyr Natural Cover Traditional -  0
-c2bc7dd8b642ef06bc356fe0bdbbade29afcf64aa92c206da819911eb974662b  Соломія | bar Abstract Cover Traditional -  0
-6d54580d94f85638b91bbe00c155ec5cea54e6e8bf2a30f5cd8763fff7d0a5d9  Соломія | bar Natural Cover Traditional -  0
-5a8cb983faf862a18ece79e26de46fafed880c683b8c9e411680798ddbe77575  Соломія | bashtanka-divuvannia Abstract Cover Traditional -  0
-768dc62b0f0823fc415235bc46e018e24e600d67412a204393dcb59e467230e1  Соломія | bashtanka-divuvannia Natural Cover Traditional -  0
-ffbdaa1c4223e9fc4ee89703f71a83e010272b389e64042df6dcef8c7a445342  Соломія | baturyn-kakhli Abstract Cover Traditional -  0
-c7cd133872a7ca191f358c236ed99c8c09dd2614f104bbcc0fa42e9f0e205257  Соломія | baturyn-kakhli Natural Cover Traditional -  0
-3966d3bbf5d867d622a98df5d04638b08b9b95ec9608b328d2599d42f8022400  Соломія | bekhy-kulaky Abstract Cover Traditional -  0
-0c8f28e98a9fea5ea4e42ba77d15cd2aedaba045fd25db2e4a547d70f1364745  Соломія | bekhy-kulaky Natural Cover Traditional -  0
-ea551378e6480d3593aad1e086ed9eb1b19055306b48e1a8b477736a69a28610  Соломія | boiko-pysanka Abstract Cover Traditional -  0
-2ae752de81f1aadc63a53aa9d4a6f268320e49f6f7bd2c22b061b19fec048b8d  Соломія | boiko-pysanka Natural Cover Traditional -  0
-d6f1877434ef5bafe63939b0d9093302e2c1824021972ba3c9b30334e179fc6f  Соломія | boiko-shpylka Abstract Cover Traditional -  0
-97023693f2cf5f25e214eeaa09b94579acb745f36793a5571110e99568d9e5b7  Соломія | boiko-shpylka Natural Cover Traditional -  0
-6d043752733c78e00188a95d3ab53ba985005feae23f319eb3dff0adb4c2519a  Соломія | borysohlib Abstract Cover Traditional -  0
-0747c9d469b46bed77ab3d5caf64b47946b4f10b50b1a149e59244765e21a372  Соломія | borysohlib Natural Cover Traditional -  0
-9fc4dafabf64a17d48c80d2b0c342e9ef8597c62034598fd7a316aea250f310d  Соломія | brustury Abstract Cover Traditional -  0
-15e89102a5042da1f2a3d4fe2148fe0a33d8d65b935787ac2b33d51bf3762493  Соломія | brustury Natural Cover Traditional -  0
-dbc6dd34e64f67d890641e8f53ea822a977d5f3518225169dde2119e97e1bac8  Соломія | bukovyna-beads Abstract Cover Traditional -  0
-48ba9b6cdbbacfe955ff46d360336420b8f78eead124427c28433ee4dc095b40  Соломія | bukovyna-beads Natural Cover Traditional -  0
-a6fca9e0e5d498c7c2dd7aaacba11ebf95e7d02785ad5c60dc6fde6b25d36a7b  Соломія | chernihiv-lace Abstract Cover Traditional -  0
-3e35bbfdb451acf47c61dc8490fb9a0179d4bc39613dca1062ac68099c495aa6  Соломія | chernihiv-lace Natural Cover Traditional -  0
-3c5c08351e714a3828fcc277eb50780a0995e259fa0d4a5a54ef457c771bd411  Соломія | chernihiv-vybiika Abstract Cover Traditional -  0
-49c8e5d01171f220a152727c721acbbb9ea3b4d446db9e3a33c62f529f924e8b  Соломія | chernihiv-vybiika Natural Cover Traditional -  0
-cd2c823abe4567b0b54df84cb6c5a2cfb7061214a25fe6debaa13cce85908d8e  Соломія | chersonesos Abstract Cover Traditional -  0
-c71f20f98c2de25f14ebe5cbf5da82318883e93cfe3f4fe975e4f6df0af5e717  Соломія | chersonesos Natural Cover Traditional -  0
-0dfc2abf40e88b3056d644e336728c4ce72e4db8d782bf857675b8d4224fb640  Соломія | dybyntsi Abstract Cover Traditional -  0
-bb9055a922d9cc07810e0719f080a781984febcfdad3512fe4c41f7213f174f1  Соломія | dybyntsi Natural Cover Traditional -  0
-29ab059d82b6285ba1d9e3a04879787c1197064937b22ce3a2d00215c07ddbe2  Соломія | gagauz Abstract Cover Traditional -  0
-32bf498e1fa29a3ede20faa8950ee3148a5dd8e9d9f4dc5369119299de81c97e  Соломія | gagauz Natural Cover Traditional -  0
-6b61e056c861c0bf1d2bbb276720d60a8039b1e236532be88370e534a88155fa  Соломія | hirsivka Abstract Cover Traditional -  0
-6bc5c09eefeaedb211d3a334fba35c8fce6d7c8733608ecee8d68683f1d0b2b0  Соломія | hirsivka Natural Cover Traditional -  0
-bc0f4f9d6a209f4c051039b5905d4ab7ac24f7476a5208f377e14eba57514a78  Соломія | hlyniany-sontse Abstract Cover Traditional -  0
-6f05494bb9473aae7ba98f4be0a9f31b100f2c1bf6e1ceaa7377d215021acf9b  Соломія | hlyniany-sontse Natural Cover Traditional -  0
-b178fa4f67cb87e72c4d8db6cebff0539116fa439a23b2e3b5c3482e666c927c  Соломія | holovanivsk Abstract Cover Traditional -  0
-8fdd7505bf96dbf7d82a1a04843931f073470a38fd243213db59dec216f3ae62  Соломія | holovanivsk Natural Cover Traditional -  0
-77491dce8575fdb2e21782cb3da737c7e950e744226643b387dcc92d6487e038  Соломія | horodetske-wall Abstract Cover Traditional -  0
-babd1ba1859dc99584682ee67b29d2a472b00bc19722e5623046b4bb36d40ade  Соломія | horodetske-wall Natural Cover Traditional -  0
-435abdbd38df68fe00a2011773b1e50e9f164ebf660c71169acdae6d1ee2575b  Соломія | huseva-trypillia-eggs Abstract Cover Traditional -  0
-aa9bbca8e2a1b6a5e5bb1992232043ff55c515589fe49d07457bf46aa5166970  Соломія | huseva-trypillia-eggs Natural Cover Traditional -  0
-bb6498ddecf7b8e0729a1aa14e130bb3d35339c7e1ddbf45d2fc09eea7bd15da  Соломія | hutsul-pysanka Abstract Cover Traditional -  0
-1826f159b552a08f7a33affaab28f6d220a08c96711f9e63c27c26b1530023e9  Соломія | hutsul-pysanka Natural Cover Traditional -  0
-8d95187e81ce86a52ef9941157ecf59ddf3612f560f23a343fc6669e2cc733c1  Соломія | iza-wicker Abstract Cover Traditional -  0
-03b2edef945f0be860d2e018a478fffe3551ba7e79a7c0c8821491c3d2be442a  Соломія | iza-wicker Natural Cover Traditional -  0
-8104bc2b402811b1d7f0e3afce625857cdbd65a1921cb76e0019eeaaaca56b10  Соломія | kamin-rushnyk Abstract Cover Traditional -  0
-6aaa6c7f43857ce676ea73eae31a369828f177a5885c78d59318cde008d8277d  Соломія | kamin-rushnyk Natural Cover Traditional -  0
-00775e78e64c4bd6625c98d477d5daae1a0cefdaff9c3ee0c6123a0b2f310c9e  Соломія | kapulivka-frieze Abstract Cover Traditional -  0
-49f645f4631923fab61327b91f8ff69969fdfc9553b2bea5bc63a7bf0f82eb6b  Соломія | kapulivka-frieze Natural Cover Traditional -  0
-e88aec049347931adb4c9a7a32898057adf2a06712052c9410efa838762e6abe  Соломія | karaite-shetar Abstract Cover Traditional -  0
-9103367f6f301f13d2bcd35b8f85153013f5a40bcdc86a84553b506764b8bea2  Соломія | karaite-shetar Natural Cover Traditional -  0
-192b74eade0961520b7befde944dadee5c44b567138062c0fe0928f0147ac7ef  Соломія | kashtan Abstract Cover Traditional -  0
-01fe6e30543d25d6924da9352d957e2f2ae76033863ee1c8b17c058a4b12cbfb  Соломія | kashtan Natural Cover Traditional -  0
-5990e21e8493e0a0fbb207771fd0caec80153309c61a27823adaa5fdbb002700  Соломія | kharkiv-museum-carpets Abstract Cover Traditional -  0
-e16741d5e8bf28607f86df931a65247574d0ffad28474e22d5221a0c4d2e7b8c  Соломія | kharkiv-museum-carpets Natural Cover Traditional -  0
-e9e9512a4e7d6300dc4ede32405620e28dd52420b094914381248b6945a009be  Соломія | kherson-pysanka Abstract Cover Traditional -  0
-9d90a9ab74b67bfba2fee38a635612a87e4dae2755299840a3b2a048dbc440da  Соломія | kherson-pysanka Natural Cover Traditional -  0
-26ee7f957f5d234376c468041b964bce09bbbe86d1810891a5035abf60831bd6  Соломія | khodorivtsi-prypichok Abstract Cover Traditional -  0
-a88f947f1cc9c09c4a335769cabc0d8e266c425b1e850a4152872133b36f26b8  Соломія | khodorivtsi-prypichok Natural Cover Traditional -  0
-d35be3f2c4b55564f0fa76e2c02a94034157a571441e232af616b3ab917ba6cf  Соломія | kholm-pysanka Abstract Cover Traditional -  0
-eebe6b8e04b545388d0ce5bb419cb41c234e7eabacbc9815c34c6188a9d8fa7e  Соломія | kholm-pysanka Natural Cover Traditional -  0
-ecdd740e7adb4e790c7cce244b35145ff5132357f2496d4107fc942828a0739b  Соломія | khomutets-pines Abstract Cover Traditional -  0
-3e04edd3380d4676bd00921647f2cb4da983b64341b412869d91b951409f79b3  Соломія | khomutets-pines Natural Cover Traditional -  0
-344ed28ce70d9eaedf87b1f9f4f273d8a88aa042c55b13ca19bfabe3477c15b5  Соломія | kirovohrad-pysanka Abstract Cover Traditional -  0
-888f8614e9f7af548ed325c0a3420244b5fcbd900e0384b6a7c1890739cc20cb  Соломія | kirovohrad-pysanka Natural Cover Traditional -  0
-2921a41268adfb442711ce11be0eff5952605f2dfd0b28954c3293ecf8d781e2  Соломія | kniahynia Abstract Cover Traditional -  0
-f3e4b29504d5fb281990ccbbfefad26cf2ef8006c5370110e2633d5a4f0c629a  Соломія | kniahynia Natural Cover Traditional -  0
-5f69cedd54244bcbb4142d03d85832386df7e139939a2aa9f4dfcbbea470953d  Соломія | kosiv-heart-tiles Abstract Cover Traditional -  0
-e0d7485e11fd2d78de387d44c85dc2b94fda0075f7484d02d89c36849a311515  Соломія | kosiv-heart-tiles Natural Cover Traditional -  0
-46f52cfcd9a77e287e8ce50e4086ad2ca898882ed9cd71cfc8430d8482b68469  Соломія | kosiv-hranychnyk Abstract Cover Traditional -  0
-6cc977fdae084140871b8bba6610d5b2cc58b1c40241b910c46ccfaeea28784e  Соломія | kosiv-hranychnyk Natural Cover Traditional -  0
-5c41f2007362101f768a1d7181a15a1985796815dcd8d02a9f638ccaa89be343  Соломія | kosiv-keptar Abstract Cover Traditional -  0
-bbfcbd004533084df1ed11f7dbf6f5c3155a0dc9b58c2c5845c78cbb538c95c4  Соломія | kosiv-keptar Natural Cover Traditional -  0
-4e283a031a879087b1591ddf1b6bae072bf349db445915d2350b61274a211c73  Соломія | kozatska Abstract Cover Traditional -  0
-13a43c2ab8aa46cdb08806eb93561fa639f1ac58c6e525f21e6e194eb0151d74  Соломія | kozatska Natural Cover Traditional -  0
-05496f419924b379734359daec5085c88a689be5c41413c273941922f36bc0cc  Соломія | kozyn-shpalera Abstract Cover Traditional -  0
-6f7c2cc0fc882d613cc01e71810f458482a00c328279d05532a24c5a70753a00  Соломія | kozyn-shpalera Natural Cover Traditional -  0
-cc00193f2ffd35e1eef962eaffbb07c3e0b153b321b97158058a6fcc01bbbdc6  Соломія | krasnoilsk-bears Abstract Cover Traditional -  0
-139553f57d765f820c8b7b899cc604484995069ac625671bed67012172671f79  Соломія | krasnoilsk-bears Natural Cover Traditional -  0
-fcf434cb672b431a7c062664fd32e5032e488d91af48f39b150324f64a31162d  Соломія | krupove Abstract Cover Traditional -  0
-12d42d8a698be05cd145fd8176bf848efc13f4d9e52c9d2ee07f1624f9bdb4d6  Соломія | krupove Natural Cover Traditional -  0
-c0d0d5f4480b1f9013cb2958aa0052255ad2e793071448148b9032cf48c6f725  Соломія | krymchak-poias Abstract Cover Traditional -  0
-0e406ffea248726563f507341a2a6c56192fff5b81b81403e2d160e5ae2b92fe  Соломія | krymchak-poias Natural Cover Traditional -  0
-cc12bdc4871fab9f7491afeefc26228a8a1a0e673796ad965c2172b764f1133b  Соломія | kucha Abstract Cover Traditional -  0
-e4e479b06a3f94ee81f8a9ce49d598a9cfef583bf20d6733537ccecb5caa0230  Соломія | kucha Natural Cover Traditional -  0
-dce4dbee5bfa66dd87563d929489275499220f78ea92c63c50f6e7bf6f971583  Соломія | kyiv-pysanka Abstract Cover Traditional -  0
-01561e467e1e5bf30d9f51b9275991cd2ab8fa85e594e8b5a67ca4b35c4e6779  Соломія | kyiv-pysanka Natural Cover Traditional -  0
-73d32f58c41dfad06478ff0623910e468625d767b412faf1de3af21c7c43c5c5  Соломія | lebedyn-mytka Abstract Cover Traditional -  0
-fc496894b659c1f25b26099e171918b33082da22cfd0a5578516fbaa561fcf14  Соломія | lebedyn-mytka Natural Cover Traditional -  0
-1f0fb60e13f2db5476dd36cfbd026c977625d71d7812312ddd78e015897080f4  Соломія | lobna Abstract Cover Traditional -  0
-299735970506c585c6eced5da95977ceb4b42fcfb24e65f7f2d57a8a67eeac9b  Соломія | lobna Natural Cover Traditional -  0
-ab981b81d039b09aef09f1e7999ae244b3b6842aa08dbc7822a4de110990897b  Соломія | lubny-pysanka Abstract Cover Traditional -  0
-631f029baeb3490309bf8c515bcc2150bf56df69125262c78f056b6f242a5672  Соломія | lubny-pysanka Natural Cover Traditional -  0
-bd3c7f45421ccdb915f9366789cd0129dce3df8fc46b332ef56af0dd63fbe90c  Соломія | luzhany-horbatka Abstract Cover Traditional -  0
-dddbcec57c6ce10319c8fbf71dd433ae66cd695cbb55026557f11d95013a592a  Соломія | luzhany-horbatka Natural Cover Traditional -  0
-47f5138c36a494b3a2d8845657e8eb7b4fed614a9880d3fab10bd83987f9af08  Соломія | lychkove-stove Abstract Cover Traditional -  0
-6080e5cef8275a645bbe40d324e6a71c7cf5394fd1109df681a685e06fc8cbc2  Соломія | lychkove-stove Natural Cover Traditional -  0
-3f35c8710e30dcb9d9c244a79fececac1f335c390c78e9f1051780a4e37a00f7  Соломія | malynivka Abstract Cover Traditional -  0
-741a6d6348a767a69afa8364824810a4d27d8d20b87dedc2add435e219b5b1a1  Соломія | malynivka Natural Cover Traditional -  0
-ce65f5e998f2e24901a5470cc557099870d44fc4d9ffa2bedb5e4fea5a289a13  Соломія | mamaivtsi-kovyla Abstract Cover Traditional -  0
-789592117182ab826c714586ce2c0a27d8010940515aa6d70b82274cc88da87b  Соломія | mamaivtsi-kovyla Natural Cover Traditional -  0
-17aba1b04d2aaba77ac127570173e44ec7749bfd891de9e6a780327bcd754351  Соломія | melitopol Abstract Cover Traditional -  0
-10119271d19ad2c710b441b298bb3849720f184c3585561f868d99687c1e03c8  Соломія | melitopol Natural Cover Traditional -  0
-123a022b57776b9dad9286ea64948e4d3e8d972178c45bdcb19d02d37d34eb06  Соломія | mezin Abstract Cover Traditional -  0
-e16b5f2ae7e62f7726b0983b0f0cb980550c849c27e3945aacfd36a2d561d117  Соломія | mezin Natural Cover Traditional -  0
-1967f087f85c8ea6cd74b1c5c2756f835fa917351fb051d3fd5e8378d1c137d0  Соломія | mizrah Abstract Cover Traditional -  0
-8115a3e0aa131f7fb5ebc537358aa014797719bb34e5716bf85d42b4db86d53c  Соломія | mizrah Natural Cover Traditional -  0
-4c60c79523b77b090c325605ed14612d1f70019429acae8ae487d878b45c7ce1  Соломія | mykolaiv Abstract Cover Traditional -  0
-09ccd4af474cad295cfad897bbc75dee048672a272d2b5bc116497e216e40616  Соломія | mykolaiv Natural Cover Traditional -  0
-c3712b9ed747bb2a8d473f86209ded45aa41689751895f911ccd34f2318c5b77  Соломія | nahoriany-flower Abstract Cover Traditional -  0
-dc748b5321db0e09d228cc5cb850d6efa79a6e6e2d97f747cc36d1966cfc2720  Соломія | nahoriany-flower Natural Cover Traditional -  0
-da4eab14db0aa0003f52adca9292f15b82b25a85af1d180d2fb9884509cb60a2  Соломія | narodychi Abstract Cover Traditional -  0
-562d0ced256685f3d53b8a5a3839d7bb05cbf67489192e97cc31ea470346100f  Соломія | narodychi Natural Cover Traditional -  0
-9c9d5cccecf5b1578a0607a288a20dbad895297b606e12f995369cbcd51fc2ab  Соломія | nova-kakhovka Abstract Cover Traditional -  0
-6c277eaaa471730ac0bc3cce4f453bd82d9942ee4ad3c7899c520a0e1e003cb0  Соломія | nova-kakhovka Natural Cover Traditional -  0
-269010536e1701abc71022e6cf42e0f6e5e9cb71bc52a95506e5d002e607d7eb  Соломія | obukhiv Abstract Cover Traditional -  0
-d2f9c1ae33753640d03e7451389b540b9a23841bc37cf4861b484891775ac4f4  Соломія | obukhiv Natural Cover Traditional -  0
-3f98e25d60a6d5b8425e37e2aded91f3cadfc0ebb2d37aee8dd0df8fd86b6bee  Соломія | obukhovychi Abstract Cover Traditional -  0
-b3cfdd055c38667c71c9e5bff27873d430e4d94d4f05addaa644f036cca7f122  Соломія | obukhovychi Natural Cover Traditional -  0
-c7a1fffc00c86799ee2e5e53155b08d592f9caa44f862e884c5f21af1b7d0721  Соломія | odesa-kylym Abstract Cover Traditional -  0
-a47665b48c05924a944a2ac8ef5e2d4b016c5d784c606f77210a8117b3739834  Соломія | odesa-kylym Natural Cover Traditional -  0
-20572697034d55f7547b6e87919f8d00de88c20c065d820bdebd968f54dfd0df  Соломія | opillia Abstract Cover Traditional -  0
-2efa223ed1cefe03e93940f02f5ee53b9236486666544bb830153a2ffcf513ae  Соломія | opillia Natural Cover Traditional -  0
-604d8f79794fc36a3b6d195570827b0bb2f46aa51d1faeba070f61493f44a362  Соломія | ornek-kilim Abstract Cover Traditional -  0
-d1acbf808e647b8396c324b723b2cec1587f4ac43cf02bfc7720f035c5a4f936  Соломія | ornek-kilim Natural Cover Traditional -  0
-0c8f06a06340c229f0f092ee7d4964d5c29e08ad08c210e2f01e10c2c3181de6  Соломія | osynove-figures Abstract Cover Traditional -  0
-f64ae03e4f9e7564293b46b181cda81e9e98efed1daa09ccfcef458447230dc4  Соломія | osynove-figures Natural Cover Traditional -  0
-44086b08959bfc91bf0efd5767005c3534b6c968f37e9c56f2e87b876be20ebc  Соломія | panivtsi-house Abstract Cover Traditional -  0
-b68fc83d779caf04aeccc43e2e032b0711337a6563ef3450f645197657c627e5  Соломія | panivtsi-house Natural Cover Traditional -  0
-082fdb076342bedb97e19bce78e54f46f9e271688e65693398e128db9b35d34e  Соломія | pereiaslav Abstract Cover Traditional -  0
-6fef7a80b103fc7ee897faa39c258908cae2fde592d4713b77c4cff2db2ce8ec  Соломія | pereiaslav Natural Cover Traditional -  0
-4d57e09fce1ff323a6061b5ec6cfeecee7c03527cf34786743fcfccd6b3efe94  Соломія | petrykivka-papir Abstract Cover Traditional -  0
-1471885ee5b5166874c3827e9188e7f42327e51ee9cbcd2f2282eb7c35cb027a  Соломія | petrykivka-papir Natural Cover Traditional -  0
-fadd6f5fd27678d26f4b6a4dbed873a0f937e3dab8790d1199ffc273bfce453e  Соломія | pidliashshia Abstract Cover Traditional -  0
-2f06d9b2b3abd355263dc6f4f509ad9b78286c15b18c0666a44095b77d765e1e  Соломія | pidliashshia Natural Cover Traditional -  0
-0c27a92ba269e44a537281fda9a24a57a34df6869091b55a9d829badc057be03  Соломія | pistyn-keramika Abstract Cover Traditional -  0
-e7f9fb886bdcd9d8ae41c73e4024eb0434104b12326b5ba35c354a14660894a5  Соломія | pistyn-keramika Natural Cover Traditional -  0
-98a78ac3efd614d1da6548869c33edbfedd3154799107d92a29bfe011c52a50c  Соломія | pistyn-sleeve Abstract Cover Traditional -  0
-fbb4da6d759e25b87022dbb2e19f4ae66ee8907dd0059afd2fbe5675d23916ea  Соломія | pistyn-sleeve Natural Cover Traditional -  0
-7ca11383ca1a0454856c5f4edce4e7cc81f5daac05774526d7cbefc8982c418b  Соломія | pivoniia Abstract Cover Traditional -  0
-b60d0766460b06a4ce73cde88289b01fd6faa413425f4f8aa77c5b7c6a467343  Соломія | pivoniia Natural Cover Traditional -  0
-5f39ec76bce92b359c950e3e12bbb3f669f6fbb14081ad1f12ef8f12b0d9bed9  Соломія | podil-zalavnyk Abstract Cover Traditional -  0
-eb7c628501818c1196530aacd671edad87f42722be203b196b3a063c02273daf  Соломія | podil-zalavnyk Natural Cover Traditional -  0
-2fae98ad842606b4f889122e54edd882dd1f08a91106510e413c0300d9044077  Соломія | podillia-pysanka Abstract Cover Traditional -  0
-2717837ee67b532dbdf45ca8ce42a1c64af02b9646c122deadbcdd6fde2c68f7  Соломія | podillia-pysanka Natural Cover Traditional -  0
-850d38977a79c503c0baff0f1cb8fcb86404bc54bea03a7bfbb3c9f72f7710df  Соломія | pokuttia-sklo Abstract Cover Traditional -  0
-9a7ab91a02fa93b31fda0de16e638f5f5bd49ca49f0083f16605f7f10346427d  Соломія | pokuttia-sklo Natural Cover Traditional -  0
-7ccd73d1c30b5f04d0adbacca696b3f47f3fe878ce787e5e252807c8b5c8a706  Соломія | putyla Abstract Cover Traditional -  0
-9b175b2c3952bf5b9c58f74fbab5e04a6936f1fe64711a89e29e09eeeed71576  Соломія | putyla Natural Cover Traditional -  0
-fdef18f50ce02780c8d079c532ebf198d3eeddb9f81c927bc9e6f365b14c6e61  Соломія | radyvyliv-notebooks Abstract Cover Traditional -  0
-3ef11eb105d2aa52fe3be34ddc65ad012873d185e3a25e8e789d148d1d6637be  Соломія | radyvyliv-notebooks Natural Cover Traditional -  0
-68b400de0e973fe49e8e5628bc2544bcb0e28bc79734cb243151bd9083bfdc00  Соломія | richka Abstract Cover Traditional -  0
-cfe2d74f98153f5ef3dace327493bb78faef246aa3233c093ab5659ccb827a8a  Соломія | richka Natural Cover Traditional -  0
-1b0f969014f2d094e4c581266604de7b8feaf8ba5216747a6f94fab312f64648  Соломія | rosenthal-clock Abstract Cover Traditional -  0
-9936f6cd8b32bfa433f57672132a1a26b5758d02dc83db512685d01d92282918  Соломія | rosenthal-clock Natural Cover Traditional -  0
-66bcb4d8ba3077f3505e4e2db8858f32e303e867f21a1c4079f8827d3e45de41  Соломія | rudivka Abstract Cover Traditional -  0
-98256682a450ad1068692aab2d68d138a0449a3ef708e868fbfb5fca4edc4c32  Соломія | rudivka Natural Cover Traditional -  0
-7456692b6b7ff7d87c99acb963920264dc06bc065a4c24b836137ac547a62e5c  Соломія | ryhy-kraika Abstract Cover Traditional -  0
-e26c598e3ccf7635f4eaf58f32062235cd4e673e2374f50e5b51497ed3e4042d  Соломія | ryhy-kraika Natural Cover Traditional -  0
-dd536144b140799a784cf34410915ffb5016fbd6b12197e93d3e8e85f3da3b11  Соломія | sakhnivka-kolty Abstract Cover Traditional -  0
-55cd8ac4775932b0063937326f30625a57f009162eb68aef8aa3bb66d624c978  Соломія | sakhnivka-kolty Natural Cover Traditional -  0
-82bac0a188b318b72d92ef280080555de0d7bd9a6e5c97295ef19c5b9e0593a8  Соломія | samchykivka Abstract Cover Traditional -  0
-1d21b2e5da1a8d49a3ef7e8195cb16895cc3b3bdd510f942a3da8ba76b542086  Соломія | samchykivka Natural Cover Traditional -  0
-8117c3f34e4862d9036902ba92fd4cfa02fad1c334cb4f03ea499e77cc9e62a8  Соломія | sarny-namitka Abstract Cover Traditional -  0
-48f7b104aaa804625ec61d1f0f155b380ad26bc2b69549de3ad5f592471f896e  Соломія | sarny-namitka Natural Cover Traditional -  0
-3ed19994025a43c3456383b0b4afecb22bb164000cd23e11117a95a50905a69d  Соломія | sataniv Abstract Cover Traditional -  0
-0d4cd3fd8a43bcc0348da584066469bcd3032060a720638387a59b495b60ba50  Соломія | sataniv Natural Cover Traditional -  0
-8d85dc19cf9d517987fb08e69144e28516f0fb0c7e4973a2bb340013086aec14  Соломія | shatryshche-stencil Abstract Cover Traditional -  0
-31d35886a6c89401e55445ce657f0e6dddb43c972f56d9e60f5e4f28f15a930a  Соломія | shatryshche-stencil Natural Cover Traditional -  0
-c0153617927e0a322a7961d6c4f9e5aaa0a78eb0eda86b6f9063578ae04d4c38  Соломія | shkribliak Abstract Cover Traditional -  0
-df3f92bb8841a5f507ba8c85790bb3bf3c3a14790356a2efbaa2ff061856a80c  Соломія | shkribliak Natural Cover Traditional -  0
-c121fc99ef2ec90a1e00219060ce7581883adc4768d0c5da8e18bffc122ac130  Соломія | shulhivka-hood Abstract Cover Traditional -  0
-1168465d6390b18dbfa6f767fcf2b26ad4fc3e3a9d7cfd39969dc41c0a96daef  Соломія | shulhivka-hood Natural Cover Traditional -  0
-79a75dba0694e279885d16813996f9cc66ea5f9b775248cda9a0dcbbfa863013  Соломія | shypyntsi Abstract Cover Traditional -  0
-64a7f3d824c2154c0efa8a7487b29c5bb2f2034e76f5d2de3764aa5c78f0964f  Соломія | shypyntsi Natural Cover Traditional -  0
-272a0b681e29dad4ccb9a7bfc7dfa97dde385f5688272a58dc4bbd768ddd163c  Соломія | skrynia-pereiaslav Abstract Cover Traditional -  0
-481f1f86a4b2fe1fad13e6ea1b2ffbfd14741ed64fc4781ca4b96e59e0d395da  Соломія | skrynia-pereiaslav Natural Cover Traditional -  0
-d85b707b63538c6acb610426c1d404a09845f8a02a7766f55e54957ce3e19667  Соломія | skrynia-yavoriv Abstract Cover Traditional -  0
-896a039a0fbe24525ab4e013b997b7d202b5a4ff540d023810f44796b35d4f95  Соломія | skrynia-yavoriv Natural Cover Traditional -  0
-7c0b191ee3de1beea116001203e232211de461734779e6c323f91942df28d3c1  Соломія | sloboda-wedding-tree Abstract Cover Traditional -  0
-c5328a02e5431bd3924c26c83bfb9e7a966234cdfc88fa76b4ad3573bb7e3a92  Соломія | sloboda-wedding-tree Natural Cover Traditional -  0
-ebb06798fb10dede7d833508b68e8ec0fffad4ef2e48209a19b58993c0ff03fc  Соломія | smotrych Abstract Cover Traditional -  0
-86a2d5b9fbb4a483e855372142b406174ee0d6e748420e1bdae15bab64ae65a3  Соломія | smotrych Natural Cover Traditional -  0
-ce86edb9254f58f0b7ec0fe1571913bd991fb8326cd872d417b1b15b7765aca3  Соломія | sniatyn-white Abstract Cover Traditional -  0
-ac015dd82b984c07ae66510aef245233ecdbc59c613ba8c0969f78c231a11004  Соломія | sniatyn-white Natural Cover Traditional -  0
-48a3dd9f972781e4374bd5efa099a928b905eeddb7b8acc37918d5c1f9da7ded  Соломія | sokal Abstract Cover Traditional -  0
-d2a4b0a52dc7c99cd49701af2bda47e1c4f11f379768fb8d832941f7cd6e72f0  Соломія | sokal Natural Cover Traditional -  0
-d04336590755aee756838cca9e70f10e9f7f7fe8724931a733e29c2bb37ea840  Соломія | sokal-birds Abstract Cover Traditional -  0
-329b26e421cbb57792548670444b5ba84c8dbd117d49ca2e8f5bd74ac0fa3362  Соломія | sokal-birds Natural Cover Traditional -  0
-417d0adb6379c282d4856e51947c1a3ab30f0bd69bfead6806f1912543264863  Соломія | sokal-shirt Abstract Cover Traditional -  0
-1ee55b5aae560109389fd66bdcb5a6c6a03a93c70f4b2aaabd7650f0944f7050  Соломія | sokal-shirt Natural Cover Traditional -  0
-ce6e007504d688128be89ec5fbab8ae295f9a0cc6169450688f4b3b42c1cc748  Соломія | soledar Abstract Cover Traditional -  0
-91be20d23c9b5dbb23614eaf9c7eeeab1daf5851aa70c36482dc9231d8708691  Соломія | soledar Natural Cover Traditional -  0
-d7117c7f581f0925194db82926bfb7bdd751b52e18cad19d552f665b06c92b98  Соломія | sosnivka-wall Abstract Cover Traditional -  0
-f6d9f11837ebcc7b4f00688636e55f7951d1e656e217ba85bc628f638b6a2cb1  Соломія | sosnivka-wall Natural Cover Traditional -  0
-a51caf2bc5cdd1fa26adc07b2b78dd011d96160e623c84f8055912a996b9b9da  Соломія | sova-horn Abstract Cover Traditional -  0
-76591ad0f0d4a51dd408a686b62639c236773ace38ea5deef24ed1b82abc835c  Соломія | sova-horn Natural Cover Traditional -  0
-106f63357737415621ab26b1521ce937af839d46d4b4fd8f1b0adbb2e10d781f  Соломія | stanytsia Abstract Cover Traditional -  0
-0f4806ccccb0cd6fa7a8f6e5c97d13a93060221ebe3eaaa6d244d646aa78665b  Соломія | stanytsia Natural Cover Traditional -  0
-1ecee0e3dd84f25de62276b4087d85c2bd02df52a46c913b2958355a75898daa  Соломія | straw-pavuk Abstract Cover Traditional -  0
-f0c8a0d52df41f7454a7c32be6017048cfb1ffaa7f4740b552910a87a02400df  Соломія | straw-pavuk Natural Cover Traditional -  0
-ab3bb08e59de8a6d24a57d44e249673c0ab047c0c3a8ceca649fa7a637ac819d  Соломія | studena-wall Abstract Cover Traditional -  0
-a3d3d99751f30e4055042a6691ecb275f3702e2212eb045cddc162449cce203d  Соломія | studena-wall Natural Cover Traditional -  0
-9a939032671e406ed3728aeb099faa546ce7000f356579db5067b6e04d5aaa65  Соломія | subotiv Abstract Cover Traditional -  0
-d50beb15d5bd51485f391269251c3894fae1121c0df0bd90b1148ab83771227d  Соломія | subotiv Natural Cover Traditional -  0
-a4919101ed3c25b4955f46172c24090d38028955da09c6ff38829accc8593b30  Соломія | sushne-stonohy Abstract Cover Traditional -  0
-c0b6bb3ceeb4f3485d3d6b237755cffe55d136f6cbfc543436c49ce65f58c197  Соломія | sushne-stonohy Natural Cover Traditional -  0
-0e8acd88dafc8abcbbff660c399a83d57078de1f6d4b46808bae5d4103df20c6  Соломія | ternivka Abstract Cover Traditional -  0
-b2267036ee962588fdcac9360555ce900b959d9df5b73f4b586098d612ef916a  Соломія | ternivka Natural Cover Traditional -  0
-3f2bb5debc998c2ae34b4b61f7d6e614fe75ac93ca6cdd59e673112e1ad09e7c  Соломія | topelik Abstract Cover Traditional -  0
-f1b886bd1cfd75c437f810aa91f976ea97218a319b5d964006f5bed922a2113f  Соломія | topelik Natural Cover Traditional -  0
-5757daccedce7ceefad0b5be81b40d2433a33dab95251a8549f45bf2108a7a7f  Соломія | tovsta Abstract Cover Traditional -  0
-c8045eb69a23e14e0b32fdb8f7670650e55898ea60dbb666c7176df84e3ac6ca  Соломія | tovsta Natural Cover Traditional -  0
-219fde389fa0d80a25d08ec1ffc32b2dc1f1e471fbc6f2de2840b4453260c605  Соломія | tsvitne Abstract Cover Traditional -  0
-0e2d8b27f2dcd9dbc2bae04eacc0b6b4763e72962f601a87436a90a4afb48c5c  Соломія | tsvitne Natural Cover Traditional -  0
-ca590e805a49aa19d70e521e6928d695645eb5deb17abeefa0c5a48cc387aa66  Соломія | tsybulivka-koshnytsia Abstract Cover Traditional -  0
-30bb97585b84a4a4cdbd27c001faf393cde03649d2d186f516392cc95ee65672  Соломія | tsybulivka-koshnytsia Natural Cover Traditional -  0
-94abd635f15d93244e8015d456ef0b93776d5caf859728083f244cb69f270809  Соломія | turiisk-straw Abstract Cover Traditional -  0
-96793698809851158623e9a9bda4033386ba7fe3c22ac819a7e8b9dcb510c0a4  Соломія | turiisk-straw Natural Cover Traditional -  0
-d3e65123d4ea3aa34a9dbf5cf9720ae2fbad42dfcad1768cf4ed85e5e4543012  Соломія | vasylkiv Abstract Cover Traditional -  0
-02d52ac3d9bf5bdaab797d55873790a2da4004fcaa599765c97ef9639ea097b8  Соломія | vasylkiv Natural Cover Traditional -  0
-6924dc87d3fcb3b05334d32c0d682a13671e8ef689d3c6b44e0d286ee528fbe9  Соломія | volnovakha Abstract Cover Traditional -  0
-dacf9948f8f8e6ee80865b6116af238b5db116c9c575a2379e8b6d09e44123a1  Соломія | volnovakha Natural Cover Traditional -  0
-e6f7dd19975a4a78172e180520413bc0d756909e58d8494dbda5f04df4a29645  Соломія | volovets Abstract Cover Traditional -  0
-eafbad1c675fdc8fdee69eabc61aa7341f1777cde164b057cdb9022cf607d2be  Соломія | volovets Natural Cover Traditional -  0
-3dd1c659691843afc4b025310db0ff3d951a277c01ba2c5cc0efbca9214e2ab8  Соломія | volyn-pysanka Abstract Cover Traditional -  0
-2e2124d3af094211f96afec1884f0ceaa7800f82ceb113e54c440c4380bf0962  Соломія | volyn-pysanka Natural Cover Traditional -  0
-5dc74b7eb222f7de2db65894f9708b990060e787b76c055e382fe2294a17c947  Соломія | yakovenkove Abstract Cover Traditional -  0
-06935981933a31aed0dc47662f0d98ae988410652041ab97bf0c52d7718bb363  Соломія | yakovenkove Natural Cover Traditional -  0
-28e31a98b9e110c28a0ebb29d1dd6dbd0ac102a4afa583be67592bd6d423b0a8  Соломія | yavoriv-hapt Abstract Cover Traditional -  0
-da6356a81f6882bcc7dbe7c4120f890051ff5a637a43f77513abea57659acb9c  Соломія | yavoriv-hapt Natural Cover Traditional -  0
-dbf3a723607210408aabe9ba35c68163a2f53c0ca3790ac470173d1b1329aef6  Соломія | zastavna Abstract Cover Traditional -  0
-b1be3957bc63fb8a36a108fad5895db6b03f529c7bba6ac351576fde255e36a8  Соломія | zastavna Natural Cover Traditional -  0
-449213bd261c6c8f5bd54bd6912706813efa26ae1741c61cfdd2bd24505b7465  Соломія | zaturtsi-star Abstract Cover Traditional -  0
-91be403afcf26bc7fe909cf5dceecdc33a48f42058a53137139c6d3f4c1274b3  Соломія | zaturtsi-star Natural Cover Traditional -  0
-64a92e1d9c9863f9a82d4134ce29db5a6872ba5575e5315c8d8399581d9ea065  Соломія | zelenkivka Abstract Cover Traditional -  0
-6d0fb390095347036230ad9123c7f7b5a1f712909d8d86462d8d4ba9a7198b6d  Соломія | zelenkivka Natural Cover Traditional -  0
-ef803bf29231b475050ffa06c700ea7d0478f18fbd2fe8d816ce7dfc87172992  Соломія | zhovkva-korduba Abstract Cover Traditional -  0
-9519591338875561429b302c800b3f0ed532204eac7f26ac12c8dfdffe0ae19c  Соломія | zhovkva-korduba Natural Cover Traditional -  0
-735a296afb4db800b07795f3ac468725277f25b0c4392d715aa474c8458d3bf5  Соломія | zhubrovychi Abstract Cover Traditional -  0
-0ba0649075309626d87fc4c88f63f43f3bf9ec4f62270d390a49d4ec15ed1b5c  Соломія | zhubrovychi Natural Cover Traditional -  0
-c838e9fb9361752573df7928eb6d4eb74e14263a99f806cafb922c1237fc47b8  Соломія | zolotonosha Abstract Cover Traditional -  0
-7a3f5c29948e06336fd97b20a59181d7bce3de0c5fabb6caf6c3625514d2b666  Соломія | zolotonosha Natural Cover Traditional -  0
-bc1e263c2813b2e10990015f0bb0b1627de24f9ecba8df52b174069db9e3c01f  Ruta | petrykivka Abstract Cover Traditional -  0 Repeat 4 1 Straight
-3ac9d9c13a69e710f9750a497fbb69c12cb7c64941ad014caa752a621ee8a9ec  Ruta | petrykivka Abstract Cover Traditional -  0 Repeat 4 2 Checkerboard
-46cc9ffae2591c87e3df0953c6c803eefb786df2bcfbd4547a30a37913bcb100  Ruta | petrykivka Abstract Cover Traditional -  0 Repeat 4 3 Brick
-b83921bf0c06291e45fc5f9846f2d714eecbbbe5f30aea1238c0cf8bea89badc  Ruta | petrykivka Abstract Cover Traditional -  0 Repeat 4 4 Mirror
-a87ae299bd3780c1efea3f4d927c10a86946a965f6147991ab7026657b5710ae  Лада | kryvulka+vybiika Abstract Tile Traditional -  0 Bands 8
-e4ad816bcf5895d726233cc7da680de489a60a6dcec5a8dda42aa5965e5d57d9  Solomiia | kryvulka+rizba Abstract Tile Traditional -  0
-d1a94476b371485eeddc38679e03ef286c9f90ef7f5b0eb7c98ae4056ba853b9  Соломія | krolevets+vytynanka Abstract Card Mono -  0
-f1090c7b619f7bc0b44446af3efc4acb3dcd3268cc14eb7eb6a747aa0e7d310e  Solomiia | petrykivka+volyn+rizba Natural Cover Traditional -  0
-3d40b2b246880e53b1ce6bc49aeeb1b6f23ec0f95324be77862f277e3f6ba855  Соломія | kosiv+hutsul+ikanycha Natural Strip KupalaNight -  0.6
+7d10cb1c4ced1f6ace47035fad38af8d7ea26e563e55dea6065c66e0eaf67a2c  Соломія | petrykivka Abstract Cover Traditional - 0 0 Letters
+9fabb3b31e3e085a5d7e41018fca935f9a166b18f5b1e5cadb4e3c25d0882ee5  Богдан | krolevets Abstract Strip ManagedCode #512bd4 0.5 0 Letters
+02f999a77cb827aa5cda67b50f887ee4c672cd9200f8e2a070ac325ba064d27c  Львів | kosiv Abstract Tile ManagedCodeSoft - 1 0.6 Letters
+c511479d1f094cc2ecf8d196024cb04202f92dddb7793e5d6af48bd9419eb8d7  Соловеї | hutsul Abstract Card KupalaNight - 0 0 Letters
+fbe22dcc4137968e62c89dfdb842811cf42f0b2a98796dd8a2fe504d4d153f1d  Мрія | trypillia Abstract Cover SteppeAndSky - 0.5 0 Letters
+20feb15ec7806a5ed7d8a27046cb4d94365082e16192ac626b0f4cf6be112421  Vizerunok | podillia Abstract Strip Poppies - 1 0 Letters
+e57d852edc17b40ed4c3a63ca258b3fbea554c78ad46249de8dba61530a514dc  Мар’яна | ornek Natural Tile CarpathianForest - 0 0 Letters
+f9edd7de4c5cad491d31db84abf17ce3be55da37eeede1908e1cb41f1ae7e0d4  ManagedCode.Core | boiko Natural Card Mono #512bd4 0.5 0.6 Letters
+151faccee0153456d24f1ace10b60078d4d3e47a1c4a0a4e7a0fe26f56302ed7  Київ | yavoriv Natural Cover Traditional - 1 0 Letters
+5b7387352c6602f5ad32e9ebb575f6048b7ed9ff8d6fb7cd47bb0857f800b3c8  Їжак | volyn Natural Strip ManagedCode - 0 0 Letters
+367e83e4c97b2b920344487dd3f45ffc4c957fa44677cad285493092006802b4  Петро | sorokoklyn Natural Tile ManagedCodeSoft - 0.5 0 Letters
+99eac7bc06196545bef8651626563ca4074887677d72ac4a869d712f18e2dbde  Тетяна | borshchiv Natural Card KupalaNight - 1 0 Letters
+db81f9d7d34305d42260ec2112a018df0e7126a59d4b9178e307e335d12f071e  Анастасія + Ія | volyn Abstract Cover Traditional -  0 Letters
+ec2abcd145b44f17f19abf259d826da5a0d7973028ec732eb5700091d92591c4  Соломія Крушельницька | volyn Abstract Cover Traditional -  0 Letters
+9fa7880c232fbb4f36f30435f791905a1a851a282919969824bafb980efac243  Соломія | ikanycha Abstract Cover Traditional -  0
+36d68c186d2afa0d17d8a24becc19f7831b4270cb0f09f97cfb3e09896faa31b  Соломія | ikanycha Natural Cover Traditional -  0
+213ea2fb412f0387d8a1df4a0ef0c8d4db3f23aba7d33280ddbadbbcf847e9e6  Соломія | kryvulka Abstract Cover Traditional -  0
+62bd012b778bec2c9dea2aed0268009a78e89f34709852726a47e507020fc477  Соломія | kryvulka Natural Cover Traditional -  0
+e04852a20f7faff6dfa3ede7533d87b230fc804b215c3160d99854a48a190ec0  Соломія | rizba Abstract Cover Traditional -  0
+850d61ee9947365484cf70ed7eab21eac483dcbc4b9b61a88f3aa7c0888c1103  Соломія | rizba Natural Cover Traditional -  0
+2d9c23f8bbc5f9080b5ad402962e3b6a0b58925ef792f4edc05b54874542170b  Соломія | mosiazh Abstract Cover Traditional -  0
+59caa4f8cd76d48623a1f11d3144551b2b1f844135cf3cae318c1f35e8f68b07  Соломія | mosiazh Natural Cover Traditional -  0
+2cc74ca378fe5e1443a1483444e38b93c9d84aa9c64252517851782127566ea2  Соломія | plakhta Abstract Cover Traditional -  0
+d67d5718a23d07dff4cb85355cadd44e7f2928b47130337533d74eb763897d51  Соломія | plakhta Natural Cover Traditional -  0
+198b72fea95a1e1a995157378052428b0bf24b242ed967787227f4b8cae70741  Соломія | kots Abstract Cover Traditional -  0
+9938b7844e61d82e0a038648a142b521cf0ce803d5952fb8989c540b4c083dcb  Соломія | kots Natural Cover Traditional -  0
+4af90ae7a79040cc58d344f6545e13e5bc3c739b9f5157c189ce58fb17d6959b  Соломія | panianky Abstract Cover Traditional -  0
+d3b18c56ebac7cf85742ba16d7e2973fe8a6ba4c6c17c3df2cff38d469926a72  Соломія | panianky Natural Cover Traditional -  0
+acc6e84a27b997ebb7337ef2d22509e92c358b87db2b48dc9e2cf0541614de14  Соломія | bereg Abstract Cover Traditional -  0
+56eca81299242e81ace8f0882bd67dbfb30d7bfc204d34e45ce49c1febcb8964  Соломія | bereg Natural Cover Traditional -  0
+b67510f0273de08253b5f783a2317443c7dfa232a72c9d4bc66ed51f5a4564a9  Соломія | vybiika Abstract Cover Traditional -  0
+d82f89ab087d7f57d3079acd23eee0a4eee3ddfef2a1aafad63416a45d3d59be  Соломія | vybiika Natural Cover Traditional -  0
+5b369e3f326abfae79e959d534a284f03804a22d99255ab43c2bd9cfb46a469e  Соломія | kobolchyn Abstract Cover Traditional -  0
+3293a27f875ddf9830269426b44669f974203811c265bf48ee1b21a998ea1b4a  Соломія | kobolchyn Natural Cover Traditional -  0
+60f025a7cce7a8ad6bb6de3dde3fb202efd5eba16d41a8c7558cd36c6eea71c3  Соломія | kosmach-animals Abstract Cover Traditional -  0
+547514f88ca0fbe5c61cb23ea2b980eb44d822fa0059dfdb96e9a5ef2e5bb7a6  Соломія | kosmach-animals Natural Cover Traditional -  0
+e9876c96bd38ed1b283ebb7779060276f6b3e9372e9f2e4863433bae837b8b59  Соломія | bukovyna-pysanka Abstract Cover Traditional -  0
+a8ba3a9575f234139aa9ec2b213e18d8372139807f685a80de43f14f2b3272c7  Соломія | bukovyna-pysanka Natural Cover Traditional -  0
+6aaa10caaf84c1d2dbc731e3b5dcda24bc2c410ace57f987ebd64709609f739b  Соломія | slobozhanska-pysanka Abstract Cover Traditional -  0
+7a4a6c1323a305f637669a61b109691210cc0c32d1a4f9f5f7aa6d023e8afa00  Соломія | slobozhanska-pysanka Natural Cover Traditional -  0
+4875b603faa27e102c2d6ba263361841db5ed59bbcf878df8a04dddf9b1d72cc  Соломія | adamivka-batsutsa Abstract Cover Traditional -  0
+7ebea75052e3989e1bb29c38d5c78444894445a9afc792af0bd822b3ac0ed48d  Соломія | adamivka-batsutsa Natural Cover Traditional -  0
+4a0293970ea176403ce8aa7deb3e5f22b1e265d85e4a98a170368a5d0453429f  Соломія | askania Abstract Cover Traditional -  0
+d57e965e4a100a8312ad0697fd8881d233f4d322b4fdd910b62b2d54b5fd36c7  Соломія | askania Natural Cover Traditional -  0
+7f2ad31b10ab0ef652a5a7748ca620ee898dd8d7aa42b0fe56b620cb971e2e27  Соломія | azov-greek Abstract Cover Traditional -  0
+8141ef688da5ae6b466a383a6f57ba4639b3e3186b8b49bfcb9e7dae01695100  Соломія | azov-greek Natural Cover Traditional -  0
+bc9c577d65aacea3e7457ec8c785e47f07d0c840e6a8dc39ab6066457e0b698f  Соломія | azov-psatyr Abstract Cover Traditional -  0
+6a1ca6f8ae3030a0e6964c2412f81ff6077dfa947b2fa48cdadbde40033189cd  Соломія | azov-psatyr Natural Cover Traditional -  0
+69f5e3a2092d24a4de9cd88787ad9282f2b31b981ddadd633494c49ef90f3944  Соломія | bar Abstract Cover Traditional -  0
+b92124589aac6bfd80430d4cd9278b2af81501b88eca0fe97179e50f18f68084  Соломія | bar Natural Cover Traditional -  0
+0b3ecbdcec497ba176f595d4ac2a8045f320f50060dce14c1e46092050391e73  Соломія | bashtanka-divuvannia Abstract Cover Traditional -  0
+49750189eae195ab047849b5132a98198706d213ddf2589c3ed0cd6ce1abd00a  Соломія | bashtanka-divuvannia Natural Cover Traditional -  0
+84fd819d7c4dff81e83a54ae61c8ea33ad97fa5471a59233a4852ffb24998c95  Соломія | baturyn-kakhli Abstract Cover Traditional -  0
+51ffd39e5eebf3615c913de4d191913b82b36135fa9de0156f290b66cf7f30f2  Соломія | baturyn-kakhli Natural Cover Traditional -  0
+2e5340643c68dec6d65d36dd64dca94bfd923aea45f4fb39b625ef70c34c0e6b  Соломія | bekhy-kulaky Abstract Cover Traditional -  0
+136716db6529216885b826035ababff793306928af8207858ae1072843542d9b  Соломія | bekhy-kulaky Natural Cover Traditional -  0
+0781fd8250f8e54706267cce8a1cefd5bed17099e3b75cdebc2df42b00216c71  Соломія | boiko-pysanka Abstract Cover Traditional -  0
+90db1c2bdc839169d8923a19e4c5eae03c65a5e2aeeab9e12691ed91feb7b4d3  Соломія | boiko-pysanka Natural Cover Traditional -  0
+48c95bbcb0db00344dc2c56e4d5cf60d5ee806b7402c82403c260186f4d0aea3  Соломія | boiko-shpylka Abstract Cover Traditional -  0
+79ceb836e5151ff8202b7ff9c350b21187ca11d58461889738ce2e0949a8b189  Соломія | boiko-shpylka Natural Cover Traditional -  0
+7c966e541d7de1187b94c5e032b15183628a81400e3903d2641b9e49740d613b  Соломія | borysohlib Abstract Cover Traditional -  0
+01a486e41253ac16e30c1d5874a1e951018f51b14fe24167c9409f6a892a8337  Соломія | borysohlib Natural Cover Traditional -  0
+2c316c38e9cdee99b2c6c4727164e63fe1586fe505067257b6c1ab676ed4e503  Соломія | brustury Abstract Cover Traditional -  0
+34098bae0f58631cf3141c220d69dc6339ad2ac9470e31abf1d75542bb766e38  Соломія | brustury Natural Cover Traditional -  0
+e6f3f8097234ee81703141bc34ef946daa52c9b88172efb16d6e67c134120bb1  Соломія | bukovyna-beads Abstract Cover Traditional -  0
+03945989763534e2b0b16d5fbc014d56d9221563db7d490c3278096eb7b59302  Соломія | bukovyna-beads Natural Cover Traditional -  0
+3677843a68f84af9c357b6d6bf09dddfeb8f3a3def92ea9b31722fd1e94c4fd5  Соломія | chernihiv-lace Abstract Cover Traditional -  0
+53d5ce4158b54a14c5368ab9e3ba185c55a80f484717d7b241a1dffd42c45f86  Соломія | chernihiv-lace Natural Cover Traditional -  0
+8c862754cc39efa2144cfc68e68ce8e9e3456907ca9dfe8d9a3543318e0f8417  Соломія | chernihiv-vybiika Abstract Cover Traditional -  0
+117655563dc87d8a0888aa83d6a7b1206ac8821d32fee2545874ae2f2d3c1a10  Соломія | chernihiv-vybiika Natural Cover Traditional -  0
+eb2dbc7a9d53f7fcb743b38047f1f2a0d667a2887ddab3347d05f659939cb427  Соломія | chersonesos Abstract Cover Traditional -  0
+3620613835d9e6cad8c5c4b7133cb581e3970ec90b0755ac9cb41375e696825a  Соломія | chersonesos Natural Cover Traditional -  0
+0aa64744d24d43f55ae00c095873cf77d7044b1ea27baef0367f97a3e1144e4d  Соломія | dybyntsi Abstract Cover Traditional -  0
+7f0f94631a70947d765b369f490391220d36e5a4b4bfd2d050a5ce857141f16d  Соломія | dybyntsi Natural Cover Traditional -  0
+223adbd4966552279a8199138151996bf983a79c421a10e6bbd366b342782435  Соломія | gagauz Abstract Cover Traditional -  0
+65bb4e6a1e9346cc3793715348458cf8fc1697a9063c78cbaf7f8183813876f7  Соломія | gagauz Natural Cover Traditional -  0
+46dc255d8b00b9b0cd08fc08a7ac424d8014d70e39f856619cf96a3ca2ee298f  Соломія | hirsivka Abstract Cover Traditional -  0
+ae74310e725f16f4c580428433dcaf8bd105bb8292a582d130c90a5634566288  Соломія | hirsivka Natural Cover Traditional -  0
+9659f8678c53e08b1d461ad00f3cb85bcecafad199e7725b9a3b443d1d7b4def  Соломія | hlyniany-sontse Abstract Cover Traditional -  0
+6c1b003712442de1e39e1d88e989cf4bd15a8832b148a22e2544baf7535eb69c  Соломія | hlyniany-sontse Natural Cover Traditional -  0
+44b9461705e677e251ef08a283350fab1de79deac1d74ed6d7ad8d5fb5d8aba3  Соломія | holovanivsk Abstract Cover Traditional -  0
+92e095c8ef9a8aa96576efa1500bf327cadff2f3f4b8c2cce24005a69b70e806  Соломія | holovanivsk Natural Cover Traditional -  0
+23a7fbf14606cf423ff2d10cadba6a3c0c7618c20f5bb07cb6d62be2b1659b85  Соломія | horodetske-wall Abstract Cover Traditional -  0
+6b21c05adce8c3722ad3f1c2c85ec648d3d8b42b337bfb2c6aaa7e64f31e6c55  Соломія | horodetske-wall Natural Cover Traditional -  0
+fa7c96c75cc327592e0b0dd24d79f337a6ec5f4b28ff6e50308bb35306080395  Соломія | huseva-trypillia-eggs Abstract Cover Traditional -  0
+85dbca0d68bb33d1560a5678dd0ae68053b3f218ee7983fa409480ee266aff40  Соломія | huseva-trypillia-eggs Natural Cover Traditional -  0
+fb7fe56a2367e6eb670dfb88c08137df33ef3574cf5f401eac3c932114c78c9a  Соломія | hutsul-pysanka Abstract Cover Traditional -  0
+8461851b4c51af727acde0d09ae74020526704f408f31fa310754bf8707a3898  Соломія | hutsul-pysanka Natural Cover Traditional -  0
+6e7fd2eca3a0114e3972e97226114230f2bee1159d8691892d92d9f7b7f6e0ad  Соломія | iza-wicker Abstract Cover Traditional -  0
+eecb2b30fc507b3f153b67e03b0434d84a06f75188177d973146343149b9478d  Соломія | iza-wicker Natural Cover Traditional -  0
+8d67dc997c6a46158df186706a766a3ae0ffb123a64a1c82a0e05ab6b014dd2b  Соломія | kamin-rushnyk Abstract Cover Traditional -  0
+beafb17627a85ad3455c6c1ea3cc6c6ca829651fe255026b38c655c6de3fb4af  Соломія | kamin-rushnyk Natural Cover Traditional -  0
+6b3cf3e20ef079a00d6b84646dedc132d40cfadf494daed5c3ec43b94331bfea  Соломія | kapulivka-frieze Abstract Cover Traditional -  0
+44d9375b24dd4d50bbc029f8369fe170a84c17b650e8fab313791521bc1d69a0  Соломія | kapulivka-frieze Natural Cover Traditional -  0
+6056eb346f9ce62f1097f583e6e7b4f4d2d6c9f9f40ae48b92d8fe52be7b5d05  Соломія | karaite-shetar Abstract Cover Traditional -  0
+ad042b01a1b3e45e28355ae27e4f81dd5c294ebd5814ec48d2590d4b9906d3ae  Соломія | karaite-shetar Natural Cover Traditional -  0
+75dd504a22ad9911a7d96ffde2137f5d6446ec26eb13ca2651c673d565fade8e  Соломія | kashtan Abstract Cover Traditional -  0
+08ad82fc1858d91745f28f334bd8fd2ebd232ba9cd74ce2fbe5f9261fb79097c  Соломія | kashtan Natural Cover Traditional -  0
+1ba16e050dd07433518b95bac3d2e76eb7a67c76c9ed79cee32eb955963f0291  Соломія | kharkiv-museum-carpets Abstract Cover Traditional -  0
+c4cde7955c4cc5fc62405b16d2a551e7b8de5417538376eef328847b7e0528f6  Соломія | kharkiv-museum-carpets Natural Cover Traditional -  0
+ab2d054dd22e2ee8164c8747678907d3bc899119fceabfddbf075f7b0e997bcf  Соломія | kherson-pysanka Abstract Cover Traditional -  0
+9647147bd497c72214a83bbf0f8c515b55b3c43c3e59247f3eba7254c06b501e  Соломія | kherson-pysanka Natural Cover Traditional -  0
+35abc071122e3a2f1d01cbbd3ad41ff4073cf45da2a430a338dd2c535bf344c4  Соломія | khodorivtsi-prypichok Abstract Cover Traditional -  0
+a81727d14382fa16e46ce078e26856624e32392e11446e0843c9e03ea7461fdc  Соломія | khodorivtsi-prypichok Natural Cover Traditional -  0
+5b280ee752f8467aa5d85b812a2e6aef1ba1105c5f27420ae0e4d1d65147f52a  Соломія | kholm-pysanka Abstract Cover Traditional -  0
+030f5c8c097fe30bc90d5282556ed70ef6808d157fca970ede150c9a462c7937  Соломія | kholm-pysanka Natural Cover Traditional -  0
+1f4d1f4850204b13977e553fe4fec9978a45725ba9f0cb82c0138482ed00a548  Соломія | khomutets-pines Abstract Cover Traditional -  0
+e9ca7fd8b32905c869a8651f68a6bfcde96a3276a400baccc9fbe761ba3218aa  Соломія | khomutets-pines Natural Cover Traditional -  0
+25a02c04c315f7f891411298db5c6416479fb41d20ed672bd7be89d1f42999e2  Соломія | kirovohrad-pysanka Abstract Cover Traditional -  0
+4d72c117d7e1aa1126e5b0f87c349038cfe54df5d92f91057b31110ecf3db75e  Соломія | kirovohrad-pysanka Natural Cover Traditional -  0
+1310e346856d7ea9dade5e5f9c05bbfeca601a14373508f7d9c80469213bf15d  Соломія | kniahynia Abstract Cover Traditional -  0
+96cc39fe9f2c5a0bd5ede54dcd4dcb9bae0e5aa90adff235872ebefb0395bfb6  Соломія | kniahynia Natural Cover Traditional -  0
+5a49590189b9751c06a31bcb706b12903d2339432031dba25871835502ab0203  Соломія | kosiv-heart-tiles Abstract Cover Traditional -  0
+cc782485aa5fe7e36d105ac9414f7ad58d530c31793b4e2a0c9a47f883bb427d  Соломія | kosiv-heart-tiles Natural Cover Traditional -  0
+57a4968129b59180215925d7ba931a7906f072d157bebc120bae6abb727409b9  Соломія | kosiv-hranychnyk Abstract Cover Traditional -  0
+1c2a41819cab1e4c22111b890c16f0ec8e6aa1860a15e6b58a02945e52bbf70d  Соломія | kosiv-hranychnyk Natural Cover Traditional -  0
+aadd37273ccd14f613b4231d5462f51104786bf71f77a4955ef5bd5ec8b767ef  Соломія | kosiv-keptar Abstract Cover Traditional -  0
+f4a6195feade70262815c5f801f400eed2a1d4f85c7ce92b4046174650b64450  Соломія | kosiv-keptar Natural Cover Traditional -  0
+3bbdff25ad99ff7b9271602d3df8ce985b23a00153ac45edd49ff9ce6b3fc6c1  Соломія | kozatska Abstract Cover Traditional -  0
+3db10684bbdec54961f2b31e5d40ea86c073b8bf44a38398e781b174f551ae8e  Соломія | kozatska Natural Cover Traditional -  0
+d8aedbac51c1ff149047cfc9583cdd66afdab7d0df09050b3124008d702b96e4  Соломія | kozyn-shpalera Abstract Cover Traditional -  0
+86f311466d2adb61fb575276215676c1e117ec1cd5c7151aaa3bde16f3cef3e1  Соломія | kozyn-shpalera Natural Cover Traditional -  0
+222fd82d0a76df63968043931dcbae52cd25c755e4b8abfbc7f1f3da1f261e39  Соломія | krasnoilsk-bears Abstract Cover Traditional -  0
+d4721c57ba19776b3d4f19ce6d8ac3cf83e85e40501ce841c86fe8c31f106ab5  Соломія | krasnoilsk-bears Natural Cover Traditional -  0
+2fd75e0d233d6437465b09d918abb9f68a03577bf38258e5368224b5b4bb557d  Соломія | krupove Abstract Cover Traditional -  0
+2585cee62a677b6d0d72abcf804e68b5398456e3ca1522b1a7e9ebe35b4482d9  Соломія | krupove Natural Cover Traditional -  0
+8021ac0359dbebf998037252db14d60888423ade33836f9c2d74766b28b875c9  Соломія | krymchak-poias Abstract Cover Traditional -  0
+d18a5a27dc146946052114f897bb70dcb9a0aa967b237f1ac59d87d340b3b377  Соломія | krymchak-poias Natural Cover Traditional -  0
+60a6b0586fd42fbc87f8e60ecbb50007c04a256e2bf757efb50fa20099981227  Соломія | kucha Abstract Cover Traditional -  0
+2515ed25a5f6be337c6875f94711c1d0675ce9d69312fa325dd73142c3a264f4  Соломія | kucha Natural Cover Traditional -  0
+88471abb3c0e5e1fac333e0e97533cdf5c28e2f4540b2ab8abe7700f3d18a94d  Соломія | kyiv-pysanka Abstract Cover Traditional -  0
+0a828bf704bead7d45995449fea22e6d57341bd45debf59c77be89e202a0a734  Соломія | kyiv-pysanka Natural Cover Traditional -  0
+72c25121848edc1ac7db72ef27ec5d7a65f5d6c820584d1f2277bdd401d741a6  Соломія | lebedyn-mytka Abstract Cover Traditional -  0
+55a0293ca30d9060b5d37aa48d6ae91323d4dd712a4dee3a61820d9cce06f9d1  Соломія | lebedyn-mytka Natural Cover Traditional -  0
+93726c8701c83cd32b4444a97288a3c2cd29ad33502cf335eb9ba9c7b4ea5239  Соломія | lobna Abstract Cover Traditional -  0
+e01142fbce5b4e9bc1e902a1710dcfa742454bdaf4eaa35a6f6f6a08587c1b80  Соломія | lobna Natural Cover Traditional -  0
+3c5e02f3b66be1db20c629eb5299a6a24eda2104ad072cc105a31763a54e092e  Соломія | lubny-pysanka Abstract Cover Traditional -  0
+703ccfe7bdde0b4d89992553a14fe936681fac0f9038c0137a5fdfa34f0ed5df  Соломія | lubny-pysanka Natural Cover Traditional -  0
+73eabbdac648daecf3fef8c692f87f94b984b3e10e9e65934262e072e7f5ac68  Соломія | luzhany-horbatka Abstract Cover Traditional -  0
+b8ec6240a7389ae73b109a516b1f1eb54fe4ee8828858f54f0bbf34e86d0dd7b  Соломія | luzhany-horbatka Natural Cover Traditional -  0
+f964eb7885920b75f275ce703ae2738f923888c29343d16f57eda1e3aff076b0  Соломія | lychkove-stove Abstract Cover Traditional -  0
+ae206e49e8af2b2481b1000f0e7c53052d350bb54e3a9fbebefea7b544ed92bd  Соломія | lychkove-stove Natural Cover Traditional -  0
+6016f1d8225f89c194fd888dec0221ce69f1b5e1947902363f5a635d2dd55642  Соломія | malynivka Abstract Cover Traditional -  0
+36273775bb6e20721069f2cfdef1609b4b1f3d9876e59b8d045738d7501e4a21  Соломія | malynivka Natural Cover Traditional -  0
+a32c9eca7a30715a2c0eeb815fad62547ac61e6409d434ecbab52c3baf7c126b  Соломія | mamaivtsi-kovyla Abstract Cover Traditional -  0
+285abbf2b1de7535e3345fe881833b4b142d0c36c3f13f5a6b4b4497789fa65e  Соломія | mamaivtsi-kovyla Natural Cover Traditional -  0
+8088cc9d8822a98969164b9eccaaebfa9f6573ea901f3c80e460330debdae789  Соломія | melitopol Abstract Cover Traditional -  0
+c65295acdc610ef78478bbdb65c5cb0cb91b8deeedd1634e73ab41133569b6eb  Соломія | melitopol Natural Cover Traditional -  0
+904d8bd227fbb0da2924342a291028f40927d245fe3c1016f20a57b0db0facc0  Соломія | mezin Abstract Cover Traditional -  0
+1d0b10226954f772d348a9254e86e353c6f37eae9ecba179620f34580813a7f1  Соломія | mezin Natural Cover Traditional -  0
+de69ac49810270a365114d0933837912b5c3f5d806f7fc604c9e0890b90eedcb  Соломія | mizrah Abstract Cover Traditional -  0
+f782c24c66f56513ab45ab3a07fc3b6a5340e7e7a9a41cd2dbc6adcb3d68ca79  Соломія | mizrah Natural Cover Traditional -  0
+fe1f8a0871c4c4dcd84f32bb9847a6f9e5d6f2093c32a949d4f04a8723c45137  Соломія | mykolaiv Abstract Cover Traditional -  0
+98f6572f7cb2835c738e606e6faf024db2cb29a35857c83e4b841f44b8295625  Соломія | mykolaiv Natural Cover Traditional -  0
+d6d4474fb44c0bc58b1eace248789886253f06272aa2e458766d51124e8e7bb9  Соломія | nahoriany-flower Abstract Cover Traditional -  0
+1d00c6b095504f4596713377e4d13fb3399c5bd00fb7e1586fb0971d7df2dabb  Соломія | nahoriany-flower Natural Cover Traditional -  0
+6a5dd7bdd22bee232f6bebbcad7bb9bc80310f2b14c77c162a629814a619db1a  Соломія | narodychi Abstract Cover Traditional -  0
+2758aeed430fa96908534b3140b9425c862de6c03b538e22dfafb9fac19729db  Соломія | narodychi Natural Cover Traditional -  0
+9fb2108f15c5aacc5d190429be97a6f9398db3432a656440ad6bc1526ec8b699  Соломія | nova-kakhovka Abstract Cover Traditional -  0
+f071d0330a01be7b85b1aa2f7e63d943a4fd9e06486c5833783b5d7b850682a8  Соломія | nova-kakhovka Natural Cover Traditional -  0
+2da6d2dfa1c8600704e7154374988fc849f618229cc2f62c8f6fdac22dd4ccf2  Соломія | obukhiv Abstract Cover Traditional -  0
+76688b26c94ea11f034261fb7b3de77e4f074600ccf1cba7c5dfd8caefaa6f8c  Соломія | obukhiv Natural Cover Traditional -  0
+31ef2f97368a5430957fae1f585554dddef22b4d6ae8be4ec6fbd5c955a796ab  Соломія | obukhovychi Abstract Cover Traditional -  0
+2780c31ca3a1c17a507e96a9f54f506514be843f160cb7d5ba780d7a6bbb37b7  Соломія | obukhovychi Natural Cover Traditional -  0
+77c858afa053f38d464001eb5b5b8b8cc2ff5b04cfc26f97ffe9647965e6c683  Соломія | odesa-kylym Abstract Cover Traditional -  0
+f084c6412fb71484957c7fd48cb234fa2d76a93d0071a0b27645621b80abbe18  Соломія | odesa-kylym Natural Cover Traditional -  0
+f85bf81c08aa71c485f7060af3729a7b4d8ee7d70751cce9bb9bba063f2a3950  Соломія | opillia Abstract Cover Traditional -  0
+5ea2ecae0fd2c8c5484786824c761991de84e732f632bb17345db066ba08fecd  Соломія | opillia Natural Cover Traditional -  0
+667b3f411e945143e1fac3ca6516c3145c3155ac0018ca8c8270b44428c9c0de  Соломія | ornek-kilim Abstract Cover Traditional -  0
+7edbfaf9f165b97ca7b5b6b8093730e14cef8e459f795091f5c50260408db1d3  Соломія | ornek-kilim Natural Cover Traditional -  0
+cefcc42f1b3b71564af9dfad71256b9e7d7e31e8d14137777c732e2d15e3d9cd  Соломія | osynove-figures Abstract Cover Traditional -  0
+bebea57710d58bbafe51fd585648f73cccb20ccd94eed3b02450e66533462792  Соломія | osynove-figures Natural Cover Traditional -  0
+4315c2a670651d532f083686fd71483be2219e4f7079c9ca4549d0171f32504c  Соломія | panivtsi-house Abstract Cover Traditional -  0
+a3d3c62273445cc0a181f6524ee033a4ecfeb0465ed156c27f1b80bc9a899e9d  Соломія | panivtsi-house Natural Cover Traditional -  0
+dd33cc85527f7d89f07c72625bbbb3a15cfa1adcee19b248e974281b7ed94bcb  Соломія | pereiaslav Abstract Cover Traditional -  0
+05ef39e1062bf7325aa70400b1827c8cbdbf2bc12d36bda7eb65fe934449e134  Соломія | pereiaslav Natural Cover Traditional -  0
+aa44d7f0bf0272f62cb13f5da632e07022666f8c630bee5b887ff01d33a729df  Соломія | petrykivka-papir Abstract Cover Traditional -  0
+07bf32dcf4f4131e0340ca029b19d1594d124b2f9164b2ae5fb76a589a6ede12  Соломія | petrykivka-papir Natural Cover Traditional -  0
+fc91d83f259e3ef98b92e7febd292001b7371855f7f981190c61fab0d85dcacb  Соломія | pidliashshia Abstract Cover Traditional -  0
+df5d7515a13985043f109e1d0a35ca18ecefa6fe33aef31f3bbd6bc39397cdea  Соломія | pidliashshia Natural Cover Traditional -  0
+8b04fe4adb3eafc216308745c8a2449294fce1476a0c863b43249a0ed89b5bd7  Соломія | pistyn-keramika Abstract Cover Traditional -  0
+a3091133566ff1c8e5f77b1c3b24a9fa7505b4907092a88c9cd3a25372a527ac  Соломія | pistyn-keramika Natural Cover Traditional -  0
+8c920e67204805c893cceb59c423575704e3487e1bcd96912f3963c936ff45dc  Соломія | pistyn-sleeve Abstract Cover Traditional -  0
+bfa960cff4e55493044c9a723f3c20183554f8972c44c6503f3d0be326916403  Соломія | pistyn-sleeve Natural Cover Traditional -  0
+d519cecb615244b517d21da1bb01941e3c3771f9baad86daca99dde283790579  Соломія | pivoniia Abstract Cover Traditional -  0
+357effc9c948138898bfc989051071edcabe6fbd30620fbf7d3aeb56ae682b86  Соломія | pivoniia Natural Cover Traditional -  0
+109700d249e21990b1d35a715690a9992cc93eacd01923e08a9d71b2961fd293  Соломія | podil-zalavnyk Abstract Cover Traditional -  0
+e5797632144cf970fe5279aff2638efc896fc3781f78eca86eee551297f818e3  Соломія | podil-zalavnyk Natural Cover Traditional -  0
+f30a33b42bca9fe64522ef315c6082aca47ea033dc74b43f728a16f8d3c91096  Соломія | podillia-pysanka Abstract Cover Traditional -  0
+cb450890c04b5ccb4769b30c5107083a48a5130ca8b0774e42e05f5d9db1d840  Соломія | podillia-pysanka Natural Cover Traditional -  0
+3c6f80e192a2d698d81c4a639feeb8632c501bf00d5f9c50a459cf92314e1381  Соломія | pokuttia-sklo Abstract Cover Traditional -  0
+58b735fc43ddae6b1e219bd138c2f1a94c8e961ff5cd904434449c223329850b  Соломія | pokuttia-sklo Natural Cover Traditional -  0
+9d69f3580c0c2ff35de276dd1971a2f3a082c7914c000c66e2a2e9bb665be88d  Соломія | putyla Abstract Cover Traditional -  0
+3eebcfb48ba434d0b392f8b95f2e65c66278d5be93ca4e6d4f240c4b576ce8a0  Соломія | putyla Natural Cover Traditional -  0
+c542810bdf8e6e55b55fe409034ad44ec224f58d18044c507e69b04170fa71b3  Соломія | radyvyliv-notebooks Abstract Cover Traditional -  0
+01cf35f0a7e29f39d03d518cce53cfa9d13de598025551eda217b53d7689ac8f  Соломія | radyvyliv-notebooks Natural Cover Traditional -  0
+1845af53fdbe062f076cbd75db32e58518e3ebc4e7ee8f59e8ff61c7e8c8c1cd  Соломія | richka Abstract Cover Traditional -  0
+6fbda3716041c934e33a71d69e62580a6209b5f9e930509f5b17ced60d9ef3b2  Соломія | richka Natural Cover Traditional -  0
+33e4d6bc9da15d7008c80f4526a72f5a13862fd2cdb3bb2a8a4244f35fa3e0f4  Соломія | rosenthal-clock Abstract Cover Traditional -  0
+ed625d3daac45e870eb70af4620a6b1a8a6e554189f3707076a02316ba82186d  Соломія | rosenthal-clock Natural Cover Traditional -  0
+66b6ab38dd6ca133657b069e23e0c17dad44a450e492dab88ef91150b6a2bd5f  Соломія | rudivka Abstract Cover Traditional -  0
+f701793289e26b5ed94fed039bcd88d49d69aa495343413cde15809d6b0d7af7  Соломія | rudivka Natural Cover Traditional -  0
+9d6041cc4026064a97e585119df47daa74a45fa0e808002be9ffa68c383c805d  Соломія | ryhy-kraika Abstract Cover Traditional -  0
+9a401bd9f703471bb6be3b2247e8290ce530e1d21619860eaad053bd89c0413f  Соломія | ryhy-kraika Natural Cover Traditional -  0
+7e1bf6a333b40d15572d4a3d0582f88b6a6871d2fd1b1e2d66bdbe5e407fc92a  Соломія | sakhnivka-kolty Abstract Cover Traditional -  0
+6196a4c40b4e9405ccedd268453cc04286bbefeedeb26c1ba71ba3d6888f8a0b  Соломія | sakhnivka-kolty Natural Cover Traditional -  0
+e44a30d74c3ce42f826a2176b93387ca2ce9b269c3e6a83bc67f6b07dc234674  Соломія | samchykivka Abstract Cover Traditional -  0
+c1abdd69e211e990fadb6a465de8808b63f6a819a0b70eeb122dc6d1e002150a  Соломія | samchykivka Natural Cover Traditional -  0
+204436a5081883bdd1cb385440651a2ac654ecc8e91331692708898c65f8fbb4  Соломія | sarny-namitka Abstract Cover Traditional -  0
+6bbe06655efada843b9029b6864cd149434a8045179d2c720dc3bbd8c1ab05a9  Соломія | sarny-namitka Natural Cover Traditional -  0
+678e29836460ee1894507c5881e80f604d22abf6625df60b3db1c55e7923bf23  Соломія | sataniv Abstract Cover Traditional -  0
+c5d849f7dede91eb7b1cd895be1bd3bd9b1df76b608d92455d1c0beb48be459a  Соломія | sataniv Natural Cover Traditional -  0
+26857a212f728881479fe0783337f6433c966b4c14d8c90c82d745683620c240  Соломія | shatryshche-stencil Abstract Cover Traditional -  0
+ddfa1fac7ba765ee410039c2165f1e8662fa05d6632219bbc01dc8a167eba89f  Соломія | shatryshche-stencil Natural Cover Traditional -  0
+53c0cb383bb239a5b6ec9b4325e618dac53f135fb1b3bea909a52b269fe419a8  Соломія | shkribliak Abstract Cover Traditional -  0
+03257e16e9dd39e773523e79be054652704976b08ac066a8ed0626343e04b3c8  Соломія | shkribliak Natural Cover Traditional -  0
+b0eecdbf967c9f991968561d63674950d99001bc489b2370ed3c23eed1f6a336  Соломія | shulhivka-hood Abstract Cover Traditional -  0
+d6c33531f43ae5ae903948cb70f7a1222bdb57fad9ee2a3e9b24bc3a1303875b  Соломія | shulhivka-hood Natural Cover Traditional -  0
+501455fce517b1c0e2546da28736e44d8b34011bd8a09e7504ef6b56cbfd92a8  Соломія | shypyntsi Abstract Cover Traditional -  0
+65f86e6cff05ac39ebbbc846d6aeb2f7075983c1e4214ad90804f006ec76f81e  Соломія | shypyntsi Natural Cover Traditional -  0
+b6f388d9a503a7ae7f80d5be838d9b311fcb8435a0389fcd644a2328ab39af1c  Соломія | skrynia-pereiaslav Abstract Cover Traditional -  0
+83c6608c1bf16eafcfc7f957da922f2d3a15d5059e22dfb9413efcc052d8f895  Соломія | skrynia-pereiaslav Natural Cover Traditional -  0
+3488114f704aed482b2e10908d1016e772bcac77a4f01c2ba0c3c6c53b2268be  Соломія | skrynia-yavoriv Abstract Cover Traditional -  0
+974aef91dc59244c256b0d76ae4acc37148b0b684b5c1b26bb66c7fb555d70af  Соломія | skrynia-yavoriv Natural Cover Traditional -  0
+7b5adcdd4826e80799610eb459eb46ab0162cada15f0bb369d38d2c979bf36c6  Соломія | sloboda-wedding-tree Abstract Cover Traditional -  0
+9e03fb6e8bfa18f96d1c2cd6a4305324c8a91377f715755e4ed28e988459dba8  Соломія | sloboda-wedding-tree Natural Cover Traditional -  0
+d6dc98789ec0628f258907f2efa032afb1a799399e69dddbe6549f960a4dc94d  Соломія | smotrych Abstract Cover Traditional -  0
+3ea4bf2f618c83f758912cdb015858ac56409e7c7facf22cfc8e5d184b4e4968  Соломія | smotrych Natural Cover Traditional -  0
+543f995ddb1450efc853beaafdc8bd015e959cfe8eab6d23e12edda333f3cbb3  Соломія | sniatyn-white Abstract Cover Traditional -  0
+c13b8ad2d191f28d9d7fc8a5485a213509d0f4399338dbfbb3f7cd4ef5c6e9c8  Соломія | sniatyn-white Natural Cover Traditional -  0
+dff2376bda1c4b1140726f636e8fa7414c6991114ad83abace1765c73daa8a04  Соломія | sokal Abstract Cover Traditional -  0
+bc2aee35ee5f231444555ecce6205baea581978459f922849d94473e64eafe28  Соломія | sokal Natural Cover Traditional -  0
+3d1cbe24fe7fca0d26c00fbc280d9176b70b31334d1542b0057a31f42b06b08f  Соломія | sokal-birds Abstract Cover Traditional -  0
+b3d94fc422d8f39f2766446121007ae490bdf2e3cc87443b260c69f939cd7f6b  Соломія | sokal-birds Natural Cover Traditional -  0
+80ec043311428926af9415b9f95113daaecd1f49a33568ed4fa9404b6e8dc03c  Соломія | sokal-shirt Abstract Cover Traditional -  0
+3c0cc4181c78d04981512b5cb7f5df3f6e186ebce73c59781768969927165c54  Соломія | sokal-shirt Natural Cover Traditional -  0
+55b2711cadb1e477f09bee22ef971b43cf56d7695855c082c009433513de0894  Соломія | soledar Abstract Cover Traditional -  0
+c5daee61a73f151cb985e457142402799e3b927dc7ec38e8a846fa6fb0e7586c  Соломія | soledar Natural Cover Traditional -  0
+9ebfb3fd950a137bf4845f45c552e1f4587dca27278cb9c161fa00da9a927799  Соломія | sosnivka-wall Abstract Cover Traditional -  0
+d2864e7901eda5589c17b0c0b47af5429f9cdd89d7249bf5047efbd952ee1cea  Соломія | sosnivka-wall Natural Cover Traditional -  0
+1fb58c55c75eaba860538e6855869df9aad8d279bf044f51bb24e3fcecc0cbf6  Соломія | sova-horn Abstract Cover Traditional -  0
+aa61cb2d2a4e0ad639af75c11e2b4f5a1c74f595fabb15637f49b3f767f7acae  Соломія | sova-horn Natural Cover Traditional -  0
+76583ea600021db95e8bec41c9ef0d7163f03dd031cc6325c2ac8794c5f533df  Соломія | stanytsia Abstract Cover Traditional -  0
+87e43d4cf77d420a5eda09e12c21a0d412ce3e67932838019062b91b45034eff  Соломія | stanytsia Natural Cover Traditional -  0
+0392cb6af152e7f9524a87ba9dd7f393f5cbca9de0fae5a64fc687a52657f5ee  Соломія | straw-pavuk Abstract Cover Traditional -  0
+ee9d9b2edfa29a08d2ea553349e38a7777db31f0912f4ababc7a702b08893079  Соломія | straw-pavuk Natural Cover Traditional -  0
+da830ded92d4d6778e13d59cb2e0ac9087572c71dbef8c86969215330499e6eb  Соломія | studena-wall Abstract Cover Traditional -  0
+ced5d3611f6137d0334e431ad665207e92542d6ebe4202a347c4a64d8de40eaa  Соломія | studena-wall Natural Cover Traditional -  0
+7c016d7d27e6cec6f339defcc9ebd5ccb2f2b4eee73fdd1041ad64e27ec00606  Соломія | subotiv Abstract Cover Traditional -  0
+c1e26a6ac794e2436d7b98f34dc98a95ccbf08f8d062259dc393b61670fb5982  Соломія | subotiv Natural Cover Traditional -  0
+c778cecf22ce3f6208153e51009f1615499cbda816d89864659ca30b383d4912  Соломія | sushne-stonohy Abstract Cover Traditional -  0
+89639681a7392b951a2e4eb45b77830f815040c8b116496bc75dcfe18822c5ec  Соломія | sushne-stonohy Natural Cover Traditional -  0
+e3b66efd3ab4da3bf20f16fae5872891056b9cc4e939238710548861ca37ef4d  Соломія | ternivka Abstract Cover Traditional -  0
+4f5170201fafb61d4a4bde187b0a11640225b85b3b3facfb9b1bbd517bac415f  Соломія | ternivka Natural Cover Traditional -  0
+c7e6b5984dffac1d37f3b59e685f98b33a0b44728ac042d060a5778e7d188fb5  Соломія | topelik Abstract Cover Traditional -  0
+3410fbd220c7e275497feee529be6b965a6cc029ed29bc5f4525a66a5b166d9a  Соломія | topelik Natural Cover Traditional -  0
+76c852a31e462ff3cae47db986fb8a4bbc5ac7eecb10b77f61e1c7b383007057  Соломія | tovsta Abstract Cover Traditional -  0
+a05b50bc9ea870db0548c1ce09168c9147c9c4f96b19d03680b0c1b1c6e3b84a  Соломія | tovsta Natural Cover Traditional -  0
+f0194c062259ccb2cd35875b9d30f97d9b6b146123ec71349d7c6ad1ccb5dd37  Соломія | tsvitne Abstract Cover Traditional -  0
+ced77f63c2ce783d430fee82438c41cdbf77685ea23c29d8e64aa2d9b4c349f1  Соломія | tsvitne Natural Cover Traditional -  0
+dd609fb21f960a8682196b12baa37a0db7480732fefd95cd919050d54cd307f1  Соломія | tsybulivka-koshnytsia Abstract Cover Traditional -  0
+f7076a46c98398466d69c19a41ed6976d210a60b051953b5c37a0bd5b04ea3c4  Соломія | tsybulivka-koshnytsia Natural Cover Traditional -  0
+46d386261f80af4593795807a60e0586a31693df698950e2fb5ede916e9f32b3  Соломія | turiisk-straw Abstract Cover Traditional -  0
+acdf016cdcbd71ae11b511f02916fb189ebf953ad62e4410afbad2739b6910f5  Соломія | turiisk-straw Natural Cover Traditional -  0
+d20fe85e52e51a6d7fe8640ec5fb047c154f88907b5933b423c1e231a1d86b2d  Соломія | vasylkiv Abstract Cover Traditional -  0
+af7c89edda611c0fbd5500dd63faa52c8e1e4af297cbb14caba8a354ba689fe1  Соломія | vasylkiv Natural Cover Traditional -  0
+3a26f8c448fe9afcb112ab3b38c551c42df0b357216d9ae62ca357a50e168255  Соломія | volnovakha Abstract Cover Traditional -  0
+3f6b109d27ae37b1c3c41fd00649df6eee31bdfb52c1e8b97a4dedc3d6f6b00d  Соломія | volnovakha Natural Cover Traditional -  0
+170312eb062f93aa37ef3839586ab3553c1386f207ddfef55e35c13fc13425e2  Соломія | volovets Abstract Cover Traditional -  0
+873bb47e7f447e67b32f181e6f6303efd4bf70be824da3d9383cf54cec621914  Соломія | volovets Natural Cover Traditional -  0
+7a2e968407ada144f17cb78a8bf00b4c7fd76c02acf5c7d2056de56c5d70da20  Соломія | volyn-pysanka Abstract Cover Traditional -  0
+5f1dccde8762f5cb106711b4983772bf5bc31b1955b398d90dfb8954a449eb28  Соломія | volyn-pysanka Natural Cover Traditional -  0
+19723b7d4ebe8ffa27cf0ee8f98a18af021a9e502f66efd071ad18b4170613e4  Соломія | yakovenkove Abstract Cover Traditional -  0
+c0b186553d0bc518f0b71b05312fc7a30a362ed8d2035a4b053ace2e0d05cf68  Соломія | yakovenkove Natural Cover Traditional -  0
+2aba9f25756e2cfbc97a7e695858423a45f4c3493fce109a6c5997f2ed15ddf4  Соломія | yavoriv-hapt Abstract Cover Traditional -  0
+94e0e62a7c7f6b49f8387190e118aa5770ee2d4da1b180885f52da6908d8a1d1  Соломія | yavoriv-hapt Natural Cover Traditional -  0
+f436883b6fcbada0deec34c6d184d054d6939a4f46b10d4290ea868bd7dae9fa  Соломія | zastavna Abstract Cover Traditional -  0
+df2aab1448e0271bdc298a7f7c19abbfb162af5f59222577fb537497805cd188  Соломія | zastavna Natural Cover Traditional -  0
+530f3724e91603a81f2da286448faf280df32422a7a3b9fd8a71ee41ce20e8dd  Соломія | zaturtsi-star Abstract Cover Traditional -  0
+6bf160c5aa326408d7362e27cec67b2cfa27bb97a3a7e800079ffeb5dc5283cd  Соломія | zaturtsi-star Natural Cover Traditional -  0
+74401249de6abc858aa3124d02dfedc217dd65f9f87d5e8fa8eb63b29de6a00c  Соломія | zelenkivka Abstract Cover Traditional -  0
+f4e60cf87d76751360a703451e889f502af78919a0e79c76cf70ffcd6eaa0b9c  Соломія | zelenkivka Natural Cover Traditional -  0
+e3847007c2bad482334024f72cd887a41af6c18374b4f02b082159d1d229f457  Соломія | zhovkva-korduba Abstract Cover Traditional -  0
+cd17eebc8e9702e531cd72f8a9620a2f127a79e1bac2ee4557e49de1dc024cb6  Соломія | zhovkva-korduba Natural Cover Traditional -  0
+515ead8ad21027bb70a5029b78995e4cd30b55eda7d5ef50c3047940e660dffd  Соломія | zhubrovychi Abstract Cover Traditional -  0
+7399a1ed55ec84d898ce5b4bf6a5c22d833b04bcddc1fcbe4243d451d682ad8f  Соломія | zhubrovychi Natural Cover Traditional -  0
+080d0e0c2cbaf4d80b116c39a9720ef99fd3e2f0611e38f6ae09919deba4c91a  Соломія | zolotonosha Abstract Cover Traditional -  0
+3645483734565e8dd8e66a05bac7335749495452f94daa44257b762c9c188fcb  Соломія | zolotonosha Natural Cover Traditional -  0
+719870d2d2799506ead704c31c2561c9a4e043dc4b9fd21bba809bb127737ddf  Ruta | petrykivka Abstract Cover Traditional -  0 Repeat 4 1 Straight
+1283ed8ca04cfd0541ce57de729d8f0fe4e70a55b67c263257d964732f5a0143  Ruta | petrykivka Abstract Cover Traditional -  0 Repeat 4 2 Checkerboard
+f01b646346c8000326f7f6eae6a0608e51477742b02a942b436f41d6f9f552b8  Ruta | petrykivka Abstract Cover Traditional -  0 Repeat 4 3 Brick
+f54ffb986254f237a033eb583ff061d7d789d12087f97c91da2eb29e7ca905e0  Ruta | petrykivka Abstract Cover Traditional -  0 Repeat 4 4 Mirror
+f8df1b173173937bf0dac481b101862fe59053c3643c634430e143afc3754ed7  Лада | kryvulka+vybiika Abstract Tile Traditional -  0 Bands 8
+4414da7b79b58e53936357fa6aeb6bfcfaa64bbfcaf77b74de5fbea91f06fa13  Solomiia | kryvulka+rizba Abstract Tile Traditional -  0
+092c7b4fc6717030bb27380a49078037d56afdaba3a2feec02b9010cfcc64dc2  Соломія | krolevets+vytynanka Abstract Card Mono -  0
+4316a09f7a3d22e972fd054efe3aebc2ef411f6057b178003e0f28b1c2cb50eb  Solomiia | petrykivka+volyn+rizba Natural Cover Traditional -  0
+bbfce0cc01089e65cd87919e4e8d9bcefd9197bef44073f58d84309c87179210  Соломія | kosiv+hutsul+ikanycha Natural Strip KupalaNight -  0.6

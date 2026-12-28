@@ -13,9 +13,20 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
     internal bool Vertical { get; private init; }
     internal bool Seamless { get; private init; }
 
+    // The same, but a slanted line may meet its other half a little further on.
+    internal bool Closes { get; private init; }
+
     // Opposite sides coincide on a closed stamp. Store each axis in both
     // directions so rotations and reflections never need a second raster.
     private byte[][] Edges { get; init; } = [];
+
+    // The same edges without the places where a slanted or thin line crosses.
+    private byte[][] Straight { get; init; } = [];
+    internal const byte Slanted = 255;
+
+    internal bool HasSlantedEdge => Straight.Any(e => e.Contains(Slanted));
+
+    internal ReadOnlySpan<byte> StraightEdge(bool vertical) => Straight[vertical ? 1 : 0];
 
     internal ReadOnlySpan<byte> Edge(bool vertical, bool flip, int turn)
     {
@@ -57,6 +68,26 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
         internal const int N = 192;
         internal byte this[int x, int y] => _image[y * N + x];
         internal ReadOnlySpan<byte> Pixels => _image;
+
+        // A line across the joint goes on a sample or two further along the other
+        // side, and a steep one a sample or two deeper.
+        internal bool Meets(int i, bool vertical)
+        {
+            byte At(int edge, int at) => vertical ? this[edge, (at + N) % N] : this[(at + N) % N, edge];
+            var a = At(0, i);
+            var b = At(N - 1, i);
+            if (a == b) return true;
+            var (first, last) = (false, false);
+            for (var j = i - 3; j <= i + 3; j++)
+            {
+                for (var depth = 0; depth < 3; depth++)
+                {
+                    first |= At(N - 1 - depth, j) == a;
+                    last |= At(depth, j) == b;
+                }
+            }
+            return first && last;
+        }
 
         internal Mask Reflect(int dx, int dy)
         {
@@ -164,7 +195,9 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
             var top = false;
             var bottom = false;
             var seamless = true;
+            var closes = true;
             byte[][] edges = [new byte[N], new byte[N], new byte[N], new byte[N]];
+            byte[][] straight = [new byte[N], new byte[N]];
             for (var i = 0; i < N; i++)
             {
                 var a = this[0, i];
@@ -179,13 +212,23 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
                 top |= c != 0;
                 bottom |= d != 0;
                 seamless &= a == b && c == d;
+                closes &= Meets(i, vertical: true) && Meets(i, vertical: false);
+                for (var depth = 1; depth < 4; depth++)
+                {
+                    if (this[depth, i] != a || this[N - 1 - depth, i] != a) a = Slanted;
+                    if (this[i, depth] != c || this[i, N - 1 - depth] != c) c = Slanted;
+                }
+                straight[0][i] = c;
+                straight[1][i] = a;
             }
             return new(pairs, area, _overflow, edgePairs)
             {
                 Horizontal = left && right,
                 Vertical = top && bottom,
                 Seamless = seamless,
+                Closes = closes,
                 Edges = edges,
+                Straight = straight,
             };
         }
     }

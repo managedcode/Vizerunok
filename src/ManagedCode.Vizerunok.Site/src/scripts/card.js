@@ -32,7 +32,7 @@ export function shareCards() {
       ctx.fillText(value, x, y);
     }
     // The pattern fills one side of a wide card and the upper part of a tall one. A low one, such as a strip, is laid in several rows.
-    const boxWidth = wide ? h : w, boxHeight = wide ? h : Math.round(h * .62), edge = wide ? 55 : 72;
+    const boxWidth = wide ? h : w, boxHeight = wide ? h : Math.min(w, Math.round(h * .62)), edge = wide ? 55 : 72;
     const low = picture.height < picture.width * .6;
     const scale = low ? boxWidth / picture.width : Math.max(boxWidth / picture.width, boxHeight / picture.height);
     const width = picture.width * scale, height = picture.height * scale;

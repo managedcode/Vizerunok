@@ -144,7 +144,7 @@ footer .wordmark { font:900 27px/1 var(--display); letter-spacing:-.045em; margi
 @media (hover:hover) { .step:hover { background:#ffffff4a } }
 .step .face { grid-row:1/3; display:flex; width:34px; height:34px; background:var(--soft) center/cover; border-radius:8px }
 .step span:not(.face) { font:700 16px/1.1 var(--display); letter-spacing:-.01em }
-.step b { overflow:hidden; font:500 13px/1.2 var(--text); white-space:nowrap; text-overflow:ellipsis }
+.step b { display:-webkit-box; overflow:hidden; font:500 13px/1.2 var(--text); -webkit-box-orient:vertical; -webkit-line-clamp:2 }
 .step[aria-expanded=true] { color:var(--ink); background:white }
 .inks { display:flex; overflow:hidden }
 .inks i { flex:1; min-height:100%; transition:background-color .35s,flex-grow .35s }
@@ -449,7 +449,7 @@ summary::-webkit-details-marker { display:none }
 .page-top { display:grid; grid-template-columns:var(--nedlog); align-items:start; gap:var(--s4) clamp(21px,4vw,55px); padding-block:var(--s5) }
 .page-top h1 { font-size:var(--t5); letter-spacing:-.045em; line-height:.95 }
 .lead { font:500 clamp(18px,1.6vw,24px)/1.35 var(--text) }
-.page-top a { display:inline-flex; align-items:center; min-height:44px; margin-top:var(--s1); font-weight:600 }
+.page-top>:not(nav) a,.page-top>a { display:inline-flex; align-items:center; min-height:44px; margin-top:var(--s1); font-weight:600 }
 .groups { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:var(--s5) clamp(21px,4vw,55px); padding-bottom:var(--gap) }
 .groups .strip { display:grid; grid-template-columns:repeat(5,1fr); margin-bottom:var(--s3) }
 .groups .strip a:first-child img { border-radius:var(--r1) 0 0 var(--r1) }
@@ -467,7 +467,7 @@ summary::-webkit-details-marker { display:none }
 .tally { display:grid; grid-template-columns:repeat(8,1fr); gap:var(--s3); padding-bottom:var(--s5) }
 .tally div { display:flex; flex-direction:column-reverse; justify-content:flex-end; padding-top:var(--s2); border-top:2px solid var(--ink) }
 .tally dd { font:900 var(--t3)/1 var(--display); letter-spacing:-.045em }
-.tally dt { margin-top:4px; font-weight:600; font-size:15px; line-height:1.2; hyphens:auto }
+.tally dt { margin-top:4px; font-weight:600; font-size:15px; line-height:1.2; hyphens:auto; hyphenate-limit-chars:12 5 5; -webkit-hyphenate-limit-before:5; -webkit-hyphenate-limit-after:5 }
 .library { padding-bottom:var(--gap) }
 .library section { display:grid; grid-template-columns:var(--golden); gap:var(--s3) clamp(21px,4vw,55px); padding:var(--s4) 0 var(--s2); border-top:1px solid var(--line); content-visibility:auto; contain-intrinsic-size:auto 420px }
 .library .to { display:grid; grid-template-columns:89px 1fr; gap:var(--s3); align-self:start; align-items:center; text-decoration:none }
@@ -643,7 +643,7 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
   .shelf .locator { width:52px; margin:0 }
   .regions a { min-height:44px }
   .shelf .cards { grid-template-columns:repeat(3,1fr); gap:var(--s2) }
-  .shelf .card strong { font-size:13.5px; hyphens:auto }
+  .shelf .card strong { font-size:13.5px; hyphens:auto; hyphenate-limit-chars:12 5 5; -webkit-hyphenate-limit-before:5; -webkit-hyphenate-limit-after:5 }
   .shelf .card .where { font-size:12px }
   .wheel { grid-template-columns:140px 1fr }
   .choice span { font-size:12.5px; padding-inline:3px }

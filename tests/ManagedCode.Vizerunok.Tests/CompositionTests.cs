@@ -74,8 +74,15 @@ public sealed class CompositionTests
                         var mask = Contacts.Rasterize(body);
                         for (var i = 0; i < N; i++)
                         {
-                            if (mask[0, i] != mask[N - 1, i] || mask[i, 0] != mask[i, N - 1])
+                            if (!mask.Meets(i, vertical: true) || !mask.Meets(i, vertical: false))
                                 throw new InvalidOperationException($"Open joint at {i} on {school.Key}/{number} in {style}.");
+                        }
+                        // The bars over a joint repeat the drawing. One that sticks out shows as a tooth on every line.
+                        var bars = Contacts.Rasterize(TileJoints.Overlap(mask.Read(), 0.375));
+                        for (var i = 0; i < mask.Pixels.Length; i++)
+                        {
+                            if (bars.Pixels[i] != 0 && !IsNear(mask, i % N, i / N, bars.Pixels[i]))
+                                throw new InvalidOperationException($"A joint sticks out of {school.Key}/{number} in {style} at {i % N}, {i / N}.");
                         }
                         checkedForms++;
                     }
@@ -83,6 +90,19 @@ public sealed class CompositionTests
             }
         }
         await Assert.That(checkedForms).IsGreaterThanOrEqualTo(2 * Schools.All.Sum(s => s.Motifs.Count));
+    }
+
+    private static bool IsNear(Contacts.Mask mask, int x, int y, byte paint)
+    {
+        for (var row = Math.Max(0, y - 1); row <= Math.Min(Contacts.Mask.N - 1, y + 1); row++)
+        {
+            for (var column = Math.Max(0, x - 1); column <= Math.Min(Contacts.Mask.N - 1, x + 1); column++)
+            {
+                if (mask[column, row] == paint)
+                    return true;
+            }
+        }
+        return false;
     }
 
     [Test]

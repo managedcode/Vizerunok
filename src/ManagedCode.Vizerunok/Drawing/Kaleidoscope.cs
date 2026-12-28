@@ -162,7 +162,7 @@ internal static class Kaleidoscope
     // then reflect the window in both centre lines of the stamp.
     internal static void Write(StringBuilder output, string id, (int X, int Y) offset)
     {
-        output.Append($"<svg id=\"{id}q\" x=\"-12\" y=\"-12\" width=\"12\" height=\"12\" overflow=\"hidden\">");
+        output.Append($"<svg id=\"{id}q\" x=\"-12.06\" y=\"-12.06\" width=\"12.12\" height=\"12.12\" overflow=\"hidden\">");
         for (var y = -offset.Y; y < 12; y += 24)
         {
             for (var x = -offset.X; x < 12; x += 24)

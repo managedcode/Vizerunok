@@ -32,11 +32,12 @@ internal static class TileJoints
             body = Abstract.Tile(school, index, round, calm, natural, split: true);
             if (Scene.Mask(body).Seamless) return (body, calm);
         }
-        return (Joined.Get(body, WrapInk), calm);
+        return (Joined.Get(body, Join), calm);
     }
 
-    // Paint each shared edge once more above the clips. A little over half a
-    // pixel on either side at 500 px covers even cuts between device pixels.
+    // Ink that stops at the cut has nothing to continue. Paint it once more
+    // across the edge, only where it runs straight through, and one mask
+    // sample short of its ends: a bar must never stick out of the drawing.
     private static readonly Cache<(Contacts Mask, double Width), string> Overlaps = new(2048);
 
     internal static string Overlap(Contacts mask, double width) =>
@@ -46,14 +47,15 @@ internal static class TileJoints
             var half = key.Width;
             for (var axis = 0; axis < 2; axis++)
             {
-                var edge = key.Mask.Edge(axis == 1, false, 0);
+                var edge = key.Mask.StraightEdge(axis == 1);
+                var step = 24d / edge.Length;
                 for (var i = 0; i < edge.Length;)
                 {
                     var next = i + 1;
                     while (next < edge.Length && edge[next] == edge[i]) next++;
-                    var from = Math.Max(-12 + half, 24d * i / edge.Length - 12);
-                    var to = Math.Min(12 - half, 24d * next / edge.Length - 12);
-                    if (from < to)
+                    var from = step * i - 12 + (i == 0 ? 0 : step);
+                    var to = step * next - 12 - (next == edge.Length ? 0 : step);
+                    if (edge[i] != Contacts.Slanted && from < to)
                     {
                         for (var side = -12; side <= 12; side += 24)
                         {
@@ -64,22 +66,29 @@ internal static class TileJoints
                     i = next;
                 }
             }
-
-            // Do not let a perpendicular stroke overwrite the shared corner.
-            var corner = key.Mask.Edge(false, false, 0)[0];
-            for (var x = -12; x <= 12; x += 24)
-                for (var y = -12; y <= 12; y += 24)
-                    Bar(corner, x - half, y - half, x + half, y + half);
             return canvas.Body();
 
             void Bar(byte ink, double x, double y, double right, double bottom) =>
                 canvas.Add($"fill=\"{Part.Inks[ink]}\"", FormattableString.Invariant($"M{x:0.###} {y:0.###}H{right:0.###}V{bottom:0.###}H{x:0.###}z"));
         });
 
+    // A mended sample can part two halves of a line beside it, so look again.
+    // Copy the whole edge only where the lines do not find each other.
+    private static string Join(string body)
+    {
+        var joined = body;
+        for (var i = 0; i < 4; i++)
+        {
+            if (Contacts.Measure(joined).Closes) return joined;
+            joined = WrapInk(joined, exact: false);
+        }
+        return Contacts.Measure(joined).Closes ? joined : WrapInk(body, exact: true);
+    }
+
     // Continue the ink of a cut curve on the opposite edge. Only the outer
     // sample of the indexed mask belongs to the join. Keep the interior paths
     // intact, and give the four copies of the shared corner the same colour.
-    private static string WrapInk(string body)
+    private static string WrapInk(string body, bool exact)
     {
         const int N = Contacts.Mask.N;
         const int Last = N - 1;
@@ -102,6 +111,7 @@ internal static class TileJoints
             byte At(int edge, int i) => vertical ? mask[edge, i] : mask[i, edge];
             byte Ink(int i)
             {
+                if (!exact && mask.Meets(i, vertical)) return 0;
                 var ink = i is 0 or Last ? corner : First(At(0, i), At(Last, i));
                 return ink == At(side, i) ? (byte)0 : ink;
             }

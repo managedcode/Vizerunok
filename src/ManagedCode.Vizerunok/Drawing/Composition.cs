@@ -150,7 +150,7 @@ internal sealed partial class Composition
                 cell.Mirror, cell.Turn, clip: true, window: Kaleidoscope.UsesWindow(motif) ? motif.Offset : null);
             forms[key] = contacts;
         }
-        var seamless = (_field?.Closes ?? true) && forms.Values.All(f => f.Seamless) && CheckJoints(forms, repair: true);
+        var seamless = (_field?.Closes ?? true) && forms.Values.All(f => f.Closes) && CheckJoints(forms, repair: true);
         if (!seamless) throw new InvalidOperationException("The repeat has an open joint.");
         var rails = _rails.Body();
         if (rails.Length > 0) _scene.Add(rails, _paint, 12 * Unit, 12 * Unit, Unit, trim: true);

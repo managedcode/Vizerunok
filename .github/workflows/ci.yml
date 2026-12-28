@@ -95,7 +95,9 @@ jobs:
         include:
           - { rid: linux-x64, runner: ubuntu-24.04 }
           - { rid: linux-arm64, runner: ubuntu-24.04-arm }
-          - { rid: osx-arm64, runner: macos-26 }
+          # Arm64 Macs are often out of capacity, and one missing machine stops a release.
+          # An Intel Mac builds the same package. Its output is compared on the other systems.
+          - { rid: osx-arm64, runner: macos-15-intel, cross: true }
           - { rid: osx-x64, runner: macos-15-intel }
           - { rid: win-x64, runner: windows-2025 }
           - { rid: win-arm64, runner: windows-11-arm }
@@ -115,7 +117,9 @@ jobs:
       - name: Pack the native tool and local comparison packages
         run: |
           cli=src/ManagedCode.Vizerunok.Cli
-          test "$(dotnet msbuild "$cli" -getProperty:NETCoreSdkRuntimeIdentifier | tr -d '\r')" = "$RID"
+          if [[ '${{ matrix.cross }}' != true ]]; then
+            test "$(dotnet msbuild "$cli" -getProperty:NETCoreSdkRuntimeIdentifier | tr -d '\r')" = "$RID"
+          fi
           if [[ "$RUNNER_OS" == macOS ]]; then
             SDKROOT=$(xcrun --sdk macosx --show-sdk-path)
             export SDKROOT
@@ -131,7 +135,18 @@ jobs:
           dotnet new globaljson --sdk-version 10.0.100 --roll-forward latestFeature
           dotnet tool install Vizerunok --source "$feed" --tool-path "$PWD/tools"
           tools/vizerunok --version
+      - name: Check the program built for another processor
+        if: matrix.cross
+        run: |
+          temp=$(mktemp -d)
+          unzip -q artifacts/packages/Vizerunok."$RID".*.nupkg -d "$temp"
+          payload=("$temp"/tools/any/"$RID")
+          grep -Fq 'Runner="executable"' "${payload[0]}/DotnetToolSettings.xml"
+          test ! -e "${payload[0]}/ManagedCode.Vizerunok.Cli.dll"
+          test "$(lipo -archs "${payload[0]}/vizerunok")" = "${RID#osx-}"
+          codesign --verify "${payload[0]}/vizerunok"
       - name: Install from separate feeds and compare output
+        if: ${{ !matrix.cross }}
         run: |
           temp=$(mktemp -d)
           # Keep the fallback out of the native feed. Pin the framework for offline Arm64 installs.

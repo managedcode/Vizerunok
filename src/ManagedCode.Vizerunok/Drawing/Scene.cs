@@ -69,7 +69,7 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
             // The original mixed frame has a ground margin around every
             // stamp. A full-size standalone tile has to close on its own.
             var inset = scale < 1 && (clip || !contacts.Overflow);
-            _singleOrInset &= Mixed ? inset : inset || contacts.Seamless;
+            _singleOrInset &= Mixed ? inset : inset || contacts.Closes;
         }
         for (var i = 0; i < contacts.Area.Length; i++) _area[i] += contacts.Area[i];
         string Coordinate(double n) => options.Scheme is null ? Number(n) : n.ToString("0.###############", CultureInfo.InvariantCulture);
@@ -132,13 +132,16 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
                 var kind = stamp.Trim ? " data-trim=\"true\" shape-rendering=\"crispEdges\"" : "";
                 if (stamp.Window is { } window)
                 {
-                    defs.Append($"<svg id=\"{id}s\" width=\"24\" height=\"24\" viewBox=\"-12 -12 24 24\" overflow=\"hidden\">");
+                    defs.Append($"<svg id=\"{id}s\" width=\"24.12\" height=\"24.12\" viewBox=\"-12.06 -12.06 24.12 24.12\" overflow=\"hidden\">");
                     PaintBody(defs, stamp.Body, colors);
                     defs.Append("</svg>");
                     Kaleidoscope.Write(defs, id, window);
                 }
                 else
                 {
+                    // Without its own layer every path fades at the clip by itself, and the
+                    // colours that lie below shine through the joint as a thin thread.
+                    if (item.Clip && stamp.Contacts.HasSlantedEdge) kind = " opacity=\".999\"";
                     defs.Append($"<g{kind} id=\"{id}\">");
                     PaintBody(defs, stamp.Body, colors);
                     defs.Append("</g>");
@@ -152,7 +155,7 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
                     edge = prefix + "e" + strokes.Count.ToString(CultureInfo.InvariantCulture);
                     strokes.Add((item.Stamp, item.Scale), edge);
                     var width = Height / (800 * item.Scale);
-                    defs.Append($"<g id=\"{edge}\" shape-rendering=\"crispEdges\">");
+                    defs.Append($"<g id=\"{edge}\">");
                     PaintBody(defs, TileJoints.Overlap(_stamps[item.Stamp].Contacts, width), colors);
                     defs.Append("</g>");
                 }
@@ -165,7 +168,7 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
                 if (clip is null)
                 {
                     clip = prefix + "c0";
-                    defs.Append($"<clipPath id=\"{clip}\"><path d=\"M-12 -12h24v24h-24z\"/></clipPath>");
+                    defs.Append($"<clipPath id=\"{clip}\"><path d=\"M-12.06 -12.06h24.12v24.12h-24.12z\"/></clipPath>");
                 }
                 svg.Append($" clip-path=\"url(#{clip})\"");
             }
