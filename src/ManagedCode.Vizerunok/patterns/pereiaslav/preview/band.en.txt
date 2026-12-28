@@ -7,7 +7,7 @@ Plain weave with a pattern picked up by hand. In Pereiaslav people said the clot
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
 Rozha (rose). Rows of eight-petalled rosettes, under them small stars and lozenges, with a dotted line between the rows.
-Stepped branches cross into lozenges. Each holds a rosette on a stem or a small star, with slanting leaves around them.
+Thin stepped branches cross into lozenges. A large rosette and a small one stand in them by turns, with slanting leaves and little squares around them.
 Bubny (diamonds). Narrow bands with two rows of small openwork lozenges linked by steps, under thin red stripes.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.

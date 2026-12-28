@@ -7,13 +7,13 @@ The shirts are hemp or mixed hemp and cotton homespun, embroidered by hand in bl
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
 Ropes, dots and three-knot clusters of black thread, with knotted chains and small cones below.
-Flowers sit inside curved stalks, turned up and down in turn, with three red-veined leaves beside each.
+Four-lobed flowers sit in the bends of a thin wavy stem, with red-veined leaves beside them. A row of small sprigs stands below.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #ebe2cf, the main colours are #1c1a20 and #a8242c, with #dc4a78 for accents and #6a4a9c for outlines.
-Traditional palette · Black dominates. Red, pink, violet, blue and green appear only as small touches.
-Colour check in five views passed. Minimum contrast 13.21∶1, minimum OKLab distance 0.179.
+On #ebe2cf, the main colours are #1c1a20 and #a8242c, with #5f8a58 for accents and #6a4a9c for outlines.
+Traditional palette · Black dominates. Red, pink, violet, blue and green appear only as small touches. Our drawings keep the red, violet and green.
+Colour check in five views passed. Minimum contrast 13.21∶1, minimum OKLab distance 0.100.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school kucha --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

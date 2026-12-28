@@ -6,7 +6,7 @@ Cutwork with windows, satin stitch, retiaz and cross-stitch.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-A ring of red points and black corners between two fans, and a small two-coloured square amid cutwork. Rows of leaves run along the edges.
+A ring of red points and black corners between two fans, with cutwork windows inside it. Small two-coloured squares stand beside it, and rows of leaves run along the edges.
 Narrow rows of red flowers with a black cross inside and black branching figures, with a thin wavy line between the rows.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.

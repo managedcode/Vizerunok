@@ -6,8 +6,8 @@ Some towels have a woven pattern. Others are linen embroidered with wool, silk a
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Small house of dots with a gold square inside, a stepped roof and a lozenge on top.
-A flower with four forked petals and a gold square, with toothed leaves on the slants and small round flowers between them.
+A row of small houses with walls of dots and a gold square inside. Each has a pointed roof with a lozenge on top, and a narrow border runs below.
+A flower with four pairs of blue petals and a gold middle. Toothed leaves grow from it on the slants, small round flowers stand on thin stems between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

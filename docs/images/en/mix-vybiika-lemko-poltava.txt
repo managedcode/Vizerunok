@@ -10,7 +10,7 @@ You asked for a mix of schools. The lead school is Vybiika block printing. It se
 The design takes the form of a repeating grid of 4 × 4 cells with straight rows. The drawing is a free modern interpretation of the tradition.
 Vybiika block printing — Ustrikania (small motifs in strips).
 Lemko pysanka — A cross whose arms are bundles of drops, with a fan of thin drops in every corner. Small rosettes lie along the edges.
-Poltava embroidery — Sleeve band: drawn-thread lines, a zigzag with small satin leaves, cut windows in its bends and a row of sprigs above.
+Poltava embroidery — Sleeve band: drawn-thread lines, a double zigzag with small satin leaves, cut windows and little flowers in its bends, and a row of sprigs above.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

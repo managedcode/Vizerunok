@@ -19,7 +19,7 @@
       "ground": "#ebe2cf",
       "main": "#1c1a20",
       "second": "#a8242c",
-      "accent": "#dc4a78",
+      "accent": "#5f8a58",
       "line": "#6a4a9c"
     }
   ],
@@ -138,8 +138,8 @@
     ]
   },
   "colors": {
-    "en": "Black dominates. Red, pink, violet, blue and green appear only as small touches.",
-    "uk": "Переважає чорний. Червоний, рожевий, фіолетовий, синій і зелений з’являються лише дрібними цятками.",
+    "en": "Black dominates. Red, pink, violet, blue and green appear only as small touches. Our drawings keep the red, violet and green.",
+    "uk": "Переважає чорний. Червоний, рожевий, фіолетовий, синій і зелений з’являються лише дрібними цятками. На наших рисунках є червоний, фіолетовий і зелений.",
     "sources": [
       "k1043",
       "k1249",

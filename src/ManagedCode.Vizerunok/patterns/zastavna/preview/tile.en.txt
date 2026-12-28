@@ -6,13 +6,13 @@ Shirts were embroidered by hand on homespun hemp or cotton cloth. One of them ha
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Tserkvy (little churches). A diamond stands in a black square frame. Pairs of loops with red veins leave it on all four sides.
+Tserkvy (little churches). A diamond in a thin black frame. On each side stands a pair of loops filled with gold stitches, with a red vein inside. Small squares with hooks fill the corners.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #f8f3e6, the main colours are #c92c2a and #1b1a20, with #e0a022 for accents and #2f7f96 for outlines.
 Traditional palette · Red and black lead. Gold, blue and green mark the centres. The puckered band is usually one colour: blue-green or green in the album, red on a surviving shirt.
-Colour check in five views passed. Minimum contrast 4.14∶1, minimum OKLab distance 0.201.
+Colour check in five views passed. Minimum contrast 4.14∶1, minimum OKLab distance 0.179.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school zastavna --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

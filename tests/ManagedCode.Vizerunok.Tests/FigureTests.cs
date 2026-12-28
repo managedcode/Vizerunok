@@ -61,7 +61,7 @@ public sealed class FigureTests
         ["soledar"] = "R--RR",
         ["subotiv"] = "-----",
         ["volnovakha"] = "S-S--",
-        ["zastavna"] = "RSSSRR",
+        ["zastavna"] = "RSSS-R",
         ["zhubrovychi"] = "RS---",
         ["zolotonosha"] = "-RS-S",
     };

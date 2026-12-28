@@ -6,9 +6,9 @@ Cutwork with windows, satin stitch, retiaz and cross-stitch.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-A ring of red points and black corners between two fans, and a small two-coloured square amid cutwork. Rows of leaves run along the edges.
+A ring of red points and black corners between two fans, with cutwork windows inside it. Small two-coloured squares stand beside it, and rows of leaves run along the edges.
 Narrow rows of red flowers with a black cross inside and black branching figures, with a thin wavy line between the rows.
-A wreath of red and black leaves beside an upright sprig, with small cutwork windows between them. Strips of red rosettes run above and below.
+A wreath of sixteen red and black leaves round a group of cutwork windows, with an upright sprig on each side. Strips of red rosettes run above and below.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
