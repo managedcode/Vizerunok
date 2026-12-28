@@ -46,6 +46,7 @@ internal sealed partial class Edition
 
             - [{sources}]({BaseUrl}about/) — {interpretation}
             - [{T("All sources", "Усі джерела")}]({BaseUrl}sources/)
+            - [{T("Terms of use", "Умови користування")}]({BaseUrl}terms/)
             """);
         var facts = schools.Select(s => $"""
             ## {s.Data.Title.In(language)} ({s.Key})

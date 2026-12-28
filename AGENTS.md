@@ -81,7 +81,7 @@ Use `blazing-fast-dotnet` ([Egor Bogatov’s BlazingFastDotnet](https://github.c
 - Keep the address clean while editing. Apply shared patterns once and remove the fragment. Ignore old pattern links on reload. Carry chosen settings across language changes.
 - Publish one language per page, English at `/` and Ukrainian at `/uk/`. Put every text about an ornament on the site itself: what it is, where it comes from, the evidence, the drawing of each motif and all sources. Render it in static HTML. Use only engine data for school facts. Pass the page language to `Explain`.
 - Keep Figure and Format alongside Style (Abstract or Natural), Roundness (Sharp to Round) and Calm (Busy to Calm). Keep palette swatches fixed. Only the school changes the traditional swatch. Offer national and multicolor palettes and a custom color.
-- Keep the site static, with bundled assets, no tracking, no cookies and no CDN. Change `SiteUrl` in `src/ManagedCode.Vizerunok.Site/ManagedCode.Vizerunok.Site.csproj` for a new domain. Publish regenerates the canonical URL, social metadata, JSON-LD, sitemap, robots and llms.txt.
+- Keep the site static, with bundled assets and no CDN. The only outside script is Google Tag Manager in `src/layouts/Page.astro`. Never send it a name, a color or anything else a visitor types. When you add or remove a counter, a cookie or stored data, update the terms page in both languages. Change `SiteUrl` in `src/ManagedCode.Vizerunok.Site/ManagedCode.Vizerunok.Site.csproj` for a new domain. Publish regenerates the canonical URL, social metadata, JSON-LD, sitemap, robots and llms.txt.
 
 ## Ownership Map
 

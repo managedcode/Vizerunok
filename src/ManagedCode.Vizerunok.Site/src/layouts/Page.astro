@@ -21,6 +21,12 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
+  <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-58X9ZF8M"></script>
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <title>{title}</title>
   <meta name="description" content={description}>
   {keywords && <meta name="keywords" content={keywords}>}
@@ -52,6 +58,7 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
     <a class="wordmark" href={home}>{brand}</a>
     <a href={home + "about/"}>{t("How we check ornaments", "Як ми перевіряємо орнаменти")}</a>
     <a href={home + "sources/"}>{t("All sources", "Усі джерела")}</a>
+    <a href={home + "terms/"}>{t("Terms of use", "Умови користування")}</a>
     <a href={repository}>GitHub</a>
     <a href="https://managed-code.com">© 2026 Managed Code</a>
   </footer>

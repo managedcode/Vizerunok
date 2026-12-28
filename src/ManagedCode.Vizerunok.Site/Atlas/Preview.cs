@@ -28,6 +28,7 @@ internal sealed partial class Edition
                 "" => (3, string.Join(' ', HomeLines), Count),
                 "schools/" => (5, HubTitle, Count),
                 "about/" => (5, T("How we check ornaments", "Як ми перевіряємо орнаменти"), Brand),
+                "terms/" => (5, T("Terms of use", "Умови користування"), Brand),
                 _ => (5, T("Sources of the atlas", "Джерела атласу"), Count),
             };
             var shift = path.Length * 5;

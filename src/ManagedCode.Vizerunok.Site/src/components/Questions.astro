@@ -12,11 +12,12 @@ const items = [
   [t("Does the pattern have a secret meaning?", "Чи має візерунок таємне значення?"), t("No. We say where a motif comes from and what it is called, but we do not invent magic for it.",
     "Ні. Ми розповідаємо, звідки мотив і як його називають, але не вигадуємо йому магічного змісту.")],
   [t("Can I use the name of a project or a city?", "Чи можна ввести назву проєкту або міста?"), t("Yes. Any name works: a team, a city, a package or an event.", "Так. Підійде будь-яка назва: команда, місто, пакет чи подія.")],
-  [t("Where does my name go?", "Куди потрапляє моє ім’я?"), t("Nowhere. The pattern is drawn in your browser.", "Нікуди. Візерунок малюється у твоєму браузері.")],
+  [t("Where does my name go?", "Куди потрапляє моє ім’я?"), t("Nowhere. The pattern is drawn in your browser. We count visits, but the counter does not get the name.", "Нікуди. Візерунок малюється у твоєму браузері. Ми рахуємо відвідування, але імені лічильник не отримує.")],
 ];
 ---
 <section class="faq wrap">
   <div><h2>{t("Questions and answers", "Запитання й відповіді")}</h2>
-  <p><a href={home + "about/"}>{t("How we check ornaments", "Як ми перевіряємо орнаменти")} →</a></p></div>
+  <p><a href={home + "about/"}>{t("How we check ornaments", "Як ми перевіряємо орнаменти")} →</a></p>
+  <p><a href={home + "terms/"}>{t("Terms of use", "Умови користування")} →</a></p></div>
   <dl>{items.map(([question, answer]) => <div><dt>{question}</dt><dd>{answer}</dd></div>)}</dl>
 </section>
