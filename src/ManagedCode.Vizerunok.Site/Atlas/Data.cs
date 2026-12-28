@@ -124,7 +124,10 @@ internal sealed partial class Edition
     {
         var oblasts = Ukraine.Oblasts(language);
         var whole = oblasts.Where(o => Surrounding(o.Code) == o.Code).ToArray();
-        var groups = Historical.Where(s => Oblast(s.Data).Length > 0).ToLookup(s => Surrounding(Oblast(s.Data)));
+        // Small pieces are hard to hit: an oblast shows five at most, different things first. The card on the map lists the rest.
+        var groups = Historical.Where(s => Oblast(s.Data).Length > 0).GroupBy(s => Surrounding(Oblast(s.Data)))
+            .SelectMany(g => g.GroupBy(s => s.Thing).SelectMany(things => things.Select((s, i) => (s, i))).OrderBy(p => p.i).Take(5).Select(p => (g.Key, p.s)))
+            .ToLookup(p => p.Key, p => p.s);
         // The outline around Kyiv already covers it. Sevastopol lies beside the outline of Crimea.
         string Cities(string code) => code == "UA-43" ? oblasts.First(o => o.Code == "UA-40").Detailed : "";
         var spots = Ukraine.Spread([.. Modern.Select(m => Place(m.Data))], [.. whole.Select(o => (new Ukraine.Point(o.X, o.Y), o.Short.Length * 3.4))], 2 * Button + 8);
@@ -137,12 +140,12 @@ internal sealed partial class Edition
             patches = whole.SelectMany(o => groups[o.Code].Zip(Ukraine.Share(o, [.. groups[o.Code].Select(s => Place(s.Data))]), (s, patch) => new
             {
                 key = s.Key,
-                oblast = o.Full,
+                code = o.Code,
                 path = patch.Path + Cities(o.Code),
                 x = Math.Round(patch.Centre.X, 1),
                 y = Math.Round(patch.Centre.Y, 1),
             })),
-            buttons = Modern.Zip(spots, (s, spot) => new { key = s.Key, x = Math.Round(spot.X, 1), y = Math.Round(spot.Y, 1) }),
+            buttons = Modern.Zip(spots, (s, spot) => new { key = s.Key, code = Surrounding(Oblast(s.Data)), x = Math.Round(spot.X, 1), y = Math.Round(spot.Y, 1) }),
             small = oblasts.ToDictionary(o => o.Code, o => o.Small),
             full = oblasts.ToDictionary(o => o.Code, o => o.Full),
         };

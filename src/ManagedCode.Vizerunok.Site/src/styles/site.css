@@ -8,7 +8,7 @@
   --ink:#15100e; --muted:#5b5f69; --soft:#eff3f9; --line:#d9e0eb; --red:#e3001f; --blue:#2438ff; --yellow:#ffd21f;
   /* Every size on the page is a step of one scale, 1 : 1.618 */
   --s1:8px; --s2:13px; --s3:21px; --s4:34px; --s5:55px; --s6:89px;
-  --t2:clamp(20px,1.9vw,27px); --t3:clamp(28px,3.05vw,44px); --t4:clamp(38px,5vw,72px);
+  --t2:clamp(19px,1.6vw,23px); --t3:clamp(24px,2.2vw,34px); --t4:clamp(29px,3.1vw,48px); --t5:clamp(34px,4.2vw,68px);
   --golden:minmax(0,1fr) minmax(0,1.618fr); --nedlog:minmax(0,1.618fr) minmax(0,1fr);
   --gut:clamp(18px,3vw,55px); --gap:clamp(55px,6.2vw,89px); --bar:72px;
   --display:"Fixel Display","Fixel Text",sans-serif; --text:"Fixel Text",sans-serif;
@@ -65,7 +65,7 @@ footer .wordmark { font:900 27px/1 var(--display); letter-spacing:-.045em; margi
 
 /* The first screen: a golden section, words on the smaller side and the map on the larger */
 .hero { display:grid; grid-template-columns:var(--golden); align-items:center; gap:var(--s3) clamp(21px,3vw,55px); padding:var(--s3) var(--gut) var(--gap) }
-.hero h1 { font-size:clamp(44px,6.1vw,116px); line-height:.9; letter-spacing:-.05em }
+.hero h1 { font-size:clamp(44px,5vw,84px); line-height:.92; letter-spacing:-.045em }
 .hero h1 span { display:block }
 .hero-text p { margin-top:var(--s3); max-width:23em; font:500 clamp(17px,1.35vw,21px)/1.4 var(--text) }
 .hero-text .solid { margin-top:var(--s4) }
@@ -105,7 +105,15 @@ footer .wordmark { font:900 27px/1 var(--display); letter-spacing:-.045em; margi
 .swatch { position:fixed; z-index:5; max-height:calc(100dvh - var(--bar) - 28px); overflow:auto; width:min(390px,calc(100vw - 28px)); padding:13px; background:white; box-shadow:0 0 0 1px #15100e24,0 5px 13px #15100e2e,0 34px 89px #15100e73; transition:opacity .26s,translate .32s var(--ease),display .26s allow-discrete }
 .swatch[hidden] { opacity:0; translate:0 13px; pointer-events:none }
 @starting-style { .swatch { opacity:0; translate:0 13px } }
-.swatch .cloth { height:133px; background:center/133px }
+.swatch .oblast { padding:2px 52px 10px 4px }
+.swatch .oblast b { font:700 17px/1.2 var(--display) }
+.swatch .oblast i { color:var(--red); font-style:normal }
+.shelf-of { display:flex; flex-wrap:wrap; gap:6px; margin:8px -48px 0 0 }
+.shelf-of button { width:38px; height:38px; border-radius:9px; background:center/cover; transition:transform .2s }
+.shelf-of button:hover { transform:scale(1.12) }
+.shelf-of [aria-pressed="true"] { box-shadow:0 0 0 2px white,0 0 0 5px var(--blue) }
+.swatch .cloth { height:112px; border-radius:var(--r1); background:center/112px }
+@media (height < 760px) { .swatch .cloth { height:56px } .swatch .kind { margin:12px 10px } .swatch .text { padding-top:var(--s2) } .swatch .row { margin-top:9px } }
 .swatch .kind { display:inline-block; margin:10px; padding:7px 11px 8px; background:white; font:700 15px/1 var(--display) }
 .swatch .text { padding:var(--s3) 8px 8px }
 .swatch h3 { font-size:27px; line-height:1 }
@@ -116,12 +124,12 @@ footer .wordmark { font:900 27px/1 var(--display); letter-spacing:-.045em; margi
 .swatch h3+p { margin-top:10px }
 .swatch .go { display:flex; align-items:center; justify-content:space-between; min-height:55px; margin-top:var(--s3); padding:0 var(--s3); color:white; background:var(--ink); font:700 17px/1 var(--display); text-decoration:none; transition:background .3s }
 .swatch .go:hover { background:var(--blue) }
-.swatch .close { display:none; place-items:center; position:absolute; top:21px; right:21px; width:44px; height:44px; background:white; font:700 26px/1 var(--display) }
+.swatch .close { display:none; place-items:center; position:absolute; top:4px; right:4px; width:44px; height:44px; background:white; font:700 26px/1 var(--display) }
 .swatch.pinned .close { display:grid }
 
 /* Constructor: the only strong field of colour on the page */
 .maker { display:grid; grid-template-columns:var(--golden); gap:clamp(21px,4vw,55px); padding:var(--gap) var(--gut); color:white; background:var(--blue) }
-.maker :is(h1,h2) { font-size:clamp(34px,3.7vw,55px) }
+.maker :is(h1,h2) { font-size:clamp(30px,3vw,46px) }
 .maker :focus-visible { outline-color:var(--yellow) }
 .field { position:relative; margin-top:var(--s3); padding:var(--s2) var(--s3) 10px; color:var(--ink); background:white; transition:box-shadow .3s }
 .field label { display:block; color:var(--muted); font:600 15px/1.2 var(--text) }
@@ -206,7 +214,7 @@ dialog[open]::backdrop { opacity:1 }
 .bench-view canvas { width:100%; height:auto; aspect-ratio:1 }
 /* The last lines fade out: there is more below */
 .bench-body { overflow:auto; padding:var(--s3) var(--s4) var(--s4); overscroll-behavior:contain; -webkit-mask:linear-gradient(#000 calc(100% - 34px),#0000); mask:linear-gradient(#000 calc(100% - 34px),#0000) }
-.bench h2,.share h2 { font-size:clamp(28px,3vw,44px) }
+.bench h2,.share h2 { font-size:clamp(24px,2.2vw,34px) }
 .bench-body>h2+p { margin-top:8px; font-size:16px; color:var(--muted) }
 .bench-foot { display:flex; justify-content:flex-end; gap:var(--s2); padding:var(--s2) var(--s4); background:white; border-top:1px solid var(--line) }
 .bench-foot .solid { flex:1; max-width:340px }
@@ -334,7 +342,7 @@ summary::-webkit-details-marker { display:none }
 
 /* All ornaments. A card is a golden rectangle: a square of cloth and its name in the part that is left */
 .more { margin-top:var(--s5) }
-#modern { padding-block:var(--gap) }
+#schools { padding-bottom:var(--gap) }
 .group-top { display:grid; grid-template-columns:var(--golden); align-items:end; gap:var(--s2) clamp(21px,3vw,55px); margin-bottom:var(--s4); padding-top:var(--s3); border-top:2px solid var(--ink) }
 .group-top p { max-width:40em; font-size:clamp(16px,1.25vw,19px); line-height:1.45 }
 .cards { display:grid; grid-template-columns:repeat(6,1fr); gap:var(--s4) var(--s3) }
@@ -342,29 +350,35 @@ summary::-webkit-details-marker { display:none }
 .card .cloth { overflow:hidden; aspect-ratio:1; background:var(--soft) }
 .card img { width:100%; height:100%; transition:scale .7s var(--ease) }
 .card:hover img { scale:1.06 }
-.card strong { display:block; margin-top:var(--s2); font:700 clamp(16px,1.25vw,19px)/1.12 var(--display); letter-spacing:-.015em }
+.card strong { display:block; margin-top:var(--s2); font:700 clamp(15px,1.12vw,17px)/1.15 var(--display); letter-spacing:-.01em }
 .card:hover strong { text-decoration:underline 2px }
-.card .where { display:block; margin-top:4px; font-size:14px; line-height:1.35; color:var(--muted) }
+.card .where { display:block; margin-top:4px; font-size:13px; line-height:1.35; color:var(--muted) }
 .card,.card:hover { text-decoration:none }
 @media (width >= 1800px) { .cards { grid-template-columns:repeat(8,1fr) } }
 .card .cloth { position:relative }
 .card em { position:absolute; left:6px; bottom:6px; padding:4px 8px 5px; background:var(--yellow); border-radius:99px; font:700 12px/1 var(--text) }
 .more { display:flex; flex-wrap:wrap; gap:var(--s2) }
 /* The atlas: small shelves side by side, so that the whole country is seen at once */
-.regions { flex-wrap:wrap; gap:6px; padding-bottom:var(--s4); font-size:15px }
-.regions a { padding:0 13px; background:var(--soft); border-radius:99px; transition:background .3s }
+.regions { flex-wrap:wrap; gap:5px; padding-bottom:var(--s4); font-size:14px }
+.regions a { flex:none; min-height:36px; padding:0 12px; background:var(--soft); border-radius:99px; transition:background .3s }
 .regions a:hover { background:var(--yellow); text-decoration-color:#0000 }
-.regions b { color:#c9001b; font:900 16px/1 var(--display) }
+.regions b { color:#c9001b; font:900 14px/1 var(--display) }
 .sorting { gap:6px; margin-top:var(--s3) }
 .sorting a { margin:0; padding:0 var(--s3); background:var(--soft); border-radius:99px; font:700 17px/1 var(--display); text-decoration:none }
 .sorting a:hover { background:var(--yellow) }
 .sorting [aria-current] { color:white; background:var(--ink) }
 .shelves { --tile:clamp(132px,9.6vw,168px); display:flex; flex-wrap:wrap; gap:var(--s5) var(--s4); padding-bottom:var(--gap) }
-.shelf { flex:none; width:calc(var(--n)*(var(--tile) + var(--s2)) - var(--s2)); min-width:min(100%,200px); max-width:100%; padding-top:var(--s2); border-top:2px solid var(--ink); scroll-margin-top:calc(var(--bar) + var(--s2)) }
-.shelf h2 { margin-bottom:var(--s2); font-size:20px; line-height:1.05; letter-spacing:-.02em; overflow-wrap:normal }
+.shelf { flex:none; width:calc(var(--n)*(var(--tile) + var(--s2)) - var(--s2)); min-width:min(100%,244px); max-width:100%; padding-top:var(--s2); border-top:2px solid var(--ink); scroll-margin-top:calc(var(--bar) + var(--s2)) }
+.shelf h2 { display:flex; align-items:center; gap:10px; min-height:38px; margin-bottom:var(--s2); font-size:18px; line-height:1.05; letter-spacing:-.015em; overflow-wrap:normal }
+.shelf .locator { flex:none; width:52px }
+.shelf .locator .shore { stroke-width:26 }
+.shelf .locator .here { stroke:var(--red); stroke-width:14; stroke-linejoin:round }
+.shelf .locator .city { stroke-width:70 }
+.atlas-top { display:grid; grid-template-columns:var(--golden); align-items:center; gap:var(--s3) clamp(21px,3vw,55px); padding-block:var(--s3) var(--s4) }
+.atlas-top .page-top { grid-template-columns:1fr; align-items:start; gap:var(--s3); padding:0 }
 .shelf .cards { grid-template-columns:repeat(auto-fill,var(--tile)); gap:var(--s3) var(--s2) }
-.shelf .card strong { margin-top:var(--s1); font-size:15px }
-.shelf .card .where { font-size:13px }
+.shelf .card strong { margin-top:var(--s1); font-size:14px }
+.shelf .card .where { font-size:12.5px }
 .shelf:target h2 { color:#c9001b }
 .authors { margin-top:var(--gap) }
 .authors h3 { font-size:var(--t3) }
@@ -377,7 +391,7 @@ summary::-webkit-details-marker { display:none }
 
 /* Pages with text */
 .page-top { display:grid; grid-template-columns:var(--nedlog); align-items:end; gap:var(--s4) clamp(21px,4vw,55px); padding-block:var(--s5) }
-.page-top h1 { font-size:clamp(40px,6.1vw,116px); letter-spacing:-.05em; line-height:.92 }
+.page-top h1 { font-size:var(--t5); letter-spacing:-.045em; line-height:.95 }
 .lead { font:500 clamp(18px,1.6vw,24px)/1.35 var(--text) }
 .page-top a { display:inline-flex; align-items:center; min-height:44px; margin-top:var(--s1); font-weight:600 }
 .groups { display:grid; grid-template-columns:1fr 1fr; gap:var(--s5) clamp(21px,4vw,55px); padding-bottom:var(--gap) }
@@ -409,7 +423,7 @@ summary::-webkit-details-marker { display:none }
 .story-top .where { font:600 17px/1.35 var(--text) }
 .story-top .where b { display:table; margin-bottom:var(--s2); padding:8px var(--s2) 9px; color:white; background:var(--ink); font:700 15px/1 var(--display) }
 .story-top.new .where b { color:var(--ink); background:var(--yellow) }
-.story-top h1 { margin-top:var(--s2); font-size:clamp(40px,6.1vw,116px); letter-spacing:-.05em; line-height:.92; hyphens:manual }
+.story-top h1 { margin-top:var(--s2); font-size:var(--t5); letter-spacing:-.045em; line-height:.95; hyphens:manual }
 .story-top .lead { margin-top:var(--s3); max-width:27em; font:500 clamp(18px,1.6vw,24px)/1.35 var(--text) }
 .big-cloth { background:var(--soft); padding:var(--s3); border-radius:var(--r3) }
 .big-cloth img { border-radius:var(--r1); width:100%; height:auto; aspect-ratio:1 }
@@ -489,8 +503,8 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
 @media (width < 1000px) {
   .cards,.near-by .cards { grid-template-columns:repeat(3,1fr) }
   .motifs ol,.motifs ol:has(li:nth-child(6)) { grid-template-columns:repeat(3,1fr) }
-  .hero { grid-template-columns:1fr; padding-top:var(--s1) }
-  .hero h1 { font-size:12.4vw }
+  .hero,.atlas-top { grid-template-columns:1fr; padding-top:var(--s1) }
+  .hero h1 { font-size:10vw }
   .hero h1 span { display:inline }
   .hero-text p { max-width:34em }
   #map { margin-inline:calc(var(--gut)*-.5) }
@@ -530,13 +544,15 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
   .brand { font-size:0; gap:0 }
   nav { gap:clamp(8px,3.4vw,18px); font-size:clamp(12.5px,3.8vw,15.5px) }
   .sliders label { font-size:clamp(12px,3.7vw,15px) }
-  .hero h1 { font-size:15vw }
+  .hero h1 { font-size:12.4vw }
   .hero h1 span { display:block }
   .solid,.quiet { padding:0 var(--s3); font-size:17px }
   .cards,.near-by .cards,.motifs ol,.motifs ol:has(li:nth-child(6)) { grid-template-columns:1fr 1fr; gap:var(--s4) var(--s2) }
   .step { padding-right:var(--s2) }
   .shelves { --tile:calc((100% - 2*var(--s2))/3); gap:var(--s4) }
   .shelf { width:100%; min-width:0 }
+  .regions { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none }
+  .regions a { min-height:44px }
   .shelf .cards { grid-template-columns:repeat(3,1fr) }
   .shelf .card strong { font-size:13.5px; hyphens:auto }
   .shelf .card .where { font-size:12px }

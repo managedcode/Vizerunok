@@ -40,10 +40,11 @@ export function shareCards() {
     ctx.fillRect(left, top, side, side);
     for (let i = 0; i < rows; i++) ctx.drawImage(picture, left + (side - width) / 2, top + gap + i * (height + gap), width, height);
     const x = wide ? side + edge : edge, measure = w - x - edge;
-    const base = wide ? 300 : top + side + 155;
-    text(name, x - 4, base, measure, wide ? 144 : 150);
-    (wide ? title.split(" + ") : [title]).forEach((line, i) => text(line, x, base + 58 + i * 40, measure, wide ? 30 : 38, true));
-    text("vizerunok.managed-code.com", x, h - edge, measure, wide ? 25 : 30, true);
+    // The lines under the picture: a story has room, a portrait card only 270 pixels.
+    const [big, base, step, small] = wide ? [144, 290, 74, 30] : h > 1500 ? [150, top + side + 155, 82, 38] : [112, side + 102, 65, 34];
+    text(name, x - 4, base, measure, big);
+    (wide ? title.split(" + ") : [title]).forEach((line, i) => text(line, x, base + step + i * 40, measure, small, true));
+    text("vizerunok.managed-code.com", x, h - (h > 1500 || wide ? edge : 46), measure, h > 1500 ? 30 : 25, true);
     const blob = await new Promise(resolve => canvas.toBlob(resolve));
     if (version !== id || !blob) return;
     file = new File([blob], "vizerunok-" + w + "x" + h + ".png", { type: blob.type });

@@ -1,12 +1,13 @@
 ---
 import Card from "./Card.astro";
-const { lang, groups, label } = Astro.props;
+import Locator from "./Locator.astro";
+const { lang, groups, label, maps } = Astro.props;
 ---
 <nav class="regions wrap" aria-label={label}>{groups.map(g => <a href={"#" + g.key}>{g.title} <b>{g.schools.length}</b></a>)}</nav>
 <div class="shelves wrap">
   {groups.map(g => (
     <section class="shelf" id={g.key} style={`--n:${g.schools.length}`}>
-      <h2>{g.title}</h2>
+      <h2>{maps && g.key.startsWith("UA") && <Locator {lang} codes={[g.key]} />}{g.title}</h2>
       <div class="cards">{g.schools.map(school => <Card {lang} {school} />)}</div>
     </section>
   ))}

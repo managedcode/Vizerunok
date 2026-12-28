@@ -1,6 +1,7 @@
 ---
 import { edition, languages } from "../../../lib/site.js";
 import Page from "../../../layouts/Page.astro";
+import Map from "../../../components/Map.astro";
 import Shelves from "../../../components/Shelves.astro";
 import Authors from "../../../components/Authors.astro";
 import Sorting from "../../../components/Sorting.astro";
@@ -14,11 +15,14 @@ const lead = t(`${schools.length} ornaments from every corner of Ukraine, histor
 const schema = (url: string, image: string) => ({ "@type": "CollectionPage", name, url, inLanguage: lang, image });
 ---
 <Page {lang} path="schools/" title={`${name} | ${brand}`} description={lead} social={social["schools/"]} {schema}>
-  <section class="page-top wrap">
+  <div class="atlas-top wrap">
+  <section class="page-top">
     <h1>{t("Ornaments by oblast", "Орнаменти за областями")}</h1>
     <p class="lead">{lead}</p>
     <Sorting {lang} path="schools/" />
   </section>
-  <Shelves {lang} groups={lands} label={t("Oblasts", "Області")} />
+  <Map {lang} />
+  </div>
+  <Shelves {lang} groups={lands} label={t("Oblasts", "Області")} maps />
   <div class="wrap"><Authors {lang} /></div>
 </Page>

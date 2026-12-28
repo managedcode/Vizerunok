@@ -8,11 +8,11 @@ function element(tag, className, ...content) {
 }
 
 /** The patchwork map: a patch rises under the pointer and its swatch says what, where from and since when. */
-export function connectMap(map) {
+export async function connectMap(map) {
   const svg = map.querySelector("svg");
   const lift = svg.querySelector(".lift");
   const tags = [...svg.querySelectorAll(".tags text")];
-  const { words, cards } = JSON.parse(map.querySelector("#map-data").textContent);
+  const { words, cards, oblasts } = await (await fetch(map.dataset.cards)).json();
   const card = element("aside", "swatch");
   card.id = "map-card";
   card.hidden = true;
@@ -46,16 +46,36 @@ export function connectMap(map) {
     return button;
   }
 
-  function ornament(key, href) {
+  /** The other ornaments of the same oblast: small swatches that change the card. */
+  function neighbours(key, code) {
+    const { title, keys } = oblasts[code], shelf = element("div", "shelf-of");
+    for (const other of keys) {
+      const button = element("button");
+      button.type = "button";
+      button.title = button.ariaLabel = cards[other].title;
+      button.ariaPressed = other === key;
+      button.style.backgroundImage = 'url("' + cards[other].tile + '")';
+      button.onclick = () => {
+        pinned = true;
+        card.classList.add("pinned");
+        fill(ornament(other, code));
+        card.querySelector('.shelf-of [aria-pressed="true"]').focus();
+      };
+      shelf.append(button);
+    }
+    return element("div", "oblast", element("b", "", title, " ", element("i", "", keys.length)), shelf);
+  }
+
+  function ornament(key, code) {
     const data = cards[key];
     const cloth = element("div", "cloth", element("span", "kind", data.kind));
     cloth.style.backgroundImage = 'url("' + data.tile + '")';
     const link = element("a", "go", words.open, element("span", "", "→"));
-    link.href = href;
+    link.href = data.page;
     const text = element("div", "text", element("h3", "", data.title), row(words.what, data.what), row(words.where, data.place));
     for (const key of ["when", "author"]) if (data[key]) text.append(row(words[key], data[key]));
     text.append(link);
-    return [cloth, text];
+    return [neighbours(key, code), cloth, text];
   }
 
   function place(shape) {
@@ -70,6 +90,10 @@ export function connectMap(map) {
     card.style.top = top + "px";
   }
 
+  function fill(content) {
+    card.replaceChildren(element("div", "paper", ...content), closeButton());
+  }
+
   function show(target, keep = false) {
     clearTimeout(timer);
     pinned = keep;
@@ -78,9 +102,8 @@ export function connectMap(map) {
     shown = target;
     const shape = target.matches("a") ? target.firstElementChild : target;
     const key = target.dataset.school;
-    card.replaceChildren(element("div", "paper", ...(key ? ornament(key, target.getAttribute("href"))
-      : [element("div", "text", element("small", "", target.dataset.name), element("h3", "", words.none), element("p", "", words.why))])),
-      closeButton());
+    fill(key ? ornament(key, target.dataset.code)
+      : [element("div", "text", element("small", "", target.dataset.name), element("h3", "", words.none), element("p", "", words.why))]);
     card.classList.toggle("plain", !key);
     card.hidden = false;
     raise(shape);
