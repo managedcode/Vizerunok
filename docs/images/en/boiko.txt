@@ -1,5 +1,5 @@
 “Lesia” · Boiko embroidery
-Boiko region in the Carpathians, Lviv and Ivano-Frankivsk oblasts (around Turka and Dolyna)
+Boiko region, spanning parts of Lviv, Ivano-Frankivsk and Zakarpattia regions
 
 Boiko embroidery is sparing: sleeves are never fully covered. Until the 1930s it was mostly geometric and made with hand-spun thread in grey, black, red and blue.
 Stitches are laid over small pleats of gathered cloth, so the seam holds the pleats and makes the pattern at the same time; the nyzynka stitch is also common.
@@ -13,9 +13,10 @@ On #fff8ea, the main colours are #1546b8 and #d8102a, with #ffb81c for accents a
 Traditional palette · Mostly red, often with blue or black.
 Colour check in five views passed. Minimum contrast 6.34∶1, minimum OKLab distance 0.269.
 
-To draw this again, use Vizerunok 0.3.0.
+To draw this again, use Vizerunok 0.4.0.
 vizerunok generate --school boiko --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
 https://nz.lviv.ua/archiv/2009-5-6/25.pdf
+https://visit-uzhhorod.itc.gov.ua/2022/11/23/strong-zakarpatska-vyshyvka-strong/

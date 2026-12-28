@@ -12,7 +12,7 @@
 
 [![Four patterns for Lesia, Olena, Kyiv and Roman](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/vizerunok.svg)](https://vizerunok.managed-code.com/)
 
-[Try your name](https://vizerunok.managed-code.com/) · [Українською](https://vizerunok.managed-code.com/uk/) · [Explore all 24 schools and sources](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md)
+[Try your name](https://vizerunok.managed-code.com/) · [Українською](https://vizerunok.managed-code.com/uk/) · [Explore all 36 schools and sources](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md)
 
 ## What it is
 
@@ -21,8 +21,10 @@ Vizerunok turns a person’s name, a city or a project into a piece of folk art.
 ## How it works
 
 1. **Type a name.** Capitalization and spaces at either end make no difference.
-2. **See which school it picks.** You can also choose any of the 24 traditions on the map.
-3. **Adjust the shapes and colors.** The same name and settings always give you the same picture.
+2. **See which school it picks.** You can also choose any of the 36 traditions on the map.
+3. **Adjust the shapes and colors.** With a pinned version, the same name and settings always give you the same picture.
+
+Before 1.0, new versions may add schools. In 0.4.0 about one name in three moved to a new school. Set `School = "volyn"` to keep a name in Volyn embroidery. The `managed-code-soft` palette now uses light lilac in place of grey.
 
 ## Quick start
 
@@ -83,36 +85,48 @@ All four covers show **Lesia** in the style of Vytynanka paper cutting. Each cov
 
 To use your brand color, set `Color = "#195bbb"`.
 
-## 24 schools
+## 36 schools
 
-One name, Lesia, drawn in 24 traditions. Follow a school’s name for its techniques and sources.
+One name, Lesia, drawn in 36 traditions. Follow a school’s name for its techniques and sources.
 
 | Pattern | School | Place | Story |
 | --- | --- | --- | --- |
 | <img width="80" alt="Petrykivka painting" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/petrykivka.svg"> | [Petrykivka painting](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#petrykivka) | Dnipro region | A fingertip dipped in paint makes a berry. |
 | <img width="80" alt="Krolevets weaving" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/krolevets.svg"> | [Krolevets weaving](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#krolevets) | Sumy | The red pattern takes shape on the loom. |
-| <img width="80" alt="Kosiv ceramics" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/kosiv.svg"> | [Kosiv ceramics](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#kosiv) | Ivano-Frankivsk | Potters call the green streaks left by firing “tears”. |
+| <img width="80" alt="Kosiv ceramics" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/kosiv.svg"> | [Kosiv ceramics](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#kosiv) | Kosiv, Pistyn and Kuty | Potters call the green streaks left by firing “tears”. |
 | <img width="80" alt="Hutsul embroidery" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/hutsul.svg"> | [Hutsul embroidery](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#hutsul) | Hutsul region | Kosmach favors orange and red, Vorokhta blue and violet. |
 | <img width="80" alt="Samchykivka painting" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/samchykivka.svg"> | [Samchykivka painting](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#samchykivka) | Khmelnytskyi | The painters of Samchyky decorated even the bus stops. |
 | <img width="80" alt="Trypillia pottery" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/trypillia.svg"> | [Trypillia pottery](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#trypillia) | Kyiv region | The culture takes its name from a village near Kyiv. |
 | <img width="80" alt="Podillia embroidery" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/podillia.svg"> | [Podillia embroidery](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#podillia) | Klembivka, Vinnytsia | Writer Mykhailo Kotsiubynskyi praised the embroiderers of Klembivka in 1892. |
 | <img width="80" alt="Örnek" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/ornek.svg"> | [Örnek](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#ornek) | Crimea, Ukraine | Back in Crimea, Zuleikha Bekirova taught her first group of twelve girls. |
-| <img width="80" alt="Boiko embroidery" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/boiko.svg"> | [Boiko embroidery](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#boiko) | Boiko region | The embroidery leaves some of the sleeve bare. |
+| <img width="80" alt="Boiko embroidery" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/boiko.svg"> | [Boiko embroidery](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#boiko) | Boiko region, including Zakarpattia | The embroidery leaves some of the sleeve bare. |
 | <img width="80" alt="Yavoriv toy painting" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/yavoriv.svg"> | [Yavoriv toy painting](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#yavoriv) | Lviv | Yavoriv opened a school for toy makers in 1886. |
 | <img width="80" alt="Volyn embroidery" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/volyn.svg"> | [Volyn embroidery](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#volyn) | Volyn | A local eight-pointed motif came to be called the Volyn star. |
 | <img width="80" alt="The “forty wedges” pysanka" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/sorokoklyn.svg"> | [The “forty wedges” pysanka](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#sorokoklyn) | Most regions of Ukraine | Count the “forty wedges” and you’ll usually find 48 triangles. |
-| <img width="80" alt="Borshchiv embroidery" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/borshchiv.svg"> | [Borshchiv embroidery](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#borshchiv) | Ternopil | Small touches of color break up the black stitching. |
+| <img width="80" alt="Borshchiv embroidery" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/borshchiv.svg"> | [Borshchiv embroidery](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#borshchiv) | Borshchiv area | Small touches of color break up the black stitching. |
 | <img width="80" alt="Opishnia ceramics" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/opishnia.svg"> | [Opishnia ceramics](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#opishnia) | Poltava | Opishnia had 288 working potters in 1893. |
-| <img width="80" alt="Polissia weaving" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/polissia.svg"> | [Polissia weaving](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#polissia) | Polissia | The red stitches look like weaving. |
+| <img width="80" alt="Polissia embroidery" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/polissia.svg"> | [Polissia embroidery](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#polissia) | Polissia | The red stitches look like weaving. |
 | <img width="80" alt="Vytynanka paper cutting" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/vytynanka.svg"> | [Vytynanka paper cutting](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#vytynanka) | Podillia | Paper cutouts brightened windows and stoves. |
 | <img width="80" alt="Chernihiv embroidery" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/chernihiv.svg"> | [Chernihiv embroidery](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#chernihiv) | Chernihiv | Stitch around tiny squares, then cut out their centers to let light through. |
-| <img width="80" alt="The “ruzha” pysanka" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/ruzha.svg"> | [The “ruzha” pysanka](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#ruzha) | Podillia | The word “ruzha” here means mallow. |
+| <img width="80" alt="The “ruzha” pysanka" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/ruzha.svg"> | [The “ruzha” pysanka](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#ruzha) | Podillia | “Ruzha” can mean a rose or a mallow. |
 | <img width="80" alt="Poltava embroidery" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/poltava.svg"> | [Poltava embroidery](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#poltava) | Reshetylivka, Poltava | Turn the fabric and the white relief glows, then almost disappears. |
 | <img width="80" alt="Bubnivka ceramics" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/bubnivka.svg"> | [Bubnivka ceramics](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#bubnivka) | Vinnytsia | Brothers Yakym and Yakiv Herasymenko made the village’s bowls famous. |
-| <img width="80" alt="Carpet weaving" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/kylym.svg"> | [Carpet weaving](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#kylym) | Reshetylivka, Poltava | Onion skins were among the dyes used for the yarn. |
+| <img width="80" alt="Reshetylivka carpets" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/kylym.svg"> | [Reshetylivka carpets](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#kylym) | Reshetylivka, Poltava | Onion skins were among the dyes used for the yarn. |
 | <img width="80" alt="Lemko pysanka" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/lemko.svg"> | [Lemko pysanka](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#lemko) | Lemko region | An ordinary pin draws the pattern on the eggshell. |
 | <img width="80" alt="Horodok stitch" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/horodok.svg"> | [Horodok stitch](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#horodok) | Lviv | Photographs from 1887 show rows of little moons on shirts. |
 | <img width="80" alt="Lizhnyk wool weaving" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/lizhnyk.svg"> | [Lizhnyk wool weaving](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#lizhnyk) | Yavoriv, Hutsul region | Fulling in water shrinks a wool blanket by about a fifth. |
+| <img width="80" alt="Tavriia painting" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/tavriia.svg"> | [Tavriia painting](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#tavriia) | Kutsurub, Mykolaiv | Liubov Paraniuk painted a bus shelter in the colours of the coast. |
+| <img width="80" alt="Ikanycha pysanka" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/ikanycha.svg"> | [Ikanycha pysanka](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#ikanycha) | Mariupol, Ukraine, under Russian occupation | Photographs helped makers recreate the Azov Greeks’ pysanky. |
+| <img width="80" alt="Lemko bead collar" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/kryvulka.svg"> | [Lemko bead collar](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#kryvulka) | Lemko region, now Monastyryska | Three bands of beads form a collar. |
+| <img width="80" alt="Hutsul wood carving" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/rizba.svg"> | [Hutsul wood carving](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#rizba) | Yavoriv, Kosiv district | The carver starts a rosette with a compass. |
+| <img width="80" alt="Hutsul brasswork" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mosiazh.svg"> | [Hutsul brasswork](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#mosiazh) | Brustury, Kosiv district | Some necklace clasps measure seven centimetres across. |
+| <img width="80" alt="Plakhta weaving" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/plakhta.svg"> | [Plakhta weaving](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#plakhta) | Dihtiari, Chernihiv | Weavers made checked plakhtas for choirs and dance groups. |
+| <img width="80" alt="Kharkiv kots carpets" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/kots.svg"> | [Kharkiv kots carpets](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#kots) | Kharkiv | On a horse blanket, gaps in the pile form part of the pattern. |
+| <img width="80" alt="Sloboda gingerbread" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/panianky.svg"> | [Sloboda gingerbread](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#panianky) | Kotelva, Poltava | Beet juice turns the Christmas gingerbread pink. |
+| <img width="80" alt="Bereg weaving" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/bereg.svg"> | [Bereg weaving](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#bereg) | Velyki Berehy, Zakarpattia | A weaving museum opened inside the school in 1992. |
+| <img width="80" alt="Gagauz carpets" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/gagauz.svg"> | [Gagauz carpets](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#gagauz) | Vynohradivka, Budjak, Ukraine | Gagauz weavers sometimes wove the couple’s names into a dowry carpet. |
+| <img width="80" alt="Vybiika block printing" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/vybiika.svg"> | [Vybiika block printing](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#vybiika) | Drohobych and Sambir | Tiny nails in a wooden block printed dots on cloth. |
+| <img width="80" alt="Kobolchyn smoked pottery" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/kobolchyn.svg"> | [Kobolchyn smoked pottery](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#kobolchyn) | Kobolchyn, Chernivtsi | A toothed wheel traced spirals inside mixing bowls. |
 
 ## Why does Lesia get this pattern?
 
@@ -140,7 +154,7 @@ From the repository root, run `dotnet run --file docs/DrawExamples.cs -c Release
 
 ## Sources
 
-[24 schools, motifs and references](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md) · [Contributor guide](https://github.com/managedcode/Vizerunok/blob/main/AGENTS.md)
+[36 schools, motifs and references](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md) · [Contributor guide](https://github.com/managedcode/Vizerunok/blob/main/AGENTS.md)
 
 ---
 

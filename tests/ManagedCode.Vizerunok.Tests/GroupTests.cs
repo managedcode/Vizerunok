@@ -8,14 +8,14 @@ public sealed class GroupTests
     [Test]
     public async Task SmallGroupsDrawTheHighestLotsIndependentlyOfOrder()
     {
-        var names = Enumerable.Range(0, 24).Select(i => FormattableString.Invariant($"n{i}")).ToArray();
+        var names = Enumerable.Range(0, Schools.All.Count).Select(i => FormattableString.Invariant($"n{i}")).ToArray();
         var patterns = Group(names);
         await Assert.That(patterns.Select(p => p.Name).SequenceEqual(names)).IsTrue();
-        await Assert.That(patterns.Select(p => p.School).Distinct().Count()).IsEqualTo(24);
+        await Assert.That(patterns.Select(p => p.School).Distinct().Count()).IsEqualTo(Schools.All.Count);
         await Assert.That(Group(names.Reverse()).Reverse().Select(p => p.School).SequenceEqual(patterns.Select(p => p.School))).IsTrue();
 
         var sample = Group(["Лада", "Ірина", "Мрія", "Дніпро", "Львів"]);
-        await Assert.That(sample.Select(p => p.School.Key).SequenceEqual(["borshchiv", "lemko", "ruzha", "krolevets", "poltava"])).IsTrue();
+        await Assert.That(sample.Select(p => p.School.Key).SequenceEqual(["borshchiv", "lemko", "panianky", "krolevets", "poltava"])).IsTrue();
         await Assert.That(sample[0].Explain(PatternLanguage.English)).Contains("for this group");
         await Assert.That(sample[0].Explain()).Contains("для цієї групи");
         await Assert.That(sample[0].Explain()).Contains("--school borshchiv");
@@ -36,8 +36,8 @@ public sealed class GroupTests
             var previous = patterns.Take(i).TakeLast(12).Select(p => p.School);
             await Assert.That(previous.Contains(patterns[i].School)).IsFalse();
         }
-        await Assert.That(patterns[0].School.Key).IsEqualTo("ornek");
-        await Assert.That(patterns[24].School.Key).IsEqualTo("polissia");
+        await Assert.That(patterns[0].School.Key).IsEqualTo("vybiika");
+        await Assert.That(patterns[Schools.All.Count].School.Key).IsEqualTo("plakhta");
     }
 
     [Test]
@@ -52,7 +52,7 @@ public sealed class GroupTests
         await Assert.That(group[0].School.Key).IsEqualTo("borshchiv");
         await Assert.That(group[3].School).IsEqualTo(group[0].School);
         await Assert.That(group[1].School.Key).IsNotEqualTo("borshchiv");
-        await Assert.That(group[2].School.Key).IsIn("hutsul", "kylym", "polissia", "lizhnyk");
+        await Assert.That(Schools.Matching(PatternFigure.Square).Contains(group[2].School)).IsTrue();
         await Assert.That(group[0].Svg).IsEqualTo(PatternGenerator.Generate("Київ", new() { School = "borshchiv", Shape = PatternShape.Card }).Svg);
     }
 }

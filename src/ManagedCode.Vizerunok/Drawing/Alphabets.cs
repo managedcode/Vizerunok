@@ -3,13 +3,14 @@ using static ManagedCode.Vizerunok.PatternFigure;
 namespace ManagedCode.Vizerunok.Drawing;
 
 internal sealed class Alphabet((Action<T> Draw, PatternFigure? Figure)[] motifs, int[] calm, int[] central,
-    int[] quarter, bool woven = false, int? sharpCount = null)
+    int[] quarter, bool woven = false, int? sharpCount = null, bool whole = false)
 {
     internal Action<T>[] Draw { get; } = motifs.Select(m => m.Draw).ToArray();
     internal int[] Calm => calm;
     internal int[] Central => central;
     internal int[] Quarter => quarter;
     internal bool Woven => woven;
+    internal bool Whole => whole;
 
     // Keep the original sharp indices and modulo even when the calm alphabet grows.
     private readonly int[] _sharp = Enumerable.Range(0, sharpCount ?? motifs.Length).ToArray();
@@ -78,5 +79,22 @@ internal static partial class Motifs
         ["lizhnyk"] = new([(t => Liz(t, "caaggbb"), Square), (t => Liz(t, "ccaagbb"), Square),
             (t => Liz(t, "gaaccaa"), Square), (LizZig, Triangular)],
             [0, 1, 2, 3], [0, 1, 2, 3], [0, 1, 2], woven: true, sharpCount: 3),
+        ["tavriia"] = Whole((stamp, i) => stamp.Tavriia(i), Square, Triangular, Round, Triangular, null, Square),
+        ["ikanycha"] = Whole((stamp, i) => stamp.Ikanycha(i), Round, Round, Square, Triangular, Triangular, Square),
+        ["kryvulka"] = Whole((stamp, i) => stamp.Kryvulka(i), Round, Square, Triangular, Triangular, Round, Square),
+        ["rizba"] = Whole((stamp, i) => stamp.Rizba(i), Triangular, Round, Round, Square, Square, Triangular),
+        ["mosiazh"] = Whole((stamp, i) => stamp.Mosiazh(i), Triangular, Round, Round, Square, Square, Triangular),
+        ["plakhta"] = Whole((stamp, i) => stamp.Plakhta(i), Round, Square, Triangular, Square, Triangular, Round),
+        ["kots"] = Whole((stamp, i) => stamp.Kots(i), Round, Square, Triangular, Round, Triangular, Square),
+        ["panianky"] = Whole((stamp, i) => stamp.Panianky(i), Round, Triangular, Triangular, null, Round, null),
+        ["bereg"] = Whole((stamp, i) => stamp.Bereg(i), Triangular, Round, Square, Square, Triangular, Round),
+        ["gagauz"] = Whole((stamp, i) => stamp.Gagauz(i), Triangular, null, Round, Square, Round, Square),
+        ["vybiika"] = Whole((stamp, i) => stamp.Vybiika(i), Round, Round, Square, Square, null, Round),
+        ["kobolchyn"] = Whole((stamp, i) => stamp.Kobolchyn(i), Round, Square, Triangular, Round, Square, Triangular),
     };
+
+    // These motifs have complete silhouettes. Never cut a figure into quarters or halves.
+    private static Alphabet Whole(Action<Stamp, int> draw, params PatternFigure?[] figures) =>
+        new(figures.Select((figure, i) => ((Action<T>)(tile => draw(tile.Stamp, i)), figure)).ToArray(),
+            [.. Enumerable.Range(0, figures.Length)], [], [], whole: true);
 }

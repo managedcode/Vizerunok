@@ -32,7 +32,62 @@ public sealed class FigureTests
         ["lemko"] = "RRR",
         ["horodok"] = "RRRT",
         ["lizhnyk"] = "SSST",
+        ["tavriia"] = "STRT-S",
+        ["ikanycha"] = "RRSTTS",
+        ["kryvulka"] = "RSTTRS",
+        ["rizba"] = "TRRSST",
+        ["mosiazh"] = "TRRSST",
+        ["plakhta"] = "RSTSTR",
+        ["kots"] = "RSTRTS",
+        ["panianky"] = "RTT-R-",
+        ["bereg"] = "TRSSTR",
+        ["gagauz"] = "T-RSRS",
+        ["vybiika"] = "RRSS-R",
+        ["kobolchyn"] = "RSTRST",
     };
+
+    [Test]
+    public async Task CatalogueOrderMatchesTheFigureIndex() =>
+        await Assert.That(Schools.All.Select(s => s.Key).SequenceEqual(Figures.Keys)).IsTrue();
+
+    [Test]
+    public async Task CompleteMotifsHaveMatchingNotesAndPassEveryTheme()
+    {
+        foreach (var school in Schools.All.Where(s => Motifs.Schools[s.Key].Whole))
+        {
+            var key = school.Key;
+            var count = Motifs.Schools[key].Draw.Length;
+            await Assert.That(count).IsGreaterThanOrEqualTo(5);
+            await Assert.That(school.MotifNames.Count).IsEqualTo(count);
+            await Assert.That(school.Sources.Distinct().Count()).IsGreaterThanOrEqualTo(2);
+            foreach (var calm in new[] { 0, 1 })
+            {
+                var samples = Enumerable.Range(0, 160).Select(i => FormattableString.Invariant($"sample-{i}"))
+                    .DistinctBy(n => Design.Choose(key, n, calm == 1).Main).ToArray();
+                await Assert.That(samples.Length).IsEqualTo(count);
+                foreach (var name in samples)
+                {
+                    foreach (var style in Enum.GetValues<PatternStyle>())
+                    {
+                        foreach (var theme in Enum.GetValues<PatternTheme>())
+                        {
+                            var tile = PatternGenerator.Generate(name, new()
+                            {
+                                School = key,
+                                Style = style,
+                                Theme = theme,
+                                Calm = calm,
+                                Roundness = calm,
+                            });
+                            var index = tile.Drawing.Design.Main;
+                            await Assert.That(tile.Drawing.Notes.Single()).IsEqualTo(Schools.Motifs[key][index]);
+                            await Assert.That(tile.Accessibility.Passes).IsTrue().Because($"{key}, {index}, {style}, {theme}, {calm}");
+                        }
+                    }
+                }
+            }
+        }
+    }
 
     [Test]
     [Arguments(PatternFigure.Round, 'R', 1)]

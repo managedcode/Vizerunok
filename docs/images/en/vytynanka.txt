@@ -13,7 +13,7 @@ On #ffffff, the main colours are #15100f and #15100f, with #d9102b for accents a
 Traditional palette · White or one-colour paper; Podillia pieces were usually cut from a single sheet, so they have one colour.
 Colour check in five views passed. Minimum contrast 18.82∶1, minimum OKLab distance 0.271.
 
-To draw this again, use Vizerunok 0.3.0.
+To draw this again, use Vizerunok 0.4.0.
 vizerunok generate --school vytynanka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

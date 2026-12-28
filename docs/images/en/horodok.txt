@@ -13,7 +13,7 @@ On #ffffff, the main colours are #d9102b and #15100f, with #ffb81c for accents a
 Traditional palette · Mostly red, with white lines and a little black or blue.
 Colour check in five views passed. Minimum contrast 4.24∶1, minimum OKLab distance 0.178.
 
-To draw this again, use Vizerunok 0.3.0.
+To draw this again, use Vizerunok 0.4.0.
 vizerunok generate --school horodok --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

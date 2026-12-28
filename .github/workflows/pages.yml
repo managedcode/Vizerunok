@@ -35,7 +35,10 @@ jobs:
           test -s _framework/dotnet.js
           test -s "$(find _framework -name 'dotnet.native*.wasm' -print -quit)"
           test -s "$(find _framework -name 'ManagedCode.Vizerunok.Site*.wasm' -print -quit)"
-          test "$(find schools -name '*.svg' | wc -l)" -eq 24
+          count="$(find schools -maxdepth 1 -name '*.svg' | wc -l)"
+          test "$count" -ge 36
+          test "$((count % 4))" -eq 0
+          test "$count" -eq "$(find schools -mindepth 2 -maxdepth 2 -name index.html | wc -l)"
           for image in schools/*.svg; do
             test -s "$image"
             test -s "${image%.svg}.txt"

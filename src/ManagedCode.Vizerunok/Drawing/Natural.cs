@@ -38,6 +38,7 @@ internal static partial class Painted
         var scene = new Scene(school, name, options);
         var key = school + "/" + name;
         var paint = new Seed(key).Next(scene.Paints.Length);
+        if (Motifs.Schools[school].Whole) return Stamp.Compose(scene, school, paint, options);
         var art = Art[school];
         var sewn = art.Side is null;
         var calm = options.Calm >= 0.5;

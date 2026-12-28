@@ -1,0 +1,22 @@
+“Lesia” · Tavriia painting
+Kutsurub, Mykolaiv region
+
+In Kutsurub, Liubov Paraniuk painted a bus shelter in the colours of the coast.
+On pale walls, painters used brushstrokes to suggest waves, sails and the mesh of a fishing net.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Vitrylo (sail). Two sails rise on either side of the mast.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #a8d1e4, the main colours are #174685 and #368dc2, with #ffffff for accents and #ef6324 for outlines.
+Traditional palette · White and misty blue, with a touch of orange in this drawing.
+Colour check in five views passed. Minimum contrast 5.26∶1, minimum OKLab distance 0.148.
+
+To draw this again, use Vizerunok 0.4.0.
+vizerunok generate --school tavriia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+
+Sources
+https://ocnt.com.ua/tavrijskij-rozpis-divo-prichornomorya/
+https://suspilne.media/amp/mykolaiv/156581-osoblivosti-tehniki-tavrijskogo-rozpisu-na-mikolaivsini-rozpovidae-majstrina/
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1

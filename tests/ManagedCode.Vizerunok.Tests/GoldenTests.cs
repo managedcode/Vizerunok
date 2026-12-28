@@ -14,22 +14,28 @@ public sealed class GoldenTests
         string[] names = ["Леся", "Богдан", "Львів", "Соловеї", "Мрія", "Vizerunok", "Мар’яна", "ManagedCode.Core",
             "Київ", "Їжак", "Петро", "Тетяна", "X & Y", "Лада", "Софія", "O'Brien", "Καλημέρα", "Кропива",
             "Ірина", "Ганна", "Дніпро", "Полтава", "Café", "dotnet"];
-        string[] keys = ["petrykivka", "krolevets", "kosiv", "hutsul", "samchykivka", "trypillia", "podillia",
-            "ornek", "boiko", "yavoriv", "volyn", "sorokoklyn", "borshchiv", "opishnia", "polissia", "vytynanka",
-            "chernihiv", "ruzha", "poltava", "bubnivka", "kylym", "lemko", "horodok", "lizhnyk"];
-        for (var i = 0; i < 60; i++)
+        // Preserve the original fixture order and settings as the catalogue grows.
+        var keys = Schools.All;
+        var count = names.Length;
+        for (var i = 0; i < count * 2 + 12; i++)
         {
-            var index = i % 24;
+            var index = i % count;
             yield return (names[index], new PatternOptions
             {
-                School = i < 48 ? keys[index] : null,
-                Style = i is >= 24 and < 48 || i >= 54 ? PatternStyle.Natural : PatternStyle.Abstract,
+                School = i < count * 2 ? keys[index].Key : null,
+                Style = i >= count && (i < count * 2 || i >= count * 2 + 6) ? PatternStyle.Natural : PatternStyle.Abstract,
                 Theme = (PatternTheme)(i % 8),
-                Shape = (PatternShape)((index + i / 24) % 4),
+                Shape = (PatternShape)((index + i / count) % 4),
                 Calm = i % 5 == 0 ? 0.6 : 0,
                 Roundness = (i % 3) * 0.5,
-                Color = i is 49 or 55 ? "#512bd4" : null,
+                Color = (i - count * 2) is 1 or 7 ? "#512bd4" : null,
             });
+        }
+
+        foreach (var school in keys.Skip(count))
+        {
+            foreach (var style in Enum.GetValues<PatternStyle>())
+                yield return ("Леся", new PatternOptions { School = school.Key, Style = style, Shape = PatternShape.Cover });
         }
     }
 
@@ -55,7 +61,7 @@ public sealed class GoldenTests
         for (var i = 0; i < rows.Length; i++)
         {
             await Assert.That(rows[i]).IsEqualTo(expected[i])
-                .Because($"SVG changed on line {i + 1} of golden-sha256.txt. Review the picture. Only for a deliberate major version, regenerate with VIZERUNOK_UPDATE_GOLDENS=1.");
+                .Because($"SVG changed on line {i + 1} of golden-sha256.txt. Review the picture. For a reviewed change allowed by the version policy, regenerate with VIZERUNOK_UPDATE_GOLDENS=1.");
         }
     }
 }

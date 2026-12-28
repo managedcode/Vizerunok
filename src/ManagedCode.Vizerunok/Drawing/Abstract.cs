@@ -2,13 +2,13 @@ namespace ManagedCode.Vizerunok.Drawing;
 
 internal static class Abstract
 {
-    private static readonly Cache<(string School, int Motif, double Round, double Calm), string> Tiles = new(1024);
+    private static readonly Cache<(string School, int Motif, double Round, double Calm, bool Natural), string> Tiles = new(1024);
 
-    internal static string Tile(string school, int index, double roundness, double calm) =>
-        Tiles.Get((school, index, roundness, calm), static key =>
+    internal static string Tile(string school, int index, double roundness, double calm, bool natural = false) =>
+        Tiles.Get((school, index, roundness, calm, natural), static key =>
         {
-            var canvas = new Canvas();
-            Motifs.Schools[key.School].Draw[key.Motif](new T(canvas, key.Round, key.Calm));
+            var canvas = new Canvas(key.Round);
+            Motifs.Schools[key.School].Draw[key.Motif](new T(canvas, key.Round, key.Calm, key.Natural));
             return canvas.Body();
         });
 
@@ -88,7 +88,7 @@ internal static class Abstract
                 return scene.Finish(new("a band of eighteen squares", "смуга з вісімнадцяти квадратів"));
             case PatternShape.Card:
                 if (calm) return CalmCard();
-                if (layout > 2 && !alphabet.Woven) return Crops(6, 2, 12);
+                if (layout > 2 && !alphabet.Woven && !alphabet.Whole) return Crops(6, 2, 12);
                 if (layout % 2 != 0)
                 {
                     Place(a, p, 0, 0, 24);
@@ -111,11 +111,28 @@ internal static class Abstract
         }
 
         if (calm) return CalmCover();
-        if (layout == 4 && !alphabet.Woven) return Crops(4, 4, 18);
+        if (alphabet.Whole && (layout == 3 || school is "plakhta" or "mosiazh" or "kobolchyn"))
+        {
+            // A band of thumbnail crops loses the texture of a collar or a carpet.
+            // Keep the main panel large and repeat its companions at half size.
+            Place(a, p, 0, 0, 36);
+            Place(a, p, 36, 36, 36, true);
+            for (var i = 0; i < 2; i++)
+            {
+                for (var j = 0; j < 2; j++)
+                {
+                    var (motif, paint) = i == j ? (b, q) : (c, r);
+                    Place(motif, paint, 36 + i * 18, j * 18, 18, true);
+                    Place(motif, paint, i * 18, 36 + j * 18, 18);
+                }
+            }
+            return scene.Finish(new("two large squares on a diagonal and eight small ones", "два великі квадрати по діагоналі та вісім малих"));
+        }
+        if (layout == 4 && !alphabet.Woven && !alphabet.Whole) return Crops(4, 4, 18);
         if (layout is 0 or 4)
         {
             if (guided ? alphabet.Quarter.Contains(c) && alphabet.Central.Contains(b)
-                : school != "vytynanka" && !(school == "krolevets" && (b == 0 || c == 0)))
+                : !alphabet.Whole && school != "vytynanka" && !(school == "krolevets" && (b == 0 || c == 0)))
             {
                 return Lattice(a, b, c);
             }

@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <PackageId>ManagedCode.Vizerunok</PackageId>
-    <Description>Give any name its own Ukrainian folk pattern. The same name always gets the same SVG, drawn in the style of a real regional school of embroidery, weaving, painting, ceramics, or Easter eggs, with a plain-text story that explains why.</Description>
+    <Description>Draw a pattern from a name and explore a folk art tradition of Ukraine in its plain-text story. With a pinned version, the same name and settings always give you the same SVG.</Description>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <IsAotCompatible>true</IsAotCompatible>
     <IsPackable>true</IsPackable>

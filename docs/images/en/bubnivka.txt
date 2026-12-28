@@ -1,7 +1,7 @@
 “Lesia” · Bubnivka ceramics
 Bubnivka, Haisyn raion, Vinnytsia oblast
 
-The brothers Yakym and Yakiv Herasymenko made Bubnivka bowls known far beyond the village; in 1935 they worked in Kyiv. Today Tetiana Shpak is named as the only master who still lives and works in Bubnivka itself. The painting joined the national heritage list in 2018.
+Brothers Yakym and Yakiv Herasymenko made Bubnivka bowls famous far beyond the village. In 1935 they worked in Kyiv.
 Liquid coloured clay is poured in fast lines from a cow horn with a quill (today a rubber bulb) onto a wet red ground; some lines are then pulled with a wire.
 
 You chose the school. The name determines the details of the design.
@@ -13,7 +13,7 @@ On #ffb13b, the main colours are #8a2312 and #fff0d2, with #fff0d2 for accents a
 Traditional palette · White, black and green on a red-brown ground.
 Colour check in five views passed. Minimum contrast 8.44∶1, minimum OKLab distance 0.146.
 
-To draw this again, use Vizerunok 0.3.0.
+To draw this again, use Vizerunok 0.4.0.
 vizerunok generate --school bubnivka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

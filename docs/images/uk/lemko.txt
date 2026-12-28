@@ -13,10 +13,11 @@
 Традиційні барви · Яскраві чисті кольори: червоний, помаранчевий, зелений, синій, фіолетовий. Давніші писанки зазвичай були одноколірними.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4,28∶1, найменша відстань в OKLab — 0,146.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.3.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.4.0.
 vizerunok generate --school lemko --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Леся'
 
 Джерела
 https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html
 https://pysanky.info/Lemko/Pysanky.html
 https://pysanky.info/Symbols_NEW/Phytomorphic.html
+https://dmh.lviv.ua/zaproshuyemo-na-majster-klas-z-malyuvannya-lemkivskoyi-pysanky.html

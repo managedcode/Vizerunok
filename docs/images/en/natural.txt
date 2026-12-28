@@ -4,7 +4,7 @@ All of Ukraine; Podillia was the main region (example: Sainka, Vinnytsia oblast)
 Village houses were decorated with cut paper from the mid-19th century: on walls, beams, windows and stoves. In 1969 an exhibition in Kyiv made the cutters of one Podillia village, Sainka, known across the country.
 Paper is folded in two, four or eight and cut with scissors or a knife, so the pattern comes out symmetrical when it is opened.
 
-Each school gets a score based on its key and the name. The highest score wins. The same name always picks the same school.
+Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
 The design takes the form of a painted border with four corner motifs. The drawing is a free modern interpretation of the tradition.
 Rozetka (rosette). A round openwork star or flower.
 Ptashky (birds). Birds, alone or on the branches of a tree.
@@ -15,7 +15,7 @@ On #1c4fa0, the main colours are #ffffff and #ffffff, with #ffd23f for accents a
 Traditional palette · White or one-colour paper; Podillia pieces were usually cut from a single sheet, so they have one colour.
 Colour check in five views passed. Minimum contrast 6.99∶1, minimum OKLab distance 0.122.
 
-To draw this again, use Vizerunok 0.3.0.
+To draw this again, use Vizerunok 0.4.0.
 vizerunok generate --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

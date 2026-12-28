@@ -94,5 +94,53 @@
   "lizhnyk": {
     "uk": "Ліжник",
     "en": "Lizhnyk"
+  },
+  "tavriia": {
+    "uk": "Таврія",
+    "en": "Tavriia"
+  },
+  "ikanycha": {
+    "uk": "Іканича",
+    "en": "Ikanycha"
+  },
+  "kryvulka": {
+    "uk": "Кривулька",
+    "en": "Kryvulka"
+  },
+  "rizba": {
+    "uk": "Різьба",
+    "en": "Wood carving"
+  },
+  "mosiazh": {
+    "uk": "Мосяж",
+    "en": "Brasswork"
+  },
+  "plakhta": {
+    "uk": "Плахта",
+    "en": "Plakhta"
+  },
+  "kots": {
+    "uk": "Коци",
+    "en": "Kots"
+  },
+  "panianky": {
+    "uk": "Панянки",
+    "en": "Panianky"
+  },
+  "bereg": {
+    "uk": "Береги",
+    "en": "Bereg"
+  },
+  "gagauz": {
+    "uk": "Гагаузи",
+    "en": "Gagauz"
+  },
+  "vybiika": {
+    "uk": "Вибійка",
+    "en": "Vybiika"
+  },
+  "kobolchyn": {
+    "uk": "Коболчин",
+    "en": "Kobolchyn"
   }
 }

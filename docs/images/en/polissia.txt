@@ -1,8 +1,8 @@
-“Lesia” · Polissia weaving
+“Lesia” · Polissia embroidery
 Polissia: the north of Rivne, Volyn, Zhytomyr and Kyiv oblasts (example: Sarny, Rivne oblast)
 
-Polissia was a land of weavers, and its embroidery copies woven cloth. The national heritage list includes two living weaving traditions from the wider region: Obukhovychi in Kyiv oblast and the Kamin-Kashyrskyi community in Volyn oblast, both added in 2023.
-Zavolikannia: a red thread is run through white linen with a blunt needle in counted steps, so the embroidery looks like woven pattern.
+Counted stitches give this embroidery the look of woven cloth. A neighbouring tradition survives in Obukhovychi, where weavers make patterns on a loom.
+In zavolikannia, the embroiderer counts the threads of the linen and draws a red thread through them with a needle.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
@@ -13,7 +13,7 @@ On #fff3da, the main colours are #a80f22 and #15100f, with #a80f22 for accents a
 Traditional palette · Red on white, sometimes with a thin black or blue stripe.
 Colour check in five views passed. Minimum contrast 5.92∶1, minimum OKLab distance 0.197.
 
-To draw this again, use Vizerunok 0.3.0.
+To draw this again, use Vizerunok 0.4.0.
 vizerunok generate --school polissia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources
@@ -22,3 +22,5 @@ https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n15
 https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm
 https://isp.pano.pl.ua/article/download/148174/149404
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274
+https://mincult.gov.ua/news/obukhovytske-tkatstvo-novyy-element-natsionalnoho-pereliku-nematerialnoi-kulturnoi-spadshchyny-ukrainy/

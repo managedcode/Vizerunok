@@ -168,6 +168,10 @@
         {
           "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
           "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf"
+        },
+        {
+          "title": "До питання про наукову атрибуцію колекції рушників Харківського історичного музею",
+          "url": "https://museum.kh.ua/doslidzhennia/publikatsii/804/"
         }
       ],
       "title": {
@@ -177,8 +181,8 @@
     },
     "kosiv": {
       "place": {
-        "en": "Kosiv, Ivano-Frankivsk oblast",
-        "uk": "Косів, Івано-Франківська область"
+        "en": "Kosiv, Pistyn and Kuty, Ivano-Frankivsk region",
+        "uk": "Косів, Пістинь і Кути на Івано-Франківщині"
       },
       "lat": 48.3,
       "lon": 25.1,
@@ -262,6 +266,10 @@
         {
           "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
           "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf"
+        },
+        {
+          "title": "Косівська мальована кераміка. Наукова бібліотека КНУКіМ",
+          "url": "https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/"
         }
       ],
       "title": {
@@ -729,8 +737,8 @@
     },
     "boiko": {
       "place": {
-        "en": "Boiko region in the Carpathians, Lviv and Ivano-Frankivsk oblasts (around Turka and Dolyna)",
-        "uk": "Бойківщина в Карпатах, Львівська та Івано-Франківська області (довкола Турки й Долини)"
+        "en": "Boiko region, spanning parts of Lviv, Ivano-Frankivsk and Zakarpattia regions",
+        "uk": "Бойківщина на Львівщині, Івано-Франківщині й Закарпатті"
       },
       "lat": 49.2,
       "lon": 23.0,
@@ -792,6 +800,10 @@
         {
           "title": "Л. Семчук. Вишивка в народному одязі Рожнятівщини та Долинщини (Народознавчі зошити, 2009)",
           "url": "https://nz.lviv.ua/archiv/2009-5-6/25.pdf"
+        },
+        {
+          "title": "Закарпатська вишивка",
+          "url": "https://visit-uzhhorod.itc.gov.ua/2022/11/23/strong-zakarpatska-vyshyvka-strong/"
         }
       ],
       "title": {
@@ -1050,8 +1062,8 @@
     },
     "borshchiv": {
       "place": {
-        "en": "Borshchiv, Ternopil oblast (West Podillia)",
-        "uk": "Борщів, Тернопільська область (Західне Поділля)"
+        "en": "Borshchiv area, Ternopil region",
+        "uk": "Борщівщина, Тернопільська область"
       },
       "lat": 48.8,
       "lon": 26.0,
@@ -1102,8 +1114,8 @@
         "uk": "Переважно чорний, з невеликими вкрапленнями коричневого, вишневого, синього, фіолетового чи жовтого. Були й червоні сорочки."
       },
       "story": {
-        "en": "Popular legends say the black thread is mourning for men killed in raids, but these are legends. Another explanation is simple: wool from black sheep was one of the easiest threads to get. Borshchiv embroidery joined the national heritage list in 2020.",
-        "uk": "Народні легенди пояснюють чорну нитку жалобою за чоловіками, які загинули під час набігів, але це легенди. Є й просте пояснення: вовна чорних овець була однією з найдоступніших ниток. Борщівську вишивку внесли до Національного переліку у 2020 році."
+        "en": "A local legend links the black thread to mourning for men killed in raids. Wool from black sheep was also easy to find.",
+        "uk": "За місцевою легендою, чорною ниткою вишивали на знак жалоби за чоловіками, які загинули під час набігів. А ще на Борщівщині легко було дістати вовну чорних овець."
       },
       "sources": [
         {
@@ -1125,6 +1137,10 @@
         {
           "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
           "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf"
+        },
+        {
+          "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+          "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1"
         }
       ],
       "title": {
@@ -1210,6 +1226,10 @@
         {
           "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
           "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf"
+        },
+        {
+          "title": "Меморіальний музей-садиба гончаря Миколи Пошивайла",
+          "url": "https://opishne-museum.gov.ua/departaments/memorialnyj-muzej-sadyba-goncharya-mykoly-poshyvajla/"
         }
       ],
       "title": {
@@ -1225,8 +1245,8 @@
       "lat": 51.3,
       "lon": 26.6,
       "technique": {
-        "en": "Zavolikannia: a red thread is run through white linen with a blunt needle in counted steps, so the embroidery looks like woven pattern.",
-        "uk": "Заволікання: червону нитку протягують тупою голкою крізь біле лляне полотно за рахунком, тому вишивка схожа на ткання."
+        "en": "In zavolikannia, the embroiderer counts the threads of the linen and draws a red thread through them with a needle.",
+        "uk": "Вишиваючи заволіканням, майстриня лічить нитки полотна й протягує між ними голку з червоною ниткою."
       },
       "motifs": [
         {
@@ -1280,8 +1300,8 @@
         "uk": "Червоний на білому, інколи з тонкою чорною або синьою смугою."
       },
       "story": {
-        "en": "Polissia was a land of weavers, and its embroidery copies woven cloth. The national heritage list includes two living weaving traditions from the wider region: Obukhovychi in Kyiv oblast and the Kamin-Kashyrskyi community in Volyn oblast, both added in 2023.",
-        "uk": "Полісся було краєм ткачів, і його вишивка наслідує ткання. До Національного переліку входять дві живі ткацькі традиції ширшого регіону: Обуховичі на Київщині та Камінь-Каширська громада на Волині; обидві внесли у 2023 році."
+        "en": "Counted stitches give this embroidery the look of woven cloth. A neighbouring tradition survives in Obukhovychi, where weavers make patterns on a loom.",
+        "uk": "Лічені стібки нагадують тканий узор. Поруч із вишивкою на Поліссі збереглося й ткацтво, зокрема в Обуховичах на Київщині."
       },
       "sources": [
         {
@@ -1303,11 +1323,19 @@
         {
           "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
           "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf"
+        },
+        {
+          "title": "Волинський музейний вісник, с. 274",
+          "url": "https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274"
+        },
+        {
+          "title": "Обуховицьке ткацтво – новий елемент Національного переліку нематеріальної культурної спадщини України",
+          "url": "https://mincult.gov.ua/news/obukhovytske-tkatstvo-novyy-element-natsionalnoho-pereliku-nematerialnoi-kulturnoi-spadshchyny-ukrainy/"
         }
       ],
       "title": {
-        "en": "Polissia weaving",
-        "uk": "Поліське ткацтво"
+        "en": "Polissia embroidery",
+        "uk": "Поліська вишивка"
       }
     },
     "vytynanka": {
@@ -1525,8 +1553,8 @@
         "uk": "Жовтий або золотистий, червоний і чорний."
       },
       "story": {
-        "en": "The word ruzha means mallow, not rose: the botanical rose is \"troianda\" in Ukrainian. The star is often read as a sun sign. In 2024 UNESCO inscribed the Ukrainian pysanka.",
-        "uk": "Слово «ружа» означає мальву, а не троянду. Цю зірку часто пояснюють як знак сонця. У 2024 році ЮНЕСКО внесла до списку українську писанку."
+        "en": "Ruzha can mean a rose or a mallow. Here the flower has eight points. The star is often read as a sign of the sun.",
+        "uk": "Ружею називають і троянду, і мальву. На цій писанці квітка має вісім променів. Таку зірку часто тлумачать як знак сонця."
       },
       "sources": [
         {
@@ -1544,6 +1572,10 @@
         {
           "title": "Pysanka, Ukrainian tradition and art of decorating eggs (UNESCO ICH)",
           "url": "https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134"
+        },
+        {
+          "title": "Ружа. Київський столичний університет імені Бориса Грінченка",
+          "url": "https://wiki.kubg.edu.ua/%D0%A0%D1%83%D0%B6%D0%B0"
         }
       ],
       "title": {
@@ -1703,8 +1735,8 @@
         "uk": "Білий, чорний і зелений на червоно-коричневому тлі."
       },
       "story": {
-        "en": "The brothers Yakym and Yakiv Herasymenko made Bubnivka bowls known far beyond the village; in 1935 they worked in Kyiv. Today Tetiana Shpak is named as the only master who still lives and works in Bubnivka itself. The painting joined the national heritage list in 2018.",
-        "uk": "Брати Яким і Яків Герасименки прославили бубнівські миски далеко за межами села; 1935 року вони працювали в Києві. Сьогодні єдиною майстринею, яка живе й працює в самій Бубнівці, називають Тетяну Шпак. Розпис внесли до Національного переліку у 2018 році."
+        "en": "Brothers Yakym and Yakiv Herasymenko made Bubnivka bowls famous far beyond the village. In 1935 they worked in Kyiv.",
+        "uk": "Брати Яким і Яків Герасименки прославили бубнівські миски далеко за межами села. У 1935 році вони працювали в Києві."
       },
       "sources": [
         {
@@ -1727,8 +1759,8 @@
     },
     "kylym": {
       "place": {
-        "en": "Reshetylivka, Poltava oblast; carpets were also woven in Podillia, Halychyna, Bukovyna and the Hutsul region",
-        "uk": "Решетилівка, Полтавська область; килими ткали також на Поділлі, в Галичині, на Буковині та Гуцульщині"
+        "en": "Reshetylivka, Poltava region",
+        "uk": "Решетилівка, Полтавська область"
       },
       "lat": 49.6,
       "lon": 34.1,
@@ -1788,8 +1820,8 @@
         "uk": "У полтавських килимах м’які золотаво-жовті, сіро-зелені, ніжно-сині та рожеві тони. Давні барвники були природними: лушпиння цибулі, кошеніль, дубові горішки, кора вільхи."
       },
       "story": {
-        "en": "Two weavers from Volyn, Yurko and Fedir, are named in a dowry document of 1578. In the 18th century carpets were common in peasant homes. Reshetylivka plant-pattern carpets joined the national heritage list in 2018.",
-        "uk": "Двох килимарів із Волині, Юрка та Федора, згадано в документі про посаг 1578 року. У вісімнадцятому столітті килими були звичними в селянських хатах. Решетилівський рослинний килим внесли до Національного переліку у 2018 році."
+        "en": "Reshetylivka carpets with plant motifs joined the national heritage list in 2018.",
+        "uk": "У 2018 році традицію ткання решетилівських килимів із рослинними узорами внесли до Національного переліку нематеріальної культурної спадщини."
       },
       "sources": [
         {
@@ -1807,11 +1839,15 @@
         {
           "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
           "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf"
+        },
+        {
+          "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+          "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1"
         }
       ],
       "title": {
-        "en": "Carpet weaving",
-        "uk": "Килимарство"
+        "en": "Reshetylivka carpets",
+        "uk": "Решетилівські килими"
       }
     },
     "lemko": {
@@ -1901,6 +1937,10 @@
         {
           "title": "Phytomorphic symbols on pysanky (pysanky.info)",
           "url": "https://pysanky.info/Symbols_NEW/Phytomorphic.html"
+        },
+        {
+          "title": "Запрошуємо на майстер-клас з малювання лемківської писанки. Державний меморіальний музей Михайла Грушевського у Львові",
+          "url": "https://dmh.lviv.ua/zaproshuyemo-na-majster-klas-z-malyuvannya-lemkivskoyi-pysanky.html"
         }
       ],
       "title": {
@@ -2093,6 +2133,1126 @@
       "title": {
         "en": "Lizhnyk wool weaving",
         "uk": "Ліжник"
+      }
+    },
+    "tavriia": {
+      "place": {
+        "en": "Kutsurub, Mykolaiv region",
+        "uk": "Куцуруб, Миколаївська область"
+      },
+      "lat": 46.653,
+      "lon": 31.618,
+      "technique": {
+        "en": "On pale walls, painters used brushstrokes to suggest waves, sails and the mesh of a fishing net.",
+        "uk": "На світлих стінах мазальниці виводили пензлем хвилі, вітрила й вічка рибальської сіті."
+      },
+      "motifs": [
+        {
+          "uk": "Матула",
+          "translit": "Matula",
+          "en": "Fishing net",
+          "description": {
+            "en": "A net hangs in a shallow arc above the waves.",
+            "uk": "Сіть провисає дугою над хвилями."
+          }
+        },
+        {
+          "uk": "Човен",
+          "translit": "Choven",
+          "en": "Boat",
+          "description": {
+            "en": "The hull rides just above the crests.",
+            "uk": "Корпус човна ледь торкається гребенів хвиль."
+          }
+        },
+        {
+          "uk": "Хвилі",
+          "translit": "Khvyli",
+          "en": "Waves",
+          "description": {
+            "en": "Three crests curl towards the shore.",
+            "uk": "Три гребені хвиль закручуються в завитки."
+          }
+        },
+        {
+          "uk": "Вітрило",
+          "translit": "Vitrylo",
+          "en": "Sail",
+          "description": {
+            "en": "Two sails rise on either side of the mast.",
+            "uk": "Обабіч щогли здіймаються два вітрила."
+          }
+        },
+        {
+          "uk": "Журавлик",
+          "translit": "Zhuravlyk",
+          "en": "Crane",
+          "description": {
+            "en": "A crane stretches its neck and trails its legs over the water.",
+            "uk": "Журавлик летить над водою, витягнувши шию й ноги."
+          }
+        },
+        {
+          "uk": "Вічка сіті",
+          "translit": "Vichka siti",
+          "en": "Net mesh",
+          "description": {
+            "en": "Wide diamonds hang from a line of floats.",
+            "uk": "Під низкою поплавців звисають широкі ромбічні вічка."
+          }
+        }
+      ],
+      "colors": {
+        "en": "White and misty blue, with a touch of orange in this drawing.",
+        "uk": "Білий і туманно-блакитний. У цьому малюнку до них додано трохи жовтогарячого."
+      },
+      "story": {
+        "en": "In Kutsurub, Liubov Paraniuk painted a bus shelter in the colours of the coast.",
+        "uk": "У Куцурубі Любов Паранюк оздобила таврійським розписом автобусну зупинку."
+      },
+      "sources": [
+        {
+          "title": "Таврійський розпис: диво Причорномор’я",
+          "url": "https://ocnt.com.ua/tavrijskij-rozpis-divo-prichornomorya/"
+        },
+        {
+          "title": "Особливості техніки таврійського розпису на Миколаївщині",
+          "url": "https://suspilne.media/amp/mykolaiv/156581-osoblivosti-tehniki-tavrijskogo-rozpisu-na-mikolaivsini-rozpovidae-majstrina/"
+        },
+        {
+          "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+          "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1"
+        }
+      ],
+      "title": {
+        "en": "Tavriia painting",
+        "uk": "Таврійський розпис"
+      }
+    },
+    "ikanycha": {
+      "place": {
+        "en": "Mariupol, Donetsk region, Ukraine · Azov Greeks",
+        "uk": "Маріуполь, Донецька область, Україна · Надазовські греки"
+      },
+      "lat": 47.1,
+      "lon": 37.55,
+      "technique": {
+        "en": "Wax covers the lines that should stay white as the egg goes into successively darker dyes.",
+        "uk": "Воском закривають лінії, які мають залишитися білими. Яйце занурюють у щораз темнішу фарбу."
+      },
+      "motifs": [
+        {
+          "uk": "Квітка",
+          "translit": "Kvitka",
+          "en": "Flower",
+          "description": {
+            "en": "Petals of unequal length fan out above a chain.",
+            "uk": "Над ланцюжком розкривається квітка з пелюстками різної довжини."
+          }
+        },
+        {
+          "uk": "Пелюстки",
+          "translit": "Peliustky",
+          "en": "Petals",
+          "description": {
+            "en": "Long petals alternate with shorter ones around a ring.",
+            "uk": "Навколо кільця довгі пелюстки чергуються з короткими."
+          }
+        },
+        {
+          "uk": "Ланцюжок",
+          "translit": "Lantsiuzhok",
+          "en": "Chain",
+          "description": {
+            "en": "Small ovals link up in vertical rows.",
+            "uk": "Дрібні овали змикаються у вертикальні ланцюжки."
+          }
+        },
+        {
+          "uk": "Деревце",
+          "translit": "Derevtse",
+          "en": "Little tree",
+          "description": {
+            "en": "A flowering tree grows from a trunk of oval links.",
+            "uk": "З овальних ланок виростає стовбур квітучого деревця."
+          }
+        },
+        {
+          "uk": "Паростки",
+          "translit": "Parostky",
+          "en": "Shoots",
+          "description": {
+            "en": "Two shoots rise from the linked trunk towards a flower.",
+            "uk": "Два паростки тягнуться від стовбура з овальних ланок до квітки."
+          }
+        },
+        {
+          "uk": "Овали",
+          "translit": "Ovaly",
+          "en": "Ovals",
+          "description": {
+            "en": "Chains of ovals run across the square.",
+            "uk": "Ланцюжки овалів перетинають квадрат по горизонталі."
+          }
+        }
+      ],
+      "colors": {
+        "en": "White outlines, red and sometimes yellow on black.",
+        "uk": "Білі контури, червоний і подекуди жовтий на чорному тлі."
+      },
+      "story": {
+        "en": "Mariupol is under Russian occupation. Makers used surviving photographs to recreate eggs from the city’s museum.",
+        "uk": "Маріуполь перебуває під російською окупацією. За вцілілими світлинами майстрині відтворили писанки з міського музею."
+      },
+      "sources": [
+        {
+          "title": "Іканича | Маріупольська писанка",
+          "url": "https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515"
+        },
+        {
+          "title": "«Іканича» – відроджена писанка маріупольських греків",
+          "url": "https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html"
+        },
+        {
+          "title": "Оновлено дату тимчасової окупації Маріуполя",
+          "url": "https://mininfra.gov.ua/news/onovleno-datu-zavershennia-boiovykh-dii-u-mariupoli"
+        }
+      ],
+      "title": {
+        "en": "Ikanycha pysanka",
+        "uk": "Писанка «Іканича»"
+      }
+    },
+    "kryvulka": {
+      "place": {
+        "en": "Lemko region · Present-day centre in Monastyryska, Ternopil region",
+        "uk": "Лемківщина · Сучасний осередок у Монастириськах на Тернопільщині"
+      },
+      "lat": 49.09,
+      "lon": 25.18,
+      "technique": {
+        "en": "Small beads strung in three bands of different widths form a broad, rounded collar.",
+        "uk": "З дрібного бісеру виплітають широкий заокруглений комір. Узор розміщують на трьох смугах різної ширини."
+      },
+      "motifs": [
+        {
+          "uk": "Дуги",
+          "translit": "Duhy",
+          "en": "Arcs",
+          "description": {
+            "en": "Rows of beads follow the curve of the collar.",
+            "uk": "Низки бісеру повторюють вигин коміра."
+          }
+        },
+        {
+          "uk": "Ромби",
+          "translit": "Romby",
+          "en": "Diamonds",
+          "description": {
+            "en": "Beads of a different colour trace diamonds.",
+            "uk": "Бісер іншого кольору окреслює ромби."
+          }
+        },
+        {
+          "uk": "Зиґзаґ",
+          "translit": "Zygzag",
+          "en": "Zigzag",
+          "description": {
+            "en": "A broken line winds through the beadwork.",
+            "uk": "Поміж намистинами в’ється ламана лінія."
+          }
+        },
+        {
+          "uk": "Трикутники",
+          "translit": "Trykutnyky",
+          "en": "Triangles",
+          "description": {
+            "en": "Rows of beads form triangular points.",
+            "uk": "Ряди бісерин сходяться в трикутники."
+          }
+        },
+        {
+          "uk": "Підвіски",
+          "translit": "Pidvisky",
+          "en": "Pendants",
+          "description": {
+            "en": "Round pendants hang along the outer arc.",
+            "uk": "Уздовж зовнішньої дуги звисають круглі підвіски."
+          }
+        },
+        {
+          "uk": "Крапки",
+          "translit": "Krapky",
+          "en": "Dots",
+          "description": {
+            "en": "Contrasting dots pick out the rows of diamonds.",
+            "uk": "Контрастні цятки увиразнюють ряди ромбів."
+          }
+        }
+      ],
+      "colors": {
+        "en": "Red stands out against contrasting beads. This drawing pairs it with turquoise and gold.",
+        "uk": "Серед різнобарвного бісеру переважає червоний. Тут його поєднано з бірюзовим і золотистим."
+      },
+      "story": {
+        "en": "Lemkos were deported from their homeland. The Lemko Village museum in Monastyryska preserves their heritage.",
+        "uk": "Лемків депортували з рідної землі. У Монастириськах їхню спадщину зберігає музейний комплекс «Лемківське село»."
+      },
+      "sources": [
+        {
+          "title": "Лемківська кривуля і киселиця з Тернопільщини увійшли до національного переліку НКС",
+          "url": "https://suspilne.media/ternopil/1209124-dva-elementi-lemkivskoi-kulturi-z-ternopilsini-uvijsli-do-nacionalnogo-pereliku/"
+        },
+        {
+          "title": "Департамент культури та туризму Тернопільської ОВА. Кривулька",
+          "url": "https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33"
+        },
+        {
+          "title": "Музейний комплекс «Лемківське село»",
+          "url": "https://lemkovillage.org.ua/"
+        },
+        {
+          "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+          "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1"
+        }
+      ],
+      "title": {
+        "en": "Lemko bead collar",
+        "uk": "Лемківська кривулька"
+      }
+    },
+    "rizba": {
+      "place": {
+        "en": "Yavoriv, Kosiv district, Ivano-Frankivsk region",
+        "uk": "Яворів, Косівський район, Івано-Франківська область"
+      },
+      "lat": 48.221,
+      "lon": 25.021,
+      "technique": {
+        "en": "Carvers cut triangular notches and fill the spaces between them with close parallel strokes.",
+        "uk": "Майстри вирізають трикутні заглибини, а проміжки між ними заповнюють густими паралельними штрихами."
+      },
+      "motifs": [
+        {
+          "uk": "Ільчасте письмо",
+          "translit": "Ilchaste pysmo",
+          "en": "Fine hatching",
+          "description": {
+            "en": "Short parallel cuts follow one edge of each tooth.",
+            "uk": "Короткі паралельні штрихи лягають уздовж грані кожного зубця."
+          }
+        },
+        {
+          "uk": "Ружа",
+          "translit": "Ruzha",
+          "en": "Compass rosette",
+          "description": {
+            "en": "Six pointed leaves meet inside a circle.",
+            "uk": "Шість гострих листків сходяться в центрі кола."
+          }
+        },
+        {
+          "uk": "Восьмипроменева ружа",
+          "translit": "Vosmypromeneva ruzha",
+          "en": "Eight-ray rosette",
+          "description": {
+            "en": "Light and dark facets divide eight rays.",
+            "uk": "Світла й темна грані ділять кожен із восьми променів навпіл."
+          }
+        },
+        {
+          "uk": "Драбинки",
+          "translit": "Drabynky",
+          "en": "Little ladders",
+          "description": {
+            "en": "Short rungs bridge pairs of long lines.",
+            "uk": "Короткі щаблі з’єднують пари довгих ліній."
+          }
+        },
+        {
+          "uk": "Кружечки",
+          "translit": "Kruzhechky",
+          "en": "Drilled rings",
+          "description": {
+            "en": "Each diamond holds a small ring.",
+            "uk": "У кожному ромбі видно маленьке кільце."
+          }
+        },
+        {
+          "uk": "Зубці",
+          "translit": "Zubtsi",
+          "en": "Teeth",
+          "description": {
+            "en": "Rows of triangular cuts enclose small circles.",
+            "uk": "У кожному трикутному зубці видно маленьке коло."
+          }
+        }
+      ],
+      "colors": {
+        "en": "Honey and chestnut tones suggest the lit and shaded faces of a cut.",
+        "uk": "Медові й каштанові відтінки передають світло й тінь на гранях заглибини."
+      },
+      "story": {
+        "en": "To lay out a ruzha, a carver draws a circle with a compass and divides it into five, six or eight parts.",
+        "uk": "Щоб розмітити ружу, різьбяр креслить циркулем коло й ділить його на п’ять, шість або вісім частин."
+      },
+      "sources": [
+        {
+          "title": "Дмитро Скільський. Технічні прийоми художньої обробки деревини",
+          "url": "https://nz.lviv.ua/archiv/2012-1/13.pdf"
+        },
+        {
+          "title": "Відтепер традиція гуцульського художнього дереворізьблення серед Національного переліку елементів нематеріальної культурної спадщини України",
+          "url": "https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy"
+        },
+        {
+          "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+          "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1"
+        }
+      ],
+      "title": {
+        "en": "Hutsul wood carving",
+        "uk": "Гуцульське різьблення"
+      }
+    },
+    "mosiazh": {
+      "place": {
+        "en": "Brustury, Kosiv district, Ivano-Frankivsk region",
+        "uk": "Брустури, Косівський район, Івано-Франківська область"
+      },
+      "lat": 48.296,
+      "lon": 24.874,
+      "technique": {
+        "en": "Metalworkers ornament the two plates of a clasp by chasing or cutting openwork into the metal.",
+        "uk": "Дві пластини застібки оздоблюють карбуванням або ажурним прорізуванням."
+      },
+      "motifs": [
+        {
+          "uk": "Кривулька",
+          "translit": "Kryvulka",
+          "en": "Zigzag",
+          "description": {
+            "en": "A fine zigzag circles the rays.",
+            "uk": "Тонка ламана лінія огинає промені."
+          }
+        },
+        {
+          "uk": "Чепрага",
+          "translit": "Chepraha",
+          "en": "Clasp",
+          "description": {
+            "en": "Rays spread across a round clasp plate.",
+            "uk": "Від середини круглої пластини застібки розходяться промені."
+          }
+        },
+        {
+          "uk": "Ружа",
+          "translit": "Ruzha",
+          "en": "Rosette",
+          "description": {
+            "en": "Eight points fill the inner circle.",
+            "uk": "Вісім променів заповнюють внутрішнє коло."
+          }
+        },
+        {
+          "uk": "Грабельки",
+          "translit": "Hrabelky",
+          "en": "Little rakes",
+          "description": {
+            "en": "Three short teeth rise from a crossbar.",
+            "uk": "Над поперечиною стирчать три короткі зубці."
+          }
+        },
+        {
+          "uk": "Очкате",
+          "translit": "Ochkate",
+          "en": "Ringed dots",
+          "description": {
+            "en": "A ring surrounds each raised dot.",
+            "uk": "Кожну опуклу цятку обведено кільцем."
+          }
+        },
+        {
+          "uk": "Промені",
+          "translit": "Promeni",
+          "en": "Rays",
+          "description": {
+            "en": "Tiny rakes radiate from a central ring.",
+            "uk": "Від центрального кільця променями розходяться дрібні грабельки."
+          }
+        }
+      ],
+      "colors": {
+        "en": "Bright brass against a dark ground in this drawing.",
+        "uk": "У цьому малюнку латунь сяє на темному тлі."
+      },
+      "story": {
+        "en": "Some clasps on Hutsul necklaces measure seven centimetres across.",
+        "uk": "Застібки гуцульських нашийних прикрас часом сягають семи сантиметрів у діаметрі."
+      },
+      "sources": [
+        {
+          "title": "Гуцульські прикраси. Коломийський музей народного мистецтва Гуцульщини і Покуття",
+          "url": "https://ntp.kolomyya.org/museum/publications/05.htm"
+        },
+        {
+          "title": "Традицію мосяжництва Гуцульщини внесли до нематеріальної культурної спадщини",
+          "url": "https://zaxid.net/traditsiyu_mosyazhnitstva_gutsulshhini_vnesli_do_nematerialnoyi_kulturnoyi_spadshhini_n1613629"
+        },
+        {
+          "title": "Мосяжництво. Енциклопедія Сучасної України",
+          "url": "https://esu.com.ua/article-69400"
+        }
+      ],
+      "title": {
+        "en": "Hutsul brasswork",
+        "uk": "Гуцульське мосяжництво"
+      }
+    },
+    "plakhta": {
+      "place": {
+        "en": "Dihtiari, Chernihiv region",
+        "uk": "Дігтярі, Чернігівська область"
+      },
+      "lat": 50.581,
+      "lon": 32.77,
+      "technique": {
+        "en": "Coloured warp and weft bands cross to form checks. Weavers fill the checks with small geometric motifs.",
+        "uk": "Кольорові смуги основи й піткання перетинаються, утворюючи клітинки. У кожній виткано дрібний геометричний узор."
+      },
+      "motifs": [
+        {
+          "uk": "Розетка",
+          "translit": "Rozetka",
+          "en": "Rosette",
+          "description": {
+            "en": "A flower fits inside a single check.",
+            "uk": "Квітка вміщується в одній клітинці."
+          }
+        },
+        {
+          "uk": "Чотиричастинний ромб",
+          "translit": "Chotyrychastynnyi romb",
+          "en": "Four-part diamond",
+          "description": {
+            "en": "Four small diamonds make a larger one.",
+            "uk": "Чотири малі ромби складаються у великий."
+          }
+        },
+        {
+          "uk": "Зірка",
+          "translit": "Zirka",
+          "en": "Star",
+          "description": {
+            "en": "Each star has eight long points and a tiny diamond at its centre.",
+            "uk": "Посеред зірки з вісьмома довгими променями видно дрібний ромб."
+          }
+        },
+        {
+          "uk": "Картки",
+          "translit": "Kartky",
+          "en": "Checks",
+          "description": {
+            "en": "Thin stripes divide the cloth into squares.",
+            "uk": "Тонкі смужки ділять полотно на квадрати."
+          }
+        },
+        {
+          "uk": "Промені",
+          "translit": "Promeni",
+          "en": "Rays",
+          "description": {
+            "en": "Six rays point towards the edges of a check.",
+            "uk": "Шість променів тягнуться до країв клітинки."
+          }
+        },
+        {
+          "uk": "Пелюстки",
+          "translit": "Peliustky",
+          "en": "Petals",
+          "description": {
+            "en": "Eight petals surround a tiny diamond.",
+            "uk": "Вісім пелюсток оточують дрібний ромб."
+          }
+        }
+      ],
+      "colors": {
+        "en": "Raspberry grounds occur in central Chernihiv region. Here they alternate with indigo and ochre.",
+        "uk": "На плахтах із центральної Чернігівщини трапляється малинове тло. Тут до нього додано індиго й охру."
+      },
+      "story": {
+        "en": "Weavers in Dihtiari made checked plakhtas for choirs and dance groups.",
+        "uk": "У Дігтярях ткали картаті плахти для хорів і танцювальних колективів."
+      },
+      "sources": [
+        {
+          "title": "Віра Зайченко. Плахти Чернігівського історичного музею імені В. В. Тарновського",
+          "url": "https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13"
+        },
+        {
+          "title": "Плахти Чернігівського історичного музею імені В. В. Тарновського",
+          "url": "https://www.museum-ukraine.info/?p=11557"
+        },
+        {
+          "title": "Художній текстиль. М. Сеник",
+          "url": "https://kc.cnu.edu.ua/wp-content/uploads/sites/18/2018/04/%D1%81%D0%BF%D0%B5%D1%86%D1%96%D0%B0%D0%BB%D1%96%D0%B7%D0%B0%D1%86%D1%96%D1%8F-1-%D0%BA%D1%83%D1%80%D1%81-%D0%A1%D0%95%D0%9D%D0%98%D0%9A.pdf#page=23"
+        }
+      ],
+      "title": {
+        "en": "Plakhta weaving",
+        "uk": "Плахта"
+      }
+    },
+    "kots": {
+      "place": {
+        "en": "Kharkiv",
+        "uk": "Харків"
+      },
+      "lat": 49.99,
+      "lon": 36.23,
+      "technique": {
+        "en": "Weavers tie long tufts of wool in rows and separate the rows with bands of plain weave.",
+        "uk": "Коцарі в’яжуть довгий вовняний ворс рядами, а між ними залишають смуги гладкого ткання."
+      },
+      "motifs": [
+        {
+          "uk": "Сітка",
+          "translit": "Sitka",
+          "en": "Lattice",
+          "description": {
+            "en": "Wide diagonal bands frame a circle.",
+            "uk": "Широкі навскісні смуги обрамляють коло."
+          }
+        },
+        {
+          "uk": "Ромб",
+          "translit": "Romb",
+          "en": "Diamond",
+          "description": {
+            "en": "A small diamond sits inside a larger one.",
+            "uk": "У великому ромбі видно менший."
+          }
+        },
+        {
+          "uk": "Кути",
+          "translit": "Kuty",
+          "en": "Angles",
+          "description": {
+            "en": "Two points face up and down inside a diamond.",
+            "uk": "Два кутики в ромбі спрямовані вгору й униз."
+          }
+        },
+        {
+          "uk": "Коло",
+          "translit": "Kolo",
+          "en": "Circle",
+          "description": {
+            "en": "A disc fills the gap where the bands meet.",
+            "uk": "Круг заповнює проміжок між смугами."
+          }
+        },
+        {
+          "uk": "Зубці",
+          "translit": "Zubtsi",
+          "en": "Points",
+          "description": {
+            "en": "Two points face the sides of the square.",
+            "uk": "Два вістря обернені до бічних країв квадрата."
+          }
+        },
+        {
+          "uk": "Півкола",
+          "translit": "Pivkola",
+          "en": "Semicircles",
+          "description": {
+            "en": "Half circles meet the edges of the lattice.",
+            "uk": "Півкола торкаються країв сітки."
+          }
+        }
+      ],
+      "colors": {
+        "en": "Blue, red and green against cream in this drawing.",
+        "uk": "Тут сині, червоні й зелені смуги поєднано з кремовими."
+      },
+      "story": {
+        "en": "On a horse blanket in the Kharkiv History Museum, the weaver formed part of the pattern by leaving patches without pile.",
+        "uk": "На попоні з Харківського історичного музею частину узору утворюють ділянки без ворсу."
+      },
+      "sources": [
+        {
+          "title": "Розвиток коцарства на Харківщині. Харківський історичний музей",
+          "url": "https://museum.kh.ua/academic/publications.html?n=481"
+        },
+        {
+          "title": "Відновити забуте: традиційне харківське коцарство",
+          "url": "https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/"
+        }
+      ],
+      "title": {
+        "en": "Kharkiv kots carpets",
+        "uk": "Харківське коцарство"
+      }
+    },
+    "panianky": {
+      "place": {
+        "en": "Kotelva, Poltava region",
+        "uk": "Котельва, Полтавська область"
+      },
+      "lat": 50.067,
+      "lon": 34.761,
+      "technique": {
+        "en": "Bakers cut out figures with tin cutters and pipe curls of icing. The rooster and star come from the Kharkiv region.",
+        "uk": "Тісто вирізають бляшаними формами, а пряники розписують завитками глазурі. Півника й зірку печуть на Харківщині."
+      },
+      "motifs": [
+        {
+          "uk": "Завитки",
+          "translit": "Zavytky",
+          "en": "Curls",
+          "description": {
+            "en": "Five icing curls circle the centre.",
+            "uk": "П’ять завитків глазурі оточують серединку."
+          }
+        },
+        {
+          "uk": "Зірка",
+          "translit": "Zirka",
+          "en": "Star",
+          "description": {
+            "en": "Icing follows the points of the star.",
+            "uk": "Глазур окреслює промені зірки."
+          }
+        },
+        {
+          "uk": "Панянка",
+          "translit": "Panianka",
+          "en": "Lady",
+          "description": {
+            "en": "Two curls decorate a wide skirt.",
+            "uk": "Два завитки прикрашають широку спідницю."
+          }
+        },
+        {
+          "uk": "Коник",
+          "translit": "Konyk",
+          "en": "Little horse",
+          "description": {
+            "en": "A curl sits below the horse’s raised head.",
+            "uk": "Під високо піднятою головою коника закручується спіраль."
+          }
+        },
+        {
+          "uk": "Спіралі",
+          "translit": "Spirali",
+          "en": "Spirals",
+          "description": {
+            "en": "Six spirals turn in a ring.",
+            "uk": "Шість спіралей утворюють кільце."
+          }
+        },
+        {
+          "uk": "Півник",
+          "translit": "Pivnyk",
+          "en": "Rooster",
+          "description": {
+            "en": "The tail feathers echo the curve of the wing.",
+            "uk": "Пір’їни хвоста повторюють вигин крила."
+          }
+        }
+      ],
+      "colors": {
+        "en": "Pink dough and white icing, with touches of yellow and blue in this drawing.",
+        "uk": "Рожеве тісто й біла глазур. У малюнку є й жовті та блакитні цяточки."
+      },
+      "story": {
+        "en": "In Kotelva, bakers tint Christmas gingerbread pink with beet juice.",
+        "uk": "У Котельві різдвяні панянки підфарбовують буряковим соком."
+      },
+      "sources": [
+        {
+          "title": "Традицію випікання різдвяних пряників на Слобожанщині внесли до Національного переліку нематеріальної спадщини України",
+          "url": "https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/"
+        },
+        {
+          "title": "Полтавські «панянки» — у Національному переліку нематеріальної культурної спадщини",
+          "url": "https://np.pl.ua/2025/07/21/poltavski-panianky-u-natsionalnomu-pereliku-nematerialnoi-kulturnoi-spadshchyny/"
+        },
+        {
+          "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+          "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1"
+        }
+      ],
+      "title": {
+        "en": "Sloboda gingerbread",
+        "uk": "Слобожанські пряники"
+      }
+    },
+    "bereg": {
+      "place": {
+        "en": "Velyki Berehy, Zakarpattia · Hungarian community",
+        "uk": "Великі Береги, Закарпаття · Угорська громада"
+      },
+      "lat": 48.232,
+      "lon": 22.75,
+      "technique": {
+        "en": "Weavers pick out patterns in bands. Some of the same plant motifs also appear in cross-stitch.",
+        "uk": "Перебірні узори тчуть смугами. Деякі з тих самих рослинних мотивів вишивають хрестиком."
+      },
+      "motifs": [
+        {
+          "uk": "Тюльпан",
+          "translit": "Tiulpan",
+          "en": "Tulip",
+          "description": {
+            "en": "Three stepped petals rise above two leaves.",
+            "uk": "Над двома листками здіймаються три східчасті пелюстки."
+          }
+        },
+        {
+          "uk": "Гвоздика",
+          "translit": "Hvozdyka",
+          "en": "Carnation",
+          "description": {
+            "en": "The flower has a broad, notched crown.",
+            "uk": "Широка квітка має зубчастий край."
+          }
+        },
+        {
+          "uk": "Жолудь",
+          "translit": "Zholud",
+          "en": "Acorn",
+          "description": {
+            "en": "A broad cap sits on a tapered nut.",
+            "uk": "З-під широкої шапочки визирає загострений жолудь."
+          }
+        },
+        {
+          "uk": "Дубовий листок",
+          "translit": "Dubovyi lystok",
+          "en": "Oak leaf",
+          "description": {
+            "en": "The lobes of the leaf spread out in pairs.",
+            "uk": "Лопаті листка розходяться попарно."
+          }
+        },
+        {
+          "uk": "Бутон тюльпана",
+          "translit": "Buton tiulpana",
+          "en": "Tulip bud",
+          "description": {
+            "en": "A small diamond opens in the bud.",
+            "uk": "У пуп’янку тюльпана розкривається ромб."
+          }
+        },
+        {
+          "uk": "Гранат",
+          "translit": "Hranat",
+          "en": "Pomegranate",
+          "description": {
+            "en": "A little crown tops the rounded fruit.",
+            "uk": "Над округлим плодом височіє коронка."
+          }
+        }
+      ],
+      "colors": {
+        "en": "Red and blue on white in this design.",
+        "uk": "Червоний і синій на білому тлі."
+      },
+      "story": {
+        "en": "A weaving museum opened inside the school in Velyki Berehy in 1992.",
+        "uk": "У 1992 році в школі Великих Берегів відкрили музей ткацтва."
+      },
+      "sources": [
+        {
+          "title": "The Katalin Polónyi Museum of Textiles and the Bereg woven products",
+          "url": "https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/"
+        },
+        {
+          "title": "Дослідження туристичних ресурсів Великоберезької ОТГ (Берегівський район)",
+          "url": "https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32"
+        },
+        {
+          "title": "Beregi szőttes és nagyberegi szőttesmúzeum",
+          "url": "https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/"
+        }
+      ],
+      "title": {
+        "en": "Bereg weaving",
+        "uk": "Березьке ткацтво"
+      }
+    },
+    "gagauz": {
+      "place": {
+        "en": "Vynohradivka, Odesa region · Budjak, Ukraine",
+        "uk": "Виноградівка, Одеська область · Буджак, Україна"
+      },
+      "lat": 45.68,
+      "lon": 28.57,
+      "technique": {
+        "en": "Gagauz weavers work in wool, arranging bouquets in rows and framing them with flowers and leaves.",
+        "uk": "Гагаузькі майстрині тчуть килими з вовни. Букети розташовують рядами, а облямівку прикрашають квітами й листям."
+      },
+      "motifs": [
+        {
+          "uk": "Букет",
+          "translit": "Buket",
+          "en": "Bouquet",
+          "description": {
+            "en": "Three roses share a branching stem.",
+            "uk": "На розгалуженому стеблі квітнуть три троянди."
+          }
+        },
+        {
+          "uk": "Олень",
+          "translit": "Olen",
+          "en": "Deer",
+          "description": {
+            "en": "A deer with branching antlers lifts one hoof.",
+            "uk": "Олень із гіллястими рогами підняв копито."
+          }
+        },
+        {
+          "uk": "Вінок",
+          "translit": "Vinok",
+          "en": "Wreath",
+          "description": {
+            "en": "Roses form a ring around an open centre.",
+            "uk": "Троянди змикаються в кільце, а середина залишається вільною."
+          }
+        },
+        {
+          "uk": "Троянда",
+          "translit": "Troianda",
+          "en": "Rose",
+          "description": {
+            "en": "A stepped rose fills a square between four leaves.",
+            "uk": "Східчаста троянда заповнює квадрат між чотирма листками."
+          }
+        },
+        {
+          "uk": "Гострі листки",
+          "translit": "Hostri lystky",
+          "en": "Pointed leaves",
+          "description": {
+            "en": "Leaves taper to points around a bouquet.",
+            "uk": "З-поміж квітів у букеті виглядають гострі листки."
+          }
+        },
+        {
+          "uk": "Облямівка",
+          "translit": "Obliamivka",
+          "en": "Border",
+          "description": {
+            "en": "Four leaves mark the corners around a rose.",
+            "uk": "Чотири листки обрамляють троянду з кутів."
+          }
+        }
+      ],
+      "colors": {
+        "en": "This drawing sets pink and red roses against a black ground.",
+        "uk": "У цьому малюнку на чорному тлі розквітають рожеві й червоні троянди."
+      },
+      "story": {
+        "en": "In the Gagauz tradition of the Budjak, a dowry carpet could bear the names of the couple.",
+        "uk": "На килимах, які гагаузи Буджаку давали в посаг, часом можна побачити імена молодят."
+      },
+      "sources": [
+        {
+          "title": "І. Борлак, А. Стрельцова. Ткацькі вироби гагаузів: орнаментика та функціональне призначення",
+          "url": "https://dspace.onu.edu.ua/server/api/core/bitstreams/378621ba-8a80-471f-abd7-b8a786dba36d/content"
+        },
+        {
+          "title": "«Ми — християни тюркського походження»: як у Виноградівці бережуть спадщину гагаузів",
+          "url": "https://thegard.city/articles/486370/hto-taki-gagauzi-z-odeschini"
+        }
+      ],
+      "title": {
+        "en": "Gagauz carpets",
+        "uk": "Гагаузькі килими"
+      }
+    },
+    "vybiika": {
+      "place": {
+        "en": "Drohobych and Sambir, Lviv region",
+        "uk": "Дрогобич і Самбір, Львівська область"
+      },
+      "lat": 49.52,
+      "lon": 23.2,
+      "technique": {
+        "en": "Carved blocks transfer a repeating pattern to cloth. The motif names here come from western Ukraine. The Chernihiv collection offers a comparison.",
+        "uk": "Різьбленою дошкою на полотно наносять повторюваний узор. Назви мотивів походять із заходу України. Для порівняння наводимо й чернігівську збірку."
+      },
+      "motifs": [
+        {
+          "uk": "Барвінканя",
+          "translit": "Barvinkania",
+          "en": "Flower",
+          "description": {
+            "en": "Eight petals surround the centre.",
+            "uk": "Вісім пелюсток оточують серединку."
+          }
+        },
+        {
+          "uk": "Дзябканя",
+          "translit": "Dziabkania",
+          "en": "Dots",
+          "description": {
+            "en": "Larger and smaller dots repeat in rows.",
+            "uk": "Великі й малі цятки лягають рядами."
+          }
+        },
+        {
+          "uk": "Дуганистий",
+          "translit": "Duhanystyi",
+          "en": "Stripes",
+          "description": {
+            "en": "Thin stripes run beside heavier lines.",
+            "uk": "Тонкі смужки біжать уздовж товстих ліній."
+          }
+        },
+        {
+          "uk": "Устріканя",
+          "translit": "Ustrikania",
+          "en": "Small motifs in strips",
+          "description": {
+            "en": "Tiny diamonds line up in narrow strips.",
+            "uk": "Дрібні ромби шикуються у вузькі смужки."
+          }
+        },
+        {
+          "uk": "Галузаня",
+          "translit": "Haluzania",
+          "en": "Branch",
+          "description": {
+            "en": "Leaves follow a curving branch.",
+            "uk": "Листки тягнуться вздовж вигнутої гілочки."
+          }
+        },
+        {
+          "uk": "Барвінканя на шість пелюсток",
+          "translit": "Barvinkania na shist peliustok",
+          "en": "Six-petalled flower",
+          "description": {
+            "en": "Six petals open around a ring.",
+            "uk": "Шість пелюсток розходяться від кільця."
+          }
+        }
+      ],
+      "colors": {
+        "en": "This design uses indigo or black ink on linen, sometimes both.",
+        "uk": "На лляному тлі тут темно-синя або чорна фарба, іноді обидві."
+      },
+      "story": {
+        "en": "Printers added tiny nails and pieces of wire to wooden blocks to make dots.",
+        "uk": "Щоб вибити цятки, у дерев’яні дошки вставляли дротики й дрібні цвяшки."
+      },
+      "sources": [
+        {
+          "title": "Олег Болюк. Кліше для вибійки Західної України: типи форм, види різьби, мотиви декору",
+          "url": "https://nz.lviv.ua/archiv/2020-4/11.pdf"
+        },
+        {
+          "title": "Вибійка Чернігівського історичного музею імені В. В. Тарновського",
+          "url": "https://www.museum-ukraine.info/?p=11359"
+        }
+      ],
+      "title": {
+        "en": "Vybiika block printing",
+        "uk": "Вибійка"
+      }
+    },
+    "kobolchyn": {
+      "place": {
+        "en": "Kobolchyn, Chernivtsi region",
+        "uk": "Коболчин, Чернівецька область"
+      },
+      "lat": 48.502,
+      "lon": 27.372,
+      "technique": {
+        "en": "One smoked jug in the Lviv collection has crossed four-row bands, circles in the gaps and a zigzag above them.",
+        "uk": "На одному димленому глеку з львівської збірки перехрещуються чотирирядні смуги. У проміжках видно кола, а вгорі тягнеться кривулька."
+      },
+      "motifs": [
+        {
+          "uk": "Спіраль",
+          "translit": "Spiral",
+          "en": "Spiral",
+          "description": {
+            "en": "Short marks turn twice around the centre.",
+            "uk": "Короткі риски двічі огинають середину."
+          }
+        },
+        {
+          "uk": "Кола",
+          "translit": "Kola",
+          "en": "Circles",
+          "description": {
+            "en": "Rings fill the gaps between crossing bands.",
+            "uk": "Кільця заповнюють проміжки між перехрещеними смугами."
+          }
+        },
+        {
+          "uk": "Кривулька",
+          "translit": "Kryvulka",
+          "en": "Zigzag",
+          "description": {
+            "en": "A fine zigzag runs beside a row of marks.",
+            "uk": "Тонка кривулька тягнеться вздовж ряду рисок."
+          }
+        },
+        {
+          "uk": "Риски",
+          "translit": "Rysky",
+          "en": "Short marks",
+          "description": {
+            "en": "Three turns of small impressions form a spiral.",
+            "uk": "Дрібні відтиски утворюють три витки спіралі."
+          }
+        },
+        {
+          "uk": "Перехрещені смуги",
+          "translit": "Perekhreshcheni smuhy",
+          "en": "Crossed bands",
+          "description": {
+            "en": "Each diagonal has four rows of dots.",
+            "uk": "У кожній навскісній смузі чотири ряди крапок."
+          }
+        },
+        {
+          "uk": "Зубчики",
+          "translit": "Zubchyky",
+          "en": "Little teeth",
+          "description": {
+            "en": "A vertical zigzag follows the dotted bands.",
+            "uk": "Вертикальна ламана лінія йде вздовж крапчастих смуг."
+          }
+        }
+      ],
+      "colors": {
+        "en": "Silvery grey marks on near-black clay in this drawing.",
+        "uk": "Сріблясто-сірі риски на майже чорному тлі передають колір димленої глини."
+      },
+      "story": {
+        "en": "Potters rolled a tiny toothed wheel inside mixing bowls to draw fine spirals.",
+        "uk": "На внутрішній поверхні макітер гончарі прокочували зубчасте коліщатко, виводячи тонкі спіралі."
+      },
+      "sources": [
+        {
+          "title": "Н. Боренько. Традиційна кераміка Буковини XIX–XX ст. Історичний і культурний аспекти, с. 58",
+          "url": "https://irbis-nbuv.gov.ua/cgi-bin/irbis_nbuv/cgiirbis_64.exe?C21COM=2&I21DBN=UJRN&IMAGE_FILE_DOWNLOAD=1&Image_file_name=PDF%2Fhjyfcnui_2018_1.pdf&P21DBN=UJRN&Z21ID=#page=58"
+        },
+        {
+          "title": "Гончарство у Коболчині зникає? Що подивитися у музеї майстра Івана Гончара на Буковині",
+          "url": "https://suspilne.media/chernivtsi/1399564-vid-257-majstriv-do-dvoh-na-bukovini-goncar-zberigae-remeslo-ake-u-seli-znikae/"
+        },
+        {
+          "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+          "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1"
+        }
+      ],
+      "title": {
+        "en": "Kobolchyn smoked pottery",
+        "uk": "Коболчинська кераміка"
       }
     }
   },

@@ -48,7 +48,7 @@ internal static class Program
             { label, value, school, shape, figure, style, roundness, calm, theme, color, css, language, output };
         var batch = new Command("batch", "Read a JSON array from a file or stdin (-). Each item needs a name. Optional figure selects any, round, square or triangular motifs. Give neighbours the same group string to spread schools across names.")
             { input, output, json, language };
-        var schools = new Command("schools", "List regional traditions") { json, language };
+        var schools = new Command("schools", $"List all {Schools.All.Count} schools with their keys and places") { json, language };
         var check = new Command("check", "Check palette contrast for every theme") { school, json };
         var root = new Command("vizerunok", "Give a name its own Ukrainian folk pattern.")
             { new HelpOption { Recursive = true }, new VersionOption(), generate, badge, batch, schools, check };

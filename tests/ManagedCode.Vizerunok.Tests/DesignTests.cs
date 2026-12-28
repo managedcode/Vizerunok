@@ -7,13 +7,17 @@ namespace ManagedCode.Vizerunok.Tests;
 public sealed class DesignTests
 {
     [Test]
+    public async Task SchoolTilesFillFourEqualSides() =>
+        await Assert.That(Schools.All.Count % 4).IsEqualTo(0);
+
+    [Test]
     public async Task RendezvousIsUniformAndRemovalOnlyReroutesTheWinners()
     {
         var schools = Schools.All;
-        await Assert.That(schools.Count).IsEqualTo(24);
+        const int ExpectedPerSchool = 500;
         var counts = schools.ToDictionary(s => s.Key, _ => 0, StringComparer.Ordinal);
         var remaining = schools.Skip(1).Reverse().ToArray();
-        for (var i = 0; i < 12000; i++)
+        for (var i = 0; i < ExpectedPerSchool * schools.Count; i++)
         {
             var name = FormattableString.Invariant($"пакет-{i}");
             var winner = Schools.For(name);
@@ -142,7 +146,7 @@ public sealed class DesignTests
                 }
             }
         }
-        await Assert.That(sharpSchools.SetEquals(Schools.All.Select(s => s.Key).Where(k => k != "vytynanka"))).IsTrue();
+        await Assert.That(sharpSchools.SetEquals(Schools.All.Select(s => s.Key).Where(k => k != "vytynanka" && !Motifs.Schools[k].Whole))).IsTrue();
         // A calm lattice needs a safe corner and a second motif that can be split along the edges.
         await Assert.That(calmSchools.SetEquals(["hutsul", "trypillia", "podillia", "polissia",
             "chernihiv", "kylym", "lizhnyk", "horodok"])).IsTrue();

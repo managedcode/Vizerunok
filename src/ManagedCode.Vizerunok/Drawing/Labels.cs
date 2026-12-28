@@ -34,7 +34,7 @@ internal static class Labels
 
     internal static void Abstract(List<LocalizedText> notes, string key, int index)
     {
-        var reference = References[key][index];
+        var reference = References.TryGetValue(key, out var references) ? references[index] : index;
         Add(notes, reference >= 0 ? Schools.Motifs[key][reference] : (key, index) switch
         {
             ("krolevets", 0) => new("A bird with a stepped tail stands on a narrow band.", "Птах зі східчастим хвостом стоїть на вузькій смужці."),

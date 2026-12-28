@@ -1,7 +1,7 @@
 “Lesia” · Borshchiv embroidery
-Borshchiv, Ternopil oblast (West Podillia)
+Borshchiv area, Ternopil region
 
-Popular legends say the black thread is mourning for men killed in raids, but these are legends. Another explanation is simple: wool from black sheep was one of the easiest threads to get. Borshchiv embroidery joined the national heritage list in 2020.
+A local legend links the black thread to mourning for men killed in raids. Wool from black sheep was also easy to find.
 Very dense embroidery in wool thread on white hemp cloth; the sleeve is worked in three tiers with several stitches, including a raised one called verkhoplut.
 
 You chose the school. The name determines the details of the design.
@@ -13,7 +13,7 @@ On #15100f, the main colours are #ffb000 and #d9102b, with #fff0d9 for accents a
 Traditional palette · Mostly black, with small amounts of brown, dark red, blue, violet or yellow. Red shirts were also made.
 Colour check in five views passed. Minimum contrast 9.13∶1, minimum OKLab distance 0.271.
 
-To draw this again, use Vizerunok 0.3.0.
+To draw this again, use Vizerunok 0.4.0.
 vizerunok generate --school borshchiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources
@@ -22,3 +22,4 @@ https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-
 https://zn.ua/ART/roskosh-i-nischeta-borschevskoy-sorochki-294542_.html
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1

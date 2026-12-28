@@ -6,8 +6,9 @@ using Point = (double X, double Y);
 namespace ManagedCode.Vizerunok.Drawing;
 
 // One full-bleed tile. The local origin is the centre of a 24-unit square.
-internal sealed class T(Canvas canvas, double roundness, double calm)
+internal sealed class T(Canvas canvas, double roundness, double calm, bool natural = false)
 {
+    internal Stamp Stamp => new(new Pen(canvas, 0, 0), natural, calm, roundness);
     internal double X { get; set; }
     internal double Y { get; set; }
     internal string? Ink { get; set; }

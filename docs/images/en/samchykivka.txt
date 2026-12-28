@@ -13,7 +13,7 @@ On #d9102b, the main colours are #fff6df and #1a56db, with #ffcf24 for accents a
 Traditional palette · Mainly yellow, green, blue and red, with violet, brown and black as extra colours; the ground is most often white.
 Colour check in five views passed. Minimum contrast 3.97∶1, minimum OKLab distance 0.104.
 
-To draw this again, use Vizerunok 0.3.0.
+To draw this again, use Vizerunok 0.4.0.
 vizerunok generate --school samchykivka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

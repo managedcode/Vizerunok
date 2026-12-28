@@ -24,7 +24,7 @@ public static class PatternGenerator
 
     /// <summary>
     /// Draws a group in input order. All shapes of the same name share a school.
-    /// Up to 24 different names draw distinct schools regardless of order. Longer lists avoid
+    /// Groups no larger than the catalogue draw distinct schools regardless of order. Longer lists avoid
     /// the schools of the previous 12 different names, counting each name at its first appearance.
     /// Explicit schools and figure restrictions take priority when they leave too few schools.
     /// </summary>

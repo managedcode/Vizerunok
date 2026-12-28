@@ -1,0 +1,22 @@
+«Леся» · Слобожанські пряники
+Котельва, Полтавська область
+
+У Котельві різдвяні панянки підфарбовують буряковим соком.
+Тісто вирізають бляшаними формами, а пряники розписують завитками глазурі. Півника й зірку печуть на Харківщині.
+
+Школу обрано вручну. Від імені залежать деталі композиції.
+Композиція — один квадрат. Це вільна сучасна інтерпретація традиції.
+«Коник». Під високо піднятою головою коника закручується спіраль.
+
+Стиль абстрактний. Округлість — 0, спокій — 0. Палітра традиційна.
+Тло #672044, основні барви #ff6290 і #2661bd, акцент #fff5e3, контур #ffcc14.
+Традиційні барви · Рожеве тісто й біла глазур. У малюнку є й жовті та блакитні цяточки.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,49∶1, найменша відстань в OKLab — 0,180.
+
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.4.0.
+vizerunok generate --school panianky --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Леся'
+
+Джерела
+https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/
+https://np.pl.ua/2025/07/21/poltavski-panianky-u-natsionalnomu-pereliku-nematerialnoi-kulturnoi-spadshchyny/
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1

@@ -11,8 +11,9 @@ internal static class Palettes
     internal static Paint[] For(string school, PatternOptions options) =>
         options.Color is { } brand ? Color.Palette.Brand(brand) : options.Theme switch
         {
-            PatternTheme.Traditional => options.Style == PatternStyle.Natural ? Natural[school] : Traditional[school],
-            PatternTheme.ManagedCode when options.Style == PatternStyle.Natural => Natural["mc:" + school],
+            PatternTheme.Traditional when options.Style == PatternStyle.Natural && Natural.TryGetValue(school, out var paints) => paints,
+            PatternTheme.Traditional => Traditional[school],
+            PatternTheme.ManagedCode when options.Style == PatternStyle.Natural && Natural.TryGetValue("mc:" + school, out var paints) => paints,
             PatternTheme.ManagedCode => ManagedCode,
             PatternTheme.ManagedCodeSoft => ManagedCodeSoft,
             PatternTheme.KupalaNight => KupalaNight,
@@ -66,10 +67,10 @@ internal static class Palettes
         ];
 
     private static readonly Paint[] ManagedCodeSoft = [
-            new("#e6deff", "#512bd4", "#a48bfb", "#ffffff", "#512bd4"),
-            new("#ffd0eb", "#c8107f", "#ff8acf", "#ffffff", "#c8107f"),
-            new("#ffe583", "#512bd4", "#ff97d6", "#ffffff", "#512bd4"),
-            new("#c2e5ff", "#512bd4", "#56b1f2", "#ffffff", "#512bd4"),
+            new("#e6deff", "#512bd4", "#a48bfb", "#c5a5ff", "#512bd4"),
+            new("#ffd0eb", "#c8107f", "#ff8acf", "#c5a5ff", "#c8107f"),
+            new("#ffe583", "#512bd4", "#ff97d6", "#c5a5ff", "#512bd4"),
+            new("#c2e5ff", "#512bd4", "#56b1f2", "#c5a5ff", "#512bd4"),
             new("#512bd4", "#ffffff", "#a48bfb", "#ffd93b", "#ffffff"),
         ];
 
@@ -192,6 +193,54 @@ internal static class Palettes
         ["lizhnyk"] = [
             new("#f6eedf", "#1c1614", "#d9102b", "#ff9d00", "#1c1614"),
             new("#1c1614", "#f6eedf", "#9b8f82", "#d9102b", "#f6eedf"),
+        ],
+        ["tavriia"] = [
+            new("#9dd2e9", "#134887", "#499ad3", "#ffffff", "#f35b25"),
+            new("#a8d1e4", "#174685", "#368dc2", "#ffffff", "#ef6324"),
+        ],
+        ["ikanycha"] = [
+            new("#100e19", "#f23936", "#ffc427", "#fffced", "#fffced"),
+            new("#100e19", "#d7222c", "#ffce33", "#fffced", "#fffced"),
+        ],
+        ["kryvulka"] = [
+            new("#17132b", "#ff4350", "#2cbacf", "#fff5dd", "#ffc12c"),
+            new("#181126", "#f83b46", "#40c7cc", "#fff4d7", "#ffa624"),
+        ],
+        ["rizba"] = [
+            new("#e5a060", "#4b2111", "#99471f", "#ffe3a1", "#4b2111"),
+            new("#cd814a", "#411807", "#793614", "#ffda91", "#411807"),
+        ],
+        ["mosiazh"] = [
+            new("#17131b", "#ffca43", "#b1742d", "#fff1a6", "#ffd66b"),
+            new("#221513", "#f6ac2a", "#ba6922", "#fff2ae", "#ffcc46"),
+        ],
+        ["plakhta"] = [
+            new("#241449", "#d71c57", "#e99221", "#ffe7a4", "#291854"),
+            new("#231747", "#d61c58", "#ffa62b", "#ffeed0", "#231747"),
+        ],
+        ["kots"] = [
+            new("#15387b", "#f23a41", "#39a774", "#fff0cd", "#15387b"),
+            new("#fff1cd", "#174490", "#cb1436", "#18775e", "#fff1cd"),
+        ],
+        ["panianky"] = [
+            new("#672044", "#ff6290", "#2661bd", "#fff5e3", "#ffcc14"),
+            new("#552044", "#f34a86", "#175eb8", "#ffffff", "#ffc628"),
+        ],
+        ["bereg"] = [
+            new("#fff8ed", "#d41432", "#1148a2", "#fff8ed", "#d41432"),
+            new("#ffffff", "#104aa2", "#d41432", "#ffffff", "#104aa2"),
+        ],
+        ["gagauz"] = [
+            new("#110f20", "#ff6997", "#de1038", "#ffc8ae", "#57c587"),
+            new("#110f20", "#ff8ea6", "#e0144d", "#ffd2aa", "#27a882"),
+        ],
+        ["vybiika"] = [
+            new("#f6e8cd", "#143676", "#143676", "#f6e8cd", "#143676"),
+            new("#f2e3c9", "#201e2e", "#201e2e", "#f2e3c9", "#201e2e"),
+        ],
+        ["kobolchyn"] = [
+            new("#15141c", "#e8e7ed", "#9393b0", "#ffffff", "#e8e7ed"),
+            new("#17161b", "#d8d6e0", "#9996ab", "#ffffff", "#d8d6e0"),
         ],
     };
 

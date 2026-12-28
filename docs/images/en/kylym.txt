@@ -1,7 +1,7 @@
-“Lesia” · Carpet weaving
-Reshetylivka, Poltava oblast; carpets were also woven in Podillia, Halychyna, Bukovyna and the Hutsul region
+“Lesia” · Reshetylivka carpets
+Reshetylivka, Poltava region
 
-Two weavers from Volyn, Yurko and Fedir, are named in a dowry document of 1578. In the 18th century carpets were common in peasant homes. Reshetylivka plant-pattern carpets joined the national heritage list in 2018.
+Reshetylivka carpets with plant motifs joined the national heritage list in 2018.
 Wool is woven by hand on a loom; for plant patterns Poltava weavers use "kruhliannia", in which the thread follows the curved outline of the drawing.
 
 You chose the school. The name determines the details of the design.
@@ -14,7 +14,7 @@ Lightness adjusted for visibility #b30d2c → #a10024.
 Traditional palette · Soft tones of golden yellow, grey-green, pale blue and pink in Poltava carpets. Old dyes were natural: onion skins, cochineal, oak galls, alder bark.
 Colour check in five views passed. Minimum contrast 3.09∶1, minimum OKLab distance 0.082.
 
-To draw this again, use Vizerunok 0.3.0.
+To draw this again, use Vizerunok 0.4.0.
 vizerunok generate --school kylym --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources
@@ -22,3 +22,4 @@ https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilim
 https://svr.pnu.edu.ua/wp-content/uploads/sites/5/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf
 https://www.ukrainer.net/?p=11533
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1

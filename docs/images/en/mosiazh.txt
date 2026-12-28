@@ -1,0 +1,22 @@
+“Lesia” · Hutsul brasswork
+Brustury, Kosiv district, Ivano-Frankivsk region
+
+Some clasps on Hutsul necklaces measure seven centimetres across.
+Metalworkers ornament the two plates of a clasp by chasing or cutting openwork into the metal.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Ruzha (rosette). Eight points fill the inner circle.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #17131b, the main colours are #ffca43 and #b1742d, with #fff1a6 for accents and #ffd66b for outlines.
+Traditional palette · Bright brass against a dark ground in this drawing.
+Colour check in five views passed. Minimum contrast 11.05∶1, minimum OKLab distance 0.656.
+
+To draw this again, use Vizerunok 0.4.0.
+vizerunok generate --school mosiazh --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+
+Sources
+https://ntp.kolomyya.org/museum/publications/05.htm
+https://zaxid.net/traditsiyu_mosyazhnitstva_gutsulshhini_vnesli_do_nematerialnoyi_kulturnoyi_spadshhini_n1613629
+https://esu.com.ua/article-69400

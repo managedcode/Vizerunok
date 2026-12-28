@@ -21,8 +21,8 @@ internal static class Story
         Line(school.Technique.In(language));
         Line();
         var selection = uk
-            ? "За іменем і ключем кожної школи програма обчислює число. Виграє школа з найбільшим числом. Для того самого імені результат завжди однаковий."
-            : "Each school gets a score based on its key and the name. The highest score wins. The same name always picks the same school.";
+            ? "За іменем і ключем кожної школи програма обчислює число. Виграє школа з найбільшим числом. За однакового набору шкіл результат для того самого імені завжди однаковий."
+            : "Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.";
         if (pattern.Grouped)
         {
             selection = uk ? "Школу обрано для цієї групи." : "This school was chosen for this group.";

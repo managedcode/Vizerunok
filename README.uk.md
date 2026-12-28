@@ -12,7 +12,7 @@
 
 [![Чотири імені й назви — Леся, Олена, Київ, Роман](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/vizerunok.svg)](https://vizerunok.managed-code.com/uk/)
 
-[Створити свій візерунок](https://vizerunok.managed-code.com/uk/) · [Усі 24 школи й джерела](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md)
+[Створити свій візерунок](https://vizerunok.managed-code.com/uk/) · [Усі 36 шкіл і джерела](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md)
 
 ## Що це
 
@@ -21,8 +21,10 @@
 ## Як це працює
 
 1. **Введи ім’я.** Регістр і пробіли по краях не впливають на малюнок.
-2. **Поглянь, яку школу обрало ім’я.** Можна також вибрати одну з 24 шкіл на мапі.
-3. **Зміни форму й барви.** За однакових налаштувань те саме ім’я завжди дає той самий візерунок.
+2. **Поглянь, яку школу обрало ім’я.** Можна також вибрати одну з 36 шкіл на мапі.
+3. **Зміни форму й барви.** Якщо зафіксувати версію, те саме ім’я з тими самими налаштуваннями завжди дає однаковий візерунок.
+
+До виходу 1.0 у нових версіях можуть з’являтися школи. У версії 0.4.0 приблизно кожне третє ім’я отримало одну з нових шкіл. Щоб закріпити за іменем волинську вишивку, задай `School = "volyn"`. У палітрі `managed-code-soft` замість сірого тепер світло-бузковий.
 
 ## Швидкий старт
 
@@ -83,7 +85,7 @@ File.WriteAllText("Леся-cover.txt", pattern.Explain());
 
 Для власної палітри задай колір бренду, наприклад `Color = "#195bbb"`.
 
-## 24 школи
+## 36 шкіл
 
 У кожному рядку те саме ім’я — Леся. Відкрий назву школи, щоб прочитати про техніку й побачити джерела.
 
@@ -91,28 +93,40 @@ File.WriteAllText("Леся-cover.txt", pattern.Explain());
 | --- | --- | --- | --- |
 | <img width="80" alt="Петриківський розпис" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/petrykivka.svg"> | [Петриківський розпис](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#petrykivka) | Дніпропетровщина | Ягоду можна намалювати одним дотиком пальця. |
 | <img width="80" alt="Кролевецьке ткацтво" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/krolevets.svg"> | [Кролевецьке ткацтво](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#krolevets) | Сумщина | Червоний узор з’являється вже на верстаті. |
-| <img width="80" alt="Косівська кераміка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/kosiv.svg"> | [Косівська кераміка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#kosiv) | Івано-Франківщина | Зелені патьоки після випалу гончарі звуть «сльозами». |
+| <img width="80" alt="Косівська кераміка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/kosiv.svg"> | [Косівська кераміка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#kosiv) | Косів, Пістинь і Кути | Зелені патьоки після випалу гончарі звуть «сльозами». |
 | <img width="80" alt="Гуцульська вишивка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/hutsul.svg"> | [Гуцульська вишивка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#hutsul) | Гуцульщина | У Космачі люблять помаранчеве й червоне, у Ворохті — синє й фіолетове. |
 | <img width="80" alt="Самчиківський розпис" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/samchykivka.svg"> | [Самчиківський розпис](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#samchykivka) | Хмельниччина | У Самчиках розписали навіть автобусні зупинки. |
 | <img width="80" alt="Трипільська кераміка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/trypillia.svg"> | [Трипільська кераміка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#trypillia) | Київщина | Назву культурі дало село Трипілля під Києвом. |
 | <img width="80" alt="Подільська вишивка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/podillia.svg"> | [Подільська вишивка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#podillia) | Клембівка, Вінниччина | Про клембівських вишивальниць писав Михайло Коцюбинський. |
 | <img width="80" alt="Орнек" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/ornek.svg"> | [Орнек](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#ornek) | Крим, Україна | Після повернення до Криму Зулейха Бекірова навчила орьнеку дванадцятьох дівчат. |
-| <img width="80" alt="Бойківська вишивка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/boiko.svg"> | [Бойківська вишивка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#boiko) | Бойківщина | Між узорами на рукавах залишали чисте полотно. |
+| <img width="80" alt="Бойківська вишивка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/boiko.svg"> | [Бойківська вишивка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#boiko) | Бойківщина, зокрема Закарпаття | Між узорами на рукавах залишали чисте полотно. |
 | <img width="80" alt="Яворівська іграшка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/yavoriv.svg"> | [Яворівська іграшка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#yavoriv) | Львівщина | Школа іграшкарів у Яворові відкрилася 1886 року. |
 | <img width="80" alt="Волинська вишивка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/volyn.svg"> | [Волинська вишивка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#volyn) | Волинь | Восьмикутну зірку тут назвали «волинською звіздою». |
 | <img width="80" alt="Писанка «сорок клинів»" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/sorokoklyn.svg"> | [Писанка «сорок клинів»](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#sorokoklyn) | Більшість регіонів України | У «сорока клинцях» зазвичай 48 трикутників. |
-| <img width="80" alt="Борщівська вишивка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/borshchiv.svg"> | [Борщівська вишивка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#borshchiv) | Тернопільщина | Вишивали переважно чорним, кольорових ниток додавали небагато. |
+| <img width="80" alt="Борщівська вишивка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/borshchiv.svg"> | [Борщівська вишивка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#borshchiv) | Борщівщина | Вишивали переважно чорним, кольорових ниток додавали небагато. |
 | <img width="80" alt="Опішнянська кераміка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/opishnia.svg"> | [Опішнянська кераміка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#opishnia) | Полтавщина | У 1893 році в Опішні працювали 288 гончарів. |
-| <img width="80" alt="Поліське ткацтво" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/polissia.svg"> | [Поліське ткацтво](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#polissia) | Полісся | Червону нитку протягують так, що вишивка нагадує тканий узор. |
+| <img width="80" alt="Поліська вишивка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/polissia.svg"> | [Поліська вишивка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#polissia) | Полісся | Червону нитку протягують так, що вишивка нагадує тканий узор. |
 | <img width="80" alt="Витинанка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/vytynanka.svg"> | [Витинанка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#vytynanka) | Поділля | Паперовими витинанками прикрашали і вікна, і печі. |
 | <img width="80" alt="Чернігівська вишивка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/chernihiv.svg"> | [Чернігівська вишивка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#chernihiv) | Чернігівщина | Маленькі квадрати обшивають і вирізають, щоб узор став ажурним. |
-| <img width="80" alt="Писанка «ружа»" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/ruzha.svg"> | [Писанка «ружа»](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#ruzha) | Поділля | Ружею тут називають мальву. |
+| <img width="80" alt="Писанка «ружа»" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/ruzha.svg"> | [Писанка «ружа»](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#ruzha) | Поділля | Ружею називають і троянду, і мальву. |
 | <img width="80" alt="Полтавська вишивка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/poltava.svg"> | [Полтавська вишивка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#poltava) | Решетилівка, Полтавщина | Повернеш полотно до світла — біла вишивка то блищить, то зникає. |
 | <img width="80" alt="Бубнівська кераміка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/bubnivka.svg"> | [Бубнівська кераміка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#bubnivka) | Вінниччина | Брати Яким і Яків Герасименки уславили місцеві миски. |
-| <img width="80" alt="Килимарство" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/kylym.svg"> | [Килимарство](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#kylym) | Решетилівка, Полтавщина | Нитки для килимів фарбували, зокрема, цибулинням. |
+| <img width="80" alt="Решетилівські килими" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/kylym.svg"> | [Решетилівські килими](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#kylym) | Решетилівка, Полтавщина | Нитки для килимів фарбували, зокрема, цибулинням. |
 | <img width="80" alt="Лемківська писанка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/lemko.svg"> | [Лемківська писанка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#lemko) | Лемківщина | Узор на яйці пишуть звичайною шпилькою. |
 | <img width="80" alt="Городоцький стіб" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/horodok.svg"> | [Городоцький стіб](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#horodok) | Львівщина | На світлинах 1887 року на сорочках видно ряди «місячиків». |
 | <img width="80" alt="Ліжник" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/lizhnyk.svg"> | [Ліжник](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#lizhnyk) | Яворів, Гуцульщина | Після валяння у воді ліжник меншає приблизно на п’яту частину. |
+| <img width="80" alt="Таврійський розпис" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/tavriia.svg"> | [Таврійський розпис](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#tavriia) | Куцуруб, Миколаївщина | Любов Паранюк оздобила розписом автобусну зупинку. |
+| <img width="80" alt="Писанка «Іканича»" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/ikanycha.svg"> | [Писанка «Іканича»](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#ikanycha) | Маріуполь, Україна, під російською окупацією | За світлинами майстрині відтворили писанки надазовських греків. |
+| <img width="80" alt="Лемківська кривулька" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/kryvulka.svg"> | [Лемківська кривулька](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#kryvulka) | Лемківщина, нині Монастириська | Із трьох смуг бісеру виплітають широкий комір. |
+| <img width="80" alt="Гуцульське різьблення" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/rizba.svg"> | [Гуцульське різьблення](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#rizba) | Яворів, Косівщина | Ружу розмічають циркулем. |
+| <img width="80" alt="Гуцульське мосяжництво" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/mosiazh.svg"> | [Гуцульське мосяжництво](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#mosiazh) | Брустури, Косівщина | Застібки нашийних прикрас бувають до семи сантиметрів у діаметрі. |
+| <img width="80" alt="Плахта" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/plakhta.svg"> | [Плахта](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#plakhta) | Дігтярі, Чернігівщина | Картаті плахти ткали для хорів і танцювальних колективів. |
+| <img width="80" alt="Харківське коцарство" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/kots.svg"> | [Харківське коцарство](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#kots) | Харків | На кінській попоні частину узору утворюють ділянки без ворсу. |
+| <img width="80" alt="Слобожанські пряники" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/panianky.svg"> | [Слобожанські пряники](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#panianky) | Котельва, Полтавщина | Різдвяні панянки підфарбовують буряковим соком. |
+| <img width="80" alt="Березьке ткацтво" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/bereg.svg"> | [Березьке ткацтво](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#bereg) | Великі Береги, Закарпаття | У 1992 році в місцевій школі відкрили музей ткацтва. |
+| <img width="80" alt="Гагаузькі килими" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/gagauz.svg"> | [Гагаузькі килими](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#gagauz) | Виноградівка, Буджак, Україна | На гагаузькому килимі для посагу часом можна побачити імена молодят. |
+| <img width="80" alt="Вибійка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/vybiika.svg"> | [Вибійка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#vybiika) | Дрогобич і Самбір | Дрібними цвяшками в дерев’яній дошці вибивали цятки на полотні. |
+| <img width="80" alt="Коболчинська кераміка" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/kobolchyn.svg"> | [Коболчинська кераміка](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md#kobolchyn) | Коболчин, Буковина | Зубчастим коліщатком виводили спіралі всередині макітер. |
 
 ## Чому в Лесі саме такий візерунок?
 
@@ -140,7 +154,7 @@ File.WriteAllText("Леся-cover.txt", pattern.Explain());
 
 ## Джерела
 
-[24 школи, мотиви й джерела](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md) · [Правила для учасників](https://github.com/managedcode/Vizerunok/blob/main/AGENTS.md)
+[36 шкіл, мотиви й джерела](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md) · [Правила для учасників](https://github.com/managedcode/Vizerunok/blob/main/AGENTS.md)
 
 ---
 

@@ -13,7 +13,7 @@ On #3a776c, the main colours are #ffffff and #c3dccf, with #f0b95a for accents a
 Traditional palette · White on white, sometimes with unbleached or ash-grey thread for contrast.
 Colour check in five views passed. Minimum contrast 4.89∶1, minimum OKLab distance 0.119.
 
-To draw this again, use Vizerunok 0.3.0.
+To draw this again, use Vizerunok 0.4.0.
 vizerunok generate --school poltava --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

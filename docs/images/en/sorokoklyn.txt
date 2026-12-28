@@ -13,7 +13,7 @@ On #15100f, the main colours are #ff9d00 and #d9102b, with #fff3da for accents a
 Traditional palette · Hutsul eggs: bright yellow, orange and red with a little green on a black ground.
 Colour check in five views passed. Minimum contrast 7.75∶1, minimum OKLab distance 0.151.
 
-To draw this again, use Vizerunok 0.3.0.
+To draw this again, use Vizerunok 0.4.0.
 vizerunok generate --school sorokoklyn --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
 
 Sources

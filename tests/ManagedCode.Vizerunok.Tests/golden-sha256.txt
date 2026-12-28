@@ -1,6 +1,6 @@
 b38381cbc40738b469a240d6a4456bbd02cb1171d732d63faea6179f9afbb9ec  Леся | petrykivka Abstract Tile Traditional - 0 0.6
 314fbb27eacfd2e398156b9adae36da54a746413bebed38a4c845bd31a756e80  Богдан | krolevets Abstract Card ManagedCode - 0.5 0
-0f76d15c04eb21b9d1cd2297d13da131a1255a71f992fea888c70e59056c83ec  Львів | kosiv Abstract Cover ManagedCodeSoft - 1 0
+d70af6b43e121ba6a82a608cff48f45c860f50bd279462ca93acd5e98ac9a72b  Львів | kosiv Abstract Cover ManagedCodeSoft - 1 0
 8bb9315e0c435f96bccfc0e9f1a0bc7c04ecb8c793ff92c353242072af393584  Соловеї | hutsul Abstract Strip KupalaNight - 0 0
 d045d8969b036d7132c64b890c8199e8b2e88291af241dff0d483e311a0c525c  Мрія | samchykivka Abstract Tile SteppeAndSky - 0.5 0
 7e62abfb5b3a011c260fb70cc2a24ea42d95b57ab6301122f9b2478c464aba93  Vizerunok | trypillia Abstract Card Poppies - 1 0.6
@@ -8,7 +8,7 @@ f4401ee027254d70674ec059c175e9ba80f940dcabe552f4c282f6cb04332daa  Мар’ян�
 ab59be7370931969d5fa45089f07366a34d5bc56401801ff5e8a8ad217cb790a  ManagedCode.Core | ornek Abstract Strip Mono - 0.5 0
 73dc96634d9e17dae25d08837bd0862cf6fcc80574aecade66bec20a42f14878  Київ | boiko Abstract Tile Traditional - 1 0
 0844e91cddea7540f3dd8a57eda458629a48fb81583c33f8bcfccd0a40e13030  Їжак | yavoriv Abstract Card ManagedCode - 0 0
-34877050cf011231472a8098ba9b63521429a6b5dc16b1e3bceeb4a30a940ec6  Петро | volyn Abstract Cover ManagedCodeSoft - 0.5 0.6
+18cce201fa6391cbf644ac10a48cabd252a62f7e714d8e5672d2a36a96baccfd  Петро | volyn Abstract Cover ManagedCodeSoft - 0.5 0.6
 25c1ca618340ccb607af2b97736e17b493754f65d26233096ef262523b6c750b  Тетяна | sorokoklyn Abstract Strip KupalaNight - 1 0
 53666add490f5bb597ea47345199435a57b46b8d65956066808bbf84dca20cc0  X & Y | borshchiv Abstract Tile SteppeAndSky - 0 0
 c52b044d759b545ccea42f5f4b3ed343a918780253de850fa3636a4906962ed1  Лада | opishnia Abstract Card Poppies - 0.5 0
@@ -16,7 +16,7 @@ c52b044d759b545ccea42f5f4b3ed343a918780253de850fa3636a4906962ed1  Лада | opi
 6d2a0fc88ee9a353c548c06c0f768028893a3ddf0510a6c28beb2596c59d0d98  O'Brien | vytynanka Abstract Strip Mono - 0 0.6
 d4d8070e8dabf90a829f1a5e96e3b7ec071f499f53911c0cc8ad0c87b9fe366d  Καλημέρα | chernihiv Abstract Tile Traditional - 0.5 0
 9495aff4a5a19fda1e6d87c7cf6eb02a9ef6505bcc38d95f4c068a455a39caae  Кропива | ruzha Abstract Card ManagedCode - 1 0
-737f95cdfd146be74f05348e8e5358bac8d700fc5eb5dc437f67862e5bb5df26  Ірина | poltava Abstract Cover ManagedCodeSoft - 0 0
+1ddd462db07b9faebf46504d53801a3cf41286e4321798c1f955271fc2af9130  Ірина | poltava Abstract Cover ManagedCodeSoft - 0 0
 dea8c2e94ebb734a34cdbcaf50922082249152d9a9cfcb3b6de8412b06cdb89f  Ганна | bubnivka Abstract Strip KupalaNight - 0.5 0
 cf0db48e1c157fed8a8d714775d03ad73baf7768e2e2dbe5174d6e427e9f35bb  Дніпро | kylym Abstract Tile SteppeAndSky - 1 0.6
 acd7f1a5ee838d1dcc5220e74f237de1cf79ee8aa8d540b7b47c48277ab26fa2  Полтава | lemko Abstract Card Poppies - 0 0
@@ -24,7 +24,7 @@ acd7f1a5ee838d1dcc5220e74f237de1cf79ee8aa8d540b7b47c48277ab26fa2  Полтава
 ae5345d16e41c4de67ca9b3e3489d0ee0636e1ce8274dccb5a926e6035e47082  dotnet | lizhnyk Abstract Strip Mono - 1 0
 2b042589b098de77272d88fb88b10b088d422d7de62a02e428421593d3d6b4fb  Леся | petrykivka Natural Card Traditional - 0 0
 afad6e1d73a6a2ded59ee6a05c372842b6836abb4e567c41feb41b2722b6034d  Богдан | krolevets Natural Cover ManagedCode - 0.5 0.6
-70361c43c96fbdcea688f541dc4b315517ff43dcbf1e3e7fe1f53960b47e1bd9  Львів | kosiv Natural Strip ManagedCodeSoft - 1 0
+8aedc00f8ee5ea3d226c812734c28288fdd27e3b89487ad72c6430969d7dc395  Львів | kosiv Natural Strip ManagedCodeSoft - 1 0
 8ccf6d33bad0e5bbf3dc12faa1244f83b068991249828c21050b920e6f399950  Соловеї | hutsul Natural Tile KupalaNight - 0 0
 f826f70d4cb1477c0c84d8ae7c50645c3160bf184b0bc335fd53abce447e9ee6  Мрія | samchykivka Natural Card SteppeAndSky - 0.5 0
 8c95e772f388a134f55b91edfdceba1c70f6f250d498d62ed1058f28366940c5  Vizerunok | trypillia Natural Cover Poppies - 1 0
@@ -32,7 +32,7 @@ b6ee24bb711c84dda7ef59717e704157802a0611143b9a4b00da3b5c062aa9a6  Мар’ян�
 b9850d7f31730a9a91a353700fa49db7baef444e92ea7fe0b3efa12e277762a3  ManagedCode.Core | ornek Natural Tile Mono - 0.5 0
 d933847957448f2bd2447c38264a62fb9303d888422f21807a55a460c44bd4e1  Київ | boiko Natural Card Traditional - 1 0
 ce1e04c0a6f693e37e873d02e2a7568401cd590d911d6c5b5e3d78c0b3cc70f6  Їжак | yavoriv Natural Cover ManagedCode - 0 0
-92e2c5db0ceedb08e40a84c27a7211f7802d2dca5f8f5193eafa4ebaa892c21d  Петро | volyn Natural Strip ManagedCodeSoft - 0.5 0
+ba79a2af79c6c9810fe570abca1d5b53433ebd799cff61cfa31886b53866837d  Петро | volyn Natural Strip ManagedCodeSoft - 0.5 0
 3f28adaea12dd106fc2d52ff9d3a3a4a3def355229c6ec66a767526f5f8e59d3  Тетяна | sorokoklyn Natural Tile KupalaNight - 1 0.6
 3eac3fb0acf486475606cf210a00a2fb2cd6981ca785012fb1d7121ecd7825b6  X & Y | borshchiv Natural Card SteppeAndSky - 0 0
 695156806efae35091f72759954db80a25b07aee78829140d347856cf0900ae2  Лада | opishnia Natural Cover Poppies - 0.5 0
@@ -52,9 +52,33 @@ a42d666d968bb0fe3efdc8ff7fa9ee96de6209809ae90dd8c87a355681e480da  Богдан |
 478419a391454d21242ab001978b38a97935416101d60c946e6dfcc7e8cb1cf7  Соловеї | auto Abstract Card KupalaNight - 0 0
 47e1115fd9c3f7c73adc62b35a04baf8a4bc3b02e54da03736be16e3a003f55f  Мрія | auto Abstract Cover SteppeAndSky - 0.5 0
 e1d58a5cb8d60c0f7484206675c589cc72c4ea57c4ebdae7f6d4ef393ad7ee84  Vizerunok | auto Abstract Strip Poppies - 1 0
-050a74b7f9229145abb1be2314e8e51d0df4e5741d77047fc42d06be6354fa64  Мар’яна | auto Natural Tile CarpathianForest - 0 0
-999145314aa7f94a38cb69c7b79154bae0de8a3f9079c05e20310ccc23a041fe  ManagedCode.Core | auto Natural Card Mono #512bd4 0.5 0.6
+47cd3b578b7955c78222b75a9ee9579d4f9bef8221cd0e0ffb9828c9f109ec85  Мар’яна | auto Natural Tile CarpathianForest - 0 0
+78300e58fd46e01e95edcbfa3284c725a35aa32626ed9985c3e2178bbbc48e4f  ManagedCode.Core | auto Natural Card Mono #512bd4 0.5 0.6
 cfd448123e8fc9e39848d83ec2fef7e87b9fdd035c354029ecc64adc897cf904  Київ | auto Natural Cover Traditional - 1 0
 1da857eb6fe0692e6222dfceb0627a71b21a6d91b824c18ddb87c05fbc2a3293  Їжак | auto Natural Strip ManagedCode - 0 0
-5d3c23aeaa8dc4d2e3d84c9e8216cb4715b4a78140e9fc11708e92e7e80a1304  Петро | auto Natural Tile ManagedCodeSoft - 0.5 0
+bfcd31ecc49f771a0093902f6c9ccca6b6a9d5cadbb4300d217fda7cc6196d64  Петро | auto Natural Tile ManagedCodeSoft - 0.5 0
 d82df246bc7aeba71f4001e2d6d89a18be73615ed0063850445fe27800598348  Тетяна | auto Natural Card KupalaNight - 1 0
+1a0255b5c0d5d2733ff445c284f8e426d2aa6a8726ca2b54adf7fa8b42c500d0  Леся | tavriia Abstract Cover Traditional -  0
+281df2f6399eb930ab2ee592bfb9abecfc82c0e042cce4c7a7e68f838f620db0  Леся | tavriia Natural Cover Traditional -  0
+3db2a9deb9e9c6ba1ab828967b05920b4a73d8e71f1d38d03ea01b3ece38a805  Леся | ikanycha Abstract Cover Traditional -  0
+e47912921902cc85ff06b28f3b7f0b7db560f301e4581bb4569b552d3e76dacf  Леся | ikanycha Natural Cover Traditional -  0
+f5de25e9d3aee46e3ad81e2f5db7f2be937cf78af2ef623099e367121b22c99f  Леся | kryvulka Abstract Cover Traditional -  0
+56aa4c9044a5de4098113cead9be6ec2d491ad89c7fba10663db073e166f59fa  Леся | kryvulka Natural Cover Traditional -  0
+bd625bb99ddd8ab703fc2288cd2fa84ee6007b690872157f95ee856cde7ea5e2  Леся | rizba Abstract Cover Traditional -  0
+83a68d9e70b8e0032a7bb87a2ecc137a777afe93cb85277a9c0373350bf8a7d3  Леся | rizba Natural Cover Traditional -  0
+b21261838adbfcc39ead2b8fd3011cb94921c2783747e60eabe37115d970c08f  Леся | mosiazh Abstract Cover Traditional -  0
+07aaed61c8f7df9cc970aa09b834d8eee4356440fbf89b391a8fa177838de792  Леся | mosiazh Natural Cover Traditional -  0
+64f024a968e4339724cbf20bf09aa44cf6b0159692466f00bcec3a567b4e10f7  Леся | plakhta Abstract Cover Traditional -  0
+9d746b9e8490ce0712f208a23a6e2b20d962618f4c1d2de8cea51dbfc18696bd  Леся | plakhta Natural Cover Traditional -  0
+8a33352ceff8a646c20d43de102e71cc2912573bac633ce0b41f89ed2d0bbe83  Леся | kots Abstract Cover Traditional -  0
+2afe65d467148fa48f908b7debb8bca40a3360d0337a4c120855fdb35ddcac2e  Леся | kots Natural Cover Traditional -  0
+8a26d5414c07d1042f5753fa7da3eda9941dacad1e13108e6daa95087aa006eb  Леся | panianky Abstract Cover Traditional -  0
+7f748bcc44e8960854481deebe73d0311e7f5a876cd672dd9cf2f3629e6fbd18  Леся | panianky Natural Cover Traditional -  0
+309cabab373e9b78f1a552acb39bbc1c6d648c19678ffbb0a327211d7926bd8e  Леся | bereg Abstract Cover Traditional -  0
+464bea7c1e81d749e43c6659cde1c970b7c9a12a289bf72c2603a1b19bcbb224  Леся | bereg Natural Cover Traditional -  0
+8d817fe42799d4934ea39feb97f48daea57a413bc664018236624838d2a39fc0  Леся | gagauz Abstract Cover Traditional -  0
+1ca3d9c56416c1bc01cdef05a61346e1329a3986633d4c753be7228d6620a38d  Леся | gagauz Natural Cover Traditional -  0
+8b288dc9252e019fd5899320615a14b8dc7de47ba7127050ff68f066f9c0a92f  Леся | vybiika Abstract Cover Traditional -  0
+b2d6c886f3757a8348a7c83b193ea075010436c8d46f885428179782cdaa05d6  Леся | vybiika Natural Cover Traditional -  0
+604fb5bdda581c70102a5a064f5e5408f8490eb78501a6648a87f97635c0e784  Леся | kobolchyn Abstract Cover Traditional -  0
+7574316bc7ecea7452dfe097472ae3d4812f5e9b825689efc4ef4a5db34caefa  Леся | kobolchyn Natural Cover Traditional -  0
