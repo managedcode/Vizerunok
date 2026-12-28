@@ -9,6 +9,7 @@ internal sealed partial class Edition
 
     private string Home(Artwork opening, List<Example> examples)
     {
+        var heading = HomeLines;
         var catalog = new
         {
             names = examples,
@@ -31,7 +32,7 @@ internal sealed partial class Edition
               <div class="side">
                 {Header("")}
                 <div class="intro">
-                  <h1>{T("A Ukrainian pattern from your name", "Український візерунок <span>з твого імені</span>")}</h1>
+                  <h1>{heading[0]} {heading[1]} {T(heading[2], $"<span>{heading[2]}</span>")}</h1>
                   <p class="lead">{T(
                       $"Type a name, and the generator draws a pattern for it in one of {schools.Count} folk schools, from Volyn embroidery to Petrykivka painting.",
                       $"Введи ім’я, і генератор складе для нього орнамент в одній із {schools.Count} народних шкіл, від волинської вишивки до петриківського розпису.")}</p>
@@ -82,29 +83,39 @@ internal sealed partial class Edition
         </div>
         """;
 
-    private string Border()
+    private School[] Ring()
     {
         string[] order = ["volyn", "petrykivka", "lizhnyk", "kosiv", "trypillia", "boiko", "samchykivka",
             "chernihiv", "lemko", "podillia", "opishnia", "borshchiv", "poltava", "hutsul", "ornek",
             "polissia", "bubnivka", "krolevets", "kylym", "ruzha", "vytynanka", "horodok", "yavoriv", "sorokoklyn"];
         var known = schools.Select(s => s.Key).ToArray();
-        var ring = order.Union(known).Intersect(known).Select(Schools.Get).ToArray();
+        return order.Union(known).Intersect(known).Select(Schools.Get).ToArray();
+    }
+
+    private (int Row, int Column) RingCell(int i, int size)
+    {
+        var step = i % RingSide;
+        return (i / RingSide) switch
+        {
+            0 => (0, step),
+            1 => (step, size),
+            2 => (size, size - step),
+            _ => (size - step, 0),
+        };
+    }
+
+    private string Border()
+    {
+        var ring = Ring();
         var side = RingSide;
         var tiles = new StringBuilder();
         for (var i = 0; i < side * 4; i++)
         {
             var step = i % side;
-            (int Row, int Column) Cell(int size) => (i / side) switch
-            {
-                0 => (0, step),
-                1 => (step, size),
-                2 => (size, size - step),
-                _ => (size - step, 0),
-            };
             // Retain a smaller sample frame on phones so each visible school
             // still has a full touch target. The map always lists every school.
-            var (row, column) = Cell(side);
-            var (smallRow, smallColumn) = Cell(6);
+            var (row, column) = RingCell(i, side);
+            var (smallRow, smallColumn) = RingCell(i, 6);
             var position = step < 6
                 ? $"style=\"--cell:{row + 1}/{column + 1};--small:{smallRow + 1}/{smallColumn + 1}\""
                 : $"style=\"--cell:{row + 1}/{column + 1}\" class=\"extra\"";

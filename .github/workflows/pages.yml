@@ -43,6 +43,69 @@ jobs:
             test -s "$image"
             test -s "${image%.svg}.txt"
           done
+      - name: Verify share previews on every published page
+        working-directory: src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, struct
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import urljoin, urlsplit
+
+          class Head(HTMLParser):
+              def __init__(self, path):
+                  super().__init__()
+                  self.path = path
+                  self.meta = {}
+                  self.ld = False
+                  self.feed(path.read_text(encoding="utf-8").split("</head>")[0])
+
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == "meta":
+                      key = a.get("property") or a.get("name")
+                      if key and key.startswith(("og:", "twitter:")):
+                          assert key not in self.meta, (self.path, key)
+                          self.meta[key] = a["content"]
+                  if tag == "link" and a.get("rel") == "canonical":
+                      self.canonical = a["href"]
+                  self.ld = tag == "script" and a.get("type") == "application/ld+json"
+
+              def handle_data(self, data):
+                  if self.ld:
+                      doc = json.loads(data)
+                      self.image = doc.get("@graph", [doc])[0]["image"]
+                      self.ld = False
+
+          base = Head(Path("index.html")).canonical
+          assert urlsplit(base).scheme in ("http", "https") and urlsplit(base).netloc, base
+          for language in (Path("."), Path("uk")):
+              assert (language / "index.html").is_file()
+              assert (language / "schools/index.html").is_file()
+              for tile in Path("schools").glob("*.svg"):
+                  assert (language / tile.with_suffix("") / "index.html").is_file(), (language, tile)
+          seen = {}
+          for page in sorted(Path(".").rglob("*.html")):
+              head = Head(page)
+              meta = head.meta
+              png = page.with_name("social.png")
+              data = png.read_bytes()
+              assert data[:16] == b"\x89PNG\r\n\x1a\n\0\0\0\rIHDR", png
+              assert struct.unpack(">II", data[16:24]) == (1200, 630), png
+              assert len(data) <= 300_000, (png, len(data))
+              digest = hashlib.sha256(data).hexdigest()
+              assert digest not in seen, (png, seen.get(digest))
+              seen[digest] = png
+              url = urljoin(base, png.as_posix()) + "?v=" + digest[:12]
+              assert meta["twitter:card"] == "summary_large_image", page
+              assert meta["og:image"] == meta["twitter:image"] == head.image == url, page
+              assert meta["og:image:type"] == "image/png", page
+              assert (meta["og:image:width"], meta["og:image:height"]) == ("1200", "630"), page
+              alt = meta["og:image:alt"]
+              assert alt.strip() and alt == meta["twitter:image:alt"], page
+              assert png.with_suffix(".txt").read_text(encoding="utf-8").startswith(alt + "\n"), page
+          print(f"Verified {len(seen)} distinct share previews")
+          PY
       - uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot

@@ -26,7 +26,13 @@ internal sealed partial class Edition
         }
     }
 
-    private string HubTitle => T("Ukrainian folk patterns by region", "Українські орнаменти за регіонами");
+    private string[] HomeLines => language == PatternLanguage.English
+        ? ["A Ukrainian", "pattern from", "your name"]
+        : ["Український", "візерунок", "з твого імені"];
+    private string[] HubLines => language == PatternLanguage.English
+        ? ["Ukrainian", "folk patterns", "by region"]
+        : ["Українські", "орнаменти", "за регіонами"];
+    private string HubTitle => string.Join(' ', HubLines);
     private string HubLead => T("Choose a tile to explore the story, motifs, colors and techniques of each school.",
         "Вибери плитку, щоб дізнатися про історію, мотиви, барви й техніки кожної школи.");
     private string HomeTitle => T("Ukrainian Pattern Generator from Your Name | Vizerunok", "Генератор українського візерунка за іменем | Візерунок");
@@ -40,6 +46,8 @@ internal sealed partial class Edition
     internal const string Star = """
         <svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0 0V4.3L-4.3 10.2V4.3ZM0 0V-4.3L-4.3-10.2V-4.3ZM0 0V4.3L4.3 10.2V4.3ZM0 0V-4.3L4.3-10.2V-4.3ZM0 0L-4.3 4.3H-10.2L-4.3 0ZM0 0L-4.3-4.3H-10.2L-4.3 0ZM0 0L4.3 4.3H10.2L4.3 0ZM0 0L4.3-4.3H10.2L4.3 0Z"/><path fill="white" d="M0-1.9L1.9 0L0 1.9L-1.9 0Z"/></svg>
         """;
+
+    internal static string Icon => Star.Replace("aria-hidden=\"true\"", "xmlns=\"http://www.w3.org/2000/svg\" fill=\"#d8102a\"", StringComparison.Ordinal);
 
     private string Header(string path)
     {
@@ -59,13 +67,15 @@ internal sealed partial class Edition
 
     private static string HomePath(string path) => path.Length == 0 ? "./" : string.Concat(Enumerable.Repeat("../", path.Count(c => c == '/')));
 
-    private void Page(string path, string title, string description, string keywords, string content, string? schema = null)
+    private void Page(string path, string title, string description, string keywords, string content, Tradition? school = null)
     {
         var home = HomePath(path);
         var assets = home + T("", "../");
         var canonical = BaseUrl + path;
-        var social = BaseUrl + "social.png";
-        var type = path.Length > "schools/".Length ? "article" : "website";
+        var (social, alt) = Preview(path, school);
+        var schema = school is not null ? ArticleData(school, social)
+            : path.Length == 0 ? Application(social) : Collection(social);
+        var type = school is null ? "website" : "article";
         var locale = T("en_US", "uk_UA");
         Write(path + "index.html", $"""
             <!doctype html>
@@ -89,20 +99,21 @@ internal sealed partial class Edition
               <meta property="og:type" content="{type}">
               <meta property="og:title" content="{H(title)}">
               <meta property="og:description" content="{H(description)}">
-              <meta property="og:image" content="{social}">
-              <meta property="og:image:alt" content="{HomeTitle}">
-              <meta property="og:image:width" content="1200">
-              <meta property="og:image:height" content="630">
+              <meta property="og:image" content="{H(social)}">
+              <meta property="og:image:alt" content="{H(alt)}">
+              <meta property="og:image:type" content="image/png">
+              <meta property="og:image:width" content="{ShareCard.Width}">
+              <meta property="og:image:height" content="{ShareCard.Height}">
               <meta name="twitter:card" content="summary_large_image">
               <meta name="twitter:title" content="{H(title)}">
               <meta name="twitter:description" content="{H(description)}">
-              <meta name="twitter:image" content="{social}">
-              <meta name="twitter:image:alt" content="{HomeTitle}">
+              <meta name="twitter:image" content="{H(social)}">
+              <meta name="twitter:image:alt" content="{H(alt)}">
               <link rel="icon" type="image/svg+xml" href="{assets}favicon.svg">
               <link rel="apple-touch-icon" sizes="180x180" href="{assets}apple-touch-icon.png">
               <link rel="preload" as="font" type="font/woff2" crossorigin href="{assets}fonts/onest-{T("latin", "cyrillic")}.woff2">
               <link rel="stylesheet" href="{assets}site.css">
-              {(schema is null ? "" : $"<script type=\"application/ld+json\">{schema}</script>")}
+              <script type="application/ld+json">{schema}</script>
               <script type="module" src="{assets}site.js"></script>
             </head>
             <body>
@@ -119,14 +130,19 @@ internal sealed partial class Edition
             """);
     }
 
-    private string Application() => $$"""
+    private string Application(string image) => $$"""
         {"@context":"https://schema.org","@type":"WebApplication","name":{{Json(Brand)}},"url":{{Json(BaseUrl)}},
-        "image":{{Json(BaseUrl + "social.png")}},"applicationCategory":"DesignApplication","operatingSystem":"Any",
+        "image":{{Json(image)}},"applicationCategory":"DesignApplication","operatingSystem":"Any",
         "inLanguage":{{Json(Lang)}},"author":{"@type":"Organization","name":"Managed Code","url":"https://managed-code.com"},
         "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"} }
         """;
 
-    private string ArticleData(Tradition school)
+    private string Collection(string image) => $$"""
+        {"@context":"https://schema.org","@type":"CollectionPage","name":{{Json(HubTitle)}},
+        "url":{{Json(BaseUrl + "schools/")}},"inLanguage":{{Json(Lang)}},"image":{{Json(image)}}}
+        """;
+
+    private string ArticleData(Tradition school, string image)
     {
         var title = school.Data.Title.In(language);
         var page = BaseUrl + "schools/" + school.Key + "/";
@@ -141,7 +157,7 @@ internal sealed partial class Edition
         return $$"""
             {"@context":"https://schema.org","@graph":[
               {"@type":"Article","headline":{{Json(title)}},"url":{{Json(page)}},"inLanguage":{{Json(Lang)}},
-               "description":{{Json(Summary(school, two: true))}},"citation":{{Json(school.Data.Sources)}} },
+               "image":{{Json(image)}},"description":{{Json(Summary(school, two: true))}},"citation":{{Json(school.Data.Sources)}} },
               {"@type":"BreadcrumbList","itemListElement":{{Json(items)}} }
             ]}
             """;

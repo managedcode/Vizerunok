@@ -8,4 +8,10 @@
     <Compile Include="../Artwork.cs" />
     <ProjectReference Include="../../ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <PackageVersion Include="Cimbalino.Resvg" Version="0.3.0" />
+    <PackageVersion Include="Sdcb.SimdCodecs.Png" Version="2.1.0" />
+    <PackageReference Include="Cimbalino.Resvg" PrivateAssets="all" />
+    <PackageReference Include="Sdcb.SimdCodecs.Png" PrivateAssets="all" />
+  </ItemGroup>
 </Project>

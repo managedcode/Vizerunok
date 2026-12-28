@@ -1,3 +1,0 @@
-A Ukrainian pattern from your name | Vizerunok
-Olivia, Poltava embroidery. The center is the cover in cover.svg. The full explanation is in cover.txt.
-The border shows one tile from each school, with its own SVG and TXT in schools/.

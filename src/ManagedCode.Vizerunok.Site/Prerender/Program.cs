@@ -23,8 +23,7 @@ foreach (var edition in editions)
     }
 }
 
-var icon = Edition.Star.Replace("aria-hidden=\"true\"", "xmlns=\"http://www.w3.org/2000/svg\" fill=\"#d8102a\"", StringComparison.Ordinal);
-File.WriteAllText(Path.Combine(root, "favicon.svg"), icon);
+File.WriteAllText(Path.Combine(root, "favicon.svg"), Edition.Icon);
 urls.Save(Path.Combine(root, "sitemap.xml"));
 File.WriteAllText(Path.Combine(root, "robots.txt"), $"User-agent: *\nAllow: /\nSitemap: {url}sitemap.xml\n");
 

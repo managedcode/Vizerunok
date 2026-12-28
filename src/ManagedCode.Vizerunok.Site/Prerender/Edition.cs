@@ -86,14 +86,14 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
         }
         palettes["traditional"] = schools.Single(s => s.Key == examples[0].School).Palette;
 
-        Page("", HomeTitle, Description, Keywords, Home(opening, examples), Application());
+        Page("", HomeTitle, Description, Keywords, Home(opening, examples));
         Page("schools/", $"{HubTitle} | {Brand}", HubLead, Keywords, Hub());
         foreach (var school in schools)
         {
             var title = school.Data.Title.In(language);
             var heading = T($"{title}: motifs, colors, history", $"{title}: мотиви, кольори, історія");
             Page($"schools/{school.Key}/", $"{heading} | {Brand}", Summary(school, two: true),
-                $"{title}, {school.Data.Place.In(language)}, {Motifs(school)}", Article(school), ArticleData(school));
+                $"{title}, {school.Data.Place.In(language)}, {Motifs(school)}", Article(school), school);
         }
         WriteGuides();
     }
