@@ -40,6 +40,7 @@ var catalog = JsonSerializer.Serialize(new { schools, palettes }, new JsonSerial
 var html = File.ReadAllText("index.html")
     .Replace("{{shirt}}", File.ReadAllText("shirt.svg"), StringComparison.Ordinal)
     .Replace("{{url}}", url, StringComparison.Ordinal)
+    .Replace("{{host}}", new Uri(url).Host, StringComparison.Ordinal)
     .Replace("{{name}}", name, StringComparison.Ordinal)
     .Replace("{{key}}", cover.School.Key, StringComparison.Ordinal)
     .Replace("{{inks}}", string.Concat(palettes["traditional"].Select(hex => $"<i style=\"--color:{hex}\"></i>")), StringComparison.Ordinal)

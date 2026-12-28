@@ -13,7 +13,7 @@
     <UseSystemResourceKeys>true</UseSystemResourceKeys>
     <DefaultItemExcludes>$(DefaultItemExcludes);Prerender/**</DefaultItemExcludes>
     <ShouldUnsetParentConfigurationAndPlatform>false</ShouldUnsetParentConfigurationAndPlatform>
-    <SiteUrl>https://managedcode.github.io/Vizerunok/</SiteUrl>
+    <SiteUrl>https://vizerunok.managed-code.com/</SiteUrl>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj" />

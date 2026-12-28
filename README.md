@@ -10,9 +10,9 @@
 
 **Give a name its own Ukrainian pattern and the story behind it.**
 
-[![Four patterns for Леся, Олена, Київ and Роман](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/vizerunok.svg)](https://managedcode.github.io/Vizerunok/)
+[![Four patterns for Леся, Олена, Київ and Роман](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/vizerunok.svg)](https://vizerunok.managed-code.com/)
 
-[Try your name](https://managedcode.github.io/Vizerunok/) · [Explore all 24 schools and sources](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md)
+[Try your name](https://vizerunok.managed-code.com/) · [Explore all 24 schools and sources](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md)
 
 ## What it is
 
@@ -112,7 +112,7 @@ One name, Леся, drawn in 24 traditions. Follow a school’s name for its tec
 | <img width="80" alt="Horodok stitch" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/horodok.svg"> | [Horodok stitch](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#horodok) | Lviv | Photographs from 1887 show rows of little moons on shirts. |
 | <img width="80" alt="Lizhnyk wool weaving" src="https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/lizhnyk.svg"> | [Lizhnyk wool weaving](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#lizhnyk) | Yavoriv, Hutsul region | Fulling in water shrinks a wool blanket by about a fifth. |
 
-## Why does Леся get this pattern?
+## Why this pattern?
 
 Each school gets a number from the name and its own key. For Леся, Volyn scores highest. Look at the eight-pointed stars along the edges of the cover. The motif has a local name, the [Volyn star](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#volyn).
 
@@ -136,7 +136,7 @@ Read [the story for Леся](https://raw.githubusercontent.com/managedcode/Vize
 
 <p align="center">
   <a href="https://managed-code.com">Managed Code</a><br>
-  <a href="https://managedcode.github.io/Vizerunok/">Website</a> ·
+  <a href="https://vizerunok.managed-code.com/">Website</a> ·
   <a href="https://github.com/managedcode/Vizerunok">GitHub</a> ·
   <a href="https://github.com/managedcode/Vizerunok/blob/main/LICENSE">MIT License</a><br>
   <sub>Copyright © 2026 Managed Code</sub>
