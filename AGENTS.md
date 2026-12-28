@@ -55,14 +55,16 @@ Use `.codex/skills` for the work in hand. Use `modern-csharp` for C#, `tunit` fo
 - One name gets one pattern forever. Changing an existing name’s output requires new golden files and a major version after 1.0.
 - Every picture has a matching TXT. Keep the SVG and its story together.
 - Always run the color check. Every palette must pass for every kind of color vision.
-- Aim for the feel of a real vyshyvanka with a stylish, modern cut. Use white space, strong Onest type and accents from the pattern. Check text contrast at 4.5∶1 or better.
-- Keep Style (Abstract or Natural), Roundness (Sharp to Round) and Calm (Busy to Calm). Offer national and multicolor palettes and a custom color.
+- Aim for the feel of a real vyshyvanka with a stylish, modern cut. Use white space and strong Onest type. Keep the interface ink (#17120f) on white. Reserve color for patterns, swatches, the logo star and the caret. Only the shirt panel takes its color from the pattern. Check text contrast at 4.5∶1 or better.
+- Start with an empty field and rotating examples in the page language. Stop on interaction and respect reduced motion.
+- Publish one language per page, English at `/` and Ukrainian at `/uk/`. Prerender every readable text in static HTML. Use only engine data for school facts. Pass the page language to `Explain`.
+- Keep Figure and Format alongside Style (Abstract or Natural), Roundness (Sharp to Round) and Calm (Busy to Calm). Keep palette swatches fixed. Only the school changes the traditional swatch. Offer national and multicolor palettes and a custom color.
 - Keep the site static, with relative assets, no tracking, no cookies and no CDN. Change `SiteUrl` in `src/ManagedCode.Vizerunok.Site/ManagedCode.Vizerunok.Site.csproj` for a new domain. Publish regenerates the canonical URL, social metadata, JSON-LD, sitemap, robots and llms.txt.
 
 ## Ownership Map
 
 - `src/ManagedCode.Vizerunok` draws SVGs, checks colors and tells their stories.
 - `src/ManagedCode.Vizerunok.Cli` builds the `vizerunok` .NET tool and writes file pairs.
-- `src/ManagedCode.Vizerunok.Site` runs the WebAssembly website. Its `Prerender` host builds the opening picture and school tiles. `.github/workflows/pages.yml` deploys the static output.
+- `src/ManagedCode.Vizerunok.Site` uses `Prerender` to build both generators, school indexes, school pages and SVG/TXT examples. WebAssembly draws names locally. `.github/workflows/pages.yml` deploys the static output.
 - `tests/ManagedCode.Vizerunok.Tests` checks the CLI and engine with TUnit.
 - `docs/Schools.md` and `docs/Schools.uk.md` hold the research and sources. Keep them and the examples in `docs/images` in sync with the engine.

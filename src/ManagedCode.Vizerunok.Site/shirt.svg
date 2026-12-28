@@ -33,9 +33,9 @@
     <path d="M258 29Q267 61 317 68V99Q260 88 256 49ZM382 29Q373 61 323 68V99Q380 88 384 49Z"/>
     <path d="M261 50Q286 69 313 71V91Q283 83 261 61ZM379 50Q354 69 327 71V91Q357 83 379 61Z" fill="url(#trim)" stroke="none"/>
     <path d="M320 99V266" stroke="#c6c1bc"/>
-    <g stroke="var(--accent)" fill="none" stroke-width="3">
+    <g stroke="var(--ink)" fill="none" stroke-width="3">
       <path d="M320 86Q293 65 298 90Q305 99 320 86Q345 68 342 91Q336 100 320 86C339 140 291 127 309 182M320 86C295 124 351 132 333 167"/>
-      <path d="M309 181L305 202L319 198ZM333 165L321 183L335 186Z" fill="var(--accent)"/>
+      <path d="M309 181L305 202L319 198ZM333 165L321 183L335 186Z" fill="var(--ink)"/>
     </g>
   </g>
 </svg>

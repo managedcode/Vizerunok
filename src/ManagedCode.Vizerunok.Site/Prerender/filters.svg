@@ -1,0 +1,8 @@
+<svg width="0" height="0" aria-hidden="true" class="filters">
+        <defs color-interpolation-filters="linearRGB">
+          <filter id="Protanopia"><feColorMatrix values=".152286 1.052583 -.204868 0 0 .114503 .786281 .099216 0 0 -.003882 -.048116 1.051998 0 0 0 0 0 1 0"/></filter>
+          <filter id="Deuteranopia"><feColorMatrix values=".367322 .860646 -.227968 0 0 .280085 .672501 .047413 0 0 -.011820 .042940 .968881 0 0 0 0 0 1 0"/></filter>
+          <filter id="Tritanopia"><feColorMatrix values="1.255528 -.076749 -.178779 0 0 -.078411 .930809 .147602 0 0 .004733 .691367 .303900 0 0 0 0 0 1 0"/></filter>
+          <filter id="Grayscale"><feColorMatrix values=".2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 0 0 0 1 0"/></filter>
+        </defs>
+      </svg>

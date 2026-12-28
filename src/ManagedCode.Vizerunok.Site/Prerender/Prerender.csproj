@@ -5,6 +5,7 @@
     <IsPackable>false</IsPackable>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="../Artwork.cs" />
     <ProjectReference Include="../../ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj" />
   </ItemGroup>
 </Project>

@@ -18,7 +18,6 @@
   <ItemGroup>
     <ProjectReference Include="../ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj" />
     <ProjectReference Include="Prerender/Prerender.csproj" ReferenceOutputAssembly="false" Private="false" />
-    <Content Include="../../docs/design/logo.svg" Link="wwwroot/favicon.svg" />
   </ItemGroup>
   <Target Name="RenderSite" AfterTargets="Publish">
     <Exec Command="dotnet &quot;Prerender/bin/$(Configuration)/$(TargetFramework)/Prerender.dll&quot; &quot;$(PublishDir)wwwroot&quot; &quot;$(SiteUrl)&quot;" />

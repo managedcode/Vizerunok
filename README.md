@@ -12,7 +12,7 @@
 
 [![Four patterns for Lesia, Olena, Kyiv and Roman](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/vizerunok.svg)](https://vizerunok.managed-code.com/)
 
-[Try your name](https://vizerunok.managed-code.com/) · [Explore all 24 schools and sources](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md)
+[Try your name](https://vizerunok.managed-code.com/) · [Українською](https://vizerunok.managed-code.com/uk/) · [Explore all 24 schools and sources](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md)
 
 ## What it is
 

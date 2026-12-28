@@ -6,7 +6,7 @@ namespace Prerender;
 // Only the tiles move away from their places, in the 1296 × 850 design space.
 internal readonly record struct Layout(int X, int Y, bool Above = false)
 {
-    internal static Layout For(string key) => key switch
+    internal static Layout? For(string key) => key switch
     {
         "horodok" => new(196, 72, Above: true),
         "volyn" => new(345, 72, Above: true),
@@ -32,7 +32,7 @@ internal readonly record struct Layout(int X, int Y, bool Above = false)
         "petrykivka" => new(985, 430),
         "ornek" => new(1090, 706),
         "sorokoklyn" => new(1226, 706),
-        _ => throw new ArgumentOutOfRangeException(nameof(key), key, "Missing tile position"),
+        _ => null,
     };
 
     internal static string Places()
@@ -46,7 +46,7 @@ internal readonly record struct Layout(int X, int Y, bool Above = false)
             svg.Append($"<g transform=\"translate({x:0.##} {y:0.##})\">");
             foreach (var school in place)
             {
-                var tile = For(school.Key);
+                if (For(school.Key) is not { } tile) continue;
                 // The straight route to Kosiv would run through the Lizhnyk diamond.
                 var bend = school.Key == "kosiv" ? "h-8l-8 9" : "";
                 svg.Append($"<path id=\"to-{school.Key}\" d=\"M0 0{bend}L{tile.X - x:0.##} {tile.Y - y:0.##}\"/>");

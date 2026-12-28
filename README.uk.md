@@ -10,9 +10,9 @@
 
 **Введи ім’я й отримай український візерунок разом з його історією.**
 
-[![Чотири імені й назви — Леся, Олена, Київ, Роман](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/vizerunok.svg)](https://vizerunok.managed-code.com/)
+[![Чотири імені й назви — Леся, Олена, Київ, Роман](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/vizerunok.svg)](https://vizerunok.managed-code.com/uk/)
 
-[Створити свій візерунок](https://vizerunok.managed-code.com/) · [Усі 24 школи й джерела](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md)
+[Створити свій візерунок](https://vizerunok.managed-code.com/uk/) · [Усі 24 школи й джерела](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md)
 
 ## Що це
 
@@ -145,8 +145,8 @@ File.WriteAllText("Леся-cover.txt", pattern.Explain());
 ---
 
 <p align="center">
-  <a href="https://managed-code.com">Автори проєкту</a><br>
-  <a href="https://vizerunok.managed-code.com/">Сайт</a> ·
+  <a href="https://managed-code.com">Managed Code</a><br>
+  <a href="https://vizerunok.managed-code.com/uk/">Сайт</a> ·
   <a href="https://github.com/managedcode/Vizerunok">GitHub</a> ·
   <a href="https://github.com/managedcode/Vizerunok/blob/main/LICENSE">Ліцензія MIT</a><br>
   <sub>© 2026</sub>

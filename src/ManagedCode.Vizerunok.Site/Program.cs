@@ -10,7 +10,7 @@ internal static partial class Program
 
     [JSExport]
     [return: JSMarshalAs<JSType.Array<JSType.String>>]
-    internal static string[] Generate(string name, string school, string shape, string style,
+    internal static string[] Generate(string name, string school, string shape, string style, string figure,
         double roundness, double calm, string theme, string color, bool ukrainian)
     {
         var options = new PatternOptions
@@ -18,28 +18,22 @@ internal static partial class Program
             School = school.Length == 0 ? null : school,
             Shape = shape == "badge" ? PatternShape.Tile : Enum.Parse<PatternShape>(shape, true),
             Style = Enum.Parse<PatternStyle>(style, true),
+            Figure = Enum.Parse<PatternFigure>(figure, true),
             Roundness = roundness,
             Calm = calm,
             Theme = Enum.Parse<PatternTheme>(theme, true),
             Color = color.Length == 0 ? null : color,
         };
-        var pattern = PatternGenerator.Generate(name, options);
-        var svg = shape == "badge" ? PatternGenerator.GenerateBadge(name, options: options) : pattern.Svg;
         var language = ukrainian ? PatternLanguage.Ukrainian : PatternLanguage.English;
-        return [svg, pattern.School.Key, pattern.Explain(language), .. pattern.Accessibility.Results.Select(result =>
+        var art = Artwork.Draw(name, options, language, shape == "badge");
+        return [art.Svg, art.Pattern.School.Key, art.Text, .. art.Pattern.Accessibility.Results.Select(result =>
             FormattableString.Invariant($"{result.Vision} {result.ShapeContrast:F2} {result.ColorDifference:F3} {result.Passes}"))];
     }
 
     [JSExport]
     [return: JSMarshalAs<JSType.Array<JSType.String>>]
-    internal static string[] Describe(string school, bool ukrainian)
-    {
-        var item = Schools.Get(school);
-        var language = ukrainian ? PatternLanguage.Ukrainian : PatternLanguage.English;
-        return [item.Place.In(language), item.Story.In(language), item.Technique.In(language),
-            item.Colors.In(language), string.Join(" · ", item.MotifNames.Select(m => m.In(language))),
-            .. item.Sources.Select(uri => uri.AbsoluteUri)];
-    }
+    internal static string[] ListSchools() =>
+        [.. Schools.All.SelectMany(s => new[] { s.Key, s.Title.English, s.Title.Ukrainian })];
 
     // One download keeps both files even when the browser blocks consecutive downloads.
     [JSExport]

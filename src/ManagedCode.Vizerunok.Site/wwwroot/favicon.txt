@@ -1,2 +1,2 @@
-Vizerunok · Візерунок
-Original mark from docs/design/logo.svg.
+Vizerunok
+The red eight-pointed star of the site logo on a transparent background.
