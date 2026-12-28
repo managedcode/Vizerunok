@@ -194,6 +194,16 @@ The command line and `pattern.Explain()` choose Ukrainian if the name contains a
 
 For a batch, set `language` on an individual item to override the command. With `batch --json`, each result records the chosen `language` and keeps the stories separate in `explanation.english` and `explanation.ukrainian`.
 
+## Build the static site
+
+The browser draws patterns locally with the same C# engine, compiled ahead of time into `vizerunok.wasm`. With the .NET 10 SDK and Docker running, publish from the repository root. Docker Buildx runs the pinned Linux x64 compiler even on Apple silicon.
+
+```sh
+dotnet publish src/ManagedCode.Vizerunok.Site -c Release -warnaserror
+```
+
+Serve `src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot` on localhost or HTTPS. Serve the module as `application/wasm` so the worker can compile it while downloading and verify its SHA-256 digest before use.
+
 ## Regenerate the examples
 
 From the repository root, run `dotnet run --file docs/DrawExamples.cs -c Release` with the .NET 10 SDK. It draws both sets of SVG and TXT files in `docs/images/en` and `docs/images/uk`, including the four covers in each banner.

@@ -15,6 +15,13 @@ concurrency:
   cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
+  wasm:
+    name: Verify WebAssembly parity with CoreCLR
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7.0.0
+      - uses: ./.github/actions/publish-site
+
   build-test-pack:
     runs-on: ubuntu-24.04
     steps:

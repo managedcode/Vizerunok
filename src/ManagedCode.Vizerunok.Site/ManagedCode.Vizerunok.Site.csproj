@@ -1,25 +1,35 @@
-<Project Sdk="Microsoft.NET.Sdk.WebAssembly">
+<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <OutputType>Exe</OutputType>
     <IsPackable>false</IsPackable>
-    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-    <PublishTrimmed>true</PublishTrimmed>
-    <EmccLinkOptimizationFlag>-Oz</EmccLinkOptimizationFlag>
-    <TrimMode>full</TrimMode>
-    <InvariantGlobalization>true</InvariantGlobalization>
-    <DebuggerSupport>false</DebuggerSupport>
-    <EventSourceSupport>false</EventSourceSupport>
-    <StackTraceSupport>false</StackTraceSupport>
-    <UseSystemResourceKeys>true</UseSystemResourceKeys>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <DefaultItemExcludes>$(DefaultItemExcludes);Prerender/**</DefaultItemExcludes>
     <ShouldUnsetParentConfigurationAndPlatform>false</ShouldUnsetParentConfigurationAndPlatform>
     <SiteUrl>https://vizerunok.managed-code.com/</SiteUrl>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="../ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj" />
     <ProjectReference Include="Prerender/Prerender.csproj" ReferenceOutputAssembly="false" Private="false" />
+    <Content Include="wwwroot/**" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
-  <Target Name="RenderSite" AfterTargets="Publish">
-    <Exec Command="dotnet &quot;Prerender/bin/$(Configuration)/$(TargetFramework)/Prerender.dll&quot; &quot;$(PublishDir)wwwroot&quot; &quot;$(SiteUrl)&quot;" />
+
+  <Target Name="BuildGenerator" Condition="'$(WasmModuleDir)' == ''">
+    <PropertyGroup>
+      <WasmModuleDir>$(IntermediateOutputPath)generator</WasmModuleDir>
+    </PropertyGroup>
+    <Exec Command="docker buildx build --platform linux/amd64 -f ../ManagedCode.Vizerunok.Wasm/Dockerfile --output &quot;type=local,dest=$(WasmModuleDir)&quot; ../.." />
+  </Target>
+
+  <Target Name="RenderSite" AfterTargets="Publish" DependsOnTargets="BuildGenerator">
+    <PropertyGroup>
+      <WebRoot>$(PublishDir)wwwroot</WebRoot>
+    </PropertyGroup>
+    <!-- Remove the old runtime and compressed worker when republishing in place. -->
+    <RemoveDir Directories="$(WebRoot)/_framework" />
+    <Delete Files="$(WebRoot)/worker.js.br;$(WebRoot)/worker.js.gz" />
+    <Copy SourceFiles="$(WasmModuleDir)/vizerunok.js;$(WasmModuleDir)/vizerunok.wasm" DestinationFolder="$(WebRoot)" />
+    <GetFileHash Files="$(WebRoot)/vizerunok.wasm" Algorithm="SHA256" HashEncoding="base64">
+      <Output TaskParameter="Hash" PropertyName="ModuleHash" />
+    </GetFileHash>
+    <WriteLinesToFile File="$(WebRoot)/vizerunok.js" Lines="export const integrity = 'sha256-$(ModuleHash)'%3B" />
+    <Exec Command="dotnet &quot;Prerender/bin/$(Configuration)/$(TargetFramework)/Prerender.dll&quot; &quot;$(WebRoot)&quot; &quot;$(SiteUrl)&quot;" />
   </Target>
 </Project>

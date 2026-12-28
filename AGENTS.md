@@ -12,7 +12,7 @@ Keep one-off instructions out of this guide. `CLAUDE.md` points here so both too
 
 ## Commands
 
-From the repository root with the .NET 10 SDK, run the checks in order.
+From the repository root with the .NET 10 SDK, run the checks in order. Only site publishing needs Docker with Buildx and Linux x64 support, including on Apple silicon. The worker comparison uses Node.js 24.
 
 ```sh
 dotnet restore Vizerunok.slnx
@@ -21,11 +21,12 @@ dotnet build Vizerunok.slnx -c Release --no-restore -warnaserror
 dotnet test --solution Vizerunok.slnx -c Release --no-build
 dotnet run --project src/ManagedCode.Vizerunok.Cli -c Release --no-build -- check
 dotnet publish src/ManagedCode.Vizerunok.Site -c Release -warnaserror
+dotnet run --project tests/Wasm -c Release --no-build | node tests/Wasm/compare.mjs src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot
 ```
 
-For the smaller Pages build, install `wasm-tools` with `dotnet workload install wasm-tools` and add `-p:WasmBuildNative=true` to the publish command.
+Keep the site plain HTML, CSS and ES modules with one Native AOT WebAssembly generator. Keep the compiler, runtime and Emscripten pinned. Before deploying, run the published worker and compare SVG and TXT bytes with CoreCLR for both languages, every school, mixes and all settings.
 
-Serve `src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot` over HTTP. Check both languages, keyboard use, typing, downloads and shared links at the root and under `/Vizerunok/`. Review at 360, 768, 1440 and 1920 px.
+Serve `src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot` on localhost or HTTPS with `application/wasm`. Check both languages, keyboard use, typing, downloads, shared links and fallback with the module blocked at the root and under `/Vizerunok/`. Review at 360, 768, 1440 and 1920 px.
 
 ## Preferences
 
@@ -72,6 +73,7 @@ Use `.codex/skills` for the work in hand. Use `modern-csharp` for C#, `tunit` fo
 
 - `src/ManagedCode.Vizerunok` draws SVGs, checks colors and tells their stories.
 - `src/ManagedCode.Vizerunok.Cli` builds the `vizerunok` .NET tool and writes file pairs.
-- `src/ManagedCode.Vizerunok.Site` uses `Prerender` to build both generators, school indexes, school pages and SVG/TXT examples. WebAssembly draws names locally. `.github/workflows/pages.yml` deploys the static output.
+- `src/ManagedCode.Vizerunok.Site` uses `Prerender` to build both generators, school indexes, school pages and SVG/TXT examples. Its worker verifies the module and creates ZIP downloads. `.github/workflows/pages.yml` deploys the static output.
+- `src/ManagedCode.Vizerunok.Wasm` exports the engine through a UTF-8 buffer. Its Dockerfile builds `vizerunok.wasm` and the Emscripten loader. `tests/Wasm` compares the published worker with CoreCLR.
 - `tests/ManagedCode.Vizerunok.Tests` checks the CLI and engine with TUnit.
 - `docs/Schools.md` and `docs/Schools.uk.md` hold the research and sources. Keep them and the examples in `docs/images` in sync with the engine.

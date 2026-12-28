@@ -1,0 +1,33 @@
+name: Publish and verify the static site
+description: Compile the pinned Native AOT module and compare its output with CoreCLR.
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-dotnet@v5.4.0
+      with:
+        dotnet-version: 10.0.405
+    - uses: actions/setup-node@v7.2.0
+      with:
+        node-version: 24.24.0
+    - uses: docker/setup-buildx-action@v4.4.1
+    - name: Compile vizerunok.wasm
+      uses: docker/build-push-action@v7.4.0
+      with:
+        context: .
+        file: src/ManagedCode.Vizerunok.Wasm/Dockerfile
+        platforms: linux/amd64
+        outputs: type=local,dest=${{ runner.temp }}/generator
+        cache-from: type=gha,scope=vizerunok-wasm
+        cache-to: type=gha,scope=vizerunok-wasm,mode=max
+    - name: Prerender both languages and compare the published worker with CoreCLR
+      shell: bash
+      run: |
+        set -eo pipefail
+        site="$GITHUB_WORKSPACE/src/ManagedCode.Vizerunok.Site"
+        tests="$GITHUB_WORKSPACE/tests/Wasm"
+        cd "$(mktemp -d)"
+        dotnet new globaljson --sdk-version 10.0.405 --roll-forward disable
+        dotnet publish "$site" -c Release -warnaserror -p:WasmModuleDir="$RUNNER_TEMP/generator"
+        dotnet build "$tests" -c Release -warnaserror
+        dotnet run --project "$tests" -c Release --no-build |
+          node "$tests/compare.mjs" "$site/bin/Release/net10.0/publish/wwwroot"

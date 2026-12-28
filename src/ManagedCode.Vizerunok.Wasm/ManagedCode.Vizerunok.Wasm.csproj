@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>vizerunok</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj" />
+    <Compile Include="../ManagedCode.Vizerunok.Site/Artwork.cs" />
+  </ItemGroup>
+
+  <!-- Ordinary solution builds compile the bridge without the experimental toolchain. -->
+  <PropertyGroup Condition="'$(RuntimeIdentifier)' == 'browser-wasm'">
+    <PublishTrimmed>true</PublishTrimmed>
+    <SelfContained>true</SelfContained>
+    <DebugType>none</DebugType>
+    <DebuggerSupport>false</DebuggerSupport>
+    <EventSourceSupport>false</EventSourceSupport>
+    <StackTraceSupport>false</StackTraceSupport>
+    <UseSystemResourceKeys>true</UseSystemResourceKeys>
+    <OptimizationPreference>Size</OptimizationPreference>
+    <LLVMVersion>10.0.0-rc.1.26357.1</LLVMVersion>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(RuntimeIdentifier)' == 'browser-wasm'">
+    <!-- The LLVM targets resolve these three explicit packages without the SDK's PublishAot RID check. -->
+    <PackageReference Include="Microsoft.DotNet.ILCompiler.LLVM" VersionOverride="[$(LLVMVersion)]" />
+    <PackageReference Include="runtime.linux-x64.Microsoft.DotNet.ILCompiler.LLVM" VersionOverride="[$(LLVMVersion)]" />
+    <PackageReference Include="runtime.browser-wasm.Microsoft.DotNet.ILCompiler.LLVM" VersionOverride="[$(LLVMVersion)]" />
+    <LinkerArg Include="-Oz;-sMODULARIZE=1;-sEXPORT_ES6=1;-sENVIRONMENT=worker;-sDYNAMIC_EXECUTION=0;-sFILESYSTEM=0" />
+  </ItemGroup>
+</Project>

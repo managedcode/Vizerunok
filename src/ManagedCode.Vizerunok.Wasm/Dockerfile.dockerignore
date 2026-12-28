@@ -1,0 +1,10 @@
+**
+!Directory.Build.props
+!Directory.Packages.props
+!src/ManagedCode.Vizerunok/**
+!src/ManagedCode.Vizerunok.Site/Artwork.cs
+!src/ManagedCode.Vizerunok.Wasm/*.cs
+!src/ManagedCode.Vizerunok.Wasm/*.csproj
+!src/ManagedCode.Vizerunok.Wasm/llvm.nuget.config
+**/bin
+**/obj

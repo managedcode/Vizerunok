@@ -1,0 +1,43 @@
+using System.Text.Json;
+using ManagedCode.Vizerunok;
+
+string[] names = ["Леся Українка", "І\u0308вга", "O'Neil & <Петро>", " 👩🏽‍💻 ", "é", "e\u0301", "한글", "張偉", "مريم", "İıΣς", "А\0Б", "A\nB", new('ї', 513)];
+var keys = Schools.All.Select(s => s.Key).ToArray();
+var selections = keys.Append("").Concat([string.Join('+', keys[..2]), string.Join('+', keys[^3..])]);
+var themes = Enum.GetValues<PatternTheme>();
+var figures = Enum.GetValues<PatternFigure>();
+var cases = from style in Enum.GetValues<PatternStyle>()
+            from selection in selections
+            from shape in Enum.GetNames<PatternShape>().Append("badge")
+            select (style, selection, shape);
+
+Console.WriteLine(JsonSerializer.Serialize(Schools.All.SelectMany(s => new[] { s.Key, s.Title.English, s.Title.Ukrainian })));
+var count = 0;
+foreach (var (style, selection, shape) in cases)
+{
+    var i = count++;
+    var name = names[i % names.Length];
+    var badge = shape == "badge";
+    var options = new PatternOptions
+    {
+        School = keys.Contains(selection) ? selection : null,
+        Schools = selection.Contains('+') ? selection.Split('+') : null,
+        Shape = badge ? PatternShape.Tile : Enum.Parse<PatternShape>(shape),
+        Style = style,
+        Figure = figures[i % figures.Length],
+        Roundness = i % 11 / 10.0,
+        Calm = i % 7 / 6.0,
+        Theme = themes[i % themes.Length],
+        Color = i % 17 == 0 ? "#0ba3DF" : null,
+    };
+    foreach (var language in Enum.GetValues<PatternLanguage>())
+    {
+        var art = Artwork.Draw(name, options, language, badge);
+        object[] request = [name, selection, shape.ToLowerInvariant(), style.ToString().ToLowerInvariant(),
+            options.Figure.ToString().ToLowerInvariant(), options.Roundness.Value, options.Calm,
+            options.Theme.ToString().ToLowerInvariant(), options.Color ?? "", language == PatternLanguage.Ukrainian];
+        string[] expected = [art.Svg, art.Pattern.School.Key, art.Text, .. art.Pattern.Accessibility.Results.Select(result =>
+            FormattableString.Invariant($"{result.Vision} {result.ShapeContrast:F2} {result.ColorDifference:F3} {result.Passes}"))];
+        Console.WriteLine(JsonSerializer.Serialize(new { request, expected }));
+    }
+}
