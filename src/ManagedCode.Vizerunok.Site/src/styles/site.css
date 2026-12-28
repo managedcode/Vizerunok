@@ -49,10 +49,14 @@ header { position:sticky; top:0; z-index:10; display:flex; align-items:center; j
 .brand:hover svg { rotate:90deg }
 nav { display:flex; align-items:center; gap:clamp(12px,2.4vw,34px); font:600 16.5px/1.2 var(--text) }
 nav :is(a,button) { display:inline-flex; align-items:center; gap:8px; min-height:44px }
+.github { width:26px; height:26px; fill:currentColor; transition:fill .3s }
+a:hover>.github { fill:var(--blue) }
+footer .github { width:21px; height:21px; margin-right:8px }
 nav a,footer a,.legend a,.card,.authors a { text-decoration:underline 2px #0000; transition:text-decoration-color .3s }
 nav [aria-current] { text-decoration-color:var(--red) }
 nav a:hover,footer a:hover,.legend a:hover,.authors a:hover { text-decoration-color:currentColor }
-footer { display:flex; flex-wrap:wrap; align-items:baseline; gap:0 var(--s4); padding:var(--s4) var(--gut); border-top:1px solid var(--line); font-weight:600; font-size:16px }
+/* The space below keeps the last line clear of the music button */
+footer { display:flex; flex-wrap:wrap; align-items:center; gap:0 var(--s4); padding:var(--s4) var(--gut) calc(var(--s6) + var(--s2)); border-top:1px solid var(--line); font-weight:600; font-size:16px }
 footer a { display:inline-flex; align-items:center; min-height:44px }
 footer .wordmark { font:900 27px/1 var(--display); letter-spacing:-.045em; margin-right:auto }
 

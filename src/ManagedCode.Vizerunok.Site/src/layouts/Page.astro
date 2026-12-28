@@ -3,6 +3,7 @@ import "../styles/site.css";
 import display from "../fonts/FixelDisplay-Black.woff2?url";
 import { base, edition, json, repository } from "../lib/site.js";
 import Star from "../components/Star.astro";
+import GitHub from "../components/GitHub.astro";
 import Note from "../components/Note.astro";
 
 const { lang, path, title, description, keywords, social, schema, type = "website", school } = Astro.props;
@@ -50,6 +51,7 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
       {tabs.map(([href, label]) => <a href={href} aria-current={href === home + path ? "page" : undefined}>{label}</a>)}
       <a class="construct" href={home + "#editor"}>{t("Constructor", "Конструктор")}</a>
       <a id="language" hreflang={t("uk", "en")} href={other}>{t("УКР", "ENG")}</a>
+      <a href={repository} aria-label="GitHub" title="GitHub"><GitHub /></a>
     </nav>
   </header>
   <main data-school={school?.key} data-land={school?.land}><slot /></main>
@@ -59,7 +61,7 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
     <a href={home + "about/"}>{t("How we check ornaments", "Як ми перевіряємо орнаменти")}</a>
     <a href={home + "sources/"}>{t("All sources", "Усі джерела")}</a>
     <a href={home + "terms/"}>{t("Terms of use", "Умови користування")}</a>
-    <a href={repository}>GitHub</a>
+    <a href={repository}><GitHub />GitHub</a>
     <a href="https://managed-code.com">© 2026 Managed Code</a>
   </footer>
   <script>import "../scripts/site.js";</script>
