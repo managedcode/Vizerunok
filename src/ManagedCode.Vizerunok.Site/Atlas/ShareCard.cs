@@ -79,7 +79,7 @@ internal sealed class ShareCard : IDisposable
 
     private static XElement Text(string text, double x, double y, double size, int weight) =>
         new(Svg + "text", new XAttribute("x", x), new XAttribute("y", y), new XAttribute("fill", "#15100e"),
-            new XAttribute("font-family", weight >= 600 ? "Fixel Display" : "Fixel Text"), new XAttribute("font-weight", weight), new XAttribute("font-size", size),
+            new XAttribute("font-family", weight >= 600 ? "Fixel Display" : "Fixel Text Medium"), new XAttribute("font-weight", weight), new XAttribute("font-size", size),
             new XAttribute("letter-spacing", size * (weight >= 600 ? -.04 : -.01)), text);
 
     private double TextWidth(string text, int weight)
@@ -87,7 +87,8 @@ internal sealed class ShareCard : IDisposable
         // Without a viewport resvg fits the document to its content. Measure in em with the same font and shaping as the card.
         var sample = new XElement(Svg + "svg", Text(text, 0, 100, 100, weight));
         using var document = ResvgDocument.Parse(sample.ToString(SaveOptions.DisableFormatting), options);
-        return document.Width / 100d;
+        // resvg skips a text whose font it does not find, so a wrong name must stop the build.
+        return document.Width > 0 ? document.Width / 100d : throw new InvalidOperationException($"No font drew \"{text}\" on the share card.");
     }
 
     internal byte[] Encode()

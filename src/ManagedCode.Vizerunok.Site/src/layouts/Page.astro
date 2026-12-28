@@ -45,6 +45,7 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
   <script is:inline type="application/ld+json" set:html={json({ "@context": "https://schema.org", ...schema(canonical, social.url) })} />
 </head>
 <body>
+  <a class="skip" href="#content">{t("Skip to the content", "Перейти до змісту")}</a>
   <header>
     <a class="brand" href={home}><Star />{brand}</a>
     <nav>
@@ -53,7 +54,7 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
       <a href={repository} aria-label="GitHub" title="GitHub"><GitHub /></a>
     </nav>
   </header>
-  <main data-school={school?.key} data-land={school?.land}><slot /></main>
+  <main id="content" tabindex="-1" data-school={school?.key} data-land={school?.land}><slot /></main>
   <button id="music" type="button" aria-pressed="false" data-stop={t("Stop", "Вимкнути")} title={t("Play or stop the tune of this pattern", "Увімкнути або вимкнути мелодію візерунка")}><Note /><span>{t("Music", "Музика")}</span></button>
   <footer>
     <a class="wordmark" href={home}>{brand}</a>

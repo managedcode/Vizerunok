@@ -69,7 +69,7 @@ const sizes = [["wide", t("Post", "Допис")], ["post", t("Portrait", "Вер
             {items.map(([key, title, path]) => <label title={title}><input type="radio" name={group} value={key} aria-label={title} checked={key === "any" || key === "cover"}><span><svg viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg></span></label>)}
           </div>
         ))}
-        <label class="natural"><input type="checkbox" id="natural">{t("Closer to nature", "Ближче до природи")}</label>
+        <label class="natural"><input type="checkbox" id="natural">{t("Show stitches and brush strokes", "Показати стібки й мазки")}</label>
       </div>
       <fieldset id="actions" disabled>
         <button type="button" id="download" class="solid">{t("Download", "Завантажити")}</button>
