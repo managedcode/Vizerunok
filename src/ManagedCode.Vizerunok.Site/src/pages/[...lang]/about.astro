@@ -45,7 +45,7 @@ const reading = [
 ];
 const schema = (url: string, image: string) => ({ "@type": "AboutPage", name, url, inLanguage: lang, image });
 ---
-<Page {lang} path="about/" title={`${name} | ${brand}`} description={lead} social={social["about/"]} {schema}>
+<Page {lang} path="about/" title={`${name} | ${brand}`} description={lead} keywords={t("authentic Ukrainian ornaments, history of Ukrainian ornament, ornament research, folk art evidence, museum ornaments", "справжні українські орнаменти, історія українського орнаменту, дослідження орнаментів, докази, музейні орнаменти")} social={social["about/"]} {schema}>
   <section class="page-top wrap"><h1>{name}</h1><p class="lead">{lead}</p></section>
   <section class="groups wrap" id="groups">
     {groups.map(([list, one, few, many, text]) => (

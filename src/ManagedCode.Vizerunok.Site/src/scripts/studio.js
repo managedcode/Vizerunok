@@ -13,12 +13,20 @@ export function studio(section) {
   const { names, places } = JSON.parse($("names").textContent);
   const field = $("name"), status = $("status"), stage = $("cloth");
   const chosen = group => section.querySelector(`[name=${group}]:checked`).value;
-  const error = () => { status.textContent = status.dataset.error; };
+  const folds = [...section.querySelectorAll(".about-it details")];
+  /** What an open section says until its text is ready. */
+  const meanwhile = text => {
+    for (const [id, tag] of [["why", "p"], ["parts", "li"]]) $(id).replaceChildren(Object.assign(document.createElement(tag), { textContent: text }));
+  };
+  const error = () => {
+    status.textContent = status.dataset.error;
+    if (section.dataset.ready === undefined) meanwhile(status.dataset.error);
+  };
   const share = shareCards();
   let turn = Number(section.dataset.first), number = lot(), kept = null, module, drawing, timer;
 
   const wake = () => module ??= new Promise((resolve, reject) => {
-    const call = engine(() => resolve(call), () => reject(new Error("WebAssembly")));
+    const call = engine(() => resolve(call), () => { module = undefined; reject(new Error("WebAssembly")); });
   });
   const make = async options => generate(await wake(), uk, options);
   const request = () => kept ? kept : chosen("way") === "name"
@@ -150,11 +158,18 @@ export function studio(section) {
     share({ name: options.name, title, picture: canvas });
   };
 
+  // The first picture is ready-made and has no text yet, so opening a section draws it for real.
+  for (const fold of folds) fold.addEventListener("toggle", () => {
+    if (!fold.open || section.dataset.ready !== undefined) return;
+    meanwhile(status.dataset.wait);
+    finished();
+  });
+
   // The module comes when half of the cloth has been in sight for a moment.
   let pause;
   const seen = new IntersectionObserver(entries => {
     clearTimeout(pause);
-    if (entries.at(-1).isIntersecting) pause = setTimeout(() => { seen.disconnect(); wake().catch(() => { module = undefined; }); }, 700);
+    if (entries.at(-1).isIntersecting) pause = setTimeout(() => { seen.disconnect(); wake().catch(() => {}); }, 700);
   }, { threshold: .5 });
   if (!navigator.connection?.saveData) seen.observe(stage);
 

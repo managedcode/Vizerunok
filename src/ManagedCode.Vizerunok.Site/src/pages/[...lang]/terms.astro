@@ -56,7 +56,7 @@ const privacy = [
 const parts: [string, string, any[]][] = [["project", t("The project", "Проєкт"), project], ["patterns", t("Patterns", "Візерунки"), patterns], ["site", t("The site", "Сайт"), site], ["privacy", t("Your data", "Твої дані"), privacy]];
 const schema = (url: string, image: string) => ({ "@type": "WebPage", name, url, inLanguage: lang, image });
 ---
-<Page {lang} path="terms/" title={`${name} | ${brand}`} description={lead} social={social["terms/"]} {schema}>
+<Page {lang} path="terms/" title={`${name} | ${brand}`} description={lead} keywords={t("free patterns for commercial use, pattern licence, terms of use, privacy", "безплатні патерни для бізнесу, ліцензія на патерни, умови користування, приватність")} social={social["terms/"]} {schema}>
   <section class="page-top wrap"><h1>{name}</h1><p class="lead">{lead}</p></section>
   {parts.map(([id, title, items]) => <section class="reading wrap" id={id}>
     <h2>{title}</h2>

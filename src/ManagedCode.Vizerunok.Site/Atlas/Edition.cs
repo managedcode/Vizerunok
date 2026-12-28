@@ -30,6 +30,10 @@ internal sealed partial class Edition(string root, string data, string url, Patt
     internal string BaseUrl => url + Prefix;
     internal IEnumerable<string> Paths => ["", "schools/", "kinds/", "patterns/", "create/", "about/", "sources/", "terms/", .. schools.Select(s => $"schools/{s.Key}/")];
 
+    /// <summary>The drawings that an image search should find with a page.</summary>
+    internal IEnumerable<string> Pictures(string path) => path == "patterns/" ? schools.Select(s => $"patterns/{s.Key}.svg")
+        : schools.Where(s => path == $"schools/{s.Key}/").SelectMany(s => new[] { $"patterns/{s.Key}.svg", $"pictures/{s.Key}/cover.svg" });
+
     private string T(string en, string uk) => language == PatternLanguage.English ? en : uk;
 
     private static string Json<TValue>(TValue value) =>

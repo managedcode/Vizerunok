@@ -13,7 +13,7 @@ const lead = t(`Everything the atlas says rests on these ${urls.size} publicatio
   `Усе, що сказано в атласі, спирається на ${urls.size} ${plural(urls.size, "", "публікацію, музейний запис чи сторінку", "публікації, музейні записи й сторінки", "публікацій, музейних записів і сторінок")}. Кожне джерело відкривається одним дотиком.`);
 const schema = (url: string, image: string) => ({ "@type": "CollectionPage", name, url, inLanguage: lang, image });
 ---
-<Page {lang} path="sources/" title={`${name} | ${brand}`} description={lead} social={social["sources/"]} {schema}>
+<Page {lang} path="sources/" title={`${t("Books and Museums on Ukrainian Ornaments", "Книжки й музеї про українські орнаменти")} | ${brand}`} description={lead} keywords={t("books on Ukrainian ornament, museum collections, Ukrainian embroidery sources, pysanka research, bibliography", "книжки про український орнамент, музейні колекції, джерела про вишивку, дослідження писанок, бібліографія")} social={social["sources/"]} {schema}>
   <section class="page-top wrap"><h1>{name}</h1>
     <div><p class="lead">{lead}</p><p><a href={home + "about/"}>{t("How we check ornaments", "Як ми перевіряємо орнаменти")}</a></p></div>
   </section>

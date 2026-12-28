@@ -29,7 +29,7 @@ const first = find(samples[0]);
       <button type="button" class="again solid"><span>{t("One more", "Ще раз")} <i aria-hidden="true">↻</i></span><b id="number"></b></button>
       <Chances {lang} />
     </div>
-    <p id="status" role="status" data-error={t("The generator could not load. Refresh the page to try again.", "Не вдалося завантажити генератор. Онови сторінку.")}></p>
+    <p id="status" role="status" data-wait={t("One moment…", "Хвилинку…")} data-error={t("The generator could not load. Refresh the page to try again.", "Не вдалося завантажити генератор. Онови сторінку.")}></p>
     <noscript>{t("Enable JavaScript to draw your name.", "Увімкни JavaScript, щоб намалювати візерунок імені.")}</noscript>
   </div>
   <div class="yours"><div id="cloth"><img src={home + "cover.svg"} alt={names[0]} width="620" height="620"></div></div>

@@ -1,0 +1,20 @@
+---
+// The page for an address that does not exist. GitHub Pages serves 404.html everywhere, so the English one sends
+// a visitor of a Ukrainian address on to the Ukrainian one.
+import { base, edition } from "../lib/site.js";
+import Page from "../layouts/Page.astro";
+import Card from "./Card.astro";
+
+const { lang } = Astro.props;
+const { t, home, brand, social, find } = edition(lang);
+const heading = t("This page does not exist", "Такої сторінки немає");
+---
+<Page {lang} path="404/" title={`${heading} | ${brand}`} description={heading} social={social[""]} lost>
+  {lang === "en" && <script is:inline define:vars={{ base }}>if (location.pathname.startsWith(base + "uk/")) location.replace(base + "uk/404/");</script>}
+  <section class="page-top wrap">
+    <h1>{heading}</h1>
+    <p class="lead">{t("The link may be old or mistyped. You can start from here.", "Можливо, посилання застаріло або в ньому помилка. Почати можна звідси.")}</p>
+    <p class="ways-out"><a class="solid" href={home + "schools/"}>{t("All ornaments", "Усі орнаменти")}</a><a class="quiet" href={home + "patterns/"}>{t("Seamless patterns", "Безшовні патерни")}</a><a class="quiet" href={home + "create/"}>{t("Generator", "Генератор")}</a></p>
+  </section>
+  <section class="near-by wrap"><div class="cards">{["petrykivka", "hutsul", "opillia", "tavriia", "hutsul-pysanka", "kylym", "kosiv", "polissia"].map(key => <Card {lang} school={find(key)} />)}</div></section>
+</Page>

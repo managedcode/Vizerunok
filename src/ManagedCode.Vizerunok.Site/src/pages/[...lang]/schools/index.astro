@@ -10,15 +10,15 @@ import Search from "../../../components/Search.astro";
 export const getStaticPaths = languages;
 const { lang } = Astro.props;
 const { t, brand, social, lands, schools, plural } = edition(lang);
-const name = t("Ukrainian folk patterns by region", "Українські орнаменти за областями");
+const name = t("Ukrainian Ornaments by Region", "Українські орнаменти за областями");
 const lead = t(`${schools.length} ornaments from every corner of Ukraine, historical and modern. Each has its own page with motifs, colours, history and sources.`,
   `${schools.length} ${plural(schools.length, "", "орнамент", "орнаменти", "орнаментів")} з усіх куточків України, історичні та сучасні. Кожен має свою сторінку: мотиви, барви, історію та джерела.`);
 const schema = (url: string, image: string) => ({ "@type": "CollectionPage", name, url, inLanguage: lang, image });
 ---
-<Page {lang} path="schools/" title={`${name} | ${brand}`} description={lead} social={social["schools/"]} {schema}>
+<Page {lang} path="schools/" title={`${name} | ${brand}`} description={lead} keywords={t("Ukrainian ornaments by region, map of Ukrainian ornaments, Ukrainian folk ornaments, historical ornaments, regional embroidery of Ukraine, Hutsul ornament, Poltava embroidery", "орнаменти за областями, українські орнаменти, орнаменти регіонів України, мапа орнаментів, народні орнаменти, історичні орнаменти, вишивка за регіонами, гуцульський орнамент, полтавська вишивка")} social={social["schools/"]} {schema}>
   <div class="atlas-top wrap">
   <section class="page-top">
-    <h1>{t("Ornaments by oblast", "Орнаменти за областями")}</h1>
+    <h1>{t("Ornaments by region", "Орнаменти за областями")}</h1>
     <p class="lead">{lead}</p>
     <Sorting {lang} path="schools/" />
     <Search {lang} />

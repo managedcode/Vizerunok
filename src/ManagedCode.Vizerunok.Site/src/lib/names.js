@@ -13,10 +13,12 @@ const museums = [
   ["Маріупольський краєзнавчий музей · Укрінформ", "Mariupol Museum of Local History, photo by Ukrinform"],
   ["Маріупольський краєзнавчий музей", "Mariupol Museum of Local History"],
   ["Петриківка 1913 року", "Petrykivka in 1913"],
+  ["Крымское историческое обозрение", "Krymskoe istoricheskoe obozrenie"],
+  ["Этнография Крыма XIX–XXI вв. и современные этнокультурные процессы", "Etnografiya Kryma XIX–XXI vv. i sovremennye etnokulturnye protsessy"],
 ];
 
 /** Page and picture numbers. */
-const words = [["с", "p."], ["стор", "p."], ["рис", "fig."], ["іл", "fig."], ["мал", "fig."], ["Арк", "sheet"], ["Табл", "plate"], ["Фото", "photo"], ["фото", "photo"], ["Картка", "card"], ["картка", "card"], ["манжет", "cuff"], ["і", "and"]]
+const words = [["вып", "issue"], ["с", "p."], ["стор", "p."], ["рис", "fig."], ["іл", "fig."], ["мал", "fig."], ["Арк", "sheet"], ["Табл", "plate"], ["Фото", "photo"], ["фото", "photo"], ["Картка", "card"], ["картка", "card"], ["манжет", "cuff"], ["і", "and"]]
   .map(([word, english]) => [new RegExp(`(?<!\\p{L})${word}(?!\\p{L})\\.?`, "giu"), english]);
 
 const first = { є: "ye", ї: "yi", й: "y", ю: "yu", я: "ya" };

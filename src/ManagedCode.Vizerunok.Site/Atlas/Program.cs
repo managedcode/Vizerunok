@@ -16,14 +16,16 @@ var editions = new[]
 
 XNamespace sitemap = "http://www.sitemaps.org/schemas/sitemap/0.9";
 XNamespace xhtml = "http://www.w3.org/1999/xhtml";
-var urls = new XElement(sitemap + "urlset", new XAttribute(XNamespace.Xmlns + "xhtml", xhtml));
+XNamespace image = "http://www.google.com/schemas/sitemap-image/1.1";
+var urls = new XElement(sitemap + "urlset", new XAttribute(XNamespace.Xmlns + "xhtml", xhtml), new XAttribute(XNamespace.Xmlns + "image", image));
 foreach (var edition in editions)
 {
     edition.Publish();
     foreach (var path in edition.Paths)
     {
         urls.Add(new XElement(sitemap + "url", new XElement(sitemap + "loc", edition.BaseUrl + path),
-            editions.Select(other => Alternate(other.Lang, other.BaseUrl + path)), Alternate("x-default", url + path)));
+            editions.Select(other => Alternate(other.Lang, other.BaseUrl + path)), Alternate("x-default", url + path),
+            edition.Pictures(path).Select(picture => new XElement(image + "image", new XElement(image + "loc", edition.BaseUrl + picture)))));
     }
 }
 

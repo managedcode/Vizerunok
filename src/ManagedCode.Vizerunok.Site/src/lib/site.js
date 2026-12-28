@@ -97,6 +97,22 @@ export function composition(schemes, t) {
   return schemes.map(s => names[s]).reduce((all, next) => all + t(", or ", all.includes(", як") ? ", або " : " або ") + next);
 }
 
+/** What a search engine shows under the title: the name, the land, what the ornament looks like and what the page gives. */
+export function summary({ title, region, description }, t) {
+  // «Волинська писанка» already says «Волинь».
+  const land = region.split(", ").filter(part => !title.includes(part.slice(0, 5))).join(", ");
+  const name = land ? `${title}, ${land}.` : `${title}.`;
+  // An initial before a surname does not end a sentence.
+  const sentences = description.text.split(/(?<!(?:^|[^\p{L}])\p{Lu}\.)(?<=[.!?]) (?=\p{Lu}|\d)/u);
+  const full = t("Motifs, history, sources and a free seamless SVG.", "Мотиви, історія, джерела й безшовний патерн у SVG.");
+  for (const rest of [full, t("Free seamless SVG.", "Безшовний патерн у SVG.")]) {
+    let count = sentences.length;
+    while (count && [name, ...sentences.slice(0, count), rest].join(" ").length > 165) count--;
+    if (count) return [name, ...sentences.slice(0, count), rest].join(" ");
+  }
+  return `${name} ${full}`;
+}
+
 /** Author, title and year. Some titles already carry the other two. */
 export function sourceTitle({ author, title, year }, uk) {
   const known = author && title.includes(author.split(" ").at(-1));

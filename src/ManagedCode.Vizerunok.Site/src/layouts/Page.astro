@@ -6,14 +6,18 @@ import Star from "../components/Star.astro";
 import GitHub from "../components/GitHub.astro";
 import Note from "../components/Note.astro";
 
-const { lang, path, title, description, keywords, social, schema, type = "website", school } = Astro.props;
+const { lang, path, title, description, keywords, social, schema, type = "website", school, lost = false } = Astro.props;
 const { t, home, brand } = edition(lang);
 const address = (folder: string) => new URL(base + folder + path, Astro.site).href;
 const canonical = address(t("", "uk/"));
 const other = base + t("uk/", "") + path;
 const tabs = [[home + "#map", t("Map", "Мапа")], [home + "schools/", t("Ornaments", "Орнаменти")], [home + "patterns/", t("Patterns", "Патерни")], [home + "about/", t("How we check", "Як перевіряємо")], [home + "create/", t("Generator", "Генератор")]];
 const picture = { "og:image": social.url, "og:image:alt": social.alt, "og:image:type": "image/png", "og:image:width": "1200", "og:image:height": "630" };
-const graph = { "og:url": canonical, "og:locale": t("en_US", "uk_UA"), "og:site_name": brand, "og:type": type, "og:title": title, "og:description": description, ...picture };
+const graph = { "og:url": canonical, "og:locale": t("en_US", "uk_UA"), "og:locale:alternate": t("uk_UA", "en_US"), "og:site_name": brand, "og:type": type, "og:title": title, "og:description": description, ...picture };
+// The way from the first page to this one. An ornament page brings its own.
+const { "@graph": nodes, ...node } = lost ? {} : schema(canonical, social.url);
+const trail = path && !school && !lost ? [{ "@type": "BreadcrumbList", itemListElement: [[brand, address(t("", "uk/")).slice(0, -path.length)], [title.split(" | ")[0], canonical]].map(([name, item], i) =>
+  ({ "@type": "ListItem", position: i + 1, name, item })) }] : [];
 const card = { "twitter:card": "summary_large_image", "twitter:title": title, "twitter:description": description, "twitter:image": social.url, "twitter:image:alt": social.alt };
 ---
 <!doctype html>
@@ -39,10 +43,10 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
   <title>{title}</title>
   <meta name="description" content={description}>
   {keywords && <meta name="keywords" content={keywords}>}
-  <link rel="canonical" href={canonical}>
+  {lost ? <meta name="robots" content="noindex"> : <Fragment><link rel="canonical" href={canonical}>
   <link rel="alternate" hreflang="en" href={address("")}>
   <link rel="alternate" hreflang="uk" href={address("uk/")}>
-  <link rel="alternate" hreflang="x-default" href={address("")}>
+  <link rel="alternate" hreflang="x-default" href={address("")}></Fragment>}
   <link rel="alternate" type="text/plain" href={home + "llms.txt"} title={brand}>
   <link rel="alternate" type="text/plain" href={home + "llms-full.txt"} title={t("All ornaments as text", "Усі орнаменти текстом")}>
   {Object.entries(graph).map(([property, content]) => <meta property={property} content={content}>)}
@@ -50,7 +54,7 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
   <link rel="icon" type="image/svg+xml" href={base + "favicon.svg"}>
   <link rel="apple-touch-icon" sizes="180x180" href={base + "apple-touch-icon.png"}>
   <link rel="preload" as="font" type="font/woff2" crossorigin href={display}>
-  <script is:inline type="application/ld+json" set:html={json({ "@context": "https://schema.org", ...schema(canonical, social.url) })} />
+  {!lost && <script is:inline type="application/ld+json" set:html={json({ "@context": "https://schema.org", "@graph": [...(nodes ?? [node]), ...trail] })} />}
 </head>
 <body>
   <a class="skip" href="#content">{t("Skip to the content", "Перейти до змісту")}</a>

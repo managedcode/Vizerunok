@@ -1,5 +1,5 @@
 ---
-import { base, composition, edition, kindName, languages, sourceTitle } from "../../../lib/site.js";
+import { base, composition, edition, kindName, languages, sourceTitle, summary } from "../../../lib/site.js";
 import { keeper } from "../../../lib/names.js";
 import Page from "../../../layouts/Page.astro";
 import Card from "../../../components/Card.astro";
@@ -12,7 +12,7 @@ export const getStaticPaths = () => languages().flatMap(({ params, props }) =>
   edition(props.lang).schools.map(school => ({ params: { ...params, key: school.key }, props: { ...props, school } })));
 
 const { lang, school } = Astro.props;
-const { t, uk, home, page, seamless, brand, year, schools, map, occasions } = edition(lang);
+const { t, uk, home, page, seamless, brand, year, schools, shelves, map, occasions } = edition(lang);
 const index = schools.indexOf(school);
 const previous = schools[(index + schools.length - 1) % schools.length], next = schools[(index + 1) % schools.length];
 const folder = `${home}pictures/${school.key}/`;
@@ -49,7 +49,9 @@ const drawn = new Set(school.motifs.map(m => m.kind)).size === 1 && kinds[school
 // A search engine cuts a title after some 65 signs, so a long name keeps only what fits.
 const heading = `${school.title}: ${t("patterns and history", "візерунки й історія")}`;
 const title = [`${heading} | ${brand}`, heading, `${school.title} | ${brand}`].find(text => text.length <= 65) ?? school.title;
-const description = schools.some(s => s !== school && s.summary === school.summary) ? school.description.text : school.summary;
+const description = summary(school, t);
+const keywords = [...new Set([school.title, ...shelves.filter(s => s.schools.includes(school)).map(s => s.title), school.region, ...(school.code ? [map.full[school.code]] : []),
+  ...school.motifs.flatMap((m: any) => m.name ?? []).slice(0, 5), t("Ukrainian ornament", "український орнамент"), t("seamless pattern SVG", "безшовний патерн svg")])].join(", ");
 const schema = (url: string, image: string) => ({ "@graph": [
   { "@type": "Article", headline: school.title, url, inLanguage: lang, image, description, citation: school.sources.map(s => s.url) },
   { "@type": "ImageObject", name: t(`Seamless pattern: ${school.title}`, `Безшовний патерн: ${school.title}`), contentUrl: new URL(seamless(school.key), Astro.site).href, encodingFormat: "image/svg+xml",
@@ -59,7 +61,7 @@ const schema = (url: string, image: string) => ({ "@graph": [
 ] });
 ---
 <Page {lang} path={`schools/${school.key}/`} type="article" {title} {description}
-  keywords={`${school.title}, ${school.place.text}, ${school.motifNames}`} social={school.social} {schema} {school}>
+  {keywords} social={school.social} {schema} {school}>
   <article>
     <section class:list={["story-top", { new: school.modern }]}>
       <div>

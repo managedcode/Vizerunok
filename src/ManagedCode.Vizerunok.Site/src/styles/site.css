@@ -76,14 +76,16 @@ footer .wordmark { font:900 27px/1 var(--display); letter-spacing:-.045em; margi
 #map { position:relative }
 #map svg { width:100%; height:auto; overflow:visible }
 #map .shadow { fill:var(--yellow); stroke:var(--yellow); stroke-width:7; stroke-linejoin:round; transform:translate(-9px,12px) }
-.shore { fill:var(--ink); stroke:var(--ink); stroke-width:7; stroke-linejoin:round }
+.shore { fill:var(--ink); stroke:var(--ink); stroke-width:7; stroke-linejoin:round; animation:ground 1.6s both }
+/* The land is white canvas while its patches are being sewn on. */
+@keyframes ground { 0%,70% { fill:white } }
 .linen-ground { fill:white }
 .linen-thread { fill:none; stroke:#15100e2e; stroke-width:.7 }
 .linen path { fill:url(#canvas); cursor:pointer; outline:none }
-.patch { outline:none; animation:sew .7s var(--ease) both; animation-delay:calc(var(--i)*18ms) }
+.patch { outline:none; animation:sew .7s var(--ease) both; animation-delay:calc(var(--i)*7ms) }
 @keyframes sew { from { opacity:0 } }
 .patch path { stroke:var(--ink); stroke-width:2; stroke-linejoin:round }
-.button { outline:none; cursor:pointer; animation:sew .7s var(--ease) both; animation-delay:calc(var(--i)*18ms) }
+.button { outline:none; cursor:pointer; animation:sew .7s var(--ease) both; animation-delay:calc(var(--i)*7ms) }
 .button path { stroke:var(--ink); stroke-width:7; paint-order:stroke }
 .button circle { fill:none; stroke:white; stroke-width:4; pointer-events:none; transition:stroke .3s }
 .button:is(:hover,:focus-visible) circle { stroke:var(--yellow) }
@@ -550,7 +552,7 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
 .try .cloth { flex:none; width:clamp(150px,21vw,300px) }
 .try>div { flex:1 1 320px }
 .try p { max-width:34em; margin-top:var(--s2) }
-.try .ways-out { display:flex; flex-wrap:wrap; gap:var(--s2); margin-top:var(--s3) }
+:is(.try,.page-top) .ways-out { display:flex; flex-wrap:wrap; gap:var(--s2); margin-top:var(--s3) }
 .try .take>* { min-width:84px; min-height:55px; background:white; font-size:17px }
 @media (hover:hover) { .try .take>:hover { color:var(--ink); background:var(--yellow) } }
 .try .solid { color:var(--ink); background:var(--yellow) }
