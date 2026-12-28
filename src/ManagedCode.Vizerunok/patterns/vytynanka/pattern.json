@@ -226,6 +226,7 @@
     {
       "id": "s1",
       "title": "Витинанка",
+      "english": {"title": "Vytynanka"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -238,6 +239,7 @@
     {
       "id": "s2",
       "title": "З. Косицька. Петриківка – давній осередок витинанки в Україні (Studia Ucrainica Varsoviensia 9)",
+      "english": {"title": "Z. Kosytska. Petrykivka, an old centre of vytynanka in Ukraine (Studia Ucrainica Varsoviensia 9)", "author": "Z. Kosytska"},
       "author": "З. Косицька",
       "year": null,
       "kind": "Article",
@@ -250,6 +252,7 @@
     {
       "id": "early",
       "title": "З історії подільської витинанки",
+      "english": {"title": "From the history of the Podillia vytynanka"},
       "author": null,
       "year": null,
       "kind": "Article",
@@ -263,6 +266,7 @@
       "id": "esu",
       "kind": "Encyclopedia",
       "title": "Витинанка · Енциклопедія Сучасної України",
+      "english": {"title": "Vytynanka · Encyclopedia of Modern Ukraine"},
       "author": null,
       "year": null,
       "url": "https://esu.com.ua/article-34221",
@@ -275,6 +279,7 @@
       "id": "paper",
       "kind": "Article",
       "title": "Л. Собуцька · Збірка Володимира Шухевича",
+      "english": {"title": "L. Sobutska · The collection of Volodymyr Shukhevych"},
       "author": null,
       "year": 2025,
       "url": "https://nz.lviv.ua/archiv/2025-4/9.pdf",

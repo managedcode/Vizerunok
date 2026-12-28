@@ -111,7 +111,7 @@ internal sealed partial class Edition
                 url = m.Provenance.Url.AbsoluteUri,
                 refs = Refs(m.Sources),
             }),
-            sources = sources.Select(s => new { title = s.Title, author = s.Author, year = s.Year, kind = s.Kind.ToString(), url = s.Url.AbsoluteUri, supports = s.Supports.In(language) }),
+            sources = sources.Select(s => new { title = s.TitleIn(language), author = s.AuthorIn(language), year = s.Year, kind = s.Kind.ToString(), url = s.Url.AbsoluteUri, supports = s.Supports.In(language) }),
         };
     }
 

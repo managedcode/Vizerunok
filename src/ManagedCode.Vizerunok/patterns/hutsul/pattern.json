@@ -139,6 +139,7 @@
     {
       "id": "s1",
       "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, інтерв’ю з Тетяною Куцир)",
+      "english": {"title": "Ukrainian vyshyvanky: ornaments, symbols and regional features (ZAXID.NET, interview with Tetiana Kutsyr)"},
       "author": null,
       "year": null,
       "kind": "News",
@@ -151,6 +152,7 @@
     {
       "id": "s2",
       "title": "Низь",
+      "english": {"title": "Nyz, a counted-thread stitch"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -163,6 +165,7 @@
     {
       "id": "s3",
       "title": "Гуцульський орнамент",
+      "english": {"title": "Hutsul ornament"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -188,6 +191,7 @@
       "id": "paper",
       "kind": "Article",
       "title": "Л. Собуцька · Збірка Володимира Шухевича",
+      "english": {"title": "L. Sobutska · The collection of Volodymyr Shukhevych"},
       "author": null,
       "year": 2025,
       "url": "https://nz.lviv.ua/archiv/2025-4/9.pdf",
@@ -199,6 +203,7 @@
     {
       "id": "kn26495",
       "title": "Музей Івана Гончара · КН-26495",
+      "english": {"title": "Ivan Honchar Museum · KN-26495"},
       "author": null,
       "year": null,
       "kind": "Museum",
@@ -211,6 +216,7 @@
     {
       "id": "kn12580",
       "title": "Музей Івана Гончара · КН-12580",
+      "english": {"title": "Ivan Honchar Museum · KN-12580"},
       "author": null,
       "year": null,
       "kind": "Museum",

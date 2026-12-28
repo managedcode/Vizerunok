@@ -108,6 +108,7 @@
     {
       "id": "s1",
       "title": "Т. Куцир. Городоцький осередок народної вишивки: історія, сучасний стан, перспективи розвитку (Народознавчі зошити, 2020)",
+      "english": {"title": "T. Kutsyr. The Horodok centre of folk embroidery: history, present state and prospects (The Ethnology Notebooks, 2020)", "author": "T. Kutsyr"},
       "author": "Т. Куцир",
       "year": 2020,
       "kind": "Article",
@@ -120,6 +121,7 @@
     {
       "id": "s2",
       "title": "Городоцький шов",
+      "english": {"title": "Horodok stitch"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -132,6 +134,7 @@
     {
       "id": "s4",
       "title": "Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024)",
+      "english": {"title": "National list of elements of the intangible cultural heritage of Ukraine (Ministry of Culture of Ukraine, July 2024)", "author": "Ministry of Culture of Ukraine"},
       "author": "Міністерство культури України",
       "year": 2024,
       "kind": "Register",
@@ -145,6 +148,7 @@
       "id": "object1",
       "kind": "Article",
       "title": "Музей етнографії та художнього промислу · Т. Куцир (2020) · ЕП 2566 · іл. 7 · с. 802",
+      "english": {"title": "Museum of Ethnography and Crafts, Lviv · T. Kutsyr (2020) · EP 2566 · fig. 7 · p. 802"},
       "author": null,
       "year": null,
       "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf#page=6",
@@ -157,6 +161,7 @@
       "id": "object2",
       "kind": "Article",
       "title": "Львівський історичний музей · Т. Куцир (2020) · ТК 3090 · іл. 5 · с. 801",
+      "english": {"title": "Lviv Historical Museum · T. Kutsyr (2020) · TK 3090 · fig. 5 · p. 801"},
       "author": null,
       "year": null,
       "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf#page=5",
@@ -169,6 +174,7 @@
       "id": "object3",
       "kind": "Article",
       "title": "Городоцький історико-краєзнавчий музей · Т. Куцир (2020) · іл. 3 · с. 800",
+      "english": {"title": "Horodok Museum of History and Local Lore · T. Kutsyr (2020) · fig. 3 · p. 800"},
       "author": null,
       "year": null,
       "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf#page=4",

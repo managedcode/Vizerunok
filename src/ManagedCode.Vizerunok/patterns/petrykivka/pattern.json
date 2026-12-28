@@ -233,6 +233,7 @@
     {
       "id": "s2",
       "title": "Петриківський розпис",
+      "english": {"title": "Petrykivka painting"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -245,6 +246,7 @@
     {
       "id": "early",
       "title": "Історія петриківського декоративного розпису в колекції ДНІМ",
+      "english": {"title": "The history of Petrykivka decorative painting in the collection of the Dnipro National Historical Museum"},
       "author": null,
       "year": null,
       "kind": "Museum",
@@ -258,6 +260,7 @@
       "id": "portal",
       "kind": "Website",
       "title": "Петриківський розпис · Автентична Україна",
+      "english": {"title": "Petrykivka painting · Authentic Ukraine"},
       "author": null,
       "year": null,
       "url": "https://authenticukraine.com.ua/blog/petrikivskij-rozpis",
@@ -282,6 +285,7 @@
       "id": "object1",
       "kind": "Museum",
       "title": "Петриківка 1913 року · petrykivka.org · Арк. 1–10 · 1913",
+      "english": {"title": "Petrykivka in 1913 · petrykivka.org · sheets 1–10 · 1913"},
       "author": null,
       "year": null,
       "url": "https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/",

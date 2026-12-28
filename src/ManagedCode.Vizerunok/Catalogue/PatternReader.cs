@@ -1,4 +1,5 @@
 using System.Collections.ObjectModel;
+using System.Text;
 using System.Text.Json;
 using ManagedCode.Vizerunok.Drawing;
 
@@ -63,21 +64,7 @@ internal sealed partial class PatternReader
             var key = root["key"].Key();
             if (key == "volyn-example" && folder != "_template") throw root["key"].Error("replace the template key");
             if (key != folder && folder != "_template") throw root["key"].Error($"must match folder '{folder}'");
-            foreach (var source in root["sources"].Items(2))
-            {
-                source.Only("id", "kind", "url", "author", "year", "title", "supports");
-                var id = source["id"].Key();
-                var kind = source["kind"].EnumValue<SourceKind>();
-                var url = source["url"].Link();
-                var host = url.Host.TrimEnd('.');
-                var wikipedia = host == "wikipedia.org" || host.EndsWith(".wikipedia.org", StringComparison.OrdinalIgnoreCase);
-                if (wikipedia != (kind == SourceKind.Wikipedia)) throw source.Error("Wikipedia URL and source kind disagree");
-                var author = source["author"];
-                var year = source["year"];
-                var record = new PatternSource(id, source["title"].Text(), author.IsNull ? null : author.Text(),
-                    year.IsNull ? null : year.Int(1, DateTime.UtcNow.Year), kind, url, source["supports"].Bilingual());
-                if (!_sources.TryAdd(id, record)) throw source.Error($"duplicate source id '{id}'");
-            }
+            foreach (var source in root["sources"].Items(2)) AddSource(source);
             if (_sources.Values.Where(s => s.Kind != SourceKind.Wikipedia).Select(s => s.Url).Distinct().Count() < 2)
                 throw root["sources"].Error("supply at least two distinct sources besides Wikipedia");
             LocalizedText Fact(string name) => CitedText(root, name);
@@ -131,6 +118,56 @@ internal sealed partial class PatternReader
             };
         });
     }
+
+    private void AddSource(Field source)
+    {
+        source.Only("id", "kind", "url", "author", "year", "title", "english", "supports");
+        var id = source["id"].Key();
+        var kind = source["kind"].EnumValue<SourceKind>();
+        var url = source["url"].Link();
+        var host = url.Host.TrimEnd('.');
+        var wikipedia = host == "wikipedia.org" || host.EndsWith(".wikipedia.org", StringComparison.OrdinalIgnoreCase);
+        if (wikipedia != (kind == SourceKind.Wikipedia)) throw source.Error("Wikipedia URL and source kind disagree");
+        var title = source["title"].Text();
+        var author = source["author"].IsNull ? null : source["author"].Text();
+        var year = source["year"];
+        Field? english = source.Has("english") ? source["english"] : null;
+        if (english is { } name)
+        {
+            name.Only("title", "author");
+            if (!name.Has("title") && !name.Has("author")) throw name.Error("supply a title or author");
+        }
+
+        var record = new PatternSource(id, title, author, year.IsNull ? null : year.Int(1, DateTime.UtcNow.Year), kind, url, source["supports"].Bilingual())
+        {
+            EnglishTitle = English("title", title),
+            EnglishAuthor = English("author", author),
+        };
+        if (!_sources.TryAdd(id, record)) throw source.Error($"duplicate source id '{id}'");
+
+        string? English(string key, string? published)
+        {
+            if (english is { } fields && fields.Has(key))
+            {
+                var text = fields[key].Text();
+                if (text.EnumerateRunes().Any(Pattern.IsCyrillicLetter)) throw fields[key].Error("use English, without Cyrillic");
+                if (!text.EnumerateRunes().Any(IsLatinLetter)) throw fields[key].Error("include at least one Latin letter");
+                return text;
+            }
+            if (published?.EnumerateRunes().Any(Pattern.IsCyrillicLetter) == true)
+                throw source.Error($"missing english.{key} for Cyrillic {key}");
+            return null;
+        }
+    }
+
+    private static bool IsLatinLetter(Rune rune) => Rune.IsLetter(rune) && rune.Value is
+        >= 0x0041 and <= 0x007A or 0x00AA or 0x00BA or >= 0x00C0 and <= 0x02B8 or >= 0x02E0 and <= 0x02E4 or
+        >= 0x1D00 and <= 0x1D25 or >= 0x1D2C and <= 0x1D5C or >= 0x1D62 and <= 0x1D65 or >= 0x1D6B and <= 0x1D77 or
+        >= 0x1D79 and <= 0x1DBE or >= 0x1E00 and <= 0x1EFF or 0x2071 or 0x207F or >= 0x2090 and <= 0x209F or
+        0x212A or 0x212B or 0x2132 or 0x214E or 0x2183 or 0x2184 or >= 0x2C60 and <= 0x2C7F or
+        >= 0xA722 and <= 0xA787 or >= 0xA78B and <= 0xA7FF or >= 0xAB30 and <= 0xAB5A or >= 0xAB5C and <= 0xAB64 or
+        >= 0xAB66 and <= 0xAB69 or 0xAB6C or 0xAB6D or >= 0xFB00 and <= 0xFB06 or >= 0xFF21 and <= 0xFF5A or
+        >= 0x10780 and <= 0x107BF or >= 0x1DF00 and <= 0x1DFFF;
 
     private ReadOnlyCollection<string> Cite(Field f, string name = "sources")
     {

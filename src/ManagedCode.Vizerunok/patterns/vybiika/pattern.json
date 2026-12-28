@@ -135,6 +135,7 @@
     {
       "id": "s1",
       "title": "Олег Болюк. Кліше для вибійки Західної України: типи форм, види різьби, мотиви декору",
+      "english": {"title": "Oleh Boliuk. Printing blocks of western Ukraine: types of form, kinds of carving, decorative motifs", "author": "Oleh Boliuk"},
       "author": "Олег Болюк",
       "year": null,
       "kind": "Article",
@@ -148,6 +149,7 @@
       "id": "wiki",
       "kind": "Wikipedia",
       "title": "Вибійка тканини",
+      "english": {"title": "Block printing on cloth"},
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D0%B1%D1%96%D0%B9%D0%BA%D0%B0_%D1%82%D0%BA%D0%B0%D0%BD%D0%B8%D0%BD%D0%B8",
@@ -159,6 +161,7 @@
     {
       "id": "early",
       "title": "Стародавнє мистецтво вибійки. Бойківські вибійкові спідниц з фондової збірки Івано-Франківського краєзнавчого музею",
+      "english": {"title": "The ancient art of block printing. Boiko printed skirts from the Ivano-Frankivsk Regional Museum of Local History"},
       "author": null,
       "year": null,
       "kind": "Museum",

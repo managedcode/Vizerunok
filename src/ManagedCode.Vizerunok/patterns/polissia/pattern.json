@@ -101,6 +101,7 @@
     {
       "id": "s1",
       "title": "Заволікання (Wikipedia)",
+      "english": {"title": "Zavolikannia, a woven-in stitch (Wikipedia)"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -113,6 +114,7 @@
     {
       "id": "s6",
       "title": "Волинський музейний вісник, с. 274",
+      "english": {"title": "Volyn Museum Herald, p. 274"},
       "author": null,
       "year": null,
       "kind": "Book",
@@ -125,6 +127,7 @@
     {
       "id": "early",
       "title": "Рівненська область, Сарненський район. Кін. ХІХ ст. | Музей Івана Гончара",
+      "english": {"title": "Rivne oblast, Sarny district. Late 19th century | Ivan Honchar Museum"},
       "author": null,
       "year": null,
       "kind": "Museum",
@@ -138,6 +141,7 @@
       "id": "object1",
       "kind": "Book",
       "title": "Музей Івана Гончара · КН-16415",
+      "english": {"title": "Ivan Honchar Museum · KN-16415"},
       "author": null,
       "year": null,
       "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf",
@@ -150,6 +154,7 @@
       "id": "object2",
       "kind": "Book",
       "title": "Музей Івана Гончара · КН-21988",
+      "english": {"title": "Ivan Honchar Museum · KN-21988"},
       "author": null,
       "year": null,
       "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_21988.pdf",

@@ -214,6 +214,7 @@
     {
       "id": "s3",
       "title": "Орнек (орнамент)",
+      "english": {"title": "Örnek (ornament)"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -226,6 +227,7 @@
     {
       "id": "early",
       "title": "Кисет. Нішан кисесі",
+      "english": {"title": "Pouch. Nişan kisesi | National Museum of the History of Ukraine", "author": "National Museum of the History of Ukraine"},
       "author": "Національний музей історії України",
       "year": null,
       "kind": "Museum",
@@ -239,6 +241,7 @@
       "id": "study",
       "kind": "Article",
       "title": "О. Савченко · Східний світ, 2025, № 2",
+      "english": {"title": "O. Savchenko · The World of the Orient, 2025, no. 2"},
       "author": null,
       "year": 2025,
       "url": "https://doi.org/10.15407/orientw2025.02.099",

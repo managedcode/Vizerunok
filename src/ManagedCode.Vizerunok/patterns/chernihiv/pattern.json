@@ -100,6 +100,7 @@
     {
       "id": "s1",
       "title": "Пискун, Горелько. Художньо-стилістичні особливості традиційної вишивки Чернігівщини (2021)",
+      "english": {"title": "Pyskun, Horelko. Artistic and stylistic features of traditional embroidery of the Chernihiv region (2021)"},
       "author": null,
       "year": 2021,
       "kind": "Article",
@@ -112,6 +113,7 @@
     {
       "id": "s3",
       "title": "Вирізування (Wikipedia)",
+      "english": {"title": "Vyrizuvannia, a cutwork technique (Wikipedia)"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -124,6 +126,7 @@
     {
       "id": "early",
       "title": "Чернігівська область, Ніжинський район. Кін. ХІХ ст. | Музей Івана Гончара",
+      "english": {"title": "Chernihiv oblast, Nizhyn district. Late 19th century | Ivan Honchar Museum"},
       "author": null,
       "year": null,
       "kind": "Museum",
@@ -137,6 +140,7 @@
       "id": "object1",
       "kind": "Book",
       "title": "Музей Івана Гончара · КН-12105",
+      "english": {"title": "Ivan Honchar Museum · KN-12105"},
       "author": null,
       "year": null,
       "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_12105.pdf",
@@ -149,6 +153,7 @@
       "id": "object2",
       "kind": "Book",
       "title": "Музей Івана Гончара · КН-366",
+      "english": {"title": "Ivan Honchar Museum · KN-366"},
       "author": null,
       "year": null,
       "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_366.pdf",
@@ -161,6 +166,7 @@
       "id": "object3",
       "kind": "Book",
       "title": "Музей Івана Гончара · КН-21318",
+      "english": {"title": "Ivan Honchar Museum · KN-21318"},
       "author": null,
       "year": null,
       "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_21318.pdf",

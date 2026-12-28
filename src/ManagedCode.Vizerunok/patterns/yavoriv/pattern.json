@@ -227,6 +227,7 @@
     {
       "id": "s1",
       "title": "Яворівська спадщина: народний розпис, забавка, вишивка, пиріг (ZAXID.NET)",
+      "english": {"title": "The heritage of Yavoriv: folk painting, toys, embroidery and pie (ZAXID.NET)"},
       "author": null,
       "year": null,
       "kind": "News",
@@ -239,6 +240,7 @@
     {
       "id": "s2",
       "title": "Яворівська забавка",
+      "english": {"title": "Yavoriv toy"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -251,6 +253,7 @@
     {
       "id": "s3",
       "title": "Яворівська іграшка: традиція, про яку знають у світі (Радіо Свобода)",
+      "english": {"title": "The Yavoriv toy: a tradition known around the world (Radio Svoboda)"},
       "author": null,
       "year": null,
       "kind": "News",
@@ -263,6 +266,7 @@
     {
       "id": "s4",
       "title": "Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024)",
+      "english": {"title": "National list of elements of the intangible cultural heritage of Ukraine (Ministry of Culture of Ukraine, July 2024)", "author": "Ministry of Culture of Ukraine"},
       "author": "Міністерство культури України",
       "year": 2024,
       "kind": "Register",
@@ -276,6 +280,7 @@
       "id": "paper",
       "kind": "Article",
       "title": "Л. Герус · Яворівська іграшка",
+      "english": {"title": "L. Herus · The Yavoriv toy"},
       "author": null,
       "year": 2022,
       "url": "https://nz.lviv.ua/archiv/2022-3/12.pdf",
@@ -288,6 +293,7 @@
       "id": "object1",
       "kind": "Article",
       "title": "Музей етнографії та художнього промислу · Л. Герус (2022) · Іл. 1 · с. 609",
+      "english": {"title": "Museum of Ethnography and Crafts, Lviv · L. Herus (2022) · fig. 1 · p. 609"},
       "author": null,
       "year": null,
       "url": "https://nz.lviv.ua/archiv/2022-3/12.pdf#page=2",
@@ -300,6 +306,7 @@
       "id": "object3",
       "kind": "Article",
       "title": "Музей етнографії та художнього промислу · Л. Герус (2022) · Іл. 6 · с. 612",
+      "english": {"title": "Museum of Ethnography and Crafts, Lviv · L. Herus (2022) · fig. 6 · p. 612"},
       "author": null,
       "year": null,
       "url": "https://nz.lviv.ua/archiv/2022-3/12.pdf#page=5",
@@ -312,6 +319,7 @@
       "id": "interview",
       "kind": "News",
       "title": "До Яворова по забавки",
+      "english": {"title": "To Yavoriv for toys"},
       "author": null,
       "year": 2020,
       "url": "https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html",

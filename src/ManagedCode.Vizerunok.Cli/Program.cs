@@ -75,7 +75,7 @@ internal static class Program
         var target = new Argument<string>("folder");
         var validate = new Command("validate", "Check one pattern folder or the entire catalogue") { folder };
         var preview = new Command("preview", "Write a tile, band and repeat with stories in both languages") { target };
-        var tables = new Command("tables", "Regenerate the two README tables from the catalogue");
+        var tables = new Command("tables", "Refresh both README tables and the English guide's source titles");
         validate.SetAction(result => Contributions.Run(validate.Name, result.GetValue(folder), stdout, stderr));
         preview.SetAction(result => Contributions.Run(preview.Name, result.GetRequiredValue(target), stdout, stderr));
         tables.SetAction(_ => Contributions.Run(tables.Name, null, stdout, stderr));

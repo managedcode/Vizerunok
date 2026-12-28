@@ -1,11 +1,12 @@
 using System.Net;
 using System.Text;
+using System.Text.RegularExpressions;
 using ManagedCode.Vizerunok.Color;
 using ManagedCode.Vizerunok.Drawing;
 
 namespace ManagedCode.Vizerunok.Cli;
 
-internal static class Contributions
+internal static partial class Contributions
 {
     internal static int Run(string action, string? folder, TextWriter output, TextWriter errors)
     {
@@ -38,6 +39,7 @@ internal static class Contributions
             var sorted = schools.OrderBy(s => s.Art.Order).ThenBy(s => s.Key, StringComparer.Ordinal).ToArray();
             Table("README.md", sorted, PatternLanguage.English);
             Table("README.uk.md", sorted, PatternLanguage.Ukrainian);
+            SourceTitles(sorted);
         }
         output.WriteLine($"{schools.Count(s => s.Group == PatternGroup.Historical)} historical, {schools.Count(s => s.Group == PatternGroup.Modern)} modern.");
         return 0;
@@ -110,6 +112,25 @@ internal static class Contributions
             File.WriteAllText(basename + ".en.txt", pattern.Explain(PatternLanguage.English));
         }
     }
+
+    private static void SourceTitles(School[] schools)
+    {
+        const string file = "docs/Schools.md";
+        var titles = new Dictionary<string, string>(StringComparer.Ordinal);
+        foreach (var source in schools.SelectMany(s => s.Bibliography))
+            titles[source.Url.OriginalString] = source.TitleIn(PatternLanguage.English);
+
+        // The guide has its own numbering and still cites some older editions.
+        var guide = SourceLink().Replace(File.ReadAllText(file), match =>
+        {
+            var url = match.Groups[2].Value;
+            return titles.TryGetValue(url, out var title) ? $"{match.Groups[1].Value}[{title}](<{url}>)" : match.Value;
+        });
+        File.WriteAllText(file, guide);
+    }
+
+    [GeneratedRegex(@"^(\d+\. )\[.*?\]\(<([^>]+)>\)", RegexOptions.Multiline)]
+    private static partial Regex SourceLink();
 
     private static void Table(string file, School[] schools, PatternLanguage language)
     {

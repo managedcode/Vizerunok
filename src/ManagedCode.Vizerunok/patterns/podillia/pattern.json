@@ -159,6 +159,7 @@
     {
       "id": "s1",
       "title": "Клембівська сорочка",
+      "english": {"title": "Klembivka shirt"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -171,6 +172,7 @@
     {
       "id": "s2",
       "title": "Подільська вишиванка",
+      "english": {"title": "Podillia vyshyvanka"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -183,6 +185,7 @@
     {
       "id": "s3",
       "title": "Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024)",
+      "english": {"title": "National list of elements of the intangible cultural heritage of Ukraine (Ministry of Culture of Ukraine, July 2024)", "author": "Ministry of Culture of Ukraine"},
       "author": "Міністерство культури України",
       "year": 2024,
       "kind": "Register",
@@ -195,6 +198,7 @@
     {
       "id": "early",
       "title": "Відомості про клембівських вишивальниць, с. 19",
+      "english": {"title": "Notes on the embroiderers of Klembivka, p. 19"},
       "author": null,
       "year": null,
       "kind": "Article",
@@ -208,6 +212,7 @@
       "id": "press",
       "kind": "News",
       "title": "Клембівська квітка",
+      "english": {"title": "The Klembivka flower"},
       "author": null,
       "year": null,
       "url": "https://www.ukrinform.ua/rubric-culture/3904533-klembivska-kvitka-edina-v-sviti-arhaicna-i-prekrasna.html",
@@ -220,6 +225,7 @@
       "id": "object1",
       "kind": "Museum",
       "title": "Музей Івана Гончара · КН-199",
+      "english": {"title": "Ivan Honchar Museum · KN-199"},
       "author": null,
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/2488",
@@ -232,6 +238,7 @@
       "id": "flower",
       "kind": "Museum",
       "title": "Колекція «Відкрита скриня» · Сорочка жіноча КВС0255",
+      "english": {"title": "Open Chest collection · Women’s shirt KVS0255"},
       "author": null,
       "year": null,
       "url": "https://kyiv.ua.museum-digital.org/object/1748",

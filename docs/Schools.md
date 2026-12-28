@@ -14,7 +14,7 @@
 
 The name selects a modern composition. It says nothing about ancestry. A transcription follows a particular object or plate. Some photographs resolve blocks of colour but leave individual stitches uncertain. The linked drawing file records the detail, credit and limits. An interpretation adapts a documented motif. Our layouts and screen colours are modern choices.
 
-The date gives the earliest evidence identified here. The entry may describe an earlier period than the particular drawing. Registration dates only record recognition. A collecting locality can differ from the workshop. Source titles are given as published. Numbers link to the evidence for each statement.
+The date gives the earliest evidence identified here. The entry may describe an earlier period than the particular drawing. Registration dates only record recognition. A collecting locality can differ from the workshop. The source lists give titles in English. Numbers link to the evidence for each statement.
 
 <a id="changes"></a>
 
@@ -63,11 +63,11 @@ Tetiana Pata taught at the decorative painting school. The heritage portal dates
 ### Sources
 
 1. [Petrykivka decorative painting (UNESCO ICH)](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>) — Heritage listing
-2. [Петриківський розпис (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>) — Overview and terminology
-3. [Історія петриківського декоративного розпису в колекції ДНІМ](<https://www.museum.dp.ua/uk/petrikovka/>) — The museum holds copies of wall paintings made in 1913.
-4. [Петриківський розпис · Автентична Україна](<https://authenticukraine.com.ua/blog/petrikivskij-rozpis>) — School opening in 1935
+2. [Petrykivka painting](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>) — Overview and terminology
+3. [The history of Petrykivka decorative painting in the collection of the Dnipro National Historical Museum](<https://www.museum.dp.ua/uk/petrikovka/>) — The museum holds copies of wall paintings made in 1913.
+4. [Petrykivka painting · Authentic Ukraine](<https://authenticukraine.com.ua/blog/petrikivskij-rozpis>) — School opening in 1935
 5. [Petrykivka painting · Internet Encyclopedia of Ukraine](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPetrykivkapainting.htm>) — School opening in 1936 and freehand brushwork
-6. [Петриківка 1913 року · petrykivka.org · Арк. 9/10 · 1913](<https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/>) — Flower from a running border
+6. [Petrykivka in 1913 · petrykivka.org · sheets 1–10 · 1913](<https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/>) — Flower from a running border
 
 <a id="krolevets"></a>
 
@@ -97,10 +97,10 @@ The 1765–1769 survey records 34 weaving households in the guild. Dated towels 
 
 ### Sources
 
-1. [Кролевецькі рушники (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>) — Overview and terminology
-2. [До питання про наукову атрибуцію колекції рушників Харківського історичного музею](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>) — Regional history and technique
-3. [Кролевецькі рушники. Історія, семантика, технологія](<https://cnt.sumy.ua/wp-content/uploads/krolevetski-rushnyky-2018-trytoriia.pdf>) — Edges on p. 8, guild on p. 15, dated towels on pp. 18–19, loom on p. 22
-4. [Музей Івана Гончара · Ivan Honchar Museum · КН-1424](<https://honchar.org.ua/collections/detail/1861>) — Krolevets towel, lozenge beside paired birds
+1. [Krolevets rushnyky](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>) — Overview and terminology
+2. [On the scholarly attribution of the rushnyk collection of the Kharkiv Historical Museum](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>) — Regional history and technique
+3. [Krolevets rushnyky. History, meaning, technique](<https://cnt.sumy.ua/wp-content/uploads/krolevetski-rushnyky-2018-trytoriia.pdf>) — Edges on p. 8, guild on p. 15, dated towels on pp. 18–19, loom on p. 22
+4. [Ivan Honchar Museum · KN-1424](<https://honchar.org.ua/collections/detail/1861>) — Krolevets towel, lozenge beside paired birds
 
 <a id="kosiv"></a>
 
@@ -131,11 +131,11 @@ The KNUKiM library illustrates a painted stove tile dated 1840. [3](<https://lib
 ### Sources
 
 1. [Tradition of Kosiv painted ceramics (UNESCO ICH)](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>) — Heritage listing
-2. [Косівська мальована кераміка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) — Overview and terminology
-3. [Косівська мальована кераміка. Наукова бібліотека КНУКіМ](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>) — Local practice and terminology
-4. [Косівські кахлі зі збірки Фіголів](<https://nz.lviv.ua/archiv/2012-4/18.pdf>) — Mid-19th-century tiles
-5. [Музей Івана Гончара · Ivan Honchar Museum · КН-2279](<https://honchar.org.ua/collections/detail/1938>) — Bowl, semicircle on rim
-6. [Музей Івана Гончара · Ivan Honchar Museum · КН-2599](<https://honchar.org.ua/collections/detail/2124>) — Bowl, three-part sprig
+2. [Kosiv painted ceramics](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) — Overview and terminology
+3. [Kosiv painted ceramics. Library of the Kyiv National University of Culture and Arts](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>) — Local practice and terminology
+4. [Kosiv stove tiles from the Fihol collection](<https://nz.lviv.ua/archiv/2012-4/18.pdf>) — Mid-19th-century tiles
+5. [Ivan Honchar Museum · KN-2279](<https://honchar.org.ua/collections/detail/1938>) — Bowl, semicircle on rim
+6. [Ivan Honchar Museum · KN-2599](<https://honchar.org.ua/collections/detail/2124>) — Bowl, three-part sprig
 
 <a id="hutsul"></a>
 
@@ -165,13 +165,13 @@ Shukhevych’s embroidery samples entered the National Museum in Lviv in 1912–
 
 ### Sources
 
-1. [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
-2. [Низь (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C>) — Overview and terminology
-3. [Гуцульський орнамент (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82>) — Overview and terminology
+1. [Ukrainian vyshyvanky: ornaments, symbols and regional features (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
+2. [Nyz, a counted-thread stitch](<https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C>) — Overview and terminology
+3. [Hutsul ornament](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82>) — Overview and terminology
 4. [Kosmach shirt, museum record (museum-digital Kyiv)](<https://kyiv.ua.museum-digital.org/object/3073>) — Objects and their decoration
-5. [Вбрання жіноче святкове. Гуцульщина | Музей Івана Гончара](<https://honchar.org.ua/collections/detail/3081>) — An early twentieth-century Hutsul embroidered shirt forms part of the museum ensemble.
-6. [Л. Собуцька · Збірка Володимира Шухевича](<https://nz.lviv.ua/archiv/2025-4/9.pdf>) — Exhibition of 1885 and museum acquisitions
-7. [Музей Івана Гончара · Ivan Honchar Museum · КН-444 · с. 14](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_444.pdf#page=14>) — Woman’s shoulder inset, red and green pair
+5. [Women’s festive dress. Hutsul region | Ivan Honchar Museum](<https://honchar.org.ua/collections/detail/3081>) — An early twentieth-century Hutsul embroidered shirt forms part of the museum ensemble.
+6. [L. Sobutska · The collection of Volodymyr Shukhevych](<https://nz.lviv.ua/archiv/2025-4/9.pdf>) — Exhibition of 1885 and museum acquisitions
+7. [Ivan Honchar Museum · KN-444 · p. 14](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_444.pdf#page=14>) — Woman’s shoulder inset, red and green pair
 
 <a id="trypillia"></a>
 
@@ -202,10 +202,10 @@ The village of Trypillia in Kyiv oblast gave the culture its name. All five shap
 ### Sources
 
 1. [Trypillia culture (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm>) — Historical and regional context
-2. [Я. Яковишина. Розписний орнамент керамічного посуду Заліщицької групи Трипілля (2012)](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>) — Regional history and technique
-3. [Трипільська культура (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0>) — Overview and terminology
-4. [Т. Ткачук · Контакти енеолітичних культур та їх локальних груп](<https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4>) — Zalishchyky group chronology
-5. [Я. Яковишина · МДАПВ 16 (2012) · Табл. 8 · II.3 · с. 133](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11>) — Painted vessel, plate element
+2. [Ya. Yakovyshyna. Painted ornament on pottery of the Zalishchyky group of Trypillia (2012)](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>) — Regional history and technique
+3. [Trypillia culture](<https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0>) — Overview and terminology
+4. [T. Tkachuk · Contacts between Eneolithic cultures and their local groups](<https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4>) — Zalishchyky group chronology
+5. [Ya. Yakovyshyna · MDAPV 16 (2012) · plate 8 · II.3 · p. 133](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11>) — Painted vessel, plate element
 
 <a id="podillia"></a>
 
@@ -235,12 +235,12 @@ Ukrinform attributes an account of Klembivka embroiderers preparing for the Chic
 
 ### Sources
 
-1. [Клембівська сорочка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0>) — Overview and terminology
-2. [Подільська вишиванка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0>) — Overview and terminology
-3. [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=8>) — Heritage listing, p. 8 (2024)
-4. [Відомості про клембівських вишивальниць, с. 19](<https://files.znu.edu.ua/files/Bibliobooks/Inshi84/0064555.pdf#page=19>) — Published discussion of the 1892 report on Klembivka
-5. [Клембівська квітка](<https://www.ukrinform.ua/rubric-culture/3904533-klembivska-kvitka-edina-v-sviti-arhaicna-i-prekrasna.html>) — Retrospective account of the Chicago exhibition
-6. [Музей Івана Гончара · Ivan Honchar Museum · КН-199](<https://honchar.org.ua/collections/detail/2488>) — Man’s wedding shirt, central chest strip, yellow bridge
+1. [Klembivka shirt](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0>) — Overview and terminology
+2. [Podillia vyshyvanka](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0>) — Overview and terminology
+3. [National list of elements of the intangible cultural heritage of Ukraine (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=8>) — Heritage listing, p. 8 (2024)
+4. [Notes on the embroiderers of Klembivka, p. 19](<https://files.znu.edu.ua/files/Bibliobooks/Inshi84/0064555.pdf#page=19>) — Published discussion of the 1892 report on Klembivka
+5. [The Klembivka flower](<https://www.ukrinform.ua/rubric-culture/3904533-klembivska-kvitka-edina-v-sviti-arhaicna-i-prekrasna.html>) — Retrospective account of the Chicago exhibition
+6. [Ivan Honchar Museum · KN-199](<https://honchar.org.ua/collections/detail/2488>) — Man’s wedding shirt, central chest strip, yellow bridge
 
 <a id="ornek"></a>
 
@@ -272,9 +272,9 @@ After her return to Crimea, Zuleikha Bekirova (1913–1999) taught a first group
 
 1. [Ornek, a Crimean Tatar ornament and knowledge about it (UNESCO ICH)](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>) — Heritage listing
 2. [What is Ornek? (ornek-crimea.com)](<https://www.ornek-crimea.com/about-ornek-en>) — Local practice and terminology
-3. [Орнек (орнамент) (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BD%D0%B5%D0%BA_(%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82)>) — Overview and terminology
-4. [Кисет. Нішан кисесі](<https://www.nmiu.org/exhibits/museum/landmarks/1476>) — A velvet pouch from Crimea bears embroidered Örnek on both faces. The museum dates it to 1800–1900.
-5. [О. Савченко · Східний світ, 2025, № 2](<https://doi.org/10.15407/orientw2025.02.099>) — Embroidered pouches in the National Museum
+3. [Örnek (ornament)](<https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BD%D0%B5%D0%BA_(%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82)>) — Overview and terminology
+4. [Pouch. Nişan kisesi | National Museum of the History of Ukraine](<https://www.nmiu.org/exhibits/museum/landmarks/1476>) — A velvet pouch from Crimea bears embroidered Örnek on both faces. The museum dates it to 1800–1900.
+5. [O. Savchenko · The World of the Orient, 2025, no. 2](<https://doi.org/10.15407/orientw2025.02.099>) — Embroidered pouches in the National Museum
 
 <a id="boiko"></a>
 
@@ -304,10 +304,10 @@ In the Boiko villages of the Rozhniativ and Dolyna areas, geometric designs in h
 
 ### Sources
 
-1. [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
-2. [Л. Семчук. Вишивка в народному одязі Рожнятівщини та Долинщини (Народознавчі зошити, 2009)](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>) — Regional history and technique
-3. [Музей Івана Гончара · Ivan Honchar Museum · КН-14819](<https://honchar.org.ua/collections/detail/3297>) — Woman’s shirtfront, triangle at side band
-4. [Бойки (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9%D0%BA%D0%B8>) — Further reading
+1. [Ukrainian vyshyvanky: ornaments, symbols and regional features (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
+2. [L. Semchuk. Embroidery in the folk dress of the Rozhniativ and Dolyna areas (The Ethnology Notebooks, 2009)](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>) — Regional history and technique
+3. [Ivan Honchar Museum · KN-14819](<https://honchar.org.ua/collections/detail/3297>) — Woman’s shirtfront, triangle at side band
+4. [Boikos](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9%D0%BA%D0%B8>) — Further reading
 
 <a id="yavoriv"></a>
 
@@ -337,14 +337,14 @@ A toy-making school opened in Yavoriv in 1896. [5](<https://nz.lviv.ua/archiv/20
 
 ### Sources
 
-1. [Яворівська спадщина: народний розпис, забавка, вишивка, пиріг (ZAXID.NET)](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>) — Local practice and makers
-2. [Яворівська забавка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0>) — Overview and terminology
-3. [Яворівська іграшка: традиція, про яку знають у світі (Radio Svoboda)](<https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html>) — Local practice and makers
-4. [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=10>) — Heritage listing, p. 10 (2024)
-5. [Л. Герус · Яворівська іграшка](<https://nz.lviv.ua/archiv/2022-3/12.pdf>) — Painted horse and cart, figs. 1–2. School history.
-6. [МЕХП · Л. Герус (2022) · Іл. 1 · с. 609](<https://nz.lviv.ua/archiv/2022-3/12.pdf#page=2>) — Toy horse, row of strokes
-7. [МЕХП · Л. Герус (2022) · Іл. 6 · с. 612](<https://nz.lviv.ua/archiv/2022-3/12.pdf#page=5>) — Toy cart, two-tone strip
-8. [До Яворова по забавки](<https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html>) — Ukrinform interview on the willow painting style and colours
+1. [The heritage of Yavoriv: folk painting, toys, embroidery and pie (ZAXID.NET)](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>) — Local practice and makers
+2. [Yavoriv toy](<https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0>) — Overview and terminology
+3. [The Yavoriv toy: a tradition known around the world (Radio Svoboda)](<https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html>) — Local practice and makers
+4. [National list of elements of the intangible cultural heritage of Ukraine (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=10>) — Heritage listing, p. 10 (2024)
+5. [L. Herus · The Yavoriv toy](<https://nz.lviv.ua/archiv/2022-3/12.pdf>) — Painted horse and cart, figs. 1–2. School history.
+6. [Museum of Ethnography and Crafts, Lviv · L. Herus (2022) · fig. 1 · p. 609](<https://nz.lviv.ua/archiv/2022-3/12.pdf#page=2>) — Toy horse, row of strokes
+7. [Museum of Ethnography and Crafts, Lviv · L. Herus (2022) · fig. 6 · p. 612](<https://nz.lviv.ua/archiv/2022-3/12.pdf#page=5>) — Toy cart, two-tone strip
+8. [To Yavoriv for toys](<https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html>) — Ukrinform interview on the willow painting style and colours
 
 <a id="volyn"></a>
 
@@ -374,10 +374,10 @@ The eight-pointed star is called zvizda or vitriak. Nataliia Bendiuk illustrates
 
 ### Sources
 
-1. [Н. Бендюк. Квіткова символіка у декоративно-ужитковому мистецтві Волині (Острозький краєзнавчий збірник)](<https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf>) — The star on the Hoshcha shirt and the 1912 cuff
-2. [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
-3. [Волинський стрій (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9>) — Overview and terminology
-4. [Музей Івана Гончара · Ivan Honchar Museum · КН-6560](<https://honchar.org.ua/collections/detail/3215>) — Man’s shirt, red figure on the chest
+1. [N. Bendiuk. Flower symbolism in the decorative and applied art of Volyn (Ostroh Local History Collection)](<https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf>) — The star on the Hoshcha shirt and the 1912 cuff
+2. [Ukrainian vyshyvanky: ornaments, symbols and regional features (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
+3. [Volyn folk dress](<https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9>) — Overview and terminology
+4. [Ivan Honchar Museum · KN-6560](<https://honchar.org.ua/collections/detail/3215>) — Man’s shirt, red figure on the chest
 
 <a id="borshchiv"></a>
 
@@ -407,13 +407,13 @@ The Borshchiv museum collection includes a late 19th-century shirt from Horoshov
 
 ### Sources
 
-1. [Борщівська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Overview and terminology
-2. [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
-3. [Борщівська вишиванка · Радіо Свобода](<https://www.radiosvoboda.org/a/festyval-borshchivska-vyshyvanka/29481976.html>) — Museum collection, Horoshova shirt
-4. [Музей Івана Гончара · Ivan Honchar Museum · КН-10417 · с. 15](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15>) — Man’s lower sleeve, purple figure
-5. [Музей Івана Гончара · Ivan Honchar Museum · КН-10417 · с. 18](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=18>) — Blue unit on the shirtfront
-6. [Історія вишиванки. Коли чорне — не тільки журба](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>) — Ukrinform interviews Ternopil museum staff about shirts from Kryvche and black wool
-7. [Національний перелік · 024н.к.с.](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=7>) — Borshchiv communities, entry 024, p. 7 (2024)
+1. [Borshchiv embroidery](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Overview and terminology
+2. [Ukrainian vyshyvanky: ornaments, symbols and regional features (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
+3. [The Borshchiv vyshyvanka · Radio Svoboda](<https://www.radiosvoboda.org/a/festyval-borshchivska-vyshyvanka/29481976.html>) — Museum collection, Horoshova shirt
+4. [Ivan Honchar Museum · KN-10417 · p. 15](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15>) — Man’s lower sleeve, purple figure
+5. [Ivan Honchar Museum · KN-10417 · p. 18](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=18>) — Blue unit on the shirtfront
+6. [The story of the vyshyvanka. When black means more than sorrow](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>) — Ukrinform interviews Ternopil museum staff about shirts from Kryvche and black wool
+7. [National list of intangible cultural heritage · no. 024](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=7>) — Borshchiv communities, entry 024, p. 7 (2024)
 
 <a id="opishnia"></a>
 
@@ -443,11 +443,11 @@ The museum preserves painted bowls from Opishnia. The scroll here follows the ba
 
 ### Sources
 
-1. [Опішнянська кераміка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) — Overview and terminology
-2. [Opishnia decorative ceramics (Wikipedia)](<https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics>) — Overview and terminology
-3. [Миска | Музей Івана Гончара](<https://honchar.org.ua/collections/detail/2086>) — A museum bowl from Opishnia dates to the late nineteenth or early twentieth century.
-4. [Музей Івана Гончара · Ivan Honchar Museum · КН-15556](<https://honchar.org.ua/collections/detail/1534>) — Bowl, scroll along band
-5. [Музей Івана Гончара · Ivan Honchar Museum · КН-2281](<https://honchar.org.ua/collections/detail/2264>) — Bowl, central flower
+1. [Opishnia ceramics](<https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) — Overview and terminology
+2. [Opishnia decorative ceramics](<https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics>) — Overview and terminology
+3. [Bowl | Ivan Honchar Museum](<https://honchar.org.ua/collections/detail/2086>) — A museum bowl from Opishnia dates to the late nineteenth or early twentieth century.
+4. [Ivan Honchar Museum · KN-15556](<https://honchar.org.ua/collections/detail/1534>) — Bowl, scroll along band
+5. [Ivan Honchar Museum · KN-2281](<https://honchar.org.ua/collections/detail/2264>) — Bowl, central flower
 
 <a id="polissia"></a>
 
@@ -477,10 +477,10 @@ Counted stitches give the cloth a woven appearance. [4](<https://baza.honchar.or
 
 ### Sources
 
-1. [Заволікання (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F>) — Overview and terminology
-2. [Волинський музейний вісник, с. 274](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>) — History and examples
-3. [Рівненська область, Сарненський район. Кін. ХІХ ст. | Музей Івана Гончара](<https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163>) — A shirt from Hlynne dates to the late nineteenth century.
-4. [Музей Івана Гончара · Ivan Honchar Museum · КН-16415 · с. 9](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf#page=9>) — Woman’s shirt, upper shoulder figure
+1. [Zavolikannia, a woven-in stitch (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F>) — Overview and terminology
+2. [Volyn Museum Herald, p. 274](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>) — History and examples
+3. [Rivne oblast, Sarny district. Late 19th century | Ivan Honchar Museum](<https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163>) — A shirt from Hlynne dates to the late nineteenth century.
+4. [Ivan Honchar Museum · KN-16415 · p. 9](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf#page=9>) — Woman’s shirt, upper shoulder figure
 
 <a id="vytynanka"></a>
 
@@ -510,11 +510,11 @@ Village families decorated their homes with paper cutouts in the 19th century. [
 
 ### Sources
 
-1. [Витинанка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0>) — Overview and terminology
-2. [З. Косицька. Петриківка – давній осередок витинанки в Україні (Studia Ucrainica Varsoviensia 9)](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>) — Regional history and technique
-3. [З історії подільської витинанки](<https://vocnt.org.ua/statti/vitinanka_kosakivskiy>) — Paper cutouts from western Podillia were shown in Ternopil in 1887.
-4. [Витинанка · Енциклопедія Сучасної України](<https://esu.com.ua/article-34221>) — Domestic cut paper and regional centres
-5. [Л. Собуцька · Збірка Володимира Шухевича](<https://nz.lviv.ua/archiv/2025-4/9.pdf>) — Cut paper at the 1912 exhibition and in Lviv collections
+1. [Vytynanka](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0>) — Overview and terminology
+2. [Z. Kosytska. Petrykivka, an old centre of vytynanka in Ukraine (Studia Ucrainica Varsoviensia 9)](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>) — Regional history and technique
+3. [From the history of the Podillia vytynanka](<https://vocnt.org.ua/statti/vitinanka_kosakivskiy>) — Paper cutouts from western Podillia were shown in Ternopil in 1887.
+4. [Vytynanka · Encyclopedia of Modern Ukraine](<https://esu.com.ua/article-34221>) — Domestic cut paper and regional centres
+5. [L. Sobutska · The collection of Volodymyr Shukhevych](<https://nz.lviv.ua/archiv/2025-4/9.pdf>) — Cut paper at the 1912 exhibition and in Lviv collections
 
 <a id="chernihiv"></a>
 
@@ -544,10 +544,10 @@ Geometric embroidery predominated on shirts before the early 20th century, when 
 
 ### Sources
 
-1. [Пискун, Горелько. Художньо-стилістичні особливості традиційної вишивки Чернігівщини (2021)](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>) — Regional history and technique
-2. [Вирізування (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%80%D1%96%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F>) — Overview and terminology
-3. [Чернігівська область, Ніжинський район. Кін. ХІХ ст. | Музей Івана Гончара](<https://honchar.org.ua/to-learn/sorochka-zhinocha-dodilna-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-u-zirky-kin-i86>) — A shirt from Baturyn dates to the end of the nineteenth century.
-4. [Музей Івана Гончара · Ivan Honchar Museum · КН-12105 · с. 9](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_12105.pdf#page=9>) — Woman’s sleeve, upper band
+1. [Pyskun, Horelko. Artistic and stylistic features of traditional embroidery of the Chernihiv region (2021)](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>) — Regional history and technique
+2. [Vyrizuvannia, a cutwork technique (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%80%D1%96%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F>) — Overview and terminology
+3. [Chernihiv oblast, Nizhyn district. Late 19th century | Ivan Honchar Museum](<https://honchar.org.ua/to-learn/sorochka-zhinocha-dodilna-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-u-zirky-kin-i86>) — A shirt from Baturyn dates to the end of the nineteenth century.
+4. [Ivan Honchar Museum · KN-12105 · p. 9](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_12105.pdf#page=9>) — Woman’s sleeve, upper band
 
 <a id="poltava"></a>
 
@@ -577,12 +577,12 @@ The library dates the Reshetylivka workshop to 1905. The historic shirt cited he
 
 ### Sources
 
-1. [Решетилівська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Overview and terminology
-2. [М. Кондратенко, В. Титаренко. З історії вишивки «білим по білому» на Полтавщині (Педагогічні науки, 2023)](<https://web.archive.org/web/20240913114540/http://pednauki.pnpu.edu.ua/article/download/289406/282963/668010>) — Regional history and technique
-3. [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3>) — Heritage listing, p. 3 (2024)
-4. [Сорочка вишита жіноча | Музей Івана Гончара](<https://honchar.org.ua/collections/detail/3195>) — The museum records white thread on a Poltava shirt from the first half of the twentieth century.
-5. [Національна історична бібліотека України · Решетилівка](<https://nibu.kyiv.ua/exhibitions/646/>) — Embroidery workshop and whitework techniques
-6. [Білим по білому · ВУЕ](<https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83>) — Stitches and geometric motifs (encyclopedia)
+1. [Reshetylivka embroidery](<https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Overview and terminology
+2. [M. Kondratenko, V. Tytarenko. From the history of white-on-white embroidery in the Poltava region (Pedagogical Sciences, 2023)](<https://web.archive.org/web/20240913114540/http://pednauki.pnpu.edu.ua/article/download/289406/282963/668010>) — Regional history and technique
+3. [National list of elements of the intangible cultural heritage of Ukraine (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3>) — Heritage listing, p. 3 (2024)
+4. [Embroidered women’s shirt | Ivan Honchar Museum](<https://honchar.org.ua/collections/detail/3195>) — The museum records white thread on a Poltava shirt from the first half of the twentieth century.
+5. [National Historical Library of Ukraine · Reshetylivka](<https://nibu.kyiv.ua/exhibitions/646/>) — Embroidery workshop and whitework techniques
+6. [White on white · Great Ukrainian Encyclopedia](<https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83>) — Stitches and geometric motifs (encyclopedia)
 
 <a id="bubnivka"></a>
 
@@ -612,13 +612,13 @@ Brothers Yakym and Yakiv Herasymenko made Bubnivka bowls famous far beyond the v
 
 ### Sources
 
-1. [Бубнівська кераміка: від ремесла до мистецтва (Ukrinform)](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>) — Local practice and makers
-2. [Бубнівська кераміка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) — Overview and terminology
-3. [Від витоків до сьогодення — Вінницький обласний краєзнавчий музей](<https://museum.vinnytsia.ua/exhibitions/2021/from-origin-to-present>) — The museum traces the pottery tradition to the middle of the nineteenth century.
-4. [Бубнівська кераміка · ВУЕ](<https://vue.gov.ua/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) — Traditional elements and painted pottery (encyclopedia)
-5. [Герасименки · ЕСУ](<https://esu.com.ua/article-29186>) — Bubnivka potters
-6. [Музей Івана Гончара · Ivan Honchar Museum · КН-25968](<https://honchar.org.ua/collections/detail/2217>) — Bowl, group of cream strokes
-7. [Музей Івана Гончара · Ivan Honchar Museum · КН-2285](<https://honchar.org.ua/collections/detail/1898>) — Shallow bowl, green wave
+1. [Bubnivka ceramics: from craft to art (Ukrinform)](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>) — Local practice and makers
+2. [Bubnivka ceramics](<https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) — Overview and terminology
+3. [From the beginnings to the present. Vinnytsia Regional Museum of Local History](<https://museum.vinnytsia.ua/exhibitions/2021/from-origin-to-present>) — The museum traces the pottery tradition to the middle of the nineteenth century.
+4. [Bubnivka ceramics · Great Ukrainian Encyclopedia](<https://vue.gov.ua/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) — Traditional elements and painted pottery (encyclopedia)
+5. [The Herasymenko family · Encyclopedia of Modern Ukraine](<https://esu.com.ua/article-29186>) — Bubnivka potters
+6. [Ivan Honchar Museum · KN-25968](<https://honchar.org.ua/collections/detail/2217>) — Bowl, group of cream strokes
+7. [Ivan Honchar Museum · KN-2285](<https://honchar.org.ua/collections/detail/1898>) — Shallow bowl, green wave
 
 <a id="kylym"></a>
 
@@ -649,10 +649,10 @@ Reshetylivka carpets with plant motifs joined the national heritage list in 2018
 ### Sources
 
 1. [Kilim weaving (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>) — Historical and regional context
-2. [Є. Харковина. Мистецтво килимарства Полтавщини XVIII – початку XXI століть в художній культурі України (dissertation)](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>) — Regional history and technique
-3. [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3>) — Heritage listing, p. 3 (2024)
-4. [Національний перелік елементів нематеріальної культурної спадщини України](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=3>) — Heritage listing, p. 3 (2026)
-5. [Решетилівське килимарство (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B5_%D0%BA%D0%B8%D0%BB%D0%B8%D0%BC%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE>) — Further reading
+2. [Ye. Kharkovyna. The art of carpet weaving in the Poltava region from the 18th to the early 21st century in the artistic culture of Ukraine (dissertation)](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>) — Regional history and technique
+3. [National list of elements of the intangible cultural heritage of Ukraine (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3>) — Heritage listing, p. 3 (2024)
+4. [National list of elements of the intangible cultural heritage of Ukraine](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=3>) — Heritage listing, p. 3 (2026)
+5. [Reshetylivka carpet weaving](<https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B5_%D0%BA%D0%B8%D0%BB%D0%B8%D0%BC%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE>) — Further reading
 
 <a id="lemko"></a>
 
@@ -682,14 +682,14 @@ The museum dates the Chornoriky examples to 1913 and the Lukavytsia example to 1
 
 ### Sources
 
-1. [Лемківська писанка: просто, швидко і стильно (Ukrinform)](<https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html>) — Local practice and makers
+1. [The Lemko pysanka: simple, quick and stylish (Ukrinform)](<https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html>) — Local practice and makers
 2. [Lemko pysanky (pysanky.info)](<https://pysanky.info/Lemko/Pysanky.html>) — Local practice and terminology
-3. [Г. Івашків · Народознавчі зошити 5](<https://nz.lviv.ua/archiv/2024-5/24.pdf>) — Lemko pin work and ground colours, pp. 11 and 18 of PDF
-4. [МЕХП · Сторожі Великі](<https://www.pysanka.org.ua/pysanka/p-021.html>) — Stylus work in 1911
-5. [МЕХП НАН України · Lviv · ЕП 59145](<https://www.pysanka.org.ua/pysanka/p-001.html>) — Pysanka, cross
-6. [МЕХП НАН України · Lviv · ЕП 59173](<https://www.pysanka.org.ua/pysanka/p-003.html>) — Pysanka, radiating marks
-7. [МЕХП НАН України · Lviv · ЕП 59157](<https://www.pysanka.org.ua/pysanka/p-132.html>) — Pysanka, upper rosette
-8. [Лемківщина (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BC%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0>) — Further reading
+3. [H. Ivashkiv · The Ethnology Notebooks 5](<https://nz.lviv.ua/archiv/2024-5/24.pdf>) — Lemko pin work and ground colours, pp. 11 and 18 of PDF
+4. [Museum of Ethnography and Crafts, Lviv · Storozhi Velyki](<https://www.pysanka.org.ua/pysanka/p-021.html>) — Stylus work in 1911
+5. [Museum of Ethnography and Crafts, Lviv · EP 59145](<https://www.pysanka.org.ua/pysanka/p-001.html>) — Pysanka, cross
+6. [Museum of Ethnography and Crafts, Lviv · EP 59173](<https://www.pysanka.org.ua/pysanka/p-003.html>) — Pysanka, radiating marks
+7. [Museum of Ethnography and Crafts, Lviv · EP 59157](<https://www.pysanka.org.ua/pysanka/p-132.html>) — Pysanka, upper rosette
+8. [Lemko region](<https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BC%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0>) — Further reading
 
 <a id="horodok"></a>
 
@@ -719,10 +719,10 @@ Rows of "moons" can be seen on shirts in photographs from a Ternopil exhibition 
 
 ### Sources
 
-1. [Т. Куцир. Городоцький осередок народної вишивки: історія, сучасний стан, перспективи розвитку (Народознавчі зошити, 2020)](<https://nz.lviv.ua/archiv/2020-4/6.pdf>) — Regional history and technique
-2. [Городоцький шов (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%88%D0%BE%D0%B2>) — Overview and terminology
-3. [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=33>) — Heritage listing, p. 33 (2024)
-4. [МЕХП · Т. Куцир (2020) · ЕП 2566 · іл. 7 · с. 802](<https://nz.lviv.ua/archiv/2020-4/6.pdf#page=6>) — Woman’s shoulder inset, small flower beside the wavy stem
+1. [T. Kutsyr. The Horodok centre of folk embroidery: history, present state and prospects (The Ethnology Notebooks, 2020)](<https://nz.lviv.ua/archiv/2020-4/6.pdf>) — Regional history and technique
+2. [Horodok stitch](<https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%88%D0%BE%D0%B2>) — Overview and terminology
+3. [National list of elements of the intangible cultural heritage of Ukraine (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=33>) — Heritage listing, p. 33 (2024)
+4. [Museum of Ethnography and Crafts, Lviv · T. Kutsyr (2020) · EP 2566 · fig. 7 · p. 802](<https://nz.lviv.ua/archiv/2020-4/6.pdf#page=6>) — Woman’s shoulder inset, small flower beside the wavy stem
 
 <a id="lizhnyk"></a>
 
@@ -752,9 +752,9 @@ Yavoriv weavers began making patterned blankets in the late 19th and early 20th 
 
 ### Sources
 
-1. [О. Никорак. Традиції українського народного ліжникарства в творчості сучасних мистців (Народознавчі зошити, 2018)](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) — Regional history and technique
-2. [Ліжник (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>) — Overview and terminology
-3. [Гуцульські ліжники, які пасують до зимових свят (Ukrinform)](<https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html>) — Local practice and makers
+1. [O. Nykorak. Traditions of Ukrainian folk lizhnyk weaving in the work of present-day artists (The Ethnology Notebooks, 2018)](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) — Regional history and technique
+2. [Lizhnyk](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>) — Overview and terminology
+3. [Hutsul lizhnyky for the winter holidays (Ukrinform)](<https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html>) — Local practice and makers
 
 <a id="ikanycha"></a>
 
@@ -784,11 +784,11 @@ According to the museum researcher interviewed by Ukrinform, nearly 500 eggs wer
 
 ### Sources
 
-1. [Іканича | Маріупольська писанка](<https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515>) — Objects and their decoration
-2. [«Іканича» – відроджена писанка маріупольських греків](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>) — Local practice and makers
-3. [Маріупольський краєзнавчий музей · картка № 126 · Укрінформ](<https://static.ukrinform.com/photos/2026_04/1775051983-716.jpg>) — Photograph of the 1928 sketch record
-4. [Маріупольський краєзнавчий музей · група карток · Укрінформ](<https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg>) — Photograph of the 1928 sketch record
-5. [Писанка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0>) — Further reading
+1. [Ikanycha | Mariupol Pysanka](<https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515>) — Objects and their decoration
+2. [Ikanycha, the revived pysanka of the Mariupol Greeks](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>) — Local practice and makers
+3. [Mariupol Museum of Local History · card no. 126 · Ukrinform](<https://static.ukrinform.com/photos/2026_04/1775051983-716.jpg>) — Photograph of the 1928 sketch record
+4. [Mariupol Museum of Local History · group of cards · Ukrinform](<https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg>) — Photograph of the 1928 sketch record
+5. [Pysanka](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0>) — Further reading
 
 <a id="kryvulka"></a>
 
@@ -818,11 +818,11 @@ After deportation Lemko communities in Ternopil and Lviv oblasts kept the craft 
 
 ### Sources
 
-1. [Департамент культури та туризму Тернопільської ОВА. Кривулька](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>) — Local practice and terminology
-2. [Музейний комплекс «Лемківське село»](<https://lemkovillage.org.ua/>) — Objects and their decoration
-3. [Національний перелік елементів нематеріальної культурної спадщини України](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=27>) — Heritage listing, p. 27 (2026)
-4. [Лемківська «кривулька» («крайча», «криза», «силянка», «королька») До 80-ї річниці початку депортації… 975](<https://nz.lviv.ua/archiv/2024-4/26.pdf#page=3>) — At the turn of the twentieth century linen began to replace horsehair in the collars.
-5. [Ґердан (Wikipedia)](<https://uk.wikipedia.org/wiki/%D2%90%D0%B5%D1%80%D0%B4%D0%B0%D0%BD>) — Further reading
+1. [Department of Culture and Tourism, Ternopil Regional Military Administration. Kryvulka](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>) — Local practice and terminology
+2. [Museum complex “Lemko Village”](<https://lemkovillage.org.ua/>) — Objects and their decoration
+3. [National list of elements of the intangible cultural heritage of Ukraine](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=27>) — Heritage listing, p. 27 (2026)
+4. [The Lemko kryvulka (kraicha, kryza, sylianka, korolka). For the 80th anniversary of the start of the deportation… 975](<https://nz.lviv.ua/archiv/2024-4/26.pdf#page=3>) — At the turn of the twentieth century linen began to replace horsehair in the collars.
+5. [Gerdan](<https://uk.wikipedia.org/wiki/%D2%90%D0%B5%D1%80%D0%B4%D0%B0%D0%BD>) — Further reading
 
 <a id="rizba"></a>
 
@@ -852,11 +852,11 @@ To lay out a ruzha, a carver draws a circle with a compass and divides it into f
 
 ### Sources
 
-1. [Дмитро Скільський. Технічні прийоми художньої обробки деревини](<https://nz.lviv.ua/archiv/2012-1/13.pdf>) — Regional history and technique
-2. [Відтепер традиція гуцульського художнього дереворізьблення серед Національного переліку елементів нематеріальної культурної спадщини України](<https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy>) — Local practice and makers
-3. [Ю. Юсипчук · Різьблення та металірство](<https://nz.lviv.ua/archiv/2018-5/13.pdf>) — Carving in the first half of the 19th century
-4. [Музей народного мистецтва Гуцульщини та Покуття · Дерево](<https://kolomyya.org/museum/wood.htm>) — Carved objects from the Kosiv area
-5. [Шкрібляки (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A8%D0%BA%D1%80%D1%96%D0%B1%D0%BB%D1%8F%D0%BA%D0%B8>) — Further reading
+1. [Dmytro Skilskyi. Techniques of artistic woodworking](<https://nz.lviv.ua/archiv/2012-1/13.pdf>) — Regional history and technique
+2. [Hutsul artistic wood carving is now on the national list of elements of the intangible cultural heritage of Ukraine](<https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy>) — Local practice and makers
+3. [Yu. Yusypchuk · Carving and metalwork](<https://nz.lviv.ua/archiv/2018-5/13.pdf>) — Carving in the first half of the 19th century
+4. [Museum of Folk Art of Hutsulshchyna and Pokuttia · Wood](<https://kolomyya.org/museum/wood.htm>) — Carved objects from the Kosiv area
+5. [The Shkribliak family](<https://uk.wikipedia.org/wiki/%D0%A8%D0%BA%D1%80%D1%96%D0%B1%D0%BB%D1%8F%D0%BA%D0%B8>) — Further reading
 
 <a id="mosiazh"></a>
 
@@ -886,11 +886,11 @@ Some clasps on Hutsul necklaces measure seven centimetres across. [1](<https://n
 
 ### Sources
 
-1. [Гуцульські прикраси. Коломийський музей народного мистецтва Гуцульщини і Покуття](<https://ntp.kolomyya.org/museum/publications/05.htm>) — Objects and their decoration
-2. [Традицію мосяжництва Гуцульщини внесли до нематеріальної культурної спадщини](<https://zaxid.net/traditsiyu_mosyazhnitstva_gutsulshhini_vnesli_do_nematerialnoyi_kulturnoyi_spadshhini_n1613629>) — Local practice and makers
-3. [Мосяжництво. Енциклопедія Сучасної України](<https://esu.com.ua/article-69400>) — Regional history and technique
-4. [Різьблення та металірство на Гуцульщині у першій половині ХІХ століття](<https://lib-repo.pnu.edu.ua/bitstream/123456789/15520/1/%E2%84%965%20%D0%AE%D1%81%D0%B8%D0%BF%D1%87%D1%83%D0%BA%20%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BE%D0%B7%D0%BD%D0%B0%D0%B2%D1%87%D1%96%20%D0%B7%D0%BE%D1%88%D0%B8%D1%82%D0%B8.pdf#page=6>) — A study of Hutsul metalwork covers necklaces in the first half of the nineteenth century.
-5. [Мосяжництво (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%8F%D0%B6%D0%BD%D0%B8%D1%86%D1%82%D0%B2%D0%BE>) — Further reading
+1. [Hutsul jewellery. Kolomyia Museum of Folk Art of Hutsulshchyna and Pokuttia](<https://ntp.kolomyya.org/museum/publications/05.htm>) — Objects and their decoration
+2. [Hutsul brasswork joins the intangible cultural heritage list](<https://zaxid.net/traditsiyu_mosyazhnitstva_gutsulshhini_vnesli_do_nematerialnoyi_kulturnoyi_spadshhini_n1613629>) — Local practice and makers
+3. [Brasswork. Encyclopedia of Modern Ukraine](<https://esu.com.ua/article-69400>) — Regional history and technique
+4. [Carving and metalwork in the Hutsul region in the first half of the 19th century](<https://lib-repo.pnu.edu.ua/bitstream/123456789/15520/1/%E2%84%965%20%D0%AE%D1%81%D0%B8%D0%BF%D1%87%D1%83%D0%BA%20%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BE%D0%B7%D0%BD%D0%B0%D0%B2%D1%87%D1%96%20%D0%B7%D0%BE%D1%88%D0%B8%D1%82%D0%B8.pdf#page=6>) — A study of Hutsul metalwork covers necklaces in the first half of the nineteenth century.
+5. [Brasswork](<https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%8F%D0%B6%D0%BD%D0%B8%D1%86%D1%82%D0%B2%D0%BE>) — Further reading
 
 <a id="plakhta"></a>
 
@@ -920,10 +920,10 @@ The oldest example in the Chernihiv collection dates to the late 18th century. [
 
 ### Sources
 
-1. [Віра Зайченко. Плахти Чернігівського історичного музею імені В. В. Тарновського](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>) — Objects and their decoration
-2. [Плахти Чернігівського історичного музею імені В. В. Тарновського](<https://www.museum-ukraine.info/?p=11557>) — Local practice and makers
-3. [Музей Івана Гончара · Ivan Honchar Museum · КН-1030](<https://honchar.org.ua/collections/detail/2812>) — Full plakhta, four white float groups
-4. [Плахта (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B0%D1%85%D1%82%D0%B0>) — Further reading
+1. [Vira Zaichenko. Plakhty of the Tarnovskyi Chernihiv Historical Museum](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>) — Objects and their decoration
+2. [Plakhty of the Tarnovskyi Chernihiv Historical Museum](<https://www.museum-ukraine.info/?p=11557>) — Local practice and makers
+3. [Ivan Honchar Museum · KN-1030](<https://honchar.org.ua/collections/detail/2812>) — Full plakhta, four white float groups
+4. [Plakhta](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B0%D1%85%D1%82%D0%B0>) — Further reading
 
 <a id="kots"></a>
 
@@ -953,11 +953,11 @@ The trade had declined by 1902. The museum preserves three rugs. On the horse bl
 
 ### Sources
 
-1. [Розвиток коцарства на Харківщині. Харківський історичний музей](<https://museum.kh.ua/doslidzhennia/publikatsii/481/>) — Objects and their decoration
-2. [Відновити забуте: традиційне харківське коцарство](<https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/>) — Local practice and makers
-3. [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=29>) — Heritage listing, p. 29 (2024)
-4. [Павлюк · Харківське коцарство](<https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf>) — Historic pile rugs, illustrations on pp. 5–7 of PDF
-5. [Коц (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%86>) — Further reading
+1. [The growth of kots weaving in the Kharkiv region. Kharkiv Historical Museum](<https://museum.kh.ua/doslidzhennia/publikatsii/481/>) — Objects and their decoration
+2. [Bringing back the forgotten: traditional Kharkiv kots weaving](<https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/>) — Local practice and makers
+3. [National list of elements of the intangible cultural heritage of Ukraine (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=29>) — Heritage listing, p. 29 (2024)
+4. [Pavliuk · Kharkiv kots weaving](<https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf>) — Historic pile rugs, illustrations on pp. 5–7 of PDF
+5. [Kots](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%86>) — Further reading
 
 <a id="bereg"></a>
 
@@ -988,7 +988,7 @@ The regional association describes red and blue or red and black embroidery on t
 ### Sources
 
 1. [The Katalin Polónyi Museum of Textiles and the Bereg woven products](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>) — Objects and their decoration
-2. [Дослідження туристичних ресурсів Великоберезької ОТГ (Берегівський район)](<https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32>) — Regional history and technique
+2. [Study of the tourism resources of Velyki Berehy community (Berehove district)](<https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32>) — Regional history and technique
 3. [Beregi szőttes és nagyberegi szőttesmúzeum](<https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/>) — Local practice and terminology
 4. [Bereg cross stitch](<https://en.wikipedia.org/wiki/Bereg_cross_stitch>) — Further reading
 
@@ -1020,9 +1020,9 @@ Ivan Franko recorded the names of the designs in 1904. [1](<https://nz.lviv.ua/a
 
 ### Sources
 
-1. [Олег Болюк. Кліше для вибійки Західної України: типи форм, види різьби, мотиви декору](<https://nz.lviv.ua/archiv/2020-4/11.pdf>) — Regional history and technique
-2. [Вибійка тканини (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D0%B1%D1%96%D0%B9%D0%BA%D0%B0_%D1%82%D0%BA%D0%B0%D0%BD%D0%B8%D0%BD%D0%B8>) — Further reading
-3. [Стародавнє мистецтво вибійки. Бойківські вибійкові спідниц з фондової збірки Івано-Франківського краєзнавчого музею](<https://www.ifkm.if.ua/page237.html>) — The museum describes printed skirts from the early twentieth century.
+1. [Oleh Boliuk. Printing blocks of western Ukraine: types of form, kinds of carving, decorative motifs](<https://nz.lviv.ua/archiv/2020-4/11.pdf>) — Regional history and technique
+2. [Block printing on cloth](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D0%B1%D1%96%D0%B9%D0%BA%D0%B0_%D1%82%D0%BA%D0%B0%D0%BD%D0%B8%D0%BD%D0%B8>) — Further reading
+3. [The ancient art of block printing. Boiko printed skirts from the Ivano-Frankivsk Regional Museum of Local History](<https://www.ifkm.if.ua/page237.html>) — The museum describes printed skirts from the early twentieth century.
 
 <a id="hirsivka"></a>
 
@@ -1052,8 +1052,8 @@ In June 1981 the regional museum bought four towels in Hirsivka. Their weaving l
 
 ### Sources
 
-1. [Рушник (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA>) — Further reading
-2. [Побутові речі болгарського населення Приазов’я в експозиції ЗОКМ](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>) — Museum Bulletin 19, pp. 18–20, fig. 1. Silk towels Etn-459–462.
+1. [Rushnyk](<https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA>) — Further reading
+2. [Household objects of the Bulgarians of the Azov region on display at the Zaporizhzhia Regional Museum of Local History](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>) — Museum Bulletin 19, pp. 18–20, fig. 1. Silk towels Etn-459–462.
 3. [A. Budnikova · Khortytsia, printed p. 182](<https://insula.in.ua/wp-content/uploads/2019/08/%D0%97%D0%B0%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B0-%D0%A5%D0%BE%D1%80%D1%82%D0%B8%D1%86%D1%8F.-2018..pdf11.pdf#page=180>) — Other textiles of the Bulgarian community, apron Tsh-590
 
 <a id="holovanivsk"></a>
@@ -1084,8 +1084,8 @@ The museum identifies the district of manufacture. The record leaves the village
 
 ### Sources
 
-1. [Українська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
-2. [Музей Івана Гончара · КН-21619](<https://honchar.org.ua/collections/detail/3603>) — Place of creation, stitches, collar and shoulders
+1. [Ukrainian embroidery](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
+2. [Ivan Honchar Museum · KN-21619](<https://honchar.org.ua/collections/detail/3603>) — Place of creation, stitches, collar and shoulders
 3. [Baba Yelka · Tsvitne field account](<https://babayelka.kr.ua/news/82-traditsiini-vishiti-sorochki-kirovohradschini-istoriia-ta-elementi>) — Regional field survey, embroidery in red and black
 
 <a id="hutsul-pysanka"></a>
@@ -1116,12 +1116,12 @@ The 1911 egg is recorded only to Kosiv county. The wedge designs on plate XVIII 
 
 ### Sources
 
-1. [Гуцульська писанка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0>) — Further reading
-2. [МЕХП НАН України · Lviv · ЕП 54762](<https://www.pysanka.org.ua/pysanka/p-238.html>) — Pysanka, crossing of bands
-3. [МЕХП НАН України · Lviv · ЕП 57176](<https://www.pysanka.org.ua/pysanka/p-049.html>) — Pysanka, field between bands
-4. [МЕХП НАН України · Lviv · ЕП 57849](<https://www.pysanka.org.ua/pysanka/p-060.html>) — Pysanka, eight sectors
-5. [С. Кульжинський · Описание коллекции народных писанок](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208>) — Plate 18, Podillia comparison only
-6. [Г. Івашків · Народознавчі зошити 5](<https://nz.lviv.ua/archiv/2024-5/24.pdf#page=20>) — Pysanky from Pistyn
+1. [Hutsul pysanka](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0>) — Further reading
+2. [Museum of Ethnography and Crafts, Lviv · EP 54762](<https://www.pysanka.org.ua/pysanka/p-238.html>) — Pysanka, crossing of bands
+3. [Museum of Ethnography and Crafts, Lviv · EP 57176](<https://www.pysanka.org.ua/pysanka/p-049.html>) — Pysanka, field between bands
+4. [Museum of Ethnography and Crafts, Lviv · EP 57849](<https://www.pysanka.org.ua/pysanka/p-060.html>) — Pysanka, eight sectors
+5. [S. Kulzhynskyi · Description of a collection of folk pysanky](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208>) — Plate 18, Podillia comparison only
+6. [H. Ivashkiv · The Ethnology Notebooks 5](<https://nz.lviv.ua/archiv/2024-5/24.pdf#page=20>) — Pysanky from Pistyn
 
 <a id="kozatska"></a>
 
@@ -1151,9 +1151,9 @@ The catalogue uses Kniaze-Hryhorivka. The community records the change to Kozats
 
 ### Sources
 
-1. [Українська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
-2. [НМНАПУ · Вишиваний оберіг · с. 25](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) — Shirt catalogue, p. 25
-3. [НМНАПУ · Вишиваний оберіг · с. 26](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26>) — Enlarged embroidery, photo 27
+1. [Ukrainian embroidery](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
+2. [Museum of Folk Architecture and Life of Ukraine · “The Embroidered Amulet” · p. 25](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) — Shirt catalogue, p. 25
+3. [Museum of Folk Architecture and Life of Ukraine · “The Embroidered Amulet” · p. 26](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26>) — Enlarged embroidery, photo 27
 4. [Velyka Lepetykha community · name change](<https://cnap.vlep-gromada.gov.ua/news/174151-selo-kniaze-grigorivka-pereimenovane-na-selo-kozacka-sloboda>) — Village name change
 
 <a id="malynivka"></a>
@@ -1184,9 +1184,9 @@ Photo 19 groups shirts from three villages. The left detail in photo 20 may be f
 
 ### Sources
 
-1. [Українська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
-2. [НМНАПУ · Вишиваний оберіг · с. 20](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) — Shirt catalogue, p. 20
-3. [НМНАПУ · Вишиваний оберіг · с. 21](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21>) — Enlarged embroidery, photo 20
+1. [Ukrainian embroidery](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
+2. [Museum of Folk Architecture and Life of Ukraine · “The Embroidered Amulet” · p. 20](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) — Shirt catalogue, p. 20
+3. [Museum of Folk Architecture and Life of Ukraine · “The Embroidered Amulet” · p. 21](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21>) — Enlarged embroidery, photo 20
 4. [Fedorivka council · Chubarivka in the catalogue](<https://fedorivkarada.gov.ua/news/23-informatsiia_pro_fedorivsku_silsku_radu_pologivskogo_raionu_zaporizkoi_oblasti.html>) — Village name change
 
 <a id="narodychi"></a>
@@ -1217,9 +1217,9 @@ The museum calls this design u kozaky. In the region, households hung long towel
 
 ### Sources
 
-1. [Рушник (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA>) — Further reading
-2. [Музей Івана Гончара · КН-1458](<https://honchar.org.ua/collections/detail/1950>) — Woven hanging, bands and the name u kozaky
-3. [Вишивані традиції Житомирського Полісся](<https://www.ukrinform.ua/rubric-regions/3029644-visivani-tradicii-zitomirskogo-polissa.html>) — Regional museum, icon hangings
+1. [Rushnyk](<https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA>) — Further reading
+2. [Ivan Honchar Museum · KN-1458](<https://honchar.org.ua/collections/detail/1950>) — Woven hanging, bands and the name u kozaky
+3. [Embroidery traditions of Zhytomyr Polissia](<https://www.ukrinform.ua/rubric-regions/3029644-visivani-tradicii-zitomirskogo-polissa.html>) — Regional museum, icon hangings
 
 <a id="rudivka"></a>
 
@@ -1249,10 +1249,10 @@ The shirt at right in photo 7 has a red and blue sleeve. Other examples on the s
 
 ### Sources
 
-1. [Українська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
-2. [НМНАПУ · Вишиваний оберіг · с. 8](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>) — Shirt catalogue, p. 8
-3. [НМНАПУ · Вишиваний оберіг · с. 9](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9>) — Enlarged embroidery, photo 8
-4. [«Унікальний код регіону»: у Києві презентували видання про вишиті сорочки Луганщини](<https://v-variant.com.ua/vyshyti-sorochky-luhanshchyny-2/>) — Skhidnyi Variant on the regional album of embroidered shirts
+1. [Ukrainian embroidery](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
+2. [Museum of Folk Architecture and Life of Ukraine · “The Embroidered Amulet” · p. 8](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>) — Shirt catalogue, p. 8
+3. [Museum of Folk Architecture and Life of Ukraine · “The Embroidered Amulet” · p. 9](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9>) — Enlarged embroidery, photo 8
+4. [“The unique code of a region”: a book on embroidered shirts of the Luhansk region presented in Kyiv](<https://v-variant.com.ua/vyshyti-sorochky-luhanshchyny-2/>) — Skhidnyi Variant on the regional album of embroidered shirts
 
 <a id="subotiv"></a>
 
@@ -1282,9 +1282,9 @@ The museum numbers ten bands. Some stitches recur in several of them. [3](<https
 
 ### Sources
 
-1. [Рушник (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA>) — Further reading
-2. [Музей Івана Гончара · КН-163](<https://honchar.org.ua/collections/detail/1193>) — Embroidered towel, ten bands
-3. [Shuliar and Holubnycha · chart of КН-163](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_163.pdf#page=1>) — O. Shuliar and N. Holubnycha, band sequence, photos by N. Telikova
+1. [Rushnyk](<https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA>) — Further reading
+2. [Ivan Honchar Museum · KN-163](<https://honchar.org.ua/collections/detail/1193>) — Embroidered towel, ten bands
+3. [O. Shuliar, N. Holubnycha · chart of KN-163](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_163.pdf#page=1>) — O. Shuliar and N. Holubnycha, band sequence, photos by N. Telikova
 4. [S. Kosiak · regional comparison, printed pp. 95–96](<https://er.chdtu.edu.ua/bitstream/ChSTU/1900/1/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE-%D1%96%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%BD%D0%B0%20%D1%81%D0%BF%D0%B0%D0%B4%D1%89%D0%B8%D0%BD%D0%B0_%D0%A7%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D0%B0%201.pdf#page=96>) — Regional comparison, pp. 95–96
 
 <a id="volnovakha"></a>
@@ -1315,9 +1315,9 @@ The museum names the villages as a group. Photo 18 gives no village for the deta
 
 ### Sources
 
-1. [Українська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
-2. [НМНАПУ · Вишиваний оберіг · с. 18](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>) — Shirt catalogue, p. 18
-3. [НМНАПУ · Вишиваний оберіг · с. 19](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19>) — Enlarged embroidery, photo 18
+1. [Ukrainian embroidery](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
+2. [Museum of Folk Architecture and Life of Ukraine · “The Embroidered Amulet” · p. 18](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>) — Shirt catalogue, p. 18
+3. [Museum of Folk Architecture and Life of Ukraine · “The Embroidered Amulet” · p. 19](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19>) — Enlarged embroidery, photo 18
 4. [Honchar Museum · Oleksandra Storchai on printed patterns](<https://honchar.org.ua/events/lektsiya-pro-brokarivsku-vyshyvku-oleksandra-storchaj-i535>) — Circulation of printed designs
 
 <a id="zhubrovychi"></a>
@@ -1348,9 +1348,9 @@ The record for KVS1188 lists diamonds, crosses, waves and grapes. The second rec
 
 ### Sources
 
-1. [Українська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
-2. [Відкрита скриня · КВС1188](<https://kyiv.ua.museum-digital.org/object/2596>) — Sleeve and woven hem
-3. [Відкрита скриня · КВС1189](<https://kyiv.ua.museum-digital.org/object/2597>) — Sleeve and woven hem
+1. [Ukrainian embroidery](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
+2. [Open Chest collection · KVS1188](<https://kyiv.ua.museum-digital.org/object/2596>) — Sleeve and woven hem
+3. [Open Chest collection · KVS1189](<https://kyiv.ua.museum-digital.org/object/2597>) — Sleeve and woven hem
 
 <a id="zolotonosha"></a>
 
@@ -1380,6 +1380,6 @@ KN-681 comes from the town. The second towel, KN-677, comes from Veremiivka in t
 
 ### Sources
 
-1. [Рушник (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA>) — Further reading
-2. [Музей Івана Гончара · КН-681](<https://honchar.org.ua/collections/detail/1647>) — Tree, pot and grapevine
-3. [Музей Івана Гончара · КН-677](<https://honchar.org.ua/collections/detail/1639>) — Veremiivka towel
+1. [Rushnyk](<https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA>) — Further reading
+2. [Ivan Honchar Museum · KN-681](<https://honchar.org.ua/collections/detail/1647>) — Tree, pot and grapevine
+3. [Ivan Honchar Museum · KN-677](<https://honchar.org.ua/collections/detail/1639>) — Veremiivka towel

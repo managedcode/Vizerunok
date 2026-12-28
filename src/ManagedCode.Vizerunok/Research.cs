@@ -22,7 +22,20 @@ public enum SourceKind
 }
 
 /// <summary>Publication details as given by the source. Unknown bylines and years are null.</summary>
-public sealed record PatternSource(string Id, string Title, string? Author, int? Year, SourceKind Kind, Uri Url, LocalizedText Supports);
+public sealed record PatternSource(string Id, string Title, string? Author, int? Year, SourceKind Kind, Uri Url, LocalizedText Supports)
+{
+    /// <summary>English title, when supplied.</summary>
+    public string? EnglishTitle { get; init; }
+
+    /// <summary>Author's name in English, when supplied.</summary>
+    public string? EnglishAuthor { get; init; }
+
+    /// <summary>Returns the English title when requested and available, otherwise the published title.</summary>
+    public string TitleIn(PatternLanguage language) => language == PatternLanguage.English ? EnglishTitle ?? Title : Title;
+
+    /// <summary>Returns the English byline when requested and available, otherwise the published byline.</summary>
+    public string? AuthorIn(PatternLanguage language) => language == PatternLanguage.English ? EnglishAuthor ?? Author : Author;
+}
 
 /// <summary>One historical statement. Year is optional for undated accounts and ranges.</summary>
 public sealed record PatternFact(LocalizedText Text, int? Year, IReadOnlyList<string> Sources);

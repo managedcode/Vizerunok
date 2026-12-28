@@ -31,7 +31,9 @@ Keep the double quotes, square brackets and commas of the example. There is no c
 
 **Start with `sources`.** Give each source a short, unique `id` such as `s1`. Copy the published `title`, `author`, publication `year` and direct `url`. Use `null` without quotes for an unknown author or year. Choose `Museum` for an object record, `Article` for research, `Book` for an album or book, `Register`, `Encyclopedia`, `Wikipedia` or `News`. Use `Website` for other supporting material. In `supports`, say exactly what the reader will find and give a page, inventory number or figure where possible.
 
-Write each fact in `en` and `uk` with its own `sources` list. Keep the English free of Cyrillic. Use Ukrainian words and Ukrainian letters in `uk`. Bibliographic titles stay as published. An example from [the study cited as s1 in the template](https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf) shows the format.
+For each published field that contains Cyrillic, add the corresponding English title (`english.title`) or author’s name (`english.author`). Each value in the `english` object must include at least one Latin letter and no Cyrillic.
+
+Write each fact in `en` and `uk` with its own `sources` list. Keep the English free of Cyrillic. Use Ukrainian words and Ukrainian letters in `uk`. An example from [the study cited as s1 in the template](https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf) shows the format.
 
 ```json
 "usage": {

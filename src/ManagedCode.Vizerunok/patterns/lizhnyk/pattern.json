@@ -131,6 +131,7 @@
     {
       "id": "s1",
       "title": "О. Никорак. Традиції українського народного ліжникарства в творчості сучасних мистців (Народознавчі зошити, 2018)",
+      "english": {"title": "O. Nykorak. Traditions of Ukrainian folk lizhnyk weaving in the work of present-day artists (The Ethnology Notebooks, 2018)", "author": "O. Nykorak"},
       "author": "О. Никорак",
       "year": 2018,
       "kind": "Article",
@@ -143,6 +144,7 @@
     {
       "id": "s2",
       "title": "Ліжник",
+      "english": {"title": "Lizhnyk"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -155,6 +157,7 @@
     {
       "id": "s3",
       "title": "Гуцульські ліжники, які пасують до зимових свят (Укрінформ)",
+      "english": {"title": "Hutsul lizhnyky for the winter holidays (Ukrinform)"},
       "author": null,
       "year": null,
       "kind": "News",
@@ -167,6 +170,7 @@
     {
       "id": "photo",
       "title": "Фото. Дівчина у народному весільному вбранні на тлі гуцульського ліжника · КН-21302",
+      "english": {"title": "Photograph. A girl in folk wedding dress in front of a Hutsul lizhnyk · KN-21302"},
       "author": null,
       "year": 1967,
       "kind": "Museum",
@@ -179,6 +183,7 @@
     {
       "id": "p1078",
       "title": "О. Никорак (2018) · с. 1078",
+      "english": {"title": "O. Nykorak (2018) · p. 1078", "author": "O. Nykorak"},
       "author": "О. Никорак",
       "year": 2018,
       "kind": "Article",
@@ -191,6 +196,7 @@
     {
       "id": "p1079",
       "title": "О. Никорак (2018) · с. 1079",
+      "english": {"title": "O. Nykorak (2018) · p. 1079", "author": "O. Nykorak"},
       "author": "О. Никорак",
       "year": 2018,
       "kind": "Article",
@@ -203,6 +209,7 @@
     {
       "id": "p1081",
       "title": "О. Никорак (2018) · с. 1081",
+      "english": {"title": "O. Nykorak (2018) · p. 1081", "author": "O. Nykorak"},
       "author": "О. Никорак",
       "year": 2018,
       "kind": "Article",

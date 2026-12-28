@@ -147,6 +147,7 @@
     {
       "id": "s1",
       "title": "Н. Бендюк. Квіткова символіка у декоративно-ужитковому мистецтві Волині (Острозький краєзнавчий збірник)",
+      "english": {"title": "N. Bendiuk. Flower symbolism in the decorative and applied art of Volyn (Ostroh Local History Collection)", "author": "Natalia Bendiuk"},
       "author": "Наталя Бендюк",
       "year": 2012,
       "kind": "Article",
@@ -159,6 +160,7 @@
     {
       "id": "s2",
       "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, інтерв’ю з Тетяною Куцир)",
+      "english": {"title": "Ukrainian vyshyvanky: ornaments, symbols and regional features (ZAXID.NET, interview with Tetiana Kutsyr)"},
       "author": null,
       "year": null,
       "kind": "News",
@@ -171,6 +173,7 @@
     {
       "id": "s3",
       "title": "Волинський стрій",
+      "english": {"title": "Volyn folk dress"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -184,6 +187,7 @@
       "id": "object1",
       "kind": "Museum",
       "title": "Музей Івана Гончара · КН-6560",
+      "english": {"title": "Ivan Honchar Museum · KN-6560"},
       "author": null,
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/3215",

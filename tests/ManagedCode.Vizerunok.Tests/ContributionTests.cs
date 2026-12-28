@@ -66,6 +66,23 @@ public sealed class ContributionTests : IDisposable
     }
 
     [Test]
+    [Arguments("""{"author":"Natalia Bendiuk"}""", "missing english.title")]
+    [Arguments("""{"title":"Flower symbolism"}""", "missing english.author")]
+    [Arguments("""{"title":"Flower symbolism on Волинь"}""", "english.title: use English, without Cyrillic")]
+    [Arguments("""{"title":"Flower symbolism","author":"123"}""", "english.author: include at least one Latin letter")]
+    [Arguments("""{"extra":"Unknown"}""", "english.extra: unknown field")]
+    [Arguments("{}", "english: supply a title or author")]
+    public async Task InvalidEnglishSourceNamesIdentifyTheField(string english, string expected)
+    {
+        var folder = Example();
+        Edit(Path.Combine(folder, "pattern.json"), root => root["sources"]![0]!["english"] = JsonNode.Parse(english));
+        var result = await RunAsync("validate", folder);
+        await Assert.That(result.Exit).IsEqualTo(1);
+        await Assert.That(result.Error).Contains("sources[0]");
+        await Assert.That(result.Error).Contains(expected);
+    }
+
+    [Test]
     public async Task PolissiaUsesSolidRedOnWhiteWithDarkAndBlueDetails()
     {
         foreach (var paint in Schools.Get("polissia").Art.Palettes)

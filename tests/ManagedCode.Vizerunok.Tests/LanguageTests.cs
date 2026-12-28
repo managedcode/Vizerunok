@@ -22,6 +22,20 @@ public sealed partial class LanguageTests
     }
 
     [Test]
+    public async Task EnglishSourcesUseLatinNamesAndUkrainianKeepsTheOriginals()
+    {
+        foreach (var source in Schools.All.SelectMany(s => s.Bibliography))
+        {
+            var title = source.TitleIn(PatternLanguage.English);
+            var author = source.AuthorIn(PatternLanguage.English);
+            await Assert.That(Cyrillic().IsMatch(title)).IsFalse().Because(title);
+            if (author is not null) await Assert.That(Cyrillic().IsMatch(author)).IsFalse().Because(author);
+            await Assert.That(source.TitleIn(PatternLanguage.Ukrainian)).IsEqualTo(source.Title);
+            await Assert.That(source.AuthorIn(PatternLanguage.Ukrainian)).IsEqualTo(source.Author);
+        }
+    }
+
+    [Test]
     public async Task MotifsUseLocalNamesAndEnglishMeanings()
     {
         var pattern = PatternGenerator.Generate("Соломія", new() { School = "volyn", Shape = PatternShape.Cover });

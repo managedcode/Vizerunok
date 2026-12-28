@@ -103,6 +103,7 @@
     {
       "id": "s1",
       "title": "Гуцульські прикраси. Коломийський музей народного мистецтва Гуцульщини і Покуття",
+      "english": {"title": "Hutsul jewellery. Kolomyia Museum of Folk Art of Hutsulshchyna and Pokuttia"},
       "author": null,
       "year": null,
       "kind": "Museum",
@@ -115,6 +116,7 @@
     {
       "id": "s2",
       "title": "Традицію мосяжництва Гуцульщини внесли до нематеріальної культурної спадщини",
+      "english": {"title": "Hutsul brasswork joins the intangible cultural heritage list"},
       "author": null,
       "year": null,
       "kind": "News",
@@ -127,6 +129,7 @@
     {
       "id": "s3",
       "title": "Мосяжництво. Енциклопедія Сучасної України",
+      "english": {"title": "Brasswork. Encyclopedia of Modern Ukraine"},
       "author": null,
       "year": 2019,
       "kind": "Encyclopedia",
@@ -139,6 +142,7 @@
     {
       "id": "early",
       "title": "Різьблення та металірство на Гуцульщині у першій половині ХІХ століття",
+      "english": {"title": "Carving and metalwork in the Hutsul region in the first half of the 19th century", "author": "Yurii Yusypchuk"},
       "author": "Юрій Юсипчук",
       "year": 2018,
       "kind": "Article",
@@ -152,6 +156,7 @@
       "id": "wiki",
       "kind": "Wikipedia",
       "title": "Мосяжництво",
+      "english": {"title": "Brasswork"},
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%8F%D0%B6%D0%BD%D0%B8%D1%86%D1%82%D0%B2%D0%BE",

@@ -99,6 +99,7 @@
     {
       "id": "s1",
       "title": "Решетилівська вишивка",
+      "english": {"title": "Reshetylivka embroidery"},
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -111,6 +112,7 @@
     {
       "id": "s2",
       "title": "М. Кондратенко, В. Титаренко. З історії вишивки «білим по білому» на Полтавщині (Педагогічні науки, 2023)",
+      "english": {"title": "M. Kondratenko, V. Tytarenko. From the history of white-on-white embroidery in the Poltava region (Pedagogical Sciences, 2023)", "author": "M. Kondratenko, V. Tytarenko"},
       "author": "М. Кондратенко, В. Титаренко",
       "year": 2023,
       "kind": "Article",
@@ -123,6 +125,7 @@
     {
       "id": "s4",
       "title": "Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024)",
+      "english": {"title": "National list of elements of the intangible cultural heritage of Ukraine (Ministry of Culture of Ukraine, July 2024)", "author": "Ministry of Culture of Ukraine"},
       "author": "Міністерство культури України",
       "year": 2024,
       "kind": "Register",
@@ -135,6 +138,7 @@
     {
       "id": "early",
       "title": "Сорочка вишита жіноча | Музей Івана Гончара",
+      "english": {"title": "Embroidered women’s shirt | Ivan Honchar Museum"},
       "author": null,
       "year": null,
       "kind": "Museum",
@@ -148,6 +152,7 @@
       "id": "library",
       "kind": "Website",
       "title": "Національна історична бібліотека України · Решетилівка",
+      "english": {"title": "National Historical Library of Ukraine · Reshetylivka"},
       "author": null,
       "year": null,
       "url": "https://nibu.kyiv.ua/exhibitions/646/",
@@ -160,6 +165,7 @@
       "id": "vue",
       "kind": "Encyclopedia",
       "title": "Білим по білому · ВУЕ",
+      "english": {"title": "White on white · Great Ukrainian Encyclopedia"},
       "author": null,
       "year": null,
       "url": "https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83",
@@ -171,6 +177,7 @@
     {
       "id": "myrhorod",
       "title": "Колекція «Відкрита скриня» · Сорочка жіноча КВС0141",
+      "english": {"title": "Open Chest collection · Women’s shirt KVS0141"},
       "author": null,
       "year": null,
       "kind": "Museum",
@@ -183,6 +190,7 @@
     {
       "id": "hadiach",
       "title": "Колекція «Відкрита скриня» · Сорочка жіноча КВС1431",
+      "english": {"title": "Open Chest collection · Women’s shirt KVS1431"},
       "author": null,
       "year": null,
       "kind": "Museum",

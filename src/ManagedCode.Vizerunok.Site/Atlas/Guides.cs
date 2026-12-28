@@ -62,7 +62,7 @@ internal sealed partial class Edition
             {string.Join('\n', s.Data.Motifs.Select(m => $"- {(m.Name is { } name ? $"{name.In(language)} — " : "")}{m.Description.In(language)}"))}
 
             {T("Sources", "Джерела")}
-            {string.Join('\n', s.Data.Bibliography.Select(b => $"- {b.Title} — {b.Url.AbsoluteUri}"))}
+            {string.Join('\n', s.Data.Bibliography.Select(b => $"- {b.TitleIn(language)} — {b.Url.AbsoluteUri}"))}
             """);
         Write("llms-full.txt", $"# {HubTitle}\n\n{interpretation}\n\n{string.Join("\n\n", facts)}\n");
     }

@@ -70,7 +70,7 @@ internal sealed partial class Edition(string root, string data, string url, Patt
             s.Land,
             s.Palette,
             schemes = s.Data.Schemes.Select(v => v.ToString().ToLowerInvariant()),
-            sources = s.Data.Bibliography.Select(b => new { name = b.Title, url = b.Url.AbsoluteUri }),
+            sources = s.Data.Bibliography.Select(b => new { name = b.TitleIn(language), url = b.Url.AbsoluteUri }),
         })));
         WriteData();
         WriteGuides();

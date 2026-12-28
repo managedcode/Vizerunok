@@ -107,6 +107,7 @@
     {
       "id": "s2",
       "title": "Департамент культури та туризму Тернопільської ОВА. Кривулька",
+      "english": {"title": "Department of Culture and Tourism, Ternopil Regional Military Administration. Kryvulka"},
       "author": null,
       "year": null,
       "kind": "Website",
@@ -119,6 +120,7 @@
     {
       "id": "s3",
       "title": "Музейний комплекс «Лемківське село»",
+      "english": {"title": "Museum complex “Lemko Village”"},
       "author": null,
       "year": null,
       "kind": "Museum",
@@ -131,6 +133,7 @@
     {
       "id": "s4",
       "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+      "english": {"title": "National list of elements of the intangible cultural heritage of Ukraine", "author": "Ministry of Culture of Ukraine"},
       "author": "Міністерство культури України",
       "year": 2026,
       "kind": "Register",
@@ -143,6 +146,7 @@
     {
       "id": "early",
       "title": "Лемківська «кривулька» («крайча», «криза», «силянка», «королька») До 80-ї річниці початку депортації… 975",
+      "english": {"title": "The Lemko kryvulka (kraicha, kryza, sylianka, korolka). For the 80th anniversary of the start of the deportation… 975", "author": "Mariia Horbal"},
       "author": "Марія Горбаль",
       "year": 2024,
       "kind": "Article",
@@ -156,6 +160,7 @@
       "id": "wiki",
       "kind": "Wikipedia",
       "title": "Ґердан",
+      "english": {"title": "Gerdan"},
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D2%90%D0%B5%D1%80%D0%B4%D0%B0%D0%BD",

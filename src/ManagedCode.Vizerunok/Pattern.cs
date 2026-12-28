@@ -48,7 +48,7 @@ public sealed class Pattern
     /// <summary>Explains the school, motifs, colors and sources in the requested language.</summary>
     public string Explain(PatternLanguage language) => Story.Write(this, language);
 
-    private static bool IsCyrillicLetter(Rune rune) => Rune.IsLetter(rune) && rune.Value is
+    internal static bool IsCyrillicLetter(Rune rune) => Rune.IsLetter(rune) && rune.Value is
         >= 0x0400 and <= 0x052F or >= 0x1C80 and <= 0x1C8F or 0x1D2B or 0x1D78 or
         >= 0xA640 and <= 0xA69F or >= 0x1E030 and <= 0x1E08F;
 }
