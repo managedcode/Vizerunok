@@ -157,7 +157,7 @@ input[type=checkbox] { width:22px; height:22px; accent-color:var(--ink) }
 #actions .plain { min-height:44px; padding:0 4px; font-weight:600; text-decoration:underline; text-underline-offset:4px }
 .maker-view { position:sticky; top:calc(var(--bar) + clamp(12px,1.6vw,28px)); align-self:start }
 #result { display:grid; align-items:center; aspect-ratio:1; max-height:calc(100svh - var(--bar) - 48px); margin-left:auto; filter:drop-shadow(-12px 14px 0 var(--ink)) }
-#result>* { --tooth:14px; width:100%; height:auto; max-height:calc(100svh - var(--bar) - 48px); object-fit:contain }
+#result>* { --tooth:14px; padding:18px 14px; background:white; width:100%; height:auto; max-height:calc(100svh - var(--bar) - 48px); object-fit:contain }
 
 /* Windows of the constructor */
 dialog { color:var(--ink); background:white; border:0; padding:0; max-width:none; overscroll-behavior:contain }
@@ -188,7 +188,9 @@ dialog::backdrop { background:#15100eb3 }
 .tabs>[aria-pressed=true],.tabs label input:checked+span { color:white; background:var(--ink) }
 .tabs label { position:relative }
 .tabs input { position:absolute; inset:0; opacity:0 }
-.tabs input:focus-visible+span { outline:3px solid var(--ink); outline-offset:3px }
+.tabs input:focus-visible+span,.tabs>button:focus-visible { outline:3px solid var(--yellow); outline-offset:-7px }
+.tabs>button[aria-pressed=false]:focus-visible { outline-color:var(--ink) }
+dialog h2:focus { outline:none }
 #themes { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:16px 14px }
 #themes button { text-align:left; font:600 15px/1.2 var(--text) }
 #themes .inks { height:64px; margin-bottom:7px; box-shadow:0 0 0 1px #15100e24 }
