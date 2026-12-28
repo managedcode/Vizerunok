@@ -273,6 +273,10 @@ legend { padding:0; margin:0 0 10px; font:700 18px/1.05 var(--display); letter-s
 #shirt canvas { width:100%; height:min(calc(100svh - var(--bar)),890px); max-width:none; cursor:grab; touch-action:pan-y; opacity:0; transition:opacity .8s }
 #shirt[data-ready] canvas { opacity:1 }
 #shirt canvas:active { cursor:grabbing }
+.dressed { display:grid; grid-template-columns:var(--golden); align-items:center; background:var(--soft); overflow:clip }
+.dressed .solid { margin-top:var(--s4) }
+.dressed>a { align-self:end; padding:var(--s4) var(--gut) 0 0 }
+.dressed img { display:block; width:100%; height:auto }
 .sorry { display:none; padding:40px var(--gut); font-weight:600 }
 #shirt[data-failed] canvas { display:none }
 #shirt[data-failed] .sorry { display:block }
@@ -500,7 +504,8 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
   .bench-body { padding:var(--s3) var(--gut) var(--s4) }
   .bench-foot { padding:10px var(--gut) }
   .bench-foot .solid,.bench-foot .quiet { padding:0 18px; flex:1; max-width:none }
-  #shirt { grid-template-columns:1fr }
+  #shirt,.dressed { grid-template-columns:1fr }
+  .dressed>a { padding:var(--s3) var(--gut) 0 }
   .fitting { padding:var(--gap) var(--gut) 0 }
   #shirt canvas { height:min(118vw,78svh) }
   #passport>div:first-child,.invitation,.story,.story-top,.words,.proof,.faq,.reading,.page-top,.groups { grid-template-columns:1fr }

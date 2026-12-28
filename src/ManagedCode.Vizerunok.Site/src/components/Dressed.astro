@@ -1,0 +1,15 @@
+---
+import { edition } from "../lib/site.js";
+const { lang } = Astro.props;
+const { t, home } = edition(lang);
+const { BASE_URL } = import.meta.env;
+---
+<section class="dressed">
+  <div class="fitting">
+    <h2>{t("Try it on a vyshyvanka", "Приміряй на вишиванку")}</h2>
+    <p>{t("Your pattern lies on the sleeves, the collar and the cuffs of a linen shirt. Choose a women’s or a men’s one and turn it around.",
+      "Твій візерунок ляже на рукави, комір і манжети лляної сорочки. Обери жіночу чи чоловічу й покрути її.")}</p>
+    <a class="solid" href={home + "create/#shirt"}>{t("To the fitting", "До примірки")} <span aria-hidden="true">→</span></a>
+  </div>
+  <a href={home + "create/#shirt"} tabindex="-1" aria-hidden="true"><img loading="lazy" src={BASE_URL + "shirt/pair.webp"} alt="" width="1600" height="1422"></a>
+</section>

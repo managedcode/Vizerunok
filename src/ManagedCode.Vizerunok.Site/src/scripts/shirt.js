@@ -1,32 +1,34 @@
 import {
-  BufferAttribute, BufferGeometry, CanvasTexture, Color, DirectionalLight, DoubleSide, HemisphereLight, InterleavedBuffer,
-  InterleavedBufferAttribute, Mesh, MeshDepthMaterial, MeshPhysicalMaterial, PCFSoftShadowMap, PerspectiveCamera, RepeatWrapping,
-  RGBADepthPacking, Scene, SRGBColorSpace, WebGLRenderer
+  BufferAttribute, BufferGeometry, CanvasTexture, Color, DirectionalLight, DoubleSide, Group, HemisphereLight, InterleavedBuffer,
+  InterleavedBufferAttribute, Mesh, MeshDepthMaterial, MeshPhysicalMaterial, MeshStandardMaterial, PCFSoftShadowMap, PerspectiveCamera,
+  RepeatWrapping, RGBADepthPacking, Scene, SRGBColorSpace, TextureLoader, Vector2, WebGLRenderer
 } from "three";
 import { automatic } from "./designer.js";
 import { picture, svgUrl } from "./render.js";
 
-// Where the embroidery lies in the 200 × 200 cm cutting sheet: left, top, width, height, tile (cm).
+// Where the embroidery lies in the 200 × 200 cm cutting sheet: left, top, width, height, size of one motif (cm), which motif.
 // Everything is mirrored left to right, as on a real shirt.
+// The person is seen from floor to top (metres above the hem); the frame ends where the trousers or the skirt go on.
 const CUTS = {
   women: {
-    bands: [[142.5, 12.5, 45, 10, 7.5, 1], [154.5, 76.25, 21, 3, 3], [77.5, 146.35, 45, 1.5, 1.5], [71.5, 63.8, 57, 3, 3], [71.5, 133.8, 57, 3, 3]],
-    columns: [[100.8, 15.3, 3, 12, 3]],
-    fields: [[142.5, 23.5, 45, 25, 5]],
+    bands: [[142.5, 15.5, 45, 10, 7.4, 0], [154.5, 76.25, 21, 3, 3, 1], [77.5, 146.35, 45, 1.5, 1.5, 1], [71.5, 63.8, 57, 3, 3, 1], [71.5, 133.8, 57, 3, 3, 1]],
+    columns: [[101.4, 12.3, 3, 12, 3, 1], [163.5, 26.5, 3, 25, 3, 2], [152.5, 26.5, 3, 25, 3, 2], [174.5, 26.5, 3, 25, 3, 2]],
     cords: [97, 156, 6, 4],
-    height: .667,
-    width: .7
+    tall: .644,
+    floor: -.155,
+    top: .905
   },
   men: {
-    bands: [[146, 73.25, 24, 3, 3], [79, 167.4, 42, 2, 2]],
-    columns: [[102, 11, 7, 31.5, 7]],
-    fields: [],
+    bands: [[146, 74, 24, 3, 3, 1], [75, 167.4, 50, 2, 2, 1]],
+    columns: [[102, 11, 7, 31.5, 7, 0]],
     buttons: [97, 176, 6, 4],
-    height: .755,
-    width: .76
+    tall: .737,
+    floor: -.1,
+    top: .99
   }
 };
-const SHEET = 200;
+const WIDE = .78;
+const SHEET = 200, TILE = 27, CELL = 480;
 const luminance = color => [1, 3, 5].reduce((sum, at, i) => sum + parseInt(color.slice(at, at + 2), 16) / 255 * [.3, .59, .11][i], 0);
 const chroma = color => {
   const c = [1, 3, 5].map(at => parseInt(color.slice(at, at + 2), 16));
@@ -39,51 +41,59 @@ async function model(name) {
   const file = await response.arrayBuffer();
   const length = new DataView(file).getUint32(12, true);
   const json = JSON.parse(new TextDecoder().decode(new Uint8Array(file, 20, length)));
-  const kinds = { 5120: Int8Array, 5122: Int16Array, 5123: Uint16Array };
-  const geometry = new BufferGeometry();
-  const { attributes, indices } = json.meshes[0].primitives[0];
+  const kinds = { 5120: Int8Array, 5121: Uint8Array, 5122: Int16Array, 5123: Uint16Array };
   const read = index => {
     const accessor = json.accessors[index], view = json.bufferViews[accessor.bufferView];
     const Kind = kinds[accessor.componentType];
     return { accessor, view, data: new Kind(file, 28 + length + view.byteOffset, view.byteLength / Kind.BYTES_PER_ELEMENT) };
   };
-  for (const [key, name] of [["POSITION", "position"], ["NORMAL", "normal"], ["TEXCOORD_0", "uv"]]) {
-    const { accessor, view, data } = read(attributes[key]);
-    const buffer = new InterleavedBuffer(data, view.byteStride / data.BYTES_PER_ELEMENT);
-    geometry.setAttribute(name, new InterleavedBufferAttribute(buffer, name === "uv" ? 2 : 3, 0, accessor.normalized));
+  const parts = {};
+  for (const mesh of json.meshes) {
+    const geometry = parts[mesh.name] = new BufferGeometry();
+    const { attributes, indices } = mesh.primitives[0];
+    for (const [key, name, size] of [["POSITION", "position", 3], ["NORMAL", "normal", 3], ["TEXCOORD_0", "uv", 2], ["COLOR_0", "color", 3]]) {
+      if (!(key in attributes)) continue;
+      const { accessor, view, data } = read(attributes[key]);
+      const buffer = new InterleavedBuffer(data, view.byteStride / data.BYTES_PER_ELEMENT);
+      geometry.setAttribute(name, new InterleavedBufferAttribute(buffer, size, 0, accessor.normalized));
+    }
+    const { accessor, data } = read(indices);
+    geometry.setIndex(new BufferAttribute(data.subarray(0, accessor.count), 1));
   }
-  const { accessor, data } = read(indices);
-  geometry.setIndex(new BufferAttribute(data.subarray(0, accessor.count), 1));
-  return { geometry, scale: json.nodes[0].scale[0] };
+  return { parts, scale: json.nodes[0].scale[0] };
 }
 
-/** Takes the ground off a strip, so that the motifs lie on the linen itself. */
+const near = (color, other, much) => Math.abs(luminance(color) - luminance(other)) < much && chroma(color) < 40;
+
+/** Takes the motifs out of a strip and changes their inks, so that the threads lie on the linen itself, as on a real shirt. */
 async function thread(svg, linen) {
   const root = new DOMParser().parseFromString(svg, "image/svg+xml").documentElement;
-  const cells = root.viewBox.baseVal.width / 24;
-  const grounds = Array(cells);
-  root.setAttribute("width", cells * 320);
-  root.setAttribute("height", 320);
-  for (const path of root.querySelectorAll(":scope > path")) {
-    const start = path.hasAttribute("shape-rendering") ? Number(path.getAttribute("d").slice(1).split(" ")[0]) / 24 : -1;
-    if (start < 0) grounds.fill(path.getAttribute("fill")); else grounds[start] = path.getAttribute("fill");
-    path.remove();
+  const paper = root.querySelector(":scope > path"), ground = paper.getAttribute("fill");
+  paper.remove();
+  const uses = [...root.querySelectorAll(":scope > use")], motifs = [...new Set(uses.map(use => use.getAttribute("href")))];
+  uses.forEach((use, i) => {
+    if (i >= motifs.length) return use.remove();
+    use.setAttribute("href", motifs[i]);
+    use.setAttribute("transform", "translate(" + (12 + 24 * i) + " 12)");
+  });
+  root.setAttribute("viewBox", "0 0 " + 24 * motifs.length + " 24");
+  root.setAttribute("width", CELL * motifs.length);
+  root.setAttribute("height", CELL);
+  const painted = [...root.querySelectorAll("[fill^='#'],[stroke^='#']")];
+  const inks = [ground, ...painted.map(node => node.getAttribute("fill"))].filter(c => c?.startsWith("#"));
+  const spare = [...new Set(inks)].filter(c => Math.abs(luminance(c) - luminance(linen)) > .3).sort((a, b) => chroma(b) - chroma(a))[0] || "#d8102a";
+  // White flowers on a red ground become red flowers on white linen: the ground and the linen change places.
+  const plain = near(ground, linen, .16), ink = Math.abs(luminance(ground) - luminance(linen)) < .16 ? spare : ground;
+  for (const node of painted) {
+    for (const name of ["fill", "stroke"]) {
+      const color = node.getAttribute(name);
+      if (!color?.startsWith("#")) continue;
+      if (color === ground) node.setAttribute(name, linen);
+      else if (near(color, linen, .16)) node.setAttribute(name, plain ? linen : ink);
+    }
   }
-  const inks = new Set([...root.querySelectorAll("[fill^='#']")].map(node => node.getAttribute("fill")));
-  const draw = async markup => {
-    const url = svgUrl(markup);
-    try { return await picture(url, ""); } finally { URL.revokeObjectURL(url); }
-  };
-  const whole = await draw(new XMLSerializer().serializeToString(root));
-  // Without its ground, a motif keeps only the inks that show on this linen.
-  const spare = [...inks, ...grounds].filter(c => c && Math.abs(luminance(c) - luminance(linen)) > .3).sort((a, b) => chroma(b) - chroma(a))[0] || "#d8102a";
-  for (const node of root.querySelectorAll("[fill^='#']")) {
-    if (Math.abs(luminance(node.getAttribute("fill")) - luminance(linen)) > .16) continue;
-    node.setAttribute("fill", linen);
-    if (node.hasAttribute("stroke")) node.setAttribute("stroke", linen);
-  }
-  const loose = await draw(new XMLSerializer().serializeToString(root));
-  return { whole, loose, grounds, cells, spare };
+  const url = svgUrl(new XMLSerializer().serializeToString(root));
+  try { return { image: await picture(url, ""), motifs: motifs.length, spare }; } finally { URL.revokeObjectURL(url); }
 }
 
 function sheet(size) {
@@ -96,50 +106,34 @@ function embroider(canvas, cut, art, linen) {
   const layer = sheet(canvas.width), ctx = layer.getContext("2d");
   const k = canvas.width / SHEET;
   ctx.scale(k, k);
-  const { whole, loose, grounds, cells, spare } = art;
-  const cell = 320;
-  const plain = ground => Math.abs(luminance(ground) - luminance(linen)) < .1 && chroma(ground) < 40;
-  // The outer lines of a strip belong to the strip: a band here has an edge of its own.
-  function tile(i, x, y, size, free = false, cropped = free) {
-    const inset = cropped ? 34 : 0;
-    const at = ((i % cells) + cells) % cells;
-    if (!free && !plain(grounds[at])) { ctx.fillStyle = grounds[at]; ctx.fillRect(x, y, size + .02, size + .02); }
-    ctx.drawImage(free || plain(grounds[at]) ? loose : whole, at * cell + (free ? inset : 0), inset, cell - (free ? inset * 2 : 0), cell - inset * 2, x, y, size, size);
-  }
-  function edge(x, y, width, height) { ctx.fillStyle = spare; ctx.fillRect(x, y, width, height); }
-  function band([x, y, width, height, size, framed]) {
+  const { image, motifs, spare } = art;
+  const edge = (x, y, width, height) => { ctx.fillStyle = spare; ctx.fillRect(x, y, width, height); };
+  const tile = (motif, x, y, size) => ctx.drawImage(image, motif % motifs * CELL, 0, CELL, CELL, x, y, size, size);
+  function inside(x, y, width, height, draw) {
     ctx.save();
     ctx.beginPath();
     ctx.rect(x, y, width, height);
     ctx.clip();
-    const top = y + (height - size) / 2, count = Math.ceil(width / size / 2) + 1, middle = x + width / 2;
-    for (let i = -count; i < count; i++) tile(i, middle + i * size, top, size, false, framed);
-    if (framed) {
+    draw();
+    ctx.restore();
+  }
+  function band([x, y, width, height, size, motif]) {
+    inside(x, y, width, height, () => {
+      const top = y + (height - size) / 2, count = Math.ceil(width / size / 2) + 1, middle = x + width / 2;
+      for (let i = -count; i < count; i++) tile(motif, middle + i * size, top, size);
+      if (height - size < 1) return;
+      // A wide band is closed by a line and a row of dots on both sides.
       for (const [line, dots] of [[y, y + .5], [y + height - .3, y + height - 1]]) {
         edge(x, line, width, .3);
         for (let i = 0; i < width; i++) edge(x + i + .25, dots, .5, .5);
       }
-    }
-    ctx.restore();
+    });
   }
   function side() {
     for (const cutting of cut.bands) if (cutting[0] > 100) band(cutting);
-    for (const [x, y, width, height, size] of cut.columns) {
-      ctx.save();
-      ctx.beginPath();
-      ctx.rect(x, y, width, height);
-      ctx.clip();
-      for (let i = 0; i * size < height; i++) tile(i, x, y + i * size, size);
-      ctx.restore();
-      for (const at of [x - .35, x + width + .1]) edge(at, y, .25, height);
-    }
-    for (const [x, y, width, height, step] of cut.fields) {
-      for (let row = 0; row * step < height; row++) {
-        for (let i = -5; i < 5; i++) {
-          if ((i + row) % 2) continue;
-          tile(0, x + width / 2 + i * step + step * .14, y + row * step + step * .14, step * .72, true);
-        }
-      }
+    for (const [x, y, width, height, size, motif] of cut.columns) {
+      inside(x, y, width, height, () => { for (let i = 0; i * size < height; i++) tile(motif, x, y + i * size, size); });
+      for (const at of [x - .4, x + width + .15]) edge(at, y, .25, height);
     }
   }
   side();
@@ -169,7 +163,7 @@ function embroider(canvas, cut, art, linen) {
   ctx.fillRect(0, 0, layer.width, layer.height);
 
   const page = canvas.getContext("2d");
-  page.fillStyle = page.createPattern(flax(linen), "repeat");
+  page.fillStyle = linen;
   page.fillRect(0, 0, canvas.width, canvas.height);
   if (cut.buttons) {
     page.fillStyle = luminance(linen) > .5 ? "#ffffff" : spare;
@@ -178,75 +172,37 @@ function embroider(canvas, cut, art, linen) {
   page.drawImage(layer, 0, 0);
 }
 
-// Hand-spun flax is uneven: some threads are thicker and darker than their neighbours.
-const cloths = {};
-function flax(linen) {
-  if (cloths[linen]) return cloths[linen];
-  const canvas = sheet(1024), ctx = canvas.getContext("2d");
-  ctx.fillStyle = linen;
-  ctx.fillRect(0, 0, 1024, 1024);
-  const [dark, light] = luminance(linen) > .5 ? ["#7a6a4e", "#ffffff"] : ["#000000", "#8d8478"];
-  let seed = 11;
-  const random = () => (seed = seed * 16807 % 2147483647) / 2147483647;
-  for (let i = 0; i < 5200; i++) {
-    ctx.fillStyle = i % 3 ? dark : light;
-    ctx.globalAlpha = .02 + random() * .075;
-    const at = random() * 1024, from = random() * 1024, length = 40 + random() * 420, thick = random() > .93 ? 2 : 1;
-    // A thread that leaves on one side comes back on the other, so the cloth has no joins.
-    for (const start of [from, from - 1024]) {
-      if (i % 2) ctx.fillRect(start, at, length, thick); else ctx.fillRect(at, start, thick, length);
-    }
+// The linen moves only below the chest and only away from the body, so it never cuts through the person.
+// The sleeves are gathered at the wrists and stay with the arms.
+const HANG = `
+  uniform vec3 swing; uniform float now, tall, unit;
+  float loose(vec3 p) {
+    float down = 1. - smoothstep(0., .62, p.y * unit / tall);
+    return down * down * (1. - smoothstep(.205, .245, abs(p.x) * unit));
   }
-  return cloths[linen] = canvas;
-}
-
-function weave(renderer) {
-  const canvas = document.createElement("canvas");
-  canvas.width = canvas.height = 64;
-  const ctx = canvas.getContext("2d");
-  let seed = 7;
-  const random = () => (seed = seed * 16807 % 2147483647) / 2147483647;
-  for (let y = 0; y < 16; y++) {
-    for (let x = 0; x < 16; x++) {
-      const over = (x + y) % 2, light = 120 + random() * 70 + over * 45;
-      const shade = over ? ctx.createLinearGradient(x * 4, 0, x * 4 + 4, 0) : ctx.createLinearGradient(0, y * 4, 0, y * 4 + 4);
-      shade.addColorStop(0, "#333");
-      shade.addColorStop(.5, "rgb(" + [light, light, light] + ")");
-      shade.addColorStop(1, "#333");
-      ctx.fillStyle = shade;
-      ctx.fillRect(x * 4, y * 4, 4, 4);
-    }
-  }
-  const texture = new CanvasTexture(canvas);
-  texture.wrapS = texture.wrapT = RepeatWrapping;
-  texture.repeat.set(130, 130);
-  texture.anisotropy = renderer.capabilities.getMaxAnisotropy();
-  return texture;
-}
-
-// Loose cloth lags behind the turn, flares with speed and breathes a little when it hangs still.
+  float wave(vec3 p) { return .5 + .3 * sin(p.x * unit * 19. + now * 1.1) + .2 * sin(p.x * unit * 31. - now * 1.6 + p.y * unit * 11.); }
+  vec3 hang(vec3 p) {
+    float w = loose(p), a = swing.x * w;
+    p.xz = mat2(cos(a), sin(a), -sin(a), cos(a)) * p.xz * (1. + w * (swing.y + swing.z * wave(p)));
+    return p;
+  }`;
 function sway(material, uniforms) {
   material.onBeforeCompile = shader => {
     Object.assign(shader.uniforms, uniforms);
     shader.vertexShader = shader.vertexShader
-      .replace("#include <common>", `#include <common>
-        uniform vec3 swing; uniform float now, tall, height;
-        float loose(vec3 p){ float d = 1. - smoothstep(0., .72, p.y / tall); return d * d; }
-        vec3 hang(vec3 p){
-          float w = loose(p), a = swing.x * w, u = height / tall;
-          p.xz *= 1. + swing.y * w;
-          p.xz = mat2(cos(a), sin(a), -sin(a), cos(a)) * p.xz;
-          float ripple = sin(p.x * u * 16. + now * 1.1) * .5 + sin(p.x * u * 27. - now * 1.7 + p.y * 9.) * .3;
-          p.z += w * ripple * swing.z / u;
-          p.x += w * sin(now * .8 + p.y * 5.) * swing.z * .5 / u;
-          return p;
-        }`)
+      .replace("#include <common>", "#include <common>" + HANG)
       .replace("#include <beginnormal_vertex>", `#include <beginnormal_vertex>
-        { float w = loose(position), a = swing.x * w, u = height / tall;
+        { float w = loose(position), a = swing.x * w;
           objectNormal.xz = mat2(cos(a), sin(a), -sin(a), cos(a)) * objectNormal.xz;
-          objectNormal.x -= objectNormal.z * w * swing.z * (8. * cos(position.x * u * 16. + now * 1.1) + 8. * cos(position.x * u * 27. - now * 1.7 + position.y * 9.));
+          objectNormal.x -= objectNormal.z * w * swing.z * (.8 * cos(position.x * unit * 19. + now * 1.1) + .9 * cos(position.x * unit * 31. - now * 1.6 + position.y * unit * 11.));
           objectNormal = normalize(objectNormal); }`)
       .replace("#include <begin_vertex>", "vec3 transformed = hang(position);");
+    // Two sheets lie one over the other, so a new pattern grows through the old one.
+    shader.fragmentShader = shader.fragmentShader
+      .replace("#include <common>", "#include <common>\nuniform sampler2D other, flax; uniform float turn;")
+      .replace("#include <map_fragment>", `
+        diffuseColor *= mix(texture2D(map, vMapUv), texture2D(other, vMapUv), turn);
+        diffuseColor.rgb *= mix(1., texture2D(flax, vMapUv * TILES).r * 2., .85);`.replace("TILES", (SHEET / TILE).toFixed(3)));
   };
   return material;
 }
@@ -257,14 +213,27 @@ export function mount(section, ui) {
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = PCFSoftShadowMap;
   const small = matchMedia("(width < 760px)").matches;
-  const texture = new CanvasTexture(sheet(Math.min(small ? 2048 : 4096, renderer.capabilities.maxTextureSize)));
-  texture.flipY = false;
-  texture.colorSpace = SRGBColorSpace;
-  texture.anisotropy = renderer.capabilities.getMaxAnisotropy();
+  const size = Math.min(small ? 2048 : 3072, renderer.capabilities.maxTextureSize), sharp = renderer.capabilities.getMaxAnisotropy();
+  const sheets = [0, 1].map(() => {
+    const texture = new CanvasTexture(sheet(size));
+    texture.flipY = false;
+    texture.colorSpace = SRGBColorSpace;
+    texture.anisotropy = sharp;
+    return texture;
+  });
+  const scan = async (name, times) => {
+    const texture = await new TextureLoader().loadAsync(import.meta.env.BASE_URL + "shirt/" + name + ".webp");
+    texture.flipY = false;
+    texture.wrapS = texture.wrapT = RepeatWrapping;
+    texture.repeat.setScalar(times);
+    texture.anisotropy = sharp;
+    return texture;
+  };
+  const scans = Promise.all([scan("linen", 1), scan("linen-relief", SHEET / TILE)]);
 
   const scene = new Scene();
   const camera = new PerspectiveCamera(24, 1, .1, 10);
-  const key = new DirectionalLight("#fff8ee", 2.5);
+  const key = new DirectionalLight("#fffaf3", 2.4);
   key.position.set(-1.3, 1.5, 1.7);
   key.castShadow = true;
   key.shadow.mapSize.set(2048, 2048);
@@ -276,44 +245,65 @@ export function mount(section, ui) {
   rim.position.set(1.8, .7, -1.2);
   const fill = new DirectionalLight("#dfe8ff", .55);
   fill.position.set(1.6, .1, 1.5);
-  scene.add(key, rim, fill, new HemisphereLight("#ffffff", "#ffe6a6", 1.15));
+  scene.add(key, rim, fill, new HemisphereLight("#ffffff", "#dfe3ee", 1.2));
 
-  const uniforms = { swing: { value: [0, 0, 0] }, now: { value: 0 }, tall: { value: 1 }, height: { value: 1 } };
-  const material = sway(new MeshPhysicalMaterial({
-    map: texture, bumpMap: weave(renderer), bumpScale: .9, roughness: .92, sheen: .35, sheenRoughness: .6, sheenColor: new Color("#ffffff"), side: DoubleSide
+  const uniforms = {
+    swing: { value: [0, 0, 0] }, now: { value: 0 }, tall: { value: 1 }, unit: { value: 1 },
+    other: { value: sheets[1] }, turn: { value: 0 }, flax: { value: null }
+  };
+  const cloth = sway(new MeshPhysicalMaterial({
+    map: sheets[0], normalScale: new Vector2(.8, -.8), roughness: .92, sheen: .3, sheenRoughness: .6, sheenColor: new Color("#ffffff"),
+    side: DoubleSide, vertexColors: true
   }), uniforms);
   const shade = sway(new MeshDepthMaterial({ depthPacking: RGBADepthPacking, side: DoubleSide }), uniforms);
-  const mesh = new Mesh(new BufferGeometry(), material);
-  mesh.customDepthMaterial = shade;
-  mesh.castShadow = mesh.receiveShadow = true;
-  mesh.frustumCulled = false;
-  scene.add(mesh);
+  const person = new Group(), figure = {};
+  for (const [name, material] of Object.entries({
+    shirt: cloth,
+    body: new MeshStandardMaterial({ color: "#a3a7b2", roughness: .78, vertexColors: true }),
+    clothes: new MeshStandardMaterial({ color: "#3a3f4e", roughness: .95, vertexColors: true, side: DoubleSide })
+  })) {
+    const mesh = figure[name] = new Mesh(new BufferGeometry(), material);
+    mesh.castShadow = mesh.receiveShadow = true;
+    mesh.frustumCulled = false;
+    person.add(mesh);
+  }
+  figure.shirt.customDepthMaterial = shade;
+  scene.add(person);
 
   const models = {}, still = matchMedia("(prefers-reduced-motion: reduce)");
-  let kind, linen, art, drawn, version = 0, visible = false, frame = 0, last = 0;
-  let yaw = -2.4, tilt = 0, speed = 0, lag = 0, pull = 0, drag = null, touched = false, clock = 0;
+  let kind, front = 0, drawn, version = 0, visible = false, frame = 0, last = 0;
+  let yaw = -2.4, speed = 0, lag = 0, pull = 0, drag = null, touched = false, clock = 0;
   const chosen = name => section.querySelector("[name=" + name + "]:checked").value;
 
   async function sew() {
     const id = ++version, drawing = ui.drawing();
     if (!drawing) return;
-    const wear = chosen("garment"), cloth = chosen("linen");
+    const wear = chosen("garment"), linen = chosen("linen");
     models[wear] ??= model(wear);
-    const [{ geometry, scale }, { svg }] = await Promise.all([models[wear],
-      ui.repeat({ ...drawing.options, ...automatic, shape: "strip" })]);
-    const next = await thread(svg, cloth);
+    const [{ parts, scale }, { svg }, [flax, relief]] = await Promise.all([models[wear],
+      ui.repeat({ ...drawing.options, ...automatic, shape: "strip", scheme: "repeat", grid: 1, variety: 3 }), scans]);
+    const art = await thread(svg, linen);
     if (id !== version) return;
-    art = next;
-    linen = cloth;
-    embroider(texture.image, CUTS[wear], art, linen);
-    texture.needsUpdate = true;
-    if (kind !== wear) {
+    if (!uniforms.flax.value) { uniforms.flax.value = flax; cloth.normalMap = relief; cloth.needsUpdate = true; }
+    const other = kind !== wear;
+    if (other && drawn) {
+      // Another person steps in: the first one fades out, then the new one fades in.
+      delete section.dataset.ready;
+      await new Promise(done => setTimeout(done, still.matches ? 0 : 320));
+      if (id !== version) { section.dataset.ready = ""; return; }
+    }
+    // The new embroidery goes on the sheet that is not seen at the moment.
+    const back = other ? front : 1 - front;
+    embroider(sheets[back].image, CUTS[wear], art, linen);
+    sheets[back].needsUpdate = true;
+    front = back;
+    if (other || still.matches) uniforms.turn.value = front;
+    if (other) {
       kind = wear;
-      mesh.geometry = geometry;
-      mesh.scale.setScalar(scale);
-      mesh.position.y = -CUTS[wear].height / 2;
-      uniforms.tall.value = CUTS[wear].height / scale;
-      uniforms.height.value = CUTS[wear].height;
+      for (const [name, mesh] of Object.entries(figure)) mesh.geometry = parts[name];
+      person.scale.setScalar(scale);
+      uniforms.unit.value = scale;
+      uniforms.tall.value = CUTS[wear].tall;
       fit();
     }
     drawn = true;
@@ -327,8 +317,8 @@ export function mount(section, ui) {
     renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
-    const { height, width } = CUTS[kind || "women"];
-    camera.position.z = Math.max(height * 1.1, width * 1.1 / camera.aspect) / 2 / Math.tan(camera.fov * Math.PI / 360) + .1;
+    const { floor, top } = CUTS[kind || "women"], high = Math.max(top - floor, WIDE / camera.aspect);
+    camera.position.set(0, floor + high / 2, high / 2 / Math.tan(camera.fov * Math.PI / 360));
     camera.updateProjectionMatrix();
     run();
   }
@@ -353,8 +343,10 @@ export function mount(section, ui) {
       lag += pull * dt;
       uniforms.now.value += dt;
     }
-    uniforms.swing.value = [Math.max(-.6, Math.min(.6, lag * 1.6)), Math.min(.16, Math.abs(speed) * .022), quiet ? 0 : .0035 + Math.min(.008, Math.abs(speed) * .0016)];
-    mesh.rotation.set(tilt, yaw, 0);
+    uniforms.swing.value = [Math.max(-.07, Math.min(.07, lag * .22)), .002 + Math.min(.05, Math.abs(speed) * .009 + Math.abs(lag) * .03), quiet ? 0 : .008 + Math.min(.02, Math.abs(speed) * .004)];
+    const step = front - uniforms.turn.value;
+    if (step) uniforms.turn.value += Math.sign(step) * Math.min(Math.abs(step), dt / .55);
+    person.rotation.y = yaw;
     renderer.render(scene, camera);
     canvas.dataset.yaw = yaw.toFixed(3);
     if (visible && (!quiet || drag || Math.abs(speed) > .01)) run(); else last = 0;
@@ -363,7 +355,7 @@ export function mount(section, ui) {
 
   canvas.addEventListener("pointerdown", event => {
     if (!event.isPrimary || event.button) return;
-    drag = { x: event.clientX, y: event.clientY, time: event.timeStamp };
+    drag = { x: event.clientX, time: event.timeStamp };
     touched = true;
     speed = 0;
     canvas.setPointerCapture(event.pointerId);
@@ -373,10 +365,9 @@ export function mount(section, ui) {
     if (!drag) return;
     const turn = (event.clientX - drag.x) / canvas.clientWidth * 5.2;
     yaw += turn;
-    tilt = Math.max(-.3, Math.min(.45, tilt + (event.clientY - drag.y) / canvas.clientHeight * 1.2));
     speed = speed * .6 + turn / Math.max(.008, (event.timeStamp - drag.time) / 1000) * .4;
     speed = Math.max(-9, Math.min(9, speed));
-    drag = { x: event.clientX, y: event.clientY, time: event.timeStamp };
+    drag = { x: event.clientX, time: event.timeStamp };
   });
   for (const type of ["pointerup", "pointercancel", "lostpointercapture"]) {
     canvas.addEventListener(type, event => {

@@ -4,6 +4,7 @@ import Page from "../../layouts/Page.astro";
 import Map from "../../components/Map.astro";
 import Legend from "../../components/Legend.astro";
 import Card from "../../components/Card.astro";
+import Dressed from "../../components/Dressed.astro";
 import Invitation from "../../components/Invitation.astro";
 import Questions from "../../components/Questions.astro";
 
@@ -46,5 +47,6 @@ const schema = (url: string, image: string) => ({ "@type": "WebSite", name: bran
     <a class="quiet more" href={home + "schools/#modern"}>{t(`All ${modern.length} modern`, `${plural(modern.length, "", "Увесь", "Усі", "Усі")} ${modern.length} ${plural(modern.length, "", "сучасний", "сучасні", "сучасних")}`)} <span aria-hidden="true">→</span></a>
   </section>
   <Invitation {lang} />
+  <Dressed {lang} />
   <Questions {lang} />
 </Page>
