@@ -15,7 +15,7 @@ var schools = Schools.All.Select(school =>
     var tile = PatternGenerator.Generate(name, new PatternOptions { School = school.Key });
     var file = Path.Combine(tiles.FullName, school.Key);
     File.WriteAllText(file + ".svg", tile.Svg);
-    File.WriteAllText(file + ".txt", tile.Explain());
+    WriteStories(file, tile);
     return new
     {
         key = school.Key,
@@ -49,7 +49,14 @@ var html = File.ReadAllText("index.html")
     .Replace("{{school}}", cover.School.Title.Ukrainian, StringComparison.Ordinal)
     .Replace("{{cover}}", cover.Svg, StringComparison.Ordinal);
 File.WriteAllText(Path.Combine(output, "index.html"), html);
-File.WriteAllText(Path.Combine(output, "cover.txt"), cover.Explain());
+WriteStories(Path.Combine(output, "cover"), cover);
+WriteTexts(Path.Combine(output, "favicon"), "Знак сайту «Візерунок».", "The Vizerunok site icon.");
+WriteTexts(Path.Combine(output, "apple-touch-icon"), "Знак сайту «Візерунок» розміром 180 × 180 пікселів.",
+    "The Vizerunok site icon at 180 × 180 pixels.");
+WriteTexts(Path.Combine(output, "social"),
+    "Твоє ім’я. Твій візерунок.\n\n" + string.Join("\n", new[] { "Леся", "Олена", "Київ", "Роман" }
+        .Select(person => PatternGenerator.Generate(person, cover.Options).Explain(PatternLanguage.Ukrainian))),
+    "Your name. Your pattern.\n\nThe four panels show modern interpretations of Volyn embroidery, Samchykivka painting, Hutsul embroidery and Petrykivka painting.\nhttps://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md");
 File.WriteAllText(Path.Combine(output, "robots.txt"), $"User-agent: *\nAllow: /\nSitemap: {url}sitemap.xml\n");
 File.WriteAllText(Path.Combine(output, "sitemap.xml"), $"""
     <?xml version="1.0" encoding="UTF-8"?>
@@ -58,16 +65,32 @@ File.WriteAllText(Path.Combine(output, "sitemap.xml"), $"""
 File.WriteAllText(Path.Combine(output, "llms.txt"), $"""
     # Vizerunok
 
-    > Give a name a Ukrainian folk pattern and a story in English and Ukrainian. The drawings are modern interpretations.
+    > Give a name a Ukrainian folk pattern and a story in English or Ukrainian. The drawings are modern interpretations.
 
     - [Make a pattern]({url}) runs locally. Try {url}#name=Olena&shape=cover
     - [Library](https://www.nuget.org/packages/ManagedCode.Vizerunok) provides the engine. PatternGenerator.Generate(name) returns a Pattern with Svg, School, Accessibility and Explain().
     - [CLI](https://www.nuget.org/packages/Vizerunok) installs with `dotnet tool install --global Vizerunok`.
     - [24 schools and sources](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md)
-    - [Українською](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md)
+    - [Ukrainian guide](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md)
 
-    Where WebMCP is available, use list_schools, generate_pattern and explain_pattern. Keep SVG and TXT together.
+    Where WebMCP is available, use list_schools, generate_pattern and explain_pattern. Set language to english or ukrainian to override the page language. Keep SVG and TXT together.
     """);
+
+static void WriteStories(string file, Pattern ukrainian)
+{
+    var english = PatternGenerator.Generate("Lesia", ukrainian.Options);
+    WriteTexts(file, ukrainian.Explain(PatternLanguage.Ukrainian), english.Explain(PatternLanguage.English));
+    // The English map needs the tile for the name in its story. Covers are drawn in the editor.
+    if (english.Options.Shape == PatternShape.Tile) File.WriteAllText(file + ".en.svg", english.Svg);
+}
+
+static void WriteTexts(string file, string ukrainian, string english)
+{
+    File.WriteAllText(file + ".uk.txt", ukrainian);
+    File.WriteAllText(file + ".en.txt", english);
+    // A repeat publish may still contain the old bilingual files and their precompressed copies.
+    foreach (var suffix in new[] { ".txt", ".txt.br", ".txt.gz" }) File.Delete(file + suffix);
+}
 
 static string[] Colors(PatternOptions options) =>
     Regex.Matches(PatternGenerator.Generate(name, options).Svg, "#[a-fA-F0-9]{6}")

@@ -1,0 +1,26 @@
+“Lesia” · Vytynanka paper cutting
+All of Ukraine; Podillia was the main region (example: Sainka, Vinnytsia oblast)
+
+Village houses were decorated with cut paper from the mid-19th century: on walls, beams, windows and stoves. In 1969 an exhibition in Kyiv made the cutters of one Podillia village, Sainka, known across the country.
+Paper is folded in two, four or eight and cut with scissors or a knife, so the pattern comes out symmetrical when it is opened.
+
+Each school gets a score based on its key and the name. The highest score wins. The same name always picks the same school.
+The design takes the form of one large square edged by five small ones. The drawing is a free modern interpretation of the tradition.
+Derevo (tree). A plant built round a vertical line, often with birds on the branches.
+Ptashky (birds). Birds, alone or on the branches of a tree.
+Rozetka (rosette). A round openwork star or flower.
+
+The style is abstract, with roundness 0 and calm 1. The palette is traditional.
+On #ffffff, the main colours are #15100f and #15100f, with #d9102b for accents and #15100f for outlines.
+On #d9102b, the main colours are #ffffff and #ffffff, with #ffc72e for accents and #ffffff for outlines.
+On #1546d8, the main colours are #ffffff and #ffffff, with #ffc72e for accents and #ffffff for outlines.
+Traditional palette · White or one-colour paper; Podillia pieces were usually cut from a single sheet, so they have one colour.
+Colour check in five views passed. Minimum contrast 4.24∶1, minimum OKLab distance 0.146.
+
+To draw this again, use Vizerunok 0.3.0.
+vizerunok generate --shape cover --style abstract --roundness 0 --calm 1 --theme traditional --language english -- 'Lesia'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0
+https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download
+https://24tv.ua/nove_zhittya_dlya_ukrayinskih_vitinanok_n1104655

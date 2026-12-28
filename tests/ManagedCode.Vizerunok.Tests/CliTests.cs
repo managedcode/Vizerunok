@@ -126,6 +126,48 @@ public sealed class CliTests : IDisposable
     }
 
     [Test]
+    public async Task GenerateSelectsLanguageForEachNameAndBadgeHonorsOverrides()
+    {
+        var result = await RunAsync(["generate", "Леся", "Lesia", "--output", Output]);
+        await Assert.That(result.Code).IsEqualTo(0);
+        foreach (var name in new[] { "Леся", "Lesia" })
+        {
+            var text = File.ReadAllText(Path.Combine(Output, name + ".txt"));
+            await Assert.That(text).IsEqualTo(PatternGenerator.Generate(name).Explain());
+        }
+
+        result = await RunAsync(["badge", "Леся", "--language", "english", "--output", Output]);
+        await Assert.That(result.Code).IsEqualTo(0);
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Леся.txt"))).Contains("--language english");
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Леся.svg"))).IsEqualTo(PatternGenerator.GenerateBadge("Леся"));
+    }
+
+    [Test]
+    public async Task BatchItemLanguageOverridesTheCommandAndMatchesTheSelectedJsonStory()
+    {
+        const string input = """
+            [{"name":"Lesia","language":"english","group":"a"},{"name":"Roman","group":"a"},{"name":"Олена","language":"english"}]
+            """;
+        string[] args = ["batch", "-", "--language", "ukrainian"];
+        var files = await RunAsync([.. args, "--output", Output], input);
+        var json = await RunAsync([.. args, "--json"], input);
+        await Assert.That(files.Code).IsEqualTo(0);
+        await Assert.That(json.Code).IsEqualTo(0);
+        using var document = JsonDocument.Parse(json.Output);
+        foreach (var row in document.RootElement.EnumerateArray())
+        {
+            var name = row.GetProperty("name").GetString()!;
+            var language = name == "Roman" ? "ukrainian" : "english";
+            await Assert.That(row.GetProperty("language").GetString()).IsEqualTo(language);
+            var stories = row.GetProperty("explanation");
+            await Assert.That(stories.GetProperty("english").GetString()).Contains("--language english");
+            await Assert.That(stories.GetProperty("ukrainian").GetString()).Contains("--language ukrainian");
+            await Assert.That(File.ReadAllText(Path.Combine(Output, name + ".txt"))).IsEqualTo(stories.GetProperty(language).GetString());
+            await Assert.That(File.ReadAllText(Path.Combine(Output, name + ".svg"))).IsEqualTo(row.GetProperty("svg").GetString());
+        }
+    }
+
+    [Test]
     public async Task JsonBatchPreservesIdsCyrillicAndStyles()
     {
         const string input = """
@@ -147,6 +189,8 @@ public sealed class CliTests : IDisposable
         });
         await Assert.That(item.GetProperty("id").GetString()).IsEqualTo("ключ");
         await Assert.That(item.GetProperty("name").GetString()).IsEqualTo("Київ");
+        await Assert.That(item.GetProperty("language").GetString()).IsEqualTo("ukrainian");
+        await Assert.That(json.RootElement[1].GetProperty("language").GetString()).IsEqualTo("english");
         await Assert.That(item.GetProperty("school").GetString()).IsEqualTo(expected.School.Key);
         await Assert.That(item.GetProperty("svg").GetString()).IsEqualTo(expected.Svg);
         await Assert.That(item.GetProperty("explanation").GetProperty("english").GetString()).IsEqualTo(expected.Explain(PatternLanguage.English));
@@ -226,6 +270,8 @@ public sealed class CliTests : IDisposable
     [Arguments("""{"name":"x","figure":"circle"}""")]
     [Arguments("""{"name":"x","group":123}""")]
     [Arguments("""{"name":"x","theme":"7"}""")]
+    [Arguments("""{"name":"x","language":"both"}""")]
+    [Arguments("""{"name":"x","language":"1"}""")]
     [Arguments("""{"name":"x","school":"missing"}""")]
     [Arguments("""{"name":"x","color":"invalid"}""")]
     [Arguments("broken")]
@@ -265,6 +311,9 @@ public sealed class CliTests : IDisposable
     [Arguments("generate A --shape circle")]
     [Arguments("badge A --color violet")]
     [Arguments("schools --language other")]
+    [Arguments("generate A --language both")]
+    [Arguments("badge A --language both")]
+    [Arguments("batch - --json --language both")]
     [Arguments("check --school missing")]
     [Arguments("batch -")]
     [Arguments("batch - --json --output out")]
@@ -302,8 +351,12 @@ public sealed class CliTests : IDisposable
         }
 
         var table = await RunAsync(["schools"]);
-        await Assert.That(table.Output).Contains(Schools.All[0].Title.English);
-        await Assert.That(table.Output).Contains(Schools.All[0].Title.Ukrainian);
+        await Assert.That(table.Output).IsEqualTo((await RunAsync(["schools", "--language", "english"])).Output);
+        foreach (var school in Schools.All)
+        {
+            await Assert.That(table.Output).Contains($"{school.Key}\t{school.Title.English}\t{school.Place.English}");
+            await Assert.That(table.Output).DoesNotContain(school.Title.Ukrainian);
+        }
     }
 
     [Test]

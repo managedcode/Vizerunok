@@ -1,4 +1,4 @@
-[Українська](Schools.uk.md) · [Vizerunok](../README.md)
+[Ukrainian guide](Schools.uk.md) · [Vizerunok](../README.md)
 
 # 24 schools of Ukrainian ornament
 
@@ -37,11 +37,11 @@ Village women once repainted their house walls every spring. Tetiana Pata taught
 
 ### Motifs
 
-- **Little onion (Цибулька).** An invented flower that does not grow in nature. The name means "little onion".
-- **Curly flower (Кучерявка).** An invented flower. The name means "curly one".
-- **Guelder rose (Калина).** Clusters of round berries.
-- **Fern (Папороть).** A long feathery leaf, close to an acanthus leaf.
-- **Firebird (Жар-птиця).** A fairy-tale bird with patterns all over its body.
+- **Tsybulka (little onion).** An invented flower that does not grow in nature. The name means "little onion".
+- **Kucheriavka (curly flower).** An invented flower. The name means "curly one".
+- **Kalyna (guelder rose).** Clusters of round berries.
+- **Paporot (fern).** A long feathery leaf, close to an acanthus leaf.
+- **Zhar-ptytsia (firebird).** A fairy-tale bird with patterns all over its body.
 
 ### Sources
 
@@ -63,12 +63,12 @@ Weaving in Krolevets is first mentioned in a survey of 1765-1769. At the Paris W
 
 ### Motifs
 
-- **Rhombus (Ромб).** A diamond shape, repeated in rows.
-- **Frog (Жаба).** A diamond with hooks on its corners.
-- **Little rakes (Грабельки).** A row of short teeth, like a rake.
-- **Full rosette (Повна рожа).** An eight-pointed star or rosette.
-- **Tree of life (Дерево життя).** A plant with a straight stem and side branches, often like a three-armed candlestick.
-- **Two-headed eagle (Двоголовий орел).** A bird with two heads and open or lowered wings.
+- **Romb (rhombus).** A diamond shape, repeated in rows.
+- **Zhaba (frog).** A diamond with hooks on its corners.
+- **Hrabelky (little rakes).** A row of short teeth, like a rake.
+- **Povna rozha (full rosette).** An eight-pointed star or rosette.
+- **Derevo zhyttia (tree of life).** A plant with a straight stem and side branches, often like a three-armed candlestick.
+- **Dvoholovyi orel (two-headed eagle).** A bird with two heads and open or lowered wings.
 
 ### Sources
 
@@ -89,12 +89,12 @@ In the kiln the green paint runs a little, and potters call these marks "tears".
 
 ### Motifs
 
-- **Flowers (Квіти).** Simple outlined flowers with leaves.
-- **Deer (Олень).** A deer drawn in a thin scratched outline.
-- **Birds (Пташки).** Small birds among branches and flowers.
-- **Hunter (Мисливець).** A figure of a hunter from a Hutsul everyday scene.
-- **Musicians (Музики).** Figures of village musicians.
-- **Saint Nicholas (Святий Миколай).** The figure of the saint.
+- **Kvity (flowers).** Simple outlined flowers with leaves.
+- **Olen (deer).** A deer drawn in a thin scratched outline.
+- **Ptashky (birds).** Small birds among branches and flowers.
+- **Myslyvets (hunter).** A figure of a hunter from a Hutsul everyday scene.
+- **Muzyky (musicians).** Figures of village musicians.
+- **Sviatyi Mykolai (Saint Nicholas).** The figure of the saint.
 
 ### Sources
 
@@ -116,11 +116,11 @@ Hutsul embroidery varies by village. Orange and red dominate in Kosmach, while V
 
 ### Motifs
 
-- **Zigzag (Кривулька).** A broken zigzag line.
-- **Little ladder (Драбинка).** Two parallel lines joined by short bars.
-- **Little spruces (Смерічки).** Small stepped spruce-tree shapes.
-- **Ram horns (Баранячі роги).** A pair of curls turned in opposite directions.
-- **Rosettes (Ружі).** Flower-like stars with petals round a centre.
+- **Kryvulka (zigzag).** A broken zigzag line.
+- **Drabynka (little ladder).** Two parallel lines joined by short bars.
+- **Smerichky (little spruces).** Small stepped spruce-tree shapes.
+- **Baraniachi rohy (ram horns).** A pair of curls turned in opposite directions.
+- **Ruzhi (rosettes).** Flower-like stars with petals round a centre.
 
 ### Sources
 
@@ -144,11 +144,11 @@ Painted houses could still be seen in Samchyky in the 1950s, then the custom alm
 
 ### Motifs
 
-- **Kosytsi (Косиці).** Stylised flower elements.
-- **Stars (Зірки).** Small star shapes between the larger figures.
-- **Dots (Крапки).** Rows or groups of dots that fill and frame shapes.
-- **Birds (Птахи).** Birds with a serrated outline.
-- **Human figure (Постать людини).** People in scenes from folk tales and village customs.
+- **Kosytsi (stylised flowers).** Stylised flower elements.
+- **Zirky (stars).** Small star shapes between the larger figures.
+- **Krapky (dots).** Rows or groups of dots that fill and frame shapes.
+- **Ptakhy (birds).** Birds with a serrated outline.
+- **Postat liudyny (human figure).** People in scenes from folk tales and village customs.
 
 ### Sources
 
@@ -171,11 +171,11 @@ This is an archaeological culture of about 5000-3000 BC, named after a village n
 
 ### Motifs
 
-- **Spiral (Спіраль).** A line or band of parallel lines that coils round the pot.
-- **S-shaped spiral (S-подібна спіраль).** Two coils joined into the letter S.
-- **Garland (Гірлянда).** Hanging arcs repeated in a row under the rim.
-- **Circle with a slanting line (Коло з навскісною лінією).** A circle crossed by one diagonal line.
-- **Ovals (Овали).** Two ovals placed on both sides of a diagonal line.
+- **Spiral.** A line or band of parallel lines that coils round the pot.
+- **S-podibna spiral (S-shaped spiral).** Two coils joined into the letter S.
+- **Hirlianda (garland).** Hanging arcs repeated in a row under the rim.
+- **Kolo z navskisnoiu liniieiu (circle with a slanting line).** A circle crossed by one diagonal line.
+- **Ovaly (ovals).** Two ovals placed on both sides of a diagonal line.
 
 ### Sources
 
@@ -198,11 +198,11 @@ In 1892 the writer Mykhailo Kotsiubynskyi wrote about the gifted embroiderers of
 
 ### Motifs
 
-- **Rhombus (Ромб).** A diamond, often with long sides or lines that run past its corners.
-- **Hooked rhombus (Ромб з гачками).** A diamond with small hooks along its edge.
-- **Little pine (Сосонка).** A straight stem with short slanting needles on both sides.
-- **Little combs (Гребінці).** A line with a row of short teeth.
-- **Flower (Квітка).** A complex geometric figure in the middle of the yoke of a Klembivka shirt. It is called a flower but is built from crosses and diamonds.
+- **Romb (rhombus).** A diamond, often with long sides or lines that run past its corners.
+- **Romb z hachkamy (hooked rhombus).** A diamond with small hooks along its edge.
+- **Sosonka (little pine).** A straight stem with short slanting needles on both sides.
+- **Hrebintsi (little combs).** A line with a row of short teeth.
+- **Kvitka (flower).** A complex geometric figure in the middle of the yoke of a Klembivka shirt. It is called a flower but is built from crosses and diamonds.
 
 ### Sources
 
@@ -225,12 +225,12 @@ After the deportation of the Crimean Tatars in 1944 the craft went into decline.
 
 ### Motifs
 
-- **Rose (Троянда).** A round many-petalled flower. In Örnek it is often read as a married woman.
-- **Tulip (Тюльпан).** A tall flower with pointed petals. It is often read as a young man. A tulip inside a rose is often read as love or marriage.
-- **Cypress (Кипарис).** A narrow upright tree. A cypress or a poplar is often read as an adult man.
-- **Almond (Мигдаль).** An almond shape or blossom. It is often read as an unmarried girl.
-- **Carnation (Гвоздика).** A fan-shaped flower with a toothed edge. It is often read as an older person, wisdom and experience.
-- **Navel (Кобек).** A rhombus used in weaving. The Crimean Tatar word means "navel".
+- **Troianda (rose).** A round many-petalled flower. In Örnek it is often read as a married woman.
+- **Tiulpan (tulip).** A tall flower with pointed petals. It is often read as a young man. A tulip inside a rose is often read as love or marriage.
+- **Kyparys (cypress).** A narrow upright tree. A cypress or a poplar is often read as an adult man.
+- **Myhdal (almond).** An almond shape or blossom. It is often read as an unmarried girl.
+- **Hvozdyka (carnation).** A fan-shaped flower with a toothed edge. It is often read as an older person, wisdom and experience.
+- **Kobek (navel).** A rhombus used in weaving. The Crimean Tatar word means "navel".
 
 ### Sources
 
@@ -253,10 +253,10 @@ Boiko embroiderers leave part of the sleeve bare. Until the 1930s it was mostly 
 
 ### Motifs
 
-- **Zigzag (Кривулька).** A broken zigzag line, the base of most patterns on pleats.
-- **Square with a dot (Квадрат з крапкою).** A square divided crosswise with a dot inside.
-- **Eight-petal rosette (Восьмипелюсткова розетка).** A geometric flower with eight petals.
-- **Tree of life (Дерево життя).** A small upright plant, often three in a row above the shoulder band.
+- **Kryvulka (zigzag).** A broken zigzag line, the base of most patterns on pleats.
+- **Kvadrat z krapkoiu (square with a dot).** A square divided crosswise with a dot inside.
+- **Vosmypeliustkova rozetka (eight-petal rosette).** A geometric flower with eight petals.
+- **Derevo zhyttia (tree of life).** A small upright plant, often three in a row above the shoulder band.
 
 ### Sources
 
@@ -277,11 +277,11 @@ Local people call these toys "zabavka", from the word for amusing a child, not "
 
 ### Motifs
 
-- **Willow twig (Вербівка).** A slightly bent stem with drop-shaped leaves.
-- **Little flower (Квіточка).** A circle or star with dots round it and a ring outside.
-- **Rosette flower (Ружа).** A flower with round petals drawn in one line without lifting the brush.
-- **Ring (Колко).** Several circles one inside another, edged with short red and green dashes.
-- **Little sun (Сонечко).** A filled circle in the middle of the rings.
+- **Verbivka (willow twig).** A slightly bent stem with drop-shaped leaves.
+- **Kvitochka (little flower).** A circle or star with dots round it and a ring outside.
+- **Ruzha (rosette flower).** A flower with round petals drawn in one line without lifting the brush.
+- **Kolko (ring).** Several circles one inside another, edged with short red and green dashes.
+- **Sonechko (little sun).** A filled circle in the middle of the rings.
 
 ### Sources
 
@@ -304,10 +304,10 @@ The eight-pointed star was so common on women's shirts here that it got a local 
 
 ### Motifs
 
-- **Volyn star (Волинська звізда).** An eight-pointed star, also called "vitriak" (windmill).
-- **Rozha flower (Рожа).** A flower with eight petals.
-- **Little lily (Лілейка).** A lily turned into a geometric shape.
-- **Rhombus (Ромб).** A diamond, alone or in rows.
+- **Volynska zvizda, the Volyn star.** An eight-pointed star, also called "vitriak" (windmill).
+- **Rozha (eight-petalled flower).** A flower with eight petals.
+- **Lileika (little lily).** A lily turned into a geometric shape.
+- **Romb (rhombus).** A diamond, alone or in rows.
 
 ### Sources
 
@@ -330,10 +330,10 @@ The name means "forty wedges", but the usual pattern has 48 triangles. The old m
 
 ### Motifs
 
-- **Forty wedges (Сорококлин).** A net of lines that divides the whole egg into small triangles.
-- **Rhombus (Ромб).** A diamond shape.
-- **Zigzag (Зигзаг).** A broken line round the egg.
-- **Cross (Хрест).** A straight or slanting cross.
+- **Sorokoklyn (forty wedges).** A net of lines that divides the whole egg into small triangles.
+- **Romb (rhombus).** A diamond shape.
+- **Zyhzah (zigzag).** A broken line round the egg.
+- **Khrest (cross).** A straight or slanting cross.
 
 ### Sources
 
@@ -356,10 +356,10 @@ Local legends link the black thread to mourning for men killed in raids. Another
 
 ### Motifs
 
-- **Rhombus (Ромб).** Diamonds in several colours or in black.
-- **Broken line (Ламана лінія).** A zigzag band.
-- **Spiral (Спіраль).** A curl or coil on the sleeve.
-- **Flowers (Квіти).** Stylised flowers, typical of the villages of Kryvche and Hermakivka.
+- **Romb (rhombus).** Diamonds in several colours or in black.
+- **Lamana liniia (broken line).** A zigzag band.
+- **Spiral.** A curl or coil on the sleeve.
+- **Kvity (flowers).** Stylised flowers, typical of the villages of Kryvche and Hermakivka.
 
 ### Sources
 
@@ -383,11 +383,11 @@ In 1893 there were 288 potters working in Opishnia. A pottery museum opened here
 
 ### Motifs
 
-- **Flowers (Квіти).** Large simple flowers without sharp angles.
-- **Bunches of grapes (Грона).** Clusters of round berries.
-- **Ears of grain (Колоски).** A stem with short grains on both sides.
-- **Branch (Гілка).** A curved branch with leaves, often part of a bouquet.
-- **Wreath (Віночок).** Flowers and leaves set in a ring.
+- **Kvity (flowers).** Large simple flowers without sharp angles.
+- **Hrona (bunches of grapes).** Clusters of round berries.
+- **Kolosky (ears of grain).** A stem with short grains on both sides.
+- **Hilka (branch).** A curved branch with leaves, often part of a bouquet.
+- **Vinochok (wreath).** Flowers and leaves set in a ring.
 
 ### Sources
 
@@ -409,11 +409,11 @@ Polissia was a land of weavers, and its embroidery copies woven cloth. In 2023 t
 
 ### Motifs
 
-- **Rosette (Розетка).** A figure with four, six or eight points, the most common motif here.
-- **Rhombus (Ромб).** Diamonds, single or one inside another.
-- **Eight-pointed star (Восьмикутна зірка).** A star with eight points.
-- **Broken line (Ламана лінія).** A zigzag line that runs along the band.
-- **Pecks (Подзьоби).** Rows of tiny geometric marks between the wide bands.
+- **Rozetka (rosette).** A figure with four, six or eight points, the most common motif here.
+- **Romb (rhombus).** Diamonds, single or one inside another.
+- **Vosmykutna zirka (eight-pointed star).** A star with eight points.
+- **Lamana liniia (broken line).** A zigzag line that runs along the band.
+- **Podzoby (pecks).** Rows of tiny geometric marks between the wide bands.
 
 ### Sources
 
@@ -437,11 +437,11 @@ From the mid-19th century, cut paper decorated the walls, beams, windows and sto
 
 ### Motifs
 
-- **Tree (Дерево).** A plant built round a vertical line, often with birds on the branches.
-- **Flowerpot (Вазон).** A pot with a branching flower that grows straight up.
-- **Rosette (Розетка).** A round openwork star or flower.
-- **Birds (Пташки).** Birds, alone or on the branches of a tree.
-- **Ribbon (Стрічка).** A narrow strip with a pattern along one or both edges.
+- **Derevo (tree).** A plant built round a vertical line, often with birds on the branches.
+- **Vazon (flowerpot).** A pot with a branching flower that grows straight up.
+- **Rozetka (rosette).** A round openwork star or flower.
+- **Ptashky (birds).** Birds, alone or on the branches of a tree.
+- **Strichka (ribbon).** A narrow strip with a pattern along one or both edges.
 
 ### Sources
 
@@ -463,11 +463,11 @@ The holes of the cutwork make the cloth look light and airy. Plant patterns beca
 
 ### Motifs
 
-- **Rhombus (Ромб).** A diamond in many variants, the most popular geometric figure here.
-- **Star (Зірка).** A geometric star, usually with eight points.
-- **Meander (Меандр).** A line that turns at right angles again and again.
-- **Tree of life (Дерево життя).** An upright plant with even branches, common on towels.
-- **Oak leaf (Дубовий лист).** A stylised leaf with a wavy edge.
+- **Romb (rhombus).** A diamond in many variants, the most popular geometric figure here.
+- **Zirka (star).** A geometric star, usually with eight points.
+- **Meandr (meander).** A line that turns at right angles again and again.
+- **Derevo zhyttia (tree of life).** An upright plant with even branches, common on towels.
+- **Dubovyi lyst (oak leaf).** A stylised leaf with a wavy edge.
 
 ### Sources
 
@@ -489,9 +489,9 @@ The word “ruzha” here means mallow. The Ukrainian word for rose is “troian
 
 ### Motifs
 
-- **Ruzha star (Ружа).** A large eight-pointed star set in a circle, close to a flower with eight petals.
-- **Small star (Зірка).** A smaller eight-pointed star built on a square, used in bands.
-- **Triangles (Трикутники).** Small triangles that divide the surface of the egg.
+- **Ruzha (eight-pointed star).** A large eight-pointed star set in a circle, close to a flower with eight petals.
+- **Zirka (small star).** A smaller eight-pointed star built on a square, used in bands.
+- **Trykutnyky (triangles).** Small triangles that divide the surface of the egg.
 
 ### Sources
 
@@ -514,11 +514,11 @@ As the light changes, the raised white pattern shines from one side and almost d
 
 ### Motifs
 
-- **Branch (Гілка).** A branch with stylised leaves.
-- **Broken tree (Ламане дерево).** A branch whose stem bends at angles.
-- **Hops (Хмелик).** A stylised hop plant.
-- **Periwinkle (Барвінок).** A stylised periwinkle.
-- **Rhombus (Ромб).** A diamond, often joined with crosses and star shapes.
+- **Hilka (branch).** A branch with stylised leaves.
+- **Lamane derevo (broken tree).** A branch whose stem bends at angles.
+- **Khmelyk (hops).** A stylised hop plant.
+- **Barvinok (periwinkle).** A stylised periwinkle.
+- **Romb (rhombus).** A diamond, often joined with crosses and star shapes.
 
 ### Sources
 
@@ -541,11 +541,11 @@ The brothers Yakym and Yakiv Herasymenko made Bubnivka bowls known far beyond th
 
 ### Motifs
 
-- **Vylohy (Вилоги).** A lyre-shaped flower, similar to a tulip.
-- **Grapes (Виноград).** A bunch of round drops.
-- **Kosytsi (Косиці).** A plant element of the painting.
-- **Little pine (Сосонка).** A stem with short slanting strokes on both sides.
-- **Curly flower (Кучерява квітка).** A flower with curled petals.
+- **Vylohy (lyre-shaped flowers).** A lyre-shaped flower, similar to a tulip.
+- **Vynohrad (grapes).** A bunch of round drops.
+- **Kosytsi (plant motifs).** A plant element of the painting.
+- **Sosonka (little pine).** A stem with short slanting strokes on both sides.
+- **Kucheriava kvitka (curly flower).** A flower with curled petals.
 
 ### Sources
 
@@ -567,11 +567,11 @@ Two weavers from Volyn, Yurko and Fedir, are named in a dowry document of 1578. 
 
 ### Motifs
 
-- **Flowerpot (Вазон).** A vase with a branching plant that fills the field of the carpet.
-- **Branch (Гілка).** A flowering branch, repeated in rows or along the border.
-- **Bouquet (Букет).** A bunch of large flowers with soft petals.
-- **Wreath (Вінок).** A single or double ring of flowers round the centre.
-- **Birds (Птахи).** Small birds among the flowers.
+- **Vazon (flowerpot).** A vase with a branching plant that fills the field of the carpet.
+- **Hilka (branch).** A flowering branch, repeated in rows or along the border.
+- **Buket (bouquet).** A bunch of large flowers with soft petals.
+- **Vinok (wreath).** A single or double ring of flowers round the centre.
+- **Ptakhy (birds).** Small birds among the flowers.
 
 ### Sources
 
@@ -594,12 +594,12 @@ The tool is an ordinary pin, often stuck into a pencil or a wooden handle. The L
 
 ### Motifs
 
-- **Comma (Кома).** A drop with a thin curved tail, the basic stroke.
-- **Sun (Сонце).** Strokes that spread from one point in all directions.
-- **Flower (Квітка).** Petals made of drops round a centre.
-- **Lightning (Блискавка).** A zigzag of short strokes.
-- **Rain (Дощ).** Rows of falling drops.
-- **Horsetail (Сосонка).** A stem with short strokes on both sides, like a small pine branch.
+- **Koma (comma).** A drop with a thin curved tail, the basic stroke.
+- **Sontse (sun).** Strokes that spread from one point in all directions.
+- **Kvitka (flower).** Petals made of drops round a centre.
+- **Blyskavka (lightning).** A zigzag of short strokes.
+- **Doshch (rain).** Rows of falling drops.
+- **Sosonka (horsetail).** A stem with short strokes on both sides, like a small pine branch.
 
 ### Sources
 
@@ -621,12 +621,12 @@ Rows of "moons" can be seen on shirts in photographs from a Ternopil exhibition 
 
 ### Motifs
 
-- **Little ladder (Драбинка).** An openwork band with short bars, also called a chain.
-- **Zigzag (Кривулька).** A wavy or broken line, also called "vuzhyk" (little grass snake).
-- **Little moons (Місячики).** Round raised rosettes worked very densely.
-- **Half moons (Половинкові місячики).** Halves of the same rosettes, set along the zigzag.
-- **Palmette (Пальметка).** A flower of four upright strips with curled tips.
-- **Little balls (Кульки).** Small teeth along the edge.
+- **Drabynka (little ladder).** An openwork band with short bars, also called a chain.
+- **Kryvulka (zigzag).** A wavy or broken line, also called "vuzhyk" (little grass snake).
+- **Misiachyky (little moons).** Round raised rosettes worked very densely.
+- **Polovynkovi misiachyky (half moons).** Halves of the same rosettes, set along the zigzag.
+- **Palmetka (palmette).** A flower of four upright strips with curled tips.
+- **Kulky (little balls).** Small teeth along the edge.
 
 ### Sources
 
@@ -649,11 +649,11 @@ Washing in falling water takes from 4 hours in summer to 10 hours in winter, and
 
 ### Motifs
 
-- **Zigzags (Кривулі).** Wide zigzag bands in several colours.
-- **Little eyes (Вічка).** Diamonds one inside another.
-- **Wheels (Кочіла).** Large concentric diamond figures set in a grid.
-- **Wedges (Клинці).** Toothed triangles along a band.
-- **Slants (Скосики).** Short slanting steps that build a toothed edge.
+- **Kryvuli (zigzags).** Wide zigzag bands in several colours.
+- **Vichka (little eyes).** Diamonds one inside another.
+- **Kochila (wheels).** Large concentric diamond figures set in a grid.
+- **Klyntsi (wedges).** Toothed triangles along a band.
+- **Skosyky (slants).** Short slanting steps that build a toothed edge.
 
 ### Sources
 

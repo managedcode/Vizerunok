@@ -2,7 +2,7 @@
 
 ## Scope
 
-Vizerunok gives a name a Ukrainian folk pattern and explains the design in Ukrainian and English.
+Vizerunok gives a name a Ukrainian folk pattern and explains the design in Ukrainian or English.
 Keep the engine, tool, site and tests in this solution. Follows [MCAF](https://mcaf.managed-code.com/).
 
 ## Conversations (Self-Learning)
@@ -50,6 +50,8 @@ Use `.codex/skills` for the work in hand. Use `modern-csharp` for C#, `tunit` fo
 ## Design Rules
 
 - The map always shows Ukraine in its internationally recognized borders, with Crimea.
+- One text, one language. Keep every story, caption, tooltip and document in its chosen language. English uses transliterated motif names with their meanings and no Cyrillic. Ukrainian uses Ukrainian motif names and decimal commas. Preserve user input, Vizerunok, school keys, commands, links, color values and standard names. Language links may use their own names. Keep cited titles as published in the English guide.
+- Choose Ukrainian for names containing a Cyrillic letter and English otherwise, unless a language is specified. The site uses the page language for the story, download and command. Test every school, style, figure, shape and theme in both languages.
 - One name gets one pattern forever. Changing an existing name’s output requires new golden files and a major version after 1.0.
 - Every picture has a matching TXT. Keep the SVG and its story together.
 - Always run the color check. Every palette must pass for every kind of color vision.

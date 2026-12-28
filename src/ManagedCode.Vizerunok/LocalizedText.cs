@@ -13,9 +13,6 @@ public sealed record LocalizedText(string English, string Ukrainian)
 /// <summary>The language of an explanation.</summary>
 public enum PatternLanguage
 {
-    /// <summary>English first, then Ukrainian.</summary>
-    Both,
-
     /// <summary>English only.</summary>
     English,
 

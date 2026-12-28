@@ -55,6 +55,8 @@ public static class Schools
         {
             var data = item.Value;
             LocalizedText Text(string key) => new(data.GetProperty(key).GetProperty("en").GetString()!, data.GetProperty(key).GetProperty("uk").GetString()!);
+            var motifs = data.GetProperty("motifs").EnumerateArray().ToArray();
+            var names = Array.ConvertAll(motifs, MotifName);
             schools.Add(new School
             {
                 Key = item.Name,
@@ -63,15 +65,30 @@ public static class Schools
                 Technique = Text("technique"),
                 Colors = Text("colors"),
                 Story = Text("story"),
+                MotifNames = Array.AsReadOnly(names),
                 Latitude = data.GetProperty("lat").GetDouble(),
                 Longitude = data.GetProperty("lon").GetDouble(),
                 Sources = Array.AsReadOnly(data.GetProperty("sources").EnumerateArray().Select(s => new Uri(s.GetProperty("url").GetString()!)).ToArray()),
             });
-            Motifs[item.Name] = data.GetProperty("motifs").EnumerateArray().Select(m => new LocalizedText(
-                $"{m.GetProperty("en")} ({m.GetProperty("uk")}). {m.GetProperty("description").GetProperty("en")}",
-                $"«{m.GetProperty("uk")}». {m.GetProperty("description").GetProperty("uk")}")).ToArray();
+            Motifs[item.Name] = motifs.Select((m, i) => new LocalizedText(
+                $"{names[i].English}. {m.GetProperty("description").GetProperty("en")}",
+                $"«{names[i].Ukrainian}». {m.GetProperty("description").GetProperty("uk")}")).ToArray();
         }
 
         return schools.AsReadOnly();
+    }
+
+    private static LocalizedText MotifName(JsonElement motif)
+    {
+        var name = motif.GetProperty("translit").GetString()!;
+        var meaning = motif.GetProperty("en").GetString()!;
+        var english = meaning switch
+        {
+            "Volyn star" => $"{name}, the {meaning}",
+            "Saint Nicholas" or "S-shaped spiral" => $"{name} ({meaning})",
+            _ when name == meaning => name,
+            _ => $"{name} ({meaning.ToLowerInvariant()})",
+        };
+        return new(english, motif.GetProperty("uk").GetString()!);
     }
 }

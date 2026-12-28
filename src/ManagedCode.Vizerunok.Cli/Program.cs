@@ -35,7 +35,10 @@ internal static class Program
         var calm = new Option<string>("--calm") { HelpName = "0..1" };
         var css = new Option<string>("--css-class");
         var color = new Option<string>("--color") { HelpName = "#RRGGBB" };
-        var language = new Option<PatternLanguage>("--language").AcceptOnlyFromAmong("both", "english", "ukrainian");
+        var language = new Option<PatternLanguage?>("--language")
+        {
+            Description = "Story language. Defaults to Ukrainian for names with a Cyrillic letter and English otherwise. Schools default to English.",
+        }.AcceptOnlyFromAmong("english", "ukrainian");
         var output = new Option<string>("--output") { HelpName = "dir" };
         var json = new Option<bool>("--json") { Description = "Write JSON to standard output" };
 
@@ -44,7 +47,7 @@ internal static class Program
         var badge = new Command("badge", "Draw a badge with an optional value")
             { label, value, school, shape, figure, style, roundness, calm, theme, color, css, language, output };
         var batch = new Command("batch", "Read a JSON array from a file or stdin (-). Each item needs a name. Optional figure selects any, round, square or triangular motifs. Give neighbours the same group string to spread schools across names.")
-            { input, output, json };
+            { input, output, json, language };
         var schools = new Command("schools", "List regional traditions") { json, language };
         var check = new Command("check", "Check palette contrast for every theme") { school, json };
         var root = new Command("vizerunok", "Give a name its own Ukrainian folk pattern.")
@@ -79,9 +82,9 @@ internal static class Program
                 throw new ArgumentException("Choose exactly one of --output or --json");
             }
 
-            return Batch.RunAsync(result.GetRequiredValue(input), directory, stdin, stdout, token);
+            return Batch.RunAsync(result.GetRequiredValue(input), directory, result.GetValue(language), stdin, stdout, token);
         });
-        schools.SetAction(result => Reports.ListSchools(stdout, result.GetValue(language), result.GetValue(json)));
+        schools.SetAction(result => Reports.ListSchools(stdout, result.GetValue(language) ?? PatternLanguage.English, result.GetValue(json)));
         check.SetAction(result => Reports.Check(stdout, result.GetValue(school), result.GetValue(json)));
 
         try
@@ -149,7 +152,7 @@ internal static class Program
         };
     }
 
-    private static T Choice<T>(string? text, string field) where T : struct, Enum =>
+    internal static T Choice<T>(string? text, string field) where T : struct, Enum =>
         text is null ? default :
         Enum.TryParse<T>(text, true, out var choice) && text.Equals(Enum.GetName(choice), StringComparison.OrdinalIgnoreCase)
             ? choice

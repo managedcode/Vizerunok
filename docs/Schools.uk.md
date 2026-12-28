@@ -1,4 +1,4 @@
-[English](Schools.md) · [Візерунок](../README.uk.md)
+[Англійською](Schools.md) · [Візерунок](../README.uk.md)
 
 # 24 школи українського орнаменту
 
@@ -12,12 +12,12 @@
 
 ### Про регіональні відмінності та значення символів
 
-- [Ukrainian ethnologist on symbols in vyshyvankas (RBC-Ukraine, interview with Shchybria)](<https://newsukraine.rbc.ua/interview/ukrainian-ethnologist-symbols-in-vyshyvankas-1747291351.html>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Борщівська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>)
-- [Ornament (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm>)
-- [Правда і вигадки про українські вишиванки (ZAXID.NET, Oksana Kosmina)](<https://zaxid.net/pravda_i_vigadki_pro_ukrayinski_vishivanki_n1509141>)
-- [Ornek, a Crimean Tatar ornament and knowledge about it (UNESCO ICH)](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>)
+- [Етнолог про символи на вишиванках (інтерв’ю зі Щибрею для РБК-Україна)](<https://newsukraine.rbc.ua/interview/ukrainian-ethnologist-symbols-in-vyshyvankas-1747291351.html>)
+- [Українські вишиванки: орнаменти, символи і особливості за регіонами (розмова з Тетяною Куцир)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
+- [Борщівська вишивка (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>)
+- [Орнамент (Енциклопедія України)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm>)
+- [Правда і вигадки про українські вишиванки (Оксана Косміна)](<https://zaxid.net/pravda_i_vigadki_pro_ukrayinski_vishivanki_n1509141>)
+- [Орьнек, кримськотатарський орнамент та знання про нього (ЮНЕСКО)](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>)
 
 ## Покажчик
 
@@ -45,9 +45,9 @@
 
 ### Джерела
 
-- [Petrykivka decorative painting (UNESCO ICH)](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>)
-- [Петриківський розпис (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Петриківський декоративний розпис (ЮНЕСКО)](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>)
+- [Петриківський розпис (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="krolevets"></a>
 
@@ -72,8 +72,8 @@
 
 ### Джерела
 
-- [Кролевецькі рушники (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Кролевецькі рушники (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="kosiv"></a>
 
@@ -98,9 +98,9 @@
 
 ### Джерела
 
-- [Tradition of Kosiv painted ceramics (UNESCO ICH)](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>)
-- [Косівська мальована кераміка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Традиція косівської мальованої кераміки (ЮНЕСКО)](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>)
+- [Косівська мальована кераміка (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="hutsul"></a>
 
@@ -124,11 +124,11 @@
 
 ### Джерела
 
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Низь (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C>)
-- [Гуцульський орнамент (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82>)
-- [Kosmach shirt, museum record (museum-digital Kyiv)](<https://kyiv.ua.museum-digital.org/object/3073>)
-- [Embroidery (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CM%5CEmbroidery.htm>)
+- [Українські вишиванки: орнаменти, символи і особливості за регіонами (розмова з Тетяною Куцир)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
+- [Низь (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C>)
+- [Гуцульський орнамент (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82>)
+- [Сорочка з Космача в музейному каталозі](<https://kyiv.ua.museum-digital.org/object/3073>)
+- [Вишивка (Енциклопедія України)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CM%5CEmbroidery.htm>)
 
 <a id="samchykivka"></a>
 
@@ -152,10 +152,10 @@
 
 ### Джерела
 
-- [Самчиківський розпис (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>)
-- [Особливості самчиківського розпису в оздобленні декоративних подушок вишивкою (KNUTD, 2018)](<https://er.knutd.edu.ua/bitstream/123456789/11200/1/NRMSE2018_V1_P107-108.pdf>)
-- [О. Самборська. Особливості використання мотивів самчиківського розпису (VSPU repository)](<https://dspace.vspu.edu.ua/bitstreams/abffad20-c3cc-4c1b-a764-e0625f1a571c/download>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Самчиківський розпис (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>)
+- [Особливості самчиківського розпису в оздобленні декоративних подушок вишивкою (КНУТД, 2018)](<https://er.knutd.edu.ua/bitstream/123456789/11200/1/NRMSE2018_V1_P107-108.pdf>)
+- [О. Самборська. Особливості використання мотивів самчиківського розпису (репозитарій ВДПУ)](<https://dspace.vspu.edu.ua/bitstreams/abffad20-c3cc-4c1b-a764-e0625f1a571c/download>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="trypillia"></a>
 
@@ -172,17 +172,17 @@
 ### Мотиви
 
 - **Спіраль.** Лінія або стрічка паралельних ліній, що закручується по тулубу посудини.
-- **S-подібна спіраль.** Два завитки, з’єднані у вигляді літери S.
+- **Подвійна спіраль.** Два з’єднані завитки, закручені в протилежні боки.
 - **Гірлянда.** Дугоподібні лінії, що повторюються рядом під вінцями.
 - **Коло з навскісною лінією.** Коло, перетнуте однією навскісною лінією.
 - **Овали.** Два овали по обидва боки діагональної лінії.
 
 ### Джерела
 
-- [Trypillia culture (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm>)
+- [Трипільська культура (Енциклопедія України)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm>)
 - [Я. Яковишина. Розписний орнамент керамічного посуду Заліщицької групи Трипілля (2012)](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>)
-- [Ceramics / Кераміка (University of Kansas, CREES)](<https://crees.ku.edu/ukrainian-ceramics>)
-- [Трипільська культура (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0>)
+- [Кераміка (Канзаський університет)](<https://crees.ku.edu/ukrainian-ceramics>)
+- [Трипільська культура (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0>)
 
 <a id="podillia"></a>
 
@@ -206,10 +206,10 @@
 
 ### Джерела
 
-- [Клембівська сорочка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0>)
-- [Подільська вишиванка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
+- [Клембівська сорочка (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0>)
+- [Подільська вишиванка (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Українські вишиванки: орнаменти, символи і особливості за регіонами (розмова з Тетяною Куцир)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
 
 <a id="ornek"></a>
 
@@ -234,10 +234,10 @@
 
 ### Джерела
 
-- [Ornek, a Crimean Tatar ornament and knowledge about it (UNESCO ICH)](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>)
-- [What is Ornek? (ornek-crimea.com)](<https://www.ornek-crimea.com/about-ornek-en>)
-- [Орнек (орнамент) (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BD%D0%B5%D0%BA_(%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82)>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Орьнек, кримськотатарський орнамент та знання про нього (ЮНЕСКО)](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>)
+- [Що таке орьнек?](<https://www.ornek-crimea.com/about-ornek-en>)
+- [Орнек (орнамент) (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BD%D0%B5%D0%BA_(%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82)>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="boiko"></a>
 
@@ -260,7 +260,7 @@
 
 ### Джерела
 
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
+- [Українські вишиванки: орнаменти, символи і особливості за регіонами (розмова з Тетяною Куцир)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
 - [Л. Семчук. Вишивка в народному одязі Рожнятівщини та Долинщини (Народознавчі зошити, 2009)](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
 
 <a id="yavoriv"></a>
@@ -285,10 +285,10 @@
 
 ### Джерела
 
-- [Яворівська спадщина: народний розпис, забавка, вишивка, пиріг (ZAXID.NET)](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>)
-- [Яворівська забавка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0>)
-- [Яворівська іграшка: традиція, про яку знають у світі (Radio Svoboda)](<https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Яворівська спадщина: народний розпис, забавка, вишивка, пиріг](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>)
+- [Яворівська забавка (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0>)
+- [Яворівська іграшка: традиція, про яку знають у світі (Радіо Свобода)](<https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="volyn"></a>
 
@@ -312,8 +312,8 @@
 ### Джерела
 
 - [Н. Бендюк. Квіткова символіка у декоративно-ужитковому мистецтві Волині (Острозький краєзнавчий збірник)](<https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Волинський стрій (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9>)
+- [Українські вишиванки: орнаменти, символи і особливості за регіонами (розмова з Тетяною Куцир)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
+- [Волинський стрій (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9>)
 - [Т. Шнуренко. Символіка та колористичні особливості традиційних жіночих сорочок Полісся (2018)](<https://isp.pano.pl.ua/article/download/148174/149404>)
 
 <a id="sorokoklyn"></a>
@@ -337,10 +337,10 @@
 
 ### Джерела
 
-- [Sorokoklyn: 40 Triangles (pysanky.info)](<https://pysanky.info/Sorokoklyn/40_Triangles.html>)
-- [Sorokoklyn (pysanky.info, Geometric symbols)](<https://pysanky.info/Symbols_NEW/Geometric_Gallery/Pages/Sorokoklyn.html>)
-- [Гуцульська писанка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Сорококлин і сорок трикутників](<https://pysanky.info/Sorokoklyn/40_Triangles.html>)
+- [Сорококлин серед геометричних символів писанки](<https://pysanky.info/Symbols_NEW/Geometric_Gallery/Pages/Sorokoklyn.html>)
+- [Гуцульська писанка (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="borshchiv"></a>
 
@@ -363,11 +363,11 @@
 
 ### Джерела
 
-- [Борщівська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>)
-- [Історія вишиванки: Коли чорне — не тільки журба (Ukrinform)](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>)
-- [Роскошь и нищета борщевской сорочки (ZN.UA)](<https://zn.ua/ART/roskosh-i-nischeta-borschevskoy-sorochki-294542_.html>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Борщівська вишивка (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>)
+- [Історія вишиванки: Коли чорне — не тільки журба (Укрінформ)](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>)
+- [Про борщівську сорочку (Дзеркало тижня)](<https://zn.ua/ART/roskosh-i-nischeta-borschevskoy-sorochki-294542_.html>)
+- [Українські вишиванки: орнаменти, символи і особливості за регіонами (розмова з Тетяною Куцир)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="opishnia"></a>
 
@@ -391,9 +391,9 @@
 
 ### Джерела
 
-- [Опішнянська кераміка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>)
-- [Opishnia decorative ceramics (Wikipedia)](<https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Опішнянська кераміка (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>)
+- [Опішнянська декоративна кераміка (Вікіпедія)](<https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="polissia"></a>
 
@@ -417,11 +417,11 @@
 
 ### Джерела
 
-- [Заволікання (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Ornament (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm>)
+- [Заволікання (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F>)
+- [Українські вишиванки: орнаменти, символи і особливості за регіонами (розмова з Тетяною Куцир)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
+- [Орнамент (Енциклопедія України)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm>)
 - [Т. Шнуренко. Символіка та колористичні особливості традиційних жіночих сорочок Полісся (2018)](<https://isp.pano.pl.ua/article/download/148174/149404>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="vytynanka"></a>
 
@@ -445,9 +445,9 @@
 
 ### Джерела
 
-- [Витинанка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0>)
-- [З. Косицька. Петриківка – давній осередок витинанки в Україні (Studia Ucrainica Varsoviensia 9)](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
-- [Нове життя для українських витинанок (24tv.ua)](<https://24tv.ua/nove_zhittya_dlya_ukrayinskih_vitinanok_n1104655>)
+- [Витинанка (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0>)
+- [З. Косицька. Петриківка – давній осередок витинанки в Україні (Варшавські українознавчі студії, випуск 9)](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
+- [Нове життя для українських витинанок (24 канал)](<https://24tv.ua/nove_zhittya_dlya_ukrayinskih_vitinanok_n1104655>)
 
 <a id="chernihiv"></a>
 
@@ -472,8 +472,8 @@
 ### Джерела
 
 - [Пискун, Горелько. Художньо-стилістичні особливості традиційної вишивки Чернігівщини (2021)](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Вирізування (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%80%D1%96%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F>)
+- [Українські вишиванки: орнаменти, символи і особливості за регіонами (розмова з Тетяною Куцир)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
+- [Вирізування (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%80%D1%96%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F>)
 
 <a id="ruzha"></a>
 
@@ -495,10 +495,10 @@
 
 ### Джерела
 
-- [Podillia pysanky: star pattern (pysanky.info)](<https://pysanky.info/Podillia/Pattern_Star.html>)
-- [Phytomorphic symbols on pysanky (pysanky.info)](<https://pysanky.info/Symbols_NEW/Phytomorphic.html>)
-- [Easter egg (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CA%5CEasteregg.htm>)
-- [Pysanka, Ukrainian tradition and art of decorating eggs (UNESCO ICH)](<https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134>)
+- [Зірка на подільських писанках](<https://pysanky.info/Podillia/Pattern_Star.html>)
+- [Рослинні символи на писанках](<https://pysanky.info/Symbols_NEW/Phytomorphic.html>)
+- [Писанка (Енциклопедія України)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CA%5CEasteregg.htm>)
+- [Писанка, українська традиція і мистецтво оздоблення яєць (ЮНЕСКО)](<https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134>)
 
 <a id="poltava"></a>
 
@@ -522,10 +522,10 @@
 
 ### Джерела
 
-- [Решетилівська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>)
+- [Решетилівська вишивка (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>)
 - [М. Кондратенко, В. Титаренко. З історії вишивки «білим по білому» на Полтавщині (Педагогічні науки, 2023)](<https://pednauki.pnpu.edu.ua/article/download/289406/282963/668010>)
-- [Ornament (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Орнамент (Енциклопедія України)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="bubnivka"></a>
 
@@ -549,9 +549,9 @@
 
 ### Джерела
 
-- [Бубнівська кераміка: від ремесла до мистецтва (Ukrinform)](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>)
-- [Бубнівська кераміка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Бубнівська кераміка: від ремесла до мистецтва (Укрінформ)](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>)
+- [Бубнівська кераміка (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="kylym"></a>
 
@@ -559,7 +559,7 @@
 
 **Решетилівка, Полтавська область. Килими ткали також на Поділлі, в Галичині, на Буковині та Гуцульщині** · `kylym`
 
-Двох килимарів із Волині, Юрка та Федора, згадано в документі про посаг 1578 року. У XVIII столітті килими були звичними в селянських хатах. Решетилівський рослинний килим внесли до Національного переліку у 2018 році.
+Двох килимарів із Волині, Юрка та Федора, згадано в документі про посаг 1578 року. У вісімнадцятому столітті килими були звичними в селянських хатах. Решетилівський рослинний килим внесли до Національного переліку у 2018 році.
 
 **Техніка.** Вовну тчуть вручну на верстаті. Для рослинних візерунків полтавські ткалі використовують «кругляння», коли нитка йде за вигином малюнка.
 
@@ -575,10 +575,10 @@
 
 ### Джерела
 
-- [Kilim weaving (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>)
-- [Є. Харковина. Мистецтво килимарства Полтавщини XVIII – початку XXI століть в художній культурі України (dissertation)](<https://svr.pnu.edu.ua/wp-content/uploads/sites/5/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>)
-- [Reshetylivka. Revival of Carpet Manufacturing (Ukraïner)](<https://www.ukrainer.net/?p=11533>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Килимарство (Енциклопедія України)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>)
+- [Є. Харковина. Мистецтво килимарства Полтавщини XVIII – початку XXI століть в художній культурі України (дисертація)](<https://svr.pnu.edu.ua/wp-content/uploads/sites/5/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>)
+- [Як у Решетилівці відроджують килимарство (Українер)](<https://www.ukrainer.net/?p=11533>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="lemko"></a>
 
@@ -603,9 +603,9 @@
 
 ### Джерела
 
-- [Лемківська писанка: просто, швидко і стильно (Ukrinform)](<https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html>)
-- [Lemko pysanky (pysanky.info)](<https://pysanky.info/Lemko/Pysanky.html>)
-- [Phytomorphic symbols on pysanky (pysanky.info)](<https://pysanky.info/Symbols_NEW/Phytomorphic.html>)
+- [Лемківська писанка: просто, швидко і стильно (Укрінформ)](<https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html>)
+- [Лемківські писанки](<https://pysanky.info/Lemko/Pysanky.html>)
+- [Рослинні символи на писанках](<https://pysanky.info/Symbols_NEW/Phytomorphic.html>)
 
 <a id="horodok"></a>
 
@@ -631,9 +631,9 @@
 ### Джерела
 
 - [Т. Куцир. Городоцький осередок народної вишивки: історія, сучасний стан, перспективи розвитку (Народознавчі зошити, 2020)](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
-- [Городоцький шов (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%88%D0%BE%D0%B2>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Городоцький шов (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%88%D0%BE%D0%B2>)
+- [Українські вишиванки: орнаменти, символи і особливості за регіонами (розмова з Тетяною Куцир)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 <a id="lizhnyk"></a>
 
@@ -658,26 +658,26 @@
 ### Джерела
 
 - [О. Никорак. Традиції українського народного ліжникарства в творчості сучасних мистців (Народознавчі зошити, 2018)](<https://nz.lviv.ua/archiv/2018-5/6.pdf>)
-- [Ліжник (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>)
-- [Гуцульські ліжники, які пасують до зимових свят (Ukrinform)](<https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+- [Ліжник (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>)
+- [Гуцульські ліжники, які пасують до зимових свят (Укрінформ)](<https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html>)
+- [Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024 року)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
 
 ## Додаткові джерела
 
 ### Всесвітній день вишиванки
 
-- [Всесвітній день вишиванки (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D1%81%D0%B5%D1%81%D0%B2%D1%96%D1%82%D0%BD%D1%96%D0%B9_%D0%B4%D0%B5%D0%BD%D1%8C_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B8>)
-- [Vyshyvanka Day (Wikipedia)](<https://en.wikipedia.org/wiki/Vyshyvanka_Day>)
+- [Всесвітній день вишиванки (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%92%D1%81%D0%B5%D1%81%D0%B2%D1%96%D1%82%D0%BD%D1%96%D0%B9_%D0%B4%D0%B5%D0%BD%D1%8C_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B8>)
+- [День вишиванки (Вікіпедія)](<https://en.wikipedia.org/wiki/Vyshyvanka_Day>)
 
 ### Писанкарство
 
-- [Pysanka, Ukrainian tradition and art of decorating eggs (UNESCO ICH)](<https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134>)
-- [Українська нематеріальна культурна спадщина у міжнародних списках ЮНЕСКО (Ministry of Culture of Ukraine, 12.12.2024)](<https://mcsc.gov.ua/wp-content/uploads/2024/12/ukrayinska_nks_u_mizhnarodnyh_spyskah_yunesko_12.12.24.pdf>)
+- [Писанка, українська традиція і мистецтво оздоблення яєць (ЮНЕСКО)](<https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134>)
+- [Українська нематеріальна культурна спадщина у міжнародних списках ЮНЕСКО (Міністерство культури України, 12 грудня 2024 року)](<https://mcsc.gov.ua/wp-content/uploads/2024/12/ukrayinska_nks_u_mizhnarodnyh_spyskah_yunesko_12.12.24.pdf>)
 
 ### Орнаменти з Мізина
 
-- [Мізинська стоянка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%B7%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BA%D0%B0>)
-- [Mizyn archeological site (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CM%5CI%5CMizynarcheologicalsite.htm>)
-- [Rhombus in the ancient Eastern European culture: the thread of millennia or independent multiplication? (A. Chubur, abstract, CEEOL)](<https://ceeol.com/search/article-detail?id=271175>)
-- [Ice Age carvers used mammoth tusk patterns to create unique art (University of York, EurekAlert, 2026)](<https://www.eurekalert.org/news-releases/1144102>)
-- [Ornament (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm>)
+- [Мізинська стоянка (Вікіпедія)](<https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%B7%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BA%D0%B0>)
+- [Мізинська стоянка (Енциклопедія України)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CM%5CI%5CMizynarcheologicalsite.htm>)
+- [А. Чубур про походження ромба в давніх культурах Східної Європи (анотація)](<https://ceeol.com/search/article-detail?id=271175>)
+- [Як різьбярі льодовикової доби використовували природний візерунок бивня мамонта (Йоркський університет, 2026)](<https://www.eurekalert.org/news-releases/1144102>)
+- [Орнамент (Енциклопедія України)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm>)

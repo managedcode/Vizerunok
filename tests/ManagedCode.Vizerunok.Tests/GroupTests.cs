@@ -16,10 +16,10 @@ public sealed class GroupTests
 
         var sample = Group(["Лада", "Ірина", "Мрія", "Дніпро", "Львів"]);
         await Assert.That(sample.Select(p => p.School.Key).SequenceEqual(["borshchiv", "lemko", "ruzha", "krolevets", "poltava"])).IsTrue();
-        await Assert.That(sample[0].Explain()).Contains("for this group");
+        await Assert.That(sample[0].Explain(PatternLanguage.English)).Contains("for this group");
         await Assert.That(sample[0].Explain()).Contains("для цієї групи");
         await Assert.That(sample[0].Explain()).Contains("--school borshchiv");
-        await Assert.That(PatternGenerator.Generate("Лада").Explain()).DoesNotContain("for this group");
+        await Assert.That(PatternGenerator.Generate("Лада").Explain()).DoesNotContain("для цієї групи");
     }
 
     [Test]

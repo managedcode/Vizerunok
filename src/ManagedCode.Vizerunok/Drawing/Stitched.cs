@@ -354,7 +354,7 @@ internal static class Stitched
         var spacing = inside == 0 ? 3.9 : 2.6;
         if (inside == 2)
         {
-            v.Say("a rozha in the middle", "рожа посередині");
+            v.Say("a rozha flower in the middle", "рожа посередині");
             Rose(p.At(0, 0, 0.5), c.Main, c.Main, 4.4, 5);
         }
         else

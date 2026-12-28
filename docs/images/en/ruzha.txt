@@ -1,0 +1,23 @@
+“Lesia” · The “ruzha” pysanka
+Podillia, Vinnytsia oblast
+
+The word ruzha means mallow, not rose: the botanical rose is "troianda" in Ukrainian. The star is often read as a sun sign. In 2024 UNESCO inscribed the Ukrainian pysanka.
+The pattern is written on an egg with melted beeswax and a small metal tube on a handle, and the egg is dipped in dyes from light to dark.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Ruzha (eight-pointed star). A large eight-pointed star set in a circle, close to a flower with eight petals.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #ffb81c, the main colours are #15100f and #d9102b, with #fff3da for accents and #fff3da for outlines.
+Traditional palette · Yellow or gold, red and black.
+Colour check in five views passed. Minimum contrast 9.77∶1, minimum OKLab distance 0.247.
+
+To draw this again, use Vizerunok 0.3.0.
+vizerunok generate --school ruzha --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+
+Sources
+https://pysanky.info/Podillia/Pattern_Star.html
+https://pysanky.info/Symbols_NEW/Phytomorphic.html
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CA%5CEasteregg.htm
+https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134

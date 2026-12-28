@@ -21,6 +21,9 @@ public sealed record School
     /// <summary>A short documented story.</summary>
     public required LocalizedText Story { get; init; }
 
+    /// <summary>Documented motifs, with transliteration and meaning in English.</summary>
+    public IReadOnlyList<LocalizedText> MotifNames { get; init; } = [];
+
     /// <summary>Latitude of the center of the tradition.</summary>
     public required double Latitude { get; init; }
 

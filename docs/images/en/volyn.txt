@@ -1,0 +1,23 @@
+“Lesia” · Volyn embroidery
+Volyn: Volyn and Rivne oblasts (centre: Lutsk)
+
+The eight-pointed star was so common on women's shirts here that it got a local name, the "Volyn star". Researchers show it on a late 19th-century shirt from the Hoshcha area and on a cuff of 1912 from the Zdolbuniv area.
+Counted cross-stitch on dense linen; men's shirts were often worked in satin stitch.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Volynska zvizda, the Volyn star. An eight-pointed star, also called "vitriak" (windmill).
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #d8102a, the main colours are #ffffff and #15100f, with #ffffff for accents and #15100f for outlines.
+Traditional palette · Mainly red, often with black.
+Colour check in five views passed. Minimum contrast 4.28∶1, minimum OKLab distance 0.269.
+
+To draw this again, use Vizerunok 0.3.0.
+vizerunok generate --school volyn --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+
+Sources
+https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf
+https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
+https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9
+https://isp.pano.pl.ua/article/download/148174/149404

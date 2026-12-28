@@ -1,0 +1,23 @@
+“Lesia” · The “forty wedges” pysanka
+Most regions of Ukraine
+
+The name means “forty wedges”. In most regions of Ukraine this pattern is familiar, usually with 48 triangles. Its early meaning is unknown. Today the wedges are often read as a reminder of the forty days of Lent.
+Lines are drawn on a raw egg with melted beeswax, and the egg is dipped in dyes from light to dark; the wax keeps each colour.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Sorokoklyn (forty wedges). A net of lines that divides the whole egg into small triangles.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #15100f, the main colours are #ff9d00 and #d9102b, with #fff3da for accents and #0b8a4b for outlines.
+Traditional palette · Hutsul eggs: bright yellow, orange and red with a little green on a black ground.
+Colour check in five views passed. Minimum contrast 7.75∶1, minimum OKLab distance 0.151.
+
+To draw this again, use Vizerunok 0.3.0.
+vizerunok generate --school sorokoklyn --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+
+Sources
+https://pysanky.info/Sorokoklyn/40_Triangles.html
+https://pysanky.info/Symbols_NEW/Geometric_Gallery/Pages/Sorokoklyn.html
+https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf

@@ -7,12 +7,8 @@ internal static class Story
 {
     internal static string Write(Pattern pattern, PatternLanguage language)
     {
-        if (language == PatternLanguage.Both)
-        {
-            return Write(pattern, PatternLanguage.English) + "\n" + Write(pattern, PatternLanguage.Ukrainian);
-        }
-
         var uk = language == PatternLanguage.Ukrainian;
+        string Number(string value) => uk ? value.Replace('.', ',') : value;
         var school = pattern.School;
         var options = pattern.Options;
         var drawing = pattern.Drawing;
@@ -24,24 +20,24 @@ internal static class Story
         Line(school.Story.In(language));
         Line(school.Technique.In(language));
         Line();
-        var lot = uk
-            ? "Кожна школа тягне для імені свій жереб. Виграє найбільше число. Для того самого імені числа завжди однакові, тож і школа та сама."
-            : "Each school draws a numbered lot for the name. The highest number wins. The same name always gives each school the same number, so it always leads to the same school.";
+        var selection = uk
+            ? "За іменем і ключем кожної школи програма обчислює число. Виграє школа з найбільшим числом. Для того самого імені результат завжди однаковий."
+            : "Each school gets a score based on its key and the name. The highest score wins. The same name always picks the same school.";
         if (pattern.Grouped)
         {
-            lot = uk ? "Цю школу вибрано для цієї групи." : "This school was chosen for this group.";
+            selection = uk ? "Школу обрано для цієї групи." : "This school was chosen for this group.";
         }
         else if (options.School is not null)
         {
-            lot = uk ? "Для цього візерунка школу вибрано вручну. За автоматичного вибору кожна школа тягне для імені жереб. Виграє найбільше число, а для того самого імені воно щоразу те саме."
-                     : "This school was chosen by hand. In automatic selection each school draws a numbered lot for the name. The highest number wins, and the same name always draws the same lots.";
+            selection = uk ? "Школу обрано вручну. Від імені залежать деталі композиції."
+                           : "You chose the school. The name determines the details of the design.";
         }
         else if (options.Figure != PatternFigure.Any)
         {
-            lot = uk ? "Серед шкіл, які мають щонайменше два мотиви потрібної форми, виграє школа з найбільшим жеребом для цього імені."
-                     : "Among schools with at least two motifs of the requested figure, the highest lot for this name wins.";
+            selection = uk ? "Спершу програма добирає школи, які мають хоча б два мотиви потрібної форми. З них обирає ту, що отримала за іменем найбільше число."
+                           : "Only schools with at least two motifs of the requested shape take part. The school with the highest score for this name wins.";
         }
-        Line(lot);
+        Line(selection);
         if (options.Figure != PatternFigure.Any)
         {
             var figure = options.Figure switch
@@ -73,11 +69,11 @@ internal static class Story
         var round = options.EffectiveRoundness.ToString("R", CultureInfo.InvariantCulture);
         var calm = options.Calm.ToString("R", CultureInfo.InvariantCulture);
         var natural = options.Style == PatternStyle.Natural;
-        Line(uk ? $"Стиль {(natural ? "натуральний" : "абстрактний")}. Заокруглення — {round}, спокій — {calm}. Палітра {palette}."
+        Line(uk ? $"Стиль {(natural ? "природний" : "абстрактний")}. Округлість — {Number(round)}, спокій — {Number(calm)}. Палітра {palette}."
                 : $"The style is {(natural ? "natural" : "abstract")}, with roundness {round} and calm {calm}. The palette is {palette}.");
         if (natural)
         {
-            Line(uk ? "Заокруглення пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку."
+            Line(uk ? "Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку."
                     : "Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.");
         }
         foreach (var set in drawing.Palettes)
@@ -96,15 +92,15 @@ internal static class Story
         var report = pattern.Accessibility;
         var contrast = report.Results.Min(r => r.ShapeContrast).ToString("F2", CultureInfo.InvariantCulture);
         var difference = report.Results.Min(r => r.ColorDifference).ToString("F3", CultureInfo.InvariantCulture);
-        Line(uk ? $"Перевірка кольорів для п’яти типів зору {(report.Passes ? "успішна" : "не пройдена")}. Найменший контраст {contrast}∶1, відстань в OKLab {difference}."
+        Line(uk ? $"Перевірка кольорів для п’яти типів зору {(report.Passes ? "успішна" : "не пройдена")}. Найменший контраст {Number(contrast)}∶1, найменша відстань в OKLab — {Number(difference)}."
                 : $"Colour check in five views {(report.Passes ? "passed" : "failed")}. Minimum contrast {contrast}∶1, minimum OKLab distance {difference}.");
         Line();
-        Line(uk ? $"Щоб відтворити малюнок, скористайтеся Vizerunok {LibraryVersion.Value}." : $"To draw this again, use Vizerunok {LibraryVersion.Value}.");
+        Line(uk ? $"Щоб відтворити малюнок, виконай цю команду у Vizerunok {LibraryVersion.Value}." : $"To draw this again, use Vizerunok {LibraryVersion.Value}.");
         var color = options.Color is null ? "" : " --color " + Quote(options.Color);
         var css = options.CssClass is null ? "" : " --css-class " + Quote(options.CssClass);
         var selected = options.School is null ? "" : " --school " + school.Key;
         if (options.Figure != PatternFigure.Any) selected += " --figure " + options.Figure.ToString().ToLowerInvariant();
-        Line($"vizerunok generate{selected} --shape {options.Shape.ToString().ToLowerInvariant()} --style {(natural ? "natural" : "abstract")} --roundness {round} --calm {calm} --theme {theme}{color}{css} --language both -- {Quote(pattern.Name)}");
+        Line($"vizerunok generate{selected} --shape {options.Shape.ToString().ToLowerInvariant()} --style {(natural ? "natural" : "abstract")} --roundness {round} --calm {calm} --theme {theme}{color}{css} --language {language.ToString().ToLowerInvariant()} -- {Quote(pattern.Name)}");
         Line();
         Line(uk ? "Джерела" : "Sources");
         foreach (var source in school.Sources) Line(source.OriginalString);
@@ -119,8 +115,8 @@ internal static class Story
 
     private static (string Command, string English, string Ukrainian) Theme(PatternTheme theme) => theme switch
     {
-        PatternTheme.ManagedCode => ("managed-code", "Managed Code", "Managed Code"),
-        PatternTheme.ManagedCodeSoft => ("managed-code-soft", "Managed Code Soft", "Managed Code Soft"),
+        PatternTheme.ManagedCode => ("managed-code", "Managed Code", "фірмова"),
+        PatternTheme.ManagedCodeSoft => ("managed-code-soft", "Soft tones", "пастельна"),
         PatternTheme.KupalaNight => ("kupala-night", "Kupala Night", "«Купальська ніч»"),
         PatternTheme.SteppeAndSky => ("steppe-and-sky", "Steppe and Sky", "«Степ і небо»"),
         PatternTheme.Poppies => ("poppies", "Poppies", "«Маки»"),

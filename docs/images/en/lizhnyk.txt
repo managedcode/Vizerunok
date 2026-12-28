@@ -1,0 +1,23 @@
+“Lesia” · Lizhnyk wool weaving
+Yavoriv, Kosiv raion, Ivano-Frankivsk oblast (Hutsul region)
+
+Washing in falling water takes from 4 hours in summer to 10 hours in winter, and the blanket shrinks by about a fifth. A lizhnyk was part of a bride's dowry. The weaving joined the national heritage list in 2020.
+Thick sheep's wool yarn is woven on a hand loom, then the blanket is beaten for hours by falling water in a wooden tub until it becomes dense and fluffy.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Kryvuli (zigzags). Wide zigzag bands in several colours.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #f6eedf, the main colours are #1c1614 and #d9102b, with #ff9d00 for accents and #1c1614 for outlines.
+Traditional palette · Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours.
+Colour check in five views passed. Minimum contrast 15.44∶1, minimum OKLab distance 0.382.
+
+To draw this again, use Vizerunok 0.3.0.
+vizerunok generate --school lizhnyk --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+
+Sources
+https://nz.lviv.ua/archiv/2018-5/6.pdf
+https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA
+https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf

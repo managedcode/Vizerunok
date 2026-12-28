@@ -8,7 +8,7 @@ namespace ManagedCode.Vizerunok.Cli;
 
 internal static class Batch
 {
-    internal static async Task RunAsync(string input, string? directory, Stream stdin, TextWriter output, CancellationToken token)
+    internal static async Task RunAsync(string input, string? directory, PatternLanguage? language, Stream stdin, TextWriter output, CancellationToken token)
     {
         using var file = input == "-" ? null : File.OpenRead(input);
         var files = directory is null ? null : new PictureFiles(directory);
@@ -101,15 +101,18 @@ internal static class Batch
 
         void Write(BatchItem item, Pattern pattern)
         {
+            var selected = item.Language is null ? language ?? pattern.DefaultLanguage
+                : Program.Choice<PatternLanguage>(item.Language, "language");
             if (files is not null)
             {
-                files.Write(pattern, PatternLanguage.Both);
+                files.Write(pattern, selected);
                 return;
             }
 
             var explanation = new LocalizedText(pattern.Explain(PatternLanguage.English), pattern.Explain(PatternLanguage.Ukrainian));
             var result = new BatchResult(item.Id, item.Name!, pattern.School.Key, pattern.Options.Figure.ToString().ToLowerInvariant(),
-                item.Group, pattern.Options.Roundness.GetValueOrDefault(), pattern.Svg, explanation, new(pattern.Accessibility.Passes));
+                item.Group, pattern.Options.Roundness.GetValueOrDefault(), pattern.Svg, selected.ToString().ToLowerInvariant(),
+                explanation, new(pattern.Accessibility.Passes));
             var json = JsonSerializer.Serialize(result, CliJson.Context.BatchResult);
             if (index > 0) output.Write(',');
             output.Write(json);

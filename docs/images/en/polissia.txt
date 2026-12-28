@@ -1,0 +1,24 @@
+“Lesia” · Polissia weaving
+Polissia: the north of Rivne, Volyn, Zhytomyr and Kyiv oblasts (example: Sarny, Rivne oblast)
+
+Polissia was a land of weavers, and its embroidery copies woven cloth. The national heritage list includes two living weaving traditions from the wider region: Obukhovychi in Kyiv oblast and the Kamin-Kashyrskyi community in Volyn oblast, both added in 2023.
+Zavolikannia: a red thread is run through white linen with a blunt needle in counted steps, so the embroidery looks like woven pattern.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Romb (rhombus). Diamonds, single or one inside another.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #fff3da, the main colours are #a80f22 and #15100f, with #a80f22 for accents and #15100f for outlines.
+Traditional palette · Red on white, sometimes with a thin black or blue stripe.
+Colour check in five views passed. Minimum contrast 5.92∶1, minimum OKLab distance 0.197.
+
+To draw this again, use Vizerunok 0.3.0.
+vizerunok generate --school polissia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F
+https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm
+https://isp.pano.pl.ua/article/download/148174/149404
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf

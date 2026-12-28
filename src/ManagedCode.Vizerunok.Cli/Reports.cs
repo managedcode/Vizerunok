@@ -7,11 +7,7 @@ internal static class Reports
 {
     internal static void ListSchools(TextWriter output, PatternLanguage language, bool json)
     {
-        string Localize(LocalizedText text) => language == PatternLanguage.Both && text.English != text.Ukrainian
-            ? $"{text.English} / {text.Ukrainian}"
-            : text.In(language);
-
-        var rows = Schools.All.Select(s => new SchoolRow(s.Key, Localize(s.Title), Localize(s.Place))).ToArray();
+        var rows = Schools.All.Select(s => new SchoolRow(s.Key, s.Title.In(language), s.Place.In(language))).ToArray();
         if (json)
         {
             output.WriteLine(JsonSerializer.Serialize(rows, CliJson.Context.SchoolRowArray));

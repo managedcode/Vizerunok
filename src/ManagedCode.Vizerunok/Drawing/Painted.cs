@@ -32,7 +32,7 @@ internal static partial class Painted
         CombBranch(pen, c.Line, c.Line, 21, v.Between(5, 6), 1.35);
         if (v.Next(2) != 0)
         {
-            v.Say("clusters of kalyna berries (Калина)", "грона калини");
+            v.Say("clusters of kalyna (guelder rose) berries", "грона калини");
             Berries(pen, c.Main, c.Accent, 14.5, -7, 1.2);
             Berries(pen, c.Main, c.Accent, 9, 7.4, 1);
         }

@@ -7,9 +7,9 @@ internal sealed class PictureFiles(string directory)
 {
     private readonly HashSet<string> _stems = new(StringComparer.OrdinalIgnoreCase);
 
-    internal void Write(Pattern pattern, PatternLanguage language, string? badgeSvg = null)
+    internal void Write(Pattern pattern, PatternLanguage? language, string? badgeSvg = null)
     {
-        var story = pattern.Explain(language);
+        var story = pattern.Explain(language ?? pattern.DefaultLanguage);
         var stem = Path.Combine(directory, NextStem(pattern.Name, pattern.Options.Shape));
         Directory.CreateDirectory(directory);
 

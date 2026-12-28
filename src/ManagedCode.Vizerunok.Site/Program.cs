@@ -11,7 +11,7 @@ internal static partial class Program
     [JSExport]
     [return: JSMarshalAs<JSType.Array<JSType.String>>]
     internal static string[] Generate(string name, string school, string shape, string style,
-        double roundness, double calm, string theme, string color)
+        double roundness, double calm, string theme, string color, bool ukrainian)
     {
         var options = new PatternOptions
         {
@@ -25,7 +25,8 @@ internal static partial class Program
         };
         var pattern = PatternGenerator.Generate(name, options);
         var svg = shape == "badge" ? PatternGenerator.GenerateBadge(name, options: options) : pattern.Svg;
-        return [svg, pattern.School.Key, pattern.Explain(), .. pattern.Accessibility.Results.Select(result =>
+        var language = ukrainian ? PatternLanguage.Ukrainian : PatternLanguage.English;
+        return [svg, pattern.School.Key, pattern.Explain(language), .. pattern.Accessibility.Results.Select(result =>
             FormattableString.Invariant($"{result.Vision} {result.ShapeContrast:F2} {result.ColorDifference:F3} {result.Passes}"))];
     }
 
@@ -36,7 +37,8 @@ internal static partial class Program
         var item = Schools.Get(school);
         var language = ukrainian ? PatternLanguage.Ukrainian : PatternLanguage.English;
         return [item.Place.In(language), item.Story.In(language), item.Technique.In(language),
-            item.Colors.In(language), .. item.Sources.Select(uri => uri.AbsoluteUri)];
+            item.Colors.In(language), string.Join(" · ", item.MotifNames.Select(m => m.In(language))),
+            .. item.Sources.Select(uri => uri.AbsoluteUri)];
     }
 
     // One download keeps both files even when the browser blocks consecutive downloads.

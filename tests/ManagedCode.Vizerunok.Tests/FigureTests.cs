@@ -66,7 +66,7 @@ public sealed class FigureTests
                     var card = options with { Shape = PatternShape.Card };
                     var fallback = PatternGenerator.Generate("Лада", card);
                     await Assert.That(fallback.Svg).IsEqualTo(PatternGenerator.Generate("Лада", card with { Figure = PatternFigure.Any }).Svg);
-                    await Assert.That(fallback.Explain()).Contains("This school has none");
+                    await Assert.That(fallback.Explain(PatternLanguage.English)).Contains("This school has none");
                     await Assert.That(fallback.Explain()).Contains("У цієї школи таких немає");
                     continue;
                 }

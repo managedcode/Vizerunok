@@ -1,0 +1,22 @@
+“Lesia” · Lemko pysanka
+Lemko region in the Carpathians: partly Zakarpattia oblast, mostly today's Poland and Slovakia
+
+The tool is an ordinary pin, often stuck into a pencil or a wooden handle. The Lemkos of Poland were forced out of their villages in 1947. The egg maker Anna Kyrpan says that many of them began to dye eggs black only after that; before, the eggs were bright.
+Drops of melted wax are placed on the egg with the head of a pin and pulled into short strokes, then the egg is dyed.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Sontse (sun). Strokes that spread from one point in all directions.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #1a2a8a, the main colours are #ffffff and #ffc72e, with #ff5a6e for accents and #ffffff for outlines.
+Traditional palette · Bright single colours: red, orange, green, blue, violet. Older eggs usually had one colour.
+Colour check in five views passed. Minimum contrast 10.38∶1, minimum OKLab distance 0.146.
+
+To draw this again, use Vizerunok 0.3.0.
+vizerunok generate --school lemko --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lesia'
+
+Sources
+https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html
+https://pysanky.info/Lemko/Pysanky.html
+https://pysanky.info/Symbols_NEW/Phytomorphic.html

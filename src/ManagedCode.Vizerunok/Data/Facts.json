@@ -377,7 +377,7 @@
         {
           "uk": "Косиці",
           "translit": "Kosytsi",
-          "en": "Kosytsi",
+          "en": "Stylised flowers",
           "description": {
             "en": "Stylised flower elements.",
             "uk": "Стилізовані квіткові елементи."
@@ -473,12 +473,12 @@
           }
         },
         {
-          "uk": "S-подібна спіраль",
+          "uk": "Подвійна спіраль",
           "translit": "S-podibna spiral",
           "en": "S-shaped spiral",
           "description": {
             "en": "Two coils joined into the letter S.",
-            "uk": "Два завитки, з’єднані у вигляді літери S."
+            "uk": "Два з’єднані завитки, закручені в протилежні боки."
           }
         },
         {
@@ -912,7 +912,7 @@
         {
           "uk": "Рожа",
           "translit": "Rozha",
-          "en": "Rozha flower",
+          "en": "Eight-petalled flower",
           "description": {
             "en": "A flower with eight petals.",
             "uk": "Квітка з вісьмома пелюстками."
@@ -1495,7 +1495,7 @@
         {
           "uk": "Ружа",
           "translit": "Ruzha",
-          "en": "Ruzha star",
+          "en": "Eight-pointed star",
           "description": {
             "en": "A large eight-pointed star set in a circle, close to a flower with eight petals.",
             "uk": "Велика восьмикутна зірка, вписана в коло, схожа на квітку з вісьмома пелюстками."
@@ -1655,7 +1655,7 @@
         {
           "uk": "Вилоги",
           "translit": "Vylohy",
-          "en": "Vylohy",
+          "en": "Lyre-shaped flowers",
           "description": {
             "en": "A lyre-shaped flower, similar to a tulip.",
             "uk": "Квітка у формі ліри, схожа на тюльпан."
@@ -1673,7 +1673,7 @@
         {
           "uk": "Косиці",
           "translit": "Kosytsi",
-          "en": "Kosytsi",
+          "en": "Plant motifs",
           "description": {
             "en": "A plant element of the painting.",
             "uk": "Рослинний елемент розпису."
@@ -1789,7 +1789,7 @@
       },
       "story": {
         "en": "Two weavers from Volyn, Yurko and Fedir, are named in a dowry document of 1578. In the 18th century carpets were common in peasant homes. Reshetylivka plant-pattern carpets joined the national heritage list in 2018.",
-        "uk": "Двох килимарів із Волині, Юрка та Федора, згадано в документі про посаг 1578 року. У XVIII столітті килими були звичними в селянських хатах. Решетилівський рослинний килим внесли до Національного переліку у 2018 році."
+        "uk": "Двох килимарів із Волині, Юрка та Федора, згадано в документі про посаг 1578 року. У вісімнадцятому столітті килими були звичними в селянських хатах. Решетилівський рослинний килим внесли до Національного переліку у 2018 році."
       },
       "sources": [
         {

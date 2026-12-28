@@ -1,3 +1,5 @@
+using System.Text;
+
 namespace ManagedCode.Vizerunok;
 
 /// <summary>A generated pattern with its story.</summary>
@@ -33,6 +35,17 @@ public sealed class Pattern
     /// <summary>The result of the color check.</summary>
     public AccessibilityReport Accessibility { get; }
 
-    /// <summary>Tells why this name got this pattern: the school, the motifs, the colors, the story, and the sources.</summary>
-    public string Explain(PatternLanguage language = PatternLanguage.Both) => Story.Write(this, language);
+    /// <summary>Ukrainian if the name contains a Cyrillic letter, English otherwise.</summary>
+    public PatternLanguage DefaultLanguage => Name.EnumerateRunes().Any(IsCyrillicLetter)
+        ? PatternLanguage.Ukrainian : PatternLanguage.English;
+
+    /// <summary>Tells the story of this pattern in the language selected by its name.</summary>
+    public string Explain() => Explain(DefaultLanguage);
+
+    /// <summary>Explains the school, motifs, colors and sources in the requested language.</summary>
+    public string Explain(PatternLanguage language) => Story.Write(this, language);
+
+    private static bool IsCyrillicLetter(Rune rune) => Rune.IsLetter(rune) && rune.Value is
+        >= 0x0400 and <= 0x052F or >= 0x1C80 and <= 0x1C8F or 0x1D2B or 0x1D78 or
+        >= 0xA640 and <= 0xA69F or >= 0x1E030 and <= 0x1E08F;
 }

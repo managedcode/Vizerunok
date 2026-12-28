@@ -5,10 +5,11 @@ using System.Text.Json.Serialization;
 namespace ManagedCode.Vizerunok.Cli;
 
 internal sealed record BatchItem(string? Name, string? School, string? Shape, string? Theme,
-    string? Color, string? CssClass, JsonElement? Id, string? Style, double? Roundness, double Calm, string? Figure, string? Group);
+    string? Color, string? CssClass, JsonElement? Id, string? Style, double? Roundness, double Calm, string? Figure, string? Group,
+    string? Language);
 
 internal sealed record BatchResult(JsonElement? Id, string Name, string School, string Figure, string? Group, double Roundness, string Svg,
-    LocalizedText Explanation, AccessibilitySummary Accessibility);
+    string Language, LocalizedText Explanation, AccessibilitySummary Accessibility);
 
 internal sealed record AccessibilitySummary(bool Passes);
 

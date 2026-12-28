@@ -19,7 +19,7 @@ function start() {
   const $ = id => document.getElementById(id);
   const { schools, palettes } = JSON.parse($("catalog").textContent);
   const themes = {
-    traditional: ["Традиційна", "Traditional"], managedcode: ["Managed Code", "Managed Code"],
+    traditional: ["Традиційна", "Traditional"], managedcode: ["Фірмова", "Managed Code"],
     managedcodesoft: ["Пастельна", "Soft tones"], kupalanight: ["Купальська ніч", "Kupala night"],
     steppeandsky: ["Степ і небо", "Steppe and sky"], poppies: ["Маки", "Poppies"],
     carpathianforest: ["Карпатський ліс", "Carpathian forest"], mono: ["Чорно-біла", "Black and white"]
@@ -32,6 +32,7 @@ function start() {
   let uk = navigator.language.startsWith("uk");
   try { uk = (localStorage.getItem("language") || navigator.language).startsWith("uk"); } catch {}
   const t = (ua, en) => uk ? ua : en;
+  const pageLanguage = () => t("ukrainian", "english");
   const worker = new Worker(import.meta.url, { type: "module" });
   const calls = new Map();
   let serial = 0, ready = false;
@@ -46,7 +47,7 @@ function start() {
     if (data === "ready") {
       ready = true;
       $("controls").disabled = false;
-      registerTools(schools, Object.keys(palettes), generate);
+      registerTools(schools, Object.keys(palettes), generate, pageLanguage);
       update();
       return;
     }
@@ -62,7 +63,8 @@ function start() {
 
   const title = school => school.title[uk ? "uk" : "en"];
   const name = $("name");
-  const defaultName = name.defaultValue;
+  const defaultName = () => t("Леся", "Lesia");
+  let usingExample = true;
   const sliders = ["roundness", "calm"];
   const selectedStyle = () => document.querySelector("input[name=style]:checked").value;
   let theme = "traditional", custom = false, drawing, version = 0, busy = false, timer;
@@ -88,7 +90,6 @@ function start() {
     const image = element("img");
     image.alt = "";
     image.loading = "lazy";
-    image.src = "schools/" + school.key + ".svg";
     button.append(image, element("span"));
     const line = $("to-" + school.key);
     if (line) {
@@ -149,9 +150,22 @@ function start() {
       section.scrollIntoView();
     };
   }
+  const examples = element("details");
+  examples.className = "text-file";
+  $("schools").append(examples);
+  const codeExamples = [...document.querySelectorAll("#project pre")].map(node => [node, node.textContent]);
+  $("cli").dataset.uk = "Скопіювати команду";
   function language() {
     document.documentElement.lang = t("uk", "en");
     document.title = t("Візерунок — український орнамент для твого імені", "Vizerunok — a Ukrainian pattern for your name");
+    const description = t("Створи український візерунок зі свого імені. Завантаж малюнок і дізнайся про його мотиви й барви.",
+      "Turn your name into a Ukrainian folk pattern. Download the design and discover the story behind its motifs and colors.");
+    document.querySelector('meta[name="description"]').content = description;
+    document.querySelector('meta[property="og:title"]').content = document.title;
+    document.querySelector('meta[property="og:description"]').content = description;
+    name.defaultValue = defaultName();
+    if (usingExample) name.value = defaultName();
+    for (const [node, code] of codeExamples) node.textContent = code.replaceAll("Ruta", defaultName());
     for (const node of document.querySelectorAll("[data-en]")) {
       node.dataset.uk ??= node.textContent;
       node.textContent = t(node.dataset.uk, node.dataset.en);
@@ -164,14 +178,31 @@ function start() {
     for (const option of $("school").options) {
       if (option.value) option.textContent = title(schoolsByKey.get(option.value));
     }
+    const storyLink = (path, label) => {
+      const link = element("a", label);
+      link.href = path + "." + document.documentElement.lang + ".txt";
+      return link;
+    };
+    const links = element("p");
+    links.append(storyLink("cover", t("Обкладинка", "Cover")));
+    examples.replaceChildren(element("summary", t("Історії для імені «Леся» у форматі TXT", "Example stories for Lesia (TXT)")), links);
     for (const button of tiles) {
       const school = schoolsByKey.get(button.value);
+      const file = "schools/" + school.key;
+      button.firstChild.src = file + t(".svg", ".en.svg");
+      links.append(" · ", storyLink(file, title(school)));
       button.title = title(school);
       const label = school.label[document.documentElement.lang];
       button.querySelector("span").textContent = label;
       button.setAttribute("aria-label", label === button.title ? label : label + " · " + button.title);
     }
     for (const button of $("choices").children) button.lastChild.textContent = t(...themes[button.value]);
+    const caption = title(schoolsByKey.get(drawing?.key ?? $("caption").dataset.school));
+    $("caption").textContent = caption;
+    $("art").setAttribute("aria-label", caption + " · " + (name.value || defaultName()));
+    for (const id of ["text", "reason", "composition", "tradition", "place", "story", "technique", "motifs", "colors", "visions"]) {
+      $(id).replaceChildren();
+    }
     update();
   }
   for (const button of $("languages").children) {
@@ -184,14 +215,16 @@ function start() {
 
   function options() {
     return {
-      name: name.value.trim() || defaultName, school: $("school").value, style: selectedStyle(),
+      name: name.value.trim() || defaultName(), school: $("school").value, style: selectedStyle(),
       shape: $("shape").value, roundness: Number($("roundness").value), calm: Number($("calm").value),
       theme, color: custom ? $("color").value : ""
     };
   }
   function readHash() {
     const hash = new URLSearchParams(location.hash.slice(1));
-    name.value = hash.get("name")?.trim() || defaultName;
+    const sharedName = hash.get("name")?.trim();
+    usingExample = !sharedName;
+    name.value = sharedName || defaultName();
     $("school").value = schoolsByKey.has(hash.get("school")) ? hash.get("school") : "";
     $("shape").value = ["tile", "cover", "card", "badge", "strip"].includes(hash.get("shape")) ? hash.get("shape") : "cover";
     const style = hash.get("style") === "natural" ? "natural" : "abstract";
@@ -206,9 +239,9 @@ function start() {
     return location.href.split("#")[0] + "#" + params;
   }
   window.onhashchange = () => { readHash(); update(); };
-  name.oninput = update;
-  $("clear").onclick = () => { name.value = ""; name.focus(); update(); };
-  name.onfocus = () => { if (name.value === defaultName) name.select(); };
+  name.oninput = () => { usingExample = false; update(); };
+  $("clear").onclick = () => { usingExample = false; name.value = ""; name.focus(); update(); };
+  name.onfocus = () => { if (usingExample) name.select(); };
   $("controls").oninput = event => {
     if (event.target === $("color")) custom = true;
     if (event.target === $("custom")) {
@@ -224,8 +257,8 @@ function start() {
   };
 
   async function generate({ name: input, school = "", shape = "cover", style = "abstract", roundness = 0,
-    calm = 0, theme: palette = "traditional", color = "" }) {
-    const [svg, key, story, ...results] = await call("Generate", input, school, shape, style, roundness, calm, palette, color);
+    calm = 0, theme: palette = "traditional", color = "", language = pageLanguage() }) {
+    const [svg, key, story, ...results] = await call("Generate", input, school, shape, style, roundness, calm, palette, color, isUkrainian(language));
     const text = shape === "badge" ? story.replace(/^vizerunok generate /gm, "vizerunok badge ") : story;
     return { svg, key, story: text, results };
   }
@@ -267,15 +300,17 @@ function start() {
       $("art").classList.toggle("wide", o.shape !== "tile" && o.shape !== "cover");
       $("art").replaceChildren(image);
       $("caption").textContent = title(school);
+      const switching = !$("text").textContent;
+      $("text").textContent = result.story;
       $("actions").disabled = !name.value.trim();
       for (const button of tiles) button.setAttribute("aria-pressed", button.value === result.key);
       map.querySelector(".selected")?.classList.remove("selected");
       $("to-" + result.key)?.classList.add("selected");
       timer = setTimeout(() => {
         if (revision !== version) return;
-        history.replaceState(null, "", sharedLink(o));
+        history.replaceState(null, "", sharedLink(usingExample ? { ...o, name: "" } : o));
         details(drawing, school, colors, revision).catch(showError);
-      }, 110);
+      }, switching ? 0 : 110);
     } catch { showError(); }
     finally {
       busy = false;
@@ -285,7 +320,7 @@ function start() {
 
   let tileUrl, stripUrl;
   async function details({ o, image, results }, school, colors, revision) {
-    const [place, story, technique, traditional, ...sources] = await call("Describe", school.key, uk);
+    const [place, story, technique, traditional, motifs, ...sources] = await call("Describe", school.key, uk);
     if (revision !== version) return;
     $("reason").textContent = o.school
       ? t("Школу обрано вручну. Ім’я «" + o.name + "» визначає деталі композиції.",
@@ -296,12 +331,11 @@ function start() {
     const layout = t("Композиція — ", "The design takes the form of ");
     const paragraph = drawing.story.split("\n\n").find(p => p.includes("\n" + layout));
     $("composition").textContent = paragraph ? paragraph.slice(paragraph.indexOf(layout)) : "";
-    $("text").textContent = drawing.story;
     $("tradition").textContent = title(school);
     $("place").textContent = place;
     $("story").textContent = story;
     $("technique").textContent = technique;
-    $("motifs").textContent = school.motifs[document.documentElement.lang];
+    $("motifs").textContent = motifs;
     $("colors").textContent = traditional;
     $("swatches").replaceChildren(...colors.map(color => {
       const chip = element("span", color);
@@ -363,7 +397,8 @@ function start() {
       else showError();
     } catch { showError(); }
   };
-  for (const [key, getText] of Object.entries({ svg: d => d.svg, link: d => sharedLink(d.o), cli: d => command(d.o) })) {
+  for (const [key, getText] of Object.entries({ svg: d => d.svg, link: d => sharedLink(d.o),
+    cli: d => d.story.split("\n").find(line => line.startsWith("vizerunok ")) })) {
     $(key).onclick = async () => {
       try {
         await navigator.clipboard.writeText(getText(drawing));
@@ -372,7 +407,6 @@ function start() {
     };
   }
   readHash();
-  $("caption").textContent = title(schoolsByKey.get($("caption").dataset.school));
   language();
 }
 
@@ -401,25 +435,18 @@ function contrast(color) {
   return 1.05 / (.2126 * r + .7152 * g + .0722 * b + .05);
 }
 
-function command(o) {
-  const args = ["vizerunok", o.shape === "badge" ? "badge" : "generate"];
-  if (o.shape !== "badge") args.push("--shape", o.shape);
-  if (o.school) args.push("--school", o.school);
-  args.push("--style", o.style, "--roundness", o.roundness, "--calm", o.calm);
-  if (o.color) args.push("--color", "'" + o.color + "'");
-  const themes = { managedcode: "managed-code", managedcodesoft: "managed-code-soft",
-    kupalanight: "kupala-night", steppeandsky: "steppe-and-sky", carpathianforest: "carpathian-forest" };
-  args.push("--theme", themes[o.theme] || o.theme);
-  args.push("--", "'" + o.name.replaceAll("'", "'\\''") + "'");
-  return args.join(" ");
+function isUkrainian(language) {
+  return language === "ukrainian" || language === "uk";
 }
 
-function registerTools(schools, themes, generate) {
+function registerTools(schools, themes, generate, pageLanguage) {
   const text = { type: "string" };
   const level = { type: "number", minimum: 0, maximum: 1 };
   const choice = values => ({ type: "string", enum: values });
   const schema = (properties, required = Object.keys(properties)) => ({ type: "object", properties, required, additionalProperties: false });
+  const language = choice(["english", "ukrainian", "en", "uk"]);
   const input = schema({
+    language,
     name: { type: "string", minLength: 1 }, school: choice(schools.map(s => s.key)),
     style: choice(["abstract", "natural"]), shape: choice(["tile", "card", "cover", "strip", "badge"]),
     roundness: level, calm: level, theme: choice(themes), color: { type: "string", pattern: "^#[a-fA-F0-9]{6}$" }
@@ -435,14 +462,17 @@ function registerTools(schools, themes, generate) {
       }
     } catch { /* Optional API or permission unavailable. */ }
   }
-  register("generate_pattern", "Draw a Ukrainian pattern for a name and return SVG and bilingual TXT.", input,
+  register("generate_pattern", "Draw a Ukrainian pattern for a name and return the SVG and its story in the requested language or the page language.", input,
     schema({ svg: text, story: text, school: text }), async args => {
       const { svg, story, key } = await generate(args);
       return { svg, story, school: key };
     });
-  register("explain_pattern", "Explain a name’s pattern in English and Ukrainian, with sources.", input,
+  register("explain_pattern", "Explain a name’s pattern in the requested language or the page language, with sources.", input,
     schema({ story: text }), async args => ({ story: (await generate(args)).story }));
-  register("list_schools", "List the regional traditions and their keys.", schema({}),
-    schema({ schools: { type: "array", items: schema({ key: text, en: text, uk: text }) } }),
-    async () => ({ schools: schools.map(s => ({ key: s.key, ...s.title })) }));
+  register("list_schools", "List the regional traditions and their keys in the requested language or the page language.", schema({ language }, []),
+    schema({ schools: { type: "array", items: schema({ key: text, title: text }) } }),
+    async ({ language = pageLanguage() } = {}) => {
+      const locale = isUkrainian(language) ? "uk" : "en";
+      return { schools: schools.map(s => ({ key: s.key, title: s.title[locale] })) };
+    });
 }
