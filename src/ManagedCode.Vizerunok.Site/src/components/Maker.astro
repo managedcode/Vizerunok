@@ -1,6 +1,7 @@
 ---
 import { edition, json } from "../lib/site.js";
 import Bench from "./Bench.astro";
+import ShareCard from "./ShareCard.astro";
 const { lang } = Astro.props;
 const { t, names, palettes, home } = edition(lang);
 
@@ -35,7 +36,6 @@ const designs = [
   ["variety", t("How many different motifs", "Скільки різних мотивів"), [["1", t("one", "один")], ["2", t("two", "два")], ["3", t("three", "три")], ["4", t("four", "чотири")]]],
   ["arrangement", t("How to place them", "Як їх розкласти"), [["straight", t("Evenly", "Рівно")], ["checkerboard", t("Like a chessboard", "Шахівницею")], ["brick", t("Like bricks", "Цеглою")], ["mirror", t("Face to face", "Обличчям одне до одного")]]],
 ];
-const sizes = [["wide", t("Post", "Допис")], ["post", t("Portrait", "Вертикальна")], ["story", t("Story", "Сторіс")]];
 ---
 <section class="maker" id="editor" data-way="name">
   <div class="maker-side">
@@ -128,14 +128,6 @@ const sizes = [["wide", t("Post", "Допис")], ["post", t("Portrait", "Вер
     ))}
   </Bench>
 
-  <dialog id="share" class="share" aria-labelledby="share-title">
-    <h2 id="share-title" tabindex="-1">{t("A card to share", "Картка, щоб поділитися")}</h2>
-    <div class="tabs">{sizes.map(([key, label]) => <label title={label}><input type="radio" name="size" value={key} aria-label={label} checked={key === "wide"}><span>{label}</span></label>)}</div>
-    <canvas id="card"></canvas>
-    <form method="dialog" class="bench-foot">
-      <button class="quiet">{t("Close", "Закрити")}</button>
-      <button type="button" class="solid" id="save-card" data-share={t("Share", "Поділитися")}>{t("Download", "Завантажити")}</button>
-    </form>
-  </dialog>
+  <ShareCard {lang} />
   <script is:inline id="names" type="application/json" set:html={json(names)} />
 </section>

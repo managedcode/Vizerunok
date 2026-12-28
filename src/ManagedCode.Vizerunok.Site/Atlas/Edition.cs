@@ -24,6 +24,7 @@ internal sealed partial class Edition(string root, string data, string url, Patt
     private readonly List<Tradition> schools = [];
     private readonly Dictionary<string, string[]> palettes = new(StringComparer.Ordinal);
     private string[] names = [];
+    private readonly List<string> wearers = [];
     private string Prefix => T("", "uk/");
     internal string Lang => T("en", "uk");
     internal string BaseUrl => url + Prefix;
@@ -56,7 +57,7 @@ internal sealed partial class Edition(string root, string data, string url, Patt
         names = samples.RootElement.GetProperty(Lang).EnumerateArray().Select(n => n.GetString()!).ToArray();
         ReadSchools();
         for (var i = 0; i < names.Length; i++)
-            Picture(i == 0 ? "cover" : $"names/{i}", names[i], PatternShape.Cover);
+            wearers.Add(Picture(i == 0 ? "cover" : $"names/{i}", names[i], PatternShape.Cover).Pattern.School.Key);
 
         foreach (var theme in Enum.GetValues<PatternTheme>())
         {

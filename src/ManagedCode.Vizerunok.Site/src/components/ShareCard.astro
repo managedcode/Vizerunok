@@ -1,0 +1,15 @@
+---
+import { edition } from "../lib/site.js";
+const { lang } = Astro.props;
+const { t } = edition(lang);
+const sizes = [["wide", t("Post", "Допис")], ["post", t("Portrait", "Вертикальна")], ["story", t("Story", "Сторіс")]];
+---
+<dialog id="share" class="share" aria-labelledby="share-title">
+  <h2 id="share-title" tabindex="-1">{t("A card to share", "Картка, щоб поділитися")}</h2>
+  <div class="tabs">{sizes.map(([key, label]) => <label title={label}><input type="radio" name="size" value={key} aria-label={label} checked={key === "wide"}><span>{label}</span></label>)}</div>
+  <canvas id="card"></canvas>
+  <form method="dialog" class="bench-foot">
+    <button class="quiet">{t("Close", "Закрити")}</button>
+    <button type="button" class="solid" id="save-card" data-share={t("Share", "Поділитися")}>{t("Download", "Завантажити")}</button>
+  </form>
+</dialog>

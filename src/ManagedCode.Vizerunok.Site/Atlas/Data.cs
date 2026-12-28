@@ -57,6 +57,7 @@ internal sealed partial class Edition
         {
             lang = Lang,
             names,
+            samples = wearers,
             palettes = palettes.Select(p => new { key = p.Key, name = PatternThemes.Name(Enum.Parse<PatternTheme>(p.Key, true)).In(language), inks = p.Value }),
             social,
             map = Map(),

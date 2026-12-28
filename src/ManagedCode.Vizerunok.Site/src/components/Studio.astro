@@ -1,0 +1,67 @@
+---
+import { edition, json } from "../lib/site.js";
+import Chances from "./Chances.astro";
+import ShareCard from "./ShareCard.astro";
+const { lang } = Astro.props;
+const { t, home, names, samples, schools, find, lands } = edition(lang);
+const homeOf = key => lands.find(land => land.schools.some(s => s.key === key)).title;
+const places = Object.fromEntries(schools.map(s => [s.key, [s.title, homeOf(s.key), s.land]]));
+const people = names.map((name, i) => [name, samples[i]]);
+const first = find(samples[0]);
+---
+<section id="studio" class="studio wrap" data-way="name" data-first="0">
+  <div class="studio-top">
+    <h2>{t("A pattern from your name", "Візерунок із твого імені")}</h2>
+    <div class="switch" role="radiogroup" aria-label={t("How to make the pattern", "Як створити візерунок")}>
+      <label><input type="radio" name="way" value="name" checked><span>{t("Generate", "Згенерувати")}</span></label>
+      <label><input type="radio" name="way" value="chance"><span>{t("Surprise me", "Навмання")}</span></label>
+      <a id="customise" href={home + "create/"}>{t("Customise", "Кастомізувати")}</a>
+    </div>
+  </div>
+  <div class="ask">
+    <div class="field for-name">
+      <label for="name">{t("Type a name", "Введи ім’я")}</label>
+      <input id="name" type="text" dir="auto" placeholder={names[0]} autocomplete="off" autocapitalize="words" enterkeyhint="done" spellcheck="false" aria-describedby="status">
+      <button type="button" id="shuffle">{t("Another name", "Інше ім’я")}</button>
+    </div>
+    <div class="for-chance">
+      <button type="button" class="again solid"><span>{t("One more", "Ще раз")} <i aria-hidden="true">↻</i></span><b id="number"></b></button>
+      <Chances {lang} />
+    </div>
+    <p id="status" role="status" data-error={t("The generator could not load. Refresh the page to try again.", "Не вдалося завантажити генератор. Онови сторінку.")}></p>
+    <noscript>{t("Enable JavaScript to draw your name.", "Увімкни JavaScript, щоб намалювати візерунок імені.")}</noscript>
+  </div>
+  <div class="yours"><div id="cloth"><img src={home + "cover.svg"} alt={names[0]} width="620" height="620"></div></div>
+  <div class="about-it">
+    <p class="origins">{t("Ornament", "Орнамент")}: <span id="origins"><a href={`${home}schools/${first.key}/`}>{first.title}</a>, {homeOf(first.key)}</span></p>
+    <div id="deeds" class="deeds">
+      <button type="button" class="save solid">{t("Download", "Завантажити")}</button>
+      <button type="button" id="share-button" class="quiet">{t("Card to share", "Картка для друзів")}</button>
+      <a id="try-on" href="#model" class="quiet">{t("Try it on", "Приміряти")}</a>
+    </div>
+    <details>
+      <summary>{t("What it is made of", "З чого складено")}</summary>
+      <ul id="parts" data-own={t("After:", "За мотивом:")}></ul>
+      <button type="button" id="with-story" class="plain">{t("Download SVG with the explanation", "Завантажити SVG з поясненням")}</button>
+    </details>
+  </div>
+  <div id="handy" class="handy"><button type="button" class="save solid">{t("Download", "Завантажити")}</button><button type="button" class="again quiet" aria-label={t("A surprise", "Навмання")}>↻</button></div>
+  <ShareCard {lang} />
+  <script is:inline id="names" type="application/json" set:html={json({ names: people, places })} />
+  <script is:inline define:vars={{ home }}>
+    // Every visit begins with another name. Its picture is ready-made, so nothing has to load.
+    {
+      const { names, places } = JSON.parse(document.getElementById("names").textContent);
+      const section = document.getElementById("studio"), i = Math.floor(Math.random() * names.length), [name, key] = names[i];
+      section.dataset.first = i;
+      document.getElementById("name").placeholder = name;
+      const picture = section.querySelector("#cloth img");
+      picture.src = home + (i ? "names/" + i : "cover") + ".svg";
+      picture.alt = name;
+      const link = section.querySelector("#origins a");
+      link.href = home + "schools/" + key + "/";
+      link.textContent = places[key][0];
+      link.nextSibling.textContent = ", " + places[key][1];
+    }
+  </script>
+</section>

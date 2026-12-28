@@ -58,12 +58,12 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
     <a class="brand" href={home}><Star />{brand}</a>
     <nav>
       {tabs.map(([href, label]) => <a href={href} aria-current={href === home + path ? "page" : path === "kinds/" && href === home + "schools/" ? "true" : undefined}>{label}</a>)}
+      <button id="music" type="button" aria-pressed="false" data-stop={t("Stop the music", "Вимкнути музику")} title={t("The tune of this pattern", "Мелодія візерунка")}><Note /><span class="hidden">{t("Play music", "Увімкнути музику")}</span></button>
       <a id="language" hreflang={t("uk", "en")} href={other}>{t("УКР", "ENG")}</a>
       <a href={repository} aria-label="GitHub" title="GitHub"><GitHub /></a>
     </nav>
   </header>
   <main id="content" tabindex="-1" data-school={school?.key} data-land={school?.land}><slot /></main>
-  <button id="music" type="button" aria-pressed="false" data-stop={t("Stop", "Вимкнути")} title={t("Play or stop the tune of this pattern", "Увімкнути або вимкнути мелодію візерунка")}><Note /><span>{t("Music", "Музика")}</span></button>
   <footer>
     <a class="wordmark" href={home}>{brand}</a>
     <a href={home + "about/"}>{t("How we check ornaments", "Як ми перевіряємо орнаменти")}</a>

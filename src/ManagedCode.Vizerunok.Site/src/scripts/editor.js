@@ -4,13 +4,12 @@ import { automatic, designer, normalize } from "./designer.js";
 import { palettePicker, themes } from "./palette.js";
 import { passport } from "./passport.js";
 import { shareCards } from "./card.js";
+import { choices, defaults, fragment, generate as ask } from "./pattern.js";
 import { home } from "./place.js";
 
 const $ = id => document.getElementById(id);
 const field = $("name");
 const status = $("status");
-const defaults = { style: "abstract", shape: "cover", figure: "any", roundness: 0, calm: 0,
-  theme: "traditional", color: "", harmony: "", ground: "", ...automatic };
 const groups = ["shape", "figure"];
 const radios = group => [...document.getElementsByName(group)];
 const error = () => { status.textContent = status.dataset.error; };
@@ -38,16 +37,11 @@ function read(params, schools) {
     if (!params.get(key)) continue;
     values[key] = automatic[key] === null ? Number(params.get(key)) : params.get(key);
   }
-  return normalize(values);
-}
-
-function fragment({ schools, ...options }) {
-  const params = new URLSearchParams();
-  if (schools.length) params.set("school", schools.join("+"));
-  for (const [key, value] of Object.entries(options)) {
-    if (value !== defaults[key] && value !== "" && value != null) params.set(key, value);
+  for (const [key, allowed] of Object.entries(choices)) {
+    if (allowed.includes(params.get(key))) values[key] = params.get(key);
   }
-  return "#" + params;
+  if (["true", "false"].includes(params.get("invent"))) values.invent = params.get("invent") === "true";
+  return normalize(values);
 }
 
 function picker(schools, select, open) {
@@ -149,14 +143,8 @@ export async function start(lang, schools, syncLanguage, fail) {
   const design = designer(generate, change, bench.open);
   const choose = picker(schools, selected => change({ schools: selected }), bench.open);
 
-  async function generate(o) {
-    const { name, schools: keys, shape, style, figure, roundness, calm, theme, color,
-      scheme, grid, variety, arrangement, harmony, ground } = o;
-    const fields = await call("Generate", name, keys, shape, style, figure, roundness, calm, theme, color, uk,
-      { scheme, grid, variety, arrangement, harmony, ground });
-    const [svg, key, story] = fields;
-    return { svg, key, story, results: fields.slice(3, 8), scheme: fields[8], grid: fields[9],
-      variety: fields[10], arrangement: fields[11], keys: fields.slice(12) };
+  function generate(o) {
+    return ask(call, uk, o);
   }
 
   const draw = latest(async (o, last) => {
@@ -247,7 +235,7 @@ export async function start(lang, schools, syncLanguage, fail) {
     }
   };
   return {
-    generate: args => generate({ ...defaults, ...args, schools: args.schools || (args.school ? [args.school] : []) }),
+    generate: args => generate({ ...args, schools: args.schools || (args.school ? [args.school] : []) }),
     call,
     repeat: generate,
     drawing: () => drawing,

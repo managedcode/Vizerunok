@@ -50,6 +50,17 @@
    }
   }
  },
+ "boiko-shpylka": {
+  "feast": {
+   "uk": "На Великдень писанки дарували рідним, священникові й дітям.",
+   "en": "At Easter people gave pysanky to the family, the priest and children.",
+   "url": "https://dyvys.info/2025/04/18/pysankarstvo-na-bojkivshhyni/",
+   "source": {
+    "uk": "Писанкарство на Бойківщині",
+    "en": "Pysanka making in the Boiko region"
+   }
+  }
+ },
  "borshchiv": {
   "wedding": {
    "uk": "Деякі борщівські сорочки вдягали раз у житті, наприклад на весілля.",
@@ -79,6 +90,17 @@
    }
   }
  },
+ "brustury": {
+  "feast": {
+   "uk": "Череси, табівки й палиці з мосяжем були частиною святкового одягу.",
+   "en": "Belts, bags and sticks with brass were part of festive dress.",
+   "url": "https://esu.com.ua/article-69400",
+   "source": {
+    "uk": "Мосяжництво. Енциклопедія Сучасної України",
+    "en": "Brasswork. Encyclopedia of Modern Ukraine"
+   }
+  }
+ },
  "bubnivka": {
   "feast": {
    "uk": "У Бубнівці робили великі миски для різдвяної куті.",
@@ -87,6 +109,17 @@
    "source": {
     "uk": "Г. Івашків. Народна кераміка в календарних обрядах українців",
     "en": "H. Ivashkiv. Folk earthenware in the calendar rituals of the Ukrainians"
+   }
+  }
+ },
+ "bukovyna-pysanka": {
+  "feast": {
+   "uk": "Це великодні писанки.",
+   "en": "These are Easter eggs.",
+   "url": "https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134",
+   "source": {
+    "uk": "Pysanka, Ukrainian tradition and art of decorating eggs",
+    "en": "Pysanka, Ukrainian tradition and art of decorating eggs"
    }
   }
  },
@@ -194,6 +227,28 @@
    }
   }
  },
+ "kholm-pysanka": {
+  "feast": {
+   "uk": "Це великодні писанки.",
+   "en": "These are Easter eggs.",
+   "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf",
+   "source": {
+    "uk": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+    "en": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration"
+   }
+  }
+ },
+ "kirovohrad-pysanka": {
+  "wedding": {
+   "uk": "Дівчата дарували такі писанки нареченим.",
+   "en": "Girls gave such eggs to their betrothed.",
+   "url": "https://dspace.kntu.kr.ua/server/api/core/bitstreams/d84a4c26-24ef-46d7-bb40-b55f2a81a66f/content",
+   "source": {
+    "uk": "Писанки із зібрання В. Ястребова в каталозі «Опис колекції народних писанок», упорядкованому С. К. Кулжинським (1899 р.)",
+    "en": "Pysanky from V. Yastrebov’s collection in S. K. Kulzhynskyi’s catalogue of 1899"
+   }
+  }
+ },
  "kosiv": {
   "feast": {
    "uk": "Пістинський гончар Петро Кошак робив свічники-трійці на Водохреще.",
@@ -211,6 +266,37 @@
    "source": {
     "uk": "А. Колупаєва. До історії церковно-обрядової кераміки в Україні",
     "en": "A. Kolupaieva. On the history of church ritual ceramics in Ukraine"
+   }
+  }
+ },
+ "kosiv-keptar": {
+  "feast": {
+   "uk": "Святкові кептарі оздоблювали багато, буденні майже ні.",
+   "en": "Festive vests were richly decorated, everyday ones hardly at all.",
+   "url": "https://localhistory.org.ua/rubrics/strii/gutsulski-keptari-na-fotografiiakh-i-maliunkakh-zoyi-sagaidachnoyi/",
+   "source": {
+    "uk": "Гуцульські кептарі на фотографіях і малюнках Зої Сагайдачної (Локальна історія)",
+    "en": "Hutsul Keptars in Photographs and Drawings by Zoia Sahaidachna (Local History)"
+   }
+  }
+ },
+ "kosmach-animals": {
+  "wedding": {
+   "uk": "Писанку з двома оленями дарували нареченим.",
+   "en": "An egg with two deer was given to the bride and groom.",
+   "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf#page=27",
+   "source": {
+    "uk": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+    "en": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration"
+   }
+  },
+  "feast": {
+   "uk": "Це великодні писанки.",
+   "en": "These are Easter eggs.",
+   "url": "https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134",
+   "source": {
+    "uk": "Pysanka, Ukrainian tradition and art of decorating eggs",
+    "en": "Pysanka, Ukrainian tradition and art of decorating eggs"
    }
   }
  },
@@ -242,6 +328,37 @@
    "source": {
     "uk": "Кролевецькі рушники. Вікіпедія",
     "en": "Krolevets towels. Ukrainian Wikipedia"
+   }
+  }
+ },
+ "krupove": {
+  "wedding": {
+   "uk": "На весіллі наміткою із серпанку покривали голову молодої.",
+   "en": "At the wedding the bride’s head was covered with a long veil of this cloth.",
+   "url": "https://pyrohiv.com/upload/product/1753833600/file_6889c22711a71.pdf",
+   "source": {
+    "uk": "Український серпанок",
+    "en": "Ukrainian serpanok"
+   }
+  },
+  "rite": {
+   "uk": "На серпанок приймали немовля, він був і на хрестинах.",
+   "en": "The cloth received a newborn and was used at christenings.",
+   "url": "https://pyrohiv.com/upload/product/1753833600/file_6889c22711a71.pdf",
+   "source": {
+    "uk": "Український серпанок",
+    "en": "Ukrainian serpanok"
+   }
+  }
+ },
+ "krymchak-poias": {
+  "wedding": {
+   "uk": "На весіллі батько сам підперізував доньку цим поясом.",
+   "en": "At the wedding the father himself fastened this belt on his daughter.",
+   "url": "https://collection.ethnomuseum.ru/entity/OBJECT/180372",
+   "source": {
+    "uk": "Пояс женский. Российский этнографический музей, РЭМ 7488-19",
+    "en": "Woman’s belt. Russian Museum of Ethnography, REM 7488-19"
    }
   }
  },
@@ -322,6 +439,17 @@
    "source": {
     "uk": "О. Никорак. Традиції українського народного ліжникарства",
     "en": "O. Nykorak. Traditions of Ukrainian folk lizhnyk weaving"
+   }
+  }
+ },
+ "mizrah": {
+  "feast": {
+   "uk": "Витинанки робили й до свят Суккот, Шавуот і Сімхат Тора.",
+   "en": "Papercuts were also made for Sukkot, Shavuot and Simchat Torah.",
+   "url": "https://www.aphn-journal.in.ua/archive/32_2020/part_1/32-1_2020.pdf",
+   "source": {
+    "uk": "Вирізки з паперу єврейських та кримськотатарських майстрів України",
+    "en": "Paper cuttings by Jewish and Crimean Tatar masters of Ukraine"
    }
   }
  },
@@ -480,6 +608,48 @@
    }
   }
  },
+ "petrykivka-papir": {
+  "feast": {
+   "uk": "Перед великими святами стіни білили й прикрашали заново.",
+   "en": "Before great feasts the walls were whitewashed and decorated anew.",
+   "url": "https://authenticukraine.com.ua/blog/petrikivskij-rozpis",
+   "source": {
+    "uk": "Петриківський розпис – українське декоративно-орнаментальне малярство XIX – XXI ст.",
+    "en": "Petrykivka painting, Ukrainian decorative painting of the 19th–21st centuries"
+   }
+  }
+ },
+ "pidliashshia": {
+  "feast": {
+   "uk": "На Великдень і Різдво червоні рушники вішали на ікони.",
+   "en": "At Easter and Christmas red towels hung on the icons.",
+   "url": "https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/5443/1/BB_8_2016_I.Matus_Trendy_dekoracyjne_podlaskich_strojow_i_tkanin_uzytkowych.pdf",
+   "source": {
+    "uk": "Trendy dekoracyjne podlaskich strojów i tkanin użytkowych w pierwszej połowie XX wieku",
+    "en": "Trendy dekoracyjne podlaskich strojów i tkanin użytkowych w pierwszej połowie XX wieku"
+   }
+  },
+  "wedding": {
+   "uk": "Рушники вішали на ікони й тоді, коли в родині було весілля.",
+   "en": "The towels hung on the icons for a family wedding too.",
+   "url": "https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/5443/1/BB_8_2016_I.Matus_Trendy_dekoracyjne_podlaskich_strojow_i_tkanin_uzytkowych.pdf",
+   "source": {
+    "uk": "Trendy dekoracyjne podlaskich strojów i tkanin użytkowych w pierwszej połowie XX wieku",
+    "en": "Trendy dekoracyjne podlaskich strojów i tkanin użytkowych w pierwszej połowie XX wieku"
+   }
+  }
+ },
+ "pistyn-keramika": {
+  "feast": {
+   "uk": "У гуцульських калачах тримали свячену воду на Різдво та Водохреще.",
+   "en": "Hutsul ring-shaped jugs held blessed water at Christmas and Epiphany.",
+   "url": "https://nz.lviv.ua/archiv/2025-4/5.pdf",
+   "source": {
+    "uk": "Збірка гуцульської кераміки ХІХ ст. у Музеї імені Дідушицьких: формування, осередки, майстри, форма та декор",
+    "en": "The collection of Hutsul earthenware of the 19th century in the Dzieduszycki Museum: formation, centres, potters, form and decoration"
+   }
+  }
+ },
  "pistyn-sleeve": {
   "feast": {
    "uk": "Таку сорочку вдягали на свято.",
@@ -560,6 +730,17 @@
    }
   }
  },
+ "pokuttia-sklo": {
+  "feast": {
+   "uk": "Образи продавали на великих відпустах.",
+   "en": "The pictures were sold at great church feasts.",
+   "url": "https://nz.lviv.ua/archiv/2011-4/22.pdf",
+   "source": {
+    "uk": "Богородчанський осередок народного малярства на склі",
+    "en": "The Bohorodchany centre of folk painting on glass"
+   }
+  }
+ },
  "polissia": {
   "wedding": {
    "uk": "У житомирському музеї є вишита весільна сорочка з Овруцького району.",
@@ -599,6 +780,17 @@
    "source": {
     "uk": "О. Федорчук. Бісерний декор народного одягу Буковини",
     "en": "O. Fedorchuk. Bead decoration of Bukovynian folk dress"
+   }
+  }
+ },
+ "richka": {
+  "rite": {
+   "uk": "Одне барильце зробили для церковного обряду.",
+   "en": "One small barrel was made for a church rite.",
+   "url": "https://osvita.ua/vnz/reports/culture/11515/",
+   "source": {
+    "uk": "Зародження та розвиток різьблення та інкрустації на Гуцульщині",
+    "en": "The Beginnings and Growth of Carving and Inlay in the Hutsul Region"
    }
   }
  },
@@ -650,6 +842,39 @@
    "source": {
     "uk": "Відкрита скриня · Крайка КВС0542",
     "en": "Open Chest · Belt KVS0542"
+   }
+  }
+ },
+ "skrynia-pereiaslav": {
+  "wedding": {
+   "uk": "Скриню з посагом урочисто перевозили до хати молодого.",
+   "en": "The chest with the dowry was solemnly driven to the groom’s house.",
+   "url": "https://etnoua.info/novyny/malovane-derevo-v-ukrajini-lidija-orel-2003/",
+   "source": {
+    "uk": "Мальоване дерево в Україні",
+    "en": "Painted Wood in Ukraine"
+   }
+  }
+ },
+ "skrynia-yavoriv": {
+  "wedding": {
+   "uk": "Скриня була обов’язковою частиною посагу.",
+   "en": "The chest was a required part of the dowry.",
+   "url": "https://nz.lviv.ua/archiv/2018-2/29.pdf",
+   "source": {
+    "uk": "Традиційний розпис Яворівщини як джерело творчих інспірацій Наталії Дюг",
+    "en": "The Traditional Painting of the Yavoriv Area as a Source of Inspiration for Nataliia Diuh"
+   }
+  }
+ },
+ "slobozhanska-pysanka": {
+  "feast": {
+   "uk": "Це великодні писанки.",
+   "en": "These are Easter eggs.",
+   "url": "https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134",
+   "source": {
+    "uk": "Pysanka, Ukrainian tradition and art of decorating eggs",
+    "en": "Pysanka, Ukrainian tradition and art of decorating eggs"
    }
   }
  },
@@ -730,6 +955,17 @@
    "source": {
     "uk": "Народна вишивка у Станично-Луганському районі Луганської області",
     "en": "Folk Embroidery in Stanytsia Luhanska District, Luhansk Oblast"
+   }
+  }
+ },
+ "topelik": {
+  "wedding": {
+   "uk": "Філігранні прикраси давали нареченій у придане.",
+   "en": "Filigree jewellery was part of the bride’s dowry.",
+   "url": "https://goldenukr.com.ua/ffiles/conferentsii/2014_zbirnyk-miku/15_starchenko_2014.pdf",
+   "source": {
+    "uk": "Мастер из квартала «Къуюмджы»",
+    "en": "The Master from the Kuiumdzhy Quarter"
    }
   }
  },

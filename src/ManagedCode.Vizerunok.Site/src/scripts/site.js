@@ -19,24 +19,6 @@ const linked = () => {
 };
 const shuffled = list => list.map(item => [Math.random(), item]).sort(([a], [b]) => a - b).map(([, item]) => item);
 
-// The first page invites to the constructor. Every visit shows other names.
-function invitation(form) {
-  const all = names(), create = form.getAttribute("action");
-  const open = name => { location.href = create + "#name=" + encodeURIComponent(name); };
-  const [mine, ...others] = shuffled([...all.keys()]);
-  field.placeholder = all[mine];
-  document.querySelectorAll(".samples a").forEach((link, i) => {
-    const index = others[i];
-    link.href = create + "#name=" + encodeURIComponent(all[index]);
-    link.querySelector("img").src = home + (index ? "names/" + index : "cover") + ".svg";
-    link.querySelector("b").textContent = all[index];
-  });
-  form.addEventListener("submit", event => {
-    event.preventDefault();
-    open(field.value.trim() || field.placeholder);
-  });
-}
-
 function constructor(section) {
   const all = shuffled(names());
   let editor, turn = 0;
@@ -89,13 +71,14 @@ function dress(shirt, wardrobe) {
   near.observe(shirt);
 }
 
-// The shirt of the first page wears another ornament on every visit.
-function model(shirt) {
+/** The shirt of the first page first wears a real ornament, then the pattern of the visitor. */
+function model(shirt, maker) {
   const [link] = shuffled([...shirt.querySelectorAll(".worn a")]);
   link.hidden = false;
+  document.addEventListener("pattern", () => { link.hidden = true; }, { once: true });
   dress(shirt, async () => {
-    const svg = await fetch(link.dataset.strip).then(r => r.ok ? r.text() : Promise.reject(new Error(link.dataset.strip)));
-    return { drawing: () => ({ options: {} }), repeat: async () => ({ svg }) };
+    const [ui, svg] = await Promise.all([maker, fetch(link.dataset.strip).then(r => r.ok ? r.text() : Promise.reject(new Error(link.dataset.strip)))]);
+    return { drawing: () => ui.drawing() ?? { options: {} }, repeat: async options => ui.drawing() ? ui.make(options) : { svg } };
   });
 }
 
@@ -126,11 +109,10 @@ for (const dialog of document.querySelectorAll("dialog")) {
   dialog.addEventListener("click", event => { if (started && outside(event)) dialog.close(); });
 }
 
-if ($("invitation") && linked()) location.replace(home + "create/" + location.hash); // Links from before the constructor had a page
+if ($("studio") && linked()) location.replace(home + "create/" + location.hash); // Links from before the constructor had a page
 else {
   if ($("map")) connectMap($("map"));
-  if ($("invitation")) invitation($("invitation"));
-  if ($("model")) model($("model"));
+  if ($("studio")) model($("model"), import("./studio.js").then(({ studio }) => studio($("studio"))));
   if ($("editor")) constructor($("editor"));
   music($("music"));
 }
