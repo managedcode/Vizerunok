@@ -6,14 +6,14 @@ Makers shape soft wood and paint the toy by hand.
 
 Each historical school gets a score based on its key and the name. The highest score wins.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Strokes in two colours line a diagonal stem, with dabs at the sides.
-Sonechko (little sun). Radio Svoboda describes little suns on the toys.
-Kolko (ring). The ZAXID report uses this word for a ring with short strokes around its edge.
+A long sprig runs from corner to corner, dark dotted leaves on one side and red ones on the other. Flowers fill the free corners.
+Sonechko (little sun). A solid red circle inside the rings, with a white flower on it. Pointed rays with white dots spread round it.
+Kolko (ring). Rings one inside another with rows of short red and green strokes. A small flower sits in the middle, dotted petals round it.
 
 The style is abstract, with roundness 0 and calm 0. The palette is Black Sea.
 A line of foam breaks the deep blue off the coast of Crimea.
 On #003662, the main colours are #52e6f0 and #ff8442, with #188fbf for accents and #f4fcf4 for outlines.
-Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
+Traditional palette · Red and green on a yellow ground, with white dots and dark leaves. The green ground comes from the painted panel of an old chest.
 Colour check in five views passed. Minimum contrast 7.86∶1, minimum OKLab distance 0.097.
 
 To draw this again, use Vizerunok 0.8.0.

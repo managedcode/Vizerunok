@@ -1,8 +1,8 @@
 {
   "unnamed": true,
   "description": {
-    "en": "A heavy ring holds a circle crossed by slanted lines.",
-    "uk": "У товстому кільці коло, перетнуте скісними лініями."
+    "en": "Three rings of different width hold a circle filled with wavy slanted stripes.",
+    "uk": "Три кільця різної товщини, у колі всередині хвилясті скісні смуги."
   },
   "figure": "Round",
   "sources": ["object1", "paper"],
@@ -17,22 +17,34 @@
       "en": "Zalishchyky group, Upper and Middle Dniester"
     },
     "publication": "Я. Яковишина · МДАПВ 16 (2012)",
-    "plate": "Табл. 8 · I.7 · с. 133",
+    "plate": "Табл. 8 · I.4, I.9, I.13 · с. 133",
     "url": "https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11"
   },
   "drawing": {
     "parts": [
-      {"shape": "ring", "role": 1, "args": [10.3, 2.6]},
-      {"shape": "ring", "role": 2, "args": [7.75, 1.1]},
-      {"shape": "line", "role": 2, "args": [1.2, -5.08, 4.61, 6.53, -2.09]},
-      {"shape": "line", "role": 2, "args": [1.2, -6.53, 2.09, 5.08, -4.61]},
-      {"shape": "polygon", "role": 1, "args": [-6.3, 0.06, -6.17, -1.26, -5.77, -2.53, -5.11, -3.68, -4.22, -4.67, -3.15, -5.46, -1.94, -6, -0.64, -6.27, 0.69, -6.26, 1.99, -5.98, 3.2, -5.43]},
-      {"shape": "polygon", "role": 1, "args": [6.3, -0.06, 6.17, 1.26, 5.77, 2.53, 5.11, 3.68, 4.22, 4.67, 3.15, 5.46, 1.94, 6, 0.64, 6.27, -0.69, 6.26, -1.99, 5.98, -3.2, 5.43]},
-      {"shape": "dot", "role": 1, "args": [10.3, 10.3, 1.6]},
-      {"shape": "dot", "role": 1, "args": [-10.3, 10.3, 1.6]},
-      {"shape": "dot", "role": 1, "args": [10.3, -10.3, 1.6]},
-      {"shape": "dot", "role": 1, "args": [-10.3, -10.3, 1.6]}
+      {"shape":"curve","role":2,"args":[0.5,-6.74,-4.63,-5.4,-6.17,-2.55,-6.55,-1.21,-8.09]},
+      {"shape":"curve","role":1,"args":[1.0,-7.85,-2.17,-5.58,-4.78,-0.78,-5.4,1.49,-8.01]},
+      {"shape":"curve","role":2,"args":[0.5,-8.11,-0.24,-5.33,-3.43,0.56,-4.2,3.34,-7.39]},
+      {"shape":"curve","role":1,"args":[1.0,-7.96,1.44,-4.87,-2.12,1.69,-2.97,4.79,-6.53]},
+      {"shape":"curve","role":2,"args":[0.5,-7.53,2.94,-4.26,-0.82,2.67,-1.72,5.94,-5.48]},
+      {"shape":"curve","role":1,"args":[1.0,-6.85,4.28,-3.52,0.46,3.52,-0.46,6.85,-4.28]},
+      {"shape":"curve","role":2,"args":[0.5,-5.94,5.48,-2.67,1.72,4.26,0.82,7.53,-2.94]},
+      {"shape":"curve","role":1,"args":[1.0,-4.79,6.53,-1.69,2.97,4.87,2.12,7.96,-1.44]},
+      {"shape":"curve","role":2,"args":[0.5,-3.34,7.39,-0.56,4.2,5.33,3.43,8.11,0.24]},
+      {"shape":"curve","role":1,"args":[1.0,-1.49,8.01,0.78,5.4,5.58,4.78,7.85,2.17]},
+      {"shape":"curve","role":2,"args":[0.5,1.21,8.09,2.55,6.55,5.4,6.17,6.74,4.63]},
+      {"shape":"ring","role":1,"args":[10.9,1.0]},
+      {"shape":"ring","role":2,"args":[9.45,0.5]},
+      {"shape":"ring","role":1,"args":[8.3,0.8]},
+      {"shape":"petal","role":2,"args":[315.0,12.3,16.3,0.95,1,0,0]},
+      {"shape":"petal","role":3,"args":[315.0,13.2,15.4,0.35,1,0,0]},
+      {"shape":"petal","role":2,"args":[225.0,12.3,16.3,0.95,1,0,0]},
+      {"shape":"petal","role":3,"args":[225.0,13.2,15.4,0.35,1,0,0]},
+      {"shape":"petal","role":2,"args":[45.0,12.3,16.3,0.95,1,0,0]},
+      {"shape":"petal","role":3,"args":[45.0,13.2,15.4,0.35,1,0,0]},
+      {"shape":"petal","role":2,"args":[135.0,12.3,16.3,0.95,1,0,0]},
+      {"shape":"petal","role":3,"args":[135.0,13.2,15.4,0.35,1,0,0]}
     ]
   },
-  "_comment": "Constructed by hand, not traced. Ring I.7 is combined with the slanted lines of circles I.4 and I.9; the spots in the corners are ours. Plate: © Я. Яковишина, no open licence verified."
+  "_comment": "Constructed by hand, not traced. Circles filled with slanted and wavy stripes are I.4, I.9 and I.13 of table 8, the nested rings follow I.11 and I.12. The two colours of the stripes and the leaves in the corners are ours. Plate: © Я. Яковишина, no open licence verified."
 }

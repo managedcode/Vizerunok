@@ -4,99 +4,175 @@
   "title": {
     "en": "Bubnivka ceramics",
     "uk": "Бубнівська кераміка",
-    "sources": ["early", "s1", "s2"]
+    "sources": [
+      "early",
+      "s1",
+      "s2"
+    ]
   },
   "label": {
     "uk": "Бубнівка",
     "en": "Bubnivka",
-    "sources": ["early", "s1", "s2"]
+    "sources": [
+      "early",
+      "s1",
+      "s2"
+    ]
   },
   "craft": {
     "en": "Painted ceramics",
     "uk": "Мальована кераміка",
-    "sources": ["early", "s1", "s2"]
+    "sources": [
+      "early",
+      "s1",
+      "s2"
+    ]
   },
   "region": {
     "en": "Eastern Podillia",
     "uk": "Східне Поділля",
-    "sources": ["early", "s1", "s2"]
+    "sources": [
+      "early",
+      "s1",
+      "s2"
+    ]
   },
   "oblast": {
     "en": "Vinnytsia",
     "uk": "Вінницька",
-    "sources": ["early", "s1", "s2"]
+    "sources": [
+      "early",
+      "s1",
+      "s2"
+    ]
   },
   "place": {
     "en": "Bubnivka, Haisyn raion, Vinnytsia oblast",
     "uk": "Бубнівка, Гайсинський район, Вінницька область",
-    "sources": ["early", "s1", "s2"]
+    "sources": [
+      "early",
+      "s1",
+      "s2"
+    ]
   },
   "lat": 48.7,
   "lon": 29.3,
   "description": {
-    "en": "Brothers Yakym and Yakiv Herasymenko made the village’s bowls famous.",
-    "uk": "Брати Яким і Яків Герасименки уславили місцеві миски.",
-    "sources": ["esu", "s1", "s2"]
+    "en": "Feathered leaves, curling tendrils, drips and dots in cream, green and dark slip on red-brown clay.",
+    "uk": "Перисте листя, закручені вусики, патьоки й крапки кремовим, зеленим і темним ангобом на червоно-коричневій глині.",
+    "sources": [
+      "object1",
+      "object2",
+      "object3"
+    ]
   },
   "history": [
     {
       "year": null,
       "en": "Brothers Yakym and Yakiv Herasymenko made Bubnivka bowls famous far beyond the village.",
       "uk": "Брати Яким і Яків Герасименки прославили бубнівські миски далеко за межами села.",
-      "sources": ["esu", "s1"]
+      "sources": [
+        "esu",
+        "s1"
+      ]
     },
     {
       "year": 1935,
       "en": "In 1935 they worked in Kyiv.",
       "uk": "У 1935 році вони працювали в Києві.",
-      "sources": ["esu", "s1"]
+      "sources": [
+        "esu",
+        "s1"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The Honchar Museum keeps Bubnivka bowls made in the first half of the 20th century. Three of the motifs follow them.",
+      "uk": "Музей Гончара зберігає бубнівські миски першої половини ХХ століття. За ними намальовано три мотиви.",
+      "sources": [
+        "object1",
+        "object2",
+        "object3"
+      ]
     }
   ],
   "technique": {
     "en": "In the Ukrinform account the potter draws in coloured slip with a horn and quill, then pulls lines through the wet slip.",
     "uk": "За описом Укрінформу, гончар малює кольоровими ангобами з ріжка з пером і протягує лінії по вологому розпису.",
-    "sources": ["s1", "vue"]
+    "sources": [
+      "s1",
+      "vue"
+    ]
   },
   "usage": {
     "en": "Potters draw lines of coloured slip inside bowls.",
     "uk": "Гончарі виводять лінії кольоровим ангобом усередині мисок.",
-    "sources": ["object1", "object2", "s1", "s2"]
+    "sources": [
+      "object1",
+      "object2",
+      "s1",
+      "s2"
+    ]
   },
   "colors": {
-    "en": "Cream, green and dark brown marks on reddish clay.",
-    "uk": "Кремові, зелені й темно-коричневі мазки на червонуватій глині.",
-    "sources": ["vue", "object1", "object2"]
+    "en": "Cream, green and dark brown slip on red-brown clay. The ochre and the exact screen shades are our choice.",
+    "uk": "Кремовий, зелений і темно-коричневий ангоб на червоно-коричневій глині. Вохру й відтінки для екрана добрали ми.",
+    "sources": [
+      "vue",
+      "object1",
+      "object2",
+      "object3"
+    ]
   },
   "pen": "glaze",
   "palettes": [
     {
-      "ground": "#fff0d2",
-      "main": "#d9481c",
-      "second": "#7fb24a",
-      "accent": "#ffc02e",
-      "line": "#4a160a"
+      "ground": "#a4492a",
+      "main": "#f7e9ca",
+      "second": "#7fae63",
+      "accent": "#e2b04a",
+      "line": "#1c0b06"
     },
     {
-      "ground": "#ffb13b",
-      "main": "#8a2312",
-      "second": "#fff0d2",
-      "accent": "#fff0d2",
-      "line": "#3a0f06"
+      "ground": "#7a3422",
+      "main": "#f7e9ca",
+      "second": "#86b268",
+      "accent": "#e2b04a",
+      "line": "#130604"
     },
     {
-      "ground": "#d9481c",
-      "main": "#fff0d2",
-      "second": "#ffc02e",
-      "accent": "#7fb24a",
-      "line": "#3a0f06"
+      "ground": "#f7e9ca",
+      "main": "#9c4426",
+      "second": "#4c7d45",
+      "accent": "#d49a35",
+      "line": "#2a110a"
     }
   ],
-  "schemeSources": ["vue", "object1"],
-  "schemes": ["Radial", "Medallion"],
+  "schemeSources": [
+    "vue",
+    "object1"
+  ],
+  "schemes": [
+    "Radial",
+    "Medallion"
+  ],
   "layout": {
-    "central": [0, 2],
+    "central": [
+      0,
+      2
+    ],
     "side": true,
-    "outlined": true
+    "focus": {
+      "Radial": [
+        0,
+        2
+      ],
+      "Medallion": [
+        0,
+        2,
+        4
+      ]
+    }
   },
   "acceptance": {
     "status": "documented",
@@ -108,30 +184,32 @@
       "year": 1875,
       "en": "The museum traces the pottery tradition to the middle of the nineteenth century.",
       "uk": "За матеріалами музею, традиція гончарства склалася в середині дев’ятнадцятого століття.",
-      "sources": ["early"]
+      "sources": [
+        "early"
+      ]
     }
   },
   "naturalPalettes": [
     {
-      "ground": "#fff3dc",
-      "main": "#b8442a",
-      "second": "#f2b01e",
-      "accent": "#8fb573",
-      "line": "#4a1d10"
+      "ground": "#a4492a",
+      "main": "#f7e9ca",
+      "second": "#7fae63",
+      "accent": "#e2b04a",
+      "line": "#1c0b06"
     },
     {
-      "ground": "#fff3dc",
-      "main": "#4f8a4c",
-      "second": "#f2b01e",
-      "accent": "#e07a4a",
-      "line": "#4a1d10"
+      "ground": "#7a3422",
+      "main": "#f7e9ca",
+      "second": "#86b268",
+      "accent": "#e2b04a",
+      "line": "#130604"
     },
     {
-      "ground": "#e8a24e",
-      "main": "#7d2a17",
-      "second": "#fff3dc",
-      "accent": "#fff3dc",
-      "line": "#33120a"
+      "ground": "#f7e9ca",
+      "main": "#9c4426",
+      "second": "#4c7d45",
+      "accent": "#d49a35",
+      "line": "#2a110a"
     }
   ],
   "managedPalettes": [
@@ -226,8 +304,8 @@
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/2217",
       "supports": {
-        "en": "Bowl, group of cream strokes",
-        "uk": "Миска, група світлих штрихів"
+        "en": "Bowl: combed bars, cream strokes, rows of dots",
+        "uk": "Миска: розчесані бруски, кремові мазки, ряди крапок"
       }
     },
     {
@@ -238,8 +316,20 @@
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/1898",
       "supports": {
-        "en": "Shallow bowl, green wave",
-        "uk": "Полумисок, зелена хвиля"
+        "en": "Shallow bowl: marbled branches, spiral, green waves on the rim",
+        "uk": "Полумисок: мармурові гілки, спіраль, зелені хвилі на вінцях"
+      }
+    },
+    {
+      "id": "object3",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-2490",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2205",
+      "supports": {
+        "en": "Bowl: five feathered leaves, tendrils, drips on the rim",
+        "uk": "Миска: п’ять перистих листків, вусики, патьоки на вінцях"
       }
     }
   ]

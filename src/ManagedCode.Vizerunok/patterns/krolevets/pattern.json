@@ -34,9 +34,9 @@
   "lat": 51.5,
   "lon": 33.4,
   "description": {
-    "en": "Teeth called hrabelky edge a diamond or square.",
-    "uk": "Зубчики на краю ромба чи квадрата називають грабельками.",
-    "sources": ["book"]
+    "en": "Birds, trees and roses of red thread stand in rows on white cloth. Teeth called hrabelky edge the rhombuses.",
+    "uk": "Птахи, дерева й рожі, виткані червоним, стоять рядами на білому полотні. Зубчики на краях ромбів називають грабельками.",
+    "sources": ["book", "object1"]
   },
   "history": [
     {
@@ -87,10 +87,10 @@
   "schemeSources": ["book", "object1"],
   "schemes": ["Axis", "Bands"],
   "layout": {
-    "central": [2],
+    "central": [0, 3],
     "woven": true,
     "focus": {
-      "Axis": [1, 2]
+      "Axis": [0, 1]
     },
     "pairs": true,
     "pairFirst": true
@@ -163,8 +163,8 @@
       "kind": "Wikipedia",
       "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8",
       "supports": {
-        "en": "Overview and terminology",
-        "uk": "Огляд і термінологія"
+        "en": "Overview and names of ornaments",
+        "uk": "Огляд і назви орнаментів"
       }
     },
     {
@@ -199,8 +199,20 @@
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/1861",
       "supports": {
-        "en": "Krolevets towel, lozenge beside paired birds",
-        "uk": "Кролевецький рушник, ромб збоку від пари птахів"
+        "en": "Krolevets towel of the mid-19th century: tree, birds, pots with flowers and borders",
+        "uk": "Кролевецький рушник середини ХІХ століття: дерево, птахи, вазони та облямівки"
+      }
+    },
+    {
+      "id": "object2",
+      "kind": "Museum",
+      "title": "Рушник тканий кролевецький · Музей Івана Гончара · КН-1772",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2448",
+      "supports": {
+        "en": "Krolevets towel of the late 19th century with rows of roses",
+        "uk": "Кролевецький рушник кінця ХІХ століття з рядами рож"
       }
     }
   ]

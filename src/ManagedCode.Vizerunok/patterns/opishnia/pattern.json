@@ -4,93 +4,152 @@
   "title": {
     "en": "Opishnia ceramics",
     "uk": "Опішнянська кераміка",
-    "sources": ["early", "object1"]
+    "sources": [
+      "early",
+      "object1"
+    ]
   },
   "label": {
     "en": "Opishnia",
     "uk": "Опішня",
-    "sources": ["early", "object1"]
+    "sources": [
+      "early",
+      "object1"
+    ]
   },
   "craft": {
     "en": "Painted ceramics",
     "uk": "Мальована кераміка",
-    "sources": ["early", "object1"]
+    "sources": [
+      "early",
+      "object1"
+    ]
   },
   "region": {
     "en": "Poltava region",
     "uk": "Полтавщина",
-    "sources": ["early", "object1"]
+    "sources": [
+      "early",
+      "object1"
+    ]
   },
   "oblast": {
     "en": "Poltava",
     "uk": "Полтавська",
-    "sources": ["early", "object1"]
+    "sources": [
+      "early",
+      "object1"
+    ]
   },
   "place": {
     "en": "Opishnia, Poltava oblast",
     "uk": "Опішня, Полтавська область",
-    "sources": ["early", "object1"]
+    "sources": [
+      "early",
+      "object1"
+    ]
   },
   "lat": 50.0,
   "lon": 34.6,
   "description": {
-    "en": "A scroll follows the rim of a painted bowl.",
-    "uk": "Уздовж краю мальованої миски тягнеться завиток.",
-    "sources": ["object1"]
+    "en": "Feathery flowers, wreaths and scrolls. The potter pulls lines through wet coloured slip, so every petal ends in a thin tail.",
+    "uk": "Перисті квіти, вінки й завитки. Гончар протягує лінії по вологому кольоровому ангобу, тож кожна пелюстка має тонкий хвостик.",
+    "sources": [
+      "early",
+      "object1",
+      "object2"
+    ]
   },
   "history": [
     {
       "year": null,
-      "en": "The museum preserves painted bowls from Opishnia. The scroll here follows the band on KN-15556.",
-      "uk": "У музеї зберігаються мальовані миски з Опішні. Завиток відтворено за смугою на мисці КН-15556.",
-      "sources": ["early", "object1"]
+      "en": "The Honchar Museum keeps painted bowls made in Opishnia in the late 19th and early 20th centuries. All five motifs follow three of them.",
+      "uk": "У Музеї Гончара зберігаються мальовані миски, зроблені в Опішні наприкінці ХІХ та на початку ХХ століття. За трьома з них намальовано всі п’ять мотивів.",
+      "sources": [
+        "early",
+        "object1",
+        "object2"
+      ]
     }
   ],
   "technique": {
     "en": "The Honchar Museum identifies slip painting on the bowls.",
     "uk": "Музей Гончара зазначає, що миски розписано ангобами.",
-    "sources": ["early", "object1"]
+    "sources": [
+      "early",
+      "object1"
+    ]
   },
   "usage": {
     "en": "Coloured slip forms patterns inside bowls.",
     "uk": "Кольоровими ангобами розписують миски зсередини.",
-    "sources": ["early", "object1", "s1", "s2"]
+    "sources": [
+      "early",
+      "object1",
+      "s1",
+      "s2"
+    ]
   },
   "colors": {
-    "en": "The Wikipedia overview describes yellow ornament on red-brown, white or green grounds. The colours here are screen approximations.",
-    "uk": "За оглядом у Вікіпедії, жовтий узор наносили на червоно-коричневе, біле або зелене тло. Тут барви підібрано для екрана.",
-    "sources": ["s1", "s2"]
+    "en": "Cream and green slip with dark strokes on red-brown clay, as on the museum bowls. White and green grounds are described on Wikipedia. The ochre and the screen shades are our choice.",
+    "uk": "Кремовий і зелений ангоб із темними рисками на червоно-коричневій глині, як на музейних мисках. Біле й зелене тло описано у Вікіпедії. Вохру й відтінки для екрана добрали ми.",
+    "sources": [
+      "object1",
+      "object2",
+      "early",
+      "s1",
+      "s2"
+    ]
   },
   "pen": "glaze",
   "palettes": [
     {
-      "ground": "#fff0d2",
-      "main": "#d9601a",
-      "second": "#0f7a3c",
-      "accent": "#ffbf24",
-      "line": "#4a1f0d"
+      "ground": "#9c4d2c",
+      "main": "#f8ebcb",
+      "second": "#8fb36a",
+      "accent": "#e6b85a",
+      "line": "#170a05"
     },
     {
-      "ground": "#ffbf24",
-      "main": "#fff0d2",
-      "second": "#d9481c",
-      "accent": "#0f7a3c",
-      "line": "#4a1f0d"
+      "ground": "#f8ebcb",
+      "main": "#9a4a29",
+      "second": "#43773f",
+      "accent": "#d79c3a",
+      "line": "#2a120a"
     },
     {
-      "ground": "#0f7a3c",
-      "main": "#ffbf24",
-      "second": "#fff0d2",
-      "accent": "#d9601a",
-      "line": "#3a1608"
+      "ground": "#2f5b3a",
+      "main": "#f8ebcb",
+      "second": "#e6b85a",
+      "accent": "#c9683f",
+      "line": "#0c1a10"
     }
   ],
-  "schemeSources": ["early", "object1"],
-  "schemes": ["Radial", "Medallion"],
+  "schemeSources": [
+    "early",
+    "object1"
+  ],
+  "schemes": [
+    "Radial",
+    "Medallion"
+  ],
   "layout": {
-    "central": [0, 2],
+    "central": [
+      0,
+      2
+    ],
     "side": true,
-    "outlined": true
+    "focus": {
+      "Radial": [
+        0,
+        2
+      ],
+      "Medallion": [
+        0,
+        1,
+        2
+      ]
+    }
   },
   "acceptance": {
     "status": "documented",
@@ -102,30 +161,32 @@
       "year": 1925,
       "en": "A museum bowl from Opishnia dates to the late nineteenth or early twentieth century.",
       "uk": "Музейну миску з Опішні датують кінцем дев’ятнадцятого або початком двадцятого століття.",
-      "sources": ["early"]
+      "sources": [
+        "early"
+      ]
     }
   },
   "naturalPalettes": [
     {
-      "ground": "#fbeed5",
-      "main": "#2e8b4a",
-      "second": "#d97b29",
-      "accent": "#f2b01e",
-      "line": "#5a2d14"
+      "ground": "#9c4d2c",
+      "main": "#f8ebcb",
+      "second": "#8fb36a",
+      "accent": "#e6b85a",
+      "line": "#170a05"
     },
     {
-      "ground": "#fbeed5",
-      "main": "#d97b29",
-      "second": "#2e8b4a",
-      "accent": "#f2b01e",
-      "line": "#5a2d14"
+      "ground": "#f8ebcb",
+      "main": "#9a4a29",
+      "second": "#43773f",
+      "accent": "#d79c3a",
+      "line": "#2a120a"
     },
     {
-      "ground": "#f0c88a",
-      "main": "#fff8ea",
-      "second": "#2e8b4a",
-      "accent": "#b8442a",
-      "line": "#4a2412"
+      "ground": "#2f5b3a",
+      "main": "#f8ebcb",
+      "second": "#e6b85a",
+      "accent": "#c9683f",
+      "line": "#0c1a10"
     }
   ],
   "managedPalettes": [
@@ -196,8 +257,8 @@
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/1534",
       "supports": {
-        "en": "Bowl, scroll along band",
-        "uk": "Миска, завиток при смузі"
+        "en": "Bowl: running line with marbled scrolls, feathered wreath in the middle",
+        "uk": "Миска: хвиляста лінія з мармуровими завитками, перистий вінок посередині"
       }
     },
     {
@@ -208,8 +269,8 @@
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/2264",
       "supports": {
-        "en": "Bowl, central flower",
-        "uk": "Миска, квітка в центрі"
+        "en": "Bowl: feathered flower, four wreaths, wavy line on the rim",
+        "uk": "Миска: периста квітка, чотири вінки, хвиляста лінія на вінцях"
       }
     }
   ]

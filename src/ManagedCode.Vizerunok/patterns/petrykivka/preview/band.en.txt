@@ -1,21 +1,21 @@
 “Lviv” · Petrykivka painting
 Historical pattern · Petrykivka, Dnipropetrovsk oblast
 
-Tetiana Pata taught at the decorative painting school. The heritage portal dates its opening to 1935 and the encyclopedia to 1936. UNESCO inscribed Petrykivka painting in 2013.
+In 1913 Yevheniia Evenbakh copied the paintings of the village. Four of the motifs follow those sheets. Tetiana Pata taught at the decorative painting school. The heritage portal dates its opening to 1935 and the encyclopedia to 1936. UNESCO inscribed Petrykivka painting in 2013.
 Painters work freehand without a preliminary outline. A fine brush draws the stems.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-A red flower rests in the bend of a green stem with yellow buds.
-Paporot (fern). A long feathery leaf, close to an acanthus leaf.
-Kucheriavka (curly flower). An invented flower; the name means "curly one".
+A red flower rests in the bend of a green stem. Yellow and blue flowers hang at its sides.
+A large flower painted in three rows of single strokes. Buds and feathery leaves stand round it.
+A red bird inside a wreath of eight flowers, with toothed leaves between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #fffdf7, the main colours are #2456c7 and #8fbcff, with #ffce7c for accents and #005328 for outlines.
-Lightness adjusted for visibility #ffb81c → #ffce7c, #1d6b3c → #005328.
-Traditional palette · The 1913 copies show red and yellow flowers against a light ground.
-Colour check in five views passed. Minimum contrast 5.46∶1, minimum OKLab distance 0.083.
+On #ffffff, the main colours are #2f529c and #e3a52c, with #820011 for accents and #4b7942 for outlines.
+Lightness adjusted for visibility #b3262b → #820011, #43703a → #4b7942.
+Traditional palette · The 1913 copies show red, yellow and blue flowers with olive leaves on a light ground. We made the greens cooler and replaced the pink with blue. The colour set led by blue is our choice.
+Colour check in five views passed. Minimum contrast 6.83∶1, minimum OKLab distance 0.082.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school petrykivka --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

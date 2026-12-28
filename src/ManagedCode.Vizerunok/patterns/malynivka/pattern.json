@@ -5,16 +5,10 @@
   "pen": "stitch",
   "schemes": ["Bands", "Repeat"],
   "schemeSources": ["item", "detail"],
-  "layout": {},
-  "palettes": [
-    {
-      "ground": "#fffaf2",
-      "main": "#ae142f",
-      "second": "#191621",
-      "accent": "#ae142f",
-      "line": "#191621"
-    }
-  ],
+  "layout": {
+
+  },
+  "palettes": [{"ground": "#fffaf2", "main": "#ae142f", "second": "#191621", "accent": "#ae142f", "line": "#191621"}],
   "acceptance": {
     "status": "documented",
     "object": "shirts",
@@ -59,8 +53,8 @@
     "sources": ["item"]
   },
   "description": {
-    "en": "Black scrolls separate a row of roses from scattered bouquets.",
-    "uk": "Чорні завитки відділяють ряд троянд від розсипаних букетиків.",
+    "en": "Red roses and black leafy twigs run in bands across the sleeve. Below them stand separate sprays of flowers and buds, and one band is filled with black scrolls.",
+    "uk": "Червоні троянди й чорні гілочки з листям тягнуться смугами впоперек рукава. Під ними окремі галузки з квітами та пуп’янками, а одну зі смуг займають чорні завитки.",
     "sources": ["item", "detail"]
   },
   "technique": {
@@ -78,62 +72,6 @@
     "uk": "Червоне й чорне на світлому полотні.",
     "sources": ["item", "detail"]
   },
-  "history": [
-    {
-      "year": null,
-      "en": "Photo 19 groups shirts from three villages. The left detail in photo 20 may be from Malynivka, but has no separate village caption.",
-      "uk": "На фото 19 зібрано сорочки з трьох сіл. Лівий фрагмент на фото 20 може належати сорочці з Малинівки, проте села під ним не вказано.",
-      "sources": ["item", "detail"]
-    }
-  ],
-  "sources": [
-    {
-      "id": "wiki",
-      "kind": "Wikipedia",
-      "title": "Українська вишивка (Wikipedia)",
-      "author": null,
-      "year": null,
-      "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0",
-      "supports": {
-        "en": "Further reading",
-        "uk": "Для додаткового читання"
-      }
-    },
-    {
-      "id": "item",
-      "kind": "Museum",
-      "title": "НМНАПУ · Вишиваний оберіг · с. 20",
-      "author": "Оксана Гордієць",
-      "year": null,
-      "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20",
-      "supports": {
-        "en": "Shirt catalogue, p. 20",
-        "uk": "Каталог сорочок, с. 20"
-      }
-    },
-    {
-      "id": "detail",
-      "kind": "Museum",
-      "title": "НМНАПУ · Вишиваний оберіг · с. 21",
-      "author": "Оксана Гордієць",
-      "year": null,
-      "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21",
-      "supports": {
-        "en": "Enlarged embroidery, photo 20",
-        "uk": "Фрагмент вишивки, фото 20"
-      }
-    },
-    {
-      "id": "context",
-      "kind": "Website",
-      "title": "Fedorivka council · Chubarivka in the catalogue",
-      "author": null,
-      "year": null,
-      "url": "https://fedorivkarada.gov.ua/news/23-informatsiia_pro_fedorivsku_silsku_radu_pologivskogo_raionu_zaporizkoi_oblasti.html",
-      "supports": {
-        "en": "Village name change",
-        "uk": "Перейменування села"
-      }
-    }
-  ]
+  "history": [{"year": null, "en": "Photo 19 groups shirts from three villages. The caption dates those from Chubarivka and Malynivka to the late 19th century and the one from Popivka to the early 20th. The details in photo 20 have no separate village captions, so we matched them to the shirts by eye.", "uk": "На фото 19 зібрано сорочки з трьох сіл. За підписом, чубарівська й малинівська датовані кінцем ХІХ століття, попівська — початком ХХ. Під фрагментами на фото 20 сіл не вказано, тож ми зіставили їх із сорочками на око.", "sources": ["item", "detail"]}],
+  "sources": [{"id": "wiki", "kind": "Wikipedia", "title": "Українська вишивка (Wikipedia)", "author": null, "year": null, "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0", "supports": {"en": "Further reading", "uk": "Для додаткового читання"}}, {"id": "item", "kind": "Museum", "title": "НМНАПУ · Вишиваний оберіг · с. 20", "author": "Оксана Гордієць", "year": null, "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20", "supports": {"en": "Shirt catalogue, p. 20", "uk": "Каталог сорочок, с. 20"}}, {"id": "detail", "kind": "Museum", "title": "НМНАПУ · Вишиваний оберіг · с. 21", "author": "Оксана Гордієць", "year": null, "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21", "supports": {"en": "Enlarged embroidery, photo 20", "uk": "Фрагмент вишивки, фото 20"}}, {"id": "context", "kind": "Website", "title": "Fedorivka council · Chubarivka in the catalogue", "author": null, "year": null, "url": "https://fedorivkarada.gov.ua/news/23-informatsiia_pro_fedorivsku_silsku_radu_pologivskogo_raionu_zaporizkoi_oblasti.html", "supports": {"en": "Village name change", "uk": "Перейменування села"}}]
 }

@@ -4,97 +4,147 @@
   "title": {
     "en": "Örnek",
     "uk": "Орнек",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "label": {
     "uk": "Орнек",
     "en": "Örnek",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "craft": {
     "en": "Embroidery",
     "uk": "Вишивка",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "region": {
     "en": "Crimea",
     "uk": "Крим",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "oblast": {
     "en": "Autonomous Republic of Crimea",
     "uk": "Автономна Республіка Крим",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "place": {
     "en": "Crimea, Ukraine",
     "uk": "Крим, Україна",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "lat": 44.8,
   "lon": 33.9,
   "description": {
-    "en": "Back in Crimea, Zuleikha Bekirova taught her first group of twelve girls.",
-    "uk": "Після повернення до Криму Зулейха Бекірова навчила орьнеку дванадцятьох дівчат.",
-    "sources": ["s1", "s2"]
+    "en": "Flowers, almonds and branches embroidered in metal thread, with sequins scattered between them. Each plant can be read as a sign.",
+    "uk": "Квіти, мигдаль і гілки, вишиті металевою ниткою, поміж ними розсипані блискітки. Кожну рослину можна прочитати як знак.",
+    "sources": [
+      "s1",
+      "s2",
+      "early"
+    ]
   },
   "history": [
     {
       "year": null,
+      "en": "A velvet pouch from Crimea, dated 1800–1900, is kept in the National Museum of the History of Ukraine. Its embroidery is the model for these motifs.",
+      "uk": "У Національному музеї історії України зберігається оксамитовий кисет із Криму, датований 1800–1900 роками. Його вишивка стала взірцем для цих мотивів.",
+      "sources": [
+        "early"
+      ]
+    },
+    {
+      "year": null,
       "en": "After her return to Crimea, Zuleikha Bekirova (1913–1999) taught a first group of twelve girls.",
       "uk": "Після повернення до Криму Зулейха Бекірова (1913–1999) навчила першу групу з дванадцяти дівчат.",
-      "sources": ["s2"]
+      "sources": [
+        "s2"
+      ]
     },
     {
       "year": 2021,
       "en": "UNESCO inscribed Örnek in 2021.",
       "uk": "У 2021 році орьнек внесли до списку ЮНЕСКО.",
-      "sources": ["s1"]
+      "sources": [
+        "s1"
+      ]
     }
   ],
   "technique": {
     "en": "A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wood carving and painting on glass and walls; plant shapes dominate, while in weaving they become geometric.",
     "uk": "Система знаків, яку використовують у вишивці, ткацтві, гончарстві, гравіюванні, ювелірній справі, різьбленні та розписі скла й стін; переважають рослинні форми, а у ткацтві вони стають геометричними.",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "usage": {
     "en": "Makers combine signs in embroidery, weaving and pottery.",
     "uk": "Знаки поєднують у вишивці, ткацтві та оздобленні посуду.",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "colors": {
-    "en": "Colour helps distinguish the plant signs. The museum pouch has metallic embroidery on dark velvet.",
-    "uk": "Добір кольорів підкреслює рослинні знаки. На музейному кисеті металеві нитки видно на темному оксамиті.",
-    "sources": ["s1", "early"]
+    "en": "Gold thread on dark velvet with small red beads, as on the museum pouch. The sets on cream and on blue are our choice.",
+    "uk": "Золота нитка на темному оксамиті й дрібні червоні намистини, як на музейному кисеті. Добори на кремовому й синьому тлі наші.",
+    "sources": [
+      "early"
+    ]
   },
   "pen": "stitch",
   "palettes": [
     {
-      "ground": "#ffffff",
-      "main": "#0a6fd0",
-      "second": "#d9102b",
-      "accent": "#ffb81c",
-      "line": "#0b7d57"
+      "ground": "#1d1613",
+      "main": "#cfa24a",
+      "second": "#f1e6cb",
+      "accent": "#b03a3c",
+      "line": "#80602f"
     },
     {
-      "ground": "#0a4fb0",
-      "main": "#ffffff",
-      "second": "#5cc8f2",
-      "accent": "#ffb81c",
-      "line": "#37c99a"
+      "ground": "#f6eedb",
+      "main": "#2b5583",
+      "second": "#a5323a",
+      "accent": "#d39a34",
+      "line": "#3f6f54"
     },
     {
-      "ground": "#ffd9a8",
-      "main": "#d8102a",
-      "second": "#0a4fb0",
-      "accent": "#ffffff",
-      "line": "#0b6b4b"
+      "ground": "#17364f",
+      "main": "#f3e8cd",
+      "second": "#d3a950",
+      "accent": "#c4504a",
+      "line": "#6f9db5"
     }
   ],
-  "schemeSources": ["s1", "s2"],
-  "schemes": ["Axis", "Medallion"],
+  "schemeSources": [
+    "s1",
+    "s2"
+  ],
+  "schemes": [
+    "Axis",
+    "Medallion"
+  ],
   "layout": {
-    "central": [1],
+    "central": [
+      1
+    ],
     "side": true
   },
   "acceptance": {
@@ -107,30 +157,33 @@
       "year": 1900,
       "en": "Savchenko dates the museum group of embroidered pouches from the late 18th to the early 20th century. Pouch T-5742 is dated 1800–1900.",
       "uk": "Савченко датує музейну групу вишитих кисетів кінцем 18 — початком 20 століття. Кисет Т-5742 датовано 1800–1900 роками.",
-      "sources": ["study", "early"]
+      "sources": [
+        "study",
+        "early"
+      ]
     }
   },
   "naturalPalettes": [
     {
-      "ground": "#ffffff",
-      "main": "#1f6fb5",
-      "second": "#d3202f",
-      "accent": "#f2b01e",
-      "line": "#17633c"
+      "ground": "#1d1613",
+      "main": "#cfa24a",
+      "second": "#f1e6cb",
+      "accent": "#b03a3c",
+      "line": "#80602f"
     },
     {
-      "ground": "#0f4c81",
-      "main": "#ffffff",
-      "second": "#5fc3e4",
-      "accent": "#f2b01e",
-      "line": "#a9dcc0"
+      "ground": "#f6eedb",
+      "main": "#2b5583",
+      "second": "#a5323a",
+      "accent": "#d39a34",
+      "line": "#3f6f54"
     },
     {
-      "ground": "#f7ead0",
-      "main": "#c8102e",
-      "second": "#1f6fb5",
-      "accent": "#f2b01e",
-      "line": "#17633c"
+      "ground": "#17364f",
+      "main": "#f3e8cd",
+      "second": "#d3a950",
+      "accent": "#c4504a",
+      "line": "#6f9db5"
     }
   ],
   "sources": [

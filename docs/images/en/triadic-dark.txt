@@ -1,19 +1,19 @@
 “Lviv” · Petrykivka painting
 Historical pattern · Petrykivka, Dnipropetrovsk oblast
 
-Tetiana Pata taught at the decorative painting school. The heritage portal dates its opening to 1935 and the encyclopedia to 1936. UNESCO inscribed Petrykivka painting in 2013.
+In 1913 Yevheniia Evenbakh copied the paintings of the village. Four of the motifs follow those sheets. Tetiana Pata taught at the decorative painting school. The heritage portal dates its opening to 1935 and the encyclopedia to 1936. UNESCO inscribed Petrykivka painting in 2013.
 Painters work freehand without a preliminary outline. A fine brush draws the stems.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-A red flower rests in the bend of a green stem with yellow buds.
-Tsybulka (little onion). An invented flower that does not grow in nature; the name means "little onion".
-Kucheriavka (curly flower). An invented flower; the name means "curly one".
+A red flower rests in the bend of a green stem. Yellow and blue flowers hang at its sides.
+A large flower painted in three rows of single strokes. Buds and feathery leaves stand round it.
+A red bird inside a wreath of eight flowers, with toothed leaves between them.
 
 The style is abstract, with roundness 0 and calm 0. The palette is based on #195bbb.
 Triadic hues on a dark ground.
 On #000000, the main colours are #195bbb and #fe777e, with #3d8e1d for accents and #eff6ff for outlines.
-Traditional palette · The 1913 copies show red and yellow flowers against a light ground.
+Traditional palette · The 1913 copies show red, yellow and blue flowers with olive leaves on a light ground. We made the greens cooler and replaced the pink with blue. The colour set led by blue is our choice.
 Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.082.
 
 To draw this again, use Vizerunok 0.8.0.

@@ -10,8 +10,8 @@ Cuff border: triangles between slanting combs, mirrored on both sides of a black
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #fffaf2, the main colours are #ae142f and #191621, with #ae142f for accents and #191621 for outlines.
-Traditional palette · Red with a thin black edge on white.
+On #fffaf2, the main colours are #ae142f and #191621, with #a89a86 for accents and #191621 for outlines.
+Traditional palette · Red and black on white. Part of the embroidery is white on white. Our drawings show it in warm grey.
 Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.495.
 
 To draw this again, use Vizerunok 0.8.0.

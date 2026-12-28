@@ -1,23 +1,27 @@
 “Lviv” · Kharkiv kots carpets
 Historical pattern · Kharkiv, Valky and Koviahy, Kharkiv oblast
 
-The trade had declined by 1902. The museum preserves three rugs. On the horse blanket, bare areas between tufts form part of the design, according to the Nakypilo interview. The revival draws on these examples. The national inventory records the safeguarding practice.
+About 26,000 kots rugs were made in Kharkiv. By 1879 the number had fallen to 4,000. The Kharkiv Historical Museum keeps three old pieces. The motley rug measures 147 × 226 cm, the great red and blue one is 285 cm long, and the third is a horse blanket. Their papers were lost in the Second World War, so nobody knows exactly where they were woven. The weaver Iryna Shehda studied and described them in 2018, and now teaches the craft in Kharkiv. The national inventory records the safeguarding practice.
 Weavers tie long tufts of wool in rows and separate the rows with bands of plain weave.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Kaima (border). Our border follows the lozenge grid.
+Sharp waves with small flowers between them run in rows, separated by motley bands.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #fff1cd, the main colours are #174490 and #cb1436, with #18775e for accents and #fff1cd for outlines.
-Traditional palette · The museum describes blue, red, white and green wool.
-Colour check in five views passed. Minimum contrast 7.23∶1, minimum OKLab distance 0.411.
+On #17254f, the main colours are #f6ecd3 and #c8303a, with #eab33a for accents and #3a9c62 for outlines.
+Traditional palette · Blue, red, white and green were the usual colours. The motley rug also has yellow, orange, violet and black. We kept five colours and chose the shades ourselves.
+Colour check in five views passed. Minimum contrast 11.95∶1, minimum OKLab distance 0.139.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school kots --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://museum.kh.ua/doslidzhennia/publikatsii/481/
+https://museum.kh.ua/docs/25SumtsovConference2019.pdf#page=134
+https://museum.kh.ua/docs/25SumtsovConference2019.pdf#page=135
+https://museum.kh.ua/docs/25SumtsovConference2019.pdf#page=136
+https://museum.kh.ua/docs/25SumtsovConference2019.pdf#page=137
 https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/
 https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=29
 https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf

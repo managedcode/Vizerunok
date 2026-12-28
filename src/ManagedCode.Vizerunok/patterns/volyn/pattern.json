@@ -52,13 +52,13 @@
     "sources": ["s3", "s2", "object1"]
   },
   "usage": {
-    "en": "Women embroidered stars on shirts, including the cuffs.",
-    "uk": "Зірками вишивали жіночі сорочки, зокрема манжети.",
-    "sources": ["s1"]
+    "en": "Stars were embroidered on women’s shirts and men’s cuffs, and small repeats on the front and collar of a man’s shirt.",
+    "uk": "Зірками вишивали жіночі сорочки й чоловічі манжети, а дрібним узором пазуху та комір чоловічої сорочки.",
+    "sources": ["s1", "object1"]
   },
   "colors": {
-    "en": "Mainly red, often with black.",
-    "uk": "Переважно червоний, часто з чорним.",
+    "en": "Mainly red, often with black. The photo of the 1912 cuff has faded, so its colours here are our choice.",
+    "uk": "Переважно червоний, часто з чорним. Світлина манжета 1912 року вицвіла, тож його кольори тут дібрали ми.",
     "sources": ["s1", "object1"]
   },
   "pen": "stitch",
@@ -74,7 +74,7 @@
       "ground": "#d8102a",
       "main": "#ffffff",
       "second": "#15100f",
-      "accent": "#ffffff",
+      "accent": "#ffb81c",
       "line": "#15100f"
     },
     {
@@ -152,8 +152,8 @@
       "kind": "Article",
       "url": "https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf",
       "supports": {
-        "en": "The star on the Hoshcha shirt and the 1912 cuff",
-        "uk": "Зірка на сорочці з Гощанщини та манжеті 1912 року"
+        "en": "The star on the Hoshcha shirt and the 1912 cuff, the roses on the Tuchyn shirt",
+        "uk": "Зірка на сорочці з Гощанщини та манжеті 1912 року, троянди на сорочці з Тучина"
       }
     },
     {
@@ -188,8 +188,8 @@
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/3215",
       "supports": {
-        "en": "Man’s shirt, red figure on the chest",
-        "uk": "Чоловіча сорочка, червона фігура на пазусі"
+        "en": "Man’s shirt, front and collar",
+        "uk": "Чоловіча сорочка, пазуха й комір"
       }
     }
   ]

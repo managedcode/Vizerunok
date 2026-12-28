@@ -6,15 +6,14 @@ Stitches are laid over small pleats of gathered cloth, so the seam holds the ple
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-The 8 bands follow the pleats. Each has 3 peaks.
-Kryvulka (zigzag). A broken zigzag line, the base of most patterns on pleats.
-Woman’s shirtfront, triangle at side band.
+Upright bands from a sleeve. White-hearted diamonds stand in dark nested frames between dotted zigzag lines, and branching teeth run out over the cloth.
+A thin dark net from a shirt front. Each window holds a stepped frame and small bright squares set corner to corner, and the frames change colour.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #fffaf0, the main colours are #c8102e and #16499a, with #17151a for accents and #17151a for outlines.
+On #fffaf0, the main colours are #c8102e and #16499a, with #f2b01e for accents and #17151a for outlines.
 Lightness adjusted for visibility #1c4fa0 → #16499a.
-Traditional palette · Mostly red, often with blue or black.
+Traditional palette · Mostly red, often with blue or black. The two older photos are black and white, so there we chose the shades ourselves.
 Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.087.
 
 To draw this again, use Vizerunok 0.8.0.
@@ -23,5 +22,7 @@ vizerunok generate --school boiko --scheme repeat --grid 4 --variety 2 --arrange
 Sources
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
 https://nz.lviv.ua/archiv/2009-5-6/25.pdf
+https://nz.lviv.ua/archiv/2009-5-6/25.pdf#page=3
+https://nz.lviv.ua/archiv/2009-5-6/25.pdf#page=4
 https://honchar.org.ua/collections/detail/3297
 https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9%D0%BA%D0%B8

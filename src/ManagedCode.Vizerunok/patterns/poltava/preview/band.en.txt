@@ -6,14 +6,15 @@ White thread on white cloth, with five to seven techniques in one piece: satin s
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Lamane derevo (broken tree). A branch whose stem bends at angles.
-Look for a star flower, leaves with openwork centres and the broken branch, a stem that turns.
+Sleeve band: drawn-thread lines, a zigzag with small satin leaves, cut windows in its bends and a row of sprigs above.
+Four split petals with small windows at every crossing of a slanting lattice, and four eyelets inside each lozenge.
+Lamane derevo (broken tree). A stem that bends at angles, with three-lobed flowers on both sides and a strip of small eight-petalled flowers beside it.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #fffdf4, the main colours are #596064 and #fffdf4, with #596064 for accents and #596064 for outlines.
-Traditional palette · White on white, sometimes with unbleached or ash-grey thread for contrast.
-Colour check in five views passed. Minimum contrast 6.18∶1, minimum OKLab distance 0.504.
+On #fffdf4, the main colours are #596064 and #b08a4e, with #596064 for accents and #24292c for outlines.
+Traditional palette · White on white, sometimes with unbleached or ash-grey thread for contrast. We draw in grey and sand, because white on white would not be visible.
+Colour check in five views passed. Minimum contrast 6.18∶1, minimum OKLab distance 0.169.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school poltava --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -25,3 +26,5 @@ https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv
 https://honchar.org.ua/collections/detail/3195
 https://nibu.kyiv.ua/exhibitions/646/
 https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83
+https://kyiv.ua.museum-digital.org/object/3057
+https://kyiv.ua.museum-digital.org/object/3103

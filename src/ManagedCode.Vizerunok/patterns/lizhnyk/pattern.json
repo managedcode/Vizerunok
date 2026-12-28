@@ -63,8 +63,8 @@
     "sources": ["s1", "s2"]
   },
   "colors": {
-    "en": "Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours.",
-    "uk": "Природні кольори вовни: білий, сірий, коричневий і чорний; у візерунчастих ліжниках додають яскраві фарбовані нитки.",
+    "en": "Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours. The photos we drew from are black and white, so we chose the shades ourselves.",
+    "uk": "Природні кольори вовни: білий, сірий, коричневий і чорний; у візерунчастих ліжниках додають яскраві фарбовані нитки. Світлини, з яких ми малювали, чорно-білі, тож відтінки дібрали ми.",
     "sources": ["s1", "s2"]
   },
   "pen": "weave",
@@ -74,21 +74,22 @@
       "main": "#1c1614",
       "second": "#d9102b",
       "accent": "#ff9d00",
-      "line": "#1c1614"
+      "line": "#1f7d4a"
     },
     {
       "ground": "#1c1614",
       "main": "#f6eedf",
       "second": "#9b8f82",
       "accent": "#d9102b",
-      "line": "#f6eedf"
+      "line": "#e8a02c"
     }
   ],
   "schemeSources": ["s1", "s2"],
   "schemes": ["Bands", "Repeat"],
   "layout": {
     "central": [0, 1, 2, 3],
-    "woven": true
+    "woven": true,
+    "edgeToEdge": true
   },
   "acceptance": {
     "status": "documented",
@@ -109,21 +110,21 @@
       "main": "#2a2624",
       "second": "#a39a90",
       "accent": "#c8102e",
-      "line": "#2a2624"
+      "line": "#7a4a2b"
     },
     {
       "ground": "#f3ede2",
       "main": "#7a4a2b",
       "second": "#2a2624",
       "accent": "#aa2131",
-      "line": "#2a2624"
+      "line": "#a39a90"
     },
     {
       "ground": "#f3ede2",
       "main": "#2a2624",
       "second": "#d62828",
       "accent": "#2f8f4e",
-      "line": "#2a2624"
+      "line": "#d98e04"
     }
   ],
   "sources": [
@@ -161,6 +162,54 @@
       "supports": {
         "en": "Local practice and makers",
         "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "photo",
+      "title": "Фото. Дівчина у народному весільному вбранні на тлі гуцульського ліжника · КН-21302",
+      "author": null,
+      "year": 1967,
+      "kind": "Museum",
+      "url": "https://honchar.org.ua/collections/detail/1289",
+      "supports": {
+        "en": "Blanket with large medallions, Zelene",
+        "uk": "Ліжник із великими медальйонами, Зелене"
+      }
+    },
+    {
+      "id": "p1078",
+      "title": "О. Никорак (2018) · с. 1078",
+      "author": "О. Никорак",
+      "year": 2018,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2018-5/6.pdf#page=2",
+      "supports": {
+        "en": "Two Yavoriv blankets of 1970 and 1975",
+        "uk": "Два ліжники з Яворова, 1970 і 1975 років"
+      }
+    },
+    {
+      "id": "p1079",
+      "title": "О. Никорак (2018) · с. 1079",
+      "author": "О. Никорак",
+      "year": 2018,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2018-5/6.pdf#page=3",
+      "supports": {
+        "en": "Kosmach blanket of 1978",
+        "uk": "Ліжник із Космача, 1978 рік"
+      }
+    },
+    {
+      "id": "p1081",
+      "title": "О. Никорак (2018) · с. 1081",
+      "author": "О. Никорак",
+      "year": 2018,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2018-5/6.pdf#page=5",
+      "supports": {
+        "en": "Names of old patterns and how they were arranged",
+        "uk": "Назви давніх візерунків і їхнє розташування"
       }
     }
   ]

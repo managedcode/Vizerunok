@@ -5,13 +5,15 @@
   "pen": "stitch",
   "schemes": ["Bands", "Repeat"],
   "schemeSources": ["item", "detail"],
-  "layout": {},
+  "layout": {
+
+  },
   "palettes": [
     {
       "ground": "#fffaf2",
       "main": "#ae142f",
       "second": "#191621",
-      "accent": "#ae142f",
+      "accent": "#a89a86",
       "line": "#191621"
     }
   ],
@@ -59,8 +61,8 @@
     "sources": ["item"]
   },
   "description": {
-    "en": "Small flowers flank the broad centre of the shirtfront.",
-    "uk": "Обабіч широкої середньої смуги манишки йдуть дрібні квіти.",
+    "en": "Red lozenges and hooks fill the middle of the shirtfront. Black toothed lines edge it, and small looped flowers stand on both sides.",
+    "uk": "Середину манишки заповнюють червоні ромби й гачки. Її облямовують чорні зубчасті лінії, а обабіч розкидані дрібні квітки з петельок.",
     "sources": ["item", "detail"]
   },
   "technique": {
@@ -69,13 +71,13 @@
     "sources": ["item", "detail"]
   },
   "usage": {
-    "en": "Diamond bands on the cuff echo the geometry of the shirtfront.",
-    "uk": "Ромбічні смуги на манжеті перегукуються з геометрією манишки.",
+    "en": "The man’s shirt is embroidered on the front and the cuffs. Red bands with triangles and combs run along the edges of the cuff.",
+    "uk": "На чоловічій сорочці вишито манишку й манжети. По краях манжета йдуть червоні смуги з трикутників і гребінців.",
     "sources": ["item", "detail"]
   },
   "colors": {
-    "en": "Red with a thin black edge on white.",
-    "uk": "Червоний із тонкою чорною облямівкою на білому.",
+    "en": "Red and black on white. Part of the embroidery is white on white. Our drawings show it in warm grey.",
+    "uk": "Червоне й чорне на білому. Частину вишито білим по білому. На наших рисунках її передано теплим сірим.",
     "sources": ["item", "detail"]
   },
   "history": [

@@ -2,10 +2,11 @@
   "key": "zhubrovychi",
   "lat": 51.07,
   "lon": 27.89,
-  "pen": "weave",
+  "pen": "stitch",
   "schemes": ["Bands", "Repeat"],
   "schemeSources": ["item", "other"],
   "layout": {
+    "central": [0, 1],
     "woven": true
   },
   "palettes": [
@@ -61,8 +62,8 @@
     "sources": ["item", "other"]
   },
   "description": {
-    "en": "Rows of embroidered lozenges meet narrow woven stripes on the same shirt.",
-    "uk": "На одній сорочці поєднано ряди вишитих ромбів і вузькі ткані смуги.",
+    "en": "Red rosettes, veined rhombuses and a berry vine cover the sleeves; a narrow woven band edges the hem.",
+    "uk": "Червоні розети, ромби з прожилками та стебло з ягодами прикрашають рукави, а поділ облямовано вузькою тканою смугою.",
     "sources": ["item", "other"]
   },
   "technique": {
@@ -76,8 +77,8 @@
     "sources": ["item", "other"]
   },
   "colors": {
-    "en": "KVS1188 has red and black hem stripes of unequal width.",
-    "uk": "По подолу КВС1188 ідуть червоні й чорні смуги різної ширини.",
+    "en": "Red with a little black on light homespun linen.",
+    "uk": "Червоний із невеликою часткою чорного на світлому домотканому полотні.",
     "sources": ["item", "other"]
   },
   "history": [
@@ -109,8 +110,8 @@
       "year": null,
       "url": "https://kyiv.ua.museum-digital.org/object/2596",
       "supports": {
-        "en": "Sleeve and woven hem",
-        "uk": "Рукав і тканий поділ"
+        "en": "Shirt with veined rhombuses on the sleeve and a berry vine on the cuffs",
+        "uk": "Сорочка з ромбами на рукаві та стеблом із ягодами на манжетах"
       }
     },
     {
@@ -121,8 +122,8 @@
       "year": null,
       "url": "https://kyiv.ua.museum-digital.org/object/2597",
       "supports": {
-        "en": "Sleeve and woven hem",
-        "uk": "Рукав і тканий поділ"
+        "en": "Shirt with rosettes on the sleeve, a dense shoulder band and a woven hem",
+        "uk": "Сорочка з розетами на рукаві, щільною смугою уставки й тканим подолом"
       }
     }
   ]

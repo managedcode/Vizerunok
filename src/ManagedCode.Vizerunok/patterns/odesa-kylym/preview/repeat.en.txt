@@ -1,20 +1,20 @@
 “Lviv” · Carpets with roses from Odesa oblast
-Historical pattern · Vypasne, Levadivka and Mykolaivka-Novorosiiska, Odesa oblast
+Historical pattern · Vypasne and Levadivka, Odesa oblast
 
 P. Sharandachenko wove a carpet with roses in Vypasne. It measures 84 × 164 cm and has a red border. The small carpet from Mykolaivka-Novorosiiska dates from the late 19th century. The one from Levadivka, with two bouquets and birds, is dated to the late 19th or early 20th century. Viacheslav Kushnir studied weaving in the north of the oblast. There, from the late 19th century, lifelike roses gradually replaced the geometric tree and vase.
 Woven by hand on a loom from wool. The Vypasne carpet also has linen. Every curve is made of small steps.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Square with a stepped rosette, four small crosses and four stepped corners.
-One big rose with a heart in the middle and four leaves behind it.
+A bouquet of two striped flowers with a round flower above, buds and leaves.
+A scalloped rose with a flower inside, four veined leaves behind it and four buds.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #1d181a, the main colours are #dd4540 and #ea7092, with #d2af54 for accents and #005b55 for outlines.
-Lightness adjusted for visibility #c42b2b → #dd4540, #c8a64a → #d2af54, #2f8f88 → #005b55.
-Traditional palette · Black, red, pink, olive and teal. The carpets have more shades, we kept five.
-Colour check in five views passed. Minimum contrast 3.09∶1, minimum OKLab distance 0.085.
+On #15110f, the main colours are #de4a3c and #f6e6bd, with #bda94c for accents and #166a6b for outlines.
+Lightness adjusted for visibility #1f7071 → #166a6b.
+Traditional palette · The carpets are black, red, bright pink, olive and teal, with some orange and violet. We put straw in place of the pink and kept five colours.
+Colour check in five views passed. Minimum contrast 3.44∶1, minimum OKLab distance 0.081.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school odesa-kylym --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

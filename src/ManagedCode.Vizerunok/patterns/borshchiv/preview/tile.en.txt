@@ -1,18 +1,18 @@
 “Lviv” · Borshchiv embroidery
 Historical pattern · Borshchiv area, Ternopil region
 
-The Borshchiv museum collection includes a late 19th-century shirt from Horoshova, according to Radio Svoboda.
-The Ternopil museum describes dense wool embroidery and the raised stitch verkhoplut.
+The Borshchiv museum collection includes a late 19th-century shirt from Horoshova, according to Radio Svoboda. The Ivan Honchar Museum keeps two shirts from the Borshchiv community, one of the early and one of the first half of the 20th century. The sleeves of both are thickly embroidered in black.
+Counted wool stitches lie side by side and hide the cloth: cross-stitch, satin stitch, nyz and the raised verkhoplut. Glass beads were sewn on top.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of one motif filling the square. The drawing is a free modern interpretation of the tradition.
-Our arrangement of diamonds in contrasting colours.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Upper sleeve: on dense black wool a red rhombus sends out blue and yellow rays. Small blue rhombuses stand above and below it.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #fbf3e2, the main colours are #17151a and #8f1d2c, with #e7a72b for accents and #17151a for outlines.
-Traditional palette · Black predominates on many shirts. Accents include cherry red, brown, blue, violet and yellow.
-Colour check in five views passed. Minimum contrast 16.23∶1, minimum OKLab distance 0.201.
+On #f7efe0, the main colours are #17130f and #8a1538, with #f2b01e for accents and #6b3fa0 for outlines.
+Traditional palette · Black predominates. Accents are red, cherry, blue, yellow, white, green, violet and brown. Our blue, yellow and white follow the beads.
+Colour check in five views passed. Minimum contrast 16.06∶1, minimum OKLab distance 0.152.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school borshchiv --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -25,3 +25,6 @@ https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10
 https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=18
 https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html
 https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=7
+https://honchar.org.ua/collections/detail/1728
+https://honchar.org.ua/collections/detail/1656
+https://kyiv.ua.museum-digital.org/object/2581

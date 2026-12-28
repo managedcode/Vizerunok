@@ -6,9 +6,9 @@ Counted crosses on a shirt made from three widths of cloth.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Sleeve, red pairs at the junction.
-Sleeve, seven blue offshoots.
-Foot of the flower, blue stitches between the red petals.
+Two-colour flowers in a line beside a stem with red and blue branches.
+Pairs of toothed branches rise from a stem. Red pairs alternate with blue ones, and the stem changes colour too.
+Sprigs along a seam. The two lines and the leaves change from red to blue.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

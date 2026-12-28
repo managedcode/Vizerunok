@@ -57,8 +57,8 @@
     "sources": ["s1", "s2"]
   },
   "colors": {
-    "en": "Mostly red, often with blue or black.",
-    "uk": "Переважно червоний, часто із синім або чорним.",
+    "en": "Mostly red, often with blue or black. The two older photos are black and white, so there we chose the shades ourselves.",
+    "uk": "Переважно червоний, часто із синім або чорним. Дві старі світлини чорно-білі, тож відтінки до них дібрали ми.",
     "sources": ["s1", "s2"]
   },
   "pen": "stitch",
@@ -82,8 +82,7 @@
   "schemes": ["Bands"],
   "layout": {
     "central": [0, 1, 2, 3],
-    "bandVariety": 2,
-    "band": "chevrons"
+    "bandVariety": 2
   },
   "acceptance": {
     "status": "documented",
@@ -103,7 +102,7 @@
       "ground": "#fffaf0",
       "main": "#c8102e",
       "second": "#1c4fa0",
-      "accent": "#17151a",
+      "accent": "#f2b01e",
       "line": "#17151a"
     },
     {
@@ -147,6 +146,30 @@
       }
     },
     {
+      "id": "fig3",
+      "kind": "Article",
+      "title": "Л. Семчук (2009) · рис. 3 · с. 794",
+      "author": "Л. Семчук",
+      "year": 2009,
+      "url": "https://nz.lviv.ua/archiv/2009-5-6/25.pdf#page=3",
+      "supports": {
+        "en": "Woman’s shirt of 1940 from Kniazheluky",
+        "uk": "Жіноча сорочка 1940 року з Княжелук"
+      }
+    },
+    {
+      "id": "fig5",
+      "kind": "Article",
+      "title": "Л. Семчук (2009) · рис. 5 · с. 795",
+      "author": "Л. Семчук",
+      "year": 2009,
+      "url": "https://nz.lviv.ua/archiv/2009-5-6/25.pdf#page=4",
+      "supports": {
+        "en": "Early 20th-century shirt from Vytvytsia",
+        "uk": "Сорочка початку ХХ століття з Витвиці"
+      }
+    },
+    {
       "id": "object3",
       "kind": "Museum",
       "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-14819",
@@ -154,8 +177,8 @@
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/3297",
       "supports": {
-        "en": "Woman’s shirtfront, triangle at side band",
-        "uk": "Пазуха жіночої сорочки, трикутник при бічній смузі"
+        "en": "Woman’s shirt, front and side border",
+        "uk": "Жіноча сорочка, пазуха й бічна облямівка"
       }
     },
     {

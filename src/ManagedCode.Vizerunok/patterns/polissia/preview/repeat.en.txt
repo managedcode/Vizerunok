@@ -1,18 +1,19 @@
 “Lviv” · Polissia embroidery
 Historical pattern · Polissia: the north of Rivne, Volyn, Zhytomyr and Kyiv oblasts (example: Sarny, Rivne oblast)
 
-Counted stitches give the cloth a woven appearance.
+The shirt from Hlynne dates to the late 19th century, the one from Kysorychi to the first half of the 20th.
 In zavolikannia, the embroiderer counts the threads of the linen and draws a red thread through them with a needle.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Diamonds, single or one inside another.
+Rhombuses with a white stem inside fill a band between two blue threads. A plaited zigzag runs below.
+Red double lines weave into a net of rhombuses with combs and little crosses inside. Black lines close the band.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #ffffff, the main colours are #b21026 and #171512, with #b21026 for accents and #171512 for outlines.
-Traditional palette · Red on white, sometimes with a thin black or blue stripe.
-Colour check in five views passed. Minimum contrast 5.90∶1, minimum OKLab distance 0.193.
+On #ffffff, the main colours are #b21026 and #171512, with #7f93c9 for accents and #171512 for outlines.
+Traditional palette · Red on white, with thin black or light blue lines.
+Colour check in five views passed. Minimum contrast 5.90∶1, minimum OKLab distance 0.203.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school polissia --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -21,4 +22,5 @@ Sources
 https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F
 https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274
 https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163
-https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf#page=9
+https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf
+https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_21988.pdf

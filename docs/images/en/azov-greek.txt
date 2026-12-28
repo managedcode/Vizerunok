@@ -9,9 +9,9 @@ The design takes the form of a single square. The drawing is a free modern inter
 Small house of dots with a gold square inside, a stepped roof and a lozenge on top.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #f4ead6, the main colours are #c4343a and #25305e, with #3f7fb0 for accents and #b98a35 for outlines.
-Traditional palette · Red, two blues and cream come from the woven towels, ochre stands for gold thread. The houses and the flower were green, orange and red. We recoloured them to match.
-Colour check in five views passed. Minimum contrast 3.88∶1, minimum OKLab distance 0.081.
+On #f7efdc, the main colours are #b82a30 and #1f2a55, with #3f86ba for accents and #c9932f for outlines.
+Traditional palette · Red, two blues and cream come from the woven towels, ochre stands for gold thread. The embroidered flowers were pink, yellow, violet and orange, and the houses were green. We recoloured them to match.
+Colour check in five views passed. Minimum contrast 4.62∶1, minimum OKLab distance 0.094.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school azov-greek --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

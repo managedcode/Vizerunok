@@ -6,9 +6,9 @@ Woven on a hand loom with four treadles and a shuttle; the red pattern is made i
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Zigzags run in parallel rows.
-A tulip opens between two leaves.
-A bird with a stepped tail stands on a narrow band.
+Povna rozha (full rose). A star of eight split petals with a small cross in the middle. Toothed rhombuses fill the corners.
+Two birds with combed tails face a small tree. A toothed rhombus hangs above them, and a comb runs under their feet.
+A flowering tree grows from a vase. Combed rhombuses crown its three branches, and two crested birds stand at the foot.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -24,3 +24,4 @@ https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D
 https://museum.kh.ua/doslidzhennia/publikatsii/804/
 https://cnt.sumy.ua/wp-content/uploads/krolevetski-rushnyky-2018-trytoriia.pdf
 https://honchar.org.ua/collections/detail/1861
+https://honchar.org.ua/collections/detail/2448

@@ -1,21 +1,21 @@
 “Lviv” · Örnek
 Historical pattern · Crimea, Ukraine
 
-After her return to Crimea, Zuleikha Bekirova (1913–1999) taught a first group of twelve girls. UNESCO inscribed Örnek in 2021.
+A velvet pouch from Crimea, dated 1800–1900, is kept in the National Museum of the History of Ukraine. Its embroidery is the model for these motifs. After her return to Crimea, Zuleikha Bekirova (1913–1999) taught a first group of twelve girls. UNESCO inscribed Örnek in 2021.
 A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wood carving and painting on glass and walls; plant shapes dominate, while in weaving they become geometric.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-A round many-petalled flower. In Ornek it is often read as a sign of a married woman.
-Star flower of eight long pointed petals with small rounded ones between them.
-A tall flower with pointed petals. It is often read as a sign of a young man. A tulip inside a rose is often read as a sign of love or marriage.
+Troianda (rose). A round rose with twelve broad petals and a scalloped middle. Örnek makers often read the rose as a married woman.
+A star flower of eight long petals with small rounded ones between them.
+A flowerpot with a tall stem: a round rose on top, star flowers at the sides. Heart shapes with feather tails hang from curved branches.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #0f4c81, the main colours are #ffffff and #5fc3e4, with #cc9200 for accents and #a9dcc0 for outlines.
-Lightness adjusted for visibility #f2b01e → #cc9200.
-Traditional palette · Colour helps distinguish the plant signs. The museum pouch has metallic embroidery on dark velvet.
-Colour check in five views passed. Minimum contrast 8.09∶1, minimum OKLab distance 0.081.
+On #f6eedb, the main colours are #2b5583 and #b64248, with #d39a34 for accents and #629376 for outlines.
+Lightness adjusted for visibility #a5323a → #b64248, #3f6f54 → #629376.
+Traditional palette · Gold thread on dark velvet with small red beads, as on the museum pouch. The sets on cream and on blue are our choice.
+Colour check in five views passed. Minimum contrast 6.09∶1, minimum OKLab distance 0.080.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school ornek --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

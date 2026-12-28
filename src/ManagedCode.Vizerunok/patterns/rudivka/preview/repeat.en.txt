@@ -6,14 +6,14 @@ Counted crosses on a shirt made from three widths of cloth.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Sleeve, red pairs at the junction.
-Sleeve, seven blue offshoots.
+Two-colour flowers in a line beside a stem with red and blue branches.
+Pairs of toothed branches rise from a stem. Red pairs alternate with blue ones, and the stem changes colour too.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #fffaf4, the main colours are #ac1b2f and #163971, with #ac1b2f for accents and #163971 for outlines.
 Traditional palette · Blue and red on light cloth.
-Colour check in five views passed. Minimum contrast 5.86∶1, minimum OKLab distance 0.496.
+Colour check in five views passed. Minimum contrast 5.86∶1, minimum OKLab distance 0.110.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school rudivka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

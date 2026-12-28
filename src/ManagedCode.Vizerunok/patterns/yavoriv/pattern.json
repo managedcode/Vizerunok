@@ -4,100 +4,162 @@
   "title": {
     "en": "Yavoriv toy painting",
     "uk": "Яворівська іграшка",
-    "sources": ["paper", "interview", "s1", "s2"]
+    "sources": [
+      "paper",
+      "interview",
+      "s1",
+      "s2"
+    ]
   },
   "label": {
     "uk": "Яворів",
     "en": "Yavoriv",
-    "sources": ["paper", "interview", "s1", "s2"]
+    "sources": [
+      "paper",
+      "interview",
+      "s1",
+      "s2"
+    ]
   },
   "craft": {
     "en": "Painting",
     "uk": "Розпис",
-    "sources": ["paper", "interview", "s1", "s2"]
+    "sources": [
+      "paper",
+      "interview",
+      "s1",
+      "s2"
+    ]
   },
   "region": {
     "en": "Yavoriv area of Galicia",
     "uk": "Яворівщина, Галичина",
-    "sources": ["paper", "interview", "s1", "s2"]
+    "sources": [
+      "paper",
+      "interview",
+      "s1",
+      "s2"
+    ]
   },
   "oblast": {
     "en": "Lviv",
     "uk": "Львівська",
-    "sources": ["paper", "interview", "s1", "s2"]
+    "sources": [
+      "paper",
+      "interview",
+      "s1",
+      "s2"
+    ]
   },
   "place": {
     "en": "Yavoriv and its surroundings, including Ivano-Frankove and Starychi, Lviv oblast",
     "uk": "Яворів та околиці, зокрема Івано-Франкове й Старичі, Львівська область",
-    "sources": ["paper", "interview", "s4"]
+    "sources": [
+      "paper",
+      "interview",
+      "s4"
+    ]
   },
   "lat": 49.9,
   "lon": 23.4,
   "description": {
-    "en": "Rows of brush marks follow the edge of a wooden toy.",
-    "uk": "Ряди мазків тягнуться вздовж краю дерев’яної іграшки.",
-    "sources": ["paper"]
+    "en": "Willow twigs, rings and little suns painted with quick strokes. Rows of white dots run along the dark leaves.",
+    "uk": "Вербівки, колка й сонечка, намальовані швидкими мазками. По темному листю біжать білі цятки.",
+    "sources": [
+      "s1",
+      "paper"
+    ]
   },
   "history": [
     {
       "year": 1896,
       "en": "A toy-making school opened in Yavoriv in 1896.",
       "uk": "У 1896 році в Яворові відкрили Забавкарську школу.",
-      "sources": ["paper"]
+      "sources": [
+        "paper"
+      ]
     },
     {
       "year": null,
       "en": "In the Yavoriv area the painted willow sprig decorated chests before it appeared on toys.",
       "uk": "На Яворівщині вербівкою спершу оздоблювали скрині, згодом — іграшки.",
-      "sources": ["s1", "s3", "paper"]
+      "sources": [
+        "s1",
+        "s3",
+        "paper"
+      ]
     }
   ],
   "technique": {
     "en": "Makers shape soft wood and paint the toy by hand.",
     "uk": "Іграшку вирізають із м’якої деревини й розписують від руки.",
-    "sources": ["paper", "s3"]
+    "sources": [
+      "paper",
+      "s3"
+    ]
   },
   "usage": {
     "en": "Brushstrokes decorate the bodies and wheels of wooden toys.",
     "uk": "Мазками оздоблюють корпуси й коліщата дерев’яних іграшок.",
-    "sources": ["paper", "interview", "s1", "s2"]
+    "sources": [
+      "paper",
+      "interview",
+      "s1",
+      "s2"
+    ]
   },
   "colors": {
-    "en": "Red and green patterns, often on a yellow ground, with small white, brown or black details.",
-    "uk": "Червоні й зелені мотиви, часто на жовтому тлі, з дрібними білими, коричневими або чорними деталями.",
-    "sources": ["paper", "interview", "s1", "s2"]
+    "en": "Red and green on a yellow ground, with white dots and dark leaves. The green ground comes from the painted panel of an old chest.",
+    "uk": "Червоний і зелений на жовтому тлі, білі цятки й темне листя. Зелене тло взято з мальованого поля старої скрині.",
+    "sources": [
+      "s1",
+      "s2",
+      "interview"
+    ]
   },
   "pen": "brush",
   "palettes": [
     {
-      "ground": "#fff6df",
-      "main": "#d9102b",
-      "second": "#0b8a4b",
-      "accent": "#ffc72e",
-      "line": "#0c3b24"
+      "ground": "#eec55c",
+      "main": "#b0212a",
+      "second": "#2c7a45",
+      "accent": "#fffaf0",
+      "line": "#17351f"
     },
     {
-      "ground": "#ffc72e",
-      "main": "#d9102b",
-      "second": "#fff6df",
-      "accent": "#fff6df",
-      "line": "#0c4a2b"
+      "ground": "#f8efdb",
+      "main": "#b0212a",
+      "second": "#2f8049",
+      "accent": "#f0c75f",
+      "line": "#1c4227"
     },
     {
-      "ground": "#d9102b",
-      "main": "#ffc72e",
-      "second": "#fff6df",
-      "accent": "#fff6df",
-      "line": "#2b0710"
+      "ground": "#24573a",
+      "main": "#fbf4e2",
+      "second": "#e5b84e",
+      "accent": "#c4423a",
+      "line": "#0c2014"
     }
   ],
-  "schemeSources": ["s1", "s2"],
-  "schemes": ["Radial", "Medallion"],
+  "schemeSources": [
+    "s1",
+    "s2"
+  ],
+  "schemes": [
+    "Radial",
+    "Medallion"
+  ],
   "layout": {
-    "central": [0, 1],
+    "central": [
+      0,
+      1
+    ],
     "side": true,
     "focus": {
-      "Radial": [0, 1]
+      "Radial": [
+        0,
+        1
+      ]
     }
   },
   "acceptance": {
@@ -110,30 +172,32 @@
       "year": 1933,
       "en": "The Lviv Museum of Ethnography dates painted toys from Yavoriv to the first third of the 20th century.",
       "uk": "Львівський Музей етнографії датує мальовані яворівські іграшки першою третиною ХХ століття.",
-      "sources": ["paper"]
+      "sources": [
+        "paper"
+      ]
     }
   },
   "naturalPalettes": [
     {
-      "ground": "#ffd23f",
-      "main": "#d3202f",
-      "second": "#fffaf0",
+      "ground": "#eec55c",
+      "main": "#b0212a",
+      "second": "#2c7a45",
       "accent": "#fffaf0",
-      "line": "#14422a"
+      "line": "#17351f"
     },
     {
-      "ground": "#fffaf0",
-      "main": "#d3202f",
-      "second": "#2e8b4a",
-      "accent": "#ffd23f",
-      "line": "#14422a"
+      "ground": "#f8efdb",
+      "main": "#b0212a",
+      "second": "#2f8049",
+      "accent": "#f0c75f",
+      "line": "#1c4227"
     },
     {
-      "ground": "#d3202f",
-      "main": "#ffd23f",
-      "second": "#fffaf0",
-      "accent": "#fffaf0",
-      "line": "#2b0d10"
+      "ground": "#24573a",
+      "main": "#fbf4e2",
+      "second": "#e5b84e",
+      "accent": "#c4423a",
+      "line": "#0c2014"
     }
   ],
   "managedPalettes": [

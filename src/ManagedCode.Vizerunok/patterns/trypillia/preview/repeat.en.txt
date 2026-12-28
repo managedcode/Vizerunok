@@ -1,19 +1,19 @@
 “Lviv” · Trypillia archaeological ornament
 Historical pattern · Zalishchyky group on the Dniester, represented by Zalishchyky in Ternopil oblast
 
-The village of Trypillia in Kyiv oblast gave the culture its name. All five shapes here follow Yakovyshyna’s table 8 for the Zalishchyky group. The descriptions are modern. The potters’ words are unknown. No continuity with modern folk embroidery is assumed.
+The village of Trypillia in Kyiv oblast gave the culture its name. The five shapes here follow Yakovyshyna’s tables 6 and 8 for the Zalishchyky group. The descriptions are modern. The potters’ words are unknown. No continuity with modern folk embroidery is assumed.
 Painted pottery, redrawn here after published diagrams.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-A broad band winds into a spiral and runs on to the next one.
-Loops with a double contour face away from each other, each around a spot.
+Two lines, dark and red, wind together into a spiral and run on to the next one.
+Loops of four thin lines face away from each other, each around a spot.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #e49a5f, the main colours are #2b1712 and #8a2c1a, with #fff1dc for accents and #2b1712 for outlines.
 Traditional palette · The plate is monochrome. The screen colours are modern choices.
-Colour check in five views passed. Minimum contrast 6.71∶1, minimum OKLab distance 0.221.
+Colour check in five views passed. Minimum contrast 6.71∶1, minimum OKLab distance 0.157.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school trypillia --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -24,3 +24,4 @@ https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf
 https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0
 https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4
 https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11
+https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=9

@@ -34,57 +34,29 @@
   "lat": 49.99,
   "lon": 36.23,
   "description": {
-    "en": "On a horse blanket, gaps in the pile form part of the pattern.",
-    "uk": "На кінській попоні частину узору утворюють ділянки без ворсу.",
-    "sources": ["paper", "s2"]
+    "en": "A slanting net divides the rug into rhombuses, and a flower with split petals sits in each. Round the field run a red border with stars, a white line and a chequered edge.",
+    "uk": "Коса сітка ділить коц на ромби, у кожному квітка з розщепленими пелюстками. Довкола поля червона облямівка із зірками, біла смужка й картатий край.",
+    "sources": ["motley", "s1", "s2"]
   },
-  "history": [
-    {
-      "year": null,
-      "en": "The trade had declined by 1902. The museum preserves three rugs. On the horse blanket, bare areas between tufts form part of the design, according to the Nakypilo interview.",
-      "uk": "До 1902 року промисел занепав. У музеї збереглися три коци. Як розповіли в інтерв’ю «Накипіло», на коці-попоні частину узору утворюють ділянки без ворсу.",
-      "sources": ["s1", "s2", "paper"]
-    },
-    {
-      "year": null,
-      "en": "The revival draws on these examples. The national inventory records the safeguarding practice.",
-      "uk": "За цими зразками ремесло відновлюють. До Національного переліку внесли практику його охорони.",
-      "sources": ["register", "s2"]
-    }
-  ],
+  "history": [{"year": 1814, "en": "About 26,000 kots rugs were made in Kharkiv. By 1879 the number had fallen to 4,000.", "uk": "У Харкові виготовили близько 26 000 коців. До 1879 року їхня кількість упала до 4000.", "sources": ["trade"]}, {"year": null, "en": "The Kharkiv Historical Museum keeps three old pieces. The motley rug measures 147 × 226 cm, the great red and blue one is 285 cm long, and the third is a horse blanket. Their papers were lost in the Second World War, so nobody knows exactly where they were woven.", "uk": "У Харківському історичному музеї збереглися три давні вироби. «Строкатий» коц має розмір 147 × 226 см, «великий» червоно-синій завдовжки 285 см, третій виріб — кінська попона. Документи на них втрачено під час Другої світової війни, тож де саме їх виткали, невідомо.", "sources": ["motley", "great", "s2"]}, {"year": null, "en": "The weaver Iryna Shehda studied and described them in 2018, and now teaches the craft in Kharkiv. The national inventory records the safeguarding practice.", "uk": "Коцарка Ірина Шегда дослідила й описала їх 2018 року, а тепер навчає ремесла в Харкові. До Національного переліку внесли практику охорони ремесла.", "sources": ["study", "register", "s2"]}],
   "technique": {
     "en": "Weavers tie long tufts of wool in rows and separate the rows with bands of plain weave.",
     "uk": "Коцарі в’яжуть довгий вовняний ворс рядами, а між ними залишають смуги гладкого ткання.",
     "sources": ["s1"]
   },
   "usage": {
-    "en": "Areas with and without pile form a design on a horse blanket.",
-    "uk": "На кінській попоні ділянки з ворсом і без нього утворюють узор.",
-    "sources": ["paper", "s2"]
+    "en": "People laid kots rugs on floors, benches and sledges, hung them on walls and covered horses with them. On the horse blanket sparse tufts form a raised design on smooth cloth.",
+    "uk": "Коцами застеляли долівку, лави й сани, вішали їх на стіни, вкривали ними коней. На попоні рідкі вузли ворсу утворюють рельєфний узор на гладкому тлі.",
+    "sources": ["wiki", "s2", "study"]
   },
   "colors": {
-    "en": "The museum describes blue, red, white and green wool.",
-    "uk": "Музей описує синю, червону, білу й зелену вовну.",
-    "sources": ["s1"]
+    "en": "Blue, red, white and green were the usual colours. The motley rug also has yellow, orange, violet and black. We kept five colours and chose the shades ourselves.",
+    "uk": "Найчастіше брали синій, червоний, білий і зелений. На «строкатому» коці є ще жовтий, морквяний, фіолетовий і чорний. Ми лишили п’ять кольорів, а відтінки дібрали самі.",
+    "sources": ["s1", "motley"]
   },
   "pen": "weave",
-  "palettes": [
-    {
-      "ground": "#15387b",
-      "main": "#f23a41",
-      "second": "#39a774",
-      "accent": "#fff0cd",
-      "line": "#15387b"
-    },
-    {
-      "ground": "#fff1cd",
-      "main": "#174490",
-      "second": "#cb1436",
-      "accent": "#18775e",
-      "line": "#fff1cd"
-    }
-  ],
-  "schemeSources": ["paper", "s1"],
+  "palettes": [{"ground": "#a81a26", "main": "#f6ecd3", "second": "#14204a", "accent": "#eab33a", "line": "#2c8557"}, {"ground": "#17254f", "main": "#f6ecd3", "second": "#c8303a", "accent": "#eab33a", "line": "#3a9c62"}, {"ground": "#f6ecd3", "main": "#b01c28", "second": "#17264f", "accent": "#dfa224", "line": "#3b8a58"}],
+  "schemeSources": ["motley", "s1"],
   "schemes": ["Repeat"],
   "layout": {
     "close": true,
@@ -107,66 +79,5 @@
     "revival": true,
     "continuesHistoricalObjects": true
   },
-  "sources": [
-    {
-      "id": "s1",
-      "title": "Розвиток коцарства на Харківщині. Харківський історичний музей",
-      "author": null,
-      "year": null,
-      "kind": "Museum",
-      "url": "https://museum.kh.ua/doslidzhennia/publikatsii/481/",
-      "supports": {
-        "en": "Objects and their decoration",
-        "uk": "Предмети та їх оздоблення"
-      }
-    },
-    {
-      "id": "s2",
-      "title": "Відновити забуте: традиційне харківське коцарство",
-      "author": null,
-      "year": null,
-      "kind": "News",
-      "url": "https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/",
-      "supports": {
-        "en": "Local practice and makers",
-        "uk": "Місцеві звичаї та майстри"
-      }
-    },
-    {
-      "id": "register",
-      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
-      "author": "Міністерство культури України",
-      "year": 2024,
-      "kind": "Register",
-      "url": "https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=29",
-      "supports": {
-        "en": "Heritage listing, p. 29 (2024)",
-        "uk": "Внесення до переліку спадщини, с. 29 (2024)"
-      }
-    },
-    {
-      "id": "paper",
-      "kind": "Article",
-      "title": "Павлюк · Харківське коцарство",
-      "author": null,
-      "year": null,
-      "url": "https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf",
-      "supports": {
-        "en": "Historic pile rugs, illustrations on pp. 5–7 of PDF",
-        "uk": "Історичні коци, ілюстрації на сторінках 5–7 у файлі"
-      }
-    },
-    {
-      "id": "wiki",
-      "kind": "Wikipedia",
-      "title": "Коц (Wikipedia)",
-      "author": null,
-      "year": null,
-      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%86",
-      "supports": {
-        "en": "Further reading",
-        "uk": "Для додаткового читання"
-      }
-    }
-  ]
+  "sources": [{"id": "s1", "title": "Розвиток коцарства на Харківщині. Харківський історичний музей", "author": null, "year": null, "kind": "Museum", "url": "https://museum.kh.ua/doslidzhennia/publikatsii/481/", "supports": {"en": "Objects and their decoration", "uk": "Предмети та їх оздоблення"}}, {"id": "trade", "kind": "Article", "title": "Феномен харківського коцарства на основі досліджень коців з фондів Харківського історичного музею. Двадцять п’яті Сумцовські читання, с. 134", "author": "Ірина Шегда", "year": 2019, "url": "https://museum.kh.ua/docs/25SumtsovConference2019.pdf#page=134", "supports": {"en": "Numbers of rugs made in 1814 and 1879", "uk": "Скільки коців виготовляли 1814 і 1879 року"}}, {"id": "study", "kind": "Article", "title": "Феномен харківського коцарства на основі досліджень коців з фондів Харківського історичного музею. Двадцять п’яті Сумцовські читання, с. 135", "author": "Ірина Шегда", "year": 2019, "url": "https://museum.kh.ua/docs/25SumtsovConference2019.pdf#page=135", "supports": {"en": "Study of the three museum pieces in 2018, sparse pile of the horse blanket", "uk": "Дослідження трьох музейних виробів 2018 року, рідкий ворс попони"}}, {"id": "motley", "kind": "Article", "title": "Феномен харківського коцарства на основі досліджень коців з фондів Харківського історичного музею. Двадцять п’яті Сумцовські читання, с. 136", "author": "Ірина Шегда", "year": 2019, "url": "https://museum.kh.ua/docs/25SumtsovConference2019.pdf#page=136", "supports": {"en": "Motley kots no. 7079: size, seven colours, three borders and the net of rhombuses", "uk": "«Строкатий» коц № 7079: розмір, сім кольорів, три облямівки й сітка ромбів"}}, {"id": "great", "kind": "Article", "title": "Феномен харківського коцарства на основі досліджень коців з фондів Харківського історичного музею. Двадцять п’яті Сумцовські читання, с. 137", "author": "Ірина Шегда", "year": 2019, "url": "https://museum.kh.ua/docs/25SumtsovConference2019.pdf#page=137", "supports": {"en": "Horse blanket no. 584 with sharp waves, great kots no. 7462 with red and white rhombuses", "uk": "Попона № 584 з гострими хвилями, «великий» коц № 7462 із червоними й білими ромбами"}}, {"id": "s2", "title": "Відновити забуте: традиційне харківське коцарство", "author": null, "year": null, "kind": "News", "url": "https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/", "supports": {"en": "Local practice and makers", "uk": "Місцеві звичаї та майстри"}}, {"id": "register", "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)", "author": "Міністерство культури України", "year": 2024, "kind": "Register", "url": "https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=29", "supports": {"en": "Heritage listing, p. 29 (2024)", "uk": "Внесення до переліку спадщини, с. 29 (2024)"}}, {"id": "paper", "kind": "Article", "title": "Павлюк · Харківське коцарство", "author": null, "year": null, "url": "https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf", "supports": {"en": "Historic pile rugs, illustrations on pp. 5–7 of PDF", "uk": "Історичні коци, ілюстрації на сторінках 5–7 у файлі"}}, {"id": "wiki", "kind": "Wikipedia", "title": "Коц (Wikipedia)", "author": null, "year": null, "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%86", "supports": {"en": "Further reading", "uk": "Для додаткового читання"}}]
 }

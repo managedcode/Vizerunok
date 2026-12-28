@@ -6,15 +6,15 @@ Makers shape soft wood and paint the toy by hand.
 
 Each historical school gets a score based on its key and the name. The highest score wins.
 The design takes the form of a central disc encircled by 12 rays and a rim. The drawing is a free modern interpretation of the tradition.
-Sonechko (little sun). Radio Svoboda describes little suns on the toys.
-Strokes in two colours line a diagonal stem, with dabs at the sides.
-Kolko (ring). The ZAXID report uses this word for a ring with short strokes around its edge.
+Sonechko (little sun). A solid red circle inside the rings, with a white flower on it. Pointed rays with white dots spread round it.
+A long sprig runs from corner to corner, dark dotted leaves on one side and red ones on the other. Flowers fill the free corners.
+Kolko (ring). Rings one inside another with rows of short red and green strokes. A small flower sits in the middle, dotted petals round it.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #d9102b, the main colours are #ffd87e and #fffaeb, with #fffaeb for accents and #2b0710 for outlines.
-Lightness adjusted for visibility #ffc72e → #ffd87e, #fff6df → #fffaeb.
-Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
-Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.089.
+On #24573a, the main colours are #fbf4e2 and #e5b84e, with #d24f46 for accents and #0c2014 for outlines.
+Lightness adjusted for visibility #c4423a → #d24f46.
+Traditional palette · Red and green on a yellow ground, with white dots and dark leaves. The green ground comes from the painted panel of an old chest.
+Colour check in five views passed. Minimum contrast 7.23∶1, minimum OKLab distance 0.089.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --scheme radial --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -60,20 +60,20 @@ https://uk.wikipedia.org/wiki/%D0%A8%D0%BA%D1%80%D1%96%D0%B1%D0%BB%D1%8F%D0%BA%D
 “Odesa” · Örnek
 Historical pattern · Crimea, Ukraine
 
-After her return to Crimea, Zuleikha Bekirova (1913–1999) taught a first group of twelve girls. UNESCO inscribed Örnek in 2021.
+A velvet pouch from Crimea, dated 1800–1900, is kept in the National Museum of the History of Ukraine. Its embroidery is the model for these motifs. After her return to Crimea, Zuleikha Bekirova (1913–1999) taught a first group of twelve girls. UNESCO inscribed Örnek in 2021.
 A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wood carving and painting on glass and walls; plant shapes dominate, while in weaving they become geometric.
 
 Each historical school gets a score based on its key and the name. The highest score wins.
 The design takes the form of a central medallion with four matching corners inside a patterned frame. The drawing is a free modern interpretation of the tradition.
-Star flower of eight long pointed petals with small rounded ones between them.
-Myhdal (almond). An almond shape or blossom. It is often read as a sign of an unmarried girl.
-Troianda (rose). A round many-petalled flower. In Ornek it is often read as a sign of a married woman.
+A star flower of eight long petals with small rounded ones between them.
+Myhdal (almond). An almond between two flowering branches. Örnek makers often read the almond as an unmarried girl.
+Troianda (rose). A round rose with twelve broad petals and a scalloped middle. Örnek makers often read the rose as a married woman.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #ffd9a8, the main colours are #d8102a and #0a4fb0, with #ffffff for accents and #00432d for outlines.
-Lightness adjusted for visibility #0b6b4b → #00432d.
-Traditional palette · Colour helps distinguish the plant signs. The museum pouch has metallic embroidery on dark velvet.
-Colour check in five views passed. Minimum contrast 3.23∶1, minimum OKLab distance 0.085.
+On #17364f, the main colours are #f3e8cd and #d3a950, with #c4504a for accents and #6c9ab2 for outlines.
+Lightness adjusted for visibility #6f9db5 → #6c9ab2.
+Traditional palette · Gold thread on dark velvet with small red beads, as on the museum pouch. The sets on cream and on blue are our choice.
+Colour check in five views passed. Minimum contrast 9.63∶1, minimum OKLab distance 0.088.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --scheme medallion --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Odesa'
@@ -93,12 +93,12 @@ The caption lists nyzynka, counted satin stitch and shtapivka for the shirt.
 
 Each historical school gets a score based on its key and the name. The highest score wins.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Shirtfront, group of nine lozenges.
+Centre of the shirtfront: nine small lozenges inside a large one, paired hooks around it and black toothed lines along the edges.
 Cuff border: triangles between slanting combs, mirrored on both sides of a black toothed line.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #fffaf2, the main colours are #ae142f and #191621, with #ae142f for accents and #191621 for outlines.
-Traditional palette · Red with a thin black edge on white.
+On #fffaf2, the main colours are #ae142f and #191621, with #a89a86 for accents and #191621 for outlines.
+Traditional palette · Red and black on white. Part of the embroidery is white on white. Our drawings show it in warm grey.
 Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.495.
 
 To draw this again, use Vizerunok 0.8.0.

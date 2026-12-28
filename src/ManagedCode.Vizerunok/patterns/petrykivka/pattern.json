@@ -4,107 +4,156 @@
   "title": {
     "en": "Petrykivka painting",
     "uk": "Петриківський розпис",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "label": {
     "uk": "Петриківка",
     "en": "Petrykivka",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "craft": {
     "en": "Painting",
     "uk": "Розпис",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "region": {
     "en": "Middle Dnipro region",
     "uk": "Середня Наддніпрянщина",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "oblast": {
     "en": "Dnipropetrovsk",
     "uk": "Дніпропетровська",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "place": {
     "en": "Petrykivka, Dnipropetrovsk oblast",
     "uk": "Петриківка, Дніпропетровська область",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "lat": 48.7,
   "lon": 34.6,
   "description": {
-    "en": "Small flowers join in a running border.",
-    "uk": "Дрібні квіти поєднуються в бігунець.",
-    "sources": ["object1"]
+    "en": "Flowers, feathery leaves and birds built from single brush strokes. The motifs follow copies of house paintings made in the village in 1913.",
+    "uk": "Квіти, перисте листя й пташки, складені з окремих мазків пензля. Мотиви намальовано за копіями хатніх розписів, зробленими в селі 1913 року.",
+    "sources": [
+      "object1",
+      "s2"
+    ]
   },
   "history": [
+    {
+      "year": 1913,
+      "en": "In 1913 Yevheniia Evenbakh copied the paintings of the village. Four of the motifs follow those sheets.",
+      "uk": "У 1913 році Євгенія Евенбах змалювала розписи села. За цими аркушами намальовано чотири мотиви.",
+      "sources": [
+        "object1"
+      ]
+    },
     {
       "year": null,
       "en": "Tetiana Pata taught at the decorative painting school. The heritage portal dates its opening to 1935 and the encyclopedia to 1936.",
       "uk": "Тетяна Пата викладала в школі декоративного малювання. Портал «Автентична Україна» датує її відкриття 1935 роком, а енциклопедія — 1936-м.",
-      "sources": ["portal", "ency", "s2"]
+      "sources": [
+        "portal",
+        "ency",
+        "s2"
+      ]
     },
     {
       "year": 2013,
       "en": "UNESCO inscribed Petrykivka painting in 2013.",
       "uk": "У 2013 році петриківський розпис внесли до списку ЮНЕСКО.",
-      "sources": ["s1"]
+      "sources": [
+        "s1"
+      ]
     }
   ],
   "technique": {
     "en": "Painters work freehand without a preliminary outline. A fine brush draws the stems.",
     "uk": "Малюють від руки без попереднього контуру. Тонким пензликом виводять стебла.",
-    "sources": ["ency", "s1"]
+    "sources": [
+      "ency",
+      "s1"
+    ]
   },
   "usage": {
     "en": "Painters decorated whitewashed house walls with flowers and berries.",
     "uk": "Квітами та ягодами оздоблювали побілені стіни хат.",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "colors": {
-    "en": "The 1913 copies show red and yellow flowers against a light ground.",
-    "uk": "На копіях 1913 року червоні й жовті квіти видно на світлому тлі.",
-    "sources": ["object1"]
+    "en": "The 1913 copies show red, yellow and blue flowers with olive leaves on a light ground. We made the greens cooler and replaced the pink with blue. The colour set led by blue is our choice.",
+    "uk": "На копіях 1913 року червоні, жовті й сині квіти з оливковим листям на світлому тлі. Зелень ми зробили холоднішою, а рожевий замінили синім. Добір, де переважає синій, наш.",
+    "sources": [
+      "object1"
+    ]
   },
   "pen": "brush",
   "palettes": [
     {
-      "ground": "#fff4d6",
-      "main": "#d9102b",
-      "second": "#ffb600",
-      "accent": "#ffd84d",
-      "line": "#0a7a43"
+      "ground": "#fbf2dc",
+      "main": "#b3262b",
+      "second": "#e3a52c",
+      "accent": "#34559b",
+      "line": "#43703a"
     },
     {
-      "ground": "#ffc72e",
-      "main": "#d9102b",
-      "second": "#fff4d6",
-      "accent": "#fff4d6",
-      "line": "#0a5c38"
+      "ground": "#f1ddb0",
+      "main": "#a3212b",
+      "second": "#cf8420",
+      "accent": "#2f4a86",
+      "line": "#4c5f2a"
     },
     {
-      "ground": "#d9102b",
-      "main": "#ffc72e",
-      "second": "#fff4d6",
-      "accent": "#d9102b",
-      "line": "#0a4f30"
-    },
-    {
-      "ground": "#0f4bd6",
-      "main": "#fff4d6",
-      "second": "#8ec5ff",
-      "accent": "#ffc72e",
-      "line": "#0fae5e"
+      "ground": "#ffffff",
+      "main": "#2f529c",
+      "second": "#e3a52c",
+      "accent": "#b3262b",
+      "line": "#43703a"
     }
   ],
-  "schemeSources": ["s1", "s2"],
-  "schemes": ["Axis", "Medallion"],
+  "schemeSources": [
+    "s1",
+    "s2"
+  ],
+  "schemes": [
+    "Axis",
+    "Medallion"
+  ],
   "layout": {
-    "central": [0, 3],
+    "central": [
+      0,
+      3
+    ],
     "side": true,
     "focus": {
-      "Medallion": [0, 1, 3]
+      "Medallion": [
+        0,
+        1,
+        3
+      ]
     }
   },
   "acceptance": {
@@ -117,30 +166,32 @@
       "year": 1913,
       "en": "The museum holds copies of wall paintings made in 1913.",
       "uk": "У музеї зберігають копії стінописів, зроблені 1913 року.",
-      "sources": ["early"]
+      "sources": [
+        "early"
+      ]
     }
   },
   "naturalPalettes": [
     {
-      "ground": "#fffdf7",
-      "main": "#d3202f",
-      "second": "#ffb81c",
-      "accent": "#ffe27a",
-      "line": "#1d6b3c"
+      "ground": "#fbf2dc",
+      "main": "#b3262b",
+      "second": "#e3a52c",
+      "accent": "#34559b",
+      "line": "#43703a"
     },
     {
-      "ground": "#14110f",
-      "main": "#e63946",
-      "second": "#ffb81c",
-      "accent": "#fff1c2",
-      "line": "#3fa35b"
+      "ground": "#f1ddb0",
+      "main": "#a3212b",
+      "second": "#cf8420",
+      "accent": "#2f4a86",
+      "line": "#4c5f2a"
     },
     {
-      "ground": "#fffdf7",
-      "main": "#2456c7",
-      "second": "#8fbcff",
-      "accent": "#ffb81c",
-      "line": "#1d6b3c"
+      "ground": "#ffffff",
+      "main": "#2f529c",
+      "second": "#e3a52c",
+      "accent": "#b3262b",
+      "line": "#43703a"
     }
   ],
   "managedPalettes": [
@@ -230,13 +281,13 @@
     {
       "id": "object1",
       "kind": "Museum",
-      "title": "Петриківка 1913 року · petrykivka.org · Арк. 9/10 · 1913",
+      "title": "Петриківка 1913 року · petrykivka.org · Арк. 1–10 · 1913",
       "author": null,
       "year": null,
       "url": "https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/",
       "supports": {
-        "en": "Flower from a running border",
-        "uk": "Квітка зі смуги"
+        "en": "Copies of house paintings: running border, bush, bird in a wreath, single flowers",
+        "uk": "Копії хатніх розписів: бігунець, кущ, пташка у вінку, окремі квіти"
       }
     }
   ]

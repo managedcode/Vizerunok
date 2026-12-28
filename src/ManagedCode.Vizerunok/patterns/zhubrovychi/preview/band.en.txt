@@ -6,14 +6,14 @@ The sleeves are embroidered. The hem bands are woven into homespun linen.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Woman’s shirt hem, unequal woven stripes.
-Full hem band: toothed edges, two-coloured lines and a row of figures like an hourglass.
-Woman’s sleeve, lozenge to right of intersection.
+Light lines draw a six-sided figure on solid red, with small rhombuses inside. Broken black lines close the band.
+Red rhombuses veined like leaves stand in double frames with light ground between them.
+A stem winds between red flowers with black hearts, now upright, now upside down, among round red and black berries.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #fffaf2, the main colours are #ae142f and #191621, with #ae142f for accents and #191621 for outlines.
-Traditional palette · KVS1188 has red and black hem stripes of unequal width.
+Traditional palette · Red with a little black on light homespun linen.
 Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.184.
 
 To draw this again, use Vizerunok 0.8.0.

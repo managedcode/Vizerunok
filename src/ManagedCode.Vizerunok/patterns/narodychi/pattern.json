@@ -6,14 +6,15 @@
   "schemes": ["Bands", "Repeat"],
   "schemeSources": ["item"],
   "layout": {
+    "central": [0, 2],
     "woven": true
   },
   "palettes": [
     {
-      "ground": "#fffaf2",
-      "main": "#ae142f",
+      "ground": "#ae142f",
+      "main": "#fffaf2",
       "second": "#191621",
-      "accent": "#ae142f",
+      "accent": "#fffaf2",
       "line": "#191621"
     }
   ],
@@ -61,8 +62,8 @@
     "sources": ["item"]
   },
   "description": {
-    "en": "Broad star bands alternate with thin red stripes.",
-    "uk": "Широкі смуги зірок чергуються з тонкими червоними смужками.",
+    "en": "Jagged white and black figures stand in broad red bands between thin stripes.",
+    "uk": "Зубчасті білі й чорні фігури стоять у широких червоних смугах між тонкими смужками.",
     "sources": ["item"]
   },
   "technique": {
@@ -76,8 +77,8 @@
     "sources": ["item"]
   },
   "colors": {
-    "en": "Red and black threads against white.",
-    "uk": "Червоні й чорні нитки на білому.",
+    "en": "White and black on red.",
+    "uk": "Білий і чорний на червоному.",
     "sources": ["item"]
   },
   "history": [

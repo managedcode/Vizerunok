@@ -1,11 +1,11 @@
 {
   "unnamed": true,
   "description": {
-    "en": "One rhombus inside another, with a dark centre.",
-    "uk": "Ромб у ромбі з темною серединою."
+    "en": "Pointed ovals stand one inside another, and bundles of arcs curve around them.",
+    "uk": "Гострі овали вкладено один в один, довкола них вигинаються пучки дуг."
   },
-  "figure": "Square",
-  "sources": ["object1", "paper"],
+  "figure": "Any",
+  "sources": ["object2", "object1", "paper"],
   "provenance": {
     "kind": "interpretation",
     "date": {
@@ -17,25 +17,42 @@
       "en": "Zalishchyky group, Upper and Middle Dniester"
     },
     "publication": "Я. Яковишина · МДАПВ 16 (2012)",
-    "plate": "Табл. 8 · III.4 · с. 133",
-    "url": "https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11"
+    "plate": "Табл. 6 · VI.2 · с. 131",
+    "url": "https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=9"
   },
   "drawing": {
     "parts": [
-      {"shape": "polygon", "role": 1, "args": [0, -12, 12, 0, 0, 12, -12, 0]},
-      {"shape": "polygon", "role": 0, "args": [0, -9, 9, 0, 0, 9, -9, 0]},
-      {"shape": "polygon", "role": 2, "args": [0, -7.2, 7.2, 0, 0, 7.2, -7.2, 0]},
-      {"shape": "polygon", "role": 0, "args": [0, -5, 5, 0, 0, 5, -5, 0]},
-      {"shape": "polygon", "role": 1, "args": [0, -3.4, 3.4, 0, 0, 3.4, -3.4, 0]},
-      {"shape": "polygon", "role": 1, "args": [12, 12, 12, 5.2, 5.2, 12]},
-      {"shape": "polygon", "role": 0, "args": [12, 12, 12, 8.2, 8.2, 12]},
-      {"shape": "polygon", "role": 1, "args": [-12, 12, -12, 5.2, -5.2, 12]},
-      {"shape": "polygon", "role": 0, "args": [-12, 12, -12, 8.2, -8.2, 12]},
-      {"shape": "polygon", "role": 1, "args": [12, -12, 12, -5.2, 5.2, -12]},
-      {"shape": "polygon", "role": 0, "args": [12, -12, 12, -8.2, 8.2, -12]},
-      {"shape": "polygon", "role": 1, "args": [-12, -12, -12, -5.2, -5.2, -12]},
-      {"shape": "polygon", "role": 0, "args": [-12, -12, -12, -8.2, -8.2, -12]}
+      {"shape":"curve","role":1,"args":[1.15,-2.8,-12,-6.2,-4.6,-6.2,4.6,-2.8,12]},
+      {"shape":"curve","role":2,"args":[0.55,-4.25,-12,-7.82,-4.6,-7.82,4.6,-4.25,12]},
+      {"shape":"curve","role":1,"args":[1.15,-5.7,-12,-9.44,-4.6,-9.44,4.6,-5.7,12]},
+      {"shape":"curve","role":2,"args":[0.5,-7.15,-12,-11.06,-4.6,-11.06,4.6,-7.15,12]},
+      {"shape":"curve","role":2,"args":[0.6,-12,-10.5,-11.17,-10.5,-10.5,-11.17,-10.5,-12]},
+      {"shape":"curve","role":2,"args":[0.6,-12,10.5,-11.17,10.5,-10.5,11.17,-10.5,12]},
+      {"shape":"curve","role":1,"args":[1.0,-12,-9.0,-10.34,-9.0,-9.0,-10.34,-9.0,-12]},
+      {"shape":"curve","role":1,"args":[1.0,-12,9.0,-10.34,9.0,-9.0,10.34,-9.0,12]},
+      {"shape":"curve","role":2,"args":[0.5,-12,-7.8,-9.68,-7.8,-7.8,-9.68,-7.8,-12]},
+      {"shape":"curve","role":2,"args":[0.5,-12,7.8,-9.68,7.8,-7.8,9.68,-7.8,12]},
+      {"shape":"petal","role":1,"args":[0,0,7,0.8,1,-12,3.5]},
+      {"shape":"petal","role":3,"args":[0,1.4,5.6,0.3,1,-12,3.5]},
+      {"shape":"curve","role":1,"args":[1.15,2.8,-12,6.2,-4.6,6.2,4.6,2.8,12]},
+      {"shape":"curve","role":2,"args":[0.55,4.25,-12,7.82,-4.6,7.82,4.6,4.25,12]},
+      {"shape":"curve","role":1,"args":[1.15,5.7,-12,9.44,-4.6,9.44,4.6,5.7,12]},
+      {"shape":"curve","role":2,"args":[0.5,7.15,-12,11.06,-4.6,11.06,4.6,7.15,12]},
+      {"shape":"curve","role":2,"args":[0.6,12,-10.5,11.17,-10.5,10.5,-11.17,10.5,-12]},
+      {"shape":"curve","role":2,"args":[0.6,12,10.5,11.17,10.5,10.5,11.17,10.5,12]},
+      {"shape":"curve","role":1,"args":[1.0,12,-9.0,10.34,-9.0,9.0,-10.34,9.0,-12]},
+      {"shape":"curve","role":1,"args":[1.0,12,9.0,10.34,9.0,9.0,10.34,9.0,12]},
+      {"shape":"curve","role":2,"args":[0.5,12,-7.8,9.68,-7.8,7.8,-9.68,7.8,-12]},
+      {"shape":"curve","role":2,"args":[0.5,12,7.8,9.68,7.8,7.8,9.68,7.8,12]},
+      {"shape":"petal","role":1,"args":[0,0,7,0.8,1,12,3.5]},
+      {"shape":"petal","role":3,"args":[0,1.4,5.6,0.3,1,12,3.5]},
+      {"shape":"petal","role":1,"args":[0,0,22.4,5.7,1,0,11.2]},
+      {"shape":"petal","role":0,"args":[0,0,19.4,4.5,1,0,9.7]},
+      {"shape":"petal","role":2,"args":[0,0,16.6,3.6,1,0,8.3]},
+      {"shape":"petal","role":0,"args":[0,0,14.2,2.8,1,0,7.1]},
+      {"shape":"petal","role":1,"args":[0,0,11,1.9,1,0,5.5]},
+      {"shape":"petal","role":3,"args":[0,0,6.6,0.6,1,0,3.3]}
     ]
   },
-  "_comment": "Constructed by hand, not traced. Double rhombus III.4; the solid centre and the corner bands that join the repeat are ours. Plate: © Я. Яковишина, no open licence verified."
+  "_comment": "Constructed by hand, not traced. Garland VI.2 of table 6: bundles of arcs on both sides of an upright oval. The nested oval follows III.13–15 of table 8. The small arcs at the corners and the second colour are ours. Plates: © Я. Яковишина, no open licence verified."
 }

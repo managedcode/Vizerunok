@@ -34,16 +34,16 @@
   "lat": 51.3,
   "lon": 26.6,
   "description": {
-    "en": "The red stitches look like weaving.",
-    "uk": "Червону нитку протягують так, що вишивка нагадує тканий узор.",
-    "sources": ["s6", "s1", "early"]
+    "en": "Counted red stitches lie so close that the bands of rhombuses and stars look woven.",
+    "uk": "Лічені червоні стібки лежать так щільно, що смуги ромбів і зірок здаються витканими.",
+    "sources": ["s6", "s1", "object1", "object2"]
   },
   "history": [
     {
       "year": null,
-      "en": "Counted stitches give the cloth a woven appearance.",
-      "uk": "Лічені стібки нагадують тканий узор.",
-      "sources": ["object1", "s6"]
+      "en": "The shirt from Hlynne dates to the late 19th century, the one from Kysorychi to the first half of the 20th.",
+      "uk": "Сорочка з Глинного походить з кінця ХІХ століття, а сорочка з Кисоричів — з першої половини ХХ.",
+      "sources": ["early", "object1"]
     }
   ],
   "technique": {
@@ -52,14 +52,14 @@
     "sources": ["s6", "s1", "early"]
   },
   "usage": {
-    "en": "Rows of counted stitches form bands on shirts.",
-    "uk": "Ряди лічених стібків утворюють смуги на сорочках.",
-    "sources": ["s6", "s1", "early"]
+    "en": "The bands cross the shoulders, sleeves, cuffs, collar and hem of shirts.",
+    "uk": "Смугами прикрашали плечі, рукави, манжети, комір і поділ сорочки.",
+    "sources": ["object1", "object2"]
   },
   "colors": {
-    "en": "Red on white, sometimes with a thin black or blue stripe.",
-    "uk": "Червоний на білому, інколи з тонкою чорною або синьою смугою.",
-    "sources": ["s6", "s1", "early"]
+    "en": "Red on white, with thin black or light blue lines.",
+    "uk": "Червоний на білому з тонкими чорними або блакитними лініями.",
+    "sources": ["object1", "object2"]
   },
   "pen": "stitch",
   "palettes": [
@@ -67,21 +67,21 @@
       "ground": "#ffffff",
       "main": "#b21026",
       "second": "#171512",
-      "accent": "#b21026",
+      "accent": "#7f93c9",
       "line": "#171512"
     },
     {
       "ground": "#ffffff",
       "main": "#b21026",
       "second": "#143666",
-      "accent": "#b21026",
+      "accent": "#7f93c9",
       "line": "#143666"
     }
   ],
   "schemeSources": ["s6", "object1"],
   "schemes": ["Bands", "Repeat"],
   "layout": {
-    "central": [1, 3],
+    "central": [0, 4],
     "woven": true
   },
   "acceptance": {
@@ -137,13 +137,25 @@
     {
       "id": "object1",
       "kind": "Book",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-16415 · с. 9",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-16415",
       "author": null,
       "year": null,
-      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf#page=9",
+      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf",
       "supports": {
-        "en": "Woman’s shirt, upper shoulder figure",
-        "uk": "Жіноча сорочка, верхня фігура уставки"
+        "en": "Woman’s shirt from Kysorychi: charts of shoulder, sleeve and collar, pp. 8–17",
+        "uk": "Жіноча сорочка з Кисоричів: схеми уставки, рукава й коміра, с. 8–17"
+      }
+    },
+    {
+      "id": "object2",
+      "kind": "Book",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-21988",
+      "author": null,
+      "year": null,
+      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_21988.pdf",
+      "supports": {
+        "en": "Man’s shirt from Hlynne: charts of chest, cuff, sleeve and hem, pp. 9–17",
+        "uk": "Чоловіча сорочка з Глинного: схеми манишки, манжета, рукава й подолу, с. 9–17"
       }
     }
   ]

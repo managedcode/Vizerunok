@@ -5,13 +5,15 @@
   "pen": "stitch",
   "schemes": ["Bands", "Repeat"],
   "schemeSources": ["item"],
-  "layout": {},
+  "layout": {
+
+  },
   "palettes": [
     {
       "ground": "#fffaf2",
       "main": "#ae142f",
       "second": "#191621",
-      "accent": "#ae142f",
+      "accent": "#a89a86",
       "line": "#191621"
     }
   ],
@@ -59,9 +61,9 @@
     "sources": ["item"]
   },
   "description": {
-    "en": "A row of small rosettes separates two broader rows of openwork.",
-    "uk": "Ряд дрібних розеток розділяє ширші смуги ажуру.",
-    "sources": ["item", "context"]
+    "en": "Red and black leaves form wreaths, fans and sprigs. Small windows are cut in the white cloth between them.",
+    "uk": "Червоні й чорні листки складаються у вінки, віяла та гілочки. Між ними в білому полотні прорізано дрібні віконця.",
+    "sources": ["item"]
   },
   "technique": {
     "en": "Cutwork with windows, satin stitch, retiaz and cross-stitch.",
@@ -74,8 +76,8 @@
     "sources": ["item", "context"]
   },
   "colors": {
-    "en": "Red, black and white on light fabric.",
-    "uk": "Червоне, чорне й біле на світлому полотні.",
+    "en": "Red and black on white linen, with white openwork. The warm grey dots in our drawings are the open windows of the cutwork.",
+    "uk": "Червоне й чорне на білому полотні та білий ажур. Теплі сірі цятки на наших рисунках позначають віконця вирізування.",
     "sources": ["item", "context"]
   },
   "history": [

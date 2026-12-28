@@ -34,18 +34,11 @@
   "lat": 48.232,
   "lon": 22.75,
   "description": {
-    "en": "A weaving museum opened inside the school in 1992.",
-    "uk": "У 1992 році в місцевій школі відкрили музей ткацтва.",
-    "sources": ["s1"]
+    "en": "Red and blue flowers, hearts, vines and birds are worked in small squares on white cloth. Square rosettes fill the middle, and narrow chains of loops edge the bands.",
+    "uk": "На білому полотні дрібними квадратиками викладено червоні й сині квіти, серця, виноградну лозу та птахів. Середину займають квадратні розети, а смуги облямовують вузькі ланцюжки з петель.",
+    "sources": ["s1", "s3", "kmmi", "school"]
   },
-  "history": [
-    {
-      "year": null,
-      "en": "The regional association describes red and blue or red and black embroidery on towels and tablecloths before the 1930s. The Velyki Berehy school museum opened in 1992.",
-      "uk": "За описом крайового товариства, до 1930-х років на рушниках і скатертинах вишивали червоним із синім або чорним. Шкільний музей у Великих Берегах відкрився 1992 року.",
-      "sources": ["s3", "s2"]
-    }
-  ],
+  "history": [{"year": null, "en": "The regional association describes red and blue or red and black embroidery on towels and tablecloths before the 1930s. The Velyki Berehy school museum opened in 1992.", "uk": "За описом крайового товариства, до 1930-х років на рушниках і скатертинах вишивали червоним із синім або чорним. Шкільний музей у Великих Берегах відкрився 1992 року.", "sources": ["s3", "s2"]}],
   "technique": {
     "en": "Weavers pick out patterns in bands. Some of the same plant motifs also appear in cross-stitch.",
     "uk": "Перебірні узори тчуть смугами. Деякі з тих самих рослинних мотивів вишивають хрестиком.",
@@ -57,27 +50,12 @@
     "sources": ["s1"]
   },
   "colors": {
-    "en": "Red and blue are the oldest pairing reported by the museum. Red and black spread in the 19th and 20th centuries.",
-    "uk": "За даними музею, найдавніше поєднання — червоний із синім. У ХІХ–ХХ століттях поширилося поєднання червоного з чорним.",
+    "en": "Red and blue are the oldest pairing reported by the museum. Red and black spread in the 19th and 20th centuries. The shades are our choice.",
+    "uk": "За даними музею, найдавніше поєднання — червоний із синім. У ХІХ–ХХ століттях поширилося поєднання червоного з чорним. Відтінки дібрали самі.",
     "sources": ["s1"]
   },
   "pen": "weave",
-  "palettes": [
-    {
-      "ground": "#fff8ed",
-      "main": "#d41432",
-      "second": "#1148a2",
-      "accent": "#fff8ed",
-      "line": "#d41432"
-    },
-    {
-      "ground": "#ffffff",
-      "main": "#104aa2",
-      "second": "#d41432",
-      "accent": "#ffffff",
-      "line": "#104aa2"
-    }
-  ],
+  "palettes": [{"ground": "#fbf6ea", "main": "#b8202c", "second": "#1d3f86", "accent": "#b8202c", "line": "#1d3f86"}, {"ground": "#fbf6ea", "main": "#a81a26", "second": "#1b1a20", "accent": "#a81a26", "line": "#1b1a20"}],
   "schemeSources": ["s1", "s3"],
   "schemes": ["Axis", "Bands"],
   "layout": {
@@ -97,54 +75,5 @@
       "sources": ["s1"]
     }
   },
-  "sources": [
-    {
-      "id": "s1",
-      "title": "The Katalin Polónyi Museum of Textiles and the Bereg woven products",
-      "author": null,
-      "year": null,
-      "kind": "Museum",
-      "url": "https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/",
-      "supports": {
-        "en": "Objects and their decoration",
-        "uk": "Предмети та їх оздоблення"
-      }
-    },
-    {
-      "id": "s2",
-      "title": "Дослідження туристичних ресурсів Великоберезької ОТГ (Берегівський район)",
-      "author": null,
-      "year": null,
-      "kind": "Article",
-      "url": "https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32",
-      "supports": {
-        "en": "Regional history and technique",
-        "uk": "Історія й техніка в регіоні"
-      }
-    },
-    {
-      "id": "s3",
-      "title": "Beregi szőttes és nagyberegi szőttesmúzeum",
-      "author": null,
-      "year": null,
-      "kind": "Website",
-      "url": "https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/",
-      "supports": {
-        "en": "Local practice and terminology",
-        "uk": "Місцеві звичаї й термінологія"
-      }
-    },
-    {
-      "id": "wiki",
-      "kind": "Wikipedia",
-      "title": "Bereg cross stitch",
-      "author": null,
-      "year": null,
-      "url": "https://en.wikipedia.org/wiki/Bereg_cross_stitch",
-      "supports": {
-        "en": "Further reading",
-        "uk": "Для додаткового читання"
-      }
-    }
-  ]
+  "sources": [{"id": "s1", "title": "The Katalin Polónyi Museum of Textiles and the Bereg woven products", "author": null, "year": null, "kind": "Museum", "url": "https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/", "supports": {"en": "Objects and their decoration", "uk": "Предмети та їх оздоблення"}}, {"id": "s2", "title": "Дослідження туристичних ресурсів Великоберезької ОТГ (Берегівський район)", "author": null, "year": null, "kind": "Article", "url": "https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32", "supports": {"en": "Regional history and technique", "uk": "Історія й техніка в регіоні"}}, {"id": "s3", "title": "Beregi szőttes és nagyberegi szőttesmúzeum", "author": null, "year": null, "kind": "Website", "url": "https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/", "supports": {"en": "Local practice and terminology", "uk": "Місцеві звичаї й термінологія"}}, {"id": "kmmi", "kind": "Article", "title": "Hungarikummá vált a beregi keresztszemes hímzés, de mi lesz a szőttes sorsa", "author": "Kovács Elemér", "year": 2022, "url": "https://kmmi.org.ua/cikkek/hirek/hungarikumma-valt-a-beregi-keresztszemes-himzes-de-mi-lesz-a-szottes-sorsa", "supports": {"en": "Photograph of cross-stitched pieces", "uk": "Світлина виробів, вишитих хрестиком"}}, {"id": "school", "kind": "Website", "title": "Virtuális látogatás az iskola néprajzi múzeumában", "author": null, "year": null, "url": "https://nagyberegiskola.freewb.hu/virtualis-latogatas-az-iskola-neprajzi-muzeumaban/", "supports": {"en": "School weaving museum, tablecloth with a vine", "uk": "Шкільний музей ткацтва, скатертина з виноградною лозою"}}, {"id": "wiki", "kind": "Wikipedia", "title": "Bereg cross stitch", "author": null, "year": null, "url": "https://en.wikipedia.org/wiki/Bereg_cross_stitch", "supports": {"en": "Further reading", "uk": "Для додаткового читання"}}]
 }

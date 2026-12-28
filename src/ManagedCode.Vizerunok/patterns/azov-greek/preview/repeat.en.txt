@@ -7,13 +7,13 @@ Some towels have a woven pattern. Others are linen embroidered with wool, silk a
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
 Small house of dots with a gold square inside, a stepped roof and a lozenge on top.
-Flower with four forked petals that make eight points, and a gold square in the middle.
+A flower with four forked petals and a gold square, with toothed leaves on the slants and small round flowers between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #f4ead6, the main colours are #c4343a and #25305e, with #3f7fb0 for accents and #b98a35 for outlines.
-Traditional palette · Red, two blues and cream come from the woven towels, ochre stands for gold thread. The houses and the flower were green, orange and red. We recoloured them to match.
-Colour check in five views passed. Minimum contrast 3.88∶1, minimum OKLab distance 0.081.
+On #f7efdc, the main colours are #b82a30 and #1f2a55, with #3f86ba for accents and #c9932f for outlines.
+Traditional palette · Red, two blues and cream come from the woven towels, ochre stands for gold thread. The embroidered flowers were pink, yellow, violet and orange, and the houses were green. We recoloured them to match.
+Colour check in five views passed. Minimum contrast 4.62∶1, minimum OKLab distance 0.094.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school azov-greek --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

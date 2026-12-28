@@ -34,9 +34,9 @@
   "lat": 48.4,
   "lon": 28.4,
   "description": {
-    "en": "The flower on the shoulder inset combines geometric elements.",
-    "uk": "Квітка на уставці поєднує геометричні елементи.",
-    "sources": ["s1", "s3"]
+    "en": "On the yoke of a Klembivka shirt sits a flower made of two joined rhombuses. Combs, curls and fir-like teeth fill the shoulder insets and the strip on the chest.",
+    "uk": "Посередині кокетки клембівської сорочки вишита квітка з двох зрослих ромбів. Гребінці, завитки й ялинкові зубчики вкривають уставки та смугу на грудях.",
+    "sources": ["flower", "s1", "object1"]
   },
   "history": [
     {
@@ -44,6 +44,12 @@
       "en": "Ukrinform attributes an account of Klembivka embroiderers preparing for the Chicago exhibition to Mykhailo Kotsiubynskyi in the early 1890s. The original article remains unconfirmed.",
       "uk": "Укрінформ пов’язує статтю про підготовку клембівських вишивальниць до виставки в Чикаго з Михайлом Коцюбинським і початком 1890-х років. Оригінал статті не підтверджено.",
       "sources": ["press", "early"]
+    },
+    {
+      "year": null,
+      "en": "A woman’s shirt with the flower, made in Klembivka in the 1920s or 1930s, is in the Open Chest collection. It is embroidered in green.",
+      "uk": "У колекції «Відкрита скриня» є жіноча сорочка з квіткою, пошита в Клембівці у 1920–1930-х роках. Її вишито зеленим.",
+      "sources": ["flower"]
     },
     {
       "year": 2020,
@@ -58,40 +64,40 @@
     "sources": ["s1", "s2"]
   },
   "usage": {
-    "en": "Geometric embroidery decorates the shirtfront and shoulder inset.",
-    "uk": "Геометричним узором оздоблюють пазуху й уставку сорочки.",
-    "sources": ["object1", "s3", "press"]
+    "en": "Embroidery covers the shoulder insets, the middle of the yoke, the strip down the chest and the cuffs. On men’s shirts it fills the front, the collar and the cuffs.",
+    "uk": "Вишивали уставки, середину кокетки, смугу на грудях і манжети. На чоловічих сорочках візерунок ішов на пазуху, комір і манжети.",
+    "sources": ["flower", "object1", "s3"]
   },
   "colors": {
-    "en": "The museum shirt combines black, red, blue and yellow. Wikipedia also describes white wedding embroidery.",
-    "uk": "На музейній сорочці поєднано чорний, червоний, синій та жовтий. Вікіпедія згадує і білу весільну вишивку.",
-    "sources": ["object1", "s1"]
+    "en": "The shirt with the flower is worked in one green. The wedding shirt is blue, with red, green, orange and black curls and a yellow strip. Wikipedia names black and red among the usual colours and mentions white wedding embroidery.",
+    "uk": "Сорочку з квіткою вишито самим зеленим. Весільна сорочка синя, з червоними, зеленими, помаранчевими й чорними завитками та жовтою смугою. Вікіпедія називає серед звичних кольорів чорний і червоний та згадує білу весільну вишивку.",
+    "sources": ["flower", "object1", "s1"]
   },
   "pen": "stitch",
   "palettes": [
+    {
+      "ground": "#fbf5e6",
+      "main": "#0b6b6b",
+      "second": "#c8102e",
+      "accent": "#f2b01e",
+      "line": "#17151a"
+    },
+    {
+      "ground": "#fbf5e6",
+      "main": "#2740a0",
+      "second": "#c8102e",
+      "accent": "#f2b01e",
+      "line": "#17151a"
+    },
     {
       "ground": "#fff8ea",
       "main": "#15100f",
       "second": "#d8102a",
       "accent": "#ffb81c",
       "line": "#15100f"
-    },
-    {
-      "ground": "#d8102a",
-      "main": "#fff8ea",
-      "second": "#15100f",
-      "accent": "#ffb81c",
-      "line": "#15100f"
-    },
-    {
-      "ground": "#15100f",
-      "main": "#fff8ea",
-      "second": "#d8102a",
-      "accent": "#ffb81c",
-      "line": "#fff8ea"
     }
   ],
-  "schemeSources": ["s1", "object1"],
+  "schemeSources": ["s1", "object1", "flower"],
   "schemes": ["Bands", "Repeat"],
   "layout": {
     "central": [0, 2],
@@ -112,25 +118,25 @@
   },
   "naturalPalettes": [
     {
-      "ground": "#fffaf0",
-      "main": "#17151a",
+      "ground": "#fbf5e6",
+      "main": "#0b6b6b",
       "second": "#c8102e",
       "accent": "#f2b01e",
       "line": "#17151a"
     },
     {
-      "ground": "#fffaf0",
-      "main": "#c8102e",
-      "second": "#17151a",
+      "ground": "#fbf5e6",
+      "main": "#2740a0",
+      "second": "#c8102e",
       "accent": "#f2b01e",
-      "line": "#c8102e"
+      "line": "#17151a"
     },
     {
-      "ground": "#c8102e",
-      "main": "#fffaf0",
-      "second": "#17151a",
-      "accent": "#f2b01e",
-      "line": "#fffaf0"
+      "ground": "#fff8ea",
+      "main": "#15100f",
+      "second": "#d8102a",
+      "accent": "#ffb81c",
+      "line": "#15100f"
     }
   ],
   "managedPalettes": [
@@ -220,6 +226,18 @@
       "supports": {
         "en": "Man’s wedding shirt, central chest strip, yellow bridge",
         "uk": "Чоловіча весільна сорочка, середина пазухи, жовта перемичка"
+      }
+    },
+    {
+      "id": "flower",
+      "kind": "Museum",
+      "title": "museum-digital · Відкрита скриня · Сорочка жіноча КВС0255",
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/1748",
+      "supports": {
+        "en": "Woman’s shirt from Klembivka, 1920s–1930s: the flower on the yoke, shoulder insets, chest strip",
+        "uk": "Жіноча сорочка з Клембівки, 1920–1930-ті роки: квітка на кокетці, уставки, смуга на грудях"
       }
     }
   ]

@@ -1,14 +1,14 @@
 “Lviv” · Trypillia archaeological ornament
 Historical pattern · Zalishchyky group on the Dniester, represented by Zalishchyky in Ternopil oblast
 
-The village of Trypillia in Kyiv oblast gave the culture its name. All five shapes here follow Yakovyshyna’s table 8 for the Zalishchyky group. The descriptions are modern. The potters’ words are unknown. No continuity with modern folk embroidery is assumed.
+The village of Trypillia in Kyiv oblast gave the culture its name. The five shapes here follow Yakovyshyna’s tables 6 and 8 for the Zalishchyky group. The descriptions are modern. The potters’ words are unknown. No continuity with modern folk embroidery is assumed.
 Painted pottery, redrawn here after published diagrams.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-A broad band winds into a spiral and runs on to the next one.
-Loops with a double contour face away from each other, each around a spot.
-A heavy ring holds a circle crossed by slanted lines.
+Two lines, dark and red, wind together into a spiral and run on to the next one.
+Loops of four thin lines face away from each other, each around a spot.
+Three rings of different width hold a circle filled with wavy slanted stripes.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -25,3 +25,4 @@ https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf
 https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0
 https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4
 https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11
+https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=9

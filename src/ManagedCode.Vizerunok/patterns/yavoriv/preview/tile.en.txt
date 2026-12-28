@@ -5,14 +5,15 @@ A toy-making school opened in Yavoriv in 1896. In the Yavoriv area the painted w
 Makers shape soft wood and paint the toy by hand.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of one motif filling the square. The drawing is a free modern interpretation of the tradition.
-Strokes in two colours line a diagonal stem, with dabs at the sides.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+A long sprig runs from corner to corner, dark dotted leaves on one side and red ones on the other. Flowers fill the free corners.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #d3202f, the main colours are #ffd23f and #fffaf0, with #fffaf0 for accents and #2b0d10 for outlines.
-Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
-Colour check in five views passed. Minimum contrast 3.01∶1, minimum OKLab distance 0.108.
+On #24573a, the main colours are #fbf4e2 and #e5b84e, with #d24f46 for accents and #0c2014 for outlines.
+Lightness adjusted for visibility #c4423a → #d24f46.
+Traditional palette · Red and green on a yellow ground, with white dots and dark leaves. The green ground comes from the painted panel of an old chest.
+Colour check in five views passed. Minimum contrast 7.23∶1, minimum OKLab distance 0.089.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school yavoriv --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

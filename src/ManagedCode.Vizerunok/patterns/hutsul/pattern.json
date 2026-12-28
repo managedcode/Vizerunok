@@ -34,9 +34,9 @@
   "lat": 48.3,
   "lon": 24.8,
   "description": {
-    "en": "The Kosmach shirt combines orange and red with darker threads.",
-    "uk": "На космацькій сорочці жовтогарячі й червоні нитки поєднано з темними.",
-    "sources": ["s4"]
+    "en": "On a shirt from the Verkhovyna area small flowers crowd a black field, the Kosmach one glows orange and red, and green leads on the one from Sokolivka.",
+    "uk": "На сорочці з Верховинщини дрібні квітки густо вкривають чорне тло, космацька вся жовтогаряча й червона, а на сорочці із Соколівки переважає зелений.",
+    "sources": ["s4", "kn26495", "kn12580"]
   },
   "history": [
     {
@@ -57,32 +57,25 @@
     "sources": ["s1", "s2", "s3", "s4"]
   },
   "colors": {
-    "en": "Orange, red, yellow, black, blue and green occur together on the Kosmach example.",
-    "uk": "На зразку з Космача поєднано жовтогарячий, червоний, жовтий, чорний, синій та зелений.",
-    "sources": ["s4"]
+    "en": "The Verkhovyna shirt sets red, green, white and yellow, with blue, violet and pink, on black. Kosmach keeps to orange, red and yellow with a little black, blue and green. Sokolivka joins green and dark cherry. We draw all three with the same five colours.",
+    "uk": "На верховинській сорочці на чорному тлі червоний, зелений, білий і жовтий, а ще синій, фіолетовий та рожевий. У Космачі переважають жовтогарячий, червоний і жовтий, є трохи чорного, синього та зеленого. У Соколівці поєднали зелений і темно-вишневий. Усі три сорочки ми малюємо тими самими п’ятьма кольорами.",
+    "sources": ["s4", "kn26495", "kn12580"]
   },
   "pen": "stitch",
   "palettes": [
     {
-      "ground": "#ffb01f",
-      "main": "#c40d24",
-      "second": "#0b8a4b",
+      "ground": "#15100f",
+      "main": "#de1f33",
+      "second": "#17a05a",
       "accent": "#ffe9c2",
-      "line": "#15100f"
-    },
-    {
-      "ground": "#c40d24",
-      "main": "#ffb01f",
-      "second": "#0b8a4b",
-      "accent": "#ffe9c2",
-      "line": "#15100f"
+      "line": "#ffb01f"
     },
     {
       "ground": "#15100f",
-      "main": "#ffb01f",
-      "second": "#c40d24",
+      "main": "#de1f33",
+      "second": "#2f6be0",
       "accent": "#ffe9c2",
-      "line": "#0b8a4b"
+      "line": "#ffb01f"
     }
   ],
   "schemeSources": ["s1", "s2", "s3", "s4"],
@@ -107,23 +100,16 @@
     {
       "ground": "#17120f",
       "main": "#d62828",
-      "second": "#f2a516",
+      "second": "#2f8f4e",
       "accent": "#f6e7c8",
-      "line": "#2f8f4e"
+      "line": "#f2a516"
     },
     {
       "ground": "#17120f",
-      "main": "#f2a516",
-      "second": "#d62828",
-      "accent": "#2f8f4e",
-      "line": "#f6e7c8"
-    },
-    {
-      "ground": "#fbf3e2",
-      "main": "#b3202a",
-      "second": "#17120f",
-      "accent": "#f2a516",
-      "line": "#2f8f4e"
+      "main": "#d62828",
+      "second": "#3f6fc4",
+      "accent": "#f6e7c8",
+      "line": "#f2a516"
     }
   ],
   "managedPalettes": [
@@ -199,18 +185,6 @@
       }
     },
     {
-      "id": "early",
-      "title": "Вбрання жіноче святкове. Гуцульщина | Музей Івана Гончара",
-      "author": null,
-      "year": null,
-      "kind": "Museum",
-      "url": "https://honchar.org.ua/collections/detail/3081",
-      "supports": {
-        "en": "An early twentieth-century Hutsul embroidered shirt forms part of the museum ensemble.",
-        "uk": "До музейного строю входить гуцульська вишита сорочка початку двадцятого століття."
-      }
-    },
-    {
       "id": "paper",
       "kind": "Article",
       "title": "Л. Собуцька · Збірка Володимира Шухевича",
@@ -223,15 +197,27 @@
       }
     },
     {
-      "id": "object2",
-      "kind": "Book",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-444 · с. 14",
+      "id": "kn26495",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-26495",
       "author": null,
       "year": null,
-      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_444.pdf#page=14",
+      "kind": "Museum",
+      "url": "https://honchar.org.ua/collections/detail/3955",
       "supports": {
-        "en": "Woman’s shoulder inset, red and green pair",
-        "uk": "Уставка жіночої сорочки, червона й зелена фігури"
+        "en": "Woman’s shirt from Verkhovyna raion: inset, borders and front opening",
+        "uk": "Жіноча сорочка з Верховинського району: уставка, смуги й пазуха"
+      }
+    },
+    {
+      "id": "kn12580",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-12580",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://honchar.org.ua/collections/detail/2501",
+      "supports": {
+        "en": "Early 20th-century woman’s shirt from Sokolivka",
+        "uk": "Жіноча сорочка початку ХХ століття із Соколівки"
       }
     }
   ]

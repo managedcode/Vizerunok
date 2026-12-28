@@ -1,19 +1,19 @@
 “Lviv” · Bubnivka ceramics
 Historical pattern · Bubnivka, Haisyn raion, Vinnytsia oblast
 
-Brothers Yakym and Yakiv Herasymenko made Bubnivka bowls famous far beyond the village. In 1935 they worked in Kyiv.
+Brothers Yakym and Yakiv Herasymenko made Bubnivka bowls famous far beyond the village. In 1935 they worked in Kyiv. The Honchar Museum keeps Bubnivka bowls made in the first half of the 20th century. Three of the motifs follow them.
 In the Ukrinform account the potter draws in coloured slip with a horn and quill, then pulls lines through the wet slip.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-A lyre-shaped flower, similar to a tulip.
-A recurring element of painted decoration.
+Vylohy (lyre-shaped flowers). A lyre-shaped flower with curled ends. A feathered leaf stands inside, berries above it.
+A round flower of coloured drops pulled into curls with a thorn. Rows of dots and dark sprigs surround it.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #fff3dc, the main colours are #4f8a4c and #f2b01e, with #e07a4a for accents and #4a1d10 for outlines.
-Traditional palette · Cream, green and dark brown marks on reddish clay.
-Colour check in five views passed. Minimum contrast 12.45∶1, minimum OKLab distance 0.278.
+On #7a3422, the main colours are #f7e9ca and #86b268, with #e2b04a for accents and #130604 for outlines.
+Traditional palette · Cream, green and dark brown slip on red-brown clay. The ochre and the exact screen shades are our choice.
+Colour check in five views passed. Minimum contrast 6.92∶1, minimum OKLab distance 0.206.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school bubnivka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -26,3 +26,4 @@ https://vue.gov.ua/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_
 https://esu.com.ua/article-29186
 https://honchar.org.ua/collections/detail/2217
 https://honchar.org.ua/collections/detail/1898
+https://honchar.org.ua/collections/detail/2205

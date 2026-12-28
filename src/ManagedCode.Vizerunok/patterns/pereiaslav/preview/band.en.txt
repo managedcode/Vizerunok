@@ -6,15 +6,15 @@ Plain weave with a pattern picked up by hand. In Pereiaslav people said the clot
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Four stepped petals set crosswise with a small square in the middle.
-Stem with two raised branches, small rosettes at their ends, a lozenge on the stem and two small crosses below.
-Bubny (diamonds). Lozenge built of small blocks with five openings.
+Rozha (rose). Eight-petalled rosettes take turns with small stars framed by short bars and slanting leaves.
+Stepped branches cross into lozenges. Each holds a rosette on a stem or a small star, with slanting leaves around them.
+Bubny (diamonds). Two rows of stepped lozenges linked by small steps, under a band of red stripes.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #f6e8cd, the main colours are #c9301c and #c9301c, with #c9301c for accents and #8f1a12 for outlines.
 Traditional palette · One red on cream cloth. Where the threads lie densely, it looks darker.
-Colour check in five views passed. Minimum contrast 3.78∶1, minimum OKLab distance 0.380.
+Colour check in five views passed. Minimum contrast 3.78∶1, minimum OKLab distance 0.110.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school pereiaslav --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

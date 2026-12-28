@@ -34,61 +34,31 @@
   "lat": 49.6,
   "lon": 34.1,
   "description": {
-    "en": "Onion skins were among the dyes used for the yarn.",
-    "uk": "Нитки для килимів фарбували, зокрема, цибулинням.",
-    "sources": ["s1", "s2"]
+    "en": "Slender green stems carry round, bell-shaped and fan-shaped flowers. Blossoms of red, gold and cream stand out on a dark ground, with small leaves and buds between them.",
+    "uk": "На тонких зелених стеблах розквітають круглі, чашоподібні та віялоподібні квіти. Червоні, золотисті й кремові, вони світяться на темному тлі, а між ними дрібне листя та пуп’янки.",
+    "sources": ["s1", "s2field", "s2basket"]
   },
-  "history": [
-    {
-      "year": 2018,
-      "en": "Reshetylivka carpets with plant motifs joined the national heritage list in 2018.",
-      "uk": "У 2018 році традицію ткання решетилівських килимів із рослинними узорами внесли до Національного переліку нематеріальної культурної спадщини.",
-      "sources": ["s4", "s5"]
-    }
-  ],
+  "history": [{"year": null, "en": "In the 1930s the Reshetylivka workshop wove a nearly square carpet after a folk model, with a basket of flowers in the middle and smaller flowers around it. Another Reshetylivka carpet, with motifs set in clear rows, was made for the 1936 exhibition of Ukrainian folk art.", "uk": "У 1930-х роках решетилівська артіль виткала за народним зразком майже квадратний килим: посередині кошик із квітами, довкола дрібніші квіти. Ще один решетилівський килим, із чіткими рядами мотивів, виткали до Виставки українського народного мистецтва 1936 року.", "sources": ["s2rows", "s2basket"]}, {"year": 2018, "en": "Reshetylivka carpets with plant motifs joined the national heritage list in 2018.", "uk": "У 2018 році традицію ткання решетилівських килимів із рослинними узорами внесли до Національного переліку нематеріальної культурної спадщини.", "sources": ["s4", "s5"]}],
   "technique": {
     "en": "Poltava weavers use kruhliannia, a comb weaving technique, for curving plant designs.",
     "uk": "Для рослинних узорів із плавними лініями полтавські ткалі використовують гребінкову техніку кругляння.",
     "sources": ["s1", "s2"]
   },
   "usage": {
-    "en": "Weavers fill wool carpets with plant motifs.",
-    "uk": "Рослинними мотивами заповнюють поле вовняного килима.",
-    "sources": ["s1", "s2"]
+    "en": "The flowers fill the field of a wool carpet. A garland often runs round the border.",
+    "uk": "Квітами заповнюють поле вовняного килима. Каймою часто біжить гірлянда.",
+    "sources": ["s1", "s2basket"]
   },
   "colors": {
-    "en": "Soft tones of golden yellow, grey-green, pale blue and pink in Poltava carpets. Old dyes were natural: onion skins, cochineal, oak galls, alder bark.",
-    "uk": "У полтавських килимах м’які золотаво-жовті, сіро-зелені, ніжно-сині та рожеві тони. Давні барвники були природними: лушпиння цибулі, кошеніль, дубові горішки, кора вільхи.",
-    "sources": ["s1", "s2"]
+    "en": "Dark brown or black grounds go with red, golden ochre, blue, green and white. Golden yellow and pale blue grounds are known too, and Reshetylivka carpets are often soft and light. Some have pink, which we left out. The shades are our choice and stronger than on many carpets.",
+    "uk": "До темно-коричневого або чорного тла добирали червоний, золотаво-вохристий, синій, зелений і білий. Відоме й золотисто-жовте та блакитне тло, а решетилівські килими часто м’які й світлі. На деяких є рожевий, ми його не взяли. Відтінки дібрали самі, вони густіші, ніж на багатьох килимах.",
+    "sources": ["s2color"]
   },
   "pen": "weave",
-  "palettes": [
-    {
-      "ground": "#1b1f52",
-      "main": "#ff5a7a",
-      "second": "#ffc02e",
-      "accent": "#fff0d2",
-      "line": "#3fae6b"
-    },
-    {
-      "ground": "#ff8fa0",
-      "main": "#b30d2c",
-      "second": "#fff0d2",
-      "accent": "#ffc02e",
-      "line": "#1b1f52"
-    },
-    {
-      "ground": "#136b45",
-      "main": "#ffc02e",
-      "second": "#ff8fa0",
-      "accent": "#fff0d2",
-      "line": "#1b1f52"
-    }
-  ],
-  "schemeSources": ["s1", "s2"],
-  "schemes": ["Medallion"],
+  "palettes": [{"ground": "#1a0f0d", "main": "#de4b2b", "second": "#efb845", "accent": "#fbf1dc", "line": "#90ae64"}, {"ground": "#e0aa44", "main": "#8f1f18", "second": "#182c50", "accent": "#fff8e6", "line": "#5d7836"}, {"ground": "#1b3a5e", "main": "#f0b745", "second": "#cf4a30", "accent": "#fdf3dc", "line": "#9cbc76"}],
+  "schemeSources": ["s2rows", "s2field"],
+  "schemes": ["Axis", "Repeat"],
   "layout": {
-    "central": [0, 2],
     "woven": true
   },
   "acceptance": {
@@ -104,66 +74,5 @@
       "sources": ["s2"]
     }
   },
-  "sources": [
-    {
-      "id": "s1",
-      "title": "Kilim weaving (Internet Encyclopedia of Ukraine)",
-      "author": null,
-      "year": null,
-      "kind": "Encyclopedia",
-      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm",
-      "supports": {
-        "en": "Historical and regional context",
-        "uk": "Історичний і регіональний контекст"
-      }
-    },
-    {
-      "id": "s2",
-      "title": "Є. Харковина. Мистецтво килимарства Полтавщини XVIII – початку XXI століть в художній культурі України (dissertation)",
-      "author": "Є. Харковина",
-      "year": null,
-      "kind": "Article",
-      "url": "https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf",
-      "supports": {
-        "en": "Regional history and technique",
-        "uk": "Історія й техніка в регіоні"
-      }
-    },
-    {
-      "id": "s4",
-      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
-      "author": "Міністерство культури України",
-      "year": 2024,
-      "kind": "Register",
-      "url": "https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3",
-      "supports": {
-        "en": "Heritage listing, p. 3 (2024)",
-        "uk": "Внесення до переліку спадщини, с. 3 (2024)"
-      }
-    },
-    {
-      "id": "s5",
-      "title": "Національний перелік елементів нематеріальної культурної спадщини України",
-      "author": "Міністерство культури України",
-      "year": 2026,
-      "kind": "Register",
-      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=3",
-      "supports": {
-        "en": "Heritage listing, p. 3 (2026)",
-        "uk": "Внесення до переліку спадщини, с. 3 (2026)"
-      }
-    },
-    {
-      "id": "wiki",
-      "kind": "Wikipedia",
-      "title": "Решетилівське килимарство (Wikipedia)",
-      "author": null,
-      "year": null,
-      "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B5_%D0%BA%D0%B8%D0%BB%D0%B8%D0%BC%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE",
-      "supports": {
-        "en": "Further reading",
-        "uk": "Для додаткового читання"
-      }
-    }
-  ]
+  "sources": [{"id": "s1", "title": "Kilim weaving (Internet Encyclopedia of Ukraine)", "author": null, "year": null, "kind": "Encyclopedia", "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm", "supports": {"en": "Historical and regional context", "uk": "Історичний і регіональний контекст"}}, {"id": "s2", "title": "Є. Харковина. Мистецтво килимарства Полтавщини XVIII – початку XXI століть в художній культурі України (dissertation)", "author": "Є. Харковина", "year": null, "kind": "Article", "url": "https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf", "supports": {"en": "Regional history and technique", "uk": "Історія й техніка в регіоні"}}, {"id": "s2rows", "kind": "Article", "title": "Є. Харковина. Мистецтво килимарства Полтавщини (dissertation), PDF 189", "author": "Є. Харковина", "year": null, "url": "https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf#page=189", "supports": {"en": "Motifs in rows and in staggered order, the Reshetylivka carpet of 1936", "uk": "Мотиви рядами й у шаховому порядку, решетилівський килим 1936 року"}}, {"id": "s2field", "kind": "Article", "title": "Є. Харковина. Мистецтво килимарства Полтавщини (dissertation), PDF 190", "author": "Є. Харковина", "year": null, "url": "https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf#page=190", "supports": {"en": "Great flowers in the middle column with small sprigs around", "uk": "Великі квіти в середній колоні та дрібні гілочки навколо"}}, {"id": "s2basket", "kind": "Article", "title": "Є. Харковина. Мистецтво килимарства Полтавщини (dissertation), PDF 191", "author": "Є. Харковина", "year": null, "url": "https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf#page=191", "supports": {"en": "Flowers in a basket, carpets that recall the tree of life, garland in the border", "uk": "Квіти в кошику, килими, що нагадують дерево життя, гірлянда в каймі"}}, {"id": "s2color", "kind": "Article", "title": "Є. Харковина. Мистецтво килимарства Полтавщини (dissertation), PDF 192", "author": "Є. Харковина", "year": null, "url": "https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf#page=192", "supports": {"en": "Colours of the grounds and of the patterns", "uk": "Кольори тла й узору"}}, {"id": "s4", "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)", "author": "Міністерство культури України", "year": 2024, "kind": "Register", "url": "https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3", "supports": {"en": "Heritage listing, p. 3 (2024)", "uk": "Внесення до переліку спадщини, с. 3 (2024)"}}, {"id": "s5", "title": "Національний перелік елементів нематеріальної культурної спадщини України", "author": "Міністерство культури України", "year": 2026, "kind": "Register", "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=3", "supports": {"en": "Heritage listing, p. 3 (2026)", "uk": "Внесення до переліку спадщини, с. 3 (2026)"}}, {"id": "wiki", "kind": "Wikipedia", "title": "Решетилівське килимарство (Wikipedia)", "author": null, "year": null, "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B5_%D0%BA%D0%B8%D0%BB%D0%B8%D0%BC%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE", "supports": {"en": "Further reading", "uk": "Для додаткового читання"}}]
 }

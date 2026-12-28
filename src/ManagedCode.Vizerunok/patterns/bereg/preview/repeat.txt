@@ -6,14 +6,14 @@
 
 Школу обрано вручну. Від імені залежать деталі композиції.
 Композиція — сітка з 4 × 4 клітинок, сусідні клітинки попарно віддзеркалено. Це вільна сучасна інтерпретація традиції.
-«Тюльпан». Над двома листками здіймаються три східчасті пелюстки.
-«Жолудь». З-під широкої шапочки визирає загострений жолудь.
+Чотири серця з квітами всередині складають квадратну розету, у кути спрямоване розсічене листя.
+Квіти з вісьмома обведеними пелюстками чергуються з дрібними ромбічними між двома ланцюжками з петель.
 
 Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
 Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
-Тло #fff8ed, основні барви #d41432 і #1148a2, акцент #fff8ed, контур #d41432.
-Традиційні барви · За даними музею, найдавніше поєднання — червоний із синім. У ХІХ–ХХ століттях поширилося поєднання червоного з чорним.
-Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4,18∶1, найменша відстань в OKLab — 0,109.
+Тло #fbf6ea, основні барви #b8202c і #1d3f86, акцент #b8202c, контур #1d3f86.
+Традиційні барви · За даними музею, найдавніше поєднання — червоний із синім. У ХІХ–ХХ століттях поширилося поєднання червоного з чорним. Відтінки дібрали самі.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,04∶1, найменша відстань в OKLab — 0,104.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
 vizerunok generate --school bereg --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
@@ -22,4 +22,6 @@ vizerunok generate --school bereg --scheme repeat --grid 4 --variety 2 --arrange
 https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/
 https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32
 https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/
+https://kmmi.org.ua/cikkek/hirek/hungarikumma-valt-a-beregi-keresztszemes-himzes-de-mi-lesz-a-szottes-sorsa
+https://nagyberegiskola.freewb.hu/virtualis-latogatas-az-iskola-neprajzi-muzeumaban/
 https://en.wikipedia.org/wiki/Bereg_cross_stitch

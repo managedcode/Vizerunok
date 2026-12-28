@@ -5,7 +5,9 @@
   "pen": "stitch",
   "schemes": ["Bands", "Repeat"],
   "schemeSources": ["item", "detail"],
-  "layout": {},
+  "layout": {
+    "central": [0, 2]
+  },
   "palettes": [
     {
       "ground": "#fffaf4",
@@ -59,8 +61,8 @@
     "sources": ["item"]
   },
   "description": {
-    "en": "Pairs of branches change from red to blue along a single stem.",
-    "uk": "На одному стеблі пари червоних гілок чергуються із синіми.",
+    "en": "Pairs of branches change from red to blue along a single stem. Above them, two bands with red flowers and blue leaves cross the sleeve.",
+    "uk": "На одному стеблі пари червоних гілок чергуються із синіми. Вище рукав перетинають дві смуги з червоними квітками й синім листям.",
     "sources": ["item", "detail"]
   },
   "technique": {

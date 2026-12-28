@@ -6,12 +6,12 @@ Stitches are laid over small pleats of gathered cloth, so the seam holds the ple
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Kryvulka (zigzag). A broken zigzag line, the base of most patterns on pleats.
+Upright bands from a sleeve. White-hearted diamonds stand in dark nested frames between dotted zigzag lines, and branching teeth run out over the cloth.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #fff8ea, the main colours are #1546b8 and #d8102a, with #ffb81c for accents and #15100f for outlines.
-Traditional palette · Mostly red, often with blue or black.
-Colour check in five views passed. Minimum contrast 6.34∶1, minimum OKLab distance 0.413.
+Traditional palette · Mostly red, often with blue or black. The two older photos are black and white, so there we chose the shades ourselves.
+Colour check in five views passed. Minimum contrast 6.34∶1, minimum OKLab distance 0.248.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school boiko --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -19,5 +19,7 @@ vizerunok generate --school boiko --shape tile --style abstract --roundness 0 --
 Sources
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
 https://nz.lviv.ua/archiv/2009-5-6/25.pdf
+https://nz.lviv.ua/archiv/2009-5-6/25.pdf#page=3
+https://nz.lviv.ua/archiv/2009-5-6/25.pdf#page=4
 https://honchar.org.ua/collections/detail/3297
 https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9%D0%BA%D0%B8

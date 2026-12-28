@@ -6,11 +6,11 @@ Weaving and counted running and filling stitches decorated shirts. Cross-stitch 
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Volynska zvizda, the Volyn star. An eight-pointed star, also called "vitriak" (windmill).
+Red flowers and black four-part figures alternate over the shirt front. Pairs of red stitches join the flowers aslant.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #15100f, the main colours are #ffffff and #d8102a, with #ffb81c for accents and #ffffff for outlines.
-Traditional palette · Mainly red, often with black.
+Traditional palette · Mainly red, often with black. The photo of the 1912 cuff has faded, so its colours here are our choice.
 Colour check in five views passed. Minimum contrast 18.82∶1, minimum OKLab distance 0.269.
 
 To draw this again, use Vizerunok 0.8.0.

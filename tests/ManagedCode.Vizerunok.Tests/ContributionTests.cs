@@ -66,13 +66,13 @@ public sealed class ContributionTests : IDisposable
     }
 
     [Test]
-    public async Task PolissiaUsesSolidRedOnWhiteWithDarkDetails()
+    public async Task PolissiaUsesSolidRedOnWhiteWithDarkAndBlueDetails()
     {
         foreach (var paint in Schools.Get("polissia").Art.Palettes)
         {
             await Assert.That(paint.Ground).IsEqualTo("#ffffff");
             await Assert.That(paint.Main).IsEqualTo("#b21026");
-            await Assert.That(paint.Accent).IsEqualTo(paint.Main);
+            await Assert.That(paint.Accent).IsEqualTo("#7f93c9");
             await Assert.That(paint.Second is "#171512" or "#143666").IsTrue();
             await Assert.That(paint.Line).IsEqualTo(paint.Second);
         }

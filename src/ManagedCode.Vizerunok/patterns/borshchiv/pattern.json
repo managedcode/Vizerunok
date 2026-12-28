@@ -34,9 +34,9 @@
   "lat": 48.8,
   "lon": 26.0,
   "description": {
-    "en": "Small touches of color break up the black stitching.",
-    "uk": "Вишивали переважно чорним, кольорових ниток додавали небагато.",
-    "sources": ["object1", "museum", "s1", "s4"]
+    "en": "Black wool covers the sleeves almost without gaps. Small red, blue, yellow and white touches light up inside it, sometimes sewn in glass beads.",
+    "uk": "Чорна вовна майже суцільно вкриває рукави. У ній світяться дрібні червоні, сині, жовті й білі вкраплення, часом із бісеру.",
+    "sources": ["beads", "black", "museum", "s4"]
   },
   "history": [
     {
@@ -44,49 +44,48 @@
       "en": "The Borshchiv museum collection includes a late 19th-century shirt from Horoshova, according to Radio Svoboda.",
       "uk": "За повідомленням Радіо Свобода, у Борщівському музеї зберігають сорочку з Горошової кінця ХІХ століття.",
       "sources": ["collection"]
+    },
+    {
+      "year": null,
+      "en": "The Ivan Honchar Museum keeps two shirts from the Borshchiv community, one of the early and one of the first half of the 20th century. The sleeves of both are thickly embroidered in black.",
+      "uk": "Музей Івана Гончара зберігає дві сорочки з Борщівської громади: початку й першої половини ХХ століття. Рукави обох густо вишиті чорним.",
+      "sources": ["black", "beads"]
     }
   ],
   "technique": {
-    "en": "The Ternopil museum describes dense wool embroidery and the raised stitch verkhoplut.",
-    "uk": "У Тернопільському музеї розповідають про густу вишивку вовною й рельєфний шов верхоплут.",
-    "sources": ["museum", "s4"]
+    "en": "Counted wool stitches lie side by side and hide the cloth: cross-stitch, satin stitch, nyz and the raised verkhoplut. Glass beads were sewn on top.",
+    "uk": "Лічильні шви вовною лягають щільно й закривають полотно: хрестик, гладь, низь і рельєфний верхоплут. Поверх пришивали скляний бісер.",
+    "sources": ["museum", "s4", "beads", "black"]
   },
   "usage": {
-    "en": "Museum staff describe sleeves densely embroidered in dark wool.",
-    "uk": "Музейники описують рукави, густо вишиті темною вовною.",
-    "sources": ["museum"]
+    "en": "The sleeve is embroidered from the shoulder down: a wide band on top, rows of flowers or slanting stripes below. Narrow strips run along the front.",
+    "uk": "Рукав вишивали від плеча: угорі широка смуга, нижче ряди квіток або скісні смуги. Уздовж пазухи йдуть вузькі смужки.",
+    "sources": ["beads", "black", "museum"]
   },
   "colors": {
-    "en": "Black predominates on many shirts. Accents include cherry red, brown, blue, violet and yellow.",
-    "uk": "На багатьох сорочках переважає чорний. Трапляються вкраплення вишневого, коричневого, синього, фіолетового й жовтого.",
-    "sources": ["object1", "museum", "s1", "s4"]
+    "en": "Black predominates. Accents are red, cherry, blue, yellow, white, green, violet and brown. Our blue, yellow and white follow the beads.",
+    "uk": "Переважає чорний. Вкраплення червоні, вишневі, сині, жовті, білі, зелені, фіолетові й коричневі. Наші синій, жовтий і білий узято з бісеру.",
+    "sources": ["object1", "museum", "s1", "s4", "beads"]
   },
   "pen": "stitch",
   "palettes": [
     {
-      "ground": "#15100f",
-      "main": "#d9102b",
-      "second": "#fff0d9",
-      "accent": "#ffb000",
-      "line": "#fff0d9"
+      "ground": "#f7efe0",
+      "main": "#17130f",
+      "second": "#c8102e",
+      "accent": "#f2b01e",
+      "line": "#4b7fe8"
     },
     {
-      "ground": "#15100f",
-      "main": "#ffb000",
-      "second": "#d9102b",
-      "accent": "#fff0d9",
-      "line": "#fff0d9"
-    },
-    {
-      "ground": "#d9102b",
-      "main": "#15100f",
-      "second": "#15100f",
-      "accent": "#ffb000",
-      "line": "#fff0d9"
+      "ground": "#f7efe0",
+      "main": "#17130f",
+      "second": "#8a1538",
+      "accent": "#f2b01e",
+      "line": "#6b3fa0"
     }
   ],
-  "schemeSources": ["object1", "object3", "museum"],
-  "schemes": ["Bands"],
+  "schemeSources": ["object1", "object3", "beads", "black"],
+  "schemes": ["Bands", "Repeat"],
   "layout": {
     "central": [1]
   },
@@ -105,25 +104,18 @@
   },
   "naturalPalettes": [
     {
-      "ground": "#17151a",
-      "main": "#f3ead7",
+      "ground": "#f7efe0",
+      "main": "#17130f",
       "second": "#c8102e",
       "accent": "#f2b01e",
-      "line": "#f3ead7"
+      "line": "#4b7fe8"
     },
     {
-      "ground": "#17151a",
-      "main": "#d62828",
-      "second": "#f2a516",
-      "accent": "#f3ead7",
-      "line": "#f3ead7"
-    },
-    {
-      "ground": "#fbf3e2",
-      "main": "#17151a",
-      "second": "#8f1d2c",
-      "accent": "#e7a72b",
-      "line": "#17151a"
+      "ground": "#f7efe0",
+      "main": "#17130f",
+      "second": "#8a1538",
+      "accent": "#f2b01e",
+      "line": "#6b3fa0"
     }
   ],
   "sources": [
@@ -209,6 +201,42 @@
       "supports": {
         "en": "Borshchiv communities, entry 024, p. 7 (2024)",
         "uk": "Громади Борщівщини, запис 024, с. 7 (2024)"
+      }
+    },
+    {
+      "id": "beads",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · Сорочка вишита дитяча · КН-18020",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/1728",
+      "supports": {
+        "en": "Child’s shirt, first half of the 20th century: black wool with coloured beads",
+        "uk": "Дитяча сорочка, перша половина ХХ ст.: чорна вовна з кольоровим бісером"
+      }
+    },
+    {
+      "id": "black",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · Сорочка вишита дитяча · КН-18021",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/1656",
+      "supports": {
+        "en": "Child’s shirt, early 20th century: sleeves with black flowers",
+        "uk": "Дитяча сорочка, початок ХХ ст.: рукави з чорними квітками"
+      }
+    },
+    {
+      "id": "man",
+      "kind": "Museum",
+      "title": "museum-digital · Відкрита скриня · Сорочка чоловіча КВС0762",
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2581",
+      "supports": {
+        "en": "Man’s shirt, Borshchiv district, about 1901–1915: cuffs and shirtfront",
+        "uk": "Чоловіча сорочка, Борщівський район, близько 1901–1915 років: манжети й пазуха"
       }
     }
   ]

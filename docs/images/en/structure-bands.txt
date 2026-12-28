@@ -6,15 +6,15 @@ Nyz or nyzynka is worked from the reverse, usually over an odd number of threads
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Our version of a counted shoulder field.
-Woman’s shoulder inset, pale blue figure.
-A zigzag in our drawing.
+Bands from the edge of a shoulder inset. Ringed and four-petalled flowers take turns between red lines, half medallions swell on both sides, and dark teeth bite into the linen.
+A shoulder inset with a green speckled net. A small flower sits in each window, a dashed cord runs above and below, and hooked teeth in red and green finish the edges.
+Fourteen dark squares with white centres surround a small flower. Everything lies on orange; a dashed line and a narrow band of crosslets close the edge.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #c40d24, the main colours are #ffc26a and #289959, with #ffe9c2 for accents and #15100f for outlines.
-Lightness adjusted for visibility #ffb01f → #ffc26a, #0b8a4b → #289959.
-Traditional palette · Orange, red, yellow, black, blue and green occur together on the Kosmach example.
-Colour check in five views passed. Minimum contrast 3.10∶1, minimum OKLab distance 0.083.
+On #15100f, the main colours are #e92e3c and #205bcf, with #ffe9c2 for accents and #ffb01f for outlines.
+Lightness adjusted for visibility #de1f33 → #e92e3c, #2f6be0 → #205bcf.
+Traditional palette · The Verkhovyna shirt sets red, green, white and yellow, with blue, violet and pink, on black. Kosmach keeps to orange, red and yellow with a little black, blue and green. Sokolivka joins green and dark cherry. We draw all three with the same five colours.
+Colour check in five views passed. Minimum contrast 3.05∶1, minimum OKLab distance 0.084.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school hutsul --scheme bands --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -24,6 +24,6 @@ https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n15
 https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C
 https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82
 https://kyiv.ua.museum-digital.org/object/3073
-https://honchar.org.ua/collections/detail/3081
 https://nz.lviv.ua/archiv/2025-4/9.pdf
-https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_444.pdf#page=14
+https://honchar.org.ua/collections/detail/3955
+https://honchar.org.ua/collections/detail/2501

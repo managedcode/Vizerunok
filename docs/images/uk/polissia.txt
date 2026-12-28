@@ -1,17 +1,17 @@
 «Київ» · Поліська вишивка
 Історичний візерунок · Полісся: північ Рівненської, Волинської, Житомирської та Київської областей (приклад: Сарни, Рівненська область)
 
-Лічені стібки нагадують тканий узор.
+Сорочка з Глинного походить з кінця ХІХ століття, а сорочка з Кисоричів — з першої половини ХХ.
 Вишиваючи заволіканням, майстриня лічить нитки полотна й протягує між ними голку з червоною ниткою.
 
 Школу обрано вручну. Від імені залежать деталі композиції.
 Композиція — один квадрат. Це вільна сучасна інтерпретація традиції.
-Жіноча сорочка, верхня фігура уставки.
+Восьмипелюсткова зірка із синім хрестом лежить у зубчастому ромбі. Між ромбами стоять менші зірки.
 
 Стиль абстрактний. Округлість — 0, спокій — 0. Палітра традиційна.
-Тло #ffffff, основні барви #b21026 і #171512, акцент #b21026, контур #171512.
-Традиційні барви · Червоний на білому, інколи з тонкою чорною або синьою смугою.
-Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,90∶1, найменша відстань в OKLab — 0,505.
+Тло #ffffff, основні барви #b21026 і #171512, акцент #7f93c9, контур #171512.
+Традиційні барви · Червоний на білому з тонкими чорними або блакитними лініями.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,90∶1, найменша відстань в OKLab — 0,203.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
 vizerunok generate --school polissia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
@@ -20,4 +20,5 @@ vizerunok generate --school polissia --shape tile --style abstract --roundness 0
 https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F
 https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274
 https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163
-https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf#page=9
+https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf
+https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_21988.pdf

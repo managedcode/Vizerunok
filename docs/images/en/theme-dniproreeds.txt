@@ -6,15 +6,15 @@ Makers shape soft wood and paint the toy by hand.
 
 Each historical school gets a score based on its key and the name. The highest score wins.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Strokes in two colours line a diagonal stem, with dabs at the sides.
-Sonechko (little sun). Radio Svoboda describes little suns on the toys.
-Kolko (ring). The ZAXID report uses this word for a ring with short strokes around its edge.
+A long sprig runs from corner to corner, dark dotted leaves on one side and red ones on the other. Flowers fill the free corners.
+Sonechko (little sun). A solid red circle inside the rings, with a white flower on it. Pointed rays with white dots spread round it.
+Kolko (ring). Rings one inside another with rows of short red and green strokes. A small flower sits in the middle, dotted petals round it.
 
 The style is abstract, with roundness 0 and calm 0. The palette is Dnipro Reeds.
 Dry reeds trace gold lines across the green shallows of the Dnipro.
 On #9ed5bc, the main colours are #074242 and #d08a34, with #427e77 for accents and #021924 for outlines.
-Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
-Colour check in five views passed. Minimum contrast 6.60∶1, minimum OKLab distance 0.145.
+Traditional palette · Red and green on a yellow ground, with white dots and dark leaves. The green ground comes from the painted panel of an old chest.
+Colour check in five views passed. Minimum contrast 6.60∶1, minimum OKLab distance 0.124.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --scheme bands --grid 1 --variety 3 --shape card --style abstract --roundness 0 --calm 0 --theme dnipro-reeds --language english -- 'Lviv'

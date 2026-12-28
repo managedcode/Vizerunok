@@ -6,7 +6,7 @@
 
 Школу обрано вручну. Від імені залежать деталі композиції.
 Композиція — один квадрат. Це вільна сучасна інтерпретація традиції.
-Зигзаги лягають рівними рядами.
+«Повна рожа». Зірка з восьми розділених пелюсток із хрестиком посередині. По кутах ромби із зубчиками.
 
 Стиль абстрактний. Округлість — 0, спокій — 0. Палітра традиційна.
 Тло #ffffff, основні барви #e0102a і #e0102a, акцент #e0102a, контур #e0102a.
@@ -21,3 +21,4 @@ https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D
 https://museum.kh.ua/doslidzhennia/publikatsii/804/
 https://cnt.sumy.ua/wp-content/uploads/krolevetski-rushnyky-2018-trytoriia.pdf
 https://honchar.org.ua/collections/detail/1861
+https://honchar.org.ua/collections/detail/2448

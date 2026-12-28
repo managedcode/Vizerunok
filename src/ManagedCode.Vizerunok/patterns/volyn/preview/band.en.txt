@@ -6,13 +6,14 @@ Weaving and counted running and filling stitches decorated shirts. Cross-stitch 
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Rozha (eight-petalled flower). A flower with eight petals.
-Man’s shirt, red figure on the chest.
+Red flowers and black four-part figures alternate over the shirt front. Pairs of red stitches join the flowers aslant.
+The collar of the same shirt. Slanting lines of black and red stitches alternate with chains of small red squares under a toothed edge.
+Volynska zvizda (Volyn star). Red eight-pointed stars grow into one another down the band. White eyes with dark cores part them; tulip buds and narrow star bands run at the sides.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #ffffff, the main colours are #c8102e and #17151a, with #c8102e for accents and #17151a for outlines.
-Traditional palette · Mainly red, often with black.
+Traditional palette · Mainly red, often with black. The photo of the 1912 cuff has faded, so its colours here are our choice.
 Colour check in five views passed. Minimum contrast 4.88∶1, minimum OKLab distance 0.225.
 
 To draw this again, use Vizerunok 0.8.0.

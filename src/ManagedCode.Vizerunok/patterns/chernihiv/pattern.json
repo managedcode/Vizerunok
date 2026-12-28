@@ -34,9 +34,9 @@
   "lat": 51.5,
   "lon": 31.3,
   "description": {
-    "en": "Stitch around tiny squares, then cut out their centers to let light through.",
-    "uk": "Маленькі квадрати обшивають і вирізають, щоб узор став ажурним.",
-    "sources": ["s1"]
+    "en": "Red and black petals, stars and roses cover the shoulders and sleeves of shirts.",
+    "uk": "Червоно-чорні пелюстки, зірки й рожі вкривають плечі та рукави сорочок.",
+    "sources": ["object1", "object2", "object3"]
   },
   "history": [
     {
@@ -53,19 +53,19 @@
     }
   ],
   "technique": {
-    "en": "Counted satin stitch in white thread combined with cutwork: small squares are edged with thread and the cloth inside them is cut away.",
-    "uk": "Лічильна гладь білою ниткою в поєднанні з вирізуванням: дрібні квадрати обшивають, а полотно всередині вирізають.",
-    "sources": ["s1"]
+    "en": "Slanted satin stitch fills the petals, backstitch outlines them in black or red, and crosses build the roses.",
+    "uk": "Косою гладдю заповнюють пелюстки, штапівкою обводять їх чорним або червоним, а рожі складають із хрестиків.",
+    "sources": ["object2", "object3"]
   },
   "usage": {
-    "en": "Cutwork leaves small openings in embroidered shirts.",
-    "uk": "Вирізування утворює ажурні віконця на вишитих сорочках.",
-    "sources": ["s1"]
+    "en": "Dense bands lie on the shoulders, single flowers are scattered over the sleeves, and a border runs along the hem.",
+    "uk": "На плечах лежать щільні смуги, по рукавах розсіяні окремі квітки, а подолом тягнеться облямівка.",
+    "sources": ["object2", "object3"]
   },
   "colors": {
-    "en": "White on white is most common; the thread could have a grey, bluish or brown tint, and white was also combined with red.",
-    "uk": "Найпоширеніше біле по білому; нитка могла мати сірий, голубуватий або коричневий відтінок, а білий також поєднували з червоним.",
-    "sources": ["s1"]
+    "en": "These shirts are red and black on white. White on white with cutwork is also common in the region.",
+    "uk": "Ці сорочки вишиті червоним і чорним по білому. На Чернігівщині поширене й біле по білому з вирізуванням.",
+    "sources": ["object2", "object3", "s1"]
   },
   "pen": "stitch",
   "palettes": [
@@ -75,19 +75,12 @@
       "second": "#1d1824",
       "accent": "#b22539",
       "line": "#1d1824"
-    },
-    {
-      "ground": "#ffffff",
-      "main": "#244c79",
-      "second": "#182331",
-      "accent": "#244c79",
-      "line": "#182331"
     }
   ],
-  "schemeSources": ["s1"],
+  "schemeSources": ["object2", "object3"],
   "schemes": ["Bands", "Repeat"],
   "layout": {
-    "central": [0, 1, 2],
+    "central": [0, 2],
     "woven": true
   },
   "acceptance": {
@@ -143,13 +136,37 @@
     {
       "id": "object1",
       "kind": "Book",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-12105 · с. 9",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-12105",
       "author": null,
       "year": null,
-      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_12105.pdf#page=9",
+      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_12105.pdf",
       "supports": {
-        "en": "Woman’s sleeve, upper band",
-        "uk": "Рукав жіночої сорочки, верхня смуга"
+        "en": "Woman’s shirt from Smiach: shoulder band and sleeve, pp. 7–11",
+        "uk": "Жіноча сорочка, село Смяч: смуга уставки й рукав, с. 7–11"
+      }
+    },
+    {
+      "id": "object2",
+      "kind": "Book",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-366",
+      "author": null,
+      "year": null,
+      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_366.pdf",
+      "supports": {
+        "en": "Woman’s shirt from Baturyn: shoulder net and sleeve flowers, pp. 7–14",
+        "uk": "Жіноча сорочка з Батурина: сітка уставки та квітки рукава, с. 7–14"
+      }
+    },
+    {
+      "id": "object3",
+      "kind": "Book",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-21318",
+      "author": null,
+      "year": null,
+      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_21318.pdf",
+      "supports": {
+        "en": "Girl’s shirt from Chornotychi: star flowers and rose border, pp. 7–15",
+        "uk": "Дівоча сорочка з Чорнотичів: зірки та облямівка з рожами, с. 7–15"
       }
     }
   ]

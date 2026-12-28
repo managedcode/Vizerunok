@@ -4,101 +4,176 @@
   "title": {
     "en": "Kosiv ceramics",
     "uk": "Косівська кераміка",
-    "sources": ["s1", "s2", "s4"]
+    "sources": [
+      "s1",
+      "s2",
+      "s4"
+    ]
   },
   "label": {
     "uk": "Косів",
     "en": "Kosiv",
-    "sources": ["s1", "s2", "s4"]
+    "sources": [
+      "s1",
+      "s2",
+      "s4"
+    ]
   },
   "craft": {
     "en": "Painted ceramics",
     "uk": "Мальована кераміка",
-    "sources": ["s1", "s2", "s4"]
+    "sources": [
+      "s1",
+      "s2",
+      "s4"
+    ]
   },
   "region": {
     "en": "Hutsul region",
     "uk": "Гуцульщина",
-    "sources": ["s1", "s2", "s4"]
+    "sources": [
+      "s1",
+      "s2",
+      "s4"
+    ]
   },
   "oblast": {
     "en": "Ivano-Frankivsk",
     "uk": "Івано-Франківська",
-    "sources": ["s1", "s2", "s4"]
+    "sources": [
+      "s1",
+      "s2",
+      "s4"
+    ]
   },
   "place": {
     "en": "Kosiv and Pistyn in Ivano-Frankivsk oblast. The tradition also includes Kuty.",
     "uk": "Косів і Пістинь на Івано-Франківщині. До традиції зараховують і Кути.",
-    "sources": ["s1", "s4"]
+    "sources": [
+      "s1",
+      "s4"
+    ]
   },
   "lat": 48.3,
   "lon": 25.1,
   "description": {
-    "en": "Potters call the green streaks left by firing “tears”.",
-    "uk": "Зелені патьоки після випалу гончарі звуть «сльозами».",
-    "sources": ["s1", "s2", "s4"]
+    "en": "Tulips, fir twigs, dotted arches and a rooster inside a thin scratched outline, coloured green, yellow and brown. Potters call the green streaks left by firing “tears”.",
+    "uk": "Тюльпани, ялинкові гілочки, дуги з крапками й півень у тонкому продряпаному контурі, розфарбовані зеленим, жовтим і коричневим. Зелені патьоки після випалу гончарі звуть «сльозами».",
+    "sources": [
+      "object1",
+      "object2",
+      "s1",
+      "s2",
+      "s4"
+    ]
   },
   "history": [
     {
       "year": 1840,
       "en": "The KNUKiM library illustrates a painted stove tile dated 1840.",
       "uk": "Бібліотека КНУКіМ наводить зображення мальованої кахлі 1840 року.",
-      "sources": ["s4"]
+      "sources": [
+        "s4"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The Honchar Museum keeps painted bowls from Kosiv and Pistyn made between the second half of the 19th and the early 20th century. All five motifs follow them.",
+      "uk": "Музей Гончара зберігає мальовані миски з Косова й Пістиня, зроблені від другої половини ХІХ до початку ХХ століття. За ними намальовано всі п’ять мотивів.",
+      "sources": [
+        "object1",
+        "object2",
+        "object3"
+      ]
     },
     {
       "year": 2019,
       "en": "UNESCO inscribed the tradition in 2019.",
       "uk": "Традицію внесли до списку ЮНЕСКО у 2019 році.",
-      "sources": ["s1"]
+      "sources": [
+        "s1"
+      ]
     }
   ],
   "technique": {
     "en": "Local grey clay is covered with white clay, the drawing is scratched through it with a metal point, then the piece is fired, coloured with metal oxides, glazed and fired again.",
     "uk": "Виріб із місцевої сірої глини вкривають білою глиною, малюнок продряпують металевим вістрям, далі випалюють, розфарбовують оксидами металів, поливають і випалюють удруге.",
-    "sources": ["s1", "s2", "s4"]
+    "sources": [
+      "s1",
+      "s2",
+      "s4"
+    ]
   },
   "usage": {
     "en": "Potters outlined and coloured motifs on bowls and stove tiles.",
     "uk": "Гончарі обводили й розфарбовували мотиви на мисках і пічних кахлях.",
-    "sources": ["s1", "s2", "s4"]
+    "sources": [
+      "s1",
+      "s2",
+      "s4",
+      "object1"
+    ]
   },
   "colors": {
-    "en": "Green, yellow and brown on a white or cream ground; sometimes a little blue.",
-    "uk": "Зелений, жовтий і коричневий на білому або кремовому тлі; інколи трохи синього.",
-    "sources": ["s1", "s2", "s4"]
+    "en": "Green, yellow and brown on a white or cream ground; sometimes a little blue. The museum bowls show the first three with a dark outline. We chose the screen shades.",
+    "uk": "Зелений, жовтий і коричневий на білому або кремовому тлі; інколи трохи синього. На музейних мисках видно перші три барви й темний контур. Відтінки для екрана добрали ми.",
+    "sources": [
+      "s1",
+      "s2",
+      "s4",
+      "object1",
+      "object2",
+      "object3"
+    ]
   },
   "pen": "glaze",
   "palettes": [
     {
-      "ground": "#fff3d1",
-      "main": "#0b7d3c",
-      "second": "#ffc02e",
-      "accent": "#ffffff",
-      "line": "#3b1a0c"
+      "ground": "#f8efd8",
+      "main": "#1f7a48",
+      "second": "#e3a92f",
+      "accent": "#93401b",
+      "line": "#3a1c0f"
     },
     {
-      "ground": "#ffc02e",
-      "main": "#0b7d3c",
-      "second": "#fff3d1",
-      "accent": "#ffffff",
-      "line": "#3b1a0c"
+      "ground": "#f8efd8",
+      "main": "#93401b",
+      "second": "#e3a92f",
+      "accent": "#1f7a48",
+      "line": "#3a1c0f"
     },
     {
-      "ground": "#0b7d3c",
-      "main": "#ffc02e",
-      "second": "#fff3d1",
-      "accent": "#ffffff",
-      "line": "#2b1207"
+      "ground": "#f3dfae",
+      "main": "#1f7a48",
+      "second": "#fffaf0",
+      "accent": "#93401b",
+      "line": "#3a1c0f"
     }
   ],
-  "schemeSources": ["s1", "s2", "s4"],
-  "schemes": ["Radial", "Medallion"],
+  "schemeSources": [
+    "s1",
+    "s2",
+    "s4"
+  ],
+  "schemes": [
+    "Radial",
+    "Medallion"
+  ],
   "layout": {
-    "central": [0],
+    "central": [
+      0,
+      2
+    ],
     "side": true,
     "focus": {
-      "Radial": [0, 1],
-      "Medallion": [0, 1]
+      "Radial": [
+        2,
+        0
+      ],
+      "Medallion": [
+        0,
+        2
+      ]
     },
     "outlined": true
   },
@@ -112,30 +187,33 @@
       "year": 1840,
       "en": "The library illustrates a tile dated 1840. The Fihol collection also documents tiles from the mid-19th century.",
       "uk": "Бібліотека наводить кахлю 1840 року. Збірка Фіголів також засвідчує кахлі середини ХІХ століття.",
-      "sources": ["s4", "paper"]
+      "sources": [
+        "s4",
+        "paper"
+      ]
     }
   },
   "naturalPalettes": [
     {
-      "ground": "#fbf1d9",
-      "main": "#2e8b4a",
-      "second": "#f0b323",
-      "accent": "#fffaf0",
-      "line": "#4a2412"
+      "ground": "#fbf4e2",
+      "main": "#1f7a48",
+      "second": "#e3a92f",
+      "accent": "#93401b",
+      "line": "#3a1c0f"
     },
     {
-      "ground": "#fbf1d9",
-      "main": "#f0b323",
-      "second": "#2e8b4a",
-      "accent": "#fffaf0",
-      "line": "#4a2412"
+      "ground": "#fbf4e2",
+      "main": "#93401b",
+      "second": "#e3a92f",
+      "accent": "#1f7a48",
+      "line": "#3a1c0f"
     },
     {
-      "ground": "#f3c64f",
-      "main": "#2e8b4a",
+      "ground": "#f3dfae",
+      "main": "#1f7a48",
       "second": "#fffaf0",
-      "accent": "#fbf1d9",
-      "line": "#4a2412"
+      "accent": "#93401b",
+      "line": "#3a1c0f"
     }
   ],
   "managedPalettes": [
@@ -218,8 +296,20 @@
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/1938",
       "supports": {
-        "en": "Bowl, semicircle on rim",
-        "uk": "Миска, півкруг на вінцях"
+        "en": "Bowl from Kosiv, late 19th century: rooster, tulip, dotted arches on the rim",
+        "uk": "Миска з Косова, кінець ХІХ ст.: півень, тюльпан, дуги з крапками на вінцях"
+      }
+    },
+    {
+      "id": "object2",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-2608",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2276",
+      "supports": {
+        "en": "Bowl from Pistyn, late 19th to early 20th century: rim of points and strokes, fir twigs",
+        "uk": "Миска з Пістиня, кінець ХІХ – початок ХХ ст.: зубці й риски на вінцях, ялинкові гілочки"
       }
     },
     {
@@ -230,8 +320,8 @@
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/2124",
       "supports": {
-        "en": "Bowl, three-part sprig",
-        "uk": "Миска, три частини пагона"
+        "en": "Bowl from Pistyn, second half of the 19th century: three-part sprigs on the rim",
+        "uk": "Миска з Пістиня, друга половина ХІХ ст.: тричастинні пагони на вінцях"
       }
     }
   ]

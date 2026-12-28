@@ -1,17 +1,18 @@
 “Lviv” · Poltava floral carpets of Reshetylivka
 Historical pattern · Reshetylivka, Poltava region
 
-Reshetylivka carpets with plant motifs joined the national heritage list in 2018.
+In the 1930s the Reshetylivka workshop wove a nearly square carpet after a folk model, with a basket of flowers in the middle and smaller flowers around it. Another Reshetylivka carpet, with motifs set in clear rows, was made for the 1936 exhibition of Ukrainian folk art. Reshetylivka carpets with plant motifs joined the national heritage list in 2018.
 Poltava weavers use kruhliannia, a comb weaving technique, for curving plant designs.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-A medallion grows outwards in steps.
+Three stems rise from one root and open into round, bell and fan-shaped flowers.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #136b45, the main colours are #ffc02e and #ff8fa0, with #fff0d2 for accents and #1b1f52 for outlines.
-Traditional palette · Soft tones of golden yellow, grey-green, pale blue and pink in Poltava carpets. Old dyes were natural: onion skins, cochineal, oak galls, alder bark.
-Colour check in five views passed. Minimum contrast 3.37∶1, minimum OKLab distance 0.120.
+On #1b3a5e, the main colours are #f0b745 and #cf4a30, with #fdf3dc for accents and #8dac67 for outlines.
+Lightness adjusted for visibility #9cbc76 → #8dac67.
+Traditional palette · Dark brown or black grounds go with red, golden ochre, blue, green and white. Golden yellow and pale blue grounds are known too, and Reshetylivka carpets are often soft and light. Some have pink, which we left out. The shades are our choice and stronger than on many carpets.
+Colour check in five views passed. Minimum contrast 5.48∶1, minimum OKLab distance 0.086.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school kylym --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -19,6 +20,10 @@ vizerunok generate --school kylym --shape tile --style abstract --roundness 0 --
 Sources
 https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm
 https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf
+https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf#page=189
+https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf#page=190
+https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf#page=191
+https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf#page=192
 https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3
 https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=3
 https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B5_%D0%BA%D0%B8%D0%BB%D0%B8%D0%BC%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE

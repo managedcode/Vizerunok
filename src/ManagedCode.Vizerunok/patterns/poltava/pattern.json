@@ -63,8 +63,8 @@
     "sources": ["vue", "library"]
   },
   "colors": {
-    "en": "White on white, sometimes with unbleached or ash-grey thread for contrast.",
-    "uk": "Білим по білому, інколи з невибіленою або попелястою ниткою для контрасту.",
+    "en": "White on white, sometimes with unbleached or ash-grey thread for contrast. We draw in grey and sand, because white on white would not be visible.",
+    "uk": "Білим по білому, інколи з невибіленою або попелястою ниткою для контрасту. Ми малюємо сірим і пісочним, бо білого на білому не було б видно.",
     "sources": ["vue", "library"]
   },
   "pen": "stitch",
@@ -72,15 +72,15 @@
     {
       "ground": "#fffdf4",
       "main": "#596064",
-      "second": "#fffdf4",
+      "second": "#b08a4e",
       "accent": "#596064",
-      "line": "#596064"
+      "line": "#24292c"
     }
   ],
   "schemeSources": ["vue", "library"],
   "schemes": ["Bands", "Axis"],
   "layout": {
-    "central": [0, 2]
+    "central": [0, 3]
   },
   "acceptance": {
     "status": "documented",
@@ -89,10 +89,10 @@
     "singleAuthor": false,
     "recentInvention": false,
     "earliest": {
-      "year": 1949,
-      "en": "The museum records white thread on a Poltava shirt from the first half of the twentieth century.",
-      "uk": "У музейному описі сорочки з Полтавщини першої половини двадцятого століття згадано біль.",
-      "sources": ["early"]
+      "year": 1915,
+      "en": "The Open Chest collection dates the white embroidered shirt KVS0141 from Myrhorod county to 1901–1915.",
+      "uk": "У колекції «Відкрита скриня» білу вишиту сорочку КВС0141 з Миргородського повіту датовано 1901–1915 роками.",
+      "sources": ["myrhorod"]
     }
   },
   "sources": [
@@ -166,6 +166,30 @@
       "supports": {
         "en": "Stitches and geometric motifs (encyclopedia)",
         "uk": "Шви й геометричні мотиви"
+      }
+    },
+    {
+      "id": "myrhorod",
+      "title": "museum-digital · Відкрита скриня · Сорочка жіноча КВС0141",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://kyiv.ua.museum-digital.org/object/3057",
+      "supports": {
+        "en": "Woman’s shirt, Myrhorod county, 1901–1915: white embroidery on the sleeves",
+        "uk": "Жіноча сорочка, Миргородський повіт, 1901–1915: біла вишивка на рукавах"
+      }
+    },
+    {
+      "id": "hadiach",
+      "title": "museum-digital · Відкрита скриня · Сорочка жіноча КВС1431",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://kyiv.ua.museum-digital.org/object/3103",
+      "supports": {
+        "en": "Woman’s shirt, Hadiach district, late 19th – early 20th century: branches and drawn-thread work",
+        "uk": "Жіноча сорочка, Гадяцький район, кінець ХІХ – початок ХХ ст.: гілки й мережка"
       }
     }
   ]
