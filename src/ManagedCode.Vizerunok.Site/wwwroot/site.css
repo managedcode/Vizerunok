@@ -63,7 +63,8 @@ h3 { font-size: 1.65rem; letter-spacing: -.045em; line-height: 1.14 }
 .entry { position: relative; margin-top: clamp(26px, 2.5vw, 54px) }
 .entry label, b { display: block; font-weight: 590; margin-bottom: .35rem }
 #name { display: block; width: 100%; padding: 0 1.3em .16em 0; border-radius: 0; border-bottom: 2px solid; font-size: 2.15rem; font-weight: 500; letter-spacing: -.045em }
-#name:focus { border-color: var(--accent) }
+/* The line itself shows the focus. A frame around it would double it. */
+#name:focus { outline: none; box-shadow: 0 3px }
 #clear { display: grid; place-items: center; width: 44px; height: 44px; position: absolute; right: -9px; bottom: .45rem }
 #clear[hidden] { display: none }
 #controls { display: grid; gap: 1.1rem }
