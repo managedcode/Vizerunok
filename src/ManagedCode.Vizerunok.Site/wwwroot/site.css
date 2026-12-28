@@ -23,7 +23,8 @@ button,a,summary { min-height:44px }
 button:disabled { opacity:.55; cursor:default }
 :focus-visible, .pick input:focus-visible+span { outline:3px solid var(--ink); outline-offset:3px; box-shadow:0 0 0 3px white }
 img,canvas,svg { display:block; max-width:100% }
-h1,h2,h3,.card strong,.faq dt { font:700 clamp(46px,6.39vw,106px)/.98 var(--display); letter-spacing:-.012em; text-wrap:balance }
+/* A heading never breaks inside a word: its size is chosen so that the longest word fits. */
+h1,h2,h3,.card strong,.faq dt { font:700 clamp(46px,6.39vw,106px)/.98 var(--display); letter-spacing:-.012em; text-wrap:balance; overflow-wrap:normal }
 h2 { font-size:clamp(38px,4.72vw,74px); line-height:1.04 }
 h3 { font-size:clamp(28px,2.1vw,36px); line-height:1.1 }
 p,dd { max-width:65ch; text-wrap:pretty }
@@ -52,7 +53,7 @@ footer a:first-child { margin-right:auto }
 .side header { margin-right:-1.6vw }
 .side nav { gap:clamp(12px,1.22vw,24px); font-size:clamp(14px,1.04vw,16px) }
 .intro { margin-top:auto; padding-top:24px }
-.intro h1 { font-size:min(6.39vw,116px); text-wrap:pretty }
+.intro h1 { font-size:min(5.85vw,108px); text-wrap:pretty }
 .intro p { font:400 clamp(21px,1.67vw,29px)/1.4 var(--display); max-width:22em; margin-top:26px }
 .entry { margin:clamp(30px,3.88vw,64px) 0 auto }
 .field { display:flex; align-items:center; border-bottom:4px solid; box-shadow:0 5px white,0 6px var(--ink); padding:0 0 8px }
