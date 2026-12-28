@@ -187,7 +187,7 @@ dialog::backdrop { background:#15100eb3 }
 .auto:hover { color:var(--ink); background:var(--yellow) }
 [aria-pressed=true].auto { color:white; background:var(--ink) }
 #picker h3 { margin:28px 0 14px; font-size:27px }
-#picker div { display:grid; grid-template-columns:repeat(auto-fill,minmax(148px,1fr)); gap:18px 14px }
+#picker div { display:grid; align-items:start; grid-template-columns:repeat(auto-fill,minmax(148px,1fr)); gap:18px 14px }
 #picker button { position:relative; display:block; text-align:left; font:600 15px/1.2 var(--text) }
 #picker img { width:100%; height:auto; aspect-ratio:1; margin-bottom:8px; transition:transform .15s }
 #picker button:not(:disabled):hover img { transform:translateY(-4px) }

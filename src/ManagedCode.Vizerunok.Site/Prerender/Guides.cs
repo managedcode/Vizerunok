@@ -6,8 +6,8 @@ internal sealed partial class Edition
     {
         var generator = T("Generator", "Генератор");
         var sources = T("Sources and interpretation", "Джерела й інтерпретація");
-        var interpretation = T("The motifs, techniques and colors come from documented traditions. Each generated composition is a modern interpretation.",
-            "Мотиви, техніки й кольори взято з описаних традицій. Кожна згенерована композиція є сучасною інтерпретацією.");
+        var interpretation = T("Historical ornaments have evidence from before 1950. Modern ornaments are new drawings with an author and a year. Each generated composition is a modern interpretation.",
+            "Історичні орнаменти мають докази до 1950 року. Сучасні орнаменти є новими малюнками з автором і роком. Кожна згенерована композиція є сучасною інтерпретацією.");
         var index = schools.Select(s => $"- [{s.Data.Title.In(language)}]({BaseUrl}schools/{s.Key}/) — {Summary(s)}");
         var example = $"{BaseUrl}#name={Uri.EscapeDataString(names[0])}&shape=cover&style=abstract&figure=any&roundness=0&calm=0&theme=traditional";
         Write("llms.txt", $"""
