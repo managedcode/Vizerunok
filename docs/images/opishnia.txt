@@ -1,0 +1,45 @@
+“Леся” · Opishnia ceramics
+Opishnia, Poltava oblast
+
+In 1893 there were 288 potters working in Opishnia. A pottery museum opened here in 1986 and later became the National Museum-Preserve of Ukrainian Pottery. Opishnia ceramics has been on the national heritage list since 2012.
+Clay is shaped on a potter's wheel, covered with coloured liquid clay, painted with a rubber bulb that has a thin tip, then glazed and fired; on bowls the wet lines are also pulled with a wire hook (fliandrivka).
+
+This school was chosen by hand. In automatic selection each school draws a numbered lot for the name. The highest number wins, and the same name always draws the same lots.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Dark rings frame a circle.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #ffbf24, the main colours are #fff0d2 and #d9481c, with #0f7a3c for accents and #4a1f0d for outlines.
+Traditional palette · A light yellow pattern on a red-brown, white or green ground, with blue, dark brown, bright green or black accents.
+Colour check in five views passed. Minimum contrast 7.82∶1, minimum OKLab distance 0.206.
+
+To draw this again, use Vizerunok 0.1.0.
+vizerunok generate --school opishnia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language both -- 'Леся'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0
+https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+
+«Леся» · Опішнянська кераміка
+Опішня, Полтавська область
+
+У 1893 році в Опішні працювали 288 гончарів. У 1986 році тут заснували Музей гончарства, який згодом став Національним музеєм-заповідником українського гончарства. Опішнянська кераміка входить до Національного переліку з 2012 року.
+Глину формують на гончарному крузі, вкривають рідкою кольоровою глиною, розписують гумовою грушею з тонким кінчиком, поливають і випалюють; на мисках вологі лінії ще й розтягують дротяним гачком (фляндрівка).
+
+Для цього візерунка школу вибрано вручну. За автоматичного вибору кожна школа тягне для імені жереб. Виграє найбільше число, а для того самого імені воно щоразу те саме.
+Композиція — один квадрат. Це вільна сучасна інтерпретація традиції.
+Коло обведене темними кільцями.
+
+Стиль абстрактний. Заокруглення — 0, спокій — 0. Палітра традиційна.
+Тло #ffbf24, основні барви #fff0d2 і #d9481c, акцент #0f7a3c, контур #4a1f0d.
+Традиційні барви · Світло-жовтий візерунок на червоно-коричневому, білому або зеленому тлі з блакитними, темно-коричневими, яскраво-зеленими чи чорними акцентами.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 7.82∶1, відстань в OKLab 0.206.
+
+Щоб відтворити малюнок, скористайтеся Vizerunok 0.1.0.
+vizerunok generate --school opishnia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language both -- 'Леся'
+
+Джерела
+https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0
+https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf

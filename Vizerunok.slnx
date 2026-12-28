@@ -2,6 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj" />
     <Project Path="src/ManagedCode.Vizerunok.Cli/ManagedCode.Vizerunok.Cli.csproj" />
+    <Project Path="src/ManagedCode.Vizerunok.Site/ManagedCode.Vizerunok.Site.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/ManagedCode.Vizerunok.Tests/ManagedCode.Vizerunok.Tests.csproj" />

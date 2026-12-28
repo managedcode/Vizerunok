@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.WebAssembly">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <PublishTrimmed>true</PublishTrimmed>
+    <EmccLinkOptimizationFlag>-Oz</EmccLinkOptimizationFlag>
+    <TrimMode>full</TrimMode>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <DebuggerSupport>false</DebuggerSupport>
+    <EventSourceSupport>false</EventSourceSupport>
+    <StackTraceSupport>false</StackTraceSupport>
+    <UseSystemResourceKeys>true</UseSystemResourceKeys>
+    <DefaultItemExcludes>$(DefaultItemExcludes);Prerender/**</DefaultItemExcludes>
+    <ShouldUnsetParentConfigurationAndPlatform>false</ShouldUnsetParentConfigurationAndPlatform>
+    <SiteUrl>https://managedcode.github.io/Vizerunok/</SiteUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj" />
+    <ProjectReference Include="Prerender/Prerender.csproj" ReferenceOutputAssembly="false" Private="false" />
+    <Content Include="../../docs/design/logo.svg" Link="wwwroot/favicon.svg" />
+  </ItemGroup>
+  <Target Name="RenderSite" AfterTargets="Publish">
+    <Exec Command="dotnet &quot;Prerender/bin/$(Configuration)/$(TargetFramework)/Prerender.dll&quot; &quot;$(PublishDir)wwwroot&quot; &quot;$(SiteUrl)&quot;" />
+  </Target>
+</Project>

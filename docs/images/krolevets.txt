@@ -1,0 +1,43 @@
+“Леся” · Krolevets weaving
+Krolevets, Sumy oblast
+
+Weaving in Krolevets is first mentioned in a survey of 1765-1769. At the Paris World Exhibition of 1900 a group of Krolevets weavers received a silver award. Brides wore the red towel tied round the waist, a custom still recorded in the 1970s.
+Woven on a hand loom with four treadles and a shuttle; the red pattern is made in the weaving itself, not embroidered on top.
+
+This school was chosen by hand. In automatic selection each school draws a numbered lot for the name. The highest number wins, and the same name always draws the same lots.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+A tulip opens between two leaves.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #ffffff, the main colours are #e0102a and #e0102a, with #e0102a for accents and #e0102a for outlines.
+Traditional palette · Red and white.
+Colour check in five views passed. Minimum contrast 4.01∶1, minimum OKLab distance 0.421.
+
+To draw this again, use Vizerunok 0.1.0.
+vizerunok generate --school krolevets --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language both -- 'Леся'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+
+«Леся» · Кролевецьке ткацтво
+Кролевець, Сумська область
+
+Першу згадку про кролевецьке ткацтво знаходять в описі 1765-1769 років. На Всесвітній виставці в Парижі 1900 року гурт кролевецьких ткачів отримав срібну нагороду. Наречені підперізувалися червоним рушником; цей звичай фіксували ще в 1970-х роках.
+Тчуть на ручному верстаті з чотирма підніжками та човником; червоний візерунок утворюється під час ткання, а не вишивається зверху.
+
+Для цього візерунка школу вибрано вручну. За автоматичного вибору кожна школа тягне для імені жереб. Виграє найбільше число, а для того самого імені воно щоразу те саме.
+Композиція — один квадрат. Це вільна сучасна інтерпретація традиції.
+Між двома листками розкривається тюльпан.
+
+Стиль абстрактний. Заокруглення — 0, спокій — 0. Палітра традиційна.
+Тло #ffffff, основні барви #e0102a і #e0102a, акцент #e0102a, контур #e0102a.
+Традиційні барви · Червоний і білий.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4.01∶1, відстань в OKLab 0.421.
+
+Щоб відтворити малюнок, скористайтеся Vizerunok 0.1.0.
+vizerunok generate --school krolevets --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language both -- 'Леся'
+
+Джерела
+https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf

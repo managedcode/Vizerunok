@@ -1,31 +1,64 @@
-# Vizerunok
+# Vizerunok Contributor Guide
 
-Vizerunok gives a name a Ukrainian folk pattern and explains the design in English and Ukrainian.
+## Scope
 
-## Layout
+Vizerunok gives a name a Ukrainian folk pattern and explains the design in Ukrainian and English.
+Keep the engine, tool, site and tests in this solution. Follows [MCAF](https://mcaf.managed-code.com/).
 
-- `src/ManagedCode.Vizerunok` draws SVGs and tells their stories.
-- `src/ManagedCode.Vizerunok.Cli` builds the `vizerunok` .NET tool.
-- `src/ManagedCode.Vizerunok.Site` runs the WebAssembly website.
-- `tests/ManagedCode.Vizerunok.Tests` checks the CLI and the engine with TUnit.
+## Conversations (Self-Learning)
 
-## Local checks
+Read the latest request before starting. Fold lasting owner corrections into the relevant rule here.
+Keep one-off instructions out of this guide. `CLAUDE.md` points here so both tools follow the same rules.
 
-Run these commands from the repository root with the .NET 10 SDK.
+## Commands
+
+From the repository root with the .NET 10 SDK, run the checks in order.
 
 ```sh
 dotnet restore Vizerunok.slnx
 dotnet format Vizerunok.slnx --verify-no-changes --no-restore
-dotnet build Vizerunok.slnx -c Release --no-restore
+dotnet build Vizerunok.slnx -c Release --no-restore -warnaserror
 dotnet test --solution Vizerunok.slnx -c Release --no-build
 dotnet run --project src/ManagedCode.Vizerunok.Cli -c Release --no-build -- check
+dotnet publish src/ManagedCode.Vizerunok.Site -c Release -warnaserror
 ```
 
-## Rules
+For the smaller Pages build, install `wasm-tools` with `dotnet workload install wasm-tools` and add `-p:WasmBuildNative=true` to the publish command.
 
-- One name gets one pattern forever. Changing an existing name's output requires a major version and new golden files.
-- Every picture must have a matching text file. Keep the SVG and its story together.
-- Every palette must pass the color check for every kind of color vision.
-- Cite a source for every fact about a tradition.
+Serve `src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot` over HTTP. Check both languages, keyboard use, typing, downloads and shared links at the root and under `/Vizerunok/`. Review at 360, 768, 1440 and 1920 px.
+
+## Preferences
+
+### Likes
+
+- Work, commit and push directly on `main`. Keep unrelated edits intact.
+- Release the library `ManagedCode.Vizerunok` and the tool `Vizerunok` together at the same version from `Directory.Build.props`.
+- Keep the site and both READMEs complete in Ukrainian and English. Write documentation in simple English and natural Ukrainian.
+- Show real output first. Use absolute raw GitHub image URLs in the NuGet README.
+
+### Dislikes
+
+- Never mention competing products.
 - Never use a motif that resembles a swastika.
-- Write documentation in simple English.
+- Avoid invented history. Cite a source for every fact about a tradition. Mark modern interpretations clearly and use “often read as” for symbols.
+
+## Code Quality Skills
+
+Use `.codex/skills` for the work in hand. Use `modern-csharp` for C#, `tunit` for tests, `format` for formatting, `quality-ci` for checks and `mcaf` for contributor rules. Follow `.editorconfig` and keep warnings as errors.
+
+## Design Rules
+
+- One name gets one pattern forever. Changing an existing name’s output requires new golden files and a major version after 1.0.
+- Every picture has a matching TXT. Keep the SVG and its story together.
+- Always run the color check. Every palette must pass for every kind of color vision.
+- Aim for the feel of a real vyshyvanka with a stylish, modern cut. Use white space, strong Onest type and accents from the pattern. Check text contrast at 4.5∶1 or better.
+- Keep Style (Abstract or Natural), Roundness (Sharp to Round) and Calm (Busy to Calm). Offer national and multicolor palettes and a custom color.
+- Keep the site static, with relative assets, no tracking, no cookies and no CDN. Change `SiteUrl` in `src/ManagedCode.Vizerunok.Site/ManagedCode.Vizerunok.Site.csproj` for a new domain. Publish regenerates the canonical URL, social metadata, JSON-LD, sitemap, robots and llms.txt.
+
+## Ownership Map
+
+- `src/ManagedCode.Vizerunok` draws SVGs, checks colors and tells their stories.
+- `src/ManagedCode.Vizerunok.Cli` builds the `vizerunok` .NET tool and writes file pairs.
+- `src/ManagedCode.Vizerunok.Site` runs the WebAssembly website. Its `Prerender` host builds the opening picture and school tiles. `.github/workflows/pages.yml` deploys the static output.
+- `tests/ManagedCode.Vizerunok.Tests` checks the CLI and engine with TUnit.
+- `docs/Schools.md` and `docs/Schools.uk.md` hold the research and sources. Keep them and the examples in `docs/images` in sync with the engine.

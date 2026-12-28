@@ -1,0 +1,51 @@
+“Леся” · Volyn embroidery
+Volyn: Volyn and Rivne oblasts (centre: Lutsk)
+
+The eight-pointed star was so common on women's shirts here that it got a local name, the "Volyn star". Researchers show it on a late 19th-century shirt from the Hoshcha area and on a cuff of 1912 from the Zdolbuniv area.
+Counted cross-stitch on dense linen; men's shirts were often worked in satin stitch.
+
+Each school draws a numbered lot for the name. The highest number wins. The same name always gives each school the same number, so it always leads to the same school.
+The design takes the form of four small squares between two large ones. The drawing is a free modern interpretation of the tradition.
+Volyn star (Волинська звізда). An eight-pointed star, also called "vitriak" (windmill).
+Rozha flower (Рожа). A flower with eight petals.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #ffffff, the main colours are #d8102a and #15100f, with #ffb81c for accents and #15100f for outlines.
+On #15100f, the main colours are #ffffff and #d8102a, with #ffb81c for accents and #ffffff for outlines.
+Traditional palette · Mainly red, often with black.
+Colour check in five views passed. Minimum contrast 4.28∶1, minimum OKLab distance 0.248.
+
+To draw this again, use Vizerunok 0.1.0.
+vizerunok generate --shape card --style abstract --roundness 0 --calm 0 --theme traditional --language both -- 'Леся'
+
+Sources
+https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf
+https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
+https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9
+https://isp.pano.pl.ua/article/download/148174/149404
+
+«Леся» · Волинська вишивка
+Волинь: Волинська та Рівненська області (центр: Луцьк)
+
+Восьмикутна зірка була тут такою поширеною на жіночих сорочках, що отримала місцеву назву «волинська звізда». Дослідники показують її на сорочці кінця ХІХ століття з Гощанщини та на манжеті 1912 року зі Здолбунівщини.
+Лічильний хрестик на щільному лляному полотні; чоловічі сорочки часто вишивали гладдю.
+
+Кожна школа тягне для імені свій жереб. Виграє найбільше число. Для того самого імені числа завжди однакові, тож і школа та сама.
+Композиція — чотири малі квадрати між двома великими. Це вільна сучасна інтерпретація традиції.
+«Волинська звізда». Восьмикутна зірка, яку також називають «вітряк».
+«Рожа». Квітка з вісьмома пелюстками.
+
+Стиль абстрактний. Заокруглення — 0, спокій — 0. Палітра традиційна.
+Тло #ffffff, основні барви #d8102a і #15100f, акцент #ffb81c, контур #15100f.
+Тло #15100f, основні барви #ffffff і #d8102a, акцент #ffb81c, контур #ffffff.
+Традиційні барви · Переважно червоний, часто з чорним.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4.28∶1, відстань в OKLab 0.248.
+
+Щоб відтворити малюнок, скористайтеся Vizerunok 0.1.0.
+vizerunok generate --shape card --style abstract --roundness 0 --calm 0 --theme traditional --language both -- 'Леся'
+
+Джерела
+https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf
+https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
+https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9
+https://isp.pano.pl.ua/article/download/148174/149404

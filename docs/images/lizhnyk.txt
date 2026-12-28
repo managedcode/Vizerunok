@@ -1,0 +1,47 @@
+“Леся” · Lizhnyk wool weaving
+Yavoriv, Kosiv raion, Ivano-Frankivsk oblast (Hutsul region)
+
+Washing in falling water takes from 4 hours in summer to 10 hours in winter, and the blanket shrinks by about a fifth. A lizhnyk was part of a bride's dowry. The weaving joined the national heritage list in 2020.
+Thick sheep's wool yarn is woven on a hand loom, then the blanket is beaten for hours by falling water in a wooden tub until it becomes dense and fluffy.
+
+This school was chosen by hand. In automatic selection each school draws a numbered lot for the name. The highest number wins, and the same name always draws the same lots.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Zigzags (Кривулі). Wide zigzag bands in several colours.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #1c1614, the main colours are #f6eedf and #9b8f82, with #d9102b for accents and #f6eedf for outlines.
+Traditional palette · Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours.
+Colour check in five views passed. Minimum contrast 15.44∶1, minimum OKLab distance 0.382.
+
+To draw this again, use Vizerunok 0.1.0.
+vizerunok generate --school lizhnyk --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language both -- 'Леся'
+
+Sources
+https://nz.lviv.ua/archiv/2018-5/6.pdf
+https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA
+https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+
+«Леся» · Ліжник
+Яворів, Косівський район, Івано-Франківська область (Гуцульщина)
+
+Валяння у воді триває від 4 годин улітку до 10 годин узимку, і ліжник зменшується приблизно на п’яту частину. Ліжник входив до посагу нареченої. Ліжникарство внесли до Національного переліку у 2020 році.
+Грубу овечу пряжу тчуть на ручному верстаті, а потім ліжник годинами збиває вода, що падає в дерев’яне «валило», доки він не стане щільним і пухнастим.
+
+Для цього візерунка школу вибрано вручну. За автоматичного вибору кожна школа тягне для імені жереб. Виграє найбільше число, а для того самого імені воно щоразу те саме.
+Композиція — один квадрат. Це вільна сучасна інтерпретація традиції.
+«Кривулі». Широкі зигзагоподібні смуги кількох кольорів.
+
+Стиль абстрактний. Заокруглення — 0, спокій — 0. Палітра традиційна.
+Тло #1c1614, основні барви #f6eedf і #9b8f82, акцент #d9102b, контур #f6eedf.
+Традиційні барви · Природні кольори вовни: білий, сірий, коричневий і чорний; у візерунчастих ліжниках додають яскраві фарбовані нитки.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 15.44∶1, відстань в OKLab 0.382.
+
+Щоб відтворити малюнок, скористайтеся Vizerunok 0.1.0.
+vizerunok generate --school lizhnyk --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language both -- 'Леся'
+
+Джерела
+https://nz.lviv.ua/archiv/2018-5/6.pdf
+https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA
+https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf

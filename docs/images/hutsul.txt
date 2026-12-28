@@ -1,0 +1,51 @@
+“Леся” · Hutsul embroidery
+Hutsulshchyna
+
+Hutsul embroidery differs from village to village: Kosmach is orange and red, while Vorokhta is blue, violet and black. Some Kosmach shoulder patterns had their own name, "kniahynky", and were made for weddings.
+Nyz, or nyzynka, is a counted running stitch worked from the wrong side of the cloth over an odd number of threads; the gaps are then filled with other colours. Many Kosmach patterns are also made in cross-stitch.
+
+This school was chosen by hand. In automatic selection each school draws a numbered lot for the name. The highest number wins, and the same name always draws the same lots.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Zigzag (Кривулька). A broken zigzag line.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #ffb01f, the main colours are #b2001d and #0b8a4b, with #ffe9c2 for accents and #15100f for outlines.
+Lightness adjusted for visibility #c40d24 → #b2001d.
+Traditional palette · Kosmach is known for orange and red, with yellow, black, green and a little blue. Other Hutsul villages use other colours.
+Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.135.
+
+To draw this again, use Vizerunok 0.1.0.
+vizerunok generate --school hutsul --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language both -- 'Леся'
+
+Sources
+https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
+https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C
+https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82
+https://kyiv.ua.museum-digital.org/object/3073
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CM%5CEmbroidery.htm
+
+«Леся» · Гуцульська вишивка
+Гуцульщина
+
+Гуцульська вишивка різна в різних селах: у Космачі вона помаранчева й червона, а у Ворохті синьо-фіолетово-чорна. Деякі космацькі узори на уставках мали власну назву, «княгиньки», і їх вишивали на весілля.
+Низь, або низинку, вишивають із вивороту полотна через непарну кількість ниток. Проміжки заповнюють нитками інших кольорів.
+
+Для цього візерунка школу вибрано вручну. За автоматичного вибору кожна школа тягне для імені жереб. Виграє найбільше число, а для того самого імені воно щоразу те саме.
+Композиція — один квадрат. Це вільна сучасна інтерпретація традиції.
+«Кривулька». Ламана зигзагоподібна лінія.
+
+Стиль абстрактний. Заокруглення — 0, спокій — 0. Палітра традиційна.
+Тло #ffb01f, основні барви #b2001d і #0b8a4b, акцент #ffe9c2, контур #15100f.
+Для кращої видимості змінено світлоту #c40d24 → #b2001d.
+Традиційні барви · Космач відомий помаранчевим і червоним кольорами з додаванням жовтого, чорного, зеленого й трохи синього. В інших гуцульських селах кольори інші.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3.08∶1, відстань в OKLab 0.135.
+
+Щоб відтворити малюнок, скористайтеся Vizerunok 0.1.0.
+vizerunok generate --school hutsul --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language both -- 'Леся'
+
+Джерела
+https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
+https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C
+https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82
+https://kyiv.ua.museum-digital.org/object/3073
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CM%5CEmbroidery.htm

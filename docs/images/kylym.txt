@@ -1,0 +1,47 @@
+“Леся” · Carpet weaving
+Reshetylivka, Poltava oblast; carpets were also woven in Podillia, Halychyna, Bukovyna and the Hutsul region
+
+Two weavers from Volyn, Yurko and Fedir, are named in a dowry document of 1578. In the 18th century carpets were common in peasant homes. Reshetylivka plant-pattern carpets joined the national heritage list in 2018.
+Wool is woven by hand on a loom; for plant patterns Poltava weavers use "kruhliannia", in which the thread follows the curved outline of the drawing.
+
+This school was chosen by hand. In automatic selection each school draws a numbered lot for the name. The highest number wins, and the same name always draws the same lots.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+A stylised flower takes shape in steps.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #136b45, the main colours are #ffc02e and #ff8fa0, with #fff0d2 for accents and #1b1f52 for outlines.
+Traditional palette · Soft tones of golden yellow, grey-green, pale blue and pink in Poltava carpets. Old dyes were natural: onion skins, cochineal, oak galls, alder bark.
+Colour check in five views passed. Minimum contrast 3.37∶1, minimum OKLab distance 0.082.
+
+To draw this again, use Vizerunok 0.1.0.
+vizerunok generate --school kylym --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language both -- 'Леся'
+
+Sources
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm
+https://svr.pnu.edu.ua/wp-content/uploads/sites/5/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf
+https://www.ukrainer.net/?p=11533
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+
+«Леся» · Килимарство
+Решетилівка, Полтавська область; килими ткали також на Поділлі, в Галичині, на Буковині та Гуцульщині
+
+Двох килимарів із Волині, Юрка та Федора, згадано в документі про посаг 1578 року. У XVIII столітті килими були звичними в селянських хатах. Решетилівський рослинний килим внесли до Національного переліку у 2018 році.
+Вовну тчуть вручну на верстаті; для рослинних візерунків полтавські ткалі використовують «кругляння», коли нитка йде за вигином малюнка.
+
+Для цього візерунка школу вибрано вручну. За автоматичного вибору кожна школа тягне для імені жереб. Виграє найбільше число, а для того самого імені воно щоразу те саме.
+Композиція — один квадрат. Це вільна сучасна інтерпретація традиції.
+Східці складаються у квітку.
+
+Стиль абстрактний. Заокруглення — 0, спокій — 0. Палітра традиційна.
+Тло #136b45, основні барви #ffc02e і #ff8fa0, акцент #fff0d2, контур #1b1f52.
+Традиційні барви · У полтавських килимах м’які золотаво-жовті, сіро-зелені, ніжно-сині та рожеві тони. Давні барвники були природними: лушпиння цибулі, кошеніль, дубові горішки, кора вільхи.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3.37∶1, відстань в OKLab 0.082.
+
+Щоб відтворити малюнок, скористайтеся Vizerunok 0.1.0.
+vizerunok generate --school kylym --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language both -- 'Леся'
+
+Джерела
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm
+https://svr.pnu.edu.ua/wp-content/uploads/sites/5/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf
+https://www.ukrainer.net/?p=11533
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf

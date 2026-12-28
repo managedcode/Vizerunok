@@ -1,0 +1,242 @@
+{
+  "petrykivka": {
+    "label": {
+      "uk": "Петриківка",
+      "en": "Petrykivka"
+    },
+    "motifs": {
+      "uk": "Цибулька, Кучерявка, Калина, Папороть, Жар-птиця",
+      "en": "Little onion, Curly flower, Guelder rose, Fern, Firebird"
+    }
+  },
+  "krolevets": {
+    "label": {
+      "uk": "Кролевець",
+      "en": "Krolevets"
+    },
+    "motifs": {
+      "uk": "Ромб, Жаба, Грабельки, Повна рожа, Дерево життя, Двоголовий орел",
+      "en": "Rhombus, Frog, Little rakes, Full rosette, Tree of life, Two-headed eagle"
+    }
+  },
+  "kosiv": {
+    "label": {
+      "uk": "Косів",
+      "en": "Kosiv"
+    },
+    "motifs": {
+      "uk": "Квіти, Олень, Пташки, Мисливець, Музики, Святий Миколай",
+      "en": "Flowers, Deer, Birds, Hunter, Musicians, Saint Nicholas"
+    }
+  },
+  "hutsul": {
+    "label": {
+      "uk": "Гуцули",
+      "en": "Hutsul"
+    },
+    "motifs": {
+      "uk": "Кривулька, Драбинка, Смерічки, Баранячі роги, Ружі",
+      "en": "Zigzag, Little ladder, Little spruces, Ram horns, Rosettes"
+    }
+  },
+  "samchykivka": {
+    "label": {
+      "uk": "Самчики",
+      "en": "Samchyky"
+    },
+    "motifs": {
+      "uk": "Косиці, Зірки, Крапки, Птахи, Постать людини",
+      "en": "Kosytsi, Stars, Dots, Birds, Human figure"
+    }
+  },
+  "trypillia": {
+    "label": {
+      "uk": "Трипілля",
+      "en": "Trypillia"
+    },
+    "motifs": {
+      "uk": "Спіраль, S-подібна спіраль, Гірлянда, Коло з навскісною лінією, Овали",
+      "en": "Spiral, S-shaped spiral, Garland, Circle with a slanting line, Ovals"
+    }
+  },
+  "podillia": {
+    "label": {
+      "uk": "Поділля",
+      "en": "Podillia"
+    },
+    "motifs": {
+      "uk": "Ромб, Ромб з гачками, Сосонка, Гребінці, Квітка",
+      "en": "Rhombus, Hooked rhombus, Little pine, Little combs, Flower"
+    }
+  },
+  "ornek": {
+    "label": {
+      "uk": "Орьнек",
+      "en": "Örnek"
+    },
+    "motifs": {
+      "uk": "Троянда, Тюльпан, Кипарис, Мигдаль, Гвоздика, Кобек",
+      "en": "Rose, Tulip, Cypress, Almond, Carnation, Navel"
+    }
+  },
+  "boiko": {
+    "label": {
+      "uk": "Бойки",
+      "en": "Boiko"
+    },
+    "motifs": {
+      "uk": "Кривулька, Квадрат з крапкою, Восьмипелюсткова розетка, Дерево життя",
+      "en": "Zigzag, Square with a dot, Eight-petal rosette, Tree of life"
+    }
+  },
+  "yavoriv": {
+    "label": {
+      "uk": "Яворів",
+      "en": "Yavoriv"
+    },
+    "motifs": {
+      "uk": "Вербівка, Квіточка, Ружа, Колко, Сонечко",
+      "en": "Willow twig, Little flower, Rosette flower, Ring, Little sun"
+    }
+  },
+  "volyn": {
+    "label": {
+      "uk": "Волинь",
+      "en": "Volyn"
+    },
+    "motifs": {
+      "uk": "Волинська звізда, Рожа, Лілейка, Ромб",
+      "en": "Volyn star, Rozha flower, Little lily, Rhombus"
+    }
+  },
+  "sorokoklyn": {
+    "label": {
+      "uk": "Сорококлин",
+      "en": "Sorokoklyn"
+    },
+    "motifs": {
+      "uk": "Сорококлин, Ромб, Зигзаг, Хрест",
+      "en": "Forty wedges, Rhombus, Zigzag, Cross"
+    }
+  },
+  "borshchiv": {
+    "label": {
+      "uk": "Борщів",
+      "en": "Borshchiv"
+    },
+    "motifs": {
+      "uk": "Ромб, Ламана лінія, Спіраль, Квіти",
+      "en": "Rhombus, Broken line, Spiral, Flowers"
+    }
+  },
+  "opishnia": {
+    "label": {
+      "uk": "Опішня",
+      "en": "Opishnia"
+    },
+    "motifs": {
+      "uk": "Квіти, Грона, Колоски, Гілка, Віночок",
+      "en": "Flowers, Bunches of grapes, Ears of grain, Branch, Wreath"
+    }
+  },
+  "polissia": {
+    "label": {
+      "uk": "Полісся",
+      "en": "Polissia"
+    },
+    "motifs": {
+      "uk": "Розетка, Ромб, Восьмикутна зірка, Ламана лінія, Подзьоби",
+      "en": "Rosette, Rhombus, Eight-pointed star, Broken line, Pecks"
+    }
+  },
+  "vytynanka": {
+    "label": {
+      "uk": "Витинанка",
+      "en": "Vytynanka"
+    },
+    "motifs": {
+      "uk": "Дерево, Вазон, Розетка, Пташки, Стрічка",
+      "en": "Tree, Flowerpot, Rosette, Birds, Ribbon"
+    }
+  },
+  "chernihiv": {
+    "label": {
+      "uk": "Чернігів",
+      "en": "Chernihiv"
+    },
+    "motifs": {
+      "uk": "Ромб, Зірка, Меандр, Дерево життя, Дубовий лист",
+      "en": "Rhombus, Star, Meander, Tree of life, Oak leaf"
+    }
+  },
+  "ruzha": {
+    "label": {
+      "uk": "Ружа",
+      "en": "Ruzha"
+    },
+    "motifs": {
+      "uk": "Ружа, Зірка, Трикутники",
+      "en": "Ruzha star, Small star, Triangles"
+    }
+  },
+  "poltava": {
+    "label": {
+      "uk": "Полтава",
+      "en": "Poltava"
+    },
+    "motifs": {
+      "uk": "Гілка, Ламане дерево, Хмелик, Барвінок, Ромб",
+      "en": "Branch, Broken tree, Hops, Periwinkle, Rhombus"
+    }
+  },
+  "bubnivka": {
+    "label": {
+      "uk": "Бубнівка",
+      "en": "Bubnivka"
+    },
+    "motifs": {
+      "uk": "Вилоги, Виноград, Косиці, Сосонка, Кучерява квітка",
+      "en": "Vylohy, Grapes, Kosytsi, Little pine, Curly flower"
+    }
+  },
+  "kylym": {
+    "label": {
+      "uk": "Килими",
+      "en": "Kylym"
+    },
+    "motifs": {
+      "uk": "Вазон, Гілка, Букет, Вінок, Птахи",
+      "en": "Flowerpot, Branch, Bouquet, Wreath, Birds"
+    }
+  },
+  "lemko": {
+    "label": {
+      "uk": "Лемки",
+      "en": "Lemko"
+    },
+    "motifs": {
+      "uk": "Кома, Сонце, Квітка, Блискавка, Дощ, Сосонка",
+      "en": "Comma, Sun, Flower, Lightning, Rain, Horsetail"
+    }
+  },
+  "horodok": {
+    "label": {
+      "uk": "Городок",
+      "en": "Horodok"
+    },
+    "motifs": {
+      "uk": "Драбинка, Кривулька, Місячики, Половинкові місячики, Пальметка, Кульки",
+      "en": "Little ladder, Zigzag, Little moons, Half moons, Palmette, Little balls"
+    }
+  },
+  "lizhnyk": {
+    "label": {
+      "uk": "Ліжник",
+      "en": "Lizhnyk"
+    },
+    "motifs": {
+      "uk": "Кривулі, Вічка, Кочіла, Клинці, Скосики",
+      "en": "Zigzags, Little eyes, Wheels, Wedges, Slants"
+    }
+  }
+}

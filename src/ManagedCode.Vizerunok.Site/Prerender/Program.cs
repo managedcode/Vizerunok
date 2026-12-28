@@ -1,0 +1,72 @@
+using System.Text.Encodings.Web;
+using System.Text.Json;
+using System.Text.RegularExpressions;
+using ManagedCode.Vizerunok;
+using Prerender;
+
+const string name = "Леся";
+var output = args[0];
+var url = new Uri(args[1]).AbsoluteUri.TrimEnd('/') + "/";
+var cover = PatternGenerator.Generate(name, new PatternOptions { Shape = PatternShape.Cover });
+var tiles = Directory.CreateDirectory(Path.Combine(output, "schools"));
+using var labels = JsonDocument.Parse(File.ReadAllText("Prerender/schools.json"));
+var schools = Layout.Arrange().Select(point =>
+{
+    var school = point.School;
+    var tile = PatternGenerator.Generate(name, new PatternOptions { School = school.Key });
+    var file = Path.Combine(tiles.FullName, school.Key);
+    File.WriteAllText(file + ".svg", tile.Svg);
+    File.WriteAllText(file + ".txt", tile.Explain());
+    return new
+    {
+        key = school.Key,
+        title = new { uk = school.Title.Ukrainian, en = school.Title.English },
+        label = labels.RootElement.GetProperty(school.Key).GetProperty("label"),
+        motifs = labels.RootElement.GetProperty(school.Key).GetProperty("motifs"),
+        x = Math.Round(point.X, 3),
+        y = Math.Round(point.Y, 3),
+    };
+}).ToArray();
+
+// Use real paint from a sample in each theme.
+var palettes = Enum.GetValues<PatternTheme>().ToDictionary(
+    theme => theme.ToString().ToLowerInvariant(),
+    theme => Colors(new PatternOptions { Theme = theme, Shape = PatternShape.Cover }));
+var catalog = JsonSerializer.Serialize(new { schools, palettes }, new JsonSerializerOptions
+{
+    Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+}).Replace("<", "\\u003c", StringComparison.Ordinal);
+
+var html = File.ReadAllText("index.html")
+    .Replace("{{shirt}}", File.ReadAllText("shirt.svg"), StringComparison.Ordinal)
+    .Replace("{{url}}", url, StringComparison.Ordinal)
+    .Replace("{{name}}", name, StringComparison.Ordinal)
+    .Replace("{{key}}", cover.School.Key, StringComparison.Ordinal)
+    .Replace("{{inks}}", string.Concat(palettes["traditional"].Select(hex => $"<i style=\"--color:{hex}\"></i>")), StringComparison.Ordinal)
+    .Replace("{{catalog}}", catalog, StringComparison.Ordinal)
+    .Replace("{{school}}", cover.School.Title.Ukrainian, StringComparison.Ordinal)
+    .Replace("{{cover}}", cover.Svg, StringComparison.Ordinal);
+File.WriteAllText(Path.Combine(output, "index.html"), html);
+File.WriteAllText(Path.Combine(output, "cover.txt"), cover.Explain());
+File.WriteAllText(Path.Combine(output, "robots.txt"), $"User-agent: *\nAllow: /\nSitemap: {url}sitemap.xml\n");
+File.WriteAllText(Path.Combine(output, "sitemap.xml"), $"""
+    <?xml version="1.0" encoding="UTF-8"?>
+    <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{url}</loc></url></urlset>
+    """);
+File.WriteAllText(Path.Combine(output, "llms.txt"), $"""
+    # Vizerunok
+
+    > Give a name a Ukrainian folk pattern and a story in English and Ukrainian. The drawings are modern interpretations.
+
+    - [Make a pattern]({url}) runs locally. Try {url}#name=Olena&shape=cover
+    - [Library](https://www.nuget.org/packages/ManagedCode.Vizerunok) provides the engine. PatternGenerator.Generate(name) returns a Pattern with Svg, School, Accessibility and Explain().
+    - [CLI](https://www.nuget.org/packages/Vizerunok) installs with `dotnet tool install --global Vizerunok`.
+    - [24 schools and sources](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md)
+    - [Українською](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md)
+
+    Where WebMCP is available, use list_schools, generate_pattern and explain_pattern. Keep SVG and TXT together.
+    """);
+
+static string[] Colors(PatternOptions options) =>
+    Regex.Matches(PatternGenerator.Generate(name, options).Svg, "#[a-fA-F0-9]{6}")
+        .Select(match => match.Value).Distinct().Take(5).ToArray();
