@@ -48,17 +48,17 @@ public sealed class FigureTests
 
     [Test]
     public async Task CatalogueOrderMatchesTheFigureIndex() =>
-        await Assert.That(Schools.All.Select(s => s.Key).SequenceEqual(Figures.Keys)).IsTrue();
+        await Assert.That(Schools.All.Take(Figures.Count).Select(s => s.Key).SequenceEqual(Figures.Keys)).IsTrue();
 
     [Test]
     public async Task CompleteMotifsHaveMatchingNotesAndPassEveryTheme()
     {
-        foreach (var school in Schools.All.Where(s => Motifs.Schools[s.Key].Whole))
+        foreach (var school in Schools.All.Where(s => s.Art.Whole))
         {
             var key = school.Key;
-            var count = Motifs.Schools[key].Draw.Length;
+            var count = school.Art.Draw.Length;
             await Assert.That(count).IsGreaterThanOrEqualTo(5);
-            await Assert.That(school.MotifNames.Count).IsEqualTo(count);
+            if (Figures.ContainsKey(key)) await Assert.That(school.MotifNames.Count).IsEqualTo(count);
             await Assert.That(school.Sources.Distinct().Count()).IsGreaterThanOrEqualTo(2);
             foreach (var calm in new[] { 0, 1 })
             {
@@ -80,7 +80,8 @@ public sealed class FigureTests
                                 Roundness = calm,
                             });
                             var index = tile.Drawing.Design.Main;
-                            await Assert.That(tile.Drawing.Notes.Single()).IsEqualTo(Schools.Motifs[key][index]);
+                            var expected = Figures.ContainsKey(key) ? school.Art.Notes[index] : school.Art.Draw[index].Label;
+                            await Assert.That(tile.Drawing.Notes.Single()).IsEqualTo(expected);
                             await Assert.That(tile.Accessibility.Passes).IsTrue().Because($"{key}, {index}, {style}, {theme}, {calm}");
                         }
                     }
@@ -95,7 +96,8 @@ public sealed class FigureTests
     [Arguments(PatternFigure.Triangular, 'T', 0)]
     public async Task FiguresRestrictSchoolsAndEveryDrawnMotif(PatternFigure figure, char code, double rounding)
     {
-        var eligible = Schools.All.Where(s => Figures[s.Key].Count(c => c == code) >= 2).ToArray();
+        var eligible = Schools.All.Where(s => Figures.TryGetValue(s.Key, out var codes)
+            ? codes.Count(c => c == code) >= 2 : s.Motifs.Count(m => m.Figure == figure) >= 2).ToArray();
         for (var i = 0; i < 80; i++)
         {
             var name = FormattableString.Invariant($"name-{i}");
@@ -111,7 +113,7 @@ public sealed class FigureTests
 
         foreach (var (key, codes) in Figures)
         {
-            var alphabet = Motifs.Schools[key];
+            var alphabet = Schools.Get(key).Art;
             await Assert.That(alphabet.Count(figure)).IsEqualTo(codes.Count(c => c == code));
             foreach (var calm in new[] { 0, 0.6 })
             {
@@ -164,7 +166,7 @@ public sealed class FigureTests
         foreach (var school in Schools.All)
         {
             var key = school.Key;
-            var alphabet = Motifs.Schools[key];
+            var alphabet = Schools.Get(key).Art;
             foreach (var name in new[] { "Ія", "Bo", "Лада", "Alexandra", "Максиміліан" })
             {
                 var options = new PatternOptions { School = key, Shape = PatternShape.Card, Calm = 0.6, Roundness = 1 };
@@ -181,7 +183,7 @@ public sealed class FigureTests
     private static int[] ReadMotifs(Pattern pattern)
     {
         var key = pattern.School.Key;
-        var alphabet = Motifs.Schools[key];
+        var alphabet = Schools.Get(key).Art;
         var options = pattern.Options;
         var root = XElement.Parse(pattern.Svg);
         var ns = root.Name.Namespace;
@@ -191,12 +193,10 @@ public sealed class FigureTests
         {
             var calm = options.Grid == 4 ? Math.Max(0.55, options.Calm) : options.Calm;
             var body = Abstract.Tile(key, i, options.EffectiveRoundness, calm);
-            if (key == "plakhta" && options.Scheme.HasValue)
-                body = Stamp.Check(i, options.EffectiveRoundness, calm, false, false);
-            if (key == "tavriia" && options.Shape == PatternShape.Cover)
+            if (key == "plakhta" && options.Scheme.HasValue || key == "tavriia" && options.Shape == PatternShape.Cover)
             {
                 var canvas = new Canvas(options.EffectiveRoundness);
-                new Stamp(new Pen(canvas, 0, 0), false, calm, options.EffectiveRoundness).Tavriia(i, waves: false);
+                alphabet.Draw[i].Render(canvas, calm, false, alphabet.Pen, key == "plakhta" ? "even" : "coast");
                 body = canvas.Body();
             }
             paths.TryAdd(Paths(XElement.Parse($"<g>{body}</g>")), i);

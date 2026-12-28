@@ -1,0 +1,101 @@
+{
+  "term": 1,
+  "name": {
+    "en": "Rozha (eight-petalled flower)",
+    "uk": "Рожа"
+  },
+  "description": {
+    "en": "A flower with eight petals.",
+    "uk": "Квітка з вісьмома пелюстками."
+  },
+  "figure": "Triangular",
+  "sources": ["s1"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf"
+  },
+  "drawing": {
+    "parts": [
+      {"shape":"star","role":1,"args":[12,5.6],"stroke":2,"width":0},
+      {"shape":"flat","role":3,"args":[0,-2.6,2.6,0,0,2.6,-2.6,0]}
+    ]
+  },
+  "choices": {
+    "Any": [
+      [0,1]
+    ],
+    "Side": [
+      [0,1]
+    ]
+  },
+  "variants": [
+    {
+      "parts": [
+        {"shape":"polygon","role":3,"args":[12,12,8.5,12,12,8.5]},
+        {"shape":"polygon","role":3,"args":[-12,12,-8.5,12,-12,8.5]},
+        {"shape":"polygon","role":3,"args":[-12,-12,-8.5,-12,-12,-8.5]},
+        {"shape":"polygon","role":3,"args":[12,-12,8.5,-12,12,-8.5]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,0,-1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,0,-1]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,90,-1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,90,-1]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,90,1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,90,1]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,180,-1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,180,-1]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,180,1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,180,1]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,270,-1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,270,-1]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,270,1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,270,1]}
+      ],
+      "notes": [
+        {
+          "en": "Each petal is split in two.",
+          "uk": "Кожну пелюстку поділено навпіл."
+        },
+        {
+          "en": "Rozha (eight-petalled flower). A flower with eight petals.",
+          "uk": "«Рожа». Квітка з вісьмома пелюстками."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {"shape":"polygon","role":3,"args":[12,12,7,12,12,7]},
+        {"shape":"polygon","role":3,"args":[-12,12,-7,12,-12,7]},
+        {"shape":"polygon","role":3,"args":[-12,-12,-7,-12,-12,-7]},
+        {"shape":"polygon","role":3,"args":[12,-12,7,-12,12,-7]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,0,-1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,0,-1]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,90,-1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,90,-1]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,90,1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,90,1]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,180,-1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,180,-1]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,180,1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,180,1]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,270,-1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,270,-1]},
+        {"shape":"polygon","role":1,"args":[0.45,-1,5.2,-5.8,0.45,-6.6],"at":[0,0,1,270,1]},
+        {"shape":"polygon","role":2,"args":[5.2,-5.8,5.2,-11.4,0.45,-6.6],"at":[0,0,1,270,1]}
+      ],
+      "notes": [
+        {
+          "en": "Each petal is split in two.",
+          "uk": "Кожну пелюстку поділено навпіл."
+        },
+        {
+          "en": "Rozha (eight-petalled flower). A flower with eight petals.",
+          "uk": "«Рожа». Квітка з вісьмома пелюстками."
+        }
+      ]
+    }
+  ]
+}

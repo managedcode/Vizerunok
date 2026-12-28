@@ -1,0 +1,87 @@
+{
+  "term": 0,
+  "name": {
+    "en": "Vylohy (lyre-shaped flowers)",
+    "uk": "Вилоги"
+  },
+  "description": {
+    "en": "A lyre-shaped flower, similar to a tulip.",
+    "uk": "Квітка у формі ліри, схожа на тюльпан."
+  },
+  "figure": "Any",
+  "sources": ["s1","s2"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html"
+  },
+  "drawing": {
+    "parts": [
+      {"shape":"drop","role":1,"args":[-72,0,13,3.9],"at":[0,12,1,0,1],"stroke":4,"width":1.2},
+      {"shape":"drop","role":1,"args":[72,0,13,3.9],"at":[0,12,1,0,1],"stroke":4,"width":1.2},
+      {"shape":"drop","role":2,"args":[-48,0,17.6,3.9],"at":[0,12,1,0,1],"stroke":4,"width":1.2},
+      {"shape":"drop","role":2,"args":[48,0,17.6,3.9],"at":[0,12,1,0,1],"stroke":4,"width":1.2},
+      {"shape":"drop","role":1,"args":[-24,0,22,3.9],"at":[0,12,1,0,1],"stroke":4,"width":1.2},
+      {"shape":"drop","role":1,"args":[24,0,22,3.9],"at":[0,12,1,0,1],"stroke":4,"width":1.2},
+      {"shape":"drop","role":3,"args":[0,0,22,3.9],"at":[0,12,1,0,1],"stroke":4,"width":1.2},
+      {"shape":"half","role":4,"args":[5,0,0,12,0],"stroke":4,"width":1.2}
+    ]
+  },
+  "choices": {
+    "Any": [0],
+    "Side": 1
+  },
+  "variants": [
+    {
+      "parts": [
+        {"shape":"petal","role":4,"args":[104,0,10.4,2.6,0,0,6],"at":[0,0,1,0,-1]},
+        {"shape":"petal","role":3,"args":[104,1.248,9.464,1.56,0,0,6],"at":[0,0,1,0,-1]},
+        {"shape":"petal","role":4,"args":[58,0,13.4,4,0,0,6],"at":[0,0,1,0,-1]},
+        {"shape":"petal","role":1,"args":[58,1.6079999999999999,12.194,2.4,0,0,6],"at":[0,0,1,0,-1]},
+        {"shape":"petal","role":4,"args":[28,0,15.4,4,0,0,6],"at":[0,0,1,0,-1]},
+        {"shape":"petal","role":2,"args":[28,1.8479999999999999,14.014000000000001,2.4,0,0,6],"at":[0,0,1,0,-1]},
+        {"shape":"petal","role":4,"args":[104,0,10.4,2.6,0,0,6]},
+        {"shape":"petal","role":3,"args":[104,1.248,9.464,1.56,0,0,6]},
+        {"shape":"petal","role":4,"args":[58,0,13.4,4,0,0,6]},
+        {"shape":"petal","role":1,"args":[58,1.6079999999999999,12.194,2.4,0,0,6]},
+        {"shape":"petal","role":4,"args":[28,0,15.4,4,0,0,6]},
+        {"shape":"petal","role":2,"args":[28,1.8479999999999999,14.014000000000001,2.4,0,0,6]},
+        {"shape":"petal","role":4,"args":[0,0,16.4,4.2,0,0,6]},
+        {"shape":"petal","role":1,"args":[0,1.9679999999999997,14.924,2.52,0,0,6]},
+        {"shape":"petal","role":4,"args":[-58,4,9.4,0.7,1,0,6]},
+        {"shape":"petal","role":4,"args":[-28,4,9.4,0.7,1,0,6]},
+        {"shape":"petal","role":4,"args":[0,4,9.4,0.7,1,0,6]},
+        {"shape":"petal","role":4,"args":[28,4,9.4,0.7,1,0,6]},
+        {"shape":"petal","role":4,"args":[58,4,9.4,0.7,1,0,6]},
+        {"shape":"dot","role":4,"args":[0,7,2.6]},
+        {"shape":"dot","role":3,"args":[0,7,1.7]}
+      ],
+      "notes": [
+        {
+          "en": "Vylohy (lyre-shaped flowers). A lyre-shaped flower, similar to a tulip.",
+          "uk": "«Вилоги». Квітка у формі ліри, схожа на тюльпан."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {"shape":"curve","role":4,"args":[0.9,0,3,6,8,10,-6,18,0],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[10,0,9.4,3.2,0,11.4,1.6],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":1,"args":[10,0.8,8.2,2.1,0,11.4,1.6],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[110,0,9.4,3.2,0,11.4,1.6],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":1,"args":[110,0.8,8.2,2.1,0,11.4,1.6],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[60,0,9.4,3.2,0,11.4,1.6],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":2,"args":[60,0.8,8.2,2.1,0,11.4,1.6],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[-10,0,7.6,1.9,1,4,5],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":3,"args":[-10,1,5.8,0.9,1,4,5],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[200,0,7.6,1.9,1,6.4,4.4],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":3,"args":[200,1,5.8,0.9,1,6.4,4.4],"at":[-11.5,0,1,0,1]}
+      ],
+      "notes": [
+        {
+          "en": "Kosytsi (plant motifs). A plant element of the painting.",
+          "uk": "«Косиці». Рослинний елемент розпису."
+        }
+      ]
+    }
+  ]
+}

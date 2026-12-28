@@ -13,10 +13,11 @@
 Традиційні барви · Медові й каштанові відтінки передають світло й тінь на гранях заглибини.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 6,05∶1, найменша відстань в OKLab — 0,162.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.7.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
 vizerunok generate --school rizba --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела
 https://nz.lviv.ua/archiv/2012-1/13.pdf
 https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy
 https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
+https://museum.mincult.gov.ua/collections/lozhkar-149667

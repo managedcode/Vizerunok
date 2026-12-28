@@ -1,0 +1,236 @@
+{
+  "key": "boiko",
+  "order": 8,
+  "title": {
+    "en": "Boiko embroidery",
+    "uk": "Бойківська вишивка",
+    "sources": ["s1", "s2"]
+  },
+  "label": {
+    "uk": "Бойки",
+    "en": "Boiko",
+    "sources": ["s1", "s2"]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": ["s1", "s2"]
+  },
+  "region": {
+    "en": "Boiko region",
+    "uk": "Бойківщина",
+    "sources": ["s1", "s2"]
+  },
+  "oblast": {
+    "en": "Lviv, Ivano-Frankivsk and Zakarpattia",
+    "uk": "Львівська, Івано-Франківська та Закарпатська",
+    "sources": ["s1", "s2"]
+  },
+  "place": {
+    "en": "Boiko region, spanning parts of Lviv, Ivano-Frankivsk and Zakarpattia regions",
+    "uk": "Бойківщина на Львівщині, Івано-Франківщині й Закарпатті",
+    "sources": ["s1", "s2"]
+  },
+  "lat": 49.2,
+  "lon": 23.0,
+  "description": {
+    "en": "The embroidery leaves some of the sleeve bare.",
+    "uk": "Між узорами на рукавах залишали чисте полотно.",
+    "sources": ["s1", "s2"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Boiko embroidery is sparing: sleeves are never fully covered.",
+      "uk": "Бойківська вишивка ощадлива: рукав ніколи не зашивали повністю.",
+      "sources": ["s1", "s2"]
+    },
+    {
+      "year": null,
+      "en": "Until the 1930s it was mostly geometric and made with hand-spun thread in grey, black, red and blue.",
+      "uk": "До 1930-х років вона була переважно геометричною, а шили її нитками ручного прядіння сірого, чорного, червоного та синього кольорів.",
+      "sources": ["s1", "s2"]
+    }
+  ],
+  "technique": {
+    "en": "Stitches are laid over small pleats of gathered cloth, so the seam holds the pleats and makes the pattern at the same time; the nyzynka stitch is also common.",
+    "uk": "Шви кладуть поверх дрібних складок (брижів) зібраного полотна, тож шов водночас тримає складки й утворює узор; поширена також низинка.",
+    "sources": ["s1", "s2"]
+  },
+  "usage": {
+    "en": "Stitches secure pleats and leave part of the sleeve plain.",
+    "uk": "Стежки закріплюють складки, частина рукава залишається без вишивки.",
+    "sources": ["s1", "s2"]
+  },
+  "colors": {
+    "en": "Mostly red, often with blue or black.",
+    "uk": "Переважно червоний, часто із синім або чорним.",
+    "sources": ["s1", "s2"]
+  },
+  "pen": "stitch",
+  "palettes": [
+    {
+      "ground": "#fff8ea",
+      "main": "#d8102a",
+      "second": "#1546b8",
+      "accent": "#ffb81c",
+      "line": "#15100f"
+    },
+    {
+      "ground": "#fff8ea",
+      "main": "#1546b8",
+      "second": "#d8102a",
+      "accent": "#ffb81c",
+      "line": "#15100f"
+    }
+  ],
+  "schemeSources": ["s1", "s2"],
+  "schemes": [
+    "Bands"
+  ],
+  "layout": {
+    "central": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "band": "chevrons",
+    "bandVariety": 2
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1939,
+      "en": "Descriptions of Boiko dress document geometric embroidery before the end of the 1930s.",
+      "uk": "В описах бойківського одягу засвідчено геометричну вишивку до кінця тридцятих років двадцятого століття.",
+      "sources": ["s2"]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Л. Семчук. Вишивка в народному одязі Рожнятівщини та Долинщини (Народознавчі зошити, 2009)",
+      "author": "Л. Семчук",
+      "year": 2009,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2009-5-6/25.pdf",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Закарпатська вишивка",
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://visit-uzhhorod.itc.gov.ua/2022/11/23/strong-zakarpatska-vyshyvka-strong/",
+      "supports": {
+        "en": "Local practice and terminology",
+        "uk": "Місцеві звичаї й термінологія"
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#fffaf0",
+      "main": "#c8102e",
+      "second": "#1c4fa0",
+      "accent": "#17151a",
+      "line": "#17151a"
+    },
+    {
+      "ground": "#fffaf0",
+      "main": "#1c4fa0",
+      "second": "#c8102e",
+      "accent": "#f2b01e",
+      "line": "#17151a"
+    },
+    {
+      "ground": "#fffaf0",
+      "main": "#c8102e",
+      "second": "#17151a",
+      "accent": "#f2b01e",
+      "line": "#17151a"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#dcf1ff",
+      "main": "#1a6dff",
+      "second": "#1d0a5c",
+      "accent": "#ffffff",
+      "line": "#1d0a5c"
+    },
+    {
+      "ground": "#ffffff",
+      "main": "#1a6dff",
+      "second": "#1d0a5c",
+      "accent": "#ffd93b",
+      "line": "#1d0a5c"
+    },
+    {
+      "ground": "#dcf1ff",
+      "main": "#512bd4",
+      "second": "#1a6dff",
+      "accent": "#d90f6b",
+      "line": "#1d0a5c"
+    }
+  ],
+  "terms": [
+    {
+      "term": 1,
+      "name": {
+        "en": "Kvadrat z krapkoiu (square with a dot)",
+        "uk": "Квадрат з крапкою"
+      },
+      "description": {
+        "en": "A square divided crosswise with a dot inside.",
+        "uk": "Квадрат, поділений навхрест, із крапкою всередині."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 2,
+      "name": {
+        "en": "Vosmypeliustkova rozetka (eight-petal rosette)",
+        "uk": "Восьмипелюсткова розетка"
+      },
+      "description": {
+        "en": "A geometric flower with eight petals.",
+        "uk": "Геометрична квітка з вісьмома пелюстками."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 3,
+      "name": {
+        "en": "Derevo zhyttia (tree of life)",
+        "uk": "Дерево життя"
+      },
+      "description": {
+        "en": "A small upright plant, often three in a row above the shoulder band.",
+        "uk": "Невелика пряма рослина, часто три поруч над смугою уставки."
+      },
+      "sources": ["s1", "s2"]
+    }
+  ]
+}

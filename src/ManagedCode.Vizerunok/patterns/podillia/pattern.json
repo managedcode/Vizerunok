@@ -1,0 +1,254 @@
+{
+  "key": "podillia",
+  "order": 6,
+  "title": {
+    "en": "Podillia embroidery",
+    "uk": "Подільська вишивка",
+    "sources": ["s1", "s2"]
+  },
+  "label": {
+    "uk": "Поділля",
+    "en": "Podillia",
+    "sources": ["s1", "s2"]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": ["s1", "s2"]
+  },
+  "region": {
+    "en": "Eastern Podillia",
+    "uk": "Східне Поділля",
+    "sources": ["s1", "s2"]
+  },
+  "oblast": {
+    "en": "Vinnytsia",
+    "uk": "Вінницька",
+    "sources": ["s1", "s2"]
+  },
+  "place": {
+    "en": "Klembivka, Vinnytsia oblast (East Podillia)",
+    "uk": "Клембівка, Вінницька область (Східне Поділля)",
+    "sources": ["s1", "s2"]
+  },
+  "lat": 48.4,
+  "lon": 28.4,
+  "description": {
+    "en": "Writer Mykhailo Kotsiubynskyi praised the embroiderers of Klembivka in 1892.",
+    "uk": "Про клембівських вишивальниць писав Михайло Коцюбинський.",
+    "sources": ["s1", "s2"]
+  },
+  "history": [
+    {
+      "year": 1892,
+      "en": "In 1892 the writer Mykhailo Kotsiubynskyi wrote about the gifted embroiderers of Klembivka in an article on Podillia women's work for the Chicago exhibition.",
+      "uk": "У 1892 році Михайло Коцюбинський написав про талановитих вишивальниць Клембівки у статті про вироби подільських селянок для виставки в Чикаго.",
+      "sources": ["s1", "s2"]
+    },
+    {
+      "year": null,
+      "en": "In the early 20th century their work was sold in England, Germany and Denmark.",
+      "uk": "На початку ХХ століття їхні вироби продавали в Англії, Німеччині та Данії.",
+      "sources": ["s1"]
+    },
+    {
+      "year": 2020,
+      "en": "The Klembivka shirt \"with a flower\" joined the national heritage list in 2020.",
+      "uk": "Клембівську сорочку «з квіткою» внесли до Національного переліку у 2020 році.",
+      "sources": ["s3"]
+    }
+  ],
+  "technique": {
+    "en": "Counted nyz stitch worked from the wrong side of the cloth, usually in black or red, with small touches of another colour added from the front.",
+    "uk": "Лічильна низь, яку шиють зі зворотного боку полотна, переважно чорним або червоним, а з лицьового боку додають трохи іншої барви.",
+    "sources": ["s1", "s2"]
+  },
+  "usage": {
+    "en": "Embroiderers counted threads to lay patterns on shirt sleeves.",
+    "uk": "На рукавах сорочок вишивали, рахуючи нитки полотна.",
+    "sources": ["s1", "s2"]
+  },
+  "colors": {
+    "en": "Mainly black or red, with some yellow; wedding shirts could be white on white.",
+    "uk": "Переважно чорний або червоний, із додаванням жовтого; весільні сорочки могли бути білим по білому.",
+    "sources": ["s1", "s2"]
+  },
+  "pen": "stitch",
+  "palettes": [
+    {
+      "ground": "#fff8ea",
+      "main": "#15100f",
+      "second": "#d8102a",
+      "accent": "#ffb81c",
+      "line": "#15100f"
+    },
+    {
+      "ground": "#d8102a",
+      "main": "#fff8ea",
+      "second": "#15100f",
+      "accent": "#ffb81c",
+      "line": "#15100f"
+    },
+    {
+      "ground": "#15100f",
+      "main": "#fff8ea",
+      "second": "#d8102a",
+      "accent": "#ffb81c",
+      "line": "#fff8ea"
+    }
+  ],
+  "schemeSources": ["s1", "s2"],
+  "schemes": [
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0,
+      2
+    ],
+    "woven": true
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1892,
+      "en": "A report from 1892 names the embroiderers of Klembivka.",
+      "uk": "У дописі 1892 року йдеться про вишивальниць Клембівки.",
+      "sources": [
+        "early"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Клембівська сорочка (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Подільська вишиванка (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "early",
+      "title": "Відомості про клембівських вишивальниць, с. 19",
+      "author": null,
+      "year": null,
+      "kind": "Article",
+      "url": "https://files.znu.edu.ua/files/Bibliobooks/Inshi84/0064555.pdf#page=19",
+      "supports": {
+        "en": "Published discussion of the 1892 report on Klembivka",
+        "uk": "Розгляд публікації про Клембівку за 1892 рік"
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#fffaf0",
+      "main": "#17151a",
+      "second": "#c8102e",
+      "accent": "#f2b01e",
+      "line": "#17151a"
+    },
+    {
+      "ground": "#fffaf0",
+      "main": "#c8102e",
+      "second": "#17151a",
+      "accent": "#f2b01e",
+      "line": "#c8102e"
+    },
+    {
+      "ground": "#c8102e",
+      "main": "#fffaf0",
+      "second": "#17151a",
+      "accent": "#f2b01e",
+      "line": "#fffaf0"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#d90f6b",
+      "second": "#1d0a5c",
+      "accent": "#ffd93b",
+      "line": "#1d0a5c"
+    },
+    {
+      "ground": "#ffe3f5",
+      "main": "#1d0a5c",
+      "second": "#d90f6b",
+      "accent": "#512bd4",
+      "line": "#d90f6b"
+    }
+  ],
+  "terms": [
+    {
+      "term": 0,
+      "name": {
+        "en": "Romb (rhombus)",
+        "uk": "Ромб"
+      },
+      "description": {
+        "en": "A diamond, often with long sides or lines that run past its corners.",
+        "uk": "Ромб, часто з видовженими сторонами."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 2,
+      "name": {
+        "en": "Sosonka (little pine)",
+        "uk": "Сосонка"
+      },
+      "description": {
+        "en": "A straight stem with short slanting needles on both sides.",
+        "uk": "Пряме стебло з короткими навскісними голками з обох боків."
+      },
+      "sources": ["s1", "s2"]
+    }
+  ]
+}

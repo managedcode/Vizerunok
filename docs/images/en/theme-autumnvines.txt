@@ -16,7 +16,7 @@ On #c1d52c, the main colours are #551855 and #fff1ae, with #98620d for accents a
 Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
 Colour check in five views passed. Minimum contrast 7.45∶1, minimum OKLab distance 0.100.
 
-To draw this again, use Vizerunok 0.7.0.
+To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --scheme bands --grid 1 --variety 3 --shape card --style abstract --roundness 0 --calm 0 --theme autumn-vines --language english -- 'Lviv'
 
 Sources
@@ -24,3 +24,4 @@ https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727
 https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0
 https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://lvivskansen.org/bez-kategoriyi/vystavka-yavorivska-igrashka/

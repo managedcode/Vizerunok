@@ -1,0 +1,71 @@
+<Project>
+  <!-- Edition.ReadSchools still reads a manifest resource by name. Project only
+       its name/description pairs until that consumer switches to School.Motifs. -->
+  <UsingTask TaskName="ProjectMotifNames" TaskFactory="RoslynCodeTaskFactory"
+             AssemblyFile="$(MSBuildToolsPath)/Microsoft.Build.Tasks.Core.dll">
+    <ParameterGroup>
+      <Patterns ParameterType="Microsoft.Build.Framework.ITaskItem[]" Required="true" />
+      <Destination ParameterType="System.String" Required="true" />
+    </ParameterGroup>
+    <Task>
+      <Using Namespace="System.Runtime.Serialization.Json" />
+      <Using Namespace="System.Collections.Generic" />
+      <Code Type="Method" Language="cs"><![CDATA[
+        public class Text { public string en { get; set; } public string uk { get; set; } }
+        public class Entry : Text
+        {
+            public Text description { get; set; }
+        }
+        public class Motif
+        {
+            public int? term { get; set; }
+            public Text name { get; set; }
+            public Text description { get; set; }
+        }
+        public class Pattern { public Motif[] terms { get; set; } }
+        public class Index { public Entry[] motifs { get; set; } }
+        public class Catalogue { public Dictionary<string, Index> traditions { get; set; } }
+
+        private T Read<T>(string file)
+        {
+            using (var stream = File.OpenRead(file))
+                return (T)new DataContractJsonSerializer(typeof(T)).ReadObject(stream);
+        }
+
+        public override bool Execute()
+        {
+            var catalogue = new Catalogue { traditions = new Dictionary<string, Index>() };
+            foreach (var item in Patterns)
+            {
+                var path = item.GetMetadata("FullPath");
+                var dir = Path.GetDirectoryName(path);
+                var terms = Read<Pattern>(path).terms ?? Array.Empty<Motif>();
+                var files = Directory.GetFiles(Path.Combine(dir, "motifs"), "*.json").OrderBy(f => f, StringComparer.Ordinal);
+                var entries = terms.Concat(files.Select(Read<Motif>)).Where(m => m.name != null)
+                    .OrderBy(m => m.term ?? int.MaxValue).GroupBy(m => m.name.uk).Select(g => g.First())
+                    .Select(m => new Entry { en = m.name.en, uk = m.name.uk, description = m.description }).ToArray();
+                catalogue.traditions[Path.GetFileName(dir)] = new Index { motifs = entries };
+            }
+            var options = new DataContractJsonSerializerSettings { UseSimpleDictionaryFormat = true };
+            using (var stream = new MemoryStream())
+            {
+                new DataContractJsonSerializer(typeof(Catalogue), options).WriteObject(stream, catalogue);
+                var bytes = stream.ToArray();
+                if (!File.Exists(Destination) || !bytes.SequenceEqual(File.ReadAllBytes(Destination)))
+                    File.WriteAllBytes(Destination, bytes);
+            }
+            return true;
+        }
+      ]]></Code>
+    </Task>
+  </UsingTask>
+  <Target Name="ProjectPrerenderCatalogue" BeforeTargets="AssignTargetPaths"
+          Condition="'$(RuntimeIdentifier)' != 'browser-wasm'">
+    <ItemGroup>
+      <Pattern Include="patterns/*/pattern.json" Exclude="patterns/_template/**" />
+      <EmbeddedResource Include="$(IntermediateOutputPath)Prerender.g.json"
+                        LogicalName="ManagedCode.Vizerunok.Data.Facts.json" WithCulture="false" />
+    </ItemGroup>
+    <ProjectMotifNames Patterns="@(Pattern)" Destination="$(IntermediateOutputPath)Prerender.g.json" />
+  </Target>
+</Project>

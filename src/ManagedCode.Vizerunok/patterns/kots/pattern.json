@@ -1,0 +1,130 @@
+{
+  "key": "kots",
+  "order": 30,
+  "title": {
+    "en": "Kharkiv kots carpets",
+    "uk": "Харківське коцарство",
+    "sources": ["s1"]
+  },
+  "label": {
+    "uk": "Коци",
+    "en": "Kots",
+    "sources": ["s1"]
+  },
+  "craft": {
+    "en": "Weaving",
+    "uk": "Ткацтво",
+    "sources": ["s1"]
+  },
+  "region": {
+    "en": "Sloboda Ukraine",
+    "uk": "Слобожанщина",
+    "sources": ["s1"]
+  },
+  "oblast": {
+    "en": "Kharkiv",
+    "uk": "Харківська",
+    "sources": ["s1"]
+  },
+  "place": {
+    "en": "Kharkiv",
+    "uk": "Харків",
+    "sources": ["s1"]
+  },
+  "lat": 49.99,
+  "lon": 36.23,
+  "description": {
+    "en": "On a horse blanket, gaps in the pile form part of the pattern.",
+    "uk": "На кінській попоні частину узору утворюють ділянки без ворсу.",
+    "sources": ["s1"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "On a horse blanket in the Kharkiv History Museum, the weaver formed part of the pattern by leaving patches without pile.",
+      "uk": "На попоні з Харківського історичного музею частину узору утворюють ділянки без ворсу.",
+      "sources": ["s1"]
+    }
+  ],
+  "technique": {
+    "en": "Weavers tie long tufts of wool in rows and separate the rows with bands of plain weave.",
+    "uk": "Коцарі в’яжуть довгий вовняний ворс рядами, а між ними залишають смуги гладкого ткання.",
+    "sources": ["s1"]
+  },
+  "usage": {
+    "en": "Areas with and without pile form a design on a horse blanket.",
+    "uk": "На кінській попоні ділянки з ворсом і без нього утворюють узор.",
+    "sources": ["s1"]
+  },
+  "colors": {
+    "en": "Blue, red and green against cream in this drawing.",
+    "uk": "Тут сині, червоні й зелені смуги поєднано з кремовими.",
+    "sources": ["s1"]
+  },
+  "pen": "weave",
+  "palettes": [
+    {
+      "ground": "#15387b",
+      "main": "#f23a41",
+      "second": "#39a774",
+      "accent": "#fff0cd",
+      "line": "#15387b"
+    },
+    {
+      "ground": "#fff1cd",
+      "main": "#174490",
+      "second": "#cb1436",
+      "accent": "#18775e",
+      "line": "#fff1cd"
+    }
+  ],
+  "schemeSources": ["s1"],
+  "schemes": [
+    "Repeat"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "carpets",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1814,
+      "en": "The museum documents the production of pile rugs in Kharkiv in 1814.",
+      "uk": "Музей наводить дані про виготовлення коців у Харкові 1814 року.",
+      "sources": ["s1"]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Розвиток коцарства на Харківщині. Харківський історичний музей",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://museum.kh.ua/academic/publications.html?n=481",
+      "supports": {
+        "en": "Objects and their decoration",
+        "uk": "Предмети та їх оздоблення"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Відновити забуте: традиційне харківське коцарство",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    }
+  ]
+}

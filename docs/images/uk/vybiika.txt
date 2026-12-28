@@ -13,9 +13,10 @@
 Традиційні барви · На лляному тлі тут темно-синя або чорна фарба, іноді обидві.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 8,64∶1, найменша відстань в OKLab — 0,580.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.7.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
 vizerunok generate --school vybiika --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела
 https://nz.lviv.ua/archiv/2020-4/11.pdf
 https://www.museum-ukraine.info/?p=11359
+https://www.ifkm.if.ua/page237.html

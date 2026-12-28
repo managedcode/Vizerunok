@@ -1,0 +1,82 @@
+{
+  "term": 3,
+  "name": {
+    "en": "Myhdal (almond)",
+    "uk": "Мигдаль"
+  },
+  "description": {
+    "en": "An almond shape or blossom. It is often read as a sign of an unmarried girl.",
+    "uk": "Мигдаль або його цвіт часто пов’язують із незаміжньою дівчиною."
+  },
+  "meaning": {"en": "The almond is often read as an unmarried girl.", "uk": "Мигдаль часто тлумачать як образ незаміжньої дівчини."},
+  "figure": "Any",
+  "sources": ["s1","s2"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601"
+  },
+  "drawing": {
+    "parts": [
+      {"shape":"path","role":2,"args":[],"path":"M-0.5 12C0.5 3 -1 -12 -7.4 -11.6C-12.6 -11.2 -12.6 -4 -9 -3.4C-12.8 2 -10 10 -0.5 12z"},
+      {"shape":"path","role":3,"args":[],"path":"M-2.8 8.6C-2.2 2 -3 -6 -6.6 -7.4C-6.4 -2 -9.4 4 -2.8 8.6z"},
+      {"shape":"path","role":1,"args":[],"path":"M0.5 12C-0.5 3 1 -12 7.4 -11.6C12.6 -11.2 12.6 -4 9 -3.4C12.8 2 10 10 0.5 12z"},
+      {"shape":"path","role":3,"args":[],"path":"M2.8 8.6C2.2 2 3 -6 6.6 -7.4C6.4 -2 9.4 4 2.8 8.6z"},
+      {"shape":"lens","role":4,"args":[0,-11.6,-1,0.01]},
+      {"shape":"flat","role":4,"args":[0,-10.8,2.4,-8.4,0,-6,-2.4,-8.4]}
+    ]
+  },
+  "choices": {
+    "Any": [0],
+    "Side": 1
+  },
+  "variants": [
+    {
+      "parts": [
+        {"shape":"petal","role":1,"args":[-72,1,14.4,2.4,0,0,6]},
+        {"shape":"petal","role":3,"args":[-72,2,9.4,0.7,1,0,6]},
+        {"shape":"petal","role":2,"args":[-48,1,14.4,2.4,0,0,6]},
+        {"shape":"petal","role":3,"args":[-48,2,9.4,0.7,1,0,6]},
+        {"shape":"petal","role":1,"args":[-24,1,14.4,2.4,0,0,6]},
+        {"shape":"petal","role":3,"args":[-24,2,9.4,0.7,1,0,6]},
+        {"shape":"petal","role":2,"args":[0,1,14.4,2.4,0,0,6]},
+        {"shape":"petal","role":3,"args":[0,2,9.4,0.7,1,0,6]},
+        {"shape":"petal","role":1,"args":[24,1,14.4,2.4,0,0,6]},
+        {"shape":"petal","role":3,"args":[24,2,9.4,0.7,1,0,6]},
+        {"shape":"petal","role":2,"args":[48,1,14.4,2.4,0,0,6]},
+        {"shape":"petal","role":3,"args":[48,2,9.4,0.7,1,0,6]},
+        {"shape":"petal","role":1,"args":[72,1,14.4,2.4,0,0,6]},
+        {"shape":"petal","role":3,"args":[72,2,9.4,0.7,1,0,6]},
+        {"shape":"polygon","role":4,"args":[-3.2,4,3.2,4,2,10.6,-2,10.6]},
+        {"shape":"petal","role":4,"args":[72,1,10,1.7,1,0,0],"at":[0,8,1,0,-1]},
+        {"shape":"petal","role":4,"args":[72,1,10,1.7,1,0,0],"at":[0,8,1,0,1]}
+      ],
+      "notes": [
+        {
+          "en": "Hvozdyka (carnation). A fan-shaped flower with a toothed edge. It is often read as a sign of an older person, wisdom and experience.",
+          "uk": "«Гвоздика». Віялоподібну квітку із зубчастим краєм часто пов’язують зі старшою людиною, мудрістю й досвідом."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {"shape":"curve","role":4,"args":[0.9,0,2,5,-9,13,10,20,-3],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":1,"args":[0,0,9,3.4,0,0,0],"at":[-5.1,-3.6,1,28,1]},
+        {"shape":"petal","role":0,"args":[0,1.6,7.6,2,0,0,0],"at":[-5.1,-3.6,1,28,1]},
+        {"shape":"petal","role":3,"args":[0,2.6,6.8,1.1,0,0,0],"at":[-5.1,-3.6,1,28,1]},
+        {"shape":"petal","role":1,"args":[0,0,9,3.4,0,0,0],"at":[3.0999999999999996,3.2,1,200,1]},
+        {"shape":"petal","role":0,"args":[0,1.6,7.6,2,0,0,0],"at":[3.0999999999999996,3.2,1,200,1]},
+        {"shape":"petal","role":3,"args":[0,2.6,6.8,1.1,0,0,0],"at":[3.0999999999999996,3.2,1,200,1]},
+        {"shape":"petal","role":2,"args":[200,0,5.4,1.5,1,3,-2.4],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":2,"args":[20,0,5.4,1.5,1,10,0.4],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":2,"args":[215,0,5.4,1.5,1,10.6,1],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":2,"args":[100,0,5.4,1.5,1,18,0.4],"at":[-11.5,0,1,0,1]}
+      ],
+      "notes": [
+        {
+          "en": "Myhdal (almond). An almond shape or blossom. It is often read as a sign of an unmarried girl.",
+          "uk": "«Мигдаль». Мигдаль або його цвіт часто пов’язують із незаміжньою дівчиною."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "key": "tavriia",
+  "order": 24,
+  "title": {
+    "en": "Tavriia painting",
+    "uk": "Таврійський розпис",
+    "sources": ["s1", "s2"]
+  },
+  "label": {
+    "uk": "Таврія",
+    "en": "Tavriia",
+    "sources": ["s1", "s2"]
+  },
+  "craft": {
+    "en": "Painting",
+    "uk": "Розпис",
+    "sources": ["s1", "s2"]
+  },
+  "region": {
+    "en": "Northern Black Sea coast",
+    "uk": "Північне Причорномор’я",
+    "sources": ["s1", "s2"]
+  },
+  "oblast": {
+    "en": "Mykolaiv",
+    "uk": "Миколаївська",
+    "sources": ["s1", "s2"]
+  },
+  "place": {
+    "en": "Kutsurub, Mykolaiv region",
+    "uk": "Куцуруб, Миколаївська область",
+    "sources": ["s1", "s2"]
+  },
+  "lat": 46.653,
+  "lon": 31.618,
+  "description": {
+    "en": "Waves, sails and nets in a modern coastal scene.",
+    "uk": "Хвилі, вітрила й сіті в сучасному морському краєвиді.",
+    "sources": ["s1", "s2"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "In Kutsurub, Liubov Paraniuk painted a bus shelter in the colours of the coast.",
+      "uk": "У Куцурубі Любов Паранюк оздобила таврійським розписом автобусну зупинку.",
+      "sources": ["s2"]
+    }
+  ],
+  "technique": {
+    "en": "On pale walls, painters used brushstrokes to suggest waves, sails and the mesh of a fishing net.",
+    "uk": "На світлих стінах мазальниці виводили пензлем хвилі, вітрила й вічка рибальської сіті.",
+    "sources": ["s1", "s2"]
+  },
+  "usage": {
+    "en": "The account describes waves painted on pale walls.",
+    "uk": "В описі йдеться про хвилі, намальовані на світлих стінах.",
+    "sources": ["s1", "s2"]
+  },
+  "colors": {
+    "en": "White and misty blue, with a touch of orange in this drawing.",
+    "uk": "Білий і туманно-блакитний. У цьому малюнку до них додано трохи жовтогарячого.",
+    "sources": ["s1", "s2"]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#9dd2e9",
+      "main": "#134887",
+      "second": "#499ad3",
+      "accent": "#ffffff",
+      "line": "#f35b25"
+    },
+    {
+      "ground": "#a8d1e4",
+      "main": "#174685",
+      "second": "#368dc2",
+      "accent": "#ffffff",
+      "line": "#ef6324"
+    }
+  ],
+  "schemeSources": ["s1", "s2"],
+  "schemes": [
+    "Bands"
+  ],
+  "layout": {
+    "focus": {
+      "Bands": [
+        1,
+        3,
+        4
+      ]
+    },
+    "band": "sea"
+  },
+  "acceptance": {
+    "status": "review",
+    "object": "walls",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "reason": {
+      "en": "A modern painted shelter cannot establish a historical household tradition.",
+      "uk": "Сучасний розпис зупинки не засвідчує історичної побутової традиції."
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Таврійський розпис: диво Причорномор’я",
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://ocnt.com.ua/tavrijskij-rozpis-divo-prichornomorya/",
+      "supports": {
+        "en": "Local practice and terminology",
+        "uk": "Місцеві звичаї й термінологія"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Особливості техніки таврійського розпису на Миколаївщині",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://suspilne.media/amp/mykolaiv/156581-osoblivosti-tehniki-tavrijskogo-rozpisu-na-mikolaivsini-rozpovidae-majstrina/",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+      "author": "Міністерство культури України",
+      "year": null,
+      "kind": "Register",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    }
+  ]
+}

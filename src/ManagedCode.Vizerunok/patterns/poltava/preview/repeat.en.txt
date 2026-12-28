@@ -1,0 +1,26 @@
+“Lviv” · Poltava embroidery
+Reshetylivka, Poltava oblast
+
+The raised white pattern changes with the light: from one side it shines, from another it almost disappears. In 1969 Reshetylivka embroiderers made a dress for the actress Sophia Loren. The technique joined the national heritage list in 2017.
+White thread on white cloth, with five to seven techniques in one piece: satin stitch, drawn-thread work, cutwork and small eyelets.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Lamane derevo (broken tree). A branch whose stem bends at angles.
+Look for leaves with openwork centres and the broken branch, a stem that turns.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fbf6ec, the main colours are #8d7a5c and #cdbb98, with #8d7a5c for accents and #8d7a5c for outlines.
+Traditional palette · White on white, sometimes with unbleached or ash-grey thread for contrast.
+Colour check in five views passed. Minimum contrast 3.77∶1, minimum OKLab distance 0.176.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school poltava --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
+https://pednauki.pnpu.edu.ua/article/download/289406/282963/668010
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://honchar.org.ua/collections/detail/3195

@@ -5,9 +5,12 @@ namespace ManagedCode.Vizerunok.Drawing;
 internal readonly record struct Design(int Main, int Side, int Detail)
 {
     internal static Design Choose(string school, string name, bool calm, PatternFigure figure = PatternFigure.Any)
+        => Choose(Schools.Get(school), name, calm, figure);
+
+    internal static Design Choose(School school, string name, bool calm, PatternFigure figure = PatternFigure.Any)
     {
-        var alphabet = Motifs.Schools[school];
-        var seed = new Seed(school + "/" + name, separator: '#');
+        var alphabet = school.Art;
+        var seed = new Seed(school.Key + "/" + name, separator: '#');
         var set = alphabet.Allowed(figure, calm);
         var n = set.Length;
         if (!calm)

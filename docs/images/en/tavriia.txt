@@ -13,7 +13,7 @@ On #9dd2e9, the main colours are #134887 and #499ad3, with #ffffff for accents a
 Traditional palette · White and misty blue, with a touch of orange in this drawing.
 Colour check in five views passed. Minimum contrast 5.08∶1, minimum OKLab distance 0.149.
 
-To draw this again, use Vizerunok 0.7.0.
+To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school tavriia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

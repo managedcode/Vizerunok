@@ -16,7 +16,7 @@ Lightness adjusted for visibility #ffc72e → #ffd87e, #fff6df → #fffaeb.
 Traditional palette · Red and green patterns, often on a yellow ground, with small white, brown or black details.
 Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.089.
 
-To draw this again, use Vizerunok 0.7.0.
+To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --scheme radial --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
@@ -24,6 +24,7 @@ https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727
 https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0
 https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://lvivskansen.org/bez-kategoriyi/vystavka-yavorivska-igrashka/
 
 “Kyiv” · Hutsul wood carving
 Yavoriv, Kosiv district, Ivano-Frankivsk region
@@ -42,13 +43,14 @@ On #cd814a, the main colours are #411807 and #793614, with #ffda91 for accents a
 Traditional palette · Honey and chestnut tones suggest the lit and shaded faces of a cut.
 Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.136.
 
-To draw this again, use Vizerunok 0.7.0.
+To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --scheme radial --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kyiv'
 
 Sources
 https://nz.lviv.ua/archiv/2012-1/13.pdf
 https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy
 https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
+https://museum.mincult.gov.ua/collections/lozhkar-149667
 
 “Odesa” · Örnek
 Crimea, Ukraine
@@ -68,7 +70,7 @@ Lightness adjusted for visibility #0b6b4b → #00432d.
 Traditional palette · Flowers and trees are most often shown in shades of pink, green, yellow and blue.
 Colour check in five views passed. Minimum contrast 3.23∶1, minimum OKLab distance 0.085.
 
-To draw this again, use Vizerunok 0.7.0.
+To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --scheme medallion --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Odesa'
 
 Sources
@@ -76,6 +78,7 @@ https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-
 https://www.ornek-crimea.com/about-ornek-en
 https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BD%D0%B5%D0%BA_(%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82)
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://www.nmiu.org/exhibits/museum/landmarks/1476
 
 “Kharkiv” · Kharkiv kots carpets
 Kharkiv
@@ -93,7 +96,7 @@ Lightness adjusted for visibility #f23a41 → #ff736e.
 Traditional palette · Blue, red and green against cream in this drawing.
 Colour check in five views passed. Minimum contrast 3.07∶1, minimum OKLab distance 0.229.
 
-To draw this again, use Vizerunok 0.7.0.
+To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --scheme repeat --grid 4 --variety 1 --arrangement straight --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kharkiv'
 
 Sources

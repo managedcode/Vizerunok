@@ -1,0 +1,27 @@
+“Lviv” · Reshetylivka carpets
+Reshetylivka, Poltava region
+
+Reshetylivka carpets with plant motifs joined the national heritage list in 2018.
+Wool is woven by hand on a loom; for plant patterns Poltava weavers use "kruhliannia", in which the thread follows the curved outline of the drawing.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Look for a stepped carpet medallion with a toothed edge.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #17151a, the main colours are #d9485f and #7fb069, with #f6e7c8 for accents and #f5b324 for outlines.
+Lightness adjusted for visibility #f2b01e → #f5b324.
+Traditional palette · Soft tones of golden yellow, grey-green, pale blue and pink in Poltava carpets. Old dyes were natural: onion skins, cochineal, oak galls, alder bark.
+Colour check in five views passed. Minimum contrast 3.31∶1, minimum OKLab distance 0.086.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kylym --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm
+https://svr.pnu.edu.ua/wp-content/uploads/sites/5/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf
+https://www.ukrainer.net/?p=11533
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
+https://www.gallery.pl.ua/kvitkovi-motivi-xviii-stolittya.html

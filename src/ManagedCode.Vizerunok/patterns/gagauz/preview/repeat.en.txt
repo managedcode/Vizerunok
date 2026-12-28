@@ -1,0 +1,24 @@
+“Lviv” · Gagauz carpets
+Vynohradivka, Odesa region · Budjak, Ukraine
+
+In the Gagauz tradition of the Budjak, a dowry carpet could bear the names of the couple.
+Gagauz weavers work in wool, arranging bouquets in rows and framing them with flowers and leaves.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Buket (bouquet). Three roses share a branching stem.
+Hostri lystky (pointed leaves). Leaves taper to points around a bouquet.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #110f20, the main colours are #ff6997 and #de1038, with #ffc8ae for accents and #6fdc9d for outlines.
+Lightness adjusted for visibility #57c587 → #6fdc9d.
+Traditional palette · This drawing sets pink and red roses against a black ground.
+Colour check in five views passed. Minimum contrast 5.49∶1, minimum OKLab distance 0.086.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school gagauz --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://dspace.onu.edu.ua/server/api/core/bitstreams/378621ba-8a80-471f-abd7-b8a786dba36d/content
+https://thegard.city/articles/486370/hto-taki-gagauzi-z-odeschini

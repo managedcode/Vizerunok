@@ -7,7 +7,46 @@ public sealed record School
     public required string Key { get; init; }
 
     /// <summary>The schemes used for automatic covers from this school.</summary>
-    public IReadOnlyList<PatternScheme> Schemes => Drawing.Composition.Schemes(Key);
+    public IReadOnlyList<PatternScheme> Schemes { get; init; } = [];
+
+    internal Drawing.Alphabet Art { get; init; } = null!;
+
+    /// <summary>Short map label.</summary>
+    public LocalizedText Label { get; init; } = null!;
+
+    /// <summary>Kind of work, for example embroidery or pottery.</summary>
+    public LocalizedText Craft { get; init; } = null!;
+
+    /// <summary>Ethnographic region, which may span several administrative units.</summary>
+    public LocalizedText Region { get; init; } = null!;
+
+    /// <summary>Administrative area or areas.</summary>
+    public LocalizedText Oblast { get; init; } = null!;
+
+    /// <summary>Where and how the ornament is applied.</summary>
+    public LocalizedText Usage { get; init; } = null!;
+
+    /// <summary>Short description of the tradition.</summary>
+    public LocalizedText Description { get; init; } = null!;
+
+    /// <summary>History in display order. Undated accounts have no year.</summary>
+    public IReadOnlyList<PatternFact> History { get; init; } = [];
+
+    /// <summary>Source IDs for each descriptive field, including the location.</summary>
+    public IReadOnlyDictionary<string, IReadOnlyList<string>> Citations { get; init; } =
+        new Dictionary<string, IReadOnlyList<string>>(StringComparer.Ordinal);
+
+    /// <summary>Evidence for acceptance as a historical tradition.</summary>
+    public PatternEvidence Evidence { get; init; } = null!;
+
+    /// <summary>Bibliography with stable IDs for footnotes.</summary>
+    public IReadOnlyList<PatternSource> Bibliography { get; init; } = [];
+
+    /// <summary>First Wikipedia entry, when cited.</summary>
+    public Uri? Wikipedia => Bibliography.FirstOrDefault(source => source.Kind == SourceKind.Wikipedia)?.Url;
+
+    /// <summary>Drawing provenance, in the same order as the drawing files.</summary>
+    public IReadOnlyList<PatternMotif> Motifs { get; init; } = [];
 
     /// <summary>The name of the tradition.</summary>
     public required LocalizedText Title { get; init; }
@@ -17,6 +56,9 @@ public sealed record School
 
     /// <summary>How people make it.</summary>
     public required LocalizedText Technique { get; init; }
+
+    /// <summary>The type of mark used to render natural motifs.</summary>
+    public string Pen { get; init; } = "";
 
     /// <summary>The traditional colors.</summary>
     public required LocalizedText Colors { get; init; }

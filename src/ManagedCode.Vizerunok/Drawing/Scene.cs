@@ -7,14 +7,16 @@ namespace ManagedCode.Vizerunok.Drawing;
 
 internal sealed record DrawingResult(Design Design, string Body, LocalizedText Layout, List<LocalizedText> Notes, Palette[] Palettes, AccessibilityReport Report);
 
-internal sealed class Scene(string key, string normalized, PatternOptions options)
+internal sealed class Scene(School key, string normalized, PatternOptions options)
 {
+    internal Scene(string key, string normalized, PatternOptions options) : this(Schools.Get(key), normalized, options) { }
+
     internal Design Design { get; } = Design.Choose(key, normalized, options.Calm >= 0.5, options.Figure);
     internal int Width { get; } = options.Shape switch { PatternShape.Tile => 24, PatternShape.Strip => 432, _ => 72 };
     internal int Height { get; } = options.Shape == PatternShape.Cover ? 72 : 24;
     internal Paint[] Paints { get; } = SelectPaints(key, options);
 
-    private static Paint[] SelectPaints(string key, PatternOptions options)
+    private static Paint[] SelectPaints(School key, PatternOptions options)
     {
         var paints = Palettes.For(key, options);
         if (options.Grid is not (6 or 8)) return paints;
@@ -28,7 +30,7 @@ internal sealed class Scene(string key, string normalized, PatternOptions option
 
     internal List<LocalizedText> Notes { get; } = [];
     private bool Mixed => options.Schools is { Count: > 1 };
-    internal static bool Outlined(string school) => school is "kosiv" or "opishnia" or "bubnivka";
+    internal static bool Outlined(School school) => school.Art.Outlined;
     private readonly List<Placement> _placements = [];
     private static readonly Cache<string, Contacts> Masks = new(2048);
     private sealed record Placement(string Body, string Transform, bool Clip, bool Trim);
@@ -62,9 +64,9 @@ internal sealed class Scene(string key, string normalized, PatternOptions option
 
         // All internal references are scoped by the normalized request. Single-school
         // tiles contain no IDs. The ground is uninterrupted under all cut edges.
-        var identity = Mixed ? string.Join('+', options.Schools!) : key;
-        var guided = Motifs.Schools[key].Count(options.Figure) > 0 ||
-            (Mixed && options.Schools!.Skip(1).Any(k => Motifs.Schools[k].Count(options.Figure) > 0));
+        var identity = Mixed ? string.Join('+', options.Schools!) : key.Key;
+        var guided = key.Art.Count(options.Figure) > 0 ||
+            (Mixed && options.Schools!.Skip(1).Any(k => Schools.Get(k).Art.Count(options.Figure) > 0));
         var figure = guided ? "/" + options.Figure : "";
         if (options.Scheme.HasValue)
             identity += FormattableString.Invariant($"/{options.Scheme}/{options.Grid}/{options.Variety}/{options.Arrangement}");

@@ -6,22 +6,6 @@ namespace ManagedCode.Vizerunok.Drawing;
 // takes part in the choice. See the composition notes in docs/Schools.md.
 internal sealed partial class Composition
 {
-    internal static IReadOnlyList<PatternScheme> Schemes(string key) => key switch
-    {
-        "petrykivka" or "samchykivka" or "ornek" => [Axis, Medallion],
-        "krolevets" or "bereg" => [Axis, Bands],
-        "vytynanka" => [Axis],
-        "kosiv" or "opishnia" or "bubnivka" or "yavoriv" => [Radial, Medallion],
-        "trypillia" or "ikanycha" => [Bands, Radial],
-        "hutsul" or "podillia" or "volyn" or "polissia" or "chernihiv" or "lizhnyk" => [Bands, Repeat],
-        "boiko" or "borshchiv" or "horodok" or "tavriia" or "kryvulka" => [Bands],
-        "poltava" => [Bands, Axis],
-        "sorokoklyn" or "ruzha" or "lemko" or "rizba" or "mosiazh" or "kobolchyn" => [Radial],
-        "kylym" or "gagauz" or "panianky" => [Medallion],
-        "plakhta" or "kots" or "vybiika" => [Repeat],
-        _ => throw new ArgumentOutOfRangeException(nameof(key)),
-    };
-
     internal static PatternOptions Resolve(IReadOnlyList<School> schools, string name, PatternOptions options)
     {
         if (options.Shape == PatternShape.Tile && options.Scheme is null && options.Arrangement is null &&
@@ -42,21 +26,14 @@ internal sealed partial class Composition
         var arrangement = options.Arrangement;
         if (scheme == Repeat)
         {
-            arrangement ??= grid % 2 != 0 ? PatternArrangement.Straight : lead.Key switch
-            {
-                "plakhta" => PatternArrangement.Checkerboard,
-                "kots" => PatternArrangement.Straight,
-                "vybiika" => PatternArrangement.Brick,
-                _ => PatternArrangement.Mirror,
-            };
+            arrangement ??= grid % 2 != 0 ? PatternArrangement.Straight : lead.Art.Layout.Arrangement;
             if (grid % 2 != 0 && arrangement != PatternArrangement.Straight)
                 throw new ArgumentException("Use straight for an odd grid so the repeat closes.", nameof(options));
         }
         var variety = options.Variety ?? Math.Max(schools.Count, scheme switch
         {
-            Repeat => lead.Key == "kots" ? 1 : 2,
-            Bands when square && lead.Key == "kryvulka" => 1,
-            Bands when square && lead.Key == "boiko" => 2,
+            Repeat => lead.Art.Layout.RepeatVariety,
+            Bands when square && lead.Art.Layout.BandVariety is { } count => count,
             Bands when options.Shape == PatternShape.Card => 3,
             Bands when options.Shape == PatternShape.Strip => 2,
             _ => options.Calm >= 0.75 ? 2 : 3,
@@ -83,7 +60,8 @@ internal sealed partial class Composition
     private readonly List<LocalizedText>[] _notes;
     private readonly List<(int Owner, int Index)> _motifs = [];
     private readonly Dictionary<int, string> _bodies = [];
-    private string Lead => _schools[0].Key;
+    private School Lead => _schools[0];
+    private Layout Layout => Lead.Art.Layout;
     private int Grid => _options.Grid!.Value;
     private int Count => _motifs.Count;
     private double Calm => _options.Calm;
@@ -98,8 +76,8 @@ internal sealed partial class Composition
         _options = options;
         _scene = new Scene(Lead, name, options);
         _notes = schools.Select(_ => new List<LocalizedText>()).ToArray();
-        _phase = new Seed(Lead + "/accent/" + name).Next(12);
-        var seed = new Seed(Lead + "/" + name, separator: options.Style == PatternStyle.Natural ? ':' : '#');
+        _phase = new Seed(Lead.Key + "/accent/" + name).Next(12);
+        var seed = new Seed(Lead.Key + "/" + name, separator: options.Style == PatternStyle.Natural ? ':' : '#');
         if (options.Style == PatternStyle.Abstract) seed.Skip(3);
         _paint = seed.Next(_scene.Paints.Length);
         SelectMotifs();
@@ -110,35 +88,18 @@ internal sealed partial class Composition
         var pool = new List<(int Owner, int Index)>();
         for (var i = 0; i < _schools.Count; i++)
         {
-            var key = _schools[i].Key;
+            var key = _schools[i];
             var design = i == 0 ? _scene.Design : Design.Choose(key, _name, Calm >= 0.5, _options.Figure);
-            var allowed = Motifs.Schools[key].Allowed(_options.Figure, Calm >= 0.5);
+            var allowed = key.Art.Allowed(_options.Figure, Calm >= 0.5);
             var choices = new[] { design.Main, design.Side, design.Detail }.Concat(allowed).Distinct().ToList();
             if (_schools.Count == 1 && Length == 1)
             {
                 // Pick a suitable focus only within the requested figure's alphabet.
                 // Keep directional birds for pairs and reserve broad shapes for discs.
-                int[] preferred = (key, _options.Scheme) switch
-                {
-                    ("rizba", Radial) => [1, 2],
-                    ("mosiazh", Radial) => [0, 1, 2, 5],
-                    ("kobolchyn", Radial) => [0, 3],
-                    ("ikanycha", Radial or Bands) => [0, 1, 3, 4],
-                    ("kosiv", Radial or Medallion) => [0, 1],
-                    ("yavoriv" or "lemko", Radial) => [0, 1],
-                    ("trypillia", Radial) => [0, 2],
-                    ("trypillia", Bands) => [0],
-                    ("tavriia", Bands) => [1, 3, 4],
-                    ("vytynanka", Axis) => [1, 2],
-                    ("krolevets", Axis) => [1, 2],
-                    ("petrykivka", Medallion) => [0, 1, 3],
-                    ("gagauz", Medallion) => [0, 1, 2, 3],
-                    ("vybiika", Repeat) => [0, 4, 5],
-                    _ => [],
-                };
+                var preferred = Layout.Focus.GetValueOrDefault(_options.Scheme!.Value) ?? [];
                 if (choices.FindIndex(preferred.Contains) is > 0 and var first)
                     (choices[0], choices[first]) = (choices[first], choices[0]);
-                if (key is "vytynanka" or "krolevets" && _options.Scheme == Axis && choices.IndexOf(0) is > 1 and var bird)
+                if (Layout.PairFirst && _options.Scheme == Axis && choices.IndexOf(0) is > 1 and var bird)
                     (choices[1], choices[bird]) = (choices[bird], choices[1]);
             }
             _motifs.Add((i, choices[0]));
@@ -170,19 +131,19 @@ internal sealed partial class Composition
     private string Body(int role)
     {
         var (owner, index) = _motifs[role];
-        var key = _schools[owner].Key;
+        var key = _schools[owner];
         var natural = _options.Style == PatternStyle.Natural;
         var paint = _scene.Paints[_paint];
         var notes = _notes[owner];
         string body;
-        if (key == "tavriia" && CoastalScene)
+        if (CoastalScene)
         {
             Labels.Abstract(notes, key, index);
             var canvas = new Canvas(_options.EffectiveRoundness);
-            new Stamp(new Pen(canvas, 0, 0), natural, Calm, _options.EffectiveRoundness).Tavriia(index, waves: false);
+            key.Art.Draw[index].Render(canvas, Calm, natural, key.Art.Pen, "coast");
             body = canvas.Body();
         }
-        else if (natural && !Motifs.Schools[key].Whole && Grid < 6)
+        else if (natural && !key.Art.Whole && Grid < 6)
         {
             var choice = _scene.Design with { Main = index, Side = index };
             var side = role >= _schools.Count && role == 1;
@@ -207,10 +168,15 @@ internal sealed partial class Composition
         {
             Labels.Abstract(notes, key, index);
             var calm = Math.Max(Calm, Grid >= 6 ? 1 : Grid == 4 ? 0.55 : 0);
-            body = key == "plakhta" ? Stamp.Check(index, _options.EffectiveRoundness, calm, natural, role % 2 == 1)
-                : Grid >= 6 ? Stamp.Small(key, index, _options.EffectiveRoundness, natural)
-                : Abstract.Tile(key, index, _options.EffectiveRoundness, calm, natural);
-            if ((key == "ruzha" && index == 2 || calm >= 0.5 && key == "kylym") && paint.Main == paint.Line)
+            if (key.Art.Layout.Checks || Grid >= 6)
+            {
+                var form = key.Art.Layout.Checks ? (role % 2 == 1 ? "odd" : "even") : "small";
+                var canvas = new Canvas(_options.EffectiveRoundness);
+                key.Art.Draw[index].Render(canvas, calm, natural, key.Art.Pen, form);
+                body = canvas.Body();
+            }
+            else body = Abstract.Tile(key, index, _options.EffectiveRoundness, calm, natural);
+            if (key.Art.Draw[index].Cut(calm) && paint.Main == paint.Line)
                 body = body.Replace("@4", "@0", StringComparison.Ordinal);
         }
         return MixInk.Apply(body, key, Lead, paint);

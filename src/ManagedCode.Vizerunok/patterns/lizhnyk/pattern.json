@@ -1,0 +1,267 @@
+{
+  "key": "lizhnyk",
+  "order": 23,
+  "title": {
+    "en": "Lizhnyk wool weaving",
+    "uk": "Ліжник",
+    "sources": ["s1", "s2"]
+  },
+  "label": {
+    "uk": "Ліжник",
+    "en": "Lizhnyk",
+    "sources": ["s1", "s2"]
+  },
+  "craft": {
+    "en": "Weaving",
+    "uk": "Ткацтво",
+    "sources": ["s1", "s2"]
+  },
+  "region": {
+    "en": "Hutsul region",
+    "uk": "Гуцульщина",
+    "sources": ["s1", "s2"]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": ["s1", "s2"]
+  },
+  "place": {
+    "en": "Yavoriv, Kosiv raion, Ivano-Frankivsk oblast (Hutsul region)",
+    "uk": "Яворів, Косівський район, Івано-Франківська область (Гуцульщина)",
+    "sources": ["s1", "s2"]
+  },
+  "lat": 48.2,
+  "lon": 25.0,
+  "description": {
+    "en": "Fulling in water shrinks a wool blanket by about a fifth.",
+    "uk": "Після валяння у воді ліжник меншає приблизно на п’яту частину.",
+    "sources": ["s1", "s2"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Washing in falling water takes from 4 hours in summer to 10 hours in winter, and the blanket shrinks by about a fifth.",
+      "uk": "Валяння у воді триває від 4 годин улітку до 10 годин узимку, і ліжник зменшується приблизно на п’яту частину.",
+      "sources": ["s1", "s3"]
+    },
+    {
+      "year": null,
+      "en": "A lizhnyk was part of a bride's dowry.",
+      "uk": "Ліжник входив до посагу нареченої.",
+      "sources": ["s1", "s2"]
+    },
+    {
+      "year": 2020,
+      "en": "The weaving joined the national heritage list in 2020.",
+      "uk": "Ліжникарство внесли до Національного переліку у 2020 році.",
+      "sources": ["s4"]
+    }
+  ],
+  "technique": {
+    "en": "Thick sheep's wool yarn is woven on a hand loom, then the blanket is beaten for hours by falling water in a wooden tub until it becomes dense and fluffy.",
+    "uk": "Грубу овечу пряжу тчуть на ручному верстаті, а потім ліжник годинами збиває вода, що падає в дерев’яне «валило», доки він не стане щільним і пухнастим.",
+    "sources": ["s1", "s2"]
+  },
+  "usage": {
+    "en": "Bands of wool form a thick blanket that could be part of a dowry.",
+    "uk": "Зі смуг вовни ткали товстий ліжник, який міг входити до посагу.",
+    "sources": ["s1", "s2"]
+  },
+  "colors": {
+    "en": "Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours.",
+    "uk": "Природні кольори вовни: білий, сірий, коричневий і чорний; у візерунчастих ліжниках додають яскраві фарбовані нитки.",
+    "sources": ["s1", "s2"]
+  },
+  "pen": "weave",
+  "palettes": [
+    {
+      "ground": "#f6eedf",
+      "main": "#1c1614",
+      "second": "#d9102b",
+      "accent": "#ff9d00",
+      "line": "#1c1614"
+    },
+    {
+      "ground": "#1c1614",
+      "main": "#f6eedf",
+      "second": "#9b8f82",
+      "accent": "#d9102b",
+      "line": "#f6eedf"
+    }
+  ],
+  "schemeSources": ["s1", "s2"],
+  "schemes": [
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "woven": true,
+    "sharp": 3
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "blankets",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "Research describes the wool blankets and their colours at the turn of the twentieth century.",
+      "uk": "У дослідженні описано ліжники та їхні барви на зламі дев’ятнадцятого й двадцятого століть.",
+      "sources": ["s1"]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "О. Никорак. Традиції українського народного ліжникарства в творчості сучасних мистців (Народознавчі зошити, 2018)",
+      "author": "О. Никорак",
+      "year": 2018,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2018-5/6.pdf",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Ліжник (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Гуцульські ліжники, які пасують до зимових свят (Ukrinform)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#f3ede2",
+      "main": "#2a2624",
+      "second": "#a39a90",
+      "accent": "#c8102e",
+      "line": "#2a2624"
+    },
+    {
+      "ground": "#f3ede2",
+      "main": "#7a4a2b",
+      "second": "#2a2624",
+      "accent": "#d9b98c",
+      "line": "#2a2624"
+    },
+    {
+      "ground": "#f3ede2",
+      "main": "#2a2624",
+      "second": "#d62828",
+      "accent": "#2f8f4e",
+      "line": "#2a2624"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#dcf1ff",
+      "main": "#1d0a5c",
+      "second": "#1a6dff",
+      "accent": "#d90f6b",
+      "line": "#1d0a5c"
+    },
+    {
+      "ground": "#1a6dff",
+      "main": "#1d0a5c",
+      "second": "#ffffff",
+      "accent": "#ffd93b",
+      "line": "#ffffff"
+    },
+    {
+      "ground": "#93d5ff",
+      "main": "#1d0a5c",
+      "second": "#ffffff",
+      "accent": "#1a6dff",
+      "line": "#1d0a5c"
+    }
+  ],
+  "terms": [
+    {
+      "term": 1,
+      "name": {
+        "en": "Vichka (little eyes)",
+        "uk": "Вічка"
+      },
+      "description": {
+        "en": "Diamonds one inside another.",
+        "uk": "Ромби, вписані один в одного."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 2,
+      "name": {
+        "en": "Kochila (wheels)",
+        "uk": "Кочіла"
+      },
+      "description": {
+        "en": "Large concentric diamond figures set in a grid.",
+        "uk": "Великі концентричні ромбічні фігури, розміщені сіткою."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 3,
+      "name": {
+        "en": "Klyntsi (wedges)",
+        "uk": "Клинці"
+      },
+      "description": {
+        "en": "Toothed triangles along a band.",
+        "uk": "Зубчасті трикутники вздовж смуги."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 4,
+      "name": {
+        "en": "Skosyky (slants)",
+        "uk": "Скосики"
+      },
+      "description": {
+        "en": "Short slanting steps that build a toothed edge.",
+        "uk": "Короткі скісні сходинки, що утворюють зубчастий край."
+      },
+      "sources": ["s1", "s2"]
+    }
+  ]
+}

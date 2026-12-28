@@ -86,8 +86,8 @@ public sealed class DesignTests
         foreach (var s in Schools.All)
         {
             var plan = Design.Choose(s.Key, "сонце", true);
-            await Assert.That(Motifs.Schools[s.Key].Calm.Contains(plan.Main)).IsTrue();
-            await Assert.That(Motifs.Schools[s.Key].Calm.Contains(plan.Side)).IsTrue();
+            await Assert.That(s.Art.Calm.Contains(plan.Main)).IsTrue();
+            await Assert.That(s.Art.Calm.Contains(plan.Side)).IsTrue();
         }
     }
 
@@ -99,7 +99,7 @@ public sealed class DesignTests
         string[] schools = ["krolevets", "hutsul", "podillia", "volyn", "polissia", "boiko", "kylym", "chernihiv", "lizhnyk", "sorokoklyn"];
         foreach (var key in schools)
         {
-            for (var i = 0; i < Motifs.Schools[key].Draw.Length; i++)
+            for (var i = 0; i < Schools.Get(key).Art.Draw.Length; i++)
             {
                 var sharp = XElement.Parse($"<g>{Abstract.Tile(key, i, 0, 0)}</g>");
                 foreach (var path in sharp.Elements("path"))
@@ -162,7 +162,7 @@ public sealed class DesignTests
                 {
                     await Assert.That(local.Contains(use.Value[1..], StringComparer.Ordinal)).IsTrue();
                 }
-                if (Motifs.Schools[school.Key].Woven)
+                if (school.Art.Woven)
                 {
                     await Assert.That(svg).DoesNotContain("h12v12h-12z");
                 }

@@ -1,0 +1,70 @@
+using ManagedCode.Vizerunok.Drawing;
+
+namespace ManagedCode.Vizerunok;
+
+internal sealed partial class PatternReader
+{
+    private Alphabet Alphabet(Field root, Motif[] motifs)
+    {
+        var settings = root.Optional("layout") ?? default;
+        var all = Enumerable.Range(0, motifs.Length).ToArray();
+        int[] Indices(Field f)
+        {
+            var indices = f.Items(1).Select(i => i.Int(0, motifs.Length - 1)).ToArray();
+            if (indices.Distinct().Count() != indices.Length) throw f.Error("duplicate motif index");
+            return indices;
+        }
+        var focus = new Dictionary<PatternScheme, int[]>();
+        if (settings.Optional("focus") is { } map)
+        {
+            foreach (var name in map.Keys())
+            {
+                if (!Enum.TryParse<PatternScheme>(name, out var scheme) || !Enum.IsDefined(scheme))
+                    throw map.Error($"unknown scheme '{name}'");
+                focus.Add(scheme, Indices(map[name]));
+            }
+        }
+        var calm = settings.Has("calm") ? Indices(settings["calm"]) : all;
+        foreach (var figure in motifs.Select(m => m.Info.Figure).Distinct().Where(f => f != PatternFigure.Any))
+        {
+            if (!calm.Any(i => motifs[i].Info.Figure == figure))
+                throw settings.Error($"calm needs a {figure} motif");
+        }
+
+        return new Alphabet
+        {
+            Order = root.Optional("order")?.Int(0, int.MaxValue) ?? int.MaxValue,
+            Pen = root["pen"].OneOf("stitch", "weave", "bead", "brush", "glaze", "carve", "print", "cut", "wax", "icing"),
+            Draw = motifs,
+            Notes = _terms.Values.Select(t => t.Label).ToArray(),
+            Palettes = Paints(root["palettes"]),
+            Natural = root.Has("naturalPalettes") ? Paints(root["naturalPalettes"]) : null,
+            Managed = root.Has("managedPalettes") ? Paints(root["managedPalettes"]) : null,
+            Calm = calm,
+            Central = settings.Has("central") ? Indices(settings["central"]) : [],
+            Sharp = all.Take(settings.Optional("sharp")?.Int(1, motifs.Length) ?? motifs.Length).ToArray(),
+            Side = settings.Flag("side"),
+            Woven = settings.Flag("woven"),
+            Outlined = settings.Flag("outlined"),
+            Layout = new(settings.Optional("arrangement")?.EnumValue<PatternArrangement>() ?? PatternArrangement.Mirror,
+                settings.Optional("repeatVariety")?.Int(1, 4) ?? 2, settings.Optional("bandVariety")?.Int(1, 4),
+                settings.Optional("band")?.OneOf("chevrons", "collar", "sea"), settings.Optional("rays")?.OneOf("carved", "wedges"),
+                settings.Flag("close"), settings.Flag("edgeToEdge"), settings.Flag("checks"), settings.Flag("pairs"),
+                settings.Flag("pairFirst"), focus),
+        };
+    }
+
+    private static Paint[] Paints(Field field) => field.Items(1).Select(p =>
+    {
+        string Color(string role)
+        {
+            var hex = p[role].Text();
+            try { PatternGenerator.ValidateColor(hex); }
+            catch (ArgumentException) { throw p[role].Error("expected #RRGGBB"); }
+            return hex.ToLowerInvariant();
+        }
+        var paint = new Paint(Color("ground"), Color("main"), Color("second"), Color("accent"), Color("line"));
+        if (paint.Ground == paint.Main) throw p.Error("ground and main must be different");
+        return paint;
+    }).ToArray();
+}

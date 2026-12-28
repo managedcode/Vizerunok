@@ -59,7 +59,7 @@ internal static class Story
                 PatternFigure.Square => uk ? "квадратні й ромбічні" : "square and diamond",
                 _ => uk ? "трикутні" : "triangular",
             };
-            var matches = Drawing.Motifs.Schools[school.Key].Count(options.Figure) > 0;
+            var matches = school.Art.Count(options.Figure) > 0;
             if (pattern.Schools.Count > 1)
             {
                 Line(uk

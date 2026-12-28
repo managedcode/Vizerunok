@@ -1,0 +1,110 @@
+{
+  "term": 0,
+  "name": {
+    "en": "Kosytsi (stylised flowers)",
+    "uk": "Косиці"
+  },
+  "description": {
+    "en": "Stylised flower elements.",
+    "uk": "Стилізовані квіткові елементи."
+  },
+  "figure": "Any",
+  "sources": ["s1","s2","s3"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81"
+  },
+  "drawing": {
+    "parts": [
+      {"shape":"lens","role":4,"args":[-82,0,13,2.2],"at":[0,12,1,0,1]},
+      {"shape":"lens","role":4,"args":[82,0,13,2.2],"at":[0,12,1,0,1]},
+      {"shape":"lens","role":4,"args":[-62,0,17.4,2.2],"at":[0,12,1,0,1]},
+      {"shape":"lens","role":4,"args":[62,0,17.4,2.2],"at":[0,12,1,0,1]},
+      {"shape":"lens","role":4,"args":[-42,0,17.4,2.2],"at":[0,12,1,0,1]},
+      {"shape":"lens","role":4,"args":[42,0,17.4,2.2],"at":[0,12,1,0,1]},
+      {"shape":"lens","role":4,"args":[0,0,24,9.6],"at":[0,12,1,0,1]},
+      {"shape":"lens","role":1,"args":[0,1.6,22.6,7.8],"at":[0,12,1,0,1]},
+      {"shape":"lens","role":3,"args":[-22,1.5,13.399999999999999,2.5],"at":[0,12,1,0,1]},
+      {"shape":"lens","role":3,"args":[22,1.5,13.399999999999999,2.5],"at":[0,12,1,0,1]},
+      {"shape":"lens","role":3,"args":[0,1.5,15.6,2.5],"at":[0,12,1,0,1]},
+      {"shape":"lens","role":2,"args":[0,3,12.4,1.4],"at":[0,12,1,0,1]},
+      {"shape":"flat","role":2,"args":[12,12,7,12,12,7]},
+      {"shape":"flat","role":2,"args":[-12,12,-7,12,-12,7]},
+      {"shape":"flat","role":2,"args":[12,-12,7,-12,12,-7]},
+      {"shape":"flat","role":2,"args":[-12,-12,-7,-12,-12,-7]}
+    ]
+  },
+  "choices": {
+    "Any": [0],
+    "Side": 1
+  },
+  "variants": [
+    {
+      "parts": [
+        {"shape":"petal","role":4,"args":[-114,4,12.5,1.5,1,0,3]},
+        {"shape":"petal","role":4,"args":[-95,4,12.85,1.5,1,0,3]},
+        {"shape":"petal","role":4,"args":[-76,4,13.2,1.5,1,0,3]},
+        {"shape":"petal","role":4,"args":[-57,4,13.55,1.5,1,0,3]},
+        {"shape":"petal","role":4,"args":[-38,4,13.9,1.5,1,0,3]},
+        {"shape":"petal","role":4,"args":[-19,4,14.25,1.5,1,0,3]},
+        {"shape":"petal","role":4,"args":[0,4,14.6,1.5,1,0,3]},
+        {"shape":"petal","role":4,"args":[19,4,14.25,1.5,1,0,3]},
+        {"shape":"petal","role":4,"args":[38,4,13.9,1.5,1,0,3]},
+        {"shape":"petal","role":4,"args":[57,4,13.55,1.5,1,0,3]},
+        {"shape":"petal","role":4,"args":[76,4,13.2,1.5,1,0,3]},
+        {"shape":"petal","role":4,"args":[95,4,12.85,1.5,1,0,3]},
+        {"shape":"petal","role":4,"args":[114,4,12.5,1.5,1,0,3]},
+        {"shape":"petal","role":4,"args":[0,-6.4,13.4,9.4,0,0,3]},
+        {"shape":"petal","role":1,"args":[0,-5.2,12.2,7.8,0,0,3]},
+        {"shape":"petal","role":3,"args":[-30,-1,8,2.2,0,0,4]},
+        {"shape":"petal","role":2,"args":[-30,1,6,1,0,0,4]},
+        {"shape":"petal","role":3,"args":[30,-1,8,2.2,0,0,4]},
+        {"shape":"petal","role":2,"args":[30,1,6,1,0,0,4]},
+        {"shape":"petal","role":3,"args":[0,-1,10.4,2.2,0,0,4]},
+        {"shape":"petal","role":2,"args":[0,1,8.4,1,0,0,4]},
+        {"shape":"dot","role":3,"args":[-3.4,5.6,0.6]},
+        {"shape":"dot","role":3,"args":[-1.7,6.1,0.6]},
+        {"shape":"dot","role":3,"args":[0,6.6,0.6]},
+        {"shape":"dot","role":3,"args":[1.7,6.1,0.6]},
+        {"shape":"dot","role":3,"args":[3.4,5.6,0.6]}
+      ],
+      "notes": [
+        {
+          "en": "Kosytsi (stylised flowers). Stylised flower elements.",
+          "uk": "«Косиці». Стилізовані квіткові елементи."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {"shape":"curve","role":4,"args":[0.9,0,0,6,-6,12,6,19,-1],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[-16,0,6.6,1.5,1,4,-1.6],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[10,0,6.6,1.5,1,4,-1.6],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[36,0,6.6,1.5,1,4,-1.6],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":3,"args":[10,1.2,5,0.8,1,4,-1.6],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[144,0,6.6,1.5,1,6,-0.4],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[170,0,6.6,1.5,1,6,-0.4],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[196,0,6.6,1.5,1,6,-0.4],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":1,"args":[170,1.2,5,0.8,1,6,-0.4],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[-6,0,6.6,1.5,1,11,1.4],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[20,0,6.6,1.5,1,11,1.4],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[46,0,6.6,1.5,1,11,1.4],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":3,"args":[20,1.2,5,0.8,1,11,1.4],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[134,0,6.6,1.5,1,13,1.2],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[160,0,6.6,1.5,1,13,1.2],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":4,"args":[186,0,6.6,1.5,1,13,1.2],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":1,"args":[160,1.2,5,0.8,1,13,1.2],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":1,"args":[45,0,4.4,1.6,0,18,-1],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":1,"args":[90,0,4.4,1.6,0,18,-1],"at":[-11.5,0,1,0,1]},
+        {"shape":"petal","role":1,"args":[135,0,4.4,1.6,0,18,-1],"at":[-11.5,0,1,0,1]},
+        {"shape":"dot","role":3,"args":[18.4,-1,1.1],"at":[-11.5,0,1,0,1]}
+      ],
+      "notes": [
+        {
+          "en": "Kosytsi (stylised flowers). Stylised flower elements.",
+          "uk": "«Косиці». Стилізовані квіткові елементи."
+        }
+      ]
+    }
+  ]
+}

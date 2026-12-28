@@ -1,0 +1,269 @@
+{
+  "key": "samchykivka",
+  "order": 4,
+  "title": {
+    "en": "Samchykivka painting",
+    "uk": "Самчиківський розпис",
+    "sources": ["s1", "s2", "s3"]
+  },
+  "label": {
+    "uk": "Самчики",
+    "en": "Samchyky",
+    "sources": ["s1", "s2", "s3"]
+  },
+  "craft": {
+    "en": "Painting",
+    "uk": "Розпис",
+    "sources": ["s1", "s2", "s3"]
+  },
+  "region": {
+    "en": "Volyn and Podillia borderland",
+    "uk": "Пограниччя Волині й Поділля",
+    "sources": ["s1", "s2", "s3"]
+  },
+  "oblast": {
+    "en": "Khmelnytskyi",
+    "uk": "Хмельницька",
+    "sources": ["s1", "s2", "s3"]
+  },
+  "place": {
+    "en": "Samchyky, Khmelnytskyi oblast (between Volyn and Podillia)",
+    "uk": "Самчики, Хмельницька область (на межі Волині й Поділля)",
+    "sources": ["s1", "s2", "s3"]
+  },
+  "lat": 49.8,
+  "lon": 27.4,
+  "description": {
+    "en": "Large serrated forms fill painted walls.",
+    "uk": "Стіни розписують великими зубчастими формами.",
+    "sources": ["s1", "s2", "s3"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Painted houses could still be seen in Samchyky in the 1950s, then the custom almost died out.",
+      "uk": "Розмальовані хати в Самчиках можна було побачити ще в 1950-х роках, потім звичай майже зник.",
+      "sources": ["s1", "s2"]
+    },
+    {
+      "year": null,
+      "en": "From the 1960s the ethnographer Oleksandr Pazhymskyi and local artists rebuilt it from the few examples left.",
+      "uk": "З 1960-х етнограф Олександр Пажимський і місцеві художники відроджували його за кількома вцілілими зразками.",
+      "sources": ["s1", "s3"]
+    },
+    {
+      "year": 2018,
+      "en": "In 2018 a project painted 10 houses, the school and the bus stops of the village.",
+      "uk": "У 2018 році в селі розписали 10 будинків, школу та автобусні зупинки.",
+      "sources": ["s1"]
+    }
+  ],
+  "technique": {
+    "en": "Painting with large serrated shapes that look like tapestry, first on house walls and today also on plates, paper and wood.",
+    "uk": "Розпис великими зубчастими формами, схожими на гобелен; колись на стінах хат, а тепер також на тарелях, папері та дереві.",
+    "sources": ["s1", "s2", "s3"]
+  },
+  "usage": {
+    "en": "Painters filled sections of house walls with large plant forms.",
+    "uk": "Великі рослинні форми заповнювали ділянки стін хати.",
+    "sources": ["s1", "s2", "s3"]
+  },
+  "colors": {
+    "en": "Mainly yellow, green, blue and red, with violet, brown and black as extra colours; the ground is most often white.",
+    "uk": "Основні кольори жовтий, зелений, синій і червоний, додаткові фіолетовий, коричневий і чорний; тло найчастіше біле.",
+    "sources": ["s1", "s2", "s3"]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#ffcf24",
+      "main": "#d9102b",
+      "second": "#1a56db",
+      "accent": "#fff6df",
+      "line": "#0c3b24"
+    },
+    {
+      "ground": "#fff6df",
+      "main": "#1a56db",
+      "second": "#d9102b",
+      "accent": "#ffcf24",
+      "line": "#0c3b24"
+    },
+    {
+      "ground": "#d9102b",
+      "main": "#fff6df",
+      "second": "#1a56db",
+      "accent": "#ffcf24",
+      "line": "#0c2f1e"
+    }
+  ],
+  "schemeSources": ["s1", "s2", "s3"],
+  "schemes": [
+    "Axis",
+    "Medallion"
+  ],
+  "layout": {
+    "central": [
+      0,
+      2
+    ],
+    "side": true
+  },
+  "acceptance": {
+    "status": "review",
+    "object": "walls",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "reason": {
+      "en": "The revival needs a link to surviving examples from before 1950.",
+      "uk": "Для відродженої традиції потрібен зв’язок зі збереженими зразками до 1950 року."
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Самчиківський розпис (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Особливості самчиківського розпису в оздобленні декоративних подушок вишивкою (KNUTD, 2018)",
+      "author": null,
+      "year": 2018,
+      "kind": "Article",
+      "url": "https://er.knutd.edu.ua/bitstream/123456789/11200/1/NRMSE2018_V1_P107-108.pdf",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "О. Самборська. Особливості використання мотивів самчиківського розпису (VSPU repository)",
+      "author": "О. Самборська",
+      "year": null,
+      "kind": "Article",
+      "url": "https://dspace.vspu.edu.ua/bitstreams/abffad20-c3cc-4c1b-a764-e0625f1a571c/download",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#fff8e6",
+      "main": "#d3202f",
+      "second": "#2456c7",
+      "accent": "#ffc72c",
+      "line": "#14422a"
+    },
+    {
+      "ground": "#fff8e6",
+      "main": "#2456c7",
+      "second": "#d3202f",
+      "accent": "#ffc72c",
+      "line": "#14422a"
+    },
+    {
+      "ground": "#ffc72c",
+      "main": "#d3202f",
+      "second": "#2e8b4a",
+      "accent": "#fff8e6",
+      "line": "#14321f"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#ffe3f5",
+      "main": "#d90f6b",
+      "second": "#512bd4",
+      "accent": "#ffd93b",
+      "line": "#1d0a5c"
+    },
+    {
+      "ground": "#ffa8e2",
+      "main": "#512bd4",
+      "second": "#d90f6b",
+      "accent": "#ffd93b",
+      "line": "#1d0a5c"
+    },
+    {
+      "ground": "#ffe3f5",
+      "main": "#1a6dff",
+      "second": "#d90f6b",
+      "accent": "#ffd93b",
+      "line": "#1d0a5c"
+    }
+  ],
+  "terms": [
+    {
+      "term": 1,
+      "name": {
+        "en": "Zirky (stars)",
+        "uk": "Зірки"
+      },
+      "description": {
+        "en": "Small star shapes between the larger figures.",
+        "uk": "Невеликі зірки між більшими фігурами."
+      },
+      "sources": ["s1", "s2", "s3"]
+    },
+    {
+      "term": 2,
+      "name": {
+        "en": "Krapky (dots)",
+        "uk": "Крапки"
+      },
+      "description": {
+        "en": "Rows or groups of dots that fill and frame shapes.",
+        "uk": "Ряди або групи крапок, що заповнюють і обрамляють форми."
+      },
+      "sources": ["s1", "s2", "s3"]
+    },
+    {
+      "term": 3,
+      "name": {
+        "en": "Ptakhy (birds)",
+        "uk": "Птахи"
+      },
+      "description": {
+        "en": "Birds with a serrated outline.",
+        "uk": "Птахи із зубчастим обрисом."
+      },
+      "sources": ["s1", "s2", "s3"]
+    },
+    {
+      "term": 4,
+      "name": {
+        "en": "Postat liudyny (human figure)",
+        "uk": "Постать людини"
+      },
+      "description": {
+        "en": "People in scenes from folk tales and village customs.",
+        "uk": "Люди у сценах із фольклору та народних звичаїв."
+      },
+      "sources": ["s1", "s2", "s3"]
+    }
+  ]
+}

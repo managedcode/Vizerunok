@@ -1,0 +1,301 @@
+{
+  "key": "kylym",
+  "order": 20,
+  "title": {
+    "en": "Reshetylivka carpets",
+    "uk": "Решетилівські килими",
+    "sources": ["s1", "s2"]
+  },
+  "label": {
+    "uk": "Килими",
+    "en": "Kylym",
+    "sources": ["s1", "s2"]
+  },
+  "craft": {
+    "en": "Weaving",
+    "uk": "Ткацтво",
+    "sources": ["s1", "s2"]
+  },
+  "region": {
+    "en": "Poltava region",
+    "uk": "Полтавщина",
+    "sources": ["s1", "s2"]
+  },
+  "oblast": {
+    "en": "Poltava",
+    "uk": "Полтавська",
+    "sources": ["s1", "s2"]
+  },
+  "place": {
+    "en": "Reshetylivka, Poltava region",
+    "uk": "Решетилівка, Полтавська область",
+    "sources": ["s1", "s2"]
+  },
+  "lat": 49.6,
+  "lon": 34.1,
+  "description": {
+    "en": "Onion skins were among the dyes used for the yarn.",
+    "uk": "Нитки для килимів фарбували, зокрема, цибулинням.",
+    "sources": ["s1", "s2"]
+  },
+  "history": [
+    {
+      "year": 2018,
+      "en": "Reshetylivka carpets with plant motifs joined the national heritage list in 2018.",
+      "uk": "У 2018 році традицію ткання решетилівських килимів із рослинними узорами внесли до Національного переліку нематеріальної культурної спадщини.",
+      "sources": ["s4", "s5"]
+    }
+  ],
+  "technique": {
+    "en": "Wool is woven by hand on a loom; for plant patterns Poltava weavers use \"kruhliannia\", in which the thread follows the curved outline of the drawing.",
+    "uk": "Вовну тчуть вручну на верстаті; для рослинних візерунків полтавські ткалі використовують «кругляння», коли нитка йде за вигином малюнка.",
+    "sources": ["s1", "s2"]
+  },
+  "usage": {
+    "en": "Weavers fill wool carpets with plant motifs.",
+    "uk": "Рослинними мотивами заповнюють поле вовняного килима.",
+    "sources": ["s1", "s2"]
+  },
+  "colors": {
+    "en": "Soft tones of golden yellow, grey-green, pale blue and pink in Poltava carpets. Old dyes were natural: onion skins, cochineal, oak galls, alder bark.",
+    "uk": "У полтавських килимах м’які золотаво-жовті, сіро-зелені, ніжно-сині та рожеві тони. Давні барвники були природними: лушпиння цибулі, кошеніль, дубові горішки, кора вільхи.",
+    "sources": ["s1", "s2"]
+  },
+  "pen": "weave",
+  "palettes": [
+    {
+      "ground": "#1b1f52",
+      "main": "#ff5a7a",
+      "second": "#ffc02e",
+      "accent": "#fff0d2",
+      "line": "#3fae6b"
+    },
+    {
+      "ground": "#ff8fa0",
+      "main": "#b30d2c",
+      "second": "#fff0d2",
+      "accent": "#ffc02e",
+      "line": "#1b1f52"
+    },
+    {
+      "ground": "#136b45",
+      "main": "#ffc02e",
+      "second": "#ff8fa0",
+      "accent": "#fff0d2",
+      "line": "#1b1f52"
+    }
+  ],
+  "schemeSources": ["s1", "s2"],
+  "schemes": [
+    "Medallion"
+  ],
+  "layout": {
+    "central": [
+      0,
+      2
+    ],
+    "woven": true,
+    "sharp": 3,
+    "calm": [
+      0,
+      2
+    ]
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "carpets",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1800,
+      "en": "The Poltava museum describes a regional floral carpet from the eighteenth century.",
+      "uk": "Полтавський музей описує місцевий килим із квітами вісімнадцятого століття.",
+      "sources": [
+        "early"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Kilim weaving (Internet Encyclopedia of Ukraine)",
+      "author": null,
+      "year": null,
+      "kind": "Encyclopedia",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm",
+      "supports": {
+        "en": "Historical and regional context",
+        "uk": "Історичний і регіональний контекст"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Є. Харковина. Мистецтво килимарства Полтавщини XVIII – початку XXI століть в художній культурі України (dissertation)",
+      "author": "Є. Харковина",
+      "year": null,
+      "kind": "Article",
+      "url": "https://svr.pnu.edu.ua/wp-content/uploads/sites/5/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Reshetylivka. Revival of Carpet Manufacturing (Ukraïner)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://www.ukrainer.net/?p=11533",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "s5",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+      "author": "Міністерство культури України",
+      "year": null,
+      "kind": "Register",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "early",
+      "title": "Квіткові мотиви XVІІІ століття | Полтавський художній музей (галерея мистецтв) ім. М. Ярошенка",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://www.gallery.pl.ua/kvitkovi-motivi-xviii-stolittya.html",
+      "supports": {
+        "en": "The Poltava museum describes a regional floral carpet from the eighteenth century.",
+        "uk": "Полтавський музей описує місцевий килим із квітами вісімнадцятого століття."
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#1c2340",
+      "main": "#d9485f",
+      "second": "#f6c1ab",
+      "accent": "#f2b01e",
+      "line": "#7fb069"
+    },
+    {
+      "ground": "#17151a",
+      "main": "#d9485f",
+      "second": "#7fb069",
+      "accent": "#f6e7c8",
+      "line": "#f2b01e"
+    },
+    {
+      "ground": "#5a1220",
+      "main": "#f2b01e",
+      "second": "#f6c1ab",
+      "accent": "#7fb069",
+      "line": "#fff3dc"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#1d0a5c",
+      "main": "#512bd4",
+      "second": "#b9a2ff",
+      "accent": "#d90f6b",
+      "line": "#ffa8e2"
+    },
+    {
+      "ground": "#512bd4",
+      "main": "#1d0a5c",
+      "second": "#ffa8e2",
+      "accent": "#ffd93b",
+      "line": "#b9a2ff"
+    },
+    {
+      "ground": "#b9a2ff",
+      "main": "#512bd4",
+      "second": "#ffffff",
+      "accent": "#1d0a5c",
+      "line": "#d90f6b"
+    }
+  ],
+  "terms": [
+    {
+      "term": 0,
+      "name": {
+        "en": "Vazon (flowerpot)",
+        "uk": "Вазон"
+      },
+      "description": {
+        "en": "A vase with a branching plant that fills the field of the carpet.",
+        "uk": "Ваза з розгалуженою рослиною, що заповнює поле килима."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 1,
+      "name": {
+        "en": "Hilka (branch)",
+        "uk": "Гілка"
+      },
+      "description": {
+        "en": "A flowering branch, repeated in rows or along the border.",
+        "uk": "Квітуча гілка, що повторюється рядами або вздовж кайми."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 2,
+      "name": {
+        "en": "Buket (bouquet)",
+        "uk": "Букет"
+      },
+      "description": {
+        "en": "A bunch of large flowers with soft petals.",
+        "uk": "Кілька великих квітів із м’якими пелюстками."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 3,
+      "name": {
+        "en": "Vinok (wreath)",
+        "uk": "Вінок"
+      },
+      "description": {
+        "en": "A single or double ring of flowers round the centre.",
+        "uk": "Одинарне або подвійне коло квітів довкола центру."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 4,
+      "name": {
+        "en": "Ptakhy (birds)",
+        "uk": "Птахи"
+      },
+      "description": {
+        "en": "Small birds among the flowers.",
+        "uk": "Невеликі птахи серед квітів."
+      },
+      "sources": ["s1", "s2"]
+    }
+  ]
+}

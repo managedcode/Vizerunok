@@ -1,0 +1,56 @@
+{
+  "$schema": "../../motif.schema.json",
+  "_comment": "Draw in order. The centre is (0,0). Replace these parts with your own.",
+  "unnamed": true,
+  "description": {
+    "en": "A diamond with a contrasting centre.",
+    "uk": "Ромб із контрастною серединою."
+  },
+  "figure": "Square",
+  "sources": ["s1"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf"
+  },
+  "drawing": {
+    "parts": [
+      {
+        "shape": "polygon",
+        "role": 1,
+        "args": [
+          0,
+          -11,
+          11,
+          0,
+          0,
+          11,
+          -11,
+          0
+        ]
+      },
+      {
+        "shape": "polygon",
+        "role": 0,
+        "args": [
+          0,
+          -7,
+          7,
+          0,
+          0,
+          7,
+          -7,
+          0
+        ]
+      },
+      {
+        "shape": "dot",
+        "role": 2,
+        "args": [
+          0,
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

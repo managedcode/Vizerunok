@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cited ornament motif",
+  "type": "object",
+  "required": ["description", "figure", "sources", "provenance", "drawing"],
+  "oneOf": [
+    { "required": ["name"], "properties": { "unnamed": { "const": false } } },
+    { "required": ["unnamed"], "properties": { "unnamed": { "const": true } }, "not": { "required": ["name"] } }
+  ],
+  "properties": {
+    "name": { "$ref": "pattern.schema.json#/$defs/bilingual" },
+    "description": { "$ref": "pattern.schema.json#/$defs/bilingual" },
+    "meaning": { "$ref": "pattern.schema.json#/$defs/bilingual" },
+    "figure": { "enum": ["Round", "Square", "Triangular", "Any"] },
+    "sources": { "$ref": "pattern.schema.json#/$defs/ids" },
+    "provenance": {
+      "type": "object", "required": ["kind", "url"],
+      "properties": {
+        "kind": { "enum": ["interpretation", "transcription"] },
+        "url": { "$ref": "pattern.schema.json#/$defs/url" },
+        "museum": { "$ref": "pattern.schema.json#/$defs/text" },
+        "inventory": { "$ref": "pattern.schema.json#/$defs/text" },
+        "publication": { "$ref": "pattern.schema.json#/$defs/text" },
+        "plate": { "$ref": "pattern.schema.json#/$defs/text" },
+        "place": { "$ref": "pattern.schema.json#/$defs/bilingual" },
+        "date": { "$ref": "pattern.schema.json#/$defs/bilingual" }
+      },
+      "if": { "properties": { "kind": { "const": "transcription" } } },
+      "then": {
+        "required": ["date", "place"],
+        "anyOf": [{ "required": ["museum", "inventory"] }, { "required": ["publication", "plate"] }]
+      }
+    },
+    "drawing": { "$ref": "#/$defs/picture" },
+    "versions": { "type": "object", "additionalProperties": { "$ref": "#/$defs/picture" } },
+    "variants": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/picture" } }
+  },
+  "$defs": {
+    "grid": {
+      "description": "Use a square of up to 96 rows. Each digit selects a palette role.",
+      "type": "array", "minItems": 1, "maxItems": 96,
+      "items": { "type": "string", "pattern": "^[0-4]{1,96}$" }
+    },
+    "picture": {
+      "type": "object",
+      "oneOf": [{ "required": ["grid"] }, { "required": ["parts"] }],
+      "properties": {
+        "grid": { "$ref": "#/$defs/grid" },
+        "parts": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/part" } }
+      }
+    },
+    "part": {
+      "type": "object", "required": ["shape"],
+      "oneOf": [
+        {
+          "required": ["rows"],
+          "properties": { "shape": { "enum": ["blocks", "weave"] }, "rows": { "$ref": "#/$defs/grid" } }
+        },
+        {
+          "required": ["role", "args"],
+          "properties": {
+            "shape": { "enum": [
+              "polygon", "line", "curve", "dot", "ring", "petal", "spiral", "crescent", "flat", "eye",
+              "path", "star", "bar", "disc", "lens", "drop", "half", "beads", "wedges"
+            ] },
+            "role": { "type": "integer", "minimum": 0, "maximum": 4 },
+            "args": { "type": "array", "items": { "type": "number", "minimum": -1000, "maximum": 1000 } }
+          }
+        }
+      ]
+    }
+  }
+}

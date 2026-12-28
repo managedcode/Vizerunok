@@ -1,4 +1,3 @@
-using System.Text.Json;
 using ManagedCode.Vizerunok.Drawing;
 
 namespace ManagedCode.Vizerunok;
@@ -6,10 +5,8 @@ namespace ManagedCode.Vizerunok;
 /// <summary>All schools that the generator can draw.</summary>
 public static class Schools
 {
-    internal static readonly Dictionary<string, LocalizedText[]> Motifs = new(StringComparer.Ordinal);
-
     /// <summary>Every school, in a stable order.</summary>
-    public static IReadOnlyList<School> All { get; } = Read();
+    public static IReadOnlyList<School> All { get; } = PatternReader.Embedded();
 
     /// <summary>Finds a school by its key.</summary>
     /// <exception cref="ArgumentException">There is no such school.</exception>
@@ -43,7 +40,7 @@ public static class Schools
     private static readonly Dictionary<PatternFigure, IReadOnlyList<School>> ByFigure =
         Enum.GetValues<PatternFigure>().ToDictionary(figure => figure, figure => figure == PatternFigure.Any
             ? All
-            : All.Where(s => Drawing.Motifs.Schools[s.Key].Count(figure) >= 2).ToArray());
+            : All.Where(s => s.Art.Count(figure) >= 2).ToArray());
 
     internal static IReadOnlyList<School> Matching(PatternFigure figure) => ByFigure[figure];
 
@@ -64,51 +61,5 @@ public static class Schools
         }
 
         return winner;
-    }
-
-    private static System.Collections.ObjectModel.ReadOnlyCollection<School> Read()
-    {
-        using var stream = typeof(Schools).Assembly.GetManifestResourceStream("ManagedCode.Vizerunok.Data.Facts.json")!;
-        using var facts = JsonDocument.Parse(stream);
-        var schools = new List<School>();
-        foreach (var item in facts.RootElement.GetProperty("traditions").EnumerateObject())
-        {
-            var data = item.Value;
-            LocalizedText Text(string key) => new(data.GetProperty(key).GetProperty("en").GetString()!, data.GetProperty(key).GetProperty("uk").GetString()!);
-            var motifs = data.GetProperty("motifs").EnumerateArray().ToArray();
-            var names = Array.ConvertAll(motifs, MotifName);
-            schools.Add(new School
-            {
-                Key = item.Name,
-                Title = Text("title"),
-                Place = Text("place"),
-                Technique = Text("technique"),
-                Colors = Text("colors"),
-                Story = Text("story"),
-                MotifNames = Array.AsReadOnly(names),
-                Latitude = data.GetProperty("lat").GetDouble(),
-                Longitude = data.GetProperty("lon").GetDouble(),
-                Sources = Array.AsReadOnly(data.GetProperty("sources").EnumerateArray().Select(s => new Uri(s.GetProperty("url").GetString()!)).ToArray()),
-            });
-            Motifs[item.Name] = motifs.Select((m, i) => new LocalizedText(
-                $"{names[i].English}. {m.GetProperty("description").GetProperty("en")}",
-                $"«{names[i].Ukrainian}». {m.GetProperty("description").GetProperty("uk")}")).ToArray();
-        }
-
-        return schools.AsReadOnly();
-    }
-
-    private static LocalizedText MotifName(JsonElement motif)
-    {
-        var name = motif.GetProperty("translit").GetString()!;
-        var meaning = motif.GetProperty("en").GetString()!;
-        var english = meaning switch
-        {
-            "Volyn star" => $"{name}, the {meaning}",
-            "Saint Nicholas" or "S-shaped spiral" => $"{name} ({meaning})",
-            _ when name == meaning => name,
-            _ => $"{name} ({meaning.ToLowerInvariant()})",
-        };
-        return new(english, motif.GetProperty("uk").GetString()!);
     }
 }

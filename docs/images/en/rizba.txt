@@ -13,10 +13,11 @@ On #cd814a, the main colours are #411807 and #793614, with #ffda91 for accents a
 Traditional palette · Honey and chestnut tones suggest the lit and shaded faces of a cut.
 Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.136.
 
-To draw this again, use Vizerunok 0.7.0.
+To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school rizba --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
 https://nz.lviv.ua/archiv/2012-1/13.pdf
 https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy
 https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
+https://museum.mincult.gov.ua/collections/lozhkar-149667

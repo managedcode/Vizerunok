@@ -13,7 +13,7 @@
 Традиційні барви · Червоний на білому, інколи з тонкою чорною або синьою смугою.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4,28∶1, найменша відстань в OKLab — 0,190.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.7.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
 vizerunok generate --school polissia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела
@@ -24,3 +24,4 @@ https://isp.pano.pl.ua/article/download/148174/149404
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
 https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274
 https://mincult.gov.ua/news/obukhovytske-tkatstvo-novyy-element-natsionalnoho-pereliku-nematerialnoi-kulturnoi-spadshchyny-ukrainy/
+https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163

@@ -1,0 +1,263 @@
+{
+  "key": "lemko",
+  "order": 21,
+  "title": {
+    "en": "Lemko pysanka",
+    "uk": "Лемківська писанка",
+    "sources": ["s1", "s2"]
+  },
+  "label": {
+    "uk": "Лемки",
+    "en": "Lemko",
+    "sources": ["s1", "s2"]
+  },
+  "craft": {
+    "en": "Wax resist",
+    "uk": "Писанкарство",
+    "sources": ["s1", "s2"]
+  },
+  "region": {
+    "en": "Lemko region",
+    "uk": "Лемківщина",
+    "sources": ["s1", "s2"]
+  },
+  "oblast": {
+    "en": "Zakarpattia and neighbouring countries",
+    "uk": "Закарпатська область і сусідні країни",
+    "sources": ["s1", "s2"]
+  },
+  "place": {
+    "en": "Lemko region in the Carpathians: partly Zakarpattia oblast, mostly today's Poland and Slovakia",
+    "uk": "Лемківщина в Карпатах: частково Закарпатська область, переважно територія сучасних Польщі та Словаччини",
+    "sources": ["s1", "s2"]
+  },
+  "lat": 48.9,
+  "lon": 22.5,
+  "description": {
+    "en": "An ordinary pin draws the pattern on the eggshell.",
+    "uk": "Узор на яйці пишуть звичайною шпилькою.",
+    "sources": ["s1", "s2"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The tool is an ordinary pin, often stuck into a pencil or a wooden handle.",
+      "uk": "Інструмент тут звичайна шпилька, часто встромлена в олівець або дерев’яну ручку.",
+      "sources": ["s1", "s2"]
+    },
+    {
+      "year": 1947,
+      "en": "The Lemkos of Poland were forced out of their villages in 1947.",
+      "uk": "У 1947 році лемків Польщі насильно виселили з їхніх сіл.",
+      "sources": ["s1"]
+    },
+    {
+      "year": null,
+      "en": "The egg maker Anna Kyrpan says that many of them began to dye eggs black only after that; before, the eggs were bright.",
+      "uk": "Писанкарка Анна Кирпан каже, що лише після цього багато хто почав фарбувати писанки в чорний колір, а доти вони були яскравими.",
+      "sources": ["s1"]
+    }
+  ],
+  "technique": {
+    "en": "Drops of melted wax are placed on the egg with the head of a pin and pulled into short strokes, then the egg is dyed.",
+    "uk": "Краплі розтопленого воску ставлять на яйце головкою шпильки й розтягують у короткі риски, а потім яйце фарбують.",
+    "sources": ["s1", "s2"]
+  },
+  "usage": {
+    "en": "A pin draws drops of wax into petals on the eggshell.",
+    "uk": "Шпилькою витягують краплі воску в пелюстки на шкаралупі.",
+    "sources": ["s1", "s2"]
+  },
+  "colors": {
+    "en": "Bright single colours: red, orange, green, blue, violet. Older eggs usually had one colour.",
+    "uk": "Яскраві чисті кольори: червоний, помаранчевий, зелений, синій, фіолетовий. Давніші писанки зазвичай були одноколірними.",
+    "sources": ["s1", "s2"]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#1a2a8a",
+      "main": "#ffffff",
+      "second": "#ffc72e",
+      "accent": "#ff5a6e",
+      "line": "#ffffff"
+    },
+    {
+      "ground": "#d8102a",
+      "main": "#ffffff",
+      "second": "#ffc72e",
+      "accent": "#ffffff",
+      "line": "#ffffff"
+    },
+    {
+      "ground": "#ffc72e",
+      "main": "#15100f",
+      "second": "#d8102a",
+      "accent": "#d8102a",
+      "line": "#15100f"
+    }
+  ],
+  "schemeSources": ["s1", "s2"],
+  "schemes": [
+    "Radial"
+  ],
+  "layout": {
+    "central": [
+      0,
+      1,
+      2
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0,
+        1
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "review",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "reason": {
+      "en": "A regional object or scholarly record from before 1950 still needs verification.",
+      "uk": "Ще треба перевірити місцевий зразок або наукове свідчення про побутування до 1950 року."
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Лемківська писанка: просто, швидко і стильно (Ukrinform)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Lemko pysanky (pysanky.info)",
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://pysanky.info/Lemko/Pysanky.html",
+      "supports": {
+        "en": "Local practice and terminology",
+        "uk": "Місцеві звичаї й термінологія"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Phytomorphic symbols on pysanky (pysanky.info)",
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://pysanky.info/Symbols_NEW/Phytomorphic.html",
+      "supports": {
+        "en": "Local practice and terminology",
+        "uk": "Місцеві звичаї й термінологія"
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Запрошуємо на майстер-клас з малювання лемківської писанки. Державний меморіальний музей Михайла Грушевського у Львові",
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://dmh.lviv.ua/zaproshuyemo-na-majster-klas-z-malyuvannya-lemkivskoyi-pysanky.html",
+      "supports": {
+        "en": "Local practice and terminology",
+        "uk": "Місцеві звичаї й термінологія"
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#7d1128",
+      "main": "#ffffff",
+      "second": "#f2b01e",
+      "accent": "#ffffff",
+      "line": "#f2b01e"
+    },
+    {
+      "ground": "#17264d",
+      "main": "#ffffff",
+      "second": "#f2b01e",
+      "accent": "#ff7a7a",
+      "line": "#8fd0ff"
+    },
+    {
+      "ground": "#17120f",
+      "main": "#f2b01e",
+      "second": "#ffffff",
+      "accent": "#d62828",
+      "line": "#ffffff"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#1d0a5c",
+      "main": "#93d5ff",
+      "second": "#ffffff",
+      "accent": "#ffd93b",
+      "line": "#ffa8e2"
+    },
+    {
+      "ground": "#1a6dff",
+      "main": "#ffffff",
+      "second": "#ffd93b",
+      "accent": "#ffffff",
+      "line": "#93d5ff"
+    },
+    {
+      "ground": "#512bd4",
+      "main": "#ffd93b",
+      "second": "#ffffff",
+      "accent": "#ffa8e2",
+      "line": "#93d5ff"
+    }
+  ],
+  "terms": [
+    {
+      "term": 0,
+      "name": {
+        "en": "Koma (comma)",
+        "uk": "Кома"
+      },
+      "description": {
+        "en": "A drop with a thin curved tail, the basic stroke.",
+        "uk": "Крапля з тонким вигнутим хвостиком, основний мазок."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 3,
+      "name": {
+        "en": "Blyskavka (lightning)",
+        "uk": "Блискавка"
+      },
+      "description": {
+        "en": "A zigzag of short strokes.",
+        "uk": "Зигзаг із коротких рисок."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 4,
+      "name": {
+        "en": "Doshch (rain)",
+        "uk": "Дощ"
+      },
+      "description": {
+        "en": "Rows of falling drops.",
+        "uk": "Ряди крапель, що падають."
+      },
+      "sources": ["s1", "s2"]
+    }
+  ]
+}

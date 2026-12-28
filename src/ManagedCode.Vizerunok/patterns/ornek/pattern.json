@@ -1,0 +1,272 @@
+{
+  "key": "ornek",
+  "order": 7,
+  "title": {
+    "en": "Örnek",
+    "uk": "Орнек",
+    "sources": ["s1", "s2"]
+  },
+  "label": {
+    "uk": "Орнек",
+    "en": "Örnek",
+    "sources": ["s1", "s2"]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": ["s1", "s2"]
+  },
+  "region": {
+    "en": "Crimea",
+    "uk": "Крим",
+    "sources": ["s1", "s2"]
+  },
+  "oblast": {
+    "en": "Autonomous Republic of Crimea",
+    "uk": "Автономна Республіка Крим",
+    "sources": ["s1", "s2"]
+  },
+  "place": {
+    "en": "Crimea, Ukraine",
+    "uk": "Крим, Україна",
+    "sources": ["s1", "s2"]
+  },
+  "lat": 44.8,
+  "lon": 33.9,
+  "description": {
+    "en": "Back in Crimea, Zuleikha Bekirova taught her first group of twelve girls.",
+    "uk": "Після повернення до Криму Зулейха Бекірова навчила орьнеку дванадцятьох дівчат.",
+    "sources": ["s1", "s2"]
+  },
+  "history": [
+    {
+      "year": 1944,
+      "en": "After the deportation of the Crimean Tatars in 1944 the craft went into decline.",
+      "uk": "Після депортації кримських татар 1944 року ремесло занепало.",
+      "sources": ["s1", "s2", "s3"]
+    },
+    {
+      "year": 1990,
+      "en": "After the return to Crimea in 1990 Zuleikha Bekirova, one of the oldest embroiderers, taught a first group of 12 girls.",
+      "uk": "Після повернення до Криму 1990 року Зулейха Бекірова, одна з найстарших вишивальниць, навчила першу групу з 12 дівчат.",
+      "sources": ["s2", "s3"]
+    },
+    {
+      "year": 2021,
+      "en": "UNESCO inscribed Ornek in 2021.",
+      "uk": "ЮНЕСКО внесла орнек до списку у 2021 році.",
+      "sources": ["s1"]
+    }
+  ],
+  "technique": {
+    "en": "A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wood carving and painting on glass and walls; plant shapes dominate, while in weaving they become geometric.",
+    "uk": "Система знаків, яку використовують у вишивці, ткацтві, гончарстві, гравіюванні, ювелірній справі, різьбленні та розписі скла й стін; переважають рослинні форми, а у ткацтві вони стають геометричними.",
+    "sources": ["s1", "s2"]
+  },
+  "usage": {
+    "en": "Makers combine signs in embroidery, weaving and pottery.",
+    "uk": "Знаки поєднують у вишивці, ткацтві та оздобленні посуду.",
+    "sources": ["s1", "s2"]
+  },
+  "colors": {
+    "en": "Flowers and trees are most often shown in shades of pink, green, yellow and blue.",
+    "uk": "Квіти й дерева найчастіше зображують у відтінках рожевого, зеленого, жовтого і синього.",
+    "sources": ["s1", "s2"]
+  },
+  "pen": "stitch",
+  "palettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#0a6fd0",
+      "second": "#d9102b",
+      "accent": "#ffb81c",
+      "line": "#0b7d57"
+    },
+    {
+      "ground": "#0a4fb0",
+      "main": "#ffffff",
+      "second": "#5cc8f2",
+      "accent": "#ffb81c",
+      "line": "#37c99a"
+    },
+    {
+      "ground": "#ffd9a8",
+      "main": "#d8102a",
+      "second": "#0a4fb0",
+      "accent": "#ffffff",
+      "line": "#0b6b4b"
+    }
+  ],
+  "schemeSources": ["s1", "s2"],
+  "schemes": [
+    "Axis",
+    "Medallion"
+  ],
+  "layout": {
+    "central": [
+      1
+    ],
+    "side": true
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "cloth",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "A velvet pouch from Crimea bears embroidered Örnek on both faces. The museum dates it to 1800–1900.",
+      "uk": "На обох боках оксамитового кисета з Криму вишито орьнек. Музей датує його 1800–1900 роками.",
+      "sources": [
+        "early"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ornek, a Crimean Tatar ornament and knowledge about it (UNESCO ICH)",
+      "author": "UNESCO",
+      "year": null,
+      "kind": "Register",
+      "url": "https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "What is Ornek? (ornek-crimea.com)",
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://www.ornek-crimea.com/about-ornek-en",
+      "supports": {
+        "en": "Local practice and terminology",
+        "uk": "Місцеві звичаї й термінологія"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Орнек (орнамент) (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BD%D0%B5%D0%BA_(%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82)",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "early",
+      "title": "Кисет. Нішан кисесі",
+      "author": "Національний музей історії України",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://www.nmiu.org/exhibits/museum/landmarks/1476",
+      "supports": {
+        "en": "A velvet pouch from Crimea bears embroidered Örnek on both faces. The museum dates it to 1800–1900.",
+        "uk": "На обох боках оксамитового кисета з Криму вишито орьнек. Музей датує його 1800–1900 роками."
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#1f6fb5",
+      "second": "#d3202f",
+      "accent": "#f2b01e",
+      "line": "#17633c"
+    },
+    {
+      "ground": "#0f4c81",
+      "main": "#ffffff",
+      "second": "#5fc3e4",
+      "accent": "#f2b01e",
+      "line": "#a9dcc0"
+    },
+    {
+      "ground": "#f7ead0",
+      "main": "#c8102e",
+      "second": "#1f6fb5",
+      "accent": "#f2b01e",
+      "line": "#17633c"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#dcf1ff",
+      "main": "#1a6dff",
+      "second": "#93d5ff",
+      "accent": "#d90f6b",
+      "line": "#1d0a5c"
+    },
+    {
+      "ground": "#1a6dff",
+      "main": "#ffffff",
+      "second": "#93d5ff",
+      "accent": "#ffd93b",
+      "line": "#1d0a5c"
+    },
+    {
+      "ground": "#93d5ff",
+      "main": "#d90f6b",
+      "second": "#ffa8e2",
+      "accent": "#ffd93b",
+      "line": "#1d0a5c"
+    }
+  ],
+  "terms": [
+    {
+      "term": 2,
+      "name": {
+        "en": "Kyparys (cypress)",
+        "uk": "Кипарис"
+      },
+      "description": {
+        "en": "A narrow upright tree. A cypress or a poplar is often read as a sign of an adult man.",
+        "uk": "У стрункому дереві часто вбачають образ дорослого чоловіка."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 4,
+      "name": {
+        "en": "Hvozdyka (carnation)",
+        "uk": "Гвоздика"
+      },
+      "description": {
+        "en": "A fan-shaped flower with a toothed edge. It is often read as a sign of an older person, wisdom and experience.",
+        "uk": "Віялоподібну квітку із зубчастим краєм часто пов’язують зі старшою людиною, мудрістю й досвідом."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 5,
+      "name": {
+        "en": "Kobek (navel)",
+        "uk": "Кобек"
+      },
+      "description": {
+        "en": "A rhombus used in weaving; the Crimean Tatar word means \"navel\".",
+        "uk": "Ромб, який використовують у ткацтві; кримськотатарською слово означає «пуп»."
+      },
+      "sources": ["s1", "s2"]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+using System.Net;
+using System.Text;
+using ManagedCode.Vizerunok.Color;
+using ManagedCode.Vizerunok.Drawing;
+
+namespace ManagedCode.Vizerunok.Cli;
+
+internal static class Contributions
+{
+    internal static int Run(string action, string? folder, TextWriter output, TextWriter errors)
+    {
+        const string catalogue = "src/ManagedCode.Vizerunok/patterns";
+        var root = Directory.Exists(catalogue) ? catalogue : "patterns";
+        var folders = folder is null
+            ? Directory.GetDirectories(root).Where(p => Path.GetFileName(p) != "_template").Order(StringComparer.Ordinal).ToArray()
+            : [folder];
+        if (folders.Length == 0) throw new InvalidDataException($"{root}: no pattern folders");
+        var schools = new List<School>();
+        foreach (var path in folders)
+        {
+            try
+            {
+                var school = PatternReader.Folder(path);
+                CheckColors(school);
+                if (action == "preview") Preview(school, path);
+                schools.Add(school);
+                var status = school.Evidence.Reason is { } reason ? $"historical review pending — {reason.English}" : "documented";
+                output.WriteLine($"{school.Key}: {school.Motifs.Count} motifs, {status}");
+            }
+            catch (Exception ex) when (ex is InvalidDataException or IOException or UnauthorizedAccessException)
+            {
+                errors.WriteLine(ex.Message);
+            }
+        }
+        if (schools.Count != folders.Length) return 1;
+        if (action == "tables")
+        {
+            var sorted = schools.OrderBy(s => s.Art.Order).ThenBy(s => s.Key, StringComparer.Ordinal).ToArray();
+            Table("README.md", sorted, PatternLanguage.English);
+            Table("README.uk.md", sorted, PatternLanguage.Ukrainian);
+        }
+        output.WriteLine($"{schools.Count} checked, {schools.Count(s => s.Evidence.Status == "review")} awaiting historical review.");
+        return 0;
+    }
+
+    private static void CheckColors(School school)
+    {
+        var art = school.Art;
+        foreach (var motif in art.Draw)
+        {
+            var path = $"{school.Key}/motifs/{motif.Info.Id}.json";
+            try
+            {
+                foreach (var natural in new[] { false, true })
+                {
+                    var canvas = new Canvas();
+                    motif.Render(canvas, 0, natural, art.Pen);
+                    Check(canvas.Body(), natural);
+                }
+                foreach (var variant in motif.Variants)
+                {
+                    var canvas = new Canvas();
+                    variant.Picture.Render(canvas, 0, true, art.Pen);
+                    Check(canvas.Body(), true);
+                }
+            }
+            catch (Exception ex) when (ex is InvalidOperationException or FormatException or IndexOutOfRangeException or ArgumentException)
+            {
+                throw new InvalidDataException($"{path}: drawing or palette failed: {ex.Message}", ex);
+            }
+
+            void Check(string body, bool natural)
+            {
+                var contacts = Scene.Mask(body);
+                if (contacts.Area[0] == contacts.Area.Sum()) throw new InvalidDataException($"{path}: no visible ink");
+                var palettes = natural ? art.Natural ?? art.Palettes : art.Palettes;
+                foreach (var paint in natural && art.Managed is not null ? palettes.Concat(art.Managed) : palettes)
+                {
+                    var palette = Palette.Resolve(paint, contacts, art.Outlined);
+                    foreach (var result in palette.Results)
+                        if (!result.Passes)
+                            throw new InvalidDataException($"{path}: {result.Vision} colour check failed for {string.Join(' ', paint.Colors)}");
+                }
+            }
+        }
+    }
+
+    private static void Preview(School school, string path)
+    {
+        var dir = Directory.CreateDirectory(Path.Combine(path, "preview")).FullName;
+        Draw("tile", PatternShape.Tile, null);
+        Draw("band", PatternShape.Card, PatternScheme.Bands);
+        Draw("repeat", PatternShape.Cover, PatternScheme.Repeat);
+
+        void Draw(string file, PatternShape shape, PatternScheme? scheme)
+        {
+            const string name = "Lviv";
+            var options = new PatternOptions
+            {
+                School = school.Key,
+                Shape = shape,
+                Scheme = scheme,
+                Style = PatternStyle.Natural,
+                Roundness = 0,
+            };
+            var pattern = PatternGenerator.Draw(name, NameKey.Normalize(name), [school], options, false);
+            var basename = Path.Combine(dir, file);
+            File.WriteAllText(basename + ".svg", pattern.Svg);
+            File.WriteAllText(basename + ".txt", pattern.Explain(PatternLanguage.Ukrainian));
+            File.WriteAllText(basename + ".en.txt", pattern.Explain(PatternLanguage.English));
+        }
+    }
+
+    private static void Table(string file, School[] schools, PatternLanguage language)
+    {
+        const string start = "<!-- patterns:start -->", end = "<!-- patterns:end -->";
+        var original = File.ReadAllText(file);
+        var first = original.IndexOf(start, StringComparison.Ordinal);
+        var last = original.IndexOf(end, StringComparison.Ordinal);
+        if (first < 0 || last <= first) throw new InvalidDataException($"{file}: missing pattern table markers");
+        var uk = language == PatternLanguage.Ukrainian;
+        var table = new StringBuilder(original[..first]).Append(start).Append("\n\n")
+            .Append(uk ? "| Візерунок | Школа | Регіон | Застосування |" : "| Pattern | School | Region | Use |")
+            .Append("\n| --- | --- | --- | --- |\n");
+        string Cell(LocalizedText value) => WebUtility.HtmlEncode(value.In(language)).Replace("|", "&#124;", StringComparison.Ordinal)
+            .ReplaceLineEndings(" ");
+        foreach (var school in schools)
+        {
+            var path = $"src/ManagedCode.Vizerunok/patterns/{school.Key}";
+            var tile = $"https://raw.githubusercontent.com/managedcode/Vizerunok/main/{path}/preview/tile";
+            var link = $"https://github.com/managedcode/Vizerunok/blob/main/{path}/pattern.json";
+            var title = Cell(school.Title);
+            var note = school.Evidence.Status == "review" ? (uk ? " (триває перевірка)" : " (under review)") : "";
+            table.Append($"| [<img width=\"80\" alt=\"{title}\" src=\"{tile}.svg\">]({tile}{(uk ? "" : ".en")}.txt) | ")
+                .Append($"[{title}]({link}){note} | {Cell(school.Region)} | {Cell(school.Usage)} |\n");
+        }
+        File.WriteAllText(file, table.Append('\n').Append(original.AsSpan(last)).ToString());
+    }
+}

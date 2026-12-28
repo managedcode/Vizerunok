@@ -1,0 +1,285 @@
+{
+  "key": "krolevets",
+  "order": 1,
+  "title": {
+    "en": "Krolevets weaving",
+    "uk": "Кролевецьке ткацтво",
+    "sources": ["s1", "s3"]
+  },
+  "label": {
+    "uk": "Кролевець",
+    "en": "Krolevets",
+    "sources": ["s1", "s3"]
+  },
+  "craft": {
+    "en": "Weaving",
+    "uk": "Ткацтво",
+    "sources": ["s1", "s3"]
+  },
+  "region": {
+    "en": "Sivershchyna",
+    "uk": "Сіверщина",
+    "sources": ["s1", "s3"]
+  },
+  "oblast": {
+    "en": "Sumy",
+    "uk": "Сумська",
+    "sources": ["s1", "s3"]
+  },
+  "place": {
+    "en": "Krolevets, Sumy oblast",
+    "uk": "Кролевець, Сумська область",
+    "sources": ["s1", "s3"]
+  },
+  "lat": 51.5,
+  "lon": 33.4,
+  "description": {
+    "en": "The red pattern takes shape on the loom.",
+    "uk": "Червоний узор з’являється вже на верстаті.",
+    "sources": ["s1", "s3"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Weaving in Krolevets is first mentioned in a survey of 1765-1769.",
+      "uk": "Першу згадку про кролевецьке ткацтво знаходять в описі 1765-1769 років.",
+      "sources": ["s1", "s3"]
+    },
+    {
+      "year": 1900,
+      "en": "At the Paris World Exhibition of 1900 a group of Krolevets weavers received a silver award.",
+      "uk": "На Всесвітній виставці в Парижі 1900 року гурт кролевецьких ткачів отримав срібну нагороду.",
+      "sources": ["s1"]
+    },
+    {
+      "year": null,
+      "en": "Brides wore the red towel tied round the waist, a custom still recorded in the 1970s.",
+      "uk": "Наречені підперізувалися червоним рушником; цей звичай фіксували ще в 1970-х роках.",
+      "sources": ["s1"]
+    }
+  ],
+  "technique": {
+    "en": "Woven on a hand loom with four treadles and a shuttle; the red pattern is made in the weaving itself, not embroidered on top.",
+    "uk": "Тчуть на ручному верстаті з чотирма підніжками та човником; червоний візерунок утворюється під час ткання, а не вишивається зверху.",
+    "sources": ["s1", "s3"]
+  },
+  "usage": {
+    "en": "Red bands run across the ends of white ceremonial towels.",
+    "uk": "На кінцях білих обрядових рушників ткали червоні смуги.",
+    "sources": ["s1", "s3"]
+  },
+  "colors": {
+    "en": "Red and white.",
+    "uk": "Червоний і білий.",
+    "sources": ["s1", "s3"]
+  },
+  "pen": "weave",
+  "palettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#e0102a",
+      "second": "#e0102a",
+      "accent": "#e0102a",
+      "line": "#e0102a"
+    },
+    {
+      "ground": "#e0102a",
+      "main": "#ffffff",
+      "second": "#ffffff",
+      "accent": "#ffffff",
+      "line": "#ffffff"
+    }
+  ],
+  "schemeSources": ["s1", "s3"],
+  "schemes": [
+    "Axis",
+    "Bands"
+  ],
+  "layout": {
+    "central": [
+      2
+    ],
+    "woven": true,
+    "focus": {
+      "Axis": [
+        1,
+        2
+      ]
+    },
+    "pairs": true,
+    "pairFirst": true
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "rushnyky",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1838,
+      "en": "The local museum has a woven towel bearing the date 1838.",
+      "uk": "У краєзнавчому музеї є рушник із витканою датою 1838.",
+      "sources": [
+        "early"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Кролевецькі рушники (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "До питання про наукову атрибуцію колекції рушників Харківського історичного музею",
+      "author": null,
+      "year": null,
+      "kind": "Article",
+      "url": "https://museum.kh.ua/doslidzhennia/publikatsii/804/",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
+    },
+    {
+      "id": "early",
+      "title": "Історія декоративного мистецтва України, с. 58",
+      "author": null,
+      "year": 2009,
+      "kind": "Book",
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2009/ist.dek.myst.pdf#page=58",
+      "supports": {
+        "en": "The local museum has a woven towel bearing the date 1838.",
+        "uk": "У краєзнавчому музеї є рушник із витканою датою 1838."
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#c8102e",
+      "second": "#c8102e",
+      "accent": "#c8102e",
+      "line": "#c8102e"
+    },
+    {
+      "ground": "#c8102e",
+      "main": "#ffffff",
+      "second": "#ffffff",
+      "accent": "#ffffff",
+      "line": "#ffffff"
+    },
+    {
+      "ground": "#ffffff",
+      "main": "#c8102e",
+      "second": "#17151a",
+      "accent": "#17151a",
+      "line": "#c8102e"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#d90f6b",
+      "second": "#d90f6b",
+      "accent": "#1d0a5c",
+      "line": "#d90f6b"
+    },
+    {
+      "ground": "#d90f6b",
+      "main": "#ffffff",
+      "second": "#ffffff",
+      "accent": "#ffffff",
+      "line": "#ffffff"
+    },
+    {
+      "ground": "#ffe3f5",
+      "main": "#d90f6b",
+      "second": "#512bd4",
+      "accent": "#1d0a5c",
+      "line": "#d90f6b"
+    }
+  ],
+  "terms": [
+    {
+      "term": 1,
+      "name": {
+        "en": "Zhaba (frog)",
+        "uk": "Жаба"
+      },
+      "description": {
+        "en": "A diamond with hooks on its corners.",
+        "uk": "Ромб із гачками на кутах."
+      },
+      "sources": ["s1", "s3"]
+    },
+    {
+      "term": 2,
+      "name": {
+        "en": "Hrabelky (little rakes)",
+        "uk": "Грабельки"
+      },
+      "description": {
+        "en": "A row of short teeth, like a rake.",
+        "uk": "Ряд коротких зубців, схожий на граблі."
+      },
+      "sources": ["s1", "s3"]
+    },
+    {
+      "term": 3,
+      "name": {
+        "en": "Povna rozha (full rosette)",
+        "uk": "Повна рожа"
+      },
+      "description": {
+        "en": "An eight-pointed star or rosette.",
+        "uk": "Восьмикутна зірка або розетка."
+      },
+      "sources": ["s1", "s3"]
+    },
+    {
+      "term": 4,
+      "name": {
+        "en": "Derevo zhyttia (tree of life)",
+        "uk": "Дерево життя"
+      },
+      "description": {
+        "en": "A plant with a straight stem and side branches, often like a three-armed candlestick.",
+        "uk": "Рослина з прямим стеблом і бічними гілками, часто схожа на свічник на три свічки."
+      },
+      "sources": ["s1", "s3"]
+    },
+    {
+      "term": 5,
+      "name": {
+        "en": "Dvoholovyi orel (two-headed eagle)",
+        "uk": "Двоголовий орел"
+      },
+      "description": {
+        "en": "A bird with two heads and open or lowered wings.",
+        "uk": "Птах із двома головами та піднятими або опущеними крилами."
+      },
+      "sources": ["s1", "s3"]
+    }
+  ]
+}

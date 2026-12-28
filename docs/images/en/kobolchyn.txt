@@ -13,7 +13,7 @@ On #17161b, the main colours are #d8d6e0 and #9996ab, with #ffffff for accents a
 Traditional palette · Silvery grey marks on near-black clay in this drawing.
 Colour check in five views passed. Minimum contrast 12.52∶1, minimum OKLab distance 0.478.
 
-To draw this again, use Vizerunok 0.7.0.
+To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school kobolchyn --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

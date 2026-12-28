@@ -6,9 +6,8 @@ using Point = (double X, double Y);
 namespace ManagedCode.Vizerunok.Drawing;
 
 // One full-bleed tile. The local origin is the centre of a 24-unit square.
-internal sealed class T(Canvas canvas, double roundness, double calm, bool natural = false)
+internal sealed class T(Canvas canvas, double roundness, double calm)
 {
-    internal Stamp Stamp => new(new Pen(canvas, 0, 0), natural, calm, roundness);
     internal double X { get; set; }
     internal double Y { get; set; }
     internal string? Ink { get; set; }
@@ -171,18 +170,8 @@ internal sealed class T(Canvas canvas, double roundness, double calm, bool natur
 
     internal void Rh(string color, double r, double x = 0, double y = 0) => Poly(color, (x, y - r), (x + r, y), (x, y + r), (x - r, y));
     internal void Sq(string color, double r) => Poly(color, (-r, -r), (r, -r), (r, r), (-r, r));
-    internal void Corners(string color, double n) => Fold(color, (12, 12), (12 - n, 12), (12, 12 - n));
     internal void Bar(string color, double x, double y, double w, double h) =>
         canvas.Add($"fill=\"{color}\"", $"M{Pair((x, y))}h{Number(w)}v{Number(h)}h{Number(-w)}z");
-
-    internal void Arcs(string color, double radius)
-    {
-        for (var x = -12; x <= 12; x += 24)
-        {
-            Dot(color, radius, x, -12);
-            Dot(color, radius, x, 12);
-        }
-    }
 
     internal void Mirror(string color, params Point[] points)
     {
@@ -212,18 +201,10 @@ internal sealed class T(Canvas canvas, double roundness, double calm, bool natur
 
     // Trace each colour as one region. Right turns at diagonal contacts
     // separate the loops. Removing collinear points lets long edges round as one.
-    internal void Cells(int n, Func<int, int, string> color) => Cells(n, (x, y, _) => color(x, y));
-
-    internal void Cells(int n, Func<int, int, int, string?> color)
+    internal void Cells(string[] grid)
     {
-        var grid = new string[n * n];
+        var n = (int)Math.Sqrt(grid.Length);
         var size = 24d / n;
-        int Offset(int i) => Math.Abs(2 * i - n + 1) / 2;
-        for (var i = 0; i < grid.Length; i++)
-        {
-            grid[i] = color(Offset(i % n), Offset(i / n), i / n - n / 2) ?? Paint.Roles.Ground;
-        }
-
         foreach (var paint in grid.Distinct(StringComparer.Ordinal))
         {
             var edges = new Dictionary<int, List<int>>();

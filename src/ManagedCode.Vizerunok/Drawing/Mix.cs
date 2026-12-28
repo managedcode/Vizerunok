@@ -11,7 +11,7 @@ internal sealed class Mix
     private readonly int _paint;
     private readonly Dictionary<(int Owner, bool Side), string> _bodies = [];
     private readonly List<LocalizedText>[] _notes;
-    private string Lead => _schools[0].Key;
+    private School Lead => _schools[0];
     private int LastPartner => _schools.Count - 1;
     private bool Natural => _options.Style == PatternStyle.Natural;
     private bool Calm => _options.Calm >= 0.5;
@@ -23,7 +23,7 @@ internal sealed class Mix
         _options = options;
         _scene = new Scene(Lead, name, options);
         _notes = schools.Select(_ => new List<LocalizedText>()).ToArray();
-        var seed = new Seed(Lead + "/" + name, separator: Natural ? ':' : '#');
+        var seed = new Seed(Lead.Key + "/" + name, separator: Natural ? ':' : '#');
         if (!Natural) seed.Skip(3);
         _paint = seed.Next(_scene.Paints.Length);
     }
@@ -39,17 +39,17 @@ internal sealed class Mix
 
     private string Body(int owner, bool side)
     {
-        var key = _schools[owner].Key;
+        var key = _schools[owner];
         var design = owner == 0 ? _scene.Design : Design.Choose(key, _name, Calm, _options.Figure);
         var notes = _notes[owner];
-        if (Natural && !Motifs.Schools[key].Whole)
+        if (Natural && !key.Art.Whole)
             return Painted.DrawMotif(key, _name, design, _options, notes, side);
 
         var motif = side ? design.Side : design.Main;
         Labels.Abstract(notes, key, motif);
         var body = Abstract.Tile(key, motif, _options.EffectiveRoundness, _options.Calm, Natural);
         var paint = _scene.Paints[_paint];
-        if ((key == "ruzha" && motif == 2 || Calm && key == "kylym") && paint.Main == paint.Line)
+        if (key.Art.Draw[motif].Cut(_options.Calm) && paint.Main == paint.Line)
             body = body.Replace("@4", "@0", StringComparison.Ordinal);
         return body;
     }
@@ -58,7 +58,7 @@ internal sealed class Mix
     {
         if (!_bodies.TryGetValue((owner, side), out var body))
         {
-            body = MixInk.Apply(Body(owner, side), _schools[owner].Key, Lead, _scene.Paints[_paint]);
+            body = MixInk.Apply(Body(owner, side), _schools[owner], Lead, _scene.Paints[_paint]);
             _bodies.Add((owner, side), body);
         }
         // Leave the same narrow seam even around full-bleed geometric designs.

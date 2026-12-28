@@ -1,0 +1,136 @@
+{
+  "term": 0,
+  "name": {
+    "en": "Volynska zvizda, the Volyn star",
+    "uk": "Волинська звізда"
+  },
+  "description": {
+    "en": "An eight-pointed star, also called \"vitriak\" (windmill).",
+    "uk": "Восьмикутна зірка, яку також називають «вітряк»."
+  },
+  "figure": "Triangular",
+  "sources": ["s1"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf"
+  },
+  "drawing": {
+    "parts": [
+      {"shape":"flat","role":1,"args":[-5,-12,5,-12,12,-5,12,5,5,12,-5,12,-12,5,-12,-5]},
+      {"shape":"star","role":0,"args":[10,4.2],"stroke":0,"width":0},
+      {"shape":"flat","role":2,"args":[0,-2.6,2.6,0,0,2.6,-2.6,0]},
+      {"shape":"flat","role":2,"args":[12,12,5,12,12,5]},
+      {"shape":"flat","role":2,"args":[-12,12,-5,12,-12,5]},
+      {"shape":"flat","role":2,"args":[12,-12,5,-12,12,-5]},
+      {"shape":"flat","role":2,"args":[-12,-12,-5,-12,-12,-5]}
+    ]
+  },
+  "choices": {
+    "Any": [
+      [
+        [0,1],
+        [2,3]
+      ]
+    ],
+    "Side": [
+      [
+        [0,1],
+        [2,3]
+      ]
+    ]
+  },
+  "variants": [
+    {
+      "parts": [
+        {"shape":"polygon","role":2,"args":[12,12,8.5,12,12,8.5]},
+        {"shape":"polygon","role":2,"args":[-12,12,-8.5,12,-12,8.5]},
+        {"shape":"polygon","role":2,"args":[-12,-12,-8.5,-12,-12,-8.5]},
+        {"shape":"polygon","role":2,"args":[12,-12,8.5,-12,12,-8.5]},
+        {"shape":"polygon","role":1,"args":[0.45,1.08,5,5.63,5,11,0.45,7.08]},
+        {"shape":"polygon","role":1,"args":[-0.45,1.08,-5,5.63,-5,11,-0.45,7.08]},
+        {"shape":"polygon","role":1,"args":[-0.45,-1.08,-5,-5.63,-5,-11,-0.45,-7.08]},
+        {"shape":"polygon","role":1,"args":[0.45,-1.08,5,-5.63,5,-11,0.45,-7.08]},
+        {"shape":"polygon","role":2,"args":[1.08,0.45,5.63,5,11,5,7.08,0.45]},
+        {"shape":"polygon","role":2,"args":[-1.08,0.45,-5.63,5,-11,5,-7.08,0.45]},
+        {"shape":"polygon","role":2,"args":[-1.08,-0.45,-5.63,-5,-11,-5,-7.08,-0.45]},
+        {"shape":"polygon","role":2,"args":[1.08,-0.45,5.63,-5,11,-5,7.08,-0.45]},
+        {"shape":"polygon","role":3,"args":[0,-1.8,1.8,0,0,1.8,-1.8,0]}
+      ],
+      "notes": [
+        {
+          "en": "Rozha (eight-petalled flower). A flower with eight petals.",
+          "uk": "«Рожа». Квітка з вісьмома пелюстками."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {"shape":"polygon","role":2,"args":[12,12,8.5,12,12,8.5]},
+        {"shape":"polygon","role":2,"args":[-12,12,-8.5,12,-12,8.5]},
+        {"shape":"polygon","role":2,"args":[-12,-12,-8.5,-12,-12,-8.5]},
+        {"shape":"polygon","role":2,"args":[12,-12,8.5,-12,12,-8.5]},
+        {"shape":"polygon","role":1,"args":[0.45,1.08,5,5.63,5,11,0.45,7.08]},
+        {"shape":"polygon","role":1,"args":[-0.45,1.08,-5,5.63,-5,11,-0.45,7.08]},
+        {"shape":"polygon","role":1,"args":[-0.45,-1.08,-5,-5.63,-5,-11,-0.45,-7.08]},
+        {"shape":"polygon","role":1,"args":[0.45,-1.08,5,-5.63,5,-11,0.45,-7.08]},
+        {"shape":"polygon","role":1,"args":[1.08,0.45,5.63,5,11,5,7.08,0.45]},
+        {"shape":"polygon","role":1,"args":[-1.08,0.45,-5.63,5,-11,5,-7.08,0.45]},
+        {"shape":"polygon","role":1,"args":[-1.08,-0.45,-5.63,-5,-11,-5,-7.08,-0.45]},
+        {"shape":"polygon","role":1,"args":[1.08,-0.45,5.63,-5,11,-5,7.08,-0.45]},
+        {"shape":"polygon","role":3,"args":[0,-1.8,1.8,0,0,1.8,-1.8,0]}
+      ],
+      "notes": [
+        {
+          "en": "Rozha (eight-petalled flower). A flower with eight petals.",
+          "uk": "«Рожа». Квітка з вісьмома пелюстками."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {"shape":"polygon","role":2,"args":[12,12,7,12,12,7]},
+        {"shape":"polygon","role":2,"args":[-12,12,-7,12,-12,7]},
+        {"shape":"polygon","role":2,"args":[-12,-12,-7,-12,-12,-7]},
+        {"shape":"polygon","role":2,"args":[12,-12,7,-12,12,-7]},
+        {"shape":"polygon","role":1,"args":[0.45,1.08,5,5.63,5,11,0.45,7.08]},
+        {"shape":"polygon","role":1,"args":[-0.45,1.08,-5,5.63,-5,11,-0.45,7.08]},
+        {"shape":"polygon","role":1,"args":[-0.45,-1.08,-5,-5.63,-5,-11,-0.45,-7.08]},
+        {"shape":"polygon","role":1,"args":[0.45,-1.08,5,-5.63,5,-11,0.45,-7.08]},
+        {"shape":"polygon","role":2,"args":[1.08,0.45,5.63,5,11,5,7.08,0.45]},
+        {"shape":"polygon","role":2,"args":[-1.08,0.45,-5.63,5,-11,5,-7.08,0.45]},
+        {"shape":"polygon","role":2,"args":[-1.08,-0.45,-5.63,-5,-11,-5,-7.08,-0.45]},
+        {"shape":"polygon","role":2,"args":[1.08,-0.45,5.63,-5,11,-5,7.08,-0.45]},
+        {"shape":"polygon","role":3,"args":[0,-1.8,1.8,0,0,1.8,-1.8,0]}
+      ],
+      "notes": [
+        {
+          "en": "Rozha (eight-petalled flower). A flower with eight petals.",
+          "uk": "«Рожа». Квітка з вісьмома пелюстками."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {"shape":"polygon","role":2,"args":[12,12,7,12,12,7]},
+        {"shape":"polygon","role":2,"args":[-12,12,-7,12,-12,7]},
+        {"shape":"polygon","role":2,"args":[-12,-12,-7,-12,-12,-7]},
+        {"shape":"polygon","role":2,"args":[12,-12,7,-12,12,-7]},
+        {"shape":"polygon","role":1,"args":[0.45,1.08,5,5.63,5,11,0.45,7.08]},
+        {"shape":"polygon","role":1,"args":[-0.45,1.08,-5,5.63,-5,11,-0.45,7.08]},
+        {"shape":"polygon","role":1,"args":[-0.45,-1.08,-5,-5.63,-5,-11,-0.45,-7.08]},
+        {"shape":"polygon","role":1,"args":[0.45,-1.08,5,-5.63,5,-11,0.45,-7.08]},
+        {"shape":"polygon","role":1,"args":[1.08,0.45,5.63,5,11,5,7.08,0.45]},
+        {"shape":"polygon","role":1,"args":[-1.08,0.45,-5.63,5,-11,5,-7.08,0.45]},
+        {"shape":"polygon","role":1,"args":[-1.08,-0.45,-5.63,-5,-11,-5,-7.08,-0.45]},
+        {"shape":"polygon","role":1,"args":[1.08,-0.45,5.63,-5,11,-5,7.08,-0.45]},
+        {"shape":"polygon","role":3,"args":[0,-1.8,1.8,0,0,1.8,-1.8,0]}
+      ],
+      "notes": [
+        {
+          "en": "Rozha (eight-petalled flower). A flower with eight petals.",
+          "uk": "«Рожа». Квітка з вісьмома пелюстками."
+        }
+      ]
+    }
+  ]
+}

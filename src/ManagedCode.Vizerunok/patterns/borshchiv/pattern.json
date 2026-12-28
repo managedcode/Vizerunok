@@ -1,0 +1,269 @@
+{
+  "key": "borshchiv",
+  "order": 12,
+  "title": {
+    "en": "Borshchiv embroidery",
+    "uk": "Борщівська вишивка",
+    "sources": ["s1", "s4"]
+  },
+  "label": {
+    "uk": "Борщів",
+    "en": "Borshchiv",
+    "sources": ["s1", "s4"]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": ["s1", "s4"]
+  },
+  "region": {
+    "en": "Western Podillia",
+    "uk": "Західне Поділля",
+    "sources": ["s1", "s4"]
+  },
+  "oblast": {
+    "en": "Ternopil",
+    "uk": "Тернопільська",
+    "sources": ["s1", "s4"]
+  },
+  "place": {
+    "en": "Borshchiv area, Ternopil region",
+    "uk": "Борщівщина, Тернопільська область",
+    "sources": ["s1", "s4"]
+  },
+  "lat": 48.8,
+  "lon": 26.0,
+  "description": {
+    "en": "Small touches of color break up the black stitching.",
+    "uk": "Вишивали переважно чорним, кольорових ниток додавали небагато.",
+    "sources": ["s1", "s4"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "A local legend links the black thread to mourning for men killed in raids.",
+      "uk": "За місцевою легендою, чорною ниткою вишивали на знак жалоби за чоловіками, які загинули під час набігів.",
+      "sources": ["s1", "s2", "s3"]
+    },
+    {
+      "year": null,
+      "en": "Wool from black sheep was also easy to find.",
+      "uk": "А ще на Борщівщині легко було дістати вовну чорних овець.",
+      "sources": ["s2", "s4"]
+    }
+  ],
+  "technique": {
+    "en": "Very dense embroidery in wool thread on white hemp cloth; the sleeve is worked in three tiers with several stitches, including a raised one called verkhoplut.",
+    "uk": "Дуже густа вишивка вовняною ниткою на білому конопляному полотні; рукав зашивають у три яруси різними швами, зокрема рельєфним верхоплутом.",
+    "sources": ["s1", "s4"]
+  },
+  "usage": {
+    "en": "Dark wool embroidery covers the sleeves of hemp shirts.",
+    "uk": "Рукави конопляних сорочок густо вишивали темною вовною.",
+    "sources": ["s1", "s4"]
+  },
+  "colors": {
+    "en": "Mostly black, with small amounts of brown, dark red, blue, violet or yellow. Red shirts were also made.",
+    "uk": "Переважно чорний, з невеликими вкрапленнями коричневого, вишневого, синього, фіолетового чи жовтого. Були й червоні сорочки.",
+    "sources": ["s1", "s4"]
+  },
+  "pen": "stitch",
+  "palettes": [
+    {
+      "ground": "#15100f",
+      "main": "#d9102b",
+      "second": "#fff0d9",
+      "accent": "#ffb000",
+      "line": "#fff0d9"
+    },
+    {
+      "ground": "#15100f",
+      "main": "#ffb000",
+      "second": "#d9102b",
+      "accent": "#fff0d9",
+      "line": "#fff0d9"
+    },
+    {
+      "ground": "#d9102b",
+      "main": "#15100f",
+      "second": "#15100f",
+      "accent": "#ffb000",
+      "line": "#fff0d9"
+    }
+  ],
+  "schemeSources": ["s1", "s4"],
+  "schemes": [
+    "Bands"
+  ],
+  "layout": {
+    "central": [
+      1
+    ]
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1949,
+      "en": "A wedding outfit from the former Borshchiv district dates to the first half of the twentieth century.",
+      "uk": "Весільний стрій з колишнього Борщівського району датують першою половиною двадцятого століття.",
+      "sources": [
+        "early"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Борщівська вишивка (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Історія вишиванки: Коли чорне — не тільки журба (Ukrinform)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Роскошь и нищета борщевской сорочки (ZN.UA)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://zn.ua/ART/roskosh-i-nischeta-borschevskoy-sorochki-294542_.html",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s5",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "s6",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+      "author": "Міністерство культури України",
+      "year": null,
+      "kind": "Register",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "early",
+      "title": "Вбрання жіноче весільне. Поділля | Музей Івана Гончара",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://honchar.org.ua/collections/detail/3077",
+      "supports": {
+        "en": "A wedding outfit from the former Borshchiv district dates to the first half of the twentieth century.",
+        "uk": "Весільний стрій з колишнього Борщівського району датують першою половиною двадцятого століття."
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#17151a",
+      "main": "#f3ead7",
+      "second": "#c8102e",
+      "accent": "#f2b01e",
+      "line": "#f3ead7"
+    },
+    {
+      "ground": "#17151a",
+      "main": "#d62828",
+      "second": "#f2a516",
+      "accent": "#f3ead7",
+      "line": "#f3ead7"
+    },
+    {
+      "ground": "#fbf3e2",
+      "main": "#17151a",
+      "second": "#8f1d2c",
+      "accent": "#e7a72b",
+      "line": "#17151a"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#1d0a5c",
+      "main": "#b9a2ff",
+      "second": "#512bd4",
+      "accent": "#d90f6b",
+      "line": "#ffffff"
+    },
+    {
+      "ground": "#1d0a5c",
+      "main": "#512bd4",
+      "second": "#d90f6b",
+      "accent": "#ffd93b",
+      "line": "#ffffff"
+    }
+  ],
+  "terms": [
+    {
+      "term": 1,
+      "name": {
+        "en": "Lamana liniia (broken line)",
+        "uk": "Ламана лінія"
+      },
+      "description": {
+        "en": "A zigzag band.",
+        "uk": "Зигзагоподібна смуга."
+      },
+      "sources": ["s1", "s4"]
+    },
+    {
+      "term": 2,
+      "name": {
+        "en": "Spiral",
+        "uk": "Спіраль"
+      },
+      "description": {
+        "en": "A curl or coil on the sleeve.",
+        "uk": "Завиток на рукаві."
+      },
+      "sources": ["s1", "s4"]
+    }
+  ]
+}

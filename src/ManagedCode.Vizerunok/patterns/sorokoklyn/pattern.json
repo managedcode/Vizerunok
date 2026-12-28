@@ -1,0 +1,280 @@
+{
+  "key": "sorokoklyn",
+  "order": 11,
+  "title": {
+    "en": "The “forty wedges” pysanka",
+    "uk": "Писанка «сорок клинів»",
+    "sources": ["s1", "s2"]
+  },
+  "label": {
+    "uk": "Сорок клинів",
+    "en": "Forty wedges",
+    "sources": ["s1", "s2"]
+  },
+  "craft": {
+    "en": "Wax resist",
+    "uk": "Писанкарство",
+    "sources": ["s1", "s2"]
+  },
+  "region": {
+    "en": "Multiple regions of Ukraine",
+    "uk": "Різні регіони України",
+    "sources": ["s1", "s2"]
+  },
+  "oblast": {
+    "en": "Several oblasts",
+    "uk": "Кілька областей",
+    "sources": ["s1", "s2"]
+  },
+  "place": {
+    "en": "Most regions of Ukraine",
+    "uk": "Більшість регіонів України",
+    "sources": ["s1", "s2"]
+  },
+  "lat": 48.3,
+  "lon": 24.8,
+  "description": {
+    "en": "Count the “forty wedges” and you’ll usually find 48 triangles.",
+    "uk": "У «сорока клинцях» зазвичай 48 трикутників.",
+    "sources": ["s1", "s2"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The name means “forty wedges”.",
+      "uk": "Назва «сорококлин» ніби підказує кількість клинців, хоча зазвичай трикутників 48.",
+      "sources": ["s1"]
+    },
+    {
+      "year": null,
+      "en": "In most regions of Ukraine this pattern is familiar, usually with 48 triangles.",
+      "uk": "Такий поділ писанки відомий у більшості регіонів України.",
+      "sources": ["s1", "s2"]
+    },
+    {
+      "year": null,
+      "en": "Its early meaning is unknown.",
+      "uk": "Давнє значення узору невідоме.",
+      "sources": ["s1", "s2"]
+    },
+    {
+      "year": null,
+      "en": "Today the wedges are often read as a reminder of the forty days of Lent.",
+      "uk": "Сьогодні в ньому часто вбачають нагадування про сорок днів Великого посту.",
+      "sources": ["s1", "s2"]
+    }
+  ],
+  "technique": {
+    "en": "Lines are drawn on a raw egg with melted beeswax, and the egg is dipped in dyes from light to dark; the wax keeps each colour.",
+    "uk": "На сирому яйці пишуть розтопленим бджолиним воском, а потім занурюють його у фарби від світлої до темної; віск зберігає кожен колір.",
+    "sources": ["s1", "s2"]
+  },
+  "usage": {
+    "en": "Wax lines divide the shell into triangular fields before dyeing.",
+    "uk": "Перед фарбуванням восковими лініями ділять шкаралупу на трикутники.",
+    "sources": ["s1", "s2"]
+  },
+  "colors": {
+    "en": "Hutsul eggs: bright yellow, orange and red with a little green on a black ground.",
+    "uk": "Гуцульські писанки: яскраві жовті, помаранчеві й червоні барви з вкрапленням зеленого на чорному тлі.",
+    "sources": ["s1", "s2"]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#fff3da",
+      "main": "#15100f",
+      "second": "#ff9d00",
+      "accent": "#d9102b",
+      "line": "#fff3da"
+    },
+    {
+      "ground": "#15100f",
+      "main": "#ff9d00",
+      "second": "#d9102b",
+      "accent": "#fff3da",
+      "line": "#0b8a4b"
+    }
+  ],
+  "schemeSources": ["s1", "s2"],
+  "schemes": [
+    "Radial"
+  ],
+  "layout": {
+    "sharp": 3,
+    "central": [
+      0,
+      2
+    ],
+    "woven": true,
+    "side": true,
+    "calm": [
+      0,
+      2,
+      3
+    ],
+    "close": true,
+    "rays": "wedges"
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The Poltava museum dates egg 70561, decorated with triangular wedges, to the late nineteenth century.",
+      "uk": "Полтавський музей датує писанку з трикутними клинцями за номером 70561 кінцем дев’ятнадцятого століття.",
+      "sources": [
+        "early"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sorokoklyn: 40 Triangles (pysanky.info)",
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://pysanky.info/Sorokoklyn/40_Triangles.html",
+      "supports": {
+        "en": "Local practice and terminology",
+        "uk": "Місцеві звичаї й термінологія"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Sorokoklyn (pysanky.info, Geometric symbols)",
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://pysanky.info/Symbols_NEW/Geometric_Gallery/Pages/Sorokoklyn.html",
+      "supports": {
+        "en": "Local practice and terminology",
+        "uk": "Місцеві звичаї й термінологія"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Гуцульська писанка (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "early",
+      "title": "Писанка з геометричним орнаментом",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://pkm.poltava.ua/uk/collection/view/1412",
+      "supports": {
+        "en": "The Poltava museum dates egg 70561, decorated with triangular wedges, to the late nineteenth century.",
+        "uk": "Полтавський музей датує писанку з трикутними клинцями за номером 70561 кінцем дев’ятнадцятого століття."
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#17120f",
+      "main": "#f2b01e",
+      "second": "#d62828",
+      "accent": "#fff6e0",
+      "line": "#e8742c"
+    },
+    {
+      "ground": "#17120f",
+      "main": "#fff6e0",
+      "second": "#d62828",
+      "accent": "#f2b01e",
+      "line": "#2f8f4e"
+    },
+    {
+      "ground": "#d62828",
+      "main": "#fff6e0",
+      "second": "#17120f",
+      "accent": "#f2b01e",
+      "line": "#17120f"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#1d0a5c",
+      "main": "#ffd93b",
+      "second": "#d90f6b",
+      "accent": "#ffffff",
+      "line": "#512bd4"
+    },
+    {
+      "ground": "#1d0a5c",
+      "main": "#ffd93b",
+      "second": "#93d5ff",
+      "accent": "#ffffff",
+      "line": "#1a6dff"
+    },
+    {
+      "ground": "#ffd93b",
+      "main": "#1d0a5c",
+      "second": "#ffffff",
+      "accent": "#d90f6b",
+      "line": "#512bd4"
+    }
+  ],
+  "terms": [
+    {
+      "term": 1,
+      "name": {
+        "en": "Romb (rhombus)",
+        "uk": "Ромб"
+      },
+      "description": {
+        "en": "A diamond shape.",
+        "uk": "Ромбічна фігура."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 2,
+      "name": {
+        "en": "Zyhzah (zigzag)",
+        "uk": "Зигзаг"
+      },
+      "description": {
+        "en": "A broken line round the egg.",
+        "uk": "Ламана лінія довкола яйця."
+      },
+      "sources": ["s1", "s2"]
+    },
+    {
+      "term": 3,
+      "name": {
+        "en": "Khrest (cross)",
+        "uk": "Хрест"
+      },
+      "description": {
+        "en": "A straight or slanting cross.",
+        "uk": "Прямий або косий хрест."
+      },
+      "sources": ["s1", "s2"]
+    }
+  ]
+}

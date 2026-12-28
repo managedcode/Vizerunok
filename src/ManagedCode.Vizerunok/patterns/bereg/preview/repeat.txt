@@ -1,0 +1,24 @@
+«Lviv» · Березьке ткацтво
+Великі Береги, Закарпаття · Угорська громада
+
+У 1992 році в школі Великих Берегів відкрили музей ткацтва.
+Перебірні узори тчуть смугами. Деякі з тих самих рослинних мотивів вишивають хрестиком.
+
+Школу обрано вручну. Від імені залежать деталі композиції.
+Композиція — сітка з 4 × 4 клітинок, сусідні клітинки попарно віддзеркалено. Це вільна сучасна інтерпретація традиції.
+«Гранат». Над округлим плодом височіє коронка.
+«Жолудь». З-під широкої шапочки визирає загострений жолудь.
+
+Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
+Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
+Тло #fff8ed, основні барви #d41432 і #1148a2, акцент #fff8ed, контур #d41432.
+Традиційні барви · Червоний і синій на білому тлі.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4,18∶1, найменша відстань в OKLab — 0,109.
+
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+vizerunok generate --school bereg --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
+
+Джерела
+https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/
+https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32
+https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/

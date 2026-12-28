@@ -2,7 +2,7 @@ namespace ManagedCode.Vizerunok.Drawing;
 
 internal sealed partial class Composition
 {
-    private bool CoastalScene => Lead == "tavriia" && _schools.Count == 1 &&
+    private bool CoastalScene => Layout.Band == "sea" && _schools.Count == 1 &&
         _options.Scheme == PatternScheme.Bands && Length == 1 && Grid == 3;
 
     private LocalizedText Sea()

@@ -1,0 +1,250 @@
+{
+  "key": "horodok",
+  "order": 22,
+  "title": {
+    "en": "Horodok stitch",
+    "uk": "Городоцький стіб",
+    "sources": ["s1"]
+  },
+  "label": {
+    "uk": "Городок",
+    "en": "Horodok",
+    "sources": ["s1"]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": ["s1"]
+  },
+  "region": {
+    "en": "Horodok area of Galicia",
+    "uk": "Городоччина, Галичина",
+    "sources": ["s1"]
+  },
+  "oblast": {
+    "en": "Lviv",
+    "uk": "Львівська",
+    "sources": ["s1"]
+  },
+  "place": {
+    "en": "Horodok, Lviv oblast",
+    "uk": "Городок, Львівська область",
+    "sources": ["s1"]
+  },
+  "lat": 49.8,
+  "lon": 23.7,
+  "description": {
+    "en": "Photographs from 1887 show rows of little moons on shirts.",
+    "uk": "На світлинах 1887 року на сорочках видно ряди «місячиків».",
+    "sources": ["s1"]
+  },
+  "history": [
+    {
+      "year": 1887,
+      "en": "Rows of \"moons\" can be seen on shirts in photographs from a Ternopil exhibition of 1887.",
+      "uk": "Ряди «місячиків» видно на сорочках на світлинах із тернопільської виставки 1887 року.",
+      "sources": ["s1"]
+    },
+    {
+      "year": null,
+      "en": "Later the simpler cross-stitch pushed this embroidery out.",
+      "uk": "Згодом цю вишивку витіснив простіший хрестик.",
+      "sources": ["s1"]
+    },
+    {
+      "year": 2024,
+      "en": "The Horodok stitch joined the national heritage list in 2024.",
+      "uk": "«Городоцький шов» внесли до Національного переліку у 2024 році.",
+      "sources": ["s4"]
+    }
+  ],
+  "technique": {
+    "en": "Not one stitch but a fixed set: chain and buttonhole stitches make openwork \"ladders\", and dense satin stitch makes raised shapes between them.",
+    "uk": "Це не один шов, а сталий набір: ланцюжковий і петельний шви утворюють ажурні «драбинки», а густа гладь робить рельєфні фігури між ними.",
+    "sources": ["s1"]
+  },
+  "usage": {
+    "en": "Rows of embroidered crescents decorate shirts.",
+    "uk": "Сорочки прикрашають рядами вишитих місячиків.",
+    "sources": ["s1"]
+  },
+  "colors": {
+    "en": "Mostly red, with white lines and a little black or blue.",
+    "uk": "Переважно червоний, із білими лініями та невеликою кількістю чорного або синього.",
+    "sources": ["s1"]
+  },
+  "pen": "stitch",
+  "palettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#d9102b",
+      "second": "#15100f",
+      "accent": "#ffb81c",
+      "line": "#15100f"
+    },
+    {
+      "ground": "#d9102b",
+      "main": "#ffffff",
+      "second": "#15100f",
+      "accent": "#ffb81c",
+      "line": "#15100f"
+    },
+    {
+      "ground": "#ffc6d0",
+      "main": "#d8102a",
+      "second": "#ffffff",
+      "accent": "#15100f",
+      "line": "#15100f"
+    }
+  ],
+  "schemeSources": ["s1"],
+  "schemes": [
+    "Bands"
+  ],
+  "layout": {
+    "central": [
+      0,
+      2
+    ]
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1887,
+      "en": "Exhibition photographs from 1887 show rows of crescents.",
+      "uk": "На світлинах з виставки 1887 року видно ряди місячиків.",
+      "sources": ["s1"]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Т. Куцир. Городоцький осередок народної вишивки: історія, сучасний стан, перспективи розвитку (Народознавчі зошити, 2020)",
+      "author": "Т. Куцир",
+      "year": 2020,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Городоцький шов (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%88%D0%BE%D0%B2",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#c8102e",
+      "second": "#8f1d2c",
+      "accent": "#1c4fa0",
+      "line": "#c8102e"
+    },
+    {
+      "ground": "#ffffff",
+      "main": "#c8102e",
+      "second": "#17151a",
+      "accent": "#f2b01e",
+      "line": "#c8102e"
+    },
+    {
+      "ground": "#c8102e",
+      "main": "#ffffff",
+      "second": "#ffc2ca",
+      "accent": "#17151a",
+      "line": "#ffffff"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#d90f6b",
+      "second": "#ffa8e2",
+      "accent": "#1d0a5c",
+      "line": "#d90f6b"
+    },
+    {
+      "ground": "#d90f6b",
+      "main": "#ffffff",
+      "second": "#ffa8e2",
+      "accent": "#ffd93b",
+      "line": "#ffffff"
+    }
+  ],
+  "terms": [
+    {
+      "term": 0,
+      "name": {
+        "en": "Drabynka (little ladder)",
+        "uk": "Драбинка"
+      },
+      "description": {
+        "en": "An openwork band with short bars, also called a chain.",
+        "uk": "Ажурна смуга з короткими перекладинами, яку ще називають ланцюжком."
+      },
+      "sources": ["s1"]
+    },
+    {
+      "term": 4,
+      "name": {
+        "en": "Palmetka (palmette)",
+        "uk": "Пальметка"
+      },
+      "description": {
+        "en": "A flower of four upright strips with curled tips.",
+        "uk": "Квітка з чотирьох вертикальних смужок із загнутими кінчиками."
+      },
+      "sources": ["s1"]
+    },
+    {
+      "term": 5,
+      "name": {
+        "en": "Kulky (little balls)",
+        "uk": "Кульки"
+      },
+      "description": {
+        "en": "Small teeth along the edge.",
+        "uk": "Дрібні зубчики по краю."
+      },
+      "sources": ["s1"]
+    }
+  ]
+}

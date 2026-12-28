@@ -1,0 +1,159 @@
+{
+  "key": "rizba",
+  "order": 27,
+  "title": {
+    "en": "Hutsul wood carving",
+    "uk": "Гуцульське різьблення",
+    "sources": ["s1"]
+  },
+  "label": {
+    "uk": "Різьба",
+    "en": "Wood carving",
+    "sources": ["s1"]
+  },
+  "craft": {
+    "en": "Carving",
+    "uk": "Різьблення",
+    "sources": ["s1"]
+  },
+  "region": {
+    "en": "Hutsul region",
+    "uk": "Гуцульщина",
+    "sources": ["s1"]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": ["s1"]
+  },
+  "place": {
+    "en": "Yavoriv, Kosiv district, Ivano-Frankivsk region",
+    "uk": "Яворів, Косівський район, Івано-Франківська область",
+    "sources": ["s1"]
+  },
+  "lat": 48.221,
+  "lon": 25.021,
+  "description": {
+    "en": "The carver starts a rosette with a compass.",
+    "uk": "Ружу розмічають циркулем.",
+    "sources": ["s1"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "To lay out a ruzha, a carver draws a circle with a compass and divides it into five, six or eight parts.",
+      "uk": "Щоб розмітити ружу, різьбяр креслить циркулем коло й ділить його на п’ять, шість або вісім частин.",
+      "sources": ["s1"]
+    }
+  ],
+  "technique": {
+    "en": "Carvers cut triangular notches and fill the spaces between them with close parallel strokes.",
+    "uk": "Майстри вирізають трикутні заглибини, а проміжки між ними заповнюють густими паралельними штрихами.",
+    "sources": ["s1"]
+  },
+  "usage": {
+    "en": "Carvers cut geometric ornaments into wooden utensils.",
+    "uk": "Геометричні орнаменти вирізьблюють на дерев’яному начинні.",
+    "sources": ["s1"]
+  },
+  "colors": {
+    "en": "Honey and chestnut tones suggest the lit and shaded faces of a cut.",
+    "uk": "Медові й каштанові відтінки передають світло й тінь на гранях заглибини.",
+    "sources": ["s1"]
+  },
+  "pen": "carve",
+  "palettes": [
+    {
+      "ground": "#e5a060",
+      "main": "#4b2111",
+      "second": "#99471f",
+      "accent": "#ffe3a1",
+      "line": "#4b2111"
+    },
+    {
+      "ground": "#cd814a",
+      "main": "#411807",
+      "second": "#793614",
+      "accent": "#ffda91",
+      "line": "#411807"
+    }
+  ],
+  "schemeSources": ["s1"],
+  "schemes": [
+    "Radial"
+  ],
+  "layout": {
+    "focus": {
+      "Radial": [
+        1,
+        2
+      ]
+    },
+    "rays": "carved"
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "wood",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1925,
+      "en": "A carved spoon rack from Yavoriv dates to the late nineteenth or early twentieth century.",
+      "uk": "Різьблений ложкар з Яворова датують кінцем дев’ятнадцятого або початком двадцятого століття.",
+      "sources": [
+        "early"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Дмитро Скільський. Технічні прийоми художньої обробки деревини",
+      "author": "Дмитро Скільський",
+      "year": null,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2012-1/13.pdf",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Відтепер традиція гуцульського художнього дереворізьблення серед Національного переліку елементів нематеріальної культурної спадщини України",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+      "author": "Міністерство культури України",
+      "year": null,
+      "kind": "Register",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "early",
+      "title": "Ложкар · Музейний фонд України",
+      "author": "Міністерство культури України",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://museum.mincult.gov.ua/collections/lozhkar-149667",
+      "supports": {
+        "en": "A carved spoon rack from Yavoriv dates to the late nineteenth or early twentieth century.",
+        "uk": "Різьблений ложкар з Яворова датують кінцем дев’ятнадцятого або початком двадцятого століття."
+      }
+    }
+  ]
+}

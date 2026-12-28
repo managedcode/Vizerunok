@@ -1,0 +1,314 @@
+{
+  "key": "polissia",
+  "order": 14,
+  "title": {
+    "en": "Polissia embroidery",
+    "uk": "Поліська вишивка",
+    "sources": ["s1", "s4", "s6"]
+  },
+  "label": {
+    "uk": "Полісся",
+    "en": "Polissia",
+    "sources": ["s1", "s4", "s6"]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": ["s1", "s4", "s6"]
+  },
+  "region": {
+    "en": "Polissia",
+    "uk": "Полісся",
+    "sources": ["s1", "s4", "s6"]
+  },
+  "oblast": {
+    "en": "Rivne, Volyn, Zhytomyr and Kyiv",
+    "uk": "Рівненська, Волинська, Житомирська та Київська",
+    "sources": ["s1", "s4", "s6"]
+  },
+  "place": {
+    "en": "Polissia: the north of Rivne, Volyn, Zhytomyr and Kyiv oblasts (example: Sarny, Rivne oblast)",
+    "uk": "Полісся: північ Рівненської, Волинської, Житомирської та Київської областей (приклад: Сарни, Рівненська область)",
+    "sources": ["s1", "s4", "s6"]
+  },
+  "lat": 51.3,
+  "lon": 26.6,
+  "description": {
+    "en": "The red stitches look like weaving.",
+    "uk": "Червону нитку протягують так, що вишивка нагадує тканий узор.",
+    "sources": ["s1", "s4", "s6"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Counted stitches give this embroidery the look of woven cloth.",
+      "uk": "Лічені стібки нагадують тканий узор.",
+      "sources": ["s1", "s4"]
+    },
+    {
+      "year": null,
+      "en": "A neighbouring tradition survives in Obukhovychi, where weavers make patterns on a loom.",
+      "uk": "Поруч із вишивкою на Поліссі збереглося й ткацтво, зокрема в Обуховичах на Київщині.",
+      "sources": ["s7"]
+    }
+  ],
+  "technique": {
+    "en": "In zavolikannia, the embroiderer counts the threads of the linen and draws a red thread through them with a needle.",
+    "uk": "Вишиваючи заволіканням, майстриня лічить нитки полотна й протягує між ними голку з червоною ниткою.",
+    "sources": ["s1", "s4", "s6"]
+  },
+  "usage": {
+    "en": "Rows of counted stitches form bands on shirts.",
+    "uk": "Ряди лічених стібків утворюють смуги на сорочках.",
+    "sources": ["s1", "s4", "s6"]
+  },
+  "colors": {
+    "en": "Red on white, sometimes with a thin black or blue stripe.",
+    "uk": "Червоний на білому, інколи з тонкою чорною або синьою смугою.",
+    "sources": ["s1", "s4", "s6"]
+  },
+  "pen": "stitch",
+  "palettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#d8102a",
+      "second": "#ff8fa3",
+      "accent": "#d8102a",
+      "line": "#d8102a"
+    },
+    {
+      "ground": "#d8102a",
+      "main": "#ffffff",
+      "second": "#ffb3c0",
+      "accent": "#ffffff",
+      "line": "#ffffff"
+    },
+    {
+      "ground": "#fff3da",
+      "main": "#a80f22",
+      "second": "#15100f",
+      "accent": "#a80f22",
+      "line": "#15100f"
+    }
+  ],
+  "schemeSources": ["s1", "s4", "s6"],
+  "schemes": [
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "sharp": 3,
+    "central": [
+      1,
+      3
+    ],
+    "woven": true,
+    "calm": [
+      1,
+      2,
+      3
+    ]
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "A shirt from Hlynne dates to the late nineteenth century.",
+      "uk": "Сорочку з Глинного датують кінцем дев’ятнадцятого століття.",
+      "sources": [
+        "early"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Заволікання (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Ornament (Internet Encyclopedia of Ukraine)",
+      "author": null,
+      "year": null,
+      "kind": "Encyclopedia",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm",
+      "supports": {
+        "en": "Historical and regional context",
+        "uk": "Історичний і регіональний контекст"
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Т. Шнуренко. Символіка та колористичні особливості традиційних жіночих сорочок Полісся (2018)",
+      "author": "Т. Шнуренко",
+      "year": 2018,
+      "kind": "Article",
+      "url": "https://isp.pano.pl.ua/article/download/148174/149404",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
+    },
+    {
+      "id": "s5",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "s6",
+      "title": "Волинський музейний вісник, с. 274",
+      "author": null,
+      "year": null,
+      "kind": "Book",
+      "url": "https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274",
+      "supports": {
+        "en": "History and examples",
+        "uk": "Історія та приклади"
+      }
+    },
+    {
+      "id": "s7",
+      "title": "Обуховицьке ткацтво – новий елемент Національного переліку нематеріальної культурної спадщини України",
+      "author": "Міністерство культури України",
+      "year": null,
+      "kind": "News",
+      "url": "https://mincult.gov.ua/news/obukhovytske-tkatstvo-novyy-element-natsionalnoho-pereliku-nematerialnoi-kulturnoi-spadshchyny-ukrainy/",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "early",
+      "title": "Рівненська область, Сарненський район. Кін. ХІХ ст. | Музей Івана Гончара",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163",
+      "supports": {
+        "en": "A shirt from Hlynne dates to the late nineteenth century.",
+        "uk": "Сорочку з Глинного датують кінцем дев’ятнадцятого століття."
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#c8102e",
+      "second": "#e8788a",
+      "accent": "#c8102e",
+      "line": "#c8102e"
+    },
+    {
+      "ground": "#fbf3e2",
+      "main": "#b3202a",
+      "second": "#17151a",
+      "accent": "#b3202a",
+      "line": "#b3202a"
+    },
+    {
+      "ground": "#c8102e",
+      "main": "#ffffff",
+      "second": "#ffc2ca",
+      "accent": "#ffffff",
+      "line": "#ffffff"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#d90f6b",
+      "second": "#d90f6b",
+      "accent": "#ffa8e2",
+      "line": "#d90f6b"
+    },
+    {
+      "ground": "#ffe3f5",
+      "main": "#d90f6b",
+      "second": "#ffa8e2",
+      "accent": "#d90f6b",
+      "line": "#d90f6b"
+    }
+  ],
+  "terms": [
+    {
+      "term": 0,
+      "name": {
+        "en": "Rozetka (rosette)",
+        "uk": "Розетка"
+      },
+      "description": {
+        "en": "A figure with four, six or eight points, the most common motif here.",
+        "uk": "Фігура з чотирма, шістьма або вісьмома кінцями, найпоширеніший мотив у цьому краї."
+      },
+      "sources": ["s1", "s4", "s6"]
+    },
+    {
+      "term": 2,
+      "name": {
+        "en": "Vosmykutna zirka (eight-pointed star)",
+        "uk": "Восьмикутна зірка"
+      },
+      "description": {
+        "en": "A star with eight points.",
+        "uk": "Зірка з вісьмома променями."
+      },
+      "sources": ["s1", "s4", "s6"]
+    },
+    {
+      "term": 3,
+      "name": {
+        "en": "Lamana liniia (broken line)",
+        "uk": "Ламана лінія"
+      },
+      "description": {
+        "en": "A zigzag line that runs along the band.",
+        "uk": "Зигзагоподібна лінія вздовж смуги."
+      },
+      "sources": ["s1", "s4", "s6"]
+    },
+    {
+      "term": 4,
+      "name": {
+        "en": "Podzoby (pecks)",
+        "uk": "Подзьоби"
+      },
+      "description": {
+        "en": "Rows of tiny geometric marks between the wide bands.",
+        "uk": "Ряди дрібних геометричних елементів між широкими смугами."
+      },
+      "sources": ["s1", "s4", "s6"]
+    }
+  ]
+}

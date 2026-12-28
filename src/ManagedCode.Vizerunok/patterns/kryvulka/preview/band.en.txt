@@ -1,0 +1,28 @@
+“Lviv” · Lemko bead collar
+Lemko region · Present-day centre in Monastyryska, Ternopil region
+
+Lemkos were deported from their homeland. The Lemko Village museum in Monastyryska preserves their heritage.
+Small beads strung in three bands of different widths form a broad, rounded collar.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+Pidvisky (pendants). Round pendants hang along the outer arc.
+Romby (diamonds). Beads of a different colour trace diamonds.
+Zygzag (zigzag). A broken line winds through the beadwork.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #181126, the main colours are #f83b46 and #40c7cc, with #fff4d7 for accents and #ffc787 for outlines.
+Lightness adjusted for visibility #ffa624 → #ffc787.
+Traditional palette · Red stands out against contrasting beads. This drawing pairs it with turquoise and gold.
+Colour check in five views passed. Minimum contrast 3.44∶1, minimum OKLab distance 0.088.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kryvulka --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://suspilne.media/ternopil/1209124-dva-elementi-lemkivskoi-kulturi-z-ternopilsini-uvijsli-do-nacionalnogo-pereliku/
+https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33
+https://lemkovillage.org.ua/
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
+https://nz.lviv.ua/archiv/2024-4/26.pdf#page=3

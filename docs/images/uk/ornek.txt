@@ -14,7 +14,7 @@
 Традиційні барви · Квіти й дерева найчастіше зображують у відтінках рожевого, зеленого, жовтого і синього.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 6,52∶1, найменша відстань в OKLab — 0,081.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.7.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
 vizerunok generate --school ornek --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела
@@ -22,3 +22,4 @@ https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-
 https://www.ornek-crimea.com/about-ornek-en
 https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BD%D0%B5%D0%BA_(%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82)
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://www.nmiu.org/exhibits/museum/landmarks/1476

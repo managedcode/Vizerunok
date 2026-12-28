@@ -1,0 +1,28 @@
+«Lviv» · Борщівська вишивка
+Борщівщина, Тернопільська область
+
+За місцевою легендою, чорною ниткою вишивали на знак жалоби за чоловіками, які загинули під час набігів. А ще на Борщівщині легко було дістати вовну чорних овець.
+Дуже густа вишивка вовняною ниткою на білому конопляному полотні; рукав зашивають у три яруси різними швами, зокрема рельєфним верхоплутом.
+
+Школу обрано вручну. Від імені залежать деталі композиції.
+Композиція — один мотив на весь квадрат. Це вільна сучасна інтерпретація традиції.
+«Ромб». Ромби, чорні або кількох кольорів.
+У візерунку є дрібна ромбічна сітка і восьмипелюсткові квіти.
+
+Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
+Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
+Тло #fbf3e2, основні барви #17151a і #8f1d2c, акцент #e7a72b, контур #17151a.
+Традиційні барви · Переважно чорний, з невеликими вкрапленнями коричневого, вишневого, синього, фіолетового чи жовтого. Були й червоні сорочки.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 16,23∶1, найменша відстань в OKLab — 0,201.
+
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+vizerunok generate --school borshchiv --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
+
+Джерела
+https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
+https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html
+https://zn.ua/ART/roskosh-i-nischeta-borschevskoy-sorochki-294542_.html
+https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
+https://honchar.org.ua/collections/detail/3077

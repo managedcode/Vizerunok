@@ -14,7 +14,7 @@ Lightness adjusted for visibility #d9102b → #eb2e3b.
 Traditional palette · Mostly black, with small amounts of brown, dark red, blue, violet or yellow. Red shirts were also made.
 Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.323.
 
-To draw this again, use Vizerunok 0.7.0.
+To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school borshchiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
@@ -24,3 +24,4 @@ https://zn.ua/ART/roskosh-i-nischeta-borschevskoy-sorochki-294542_.html
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
 https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
+https://honchar.org.ua/collections/detail/3077

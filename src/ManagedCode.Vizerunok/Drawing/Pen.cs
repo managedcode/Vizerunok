@@ -151,10 +151,6 @@ internal sealed class Pen(Canvas canvas, double x, double y, double scale = 1, d
         canvas.Add(Stroke(color, width, "round"), path.ToString());
     }
 
-    /// <summary>Woven cells, mirrored from the center. The function gets the distance from both axes and the signed row.</summary>
-    public void Cells(int half, Func<int, int, int, string?> color) =>
-        new T(canvas, canvas.Roundness * 0.36, 0).Cells(half * 2, color);
-
     private static string Fill(string color) => $"fill=\"{color}\"";
 
     private string Stroke(string color, double width, string cap) =>

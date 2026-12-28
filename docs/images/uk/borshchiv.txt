@@ -14,7 +14,7 @@
 Традиційні барви · Переважно чорний, з невеликими вкрапленнями коричневого, вишневого, синього, фіолетового чи жовтого. Були й червоні сорочки.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,08∶1, найменша відстань в OKLab — 0,323.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.7.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
 vizerunok generate --school borshchiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела
@@ -24,3 +24,4 @@ https://zn.ua/ART/roskosh-i-nischeta-borschevskoy-sorochki-294542_.html
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
 https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
+https://honchar.org.ua/collections/detail/3077

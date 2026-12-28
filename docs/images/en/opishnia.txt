@@ -14,7 +14,7 @@ Lightness adjusted for visibility #3a1608 → #2f0c01.
 Traditional palette · A light yellow pattern on a red-brown, white or green ground, with blue, dark brown, bright green or black accents.
 Colour check in five views passed. Minimum contrast 3.04∶1, minimum OKLab distance 0.293.
 
-To draw this again, use Vizerunok 0.7.0.
+To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school opishnia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
@@ -22,3 +22,4 @@ https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D
 https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
 https://opishne-museum.gov.ua/departaments/memorialnyj-muzej-sadyba-goncharya-mykoly-poshyvajla/
+https://honchar.org.ua/collections/detail/2086

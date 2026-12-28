@@ -43,7 +43,7 @@ public static class PatternGenerator
         return requests.Select(r => Draw(r.Name, r.Key, schools[r.Key], r.Options, grouped: true));
     }
 
-    private static Pattern Draw(string name, string normalized, IReadOnlyList<School> schools, PatternOptions options, bool grouped)
+    internal static Pattern Draw(string name, string normalized, IReadOnlyList<School> schools, PatternOptions options, bool grouped)
     {
         var school = schools[0];
         if (grouped || options.Roundness is null || options.Schools is not null)
@@ -61,8 +61,8 @@ public static class PatternGenerator
         {
             _ when options.Scheme.HasValue => Composition.Draw(schools, normalized, options),
             _ when schools.Count > 1 => Mix.Draw(schools, normalized, options),
-            PatternStyle.Abstract => Abstract.Draw(school.Key, normalized, options),
-            _ => Painted.Draw(school.Key, normalized, options),
+            PatternStyle.Abstract => Abstract.Draw(school, normalized, options),
+            _ => Painted.Draw(school, normalized, options),
         };
         var box = options.Shape switch
         {

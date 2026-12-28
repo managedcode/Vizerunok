@@ -1,0 +1,31 @@
+{
+  "$schema": "../../motif.schema.json",
+  "_comment": "Rows run from top to bottom. Replace the whole drawing with your grid or parts.",
+  "name": {
+    "en": "Volynska zvizda, the Volyn star",
+    "uk": "Волинська звізда"
+  },
+  "description": {
+    "en": "An eight-pointed star on a counted grid.",
+    "uk": "Восьмикутна зірка на ліченій сітці."
+  },
+  "figure": "Triangular",
+  "sources": ["s1"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf"
+  },
+  "drawing": {
+    "grid": [
+      "100010001",
+      "010111010",
+      "001111100",
+      "011121110",
+      "111222111",
+      "011121110",
+      "001111100",
+      "010111010",
+      "100010001"
+    ]
+  }
+}

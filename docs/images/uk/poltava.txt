@@ -13,7 +13,7 @@
 Традиційні барви · Білим по білому, інколи з невибіленою або попелястою ниткою для контрасту.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4,54∶1, найменша відстань в OKLab — 0,092.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.7.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
 vizerunok generate --school poltava --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела
@@ -21,3 +21,4 @@ https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D
 https://pednauki.pnpu.edu.ua/article/download/289406/282963/668010
 https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://honchar.org.ua/collections/detail/3195

@@ -42,8 +42,8 @@ internal sealed partial class Composition
         {
             1 => 6,
             2 => 8,
-            3 when Lead == "sorokoklyn" => new Seed(Lead + "/wedges/" + _name).Pick(8, 12, 16),
-            3 when Lead is "rizba" or "mosiazh" => _phase % 3 == 0 ? 8 : 12,
+            3 when Layout.Rays == "wedges" => new Seed(Lead.Key + "/wedges/" + _name).Pick(8, 12, 16),
+            3 when Layout.Rays == "carved" => _phase % 3 == 0 ? 8 : 12,
             3 => _phase % 3 == 0 ? 10 : 12,
             4 => 16,
             6 => 20,
@@ -68,7 +68,7 @@ internal sealed partial class Composition
             {
                 var s = c.At(0, 0, 1, (i + 0.5) * 360 / rays);
                 var color = (i + _phase) % 2 == 0 ? Ink : "@2";
-                if (Lead == "sorokoklyn")
+                if (Layout.Rays == "wedges")
                 {
                     var half = 6d / rays;
                     s.Polygon(color, (-half, -10.42), (half, -10.42), (0, -7.24));
@@ -106,7 +106,7 @@ internal sealed partial class Composition
 
     private LocalizedText Fold()
     {
-        if (Grid <= 4 && _schools.Count == 1 && Lead is "vytynanka" or "krolevets" or "bereg")
+        if (Grid <= 4 && _schools.Count == 1 && Layout.Pairs)
             return Tree();
 
         var rows = Math.Max(Count, Grid);

@@ -1,0 +1,148 @@
+{
+  "key": "vybiika",
+  "order": 34,
+  "title": {
+    "en": "Vybiika block printing",
+    "uk": "Вибійка",
+    "sources": ["s1"]
+  },
+  "label": {
+    "uk": "Вибійка",
+    "en": "Vybiika",
+    "sources": ["s1"]
+  },
+  "craft": {
+    "en": "Block printing",
+    "uk": "Вибійка",
+    "sources": ["s1"]
+  },
+  "region": {
+    "en": "Eastern Galicia",
+    "uk": "Східна Галичина",
+    "sources": ["s1"]
+  },
+  "oblast": {
+    "en": "Lviv",
+    "uk": "Львівська",
+    "sources": ["s1"]
+  },
+  "place": {
+    "en": "Drohobych and Sambir, Lviv region",
+    "uk": "Дрогобич і Самбір, Львівська область",
+    "sources": ["s1"]
+  },
+  "lat": 49.52,
+  "lon": 23.2,
+  "description": {
+    "en": "Tiny nails in a wooden block printed dots on cloth.",
+    "uk": "Дрібними цвяшками в дерев’яній дошці вибивали цятки на полотні.",
+    "sources": ["s1"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Printers added tiny nails and pieces of wire to wooden blocks to make dots.",
+      "uk": "Щоб вибити цятки, у дерев’яні дошки вставляли дротики й дрібні цвяшки.",
+      "sources": ["s1"]
+    }
+  ],
+  "technique": {
+    "en": "Carved blocks transfer a repeating pattern to cloth. The motif names here come from western Ukraine. The Chernihiv collection offers a comparison.",
+    "uk": "Різьбленою дошкою на полотно наносять повторюваний узор. Назви мотивів походять із заходу України. Для порівняння наводимо й чернігівську збірку.",
+    "sources": ["s1"]
+  },
+  "usage": {
+    "en": "Printers repeat a block across cloth for garments.",
+    "uk": "Для оздоблення тканини на одяг багато разів відтискають різьблену дошку.",
+    "sources": ["s1"]
+  },
+  "colors": {
+    "en": "This design uses indigo or black ink on linen, sometimes both.",
+    "uk": "На лляному тлі тут темно-синя або чорна фарба, іноді обидві.",
+    "sources": ["s1"]
+  },
+  "pen": "print",
+  "palettes": [
+    {
+      "ground": "#f6e8cd",
+      "main": "#143676",
+      "second": "#143676",
+      "accent": "#f6e8cd",
+      "line": "#143676"
+    },
+    {
+      "ground": "#f2e3c9",
+      "main": "#201e2e",
+      "second": "#201e2e",
+      "accent": "#f2e3c9",
+      "line": "#201e2e"
+    }
+  ],
+  "schemeSources": ["s1"],
+  "schemes": [
+    "Repeat"
+  ],
+  "layout": {
+    "focus": {
+      "Repeat": [
+        0,
+        4,
+        5
+      ]
+    },
+    "arrangement": "Brick"
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "cloth",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1925,
+      "en": "The museum describes printed skirts from the early twentieth century.",
+      "uk": "Музей описує вибійчані спідниці початку двадцятого століття.",
+      "sources": [
+        "early"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Олег Болюк. Кліше для вибійки Західної України: типи форм, види різьби, мотиви декору",
+      "author": "Олег Болюк",
+      "year": null,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2020-4/11.pdf",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Вибійка Чернігівського історичного музею імені В. В. Тарновського",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://www.museum-ukraine.info/?p=11359",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "early",
+      "title": "Стародавнє мистецтво вибійки. Бойківські вибійкові спідниц з фондової збірки Івано-Франківського краєзнавчого музею",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://www.ifkm.if.ua/page237.html",
+      "supports": {
+        "en": "The museum describes printed skirts from the early twentieth century.",
+        "uk": "Музей описує вибійчані спідниці початку двадцятого століття."
+      }
+    }
+  ]
+}

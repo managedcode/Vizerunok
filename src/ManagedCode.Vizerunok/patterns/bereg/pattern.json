@@ -1,0 +1,139 @@
+{
+  "key": "bereg",
+  "order": 32,
+  "title": {
+    "en": "Bereg weaving",
+    "uk": "Березьке ткацтво",
+    "sources": ["s1"]
+  },
+  "label": {
+    "uk": "Береги",
+    "en": "Bereg",
+    "sources": ["s1"]
+  },
+  "craft": {
+    "en": "Weaving",
+    "uk": "Ткацтво",
+    "sources": ["s1"]
+  },
+  "region": {
+    "en": "Bereg, Transcarpathia",
+    "uk": "Берегівщина, Закарпаття",
+    "sources": ["s1"]
+  },
+  "oblast": {
+    "en": "Zakarpattia",
+    "uk": "Закарпатська",
+    "sources": ["s1"]
+  },
+  "place": {
+    "en": "Velyki Berehy, Zakarpattia · Hungarian community",
+    "uk": "Великі Береги, Закарпаття · Угорська громада",
+    "sources": ["s1"]
+  },
+  "lat": 48.232,
+  "lon": 22.75,
+  "description": {
+    "en": "A weaving museum opened inside the school in 1992.",
+    "uk": "У 1992 році в місцевій школі відкрили музей ткацтва.",
+    "sources": ["s1"]
+  },
+  "history": [
+    {
+      "year": 1992,
+      "en": "A weaving museum opened inside the school in Velyki Berehy in 1992.",
+      "uk": "У 1992 році в школі Великих Берегів відкрили музей ткацтва.",
+      "sources": ["s1"]
+    }
+  ],
+  "technique": {
+    "en": "Weavers pick out patterns in bands. Some of the same plant motifs also appear in cross-stitch.",
+    "uk": "Перебірні узори тчуть смугами. Деякі з тих самих рослинних мотивів вишивають хрестиком.",
+    "sources": ["s1"]
+  },
+  "usage": {
+    "en": "Weavers pick out bands of plant motifs on cloth.",
+    "uk": "На полотні виткують смуги рослинних мотивів.",
+    "sources": ["s1"]
+  },
+  "colors": {
+    "en": "Red and blue on white in this design.",
+    "uk": "Червоний і синій на білому тлі.",
+    "sources": ["s1"]
+  },
+  "pen": "weave",
+  "palettes": [
+    {
+      "ground": "#fff8ed",
+      "main": "#d41432",
+      "second": "#1148a2",
+      "accent": "#fff8ed",
+      "line": "#d41432"
+    },
+    {
+      "ground": "#ffffff",
+      "main": "#104aa2",
+      "second": "#d41432",
+      "accent": "#ffffff",
+      "line": "#104aa2"
+    }
+  ],
+  "schemeSources": ["s1"],
+  "schemes": [
+    "Axis",
+    "Bands"
+  ],
+  "layout": {
+    "pairs": true,
+    "pairFirst": false
+  },
+  "acceptance": {
+    "status": "review",
+    "object": "cloth",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "reason": {
+      "en": "A regional object or scholarly record from before 1950 still needs verification.",
+      "uk": "Ще треба перевірити місцевий зразок або наукове свідчення про побутування до 1950 року."
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "The Katalin Polónyi Museum of Textiles and the Bereg woven products",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/",
+      "supports": {
+        "en": "Objects and their decoration",
+        "uk": "Предмети та їх оздоблення"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Дослідження туристичних ресурсів Великоберезької ОТГ (Берегівський район)",
+      "author": null,
+      "year": null,
+      "kind": "Article",
+      "url": "https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Beregi szőttes és nagyberegi szőttesmúzeum",
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/",
+      "supports": {
+        "en": "Local practice and terminology",
+        "uk": "Місцеві звичаї й термінологія"
+      }
+    }
+  ]
+}

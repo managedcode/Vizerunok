@@ -18,6 +18,7 @@ Install the .NET 10 and 11 SDKs. Run the checks in order from the repository roo
 dotnet restore Vizerunok.slnx
 dotnet format Vizerunok.slnx --verify-no-changes --no-restore
 dotnet build Vizerunok.slnx -c Release --no-restore -warnaserror
+dotnet run --project src/ManagedCode.Vizerunok.Cli -c Release --no-build -- validate
 dotnet test --solution Vizerunok.slnx -c Release --no-build
 dotnet run --project src/ManagedCode.Vizerunok.Cli -c Release --no-build -- check
 dotnet publish src/ManagedCode.Vizerunok.Site -c Release -warnaserror
@@ -27,6 +28,13 @@ dotnet run --project tests/Wasm -c Release --no-build | node tests/Wasm/compare.
 Keep the site plain HTML, CSS and ES modules with one Native AOT WebAssembly generator. Keep the compiler, runtime and Emscripten pinned. Before deploying, run the published worker and compare SVG and TXT bytes with CoreCLR for both languages, every school, mixes and all settings.
 
 Serve `src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot` on localhost or HTTPS with `application/wasm`. Check both languages, keyboard use, typing, downloads, shared links and fallback with the module blocked at the root and under `/Vizerunok/`. Review at 360, 768, 1440 and 1920 px.
+
+## Pattern contributions
+
+- Each school lives in one folder under `src/ManagedCode.Vizerunok/patterns`, also available as `patterns/` at the root. Copy `_template` and follow [the guide](docs/AddPattern.md) or [the Ukrainian guide](docs/AddPattern.uk.md). The build embeds the JSON automatically. Ordinary additions and transcriptions need no C# edits.
+- Accept repeatable community ornament on traditional textiles and household objects. Require a documented region and a local museum object or scholarly record attesting use before 1950. A heritage listing alone is insufficient. Exclude individual artworks, personal styles and recent inventions. A revival must continue documented historical objects.
+- Cite every fact and drawing. Preserve published names, mark missing names, omit unsourced meanings and distinguish interpretations from transcriptions with a precise object or plate reference. Check both languages against the original sources. Require at least five motifs for new entries. Never extend the migration exceptions for shorter alphabets or unresolved evidence.
+- Generate pictures and both stories with `vizerunok preview patterns/my-key` and the two README tables with `vizerunok tables`. Include the generated files in the change. Regenerate all previews when the version in the stories changes. CI checks the folders, template and generated files.
 
 ## Preferences
 
@@ -80,4 +88,4 @@ Use `blazing-fast-dotnet` ([Egor Bogatov’s BlazingFastDotnet](https://github.c
 - `src/ManagedCode.Vizerunok.Site` uses `Prerender` to build both generators, school indexes, school pages and SVG/TXT examples. Its worker verifies the module and creates ZIP downloads. `.github/workflows/pages.yml` deploys the static output.
 - `src/ManagedCode.Vizerunok.Wasm` exports the engine through a UTF-8 buffer. Its Dockerfile builds `vizerunok.wasm` and the Emscripten loader. `tests/Wasm` compares the published worker with CoreCLR.
 - `tests/ManagedCode.Vizerunok.Tests` checks the CLI and engine with TUnit.
-- `docs/Schools.md` and `docs/Schools.uk.md` hold the research and sources. Keep them and the examples in `docs/images` in sync with the engine.
+- `patterns/` holds research, citations, labels, palettes, composition choices and drawings. Keep the background guides in `docs/Schools.md` and `docs/Schools.uk.md` and the examples in `docs/images` in sync.

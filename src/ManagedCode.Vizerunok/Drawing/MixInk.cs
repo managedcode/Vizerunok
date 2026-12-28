@@ -6,7 +6,7 @@ internal static class MixInk
 {
     // A ceramic outline and the main thread of a counted design both need
     // silhouette contrast. Put them on the same ink before fitting the palette.
-    internal static string Apply(string body, string school, string lead, Paint paint)
+    internal static string Apply(string body, School school, School lead, Paint paint)
     {
         var shape = Scene.Outlined(school) ? 4 : 1;
         var ink = Scene.Outlined(lead) ? 4 : 1;

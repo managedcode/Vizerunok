@@ -1,0 +1,161 @@
+{
+  "key": "ikanycha",
+  "order": 25,
+  "title": {
+    "en": "Ikanycha pysanka",
+    "uk": "Писанка «Іканича»",
+    "sources": ["s1", "s2"]
+  },
+  "label": {
+    "uk": "Іканича",
+    "en": "Ikanycha",
+    "sources": ["s1", "s2"]
+  },
+  "craft": {
+    "en": "Wax resist",
+    "uk": "Писанкарство",
+    "sources": ["s1", "s2"]
+  },
+  "region": {
+    "en": "Azov coast",
+    "uk": "Надазов’я",
+    "sources": ["s1", "s2"]
+  },
+  "oblast": {
+    "en": "Donetsk",
+    "uk": "Донецька",
+    "sources": ["s1", "s2"]
+  },
+  "place": {
+    "en": "Mariupol, Donetsk region, Ukraine · Azov Greeks",
+    "uk": "Маріуполь, Донецька область, Україна · Надазовські греки",
+    "sources": ["s1", "s2"]
+  },
+  "lat": 47.1,
+  "lon": 37.55,
+  "description": {
+    "en": "Photographs helped makers recreate the Azov Greeks’ pysanky.",
+    "uk": "За світлинами майстрині відтворили писанки надазовських греків.",
+    "sources": ["s1", "s2"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Mariupol is under Russian occupation.",
+      "uk": "Маріуполь перебуває під російською окупацією.",
+      "sources": ["s3"]
+    },
+    {
+      "year": null,
+      "en": "Makers used surviving photographs to recreate eggs from the city’s museum.",
+      "uk": "За вцілілими світлинами майстрині відтворили писанки з міського музею.",
+      "sources": ["s1", "s2"]
+    }
+  ],
+  "technique": {
+    "en": "Wax covers the lines that should stay white as the egg goes into successively darker dyes.",
+    "uk": "Воском закривають лінії, які мають залишитися білими. Яйце занурюють у щораз темнішу фарбу.",
+    "sources": ["s1", "s2"]
+  },
+  "usage": {
+    "en": "Wax lines protect parts of the egg through successive dye baths.",
+    "uk": "Воскові лінії зберігають колір окремих частин писанки під час послідовного фарбування.",
+    "sources": ["s1", "s2"]
+  },
+  "colors": {
+    "en": "White outlines, red and sometimes yellow on black.",
+    "uk": "Білі контури, червоний і подекуди жовтий на чорному тлі.",
+    "sources": ["s1", "s2"]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#100e19",
+      "main": "#f23936",
+      "second": "#ffc427",
+      "accent": "#fffced",
+      "line": "#fffced"
+    },
+    {
+      "ground": "#100e19",
+      "main": "#d7222c",
+      "second": "#ffce33",
+      "accent": "#fffced",
+      "line": "#fffced"
+    }
+  ],
+  "schemeSources": ["s1", "s2"],
+  "schemes": [
+    "Bands",
+    "Radial"
+  ],
+  "layout": {
+    "focus": {
+      "Radial": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "Bands": [
+        0,
+        1,
+        3,
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The museum dates the Azov Greek egg tradition to the late nineteenth century.",
+      "uk": "Музей датує традицію писанкарства греків Надазов’я кінцем дев’ятнадцятого століття.",
+      "sources": ["s1"]
+    },
+    "revival": true,
+    "continuesHistoricalObjects": true
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Іканича | Маріупольська писанка",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515",
+      "supports": {
+        "en": "Objects and their decoration",
+        "uk": "Предмети та їх оздоблення"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "«Іканича» – відроджена писанка маріупольських греків",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Оновлено дату тимчасової окупації Маріуполя",
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://mininfra.gov.ua/news/onovleno-datu-zavershennia-boiovykh-dii-u-mariupoli",
+      "supports": {
+        "en": "Occupation of Mariupol",
+        "uk": "Окупація Маріуполя"
+      }
+    }
+  ]
+}

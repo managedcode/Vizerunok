@@ -29,7 +29,7 @@ public sealed partial class LanguageTests
         await Assert.That(pattern.Explain()).Contains("«Волинська звізда»");
         foreach (var school in Schools.All)
         {
-            foreach (var motif in Schools.Motifs[school.Key].Concat(school.MotifNames))
+            foreach (var motif in school.Art.Notes.Concat(school.MotifNames))
             {
                 await Assert.That(Cyrillic().IsMatch(motif.English)).IsFalse().Because(motif.English);
                 await Assert.That(ForeignText().IsMatch(motif.Ukrainian)).IsFalse().Because(motif.Ukrainian);

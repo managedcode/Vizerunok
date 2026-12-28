@@ -1,0 +1,57 @@
+{
+  "term": 2,
+  "name": {
+    "en": "Misiachyky (little moons)",
+    "uk": "Місячики"
+  },
+  "description": {
+    "en": "Round raised rosettes worked very densely.",
+    "uk": "Круглі рельєфні розетки, вишиті дуже густо."
+  },
+  "figure": "Round",
+  "sources": ["s1"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf"
+  },
+  "drawing": {
+    "parts": [
+      {"shape":"half","role":1,"args":[9,180,0,-12,4.6]},
+      {"shape":"half","role":2,"args":[9,270,12,-7.347880794884119e-16,4.6]},
+      {"shape":"half","role":1,"args":[9,360,1.4695761589768238e-15,12,4.6]},
+      {"shape":"half","role":2,"args":[9,450,-12,2.204364238465236e-15,4.6]},
+      {"shape":"flat","role":3,"args":[0,-3,3,0,0,3,-3,0]}
+    ]
+  },
+  "choices": {
+    "Any": [0],
+    "Side": [0]
+  },
+  "variants": [
+    {
+      "parts": [
+        {"shape":"crescent","role":1,"args":[0,5.6,5.6,0.45]},
+        {"shape":"crescent","role":2,"args":[90,5.6,5.6,0.45]},
+        {"shape":"crescent","role":1,"args":[180,5.6,5.6,0.45]},
+        {"shape":"crescent","role":2,"args":[270,5.6,5.6,0.45]},
+        {"shape":"polygon","role":1,"args":[0,-4.4,4.4,0,0,4.4,-4.4,0]},
+        {"shape":"polygon","role":0,"args":[0,-2.8,2.8,0,0,2.8,-2.8,0]},
+        {"shape":"polygon","role":3,"args":[0,-1.6,1.6,0,0,1.6,-1.6,0]},
+        {"shape":"polygon","role":3,"args":[12,12,8.4,12,12,8.4]},
+        {"shape":"polygon","role":3,"args":[-12,12,-8.4,12,-12,8.4]},
+        {"shape":"polygon","role":3,"args":[-12,-12,-8.4,-12,-12,-8.4]},
+        {"shape":"polygon","role":3,"args":[12,-12,8.4,-12,12,-8.4]}
+      ],
+      "notes": [
+        {
+          "en": "half-moons that close into a ring",
+          "uk": "півмісяці, що змикаються в коло"
+        },
+        {
+          "en": "Misiachyky (little moons). Round raised rosettes worked very densely.",
+          "uk": "«Місячики». Круглі рельєфні розетки, вишиті дуже густо."
+        }
+      ]
+    }
+  ]
+}

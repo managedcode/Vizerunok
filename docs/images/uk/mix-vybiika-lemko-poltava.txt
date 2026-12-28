@@ -16,12 +16,13 @@
 Традиційні барви · На лляному тлі тут темно-синя або чорна фарба, іноді обидві.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 12,58∶1, найменша відстань в OKLab — 0,671.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.7.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
 vizerunok generate --school vybiika+lemko+poltava --scheme repeat --grid 4 --variety 3 --arrangement brick --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела
 https://nz.lviv.ua/archiv/2020-4/11.pdf
 https://www.museum-ukraine.info/?p=11359
+https://www.ifkm.if.ua/page237.html
 https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html
 https://pysanky.info/Lemko/Pysanky.html
 https://pysanky.info/Symbols_NEW/Phytomorphic.html
@@ -30,3 +31,4 @@ https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D
 https://pednauki.pnpu.edu.ua/article/download/289406/282963/668010
 https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://honchar.org.ua/collections/detail/3195

@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Regional ornament tradition",
+  "description": "Use validate to check source IDs, evidence, palette contrast, folder name and the five required motif files together.",
+  "type": "object",
+  "required": [
+    "key", "title", "label", "craft", "region", "oblast", "place", "lat", "lon",
+    "description", "history", "technique", "usage", "colors", "pen", "palettes",
+    "schemes", "schemeSources", "acceptance", "sources"
+  ],
+  "properties": {
+    "key": { "$ref": "#/$defs/key" },
+    "title": { "$ref": "#/$defs/fact" },
+    "label": { "$ref": "#/$defs/fact" },
+    "craft": { "$ref": "#/$defs/fact" },
+    "region": { "$ref": "#/$defs/fact" },
+    "oblast": { "$ref": "#/$defs/fact" },
+    "place": { "$ref": "#/$defs/fact" },
+    "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+    "lon": { "type": "number", "minimum": -180, "maximum": 180 },
+    "description": { "$ref": "#/$defs/fact" },
+    "history": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/fact" } },
+    "technique": { "$ref": "#/$defs/fact" },
+    "usage": { "$ref": "#/$defs/fact" },
+    "colors": { "$ref": "#/$defs/fact" },
+    "pen": { "enum": ["stitch", "weave", "bead", "brush", "glaze", "carve", "print", "cut", "wax", "icing"] },
+    "palettes": { "$ref": "#/$defs/paints" },
+    "naturalPalettes": { "$ref": "#/$defs/paints" },
+    "managedPalettes": { "$ref": "#/$defs/paints" },
+    "schemes": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": { "enum": ["Bands", "Repeat", "Medallion", "Radial", "Axis"] }
+    },
+    "schemeSources": { "$ref": "#/$defs/ids" },
+    "acceptance": {
+      "type": "object",
+      "required": ["status", "object", "repeatable", "singleAuthor", "recentInvention"],
+      "properties": {
+        "repeatable": { "const": true },
+        "singleAuthor": { "const": false },
+        "recentInvention": { "const": false },
+        "revival": { "type": "boolean" },
+        "continuesHistoricalObjects": { "type": "boolean" },
+        "earliest": {
+          "$ref": "#/$defs/fact",
+          "required": ["year"],
+          "properties": { "year": { "type": "integer", "minimum": -10000, "maximum": 1949, "not": { "const": 0 } } }
+        }
+      },
+      "if": { "required": ["revival"], "properties": { "revival": { "const": true } } },
+      "then": { "required": ["continuesHistoricalObjects"], "properties": { "continuesHistoricalObjects": { "const": true } } }
+    },
+    "sources": {
+      "type": "array", "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "author", "year", "kind", "url", "supports"],
+        "properties": {
+          "id": { "$ref": "#/$defs/key" },
+          "title": { "$ref": "#/$defs/text" },
+          "author": { "type": ["string", "null"], "minLength": 1 },
+          "year": { "type": ["integer", "null"], "minimum": 1 },
+          "kind": { "enum": ["Museum", "Article", "Book", "Register", "Encyclopedia", "Wikipedia", "News", "Website"] },
+          "url": { "$ref": "#/$defs/url" },
+          "supports": { "$ref": "#/$defs/bilingual" }
+        }
+      }
+    }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "acceptance": {
+          "required": ["earliest"],
+          "properties": {
+            "status": { "const": "documented" },
+            "object": { "$ref": "#/$defs/object" }
+          }
+        },
+        "sources": { "contains": { "properties": { "kind": { "enum": ["Museum", "Article", "Book"] } } } }
+      }
+    },
+    {
+      "description": "Only existing entries retained for reproduction pending historical review.",
+      "properties": {
+        "key": { "enum": ["samchykivka", "ruzha", "lemko", "tavriia", "panianky", "bereg", "gagauz", "kobolchyn"] },
+        "acceptance": {
+          "required": ["reason"],
+          "properties": {
+            "status": { "const": "review" },
+            "object": { "anyOf": [{ "$ref": "#/$defs/object" }, { "const": "gingerbread" }] },
+            "reason": { "$ref": "#/$defs/bilingual" }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "object": { "enum": ["shirts", "rushnyky", "carpets", "runners", "kerchiefs", "belts", "cloth", "blankets", "collars", "pottery", "wood", "metal", "eggs", "walls", "stoves", "paper"] },
+    "text": { "type": "string", "pattern": "\\S" },
+    "key": { "type": "string", "pattern": "^[a-z][a-z0-9-]{0,63}$" },
+    "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+    "bilingual": {
+      "type": "object", "required": ["en", "uk"],
+      "properties": {
+        "en": { "type": "string", "pattern": "[a-zA-Z]", "not": { "pattern": "[\\u0400-\\u052f]" } },
+        "uk": { "type": "string", "pattern": "[А-Яа-яҐґЄєІіЇї]", "not": { "pattern": "[a-zA-Z]" } }
+      }
+    },
+    "ids": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/key" } },
+    "fact": {
+      "$ref": "#/$defs/bilingual",
+      "required": ["sources"],
+      "properties": { "sources": { "$ref": "#/$defs/ids" }, "year": { "type": ["integer", "null"] } }
+    },
+    "color": { "type": "string", "pattern": "^#[a-fA-F0-9]{6}$" },
+    "paints": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["ground", "main", "second", "accent", "line"],
+        "properties": {
+          "ground": { "$ref": "#/$defs/color" },
+          "main": { "$ref": "#/$defs/color" },
+          "second": { "$ref": "#/$defs/color" },
+          "accent": { "$ref": "#/$defs/color" },
+          "line": { "$ref": "#/$defs/color" }
+        }
+      }
+    }
+  }
+}

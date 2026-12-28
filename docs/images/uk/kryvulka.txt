@@ -14,7 +14,7 @@
 Традиційні барви · Серед різнобарвного бісеру переважає червоний. Тут його поєднано з бірюзовим і золотистим.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,44∶1, найменша відстань в OKLab — 0,084.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.7.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
 vizerunok generate --school kryvulka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела
@@ -22,3 +22,4 @@ https://suspilne.media/ternopil/1209124-dva-elementi-lemkivskoi-kulturi-z-ternop
 https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33
 https://lemkovillage.org.ua/
 https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
+https://nz.lviv.ua/archiv/2024-4/26.pdf#page=3

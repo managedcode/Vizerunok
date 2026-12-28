@@ -12,7 +12,11 @@
   <ItemGroup>
     <InternalsVisibleTo Include="ManagedCode.Vizerunok.Cli" />
     <InternalsVisibleTo Include="ManagedCode.Vizerunok.Tests" />
-    <EmbeddedResource Include="Data/Facts.json;Data/Unicode.bin" />
+    <EmbeddedResource Include="Data/Unicode.bin" />
+    <EmbeddedResource Include="patterns/*/pattern.json;patterns/*/motifs/*.json" Exclude="patterns/_template/**">
+      <LogicalName>%(Identity)</LogicalName>
+      <WithCulture>false</WithCulture>
+    </EmbeddedResource>
     <None Include="../../README.md" Pack="true" PackagePath="/" Visible="false" />
   </ItemGroup>
   <Target Name="WriteLibraryVersion" BeforeTargets="CoreCompile">
@@ -23,4 +27,5 @@
       <Compile Include="$(IntermediateOutputPath)LibraryVersion.g.cs" />
     </ItemGroup>
   </Target>
+  <Import Project="Catalogue/Prerender.targets" />
 </Project>

@@ -1,0 +1,26 @@
+“Lviv” · Lizhnyk wool weaving
+Yavoriv, Kosiv raion, Ivano-Frankivsk oblast (Hutsul region)
+
+Washing in falling water takes from 4 hours in summer to 10 hours in winter, and the blanket shrinks by about a fifth. A lizhnyk was part of a bride's dowry. The weaving joined the national heritage list in 2020.
+Thick sheep's wool yarn is woven on a hand loom, then the blanket is beaten for hours by falling water in a wooden tub until it becomes dense and fluffy.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+Kryvuli (zigzags). Wide zigzag bands in several colours.
+Look for tall stepped waves.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f3ede2, the main colours are #2a2624 and #d62828, with #48a562 for accents and #2a2624 for outlines.
+Lightness adjusted for visibility #2f8f4e → #48a562.
+Traditional palette · Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours.
+Colour check in five views passed. Minimum contrast 12.83∶1, minimum OKLab distance 0.083.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school lizhnyk --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nz.lviv.ua/archiv/2018-5/6.pdf
+https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA
+https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf

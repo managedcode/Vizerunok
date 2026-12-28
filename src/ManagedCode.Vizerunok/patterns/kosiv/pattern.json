@@ -1,0 +1,307 @@
+{
+  "key": "kosiv",
+  "order": 2,
+  "title": {
+    "en": "Kosiv ceramics",
+    "uk": "Косівська кераміка",
+    "sources": ["s1", "s2", "s4"]
+  },
+  "label": {
+    "uk": "Косів",
+    "en": "Kosiv",
+    "sources": ["s1", "s2", "s4"]
+  },
+  "craft": {
+    "en": "Painted ceramics",
+    "uk": "Мальована кераміка",
+    "sources": ["s1", "s2", "s4"]
+  },
+  "region": {
+    "en": "Hutsul region",
+    "uk": "Гуцульщина",
+    "sources": ["s1", "s2", "s4"]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": ["s1", "s2", "s4"]
+  },
+  "place": {
+    "en": "Kosiv, Pistyn and Kuty, Ivano-Frankivsk region",
+    "uk": "Косів, Пістинь і Кути на Івано-Франківщині",
+    "sources": ["s1", "s2", "s4"]
+  },
+  "lat": 48.3,
+  "lon": 25.1,
+  "description": {
+    "en": "Potters call the green streaks left by firing “tears”.",
+    "uk": "Зелені патьоки після випалу гончарі звуть «сльозами».",
+    "sources": ["s1", "s2", "s4"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "In the kiln the green paint runs a little, and potters call these marks \"tears\".",
+      "uk": "У печі зелена фарба трохи розтікається, і ці патьоки називають «сльозами».",
+      "sources": ["s1", "s2"]
+    },
+    {
+      "year": 1880,
+      "en": "At the Kolomyia exhibition of 1880 Emperor Franz Joseph bought a tiled stove by the Kosiv master Oleksa Bakhmatiuk.",
+      "uk": "На виставці в Коломиї 1880 року імператор Франц Йосиф купив кахляну піч косівського майстра Олекси Бахматюка.",
+      "sources": ["s2", "s4"]
+    },
+    {
+      "year": 2019,
+      "en": "UNESCO inscribed the tradition in 2019.",
+      "uk": "ЮНЕСКО внесла традицію до списку у 2019 році.",
+      "sources": ["s1"]
+    }
+  ],
+  "technique": {
+    "en": "Local grey clay is covered with white clay, the drawing is scratched through it with a metal point, then the piece is fired, coloured with metal oxides, glazed and fired again.",
+    "uk": "Виріб із місцевої сірої глини вкривають білою глиною, малюнок продряпують металевим вістрям, далі випалюють, розфарбовують оксидами металів, поливають і випалюють удруге.",
+    "sources": ["s1", "s2", "s4"]
+  },
+  "usage": {
+    "en": "Potters outlined and coloured motifs on bowls and stove tiles.",
+    "uk": "Гончарі обводили й розфарбовували мотиви на мисках і пічних кахлях.",
+    "sources": ["s1", "s2", "s4"]
+  },
+  "colors": {
+    "en": "Green, yellow and brown on a white or cream ground; sometimes a little blue.",
+    "uk": "Зелений, жовтий і коричневий на білому або кремовому тлі; інколи трохи синього.",
+    "sources": ["s1", "s2", "s4"]
+  },
+  "pen": "glaze",
+  "palettes": [
+    {
+      "ground": "#fff3d1",
+      "main": "#0b7d3c",
+      "second": "#ffc02e",
+      "accent": "#ffffff",
+      "line": "#3b1a0c"
+    },
+    {
+      "ground": "#ffc02e",
+      "main": "#0b7d3c",
+      "second": "#fff3d1",
+      "accent": "#ffffff",
+      "line": "#3b1a0c"
+    },
+    {
+      "ground": "#0b7d3c",
+      "main": "#ffc02e",
+      "second": "#fff3d1",
+      "accent": "#ffffff",
+      "line": "#2b1207"
+    }
+  ],
+  "schemeSources": ["s1", "s2", "s4"],
+  "schemes": [
+    "Radial",
+    "Medallion"
+  ],
+  "layout": {
+    "central": [
+      0
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0,
+        1
+      ],
+      "Medallion": [
+        0,
+        1
+      ]
+    },
+    "outlined": true
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "pottery",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The museum documents the work of nineteenth-century Kosiv potters.",
+      "uk": "Музей описує роботи косівських гончарів дев’ятнадцятого століття.",
+      "sources": [
+        "early"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tradition of Kosiv painted ceramics (UNESCO ICH)",
+      "author": "UNESCO",
+      "year": null,
+      "kind": "Register",
+      "url": "https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Косівська мальована кераміка (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Косівська мальована кераміка. Наукова бібліотека КНУКіМ",
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/",
+      "supports": {
+        "en": "Local practice and terminology",
+        "uk": "Місцеві звичаї й термінологія"
+      }
+    },
+    {
+      "id": "early",
+      "title": "Косівська мальована кераміка як феномен української культури",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://www.ifkm.if.ua/page227.html",
+      "supports": {
+        "en": "The museum documents the work of nineteenth-century Kosiv potters.",
+        "uk": "Музей описує роботи косівських гончарів дев’ятнадцятого століття."
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#fbf1d9",
+      "main": "#2e8b4a",
+      "second": "#f0b323",
+      "accent": "#fffaf0",
+      "line": "#4a2412"
+    },
+    {
+      "ground": "#fbf1d9",
+      "main": "#f0b323",
+      "second": "#2e8b4a",
+      "accent": "#fffaf0",
+      "line": "#4a2412"
+    },
+    {
+      "ground": "#f3c64f",
+      "main": "#2e8b4a",
+      "second": "#fffaf0",
+      "accent": "#fbf1d9",
+      "line": "#4a2412"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#fff3b8",
+      "main": "#ffd93b",
+      "second": "#1a6dff",
+      "accent": "#ffffff",
+      "line": "#1d0a5c"
+    },
+    {
+      "ground": "#fff3b8",
+      "main": "#d90f6b",
+      "second": "#ffd93b",
+      "accent": "#ffffff",
+      "line": "#1d0a5c"
+    },
+    {
+      "ground": "#ffd93b",
+      "main": "#1a6dff",
+      "second": "#ffffff",
+      "accent": "#fff3b8",
+      "line": "#1d0a5c"
+    }
+  ],
+  "terms": [
+    {
+      "term": 1,
+      "name": {
+        "en": "Olen (deer)",
+        "uk": "Олень"
+      },
+      "description": {
+        "en": "A deer drawn in a thin scratched outline.",
+        "uk": "Олень, намальований тонким продряпаним контуром."
+      },
+      "sources": ["s1", "s2", "s4"]
+    },
+    {
+      "term": 2,
+      "name": {
+        "en": "Ptashky (birds)",
+        "uk": "Пташки"
+      },
+      "description": {
+        "en": "Small birds among branches and flowers.",
+        "uk": "Невеликі пташки серед гілок і квітів."
+      },
+      "sources": ["s1", "s2", "s4"]
+    },
+    {
+      "term": 3,
+      "name": {
+        "en": "Myslyvets (hunter)",
+        "uk": "Мисливець"
+      },
+      "description": {
+        "en": "A figure of a hunter from a Hutsul everyday scene.",
+        "uk": "Постать мисливця з гуцульської побутової сцени."
+      },
+      "sources": ["s1", "s2", "s4"]
+    },
+    {
+      "term": 4,
+      "name": {
+        "en": "Muzyky (musicians)",
+        "uk": "Музики"
+      },
+      "description": {
+        "en": "Figures of village musicians.",
+        "uk": "Постаті сільських музик."
+      },
+      "sources": ["s1", "s2", "s4"]
+    },
+    {
+      "term": 5,
+      "name": {
+        "en": "Sviatyi Mykolai (Saint Nicholas)",
+        "uk": "Святий Миколай"
+      },
+      "description": {
+        "en": "The figure of the saint.",
+        "uk": "Постать святого."
+      },
+      "sources": ["s1", "s2", "s4"]
+    }
+  ]
+}

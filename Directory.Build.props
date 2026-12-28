@@ -13,7 +13,8 @@
     <AnalysisLevel>latest-all</AnalysisLevel>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <InvariantGlobalization>true</InvariantGlobalization>
-    <Version>0.7.0</Version>
+    <NoWarn>$(NoWarn);CA1861</NoWarn>
+    <Version>0.8.0</Version>
     <PackageVersion>$(Version)</PackageVersion>
   </PropertyGroup>
 

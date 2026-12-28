@@ -1,0 +1,28 @@
+“Lviv” · Borshchiv embroidery
+Borshchiv area, Ternopil region
+
+A local legend links the black thread to mourning for men killed in raids. Wool from black sheep was also easy to find.
+Very dense embroidery in wool thread on white hemp cloth; the sleeve is worked in three tiers with several stitches, including a raised one called verkhoplut.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Romb (rhombus). Diamonds in several colours or in black.
+Look for a fine diamond lattice and eight-petalled flowers.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fbf3e2, the main colours are #17151a and #8f1d2c, with #e7a72b for accents and #17151a for outlines.
+Traditional palette · Mostly black, with small amounts of brown, dark red, blue, violet or yellow. Red shirts were also made.
+Colour check in five views passed. Minimum contrast 16.23∶1, minimum OKLab distance 0.201.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school borshchiv --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
+https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html
+https://zn.ua/ART/roskosh-i-nischeta-borschevskoy-sorochki-294542_.html
+https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
+https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
+https://honchar.org.ua/collections/detail/3077

@@ -34,6 +34,20 @@ jobs:
       - run: dotnet restore Vizerunok.slnx
       - run: dotnet format Vizerunok.slnx --verify-no-changes --no-restore
       - run: dotnet build Vizerunok.slnx -c Release --no-restore -warnaserror
+      - name: Validate pattern folders and check generated files
+        run: |
+          cli=(dotnet src/ManagedCode.Vizerunok.Cli/bin/Release/net10.0/ManagedCode.Vizerunok.Cli.dll)
+          catalogue=src/ManagedCode.Vizerunok/patterns
+          "${cli[@]}" validate
+          "${cli[@]}" validate "$catalogue/_template"
+          "${cli[@]}" tables
+          for folder in "$catalogue"/*/; do
+            if [[ "$folder" != "$catalogue/_template/" ]]; then
+              "${cli[@]}" preview "$folder"
+            fi
+          done
+          git diff --exit-code -- README.md README.uk.md "$catalogue"
+          test -z "$(git ls-files --others --exclude-standard -- "$catalogue")"
       - name: Run the full suite on .NET 10 and 11
         run: dotnet test --solution Vizerunok.slnx -c Release --no-build
       - name: Pack library, tool pointer and framework-dependent fallback

@@ -1,0 +1,145 @@
+{
+  "$schema": "../pattern.schema.json",
+  "_comment": "Copy this folder. Change key to the folder name. Replace every example, including sources and earliest evidence.",
+  "key": "volyn-example",
+  "title": {
+    "en": "Volyn embroidery",
+    "uk": "Волинська вишивка",
+    "sources": ["s1"]
+  },
+  "label": {
+    "uk": "Волинь",
+    "en": "Volyn",
+    "sources": ["s1"]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": ["s1"]
+  },
+  "region": {
+    "en": "Volyn",
+    "uk": "Волинь",
+    "sources": ["s1"]
+  },
+  "oblast": {
+    "en": "Volyn and Rivne",
+    "uk": "Волинська та Рівненська",
+    "sources": ["s1"]
+  },
+  "place": {
+    "en": "Volyn: Volyn and Rivne oblasts (centre: Lutsk)",
+    "uk": "Волинь: Волинська та Рівненська області (центр: Луцьк)",
+    "sources": ["s1", "s3"]
+  },
+  "lat": 50.7,
+  "lon": 25.3,
+  "description": {
+    "en": "A local eight-pointed motif came to be called the Volyn star.",
+    "uk": "Восьмикутну зірку тут назвали «волинською звіздою».",
+    "sources": ["s1"]
+  },
+  "history": [
+    {
+      "year": 1912,
+      "en": "Researchers show it on a late 19th-century shirt from the Hoshcha area and on a cuff of 1912 from the Zdolbuniv area.",
+      "uk": "Дослідники показують її на сорочці кінця ХІХ століття з Гощанщини та на манжеті 1912 року зі Здолбунівщини.",
+      "sources": ["s1"]
+    }
+  ],
+  "technique": {
+    "en": "Counted cross-stitch on dense linen; men's shirts were often worked in satin stitch.",
+    "uk": "Лічильний хрестик на щільному лляному полотні; чоловічі сорочки часто вишивали гладдю.",
+    "sources": ["s2", "s3"]
+  },
+  "usage": {
+    "en": "Women embroidered stars on shirts, including the cuffs.",
+    "uk": "Зірками вишивали жіночі сорочки, зокрема манжети.",
+    "sources": ["s1"]
+  },
+  "colors": {
+    "en": "Mainly red, often with black.",
+    "uk": "Переважно червоний, часто з чорним.",
+    "sources": ["s2", "s4"]
+  },
+  "pen": "stitch",
+  "palettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#d8102a",
+      "second": "#15100f",
+      "accent": "#ffb81c",
+      "line": "#15100f",
+      "_comment": "0 ground, 1 main, 2 second, 3 accent, 4 line. Keep all five roles."
+    }
+  ],
+  "schemeSources": ["s1"],
+  "schemes": [
+    "Bands",
+    "Repeat"
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "A shirt from the Hoshcha area bears a star from the late nineteenth century.",
+      "uk": "На сорочці з Гощанщини кінця дев’ятнадцятого століття вишита зірка.",
+      "sources": ["s1"]
+    },
+    "_comment": "The year bounds a period. The source describes a late nineteenth-century shirt."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Н. Бендюк. Квіткова символіка у декоративно-ужитковому мистецтві Волині (Острозький краєзнавчий збірник)",
+      "author": "Наталя Бендюк",
+      "year": 2012,
+      "kind": "Article",
+      "url": "https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf",
+      "supports": {
+        "en": "The star on the Hoshcha shirt and the 1912 cuff",
+        "uk": "Зірка на сорочці з Гощанщини та манжеті 1912 року"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Волинський стрій (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Т. Шнуренко. Символіка та колористичні особливості традиційних жіночих сорочок Полісся (2018)",
+      "author": "Т. Шнуренко",
+      "year": 2018,
+      "kind": "Article",
+      "url": "https://isp.pano.pl.ua/article/download/148174/149404",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
+    }
+  ]
+}

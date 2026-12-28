@@ -1,0 +1,26 @@
+{
+  "$schema": "../../motif.schema.json",
+  "_comment": "Rows run from top to bottom. Replace the whole drawing with your grid or parts.",
+  "unnamed": true,
+  "description": {
+    "en": "Two diamonds share a centre.",
+    "uk": "Два ромби зі спільним центром."
+  },
+  "figure": "Square",
+  "sources": ["s1"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf"
+  },
+  "drawing": {
+    "grid": [
+      "0001000",
+      "0010100",
+      "0102010",
+      "1020201",
+      "0102010",
+      "0010100",
+      "0001000"
+    ]
+  }
+}

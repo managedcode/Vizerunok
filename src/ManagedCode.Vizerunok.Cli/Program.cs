@@ -65,12 +65,20 @@ internal static class Program
             { label, value, school, shape, scheme, grid, variety, arrangement, figure, style, roundness, calm, theme, color, harmony, ground, css, language, output };
         var batch = new Command("batch", "Read a JSON array from a file or stdin (-). Each item needs a name and accepts scheme, grid, variety and arrangement. Optional figure selects any, round, square or triangular motifs. Give neighbours the same group string to spread schools across names.")
             { input, output, json, language };
-        var schools = new Command("schools", $"List all {Schools.All.Count} schools with their keys and places") { json, language };
+        var schools = new Command("schools", "List schools with their keys and places") { json, language };
         var palettes = new Command("palettes", "List checked palettes for one primary color")
             { color, json, language };
         var check = new Command("check", "Check palette contrast for every theme") { school, json };
+        var folder = new Argument<string?>("folder") { Arity = ArgumentArity.ZeroOrOne };
+        var target = new Argument<string>("folder");
+        var validate = new Command("validate", "Check one pattern folder or the entire catalogue") { folder };
+        var preview = new Command("preview", "Write a tile, band and repeat with stories in both languages") { target };
+        var tables = new Command("tables", "Regenerate the two README tables from the catalogue");
+        validate.SetAction(result => Contributions.Run(validate.Name, result.GetValue(folder), stdout, stderr));
+        preview.SetAction(result => Contributions.Run(preview.Name, result.GetRequiredValue(target), stdout, stderr));
+        tables.SetAction(_ => Contributions.Run(tables.Name, null, stdout, stderr));
         var root = new Command("vizerunok", "Give a name its own Ukrainian folk pattern. Example: " + Example)
-            { new HelpOption { Recursive = true }, new VersionOption(), generate, badge, batch, schools, palettes, check };
+            { new HelpOption { Recursive = true }, new VersionOption(), generate, badge, batch, schools, palettes, check, validate, preview, tables };
 
         string? SchoolKeys(ParseResult result) =>
             result.GetValue(school) is { Length: > 0 } keys ? string.Join('+', keys) : null;

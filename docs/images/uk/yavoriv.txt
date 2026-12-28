@@ -14,7 +14,7 @@
 Традиційні барви · Червоні й зелені мотиви, часто на жовтому тлі, з дрібними білими, коричневими або чорними деталями.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,97∶1, найменша відстань в OKLab — 0,086.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.7.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
 vizerunok generate --school yavoriv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела
@@ -22,3 +22,4 @@ https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727
 https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0
 https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html
 https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://lvivskansen.org/bez-kategoriyi/vystavka-yavorivska-igrashka/

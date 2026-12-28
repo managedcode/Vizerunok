@@ -1,0 +1,73 @@
+{
+  "term": 3,
+  "name": {
+    "en": "Polovynkovi misiachyky (half moons)",
+    "uk": "Половинкові місячики"
+  },
+  "description": {
+    "en": "Halves of the same rosettes, set along the zigzag.",
+    "uk": "Половинки таких самих розеток уздовж кривульки."
+  },
+  "figure": "Round",
+  "sources": ["s1"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf"
+  },
+  "drawing": {
+    "parts": [
+      {"shape":"half","role":1,"args":[4,0,-8,-4,0]},
+      {"shape":"half","role":3,"args":[1.8,0,-8,-4,0]},
+      {"shape":"half","role":1,"args":[4,0,0,-4,0]},
+      {"shape":"half","role":3,"args":[1.8,0,0,-4,0]},
+      {"shape":"half","role":1,"args":[4,0,8,-4,0]},
+      {"shape":"half","role":3,"args":[1.8,0,8,-4,0]},
+      {"shape":"half","role":2,"args":[4,0,-12,4,0]},
+      {"shape":"half","role":3,"args":[1.8,0,-12,4,0]},
+      {"shape":"half","role":2,"args":[4,0,-4,4,0]},
+      {"shape":"half","role":3,"args":[1.8,0,-4,4,0]},
+      {"shape":"half","role":2,"args":[4,0,4,4,0]},
+      {"shape":"half","role":3,"args":[1.8,0,4,4,0]},
+      {"shape":"half","role":2,"args":[4,0,12,4,0]},
+      {"shape":"half","role":3,"args":[1.8,0,12,4,0]},
+      {"shape":"half","role":1,"args":[4,0,-8,12,0]},
+      {"shape":"half","role":3,"args":[1.8,0,-8,12,0]},
+      {"shape":"half","role":1,"args":[4,0,0,12,0]},
+      {"shape":"half","role":3,"args":[1.8,0,0,12,0]},
+      {"shape":"half","role":1,"args":[4,0,8,12,0]},
+      {"shape":"half","role":3,"args":[1.8,0,8,12,0]}
+    ]
+  },
+  "choices": {
+    "Any": [0],
+    "Side": [0]
+  },
+  "variants": [
+    {
+      "parts": [
+        {"shape":"crescent","role":2,"args":[0,0,3.8,0.42],"at":[-8,-6.4,1,0,1]},
+        {"shape":"crescent","role":2,"args":[180,0,3.8,0.42],"at":[-8,6.4,1,0,1]},
+        {"shape":"crescent","role":2,"args":[0,0,3.8,0.42],"at":[0,-6.4,1,0,1]},
+        {"shape":"crescent","role":2,"args":[180,0,3.8,0.42],"at":[0,6.4,1,0,1]},
+        {"shape":"crescent","role":2,"args":[0,0,3.8,0.42],"at":[8,-6.4,1,0,1]},
+        {"shape":"crescent","role":2,"args":[180,0,3.8,0.42],"at":[8,6.4,1,0,1]},
+        {"shape":"line","role":1,"args":[2,-12,-2.6,-8,2.6,-4,-2.6,0,2.6,4,-2.6,8,2.6,12,-2.6]},
+        {"shape":"polygon","role":3,"args":[-8,-3.5,-6.5,-2,-8,-0.5,-9.5,-2]},
+        {"shape":"polygon","role":3,"args":[0,-3.5,1.5,-2,0,-0.5,-1.5,-2]},
+        {"shape":"polygon","role":3,"args":[8,-3.5,9.5,-2,8,-0.5,6.5,-2]},
+        {"shape":"polygon","role":3,"args":[-4,0.5,-2.5,2,-4,3.5,-5.5,2]},
+        {"shape":"polygon","role":3,"args":[4,0.5,5.5,2,4,3.5,2.5,2]}
+      ],
+      "notes": [
+        {
+          "en": "a snake chain between half-moons",
+          "uk": "«вужик» між півмісяцями"
+        },
+        {
+          "en": "Misiachyky (little moons). Round raised rosettes worked very densely.",
+          "uk": "«Місячики». Круглі рельєфні розетки, вишиті дуже густо."
+        }
+      ]
+    }
+  ]
+}

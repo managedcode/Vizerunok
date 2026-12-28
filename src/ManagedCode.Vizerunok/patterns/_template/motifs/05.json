@@ -1,0 +1,132 @@
+{
+  "$schema": "../../motif.schema.json",
+  "_comment": "Draw in order. The centre is (0,0). Replace these parts with your own.",
+  "unnamed": true,
+  "description": {
+    "en": "Eight petals surround a dot.",
+    "uk": "Вісім пелюсток навколо цятки."
+  },
+  "figure": "Round",
+  "sources": ["s1"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf"
+  },
+  "drawing": {
+    "parts": [
+      {
+        "shape": "petal",
+        "role": 1,
+        "args": [
+          0,
+          1,
+          10,
+          2.4,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "shape": "petal",
+        "role": 1,
+        "args": [
+          45,
+          1,
+          10,
+          2.4,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "shape": "petal",
+        "role": 1,
+        "args": [
+          90,
+          1,
+          10,
+          2.4,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "shape": "petal",
+        "role": 1,
+        "args": [
+          135,
+          1,
+          10,
+          2.4,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "shape": "petal",
+        "role": 1,
+        "args": [
+          180,
+          1,
+          10,
+          2.4,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "shape": "petal",
+        "role": 1,
+        "args": [
+          225,
+          1,
+          10,
+          2.4,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "shape": "petal",
+        "role": 1,
+        "args": [
+          270,
+          1,
+          10,
+          2.4,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "shape": "petal",
+        "role": 1,
+        "args": [
+          315,
+          1,
+          10,
+          2.4,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "shape": "dot",
+        "role": 2,
+        "args": [
+          0,
+          0,
+          2
+        ]
+      }
+    ]
+  }
+}

@@ -16,7 +16,7 @@ Lightness adjusted for visibility #27a882 → #009873.
 Traditional palette · This drawing sets pink and red roses against a black ground.
 Colour check in five views passed. Minimum contrast 7.43∶1, minimum OKLab distance 0.087.
 
-To draw this again, use Vizerunok 0.7.0.
+To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school gagauz --scheme medallion --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

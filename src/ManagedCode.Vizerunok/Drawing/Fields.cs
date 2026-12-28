@@ -27,11 +27,11 @@ internal sealed partial class Composition
                     _ => (alternate ? 1 : 0) + (mirror ? col : row) % 2 * 2,
                 };
                 if (role == Count) role = 0;
-                var close = Lead is "plakhta" or "kots" or "sorokoklyn";
+                var close = Layout.Close;
                 var breadth = 0.85 + 0.02 * (_phase % 5);
                 var secondary = 0.68 - Calm * 0.12;
                 var size = step * (close && _schools.Count == 1 ? 0.99 : (checker ? !alternate : role == 0) ? breadth : secondary);
-                if (Lead == "kots" && Count == 1 && !checker && arrangement != PatternArrangement.Brick) size = step;
+                if (Layout.EdgeToEdge && Count == 1 && !checker && arrangement != PatternArrangement.Brick) size = step;
                 if (checker && alternate && (Count == 1 || role == 0)) size = step * 0.54;
                 var y = (row + 0.5) * step;
                 Place(role, (col + (brick ? 0 : 0.5)) * step, y, size, mirror && odd);
@@ -55,8 +55,8 @@ internal sealed partial class Composition
         if (CoastalScene) return Sea();
         if (Length == 1 && Grid == 3 && _schools.Count == 1)
         {
-            if (Lead == "boiko") return Chevrons();
-            if (Lead == "kryvulka" && Count == 1) return Collar();
+            if (Layout.Band == "chevrons") return Chevrons();
+            if (Layout.Band == "collar" && Count == 1) return Collar();
         }
 
         if (Grid == 1)
@@ -117,7 +117,7 @@ internal sealed partial class Composition
         {
             var y = 12 + sign * (12 - inset);
             p.Ribbon(Ink, y - 0.18, 0.36);
-            if (Grid == 3 && Length == 1 && Lead != "boiko")
+            if (Grid == 3 && Length == 1 && Layout.Band != "chevrons")
                 p.Ribbon(Ink, 12 + sign * 6.35 - 0.12, 0.24);
             if (Calm < 0.75 && Grid <= 4)
             {

@@ -1,0 +1,251 @@
+{
+  "key": "petrykivka",
+  "order": 0,
+  "title": {
+    "en": "Petrykivka painting",
+    "uk": "Петриківський розпис",
+    "sources": ["s1", "s2"]
+  },
+  "label": {
+    "uk": "Петриківка",
+    "en": "Petrykivka",
+    "sources": ["s1", "s2"]
+  },
+  "craft": {
+    "en": "Painting",
+    "uk": "Розпис",
+    "sources": ["s1", "s2"]
+  },
+  "region": {
+    "en": "Middle Dnipro region",
+    "uk": "Середня Наддніпрянщина",
+    "sources": ["s1", "s2"]
+  },
+  "oblast": {
+    "en": "Dnipropetrovsk",
+    "uk": "Дніпропетровська",
+    "sources": ["s1", "s2"]
+  },
+  "place": {
+    "en": "Petrykivka, Dnipropetrovsk oblast",
+    "uk": "Петриківка, Дніпропетровська область",
+    "sources": ["s1", "s2"]
+  },
+  "lat": 48.7,
+  "lon": 34.6,
+  "description": {
+    "en": "A fingertip dipped in paint makes a berry.",
+    "uk": "Ягоду можна намалювати одним дотиком пальця.",
+    "sources": ["s1", "s2"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Village women once repainted their house walls every spring.",
+      "uk": "Колись селянки наново розмальовували стіни хат щовесни.",
+      "sources": ["s1", "s2"]
+    },
+    {
+      "year": 1936,
+      "en": "Tetiana Pata taught a whole generation of painters at the Petrykivka school that opened in 1936.",
+      "uk": "Тетяна Пата навчила ціле покоління майстрів у петриківській школі, яка працювала з 1936 року.",
+      "sources": ["s1", "s2"]
+    },
+    {
+      "year": 2013,
+      "en": "UNESCO added the painting to its Representative List in 2013.",
+      "uk": "У 2013 році ЮНЕСКО внесла розпис до Репрезентативного списку.",
+      "sources": ["s1"]
+    }
+  ],
+  "technique": {
+    "en": "Free brush painting without a stencil, built from a few basic strokes; the traditional thin brush is made of cat hair, and berries can be dabbed with a fingertip.",
+    "uk": "Вільний розпис пензлем без трафарету, складений з кількох основних мазків; традиційний тонкий пензлик роблять із котячої шерсті, а ягоди можуть ставити пальцем.",
+    "sources": ["s1", "s2"]
+  },
+  "usage": {
+    "en": "Painters decorated whitewashed house walls with flowers and berries.",
+    "uk": "Квітами та ягодами оздоблювали побілені стіни хат.",
+    "sources": ["s1", "s2"]
+  },
+  "colors": {
+    "en": "Many bright colours on a white ground, because the first paintings were made on whitewashed walls and white paper. Black and other dark grounds came later.",
+    "uk": "Багато яскравих кольорів на білому тлі, бо спершу малювали на побілених стінах і білому папері. Чорне та інші темні тла з’явилися пізніше.",
+    "sources": ["s1", "s2"]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#fff4d6",
+      "main": "#d9102b",
+      "second": "#ffb600",
+      "accent": "#ffd84d",
+      "line": "#0a7a43"
+    },
+    {
+      "ground": "#ffc72e",
+      "main": "#d9102b",
+      "second": "#fff4d6",
+      "accent": "#fff4d6",
+      "line": "#0a5c38"
+    },
+    {
+      "ground": "#d9102b",
+      "main": "#ffc72e",
+      "second": "#fff4d6",
+      "accent": "#d9102b",
+      "line": "#0a4f30"
+    },
+    {
+      "ground": "#0f4bd6",
+      "main": "#fff4d6",
+      "second": "#8ec5ff",
+      "accent": "#ffc72e",
+      "line": "#0fae5e"
+    }
+  ],
+  "schemeSources": ["s1", "s2"],
+  "schemes": [
+    "Axis",
+    "Medallion"
+  ],
+  "layout": {
+    "central": [
+      0,
+      3
+    ],
+    "side": true,
+    "focus": {
+      "Medallion": [
+        0,
+        1,
+        3
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "walls",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1913,
+      "en": "The museum holds copies of wall paintings made in 1913.",
+      "uk": "У музеї зберігають копії стінописів, зроблені 1913 року.",
+      "sources": [
+        "early"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Petrykivka decorative painting (UNESCO ICH)",
+      "author": "UNESCO",
+      "year": null,
+      "kind": "Register",
+      "url": "https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Петриківський розпис (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "early",
+      "title": "Історія петриківського декоративного розпису в колекції ДНІМ",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://www.museum.dp.ua/uk/petrikovka/",
+      "supports": {
+        "en": "The museum holds copies of wall paintings made in 1913.",
+        "uk": "У музеї зберігають копії стінописів, зроблені 1913 року."
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#fffdf7",
+      "main": "#d3202f",
+      "second": "#ffb81c",
+      "accent": "#ffe27a",
+      "line": "#1d6b3c"
+    },
+    {
+      "ground": "#14110f",
+      "main": "#e63946",
+      "second": "#ffb81c",
+      "accent": "#fff1c2",
+      "line": "#3fa35b"
+    },
+    {
+      "ground": "#fffdf7",
+      "main": "#2456c7",
+      "second": "#8fbcff",
+      "accent": "#ffb81c",
+      "line": "#1d6b3c"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#ece5ff",
+      "main": "#512bd4",
+      "second": "#b9a2ff",
+      "accent": "#ffd93b",
+      "line": "#1d0a5c"
+    },
+    {
+      "ground": "#ece5ff",
+      "main": "#512bd4",
+      "second": "#ffa8e2",
+      "accent": "#ffd93b",
+      "line": "#1a6dff"
+    },
+    {
+      "ground": "#1d0a5c",
+      "main": "#b9a2ff",
+      "second": "#ffffff",
+      "accent": "#ffd93b",
+      "line": "#1a6dff"
+    }
+  ],
+  "terms": [
+    {
+      "term": 4,
+      "name": {
+        "en": "Zhar-ptytsia (firebird)",
+        "uk": "Жар-птиця"
+      },
+      "description": {
+        "en": "A fairy-tale bird with patterns all over its body.",
+        "uk": "Казкова птиця з візерунками по всьому тулубу."
+      },
+      "sources": ["s1", "s2"]
+    }
+  ]
+}
