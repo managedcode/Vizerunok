@@ -54,13 +54,14 @@ internal sealed partial class Edition
             $"<rect x=\"{i % 7 * 8 + 1}\" y=\"{i / 7 * 8 + 1}\" width=\"6\" height=\"6\"{(stitch == '#' ? "" : " class=\"bare\"")}/>")) + "</svg>";
 
     /// <summary>The music of a pattern follows the land that the pattern comes from.</summary>
-    private static string Land(string region) => region switch
+    private string Land(School school) => Surrounding(Oblast(school)) switch
     {
-        "Hutsulshchyna" or "Boikivshchyna" or "Lemkivshchyna" or "Zakarpattia" or "Northern Bessarabia" or "Bukovyna" or "Pokuttia" => "carpathians",
-        "Volyn" or "Polissia" or "Sivershchyna" => "north",
-        "Podillia" or "Halychyna" => "podillia",
-        "Crimea" => "crimea",
-        "Budjak" or "Lower Dnipro region" or "Northern Black Sea region" or "Pryazovia" or "Zaporizhzhia" or "Donbas" => "steppe",
+        "UA-26" or "UA-21" or "UA-77" => "carpathians",
+        "UA-07" or "UA-56" or "UA-18" or "UA-74" or "UA-59" => "north",
+        "UA-05" or "UA-61" or "UA-68" or "UA-46" => "podillia",
+        "UA-43" => "crimea",
+        "UA-65" or "UA-23" or "UA-14" or "UA-09" or "UA-48" or "UA-51" => "steppe",
+        "" => "carpathians",
         _ => "dnipro",
     };
 

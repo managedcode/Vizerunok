@@ -8,10 +8,9 @@ namespace Prerender;
 
 internal sealed record Motif(string Name, string Description, string Symbol, int[] References);
 internal sealed record Tradition(School Data, string Label, Motif[] Motifs, string[] Palette,
-    string Region, string Oblast, string Craft, string? Usage, Uri[] Sources, Dictionary<string, int[]> References, string Land)
+    bool Located, string? Usage, Uri[] Sources, Dictionary<string, int[]> References, string Land)
 {
     internal string Key => Data.Key;
-    internal bool Located => Oblast.Length > 0;
 }
 
 internal sealed partial class Edition(string root, string url, PatternLanguage language)
@@ -93,19 +92,13 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
 
     private void ReadSchools()
     {
-        using var labels = JsonDocument.Parse(File.ReadAllText("Prerender/schools.json"));
         using var stream = typeof(Schools).Assembly.GetManifestResourceStream("ManagedCode.Vizerunok.Data.Facts.json")!;
         using var facts = JsonDocument.Parse(stream);
-        using var regions = JsonDocument.Parse(File.ReadAllText("Prerender/regions.json"));
-        var index = new Dictionary<string, int>(StringComparer.Ordinal);
-        foreach (var entry in regions.RootElement.EnumerateObject()) index.Add(entry.Name, index.Count);
         // The atlas shows only ornaments whose age and origin are documented.
-        foreach (var data in Schools.All.Where(s => s.Evidence.Status == "documented").OrderBy(s => index[s.Key]))
+        foreach (var data in Schools.All.Where(s => s.Evidence.Status == "documented").OrderBy(s => s.Longitude))
         {
             var key = data.Key;
-            var region = regions.RootElement.GetProperty(key);
-            string Local(string part) => region.GetProperty(part)[language == PatternLanguage.English ? 0 : 1].GetString()!;
-            var label = labels.RootElement.GetProperty(key).GetProperty(Lang).GetString()!;
+            var label = data.Label.In(language);
             var fact = facts.RootElement.GetProperty("traditions").GetProperty(key);
             var sources = data.Sources.ToList();
             if (fact.TryGetProperty("wikipedia", out var wiki))
@@ -134,8 +127,8 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
             var repeat = Artwork.Draw(label, new() { School = key, Shape = PatternShape.Cover, Scheme = PatternScheme.Repeat }, language);
             Write(path + "repeat.svg", repeat.Svg);
             Write(path + "repeat.txt", repeat.Text);
-            schools.Add(new(data, label, motifs, Inks(cover.Pattern), Local("region"), Local("oblast"), Local("craft"),
-                usage, [.. sources], references, Land(region.GetProperty("region")[0].GetString()!)));
+            schools.Add(new(data, label, motifs, Inks(cover.Pattern), Oblast(data).Length > 0,
+                usage, [.. sources], references, Land(data)));
         }
     }
 

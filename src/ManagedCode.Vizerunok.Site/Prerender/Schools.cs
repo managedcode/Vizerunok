@@ -155,15 +155,14 @@ internal sealed partial class Edition
         var links = pages.Select((page, i) => $"""
             <li id="ref-{i + 1}"><a href="{H(page.Url.AbsoluteUri)}">{H(page.Title)} ↗</a><span>{H(page.Kind)}{(page.Note.Length > 0 ? $". {H(page.Note)}" : "")}</span></li>
             """);
-        var neighbours = schools.Where(s => s != school && s.Region == school.Region)
-            .Concat(schools.Where(s => s != school && s.Craft == school.Craft))
-            .Concat(Enumerable.Range(1, 4).Select(i => schools[(index + i) % schools.Count])).Distinct().Take(4);
+        double Far(Tradition other) => Math.Pow((other.Data.Longitude - data.Longitude) * .66, 2) + Math.Pow(other.Data.Latitude - data.Latitude, 2);
+        var neighbours = schools.Where(s => s != school).OrderBy(Far).Take(4);
         var since = data.Evidence.Earliest;
         return $"""
             <article>
               <section class="story-top">
                 <div>
-                  <p class="where">{H(school.Craft)}, {H(school.Region)}</p>
+                  <p class="where">{H(school.Data.Craft.In(language))}, {H(school.Data.Region.In(language))}</p>
                   <h1>{title}</h1>
                   <p class="lead">{H(data.Description.In(language))}{Cite("description")}</p>
                 </div>
