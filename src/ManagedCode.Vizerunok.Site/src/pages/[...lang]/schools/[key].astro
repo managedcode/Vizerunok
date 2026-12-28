@@ -22,6 +22,7 @@ const span = (fact: any) => fact.text.match(new RegExp(`\\b\\d{4}[–-]${fact.ye
 const facts = [
   [t("Where from", "Звідки"), school.place.text, school.place.refs],
   [school.modern ? t("Where to use it", "Де застосувати") : t("What it adorned", "Що прикрашали"), school.usage.text, school.usage.refs],
+  [t("How it is made", "Як це роблять"), school.technique.text, school.technique.refs],
   school.earliest && [t("Oldest evidence", "Найдавніший доказ"), school.earliest.text, school.earliest.refs],
   school.author && [t("Author and year", "Автор і рік"), `${school.author.text}, ${school.created}`, school.author.refs],
   school.basis && [t("What it grew from", "З чого виріс"), school.basis.text, school.basis.refs],
@@ -39,6 +40,9 @@ const kinds = {
   original: t("Drawn for Vizerunok", "Намальовано для Візерунка"),
 };
 const origin = (m: any) => [keeper(m.origin, uk), m.place, m.date].filter(Boolean).join(". ") || t("What it shows", "Що тут зображено");
+
+// When every drawing was made in the same way, this is said once.
+const drawn = new Set(school.motifs.map(m => m.kind)).size === 1 && kinds[school.motifs[0].kind];
 
 const heading = t(`${school.title}: motifs, colors, history`, `${school.title}: мотиви, кольори, історія`);
 const schema = (url: string, image: string) => ({ "@graph": [
@@ -64,30 +68,25 @@ const schema = (url: string, image: string) => ({ "@graph": [
         {days.map(day => <div><h2>{day.title}</h2><p>{day[lang]}{day.ref > 0 && <Refs refs={[day.ref]} />}</p>{!day.ref && <a class="from" href={day.url}>{day.source[lang]} ↗</a>}</div>)}</div>
     </section>
     <section class="story">
-      <div>
-        <h2>{t("History", "Історія")}</h2>
-        <ol class:list={["years", { plain: school.history.every(fact => !fact.year) }]}>
-          {school.history.map(fact => <li>{fact.year && <b>{span(fact)}</b>}<p>{fact.text}<Refs refs={fact.refs} /></p></li>)}
-        </ol>
-      </div>
-      <div>
-        <h2>{t("How it is made", "Як це роблять")}</h2>
-        <p>{school.technique.text}<Refs refs={school.technique.refs} /></p>
-      </div>
+      <h2>{t("History", "Історія")}</h2>
+      <ol class:list={["years", { plain: school.history.every(fact => !fact.year) }]}>
+        {school.history.map(fact => <li>{fact.year && <b>{span(fact)}</b>}<p>{fact.text}<Refs refs={fact.refs} /></p></li>)}
+      </ol>
     </section>
     <section class="colours wrap">
-      <div class="swatches">{school.palette.map(c => <i style={`background:${c}`}></i>)}</div>
+      <ul class="swatches">{school.palette.map(c => <li><i style={`background:${c}`}></i>{c}</li>)}</ul>
       <div class="words"><h2>{school.modern ? t("Colours", "Барви") : t("Traditional colours", "Традиційні барви")}</h2><p>{school.colors.text}<Refs refs={school.colors.refs} /></p></div>
     </section>
     <section class="motifs wrap">
       <h2>{t("What is in the pattern", "Що у візерунку")}</h2>
+      {drawn && <p class="drawn">{drawn}.</p>}
       <ol>
         {school.motifs.map((m, i) => (
           <li>
             <img loading="lazy" src={`${folder}${i + 1}.svg`} alt="" width="300" height="300">
             {m.name && <h3>{m.name}</h3>}
             <p>{m.description}{m.meaning && ` ${m.meaning}`}<Refs refs={m.refs} /></p>
-            <p class="origin"><b>{kinds[m.kind]}</b><a href={m.url}>{origin(m)} ↗</a></p>
+            <p class="origin">{!drawn && <b>{kinds[m.kind]}</b>}<a href={m.url}>{origin(m)} ↗</a></p>
           </li>
         ))}
       </ol>
