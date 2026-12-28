@@ -123,3 +123,54 @@ jobs:
       - uses: actions/configure-pages@v6.0.0
       - id: deployment
         uses: actions/deploy-pages@v5.0.1
+
+  announce:
+    needs: deploy
+    runs-on: ubuntu-24.04
+    permissions: {}
+    steps:
+      - name: Tell search engines about the new version through IndexNow
+        env:
+          SITE: https://vizerunok.managed-code.com/
+          KEY: 58179fd57919695169b497b4d6dc24bd
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.error, urllib.request
+          import xml.etree.ElementTree as ET
+          from urllib.parse import urlsplit
+
+          site, key = os.environ["SITE"], os.environ["KEY"]
+
+          def ask(url, body=None):
+              headers = {"User-Agent": "Vizerunok", "Content-Type": "application/json; charset=utf-8"}
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url, body, headers), timeout=30) as reply:
+                      return reply.status, reply.read()
+              except urllib.error.HTTPError as error:
+                  return error.code, error.read()
+              except OSError as error:
+                  return 0, str(error).encode()
+
+          # A new deployment needs a moment to reach every server.
+          for attempt in range(20):
+              status, text = ask(f"{site}{key}.txt")
+              if status == 200 and text.decode().strip() == key:
+                  break
+              time.sleep(15)
+          else:
+              raise SystemExit(f"The key file is not on the site: {status}")
+
+          status, text = ask(site + "sitemap.xml")
+          assert status == 200, status
+          pages = [e.text for e in ET.fromstring(text).iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+          assert pages and all(page.startswith(site) for page in pages)
+          body = json.dumps({"host": urlsplit(site).netloc, "key": key, "keyLocation": f"{site}{key}.txt", "urlList": pages}).encode()
+          for pause in (0, 20, 60):
+              time.sleep(pause)
+              status, text = ask("https://api.indexnow.org/indexnow", body)
+              print(f"IndexNow answered {status} for {len(pages)} pages {text.decode(errors='replace')[:300]}")
+              if status in (200, 202):
+                  break
+          else:
+              raise SystemExit("IndexNow did not accept the pages")
+          PY

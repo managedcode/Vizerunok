@@ -6,10 +6,20 @@ export const getStaticPaths = languages;
 const { lang } = Astro.props;
 const { t, brand, social, home } = edition(lang);
 const name = t("Terms of use", "Умови користування");
-const lead = t("What you may do with the patterns, what we answer for and what the site counts. In force from 28 December 2026.",
-  "Що можна робити з візерунками, за що ми відповідаємо і що рахує сайт. Діють від 28 грудня 2026 року.");
+const lead = t("What this project is, what you may do with the patterns and what the site counts. In force from 28 December 2026.",
+  "Що це за проєкт, що можна робити з візерунками і що рахує сайт. Діють від 28 грудня 2026 року.");
 const licence = repository + "/blob/main/LICENSE", issues = repository + "/issues";
 
+const project = [
+  [t("Open and non-commercial", "Відкритий і некомерційний"), t("Vizerunok is an open-source educational project about Ukrainian ornaments. It is not a commercial product. Managed Code runs it.",
+    "«Візерунок» — пізнавальний проєкт з відкритим кодом про українські орнаменти. Це не комерційний продукт. Веде його Managed Code."), [[repository, "GitHub"], ["https://managed-code.com", "Managed Code"]]],
+  [t("Facts from open sources", "Дані з відкритих джерел"), t("Everything we tell about the ornaments comes from open sources: museum catalogues, books, articles and websites. Every page links to them.",
+    "Усе, що ми розповідаємо про орнаменти, взято з відкритих джерел: музейних каталогів, книжок, статей і сайтів. Посилання на них є на кожній сторінці."), [[home + "sources/", t("All sources", "Усі джерела")], [home + "about/", t("How we check", "Як перевіряємо")]]],
+  [t("If you see a mistake", "Якщо бачиш неточність"), t("We check the facts but can still be wrong. Write to us on GitHub or suggest a change there, best of all with a source. We will check it and publish the correction on the site.",
+    "Ми перевіряємо факти, але можемо помилитися. Напиши нам на GitHub або запропонуй там зміну, найкраще разом із джерелом. Ми перевіримо й опублікуємо виправлення на сайті."), [[issues, t("Report a mistake", "Повідомити про неточність")]]],
+  [t("If you want something removed", "Якщо хочеш щось видалити"), t("If you do not like something here or want us to remove some information, write to us on GitHub, and we will sort it out.",
+    "Якщо тобі щось тут не подобається або ти хочеш, щоб ми прибрали якусь інформацію, напиши нам на GitHub, і ми все зробимо."), [[issues, t("Ask to remove", "Попросити видалити")]]],
+];
 const patterns = [
   [t("Take them and use them", "Бери й користуйся"), t("Everything you make here is free, for yourself or for business: a card, a shirt, a logo, a shop window. You do not have to ask us or name us, though we are glad when you do.",
     "Усе, що ти тут створюєш, безплатне і для себе, і для бізнесу: листівка, сорочка, логотип, вітрина. Питати дозволу чи згадувати нас не обов’язково, хоча нам приємно.")],
@@ -19,15 +29,12 @@ const patterns = [
     "Наші малюнки, тексти й код відкриті за ліцензією MIT. Якщо копіюєш сам проєкт, залиш у ньому текст ліцензії."), [[licence, t("Licence", "Ліцензія")]]],
   [t("Traditional ornaments", "Традиційні орнаменти"), t("They belong to the people who made them for generations. Nobody can own them, and neither do we.",
     "Вони належать людям, які творили їх поколіннями. Привласнити їх не може ніхто, і ми теж.")],
-  [t("Museum objects and books", "Музейні речі й книжки"), t("The site shows our own drawings. Photographs, books and articles behind the links belong to their museums, authors and publishers, who set their own rules.",
-    "На сайті показано наші власні малюнки. Світлини, книжки й статті за посиланнями належать музеям, авторам і видавцям, і правила там їхні.")],
+  [t("Museum objects and books", "Музейні речі й книжки"), t("The site shows our own drawings. Photographs, books and articles behind the links belong to their museums, authors and publishers, who set their own rules. Some museums limit commercial use of their photographs and charts, so check with the museum before you sell an exact copy of one object.",
+    "На сайті показано наші власні малюнки. Світлини, книжки й статті за посиланнями належать музеям, авторам і видавцям, і правила там їхні. Деякі музеї обмежують комерційне використання своїх світлин і схем, тож перш ніж продавати точну копію однієї речі, запитай музей.")],
   [t("Do not mislead", "Не вводь в оману"), t("Do not pass off a modern ornament or a pattern made from a name as an old one. Each page says which is which.",
     "Не видавай сучасний орнамент чи візерунок за іменем за старовинний. На кожній сторінці сказано, що є що.")],
 ];
 const site = [
-  [t("Who runs it", "Хто веде сайт"), t("Managed Code makes Vizerunok as an open project.", "«Візерунок» робить Managed Code як відкритий проєкт."), [["https://managed-code.com", "Managed Code"], [repository, "GitHub"]]],
-  [t("Mistakes happen", "Помилки трапляються"), t("We check every ornament against sources, but we can still be wrong. If you see a mistake, tell us and add a source.",
-    "Ми звіряємо кожен орнамент із джерелами, але можемо помилитися. Побачиш помилку — напиши нам і додай джерело."), [[issues, t("Report a mistake", "Повідомити про помилку")], [home + "about/", t("How we check", "Як перевіряємо")]]],
   [t("No guarantees", "Без гарантій"), t("The site is free and comes as it is. It may change, pause or lose a page, and as far as the law allows we are not liable for losses from using it.",
     "Сайт безплатний і працює таким, яким він є. Він може змінитися, зупинитися або втратити сторінку. Наскільки дозволяє закон, ми не відповідаємо за збитки від користування ним.")],
   [t("Do no harm", "Не шкодь"), t("Do not break the site, overload it or use it to deceive or humiliate people.", "Не ламай сайт, не перевантажуй його й не використовуй, щоб обманювати чи принижувати людей.")],
@@ -46,7 +53,7 @@ const privacy = [
   [t("Hosting", "Розміщення"), t("The site lives on GitHub Pages. GitHub records the IP addresses of visitors for security.",
     "Сайт розміщено на GitHub Pages. GitHub записує IP-адреси відвідувачів заради безпеки."), [["https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages", t("GitHub’s explanation", "Пояснення GitHub")]]],
 ];
-const parts: [string, string, any[]][] = [["patterns", t("Patterns", "Візерунки"), patterns], ["site", t("The site", "Сайт"), site], ["privacy", t("Your data", "Твої дані"), privacy]];
+const parts: [string, string, any[]][] = [["project", t("The project", "Проєкт"), project], ["patterns", t("Patterns", "Візерунки"), patterns], ["site", t("The site", "Сайт"), site], ["privacy", t("Your data", "Твої дані"), privacy]];
 const schema = (url: string, image: string) => ({ "@type": "WebPage", name, url, inLanguage: lang, image });
 ---
 <Page {lang} path="terms/" title={`${name} | ${brand}`} description={lead} social={social["terms/"]} {schema}>

@@ -9,3 +9,6 @@ public/*
 !public/favicon.txt
 !public/fonts/
 !public/shirt/
+
+# The key that proves to IndexNow that the site is ours
+!public/58179fd57919695169b497b4d6dc24bd.txt

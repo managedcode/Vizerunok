@@ -28,7 +28,7 @@ foreach (var edition in editions)
 }
 
 File.WriteAllText(Path.Combine(root, "favicon.svg"), Edition.Icon);
-urls.Save(Path.Combine(root, "sitemap.xml"));
+File.WriteAllText(Path.Combine(root, "sitemap.xml"), $"<?xml version=\"1.0\" encoding=\"utf-8\"?>\n{urls}\n");
 File.WriteAllText(Path.Combine(root, "robots.txt"), $"User-agent: *\nAllow: /\nSitemap: {url}sitemap.xml\n");
 
 XElement Alternate(string lang, string href) => new(xhtml + "link",
