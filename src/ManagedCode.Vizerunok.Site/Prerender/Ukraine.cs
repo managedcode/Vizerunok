@@ -83,6 +83,32 @@ internal static class Ukraine
         })];
     }
 
+    /// <summary>Moves buttons apart, and off the names of the oblasts, as little as needed.</summary>
+    internal static Point[] Spread(Point[] places, (Point At, double Half)[] names, double gap)
+    {
+        var spots = places.ToArray();
+        for (var round = 0; round < 200; round++)
+            for (var i = 0; i < spots.Length; i++)
+            {
+                for (var j = 0; j < spots.Length; j++)
+                {
+                    var far = Math.Sqrt(Distance(spots[i], spots[j]));
+                    if (i == j || far >= gap) continue;
+                    var (x, y) = far < .1 ? (1, 0) : ((spots[i].X - spots[j].X) / far, (spots[i].Y - spots[j].Y) / far);
+                    spots[i] = new(spots[i].X + x * (gap - far) / 4, spots[i].Y + y * (gap - far) / 4);
+                }
+
+                foreach (var (at, half) in names)
+                {
+                    var (x, y) = (spots[i].X - at.X, spots[i].Y - at.Y);
+                    var over = gap / 2 + 7 - Math.Abs(y);
+                    if (Math.Abs(x) < half + gap / 2 && over > 0) spots[i] = new(spots[i].X, spots[i].Y + (y < 0 ? -over : over) / 4);
+                }
+            }
+
+        return spots;
+    }
+
     private static int Nearest(Point[] centres, Point p)
     {
         var best = 0;

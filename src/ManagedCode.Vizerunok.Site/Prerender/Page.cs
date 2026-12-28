@@ -10,21 +10,15 @@ internal sealed partial class Edition
     private string Sources => $"{Repo}/blob/main/docs/Schools{T("", ".uk")}.md";
     private string Brand => T("Vizerunok", "Візерунок");
 
-    private string Count
+    private string Count => $"{schools.Count} {Plural(schools.Count, "ornaments", "орнамент", "орнаменти", "орнаментів")}";
+
+    private string Plural(int n, string english, string one, string few, string many) => T(english, (n % 100, n % 10) switch
     {
-        get
-        {
-            var n = schools.Count;
-            var word = (n % 100, n % 10) switch
-            {
-                ( >= 11 and <= 14, _) => "орнаментів",
-                (_, 1) => "орнамент",
-                (_, >= 2 and <= 4) => "орнаменти",
-                _ => "орнаментів",
-            };
-            return T($"{n} ornaments", $"{n} {word}");
-        }
-    }
+        ( >= 11 and <= 14, _) => many,
+        (_, 1) => one,
+        (_, >= 2 and <= 4) => few,
+        _ => many,
+    });
 
     private string[] HomeLines => language == PatternLanguage.English
         ? ["Ornaments", "of Ukraine"]
@@ -176,7 +170,7 @@ internal sealed partial class Edition
         return $$"""
             {"@context":"https://schema.org","@graph":[
               {"@type":"Article","headline":{{Json(title)}},"url":{{Json(page)}},"inLanguage":{{Json(Lang)}},
-               "image":{{Json(image)}},"description":{{Json(Summary(school, two: true))}},"citation":{{Json(school.Sources)}} },
+               "image":{{Json(image)}},"description":{{Json(Summary(school, two: true))}},"citation":{{Json(school.Data.Sources)}} },
               {"@type":"BreadcrumbList","itemListElement":{{Json(items)}} }
             ]}
             """;

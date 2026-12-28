@@ -49,14 +49,19 @@ function fragment({ schools, ...options }) {
 
 function picker(schools, select, open) {
   const buttons = [];
-  for (const card of document.querySelectorAll("#schools .card")) {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.value = card.dataset.school;
-    button.append(card.querySelector("img").cloneNode(), schools[button.value].title);
-    buttons.push(button);
+  for (const group of ["schools", "modern"]) {
+    const heading = document.createElement("h3"), shelf = document.createElement("div");
+    heading.textContent = document.querySelector("#" + group + " h2").textContent;
+    for (const card of document.querySelectorAll("#" + group + " .card")) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.value = card.dataset.school;
+      button.append(card.querySelector("img").cloneNode(), schools[button.value].title);
+      buttons.push(button);
+      shelf.append(button);
+    }
+    $("picker").append(heading, shelf);
   }
-  $("picker").append(...buttons);
   $("choose").onclick = () => open($("ornaments"));
   $("auto").onclick = () => select([]);
   return (selected, keys) => {
@@ -130,15 +135,8 @@ export async function start(lang, schools, syncLanguage, fail) {
   async function generate(o) {
     const { name, schools: keys, shape, style, figure, roundness, calm, theme, color,
       scheme, grid, variety, arrangement, harmony, ground } = o;
-    const create = chosen => call("Generate", name, chosen, shape, style, figure, roundness, calm, theme, color, uk,
+    const fields = await call("Generate", name, keys, shape, style, figure, roundness, calm, theme, color, uk,
       { scheme, grid, variety, arrangement, harmony, ground });
-    let fields = await create(keys);
-    // A name may lead to an ornament that the atlas does not show: the name then picks one that it does.
-    if (!Object.hasOwn(schools, fields[1])) {
-      const shown = Object.keys(schools);
-      const sum = [...name].reduce((hash, letter) => (hash * 31 + letter.codePointAt(0)) >>> 0, 7);
-      fields = await create([shown[sum % shown.length]]);
-    }
     const [svg, key, story] = fields;
     return { svg, key, story, results: fields.slice(3, 8), scheme: fields[8], grid: fields[9],
       variety: fields[10], arrangement: fields[11], keys: fields.slice(12) };

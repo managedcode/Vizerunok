@@ -1,4 +1,5 @@
 using System.Text;
+using System.Text.Json;
 using ManagedCode.Vizerunok;
 
 namespace Prerender;
@@ -18,7 +19,7 @@ internal sealed partial class Edition
     {
         const int tile = 78;
         var oblasts = Ukraine.Oblasts(language);
-        var groups = schools.Where(s => s.Located).GroupBy(s => Surrounding(Oblast(s.Data))).ToDictionary(g => g.Key, g => g.ToArray());
+        var groups = Historical.Where(s => Oblast(s.Data).Length > 0).GroupBy(s => Surrounding(Oblast(s.Data))).ToDictionary(g => g.Key, g => g.ToArray());
         var (defs, linen, patches, tags) = (new StringBuilder(), new StringBuilder(), new StringBuilder(), new StringBuilder());
         var cards = new Dictionary<string, object>(StringComparer.Ordinal);
         foreach (var oblast in oblasts.Where(o => Surrounding(o.Code) == o.Code))
@@ -44,23 +45,49 @@ internal sealed partial class Edition
                     $"<path fill=\"url(#cloth-{key})\" d=\"{patch.Path}{cities}\"/></a>");
                 cards.Add(key, new
                 {
-                    number = schools.IndexOf(school) + 1,
+                    kind = T("Historical ornament", "Історичний орнамент"),
                     title = data.Title.In(language),
                     craft = data.Craft.In(language),
                     place,
                     oblast = oblast.Full,
                     what = data.Usage.In(language) is { Length: > 0 } usage ? usage : data.Description.In(language),
-                    old = data.Evidence.Earliest?.Text.In(language),
+                    when = data.Evidence.Earliest?.Text.In(language),
                     tile = $"{home}schools/{key}.svg",
                 });
             }
+        }
+
+        var buttons = new StringBuilder();
+        var modern = Modern;
+        var spots = Ukraine.Spread([.. modern.Select(m => Ukraine.Project(m.Data.Longitude, m.Data.Latitude)).Select(p => new Ukraine.Point(p.X, p.Y))],
+            [.. oblasts.Where(o => Surrounding(o.Code) == o.Code).Select(o => (new Ukraine.Point(o.X, o.Y), o.Short.Length * 3.4))], 2 * Button + 8);
+        foreach (var (school, spot) in modern.Zip(spots))
+        {
+            var data = school.Data;
+            defs.Append($"<pattern id=\"cloth-{school.Key}\" patternUnits=\"userSpaceOnUse\" width=\"{2 * Button}\" height=\"{2 * Button}\" x=\"{spot.X - Button:0.#}\" y=\"{spot.Y - Button:0.#}\">" +
+                $"<image href=\"{home}schools/{school.Key}.svg\" width=\"{2 * Button}\" height=\"{2 * Button}\"/></pattern>");
+            buttons.Append($"<a class=\"button\" style=\"--i:{cards.Count}\" href=\"{home}schools/{school.Key}/\" data-school=\"{school.Key}\" aria-label=\"{H(data.Title.In(language))}\">" +
+                $"<path fill=\"url(#cloth-{school.Key})\" d=\"M{spot.X - Button:0.#} {spot.Y:0.#}a{Button} {Button} 0 1 1 {2 * Button} 0a{Button} {Button} 0 1 1 {-2 * Button} 0Z\"/>" +
+                $"<circle cx=\"{spot.X:0.#}\" cy=\"{spot.Y:0.#}\" r=\"{Button - 1}\"/></a>");
+            cards.Add(school.Key, new
+            {
+                kind = T("Modern ornament", "Сучасний орнамент"),
+                title = data.Title.In(language),
+                craft = data.Craft.In(language),
+                place = data.Place.In(language),
+                oblast = data.Oblast.In(language),
+                what = data.Description.In(language),
+                author = $"{data.Evidence.Author!.In(language)}, {data.Evidence.Created}",
+                tile = $"{home}schools/{school.Key}.svg",
+            });
         }
 
         var words = new
         {
             what = T("What it is", "Що це"),
             where = T("Where from", "Звідки"),
-            old = T("Since when", "Відколи"),
+            when = T("Since when", "Відколи"),
+            author = T("Author and year", "Автор і рік"),
             open = T("Read the story", "Читати історію"),
             close = T("Close", "Закрити"),
             none = T("Still plain canvas", "Поки чиста канва"),
@@ -80,6 +107,7 @@ internal sealed partial class Edition
                 <g class="linen">{linen}</g>
                 <g class="patches">{patches}</g>
                 <path class="seam" d="{Ukraine.Seams}"/>
+                <g class="buttons">{buttons}</g>
                 <g class="lift" aria-hidden="true"></g>
                 <g class="tags" aria-hidden="true">{tags}</g>
               </svg>
@@ -91,29 +119,64 @@ internal sealed partial class Edition
     private string Hub() => $"""
         <section class="hero small">
           <h1>{HubTitle}</h1>
-          <div class="hero-text"><p>{HubLead}</p></div>
+          <div class="hero-text"><p>{HubLead}</p>{Legend()}</div>
           {Map("../")}
         </section>
         {Atlas(true)}
         """;
 
+    // The size of the sewn buttons that mark modern ornaments on the map.
+    private const double Button = 21;
+
+    private Tradition[] Historical => [.. schools.Where(s => !s.Modern)];
+    private Tradition[] Modern => [.. schools.Where(s => s.Modern)];
+
+    /// <summary>Two groups: patches with evidence from before 1950, and new work with its author and year.</summary>
     private string Atlas(bool hub)
     {
         var home = hub ? "../" : "";
-        var heading = hub ? "" : $"<h2>{T("All ornaments", "Усі орнаменти")}</h2>";
         return $"""
             <section id="schools"><div class="wrap">
-              {heading}
-              <div class="cards mosaic">{string.Concat(schools.Select(s => Card(s, home)))}</div>
+              <div class="group-top"><h2>{T("Historical", "Історичні")}</h2>
+              <p>{T("People made them on shirts, towels, carpets, bowls and eggs, and there is evidence from before 1950. Each page names the museum or the book.",
+                "Їх робили на сорочках, рушниках, килимах, мисках і писанках, і на це є докази до 1950 року. Музей або книжку вказано на сторінці кожного.")}</p></div>
+              <div class="cards mosaic">{string.Concat(Historical.Select(s => Card(s, home)))}</div>
+            </div></section>
+            <section id="modern"><div class="wrap">
+              <div class="group-top"><h2>{T("Modern", "Сучасні")}</h2>
+              <p>{T("New drawings that grow from Ukrainian places, plants and painting schools. Each has an author, a year and a reason.",
+                "Нові малюнки, що виросли з українських місць, рослин і шкіл розпису. Кожен має автора, рік і пояснення.")}</p></div>
+              <div class="cards round">{string.Concat(Modern.Select(s => Card(s, home)))}</div>
+              {(hub ? Authors() : "")}
             </div></section>
             """;
     }
+
+    /// <summary>Artists whose work is protected: we name them and link to them, and draw nothing after them.</summary>
+    private string Authors()
+    {
+        using var file = JsonDocument.Parse(File.ReadAllText("Prerender/authors.json"));
+        string Text(JsonElement of, string field) => H(of.GetProperty(field)[language == PatternLanguage.English ? 0 : 1].GetString()!);
+        var people = file.RootElement.EnumerateArray().Select(a => $"""
+            <li><a href="{H(a.GetProperty("url").GetString()!)}">{Text(a, "name")} ↗</a><span>{Text(a, "place")}</span><p>{Text(a, "work")}</p></li>
+            """);
+        return $"""
+            <div class="authors"><h3>{T("Authors worth knowing", "Автори, яких варто знати")}</h3>
+            <p>{T("Their ornaments are protected by copyright, so we do not redraw them. Follow the links to see the works.",
+                "Їхні орнаменти захищає авторське право, тож ми їх не перемальовуємо. Роботи дивися за посиланнями.")}</p>
+            <ul>{string.Concat(people)}</ul></div>
+            """;
+    }
+
+    private string Credit(Tradition school) => school.Modern
+        ? $"{T("Modern ornament", "Сучасний орнамент")}. {school.Data.Evidence.Author!.In(language)}, {school.Data.Evidence.Created}"
+        : T("Historical ornament", "Історичний орнамент");
 
     private string Card(Tradition school, string home) => $"""
         <a class="card" data-school="{school.Key}" data-land="{school.Land}" href="{home}schools/{school.Key}/">
           <span class="cloth"><img loading="lazy" src="{home}schools/{school.Key}.svg" alt="" width="180" height="180"></span>
           <strong>{H(school.Data.Title.In(language))}</strong>
-          <span class="where">{H(school.Data.Place.In(language))}</span>
+          <span class="where">{H(school.Modern ? $"{school.Data.Evidence.Author!.In(language)}, {school.Data.Evidence.Created}. {school.Data.Oblast.In(language)}" : school.Data.Place.In(language))}</span>
         </a>
         """;
 
@@ -129,40 +192,32 @@ internal sealed partial class Edition
         // One list of sources: the bibliography first, then the pages that only the site cites.
         var pages = data.Bibliography.Select(s => (s.Url, Title: string.Join(". ", new[] { s.Author, s.Title }.Where(t => !string.IsNullOrEmpty(t)).Distinct()) +
                 (s.Year is { } year ? $", {year}" : ""), Kind: KindName(s.Kind), Note: s.Supports.In(language))).ToList();
-        foreach (var uri in school.Sources.Where(uri => pages.TrueForAll(p => p.Url != uri)))
-            pages.Add((uri, SourceName(uri), PageKind(uri), ""));
         string Marks(IEnumerable<int> numbers) =>
             string.Concat(numbers.Where(n => n > 0).Distinct().Order().Select(n => $"<sup><a href=\"#ref-{n}\">{n}</a></sup>"));
         string Ids(IEnumerable<string> ids) => Marks(ids.Select(id => data.Bibliography.ToList().FindIndex(s => s.Id == id) + 1));
         string Cite(string field) => Ids(data.Citations.GetValueOrDefault(field, []));
-        string Pages(int[] references) => Marks(references.Select(n => pages.FindIndex(p => p.Url == school.Sources[n - 1]) + 1));
 
         var history = data.History.Select(fact => $"""
             <li>{(fact.Year is { } year ? $"<b>{(year < 0 ? T($"{-year} BC", $"{-year} до н. е.") : year)}</b>" : "")}<p>{H(fact.Text.In(language))}{Ids(fact.Sources)}</p></li>
             """);
-        // A sketch helps only when every motif on the page has one of its own.
-        var sketches = school.Motifs.Select(m => Sketch.Draw(m.Symbol)).ToArray();
-        var drawn = sketches.Distinct(StringComparer.Ordinal).Count() == sketches.Length;
-        var motifs = school.Motifs.Select((m, i) => $"""
-            <div class="motif">
-              {(drawn ? sketches[i] : "")}
-              <h3>{H(m.Name)}</h3><p>{H(m.Description)}{Pages(m.References)}</p>
-            </div>
+        var motifs = data.Motifs.Select((m, i) => $"""
+            <li>
+              <img loading="lazy" src="{folder}{i + 1}.svg" alt="" width="300" height="300">
+              {(m.Name is { } name ? $"<h3>{H(name.In(language))}</h3>" : "")}<p>{H(m.Description.In(language))}</p>
+              <a href="{H(m.Provenance.Url.AbsoluteUri)}">{H(Origin(m))} ↗</a>
+            </li>
             """);
-        var objects = data.Motifs.Where(m => m.Provenance.Museum is not null).DistinctBy(m => m.Provenance.Url).Select(m => $"""
-            <li><a href="{H(m.Provenance.Url.AbsoluteUri)}">{H(string.Join(", ", new[] { m.Provenance.Museum, m.Provenance.Inventory, m.Provenance.Date?.In(language) }.Where(t => !string.IsNullOrEmpty(t))))} ↗</a></li>
-            """).ToArray();
         var links = pages.Select((page, i) => $"""
             <li id="ref-{i + 1}"><a href="{H(page.Url.AbsoluteUri)}">{H(page.Title)} ↗</a><span>{H(page.Kind)}{(page.Note.Length > 0 ? $". {H(page.Note)}" : "")}</span></li>
             """);
         double Far(Tradition other) => Math.Pow((other.Data.Longitude - data.Longitude) * .66, 2) + Math.Pow(other.Data.Latitude - data.Latitude, 2);
-        var neighbours = schools.Where(s => s != school).OrderBy(Far).Take(4);
+        var neighbours = schools.Where(s => s != school && s.Modern == school.Modern).OrderBy(Far).Take(4);
         var since = data.Evidence.Earliest;
         return $"""
             <article>
-              <section class="story-top">
+              <section class="story-top{(school.Modern ? " new" : "")}">
                 <div>
-                  <p class="where">{H(school.Data.Craft.In(language))}, {H(school.Data.Region.In(language))}</p>
+                  <p class="where"><b>{(school.Modern ? T("Modern ornament", "Сучасний орнамент") : T("Historical ornament", "Історичний орнамент"))}</b> {H(data.Craft.In(language))}, {H(data.Region.In(language))}</p>
                   <h1>{title}</h1>
                   <p class="lead">{H(data.Description.In(language))}{Cite("description")}</p>
                 </div>
@@ -170,27 +225,29 @@ internal sealed partial class Edition
               </section>
               <section class="facts">
                 <div><h2>{T("Where from", "Звідки")}</h2><p>{H(data.Place.In(language))}{Cite("place")}</p></div>
-                <div><h2>{T("What it adorned", "Що прикрашали")}</h2><p>{H(data.Usage.In(language))}{Cite("usage")}</p></div>
+                <div><h2>{(school.Modern ? T("Where to use it", "Де застосувати") : T("What it adorned", "Що прикрашали"))}</h2><p>{H(data.Usage.In(language))}{Cite("usage")}</p></div>
                 {(since is null ? "" : $"<div><h2>{T("Oldest evidence", "Найдавніший доказ")}</h2><p>{H(since.Text.In(language))}{Ids(since.Sources)}</p></div>")}
+                {(data.Evidence.Author is not { } author ? "" : $"<div><h2>{T("Author and year", "Автор і рік")}</h2><p>{H(author.In(language))}, {data.Evidence.Created}{Cite("author")}</p></div>")}
+                {(data.Evidence.Basis is not { } basis ? "" : $"<div><h2>{T("What it grew from", "З чого виріс")}</h2><p>{H(basis.In(language))}{Cite("basis")}</p></div>")}
               </section>
               <section class="story">
                 <div>
                   <h2>{T("History", "Історія")}</h2>
-                  <ol class="years">{string.Concat(history)}</ol>
+                  <ol class="years{(data.History.All(fact => fact.Year is null) ? " plain" : "")}">{string.Concat(history)}</ol>
                 </div>
                 <div>
                   <h2>{T("How it is made", "Як це роблять")}</h2>
                   <p>{H(data.Technique.In(language))}{Cite("technique")}</p>
-                  {(school.Located ? $"<div class=\"locator\">{Ukraine.Locator(language, Oblast(data))}</div>" : "")}
+                  {(Oblast(data).Length > 0 ? $"<div class=\"locator\">{Ukraine.Locator(language, Oblast(data))}</div>" : "")}
                 </div>
               </section>
               <section class="colours">
                 <div class="swatches">{string.Concat(school.Palette.Distinct().Select(c => $"<i style=\"background:{c}\"></i>"))}</div>
-                <div class="wrap"><h2>{T("Traditional colours", "Традиційні барви")}</h2><p>{H(data.Colors.In(language))}{Cite("colors")}</p></div>
+                <div class="wrap"><h2>{(school.Modern ? T("Colours", "Барви") : T("Traditional colours", "Традиційні барви"))}</h2><p>{H(data.Colors.In(language))}{Cite("colors")}</p></div>
               </section>
               <section class="motifs wrap">
                 <h2>{T("What is in the pattern", "Що у візерунку")}</h2>
-                <div>{string.Concat(motifs)}</div>
+                <ol>{string.Concat(motifs)}</ol>
               </section>
               <section class="try">
                 <h2>{T("Make your own from this ornament", "Збери свій візерунок із цього орнаменту")}</h2>
@@ -198,11 +255,10 @@ internal sealed partial class Edition
               </section>
               <section class="proof wrap">
                 <div><h2>{T("Sources", "Джерела")}</h2>
-                <p>{T("The sources describe the craft, its motifs and colours. The drawing is ours: we compose it from those motifs.",
-                    "Джерела описують ремесло, його мотиви й барви. Малюнок наш: ми складаємо його з цих мотивів.")}</p>
+                <p>{(data.Evidence.Rights is { } rights ? H(rights.In(language)) : T("The sources describe the craft, its motifs and colours. The drawing is ours: we compose it from those motifs.",
+                    "Джерела описують ремесло, його мотиви й барви. Малюнок наш: ми складаємо його з цих мотивів."))}</p>
                 <p><a href="{folder}cover.svg" download>{T("Download the picture", "Завантажити малюнок")}</a> <a href="{folder}cover.txt" download>{T("Text about it", "Текст про нього")}</a></p></div>
                 <ol class="sources">{string.Concat(links)}</ol>
-                {(objects.Length == 0 ? "" : $"<h3>{T("Museum objects", "Музейні речі")}</h3><ul class=\"sources\">{string.Concat(objects)}</ul>")}
               </section>
             </article>
             <section class="near-by wrap">
@@ -216,6 +272,19 @@ internal sealed partial class Edition
             """;
     }
 
+    /// <summary>The object behind a drawing, or an honest word that the drawing is ours.</summary>
+    private string Origin(PatternMotif motif)
+    {
+        var from = motif.Provenance;
+        var place = string.Join(", ", new[] { from.Museum ?? from.Publication, from.Inventory ?? from.Plate, from.Date?.In(language) }.Where(t => !string.IsNullOrEmpty(t)));
+        return from.Kind switch
+        {
+            "transcription" => T("Copied from: ", "Перемальовано з: ") + place,
+            "original" => T("Drawn for Vizerunok. What it shows", "Намальовано для Візерунка. Що тут зображено"),
+            _ => T("Our drawing after a description", "Наш малюнок за описом") + (place.Length > 0 ? $": {place}" : ""),
+        };
+    }
+
     private string KindName(SourceKind kind) => kind switch
     {
         ManagedCode.Vizerunok.SourceKind.Museum => T("Museum", "Музей"),
@@ -226,41 +295,5 @@ internal sealed partial class Edition
         ManagedCode.Vizerunok.SourceKind.News => T("News", "Новини"),
         ManagedCode.Vizerunok.SourceKind.Website => T("Website", "Сайт"),
         _ => T("Article", "Стаття"),
-    };
-
-    private string PageKind(Uri uri) => uri.Host switch
-    {
-        "uk.wikipedia.org" or "en.wikipedia.org" or "www.encyclopediaofukraine.com" or "esu.com.ua" => T("Encyclopedia", "Енциклопедія"),
-        "mcip.gov.ua" or "ich.unesco.org" => T("Heritage register", "Реєстр спадщини"),
-        "kyiv.ua.museum-digital.org" or "museum.kh.ua" or "opishne-museum.gov.ua" or "honchar.org.ua" or "lemkovillage.org.ua" or "choim.org" => T("Museum", "Музей"),
-        "mincult.gov.ua" or "mininfra.gov.ua" or "culture.te.gov.ua" or "www.kmu.gov.ua" => T("Official publication", "Офіційна публікація"),
-        _ when uri.AbsolutePath.EndsWith(".pdf", StringComparison.OrdinalIgnoreCase) => T("Publication (PDF)", "Публікація (PDF)"),
-        _ => T("Article", "Стаття"),
-    };
-
-    private string SourceName(Uri uri) => uri.Host switch
-    {
-        "uk.wikipedia.org" => T("Ukrainian Wikipedia", "Українська Вікіпедія"),
-        "en.wikipedia.org" => T("English Wikipedia", "Англійська Вікіпедія"),
-        "ich.unesco.org" => T("UNESCO", "ЮНЕСКО"),
-        "www.encyclopediaofukraine.com" => T("Encyclopedia of Ukraine", "Енциклопедія України"),
-        "mcip.gov.ua" => T("National inventory", "Національний перелік"),
-        "www.ukrinform.ua" => T("Ukrinform", "Укрінформ"),
-        "www.radiosvoboda.org" => T("Radio Liberty", "Радіо Свобода"),
-        "www.inst-ukr.lviv.ua" => T("Y. Yakovyshyna, 2012", "Я. Яковишина, 2012"),
-        "crees.ku.edu" => T("University of Kansas", "Канзаський університет"),
-        "nz.lviv.ua" => T("Ethnology Notebooks", "Народознавчі зошити"),
-        "isp.pano.pl.ua" => T("T. Shnurenko, 2018", "Т. Шнуренко, 2018"),
-        "pednauki.pnpu.edu.ua" => T("Pedagogical Sciences", "Педагогічні науки"),
-        "er.knutd.edu.ua" => T("KNUTD, 2018", "КНУТД, 2018"),
-        "dspace.vspu.edu.ua" => T("VSPU repository", "Репозитарій ВДПУ"),
-        "eprints.oa.edu.ua" => T("N. Bendiuk", "Н. Бендюк"),
-        "api.sopw.openform.pl" => "Studia Ucrainica Varsoviensia",
-        "www.ukrainer.net" => "Ukraïner",
-        "www.ornek-crimea.com" => T("What is Ornek?", "Що таке орнек?"),
-        "kyiv.ua.museum-digital.org" => T("Kosmach shirt", "Космацька сорочка"),
-        "epub.chnpu.edu.ua" => T("Chernihiv embroidery, 2021", "Вишивка Чернігівщини, 2021"),
-        "svr.pnu.edu.ua" => T("Dissertation", "Дисертація"),
-        _ => uri.Host.Replace("www.", "", StringComparison.Ordinal),
     };
 }

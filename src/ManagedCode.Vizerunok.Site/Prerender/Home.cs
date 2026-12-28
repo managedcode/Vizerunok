@@ -10,9 +10,10 @@ internal sealed partial class Edition
         <section class="hero">
           <h1>{string.Join(' ', HomeLines)}</h1>
           <div class="hero-text">
-            <p>{T($"{schools.Count} ornaments that people embroidered, wove, painted and carved. Each has its own patch on the map, its story and its sources.",
-            $"{Count}, які люди вишивали, ткали, малювали й різьбили. У кожного свій клапоть на мапі, своя історія та джерела.")}</p>
+            <p>{T("People embroidered them, wove, painted and carved them. Choose a piece of the map and read where the ornament comes from.",
+            "Їх вишивали, ткали, малювали й різьбили. Обери клапоть на мапі та прочитай, звідки взявся орнамент.")}</p>
             <a class="solid construct" href="#editor">{T("Make your own", "Зібрати свій")} <span aria-hidden="true">↓</span></a>
+            {Legend()}
           </div>
           {Map("")}
         </section>
@@ -22,6 +23,13 @@ internal sealed partial class Edition
         {Atlas(false)}
         {Questions()}
         <script id="names" type="application/json">{Json(names)}</script>
+        """;
+
+    private string Legend() => $"""
+        <ul class="legend">
+          <li><a href="#schools"><i class="scrap"></i><span><b>{Historical.Length} {Plural(Historical.Length, "historical", "історичний", "історичні", "історичних")}</b> {T("with evidence from before 1950", "з доказами до 1950 року")}</span></a></li>
+          <li><a href="#modern"><i class="stud"></i><span><b>{Modern.Length} {Plural(Modern.Length, "modern", "сучасний", "сучасні", "сучасних")}</b> {T("with author and year", "з автором і роком")}</span></a></li>
+        </ul>
         """;
 
     private string Maker() => $"""

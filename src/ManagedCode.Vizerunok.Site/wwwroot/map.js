@@ -47,12 +47,12 @@ export function connectMap(map) {
 
   function ornament(key, href) {
     const data = cards[key];
-    const cloth = element("div", "cloth", element("span", "number", "№ " + data.number));
+    const cloth = element("div", "cloth", element("span", "kind", data.kind));
     cloth.style.backgroundImage = 'url("' + data.tile + '")';
     const link = element("a", "go", words.open, element("span", "", "→"));
     link.href = href;
     const text = element("div", "text", element("h3", "", data.title), row(words.what, data.what), row(words.where, data.place));
-    if (data.old) text.append(row(words.old, data.old));
+    for (const key of ["when", "author"]) if (data[key]) text.append(row(words[key], data[key]));
     text.append(link);
     return [cloth, text];
   }
@@ -99,7 +99,7 @@ export function connectMap(map) {
     if (now) close(); else timer = setTimeout(close, 260);
   }
 
-  for (const target of svg.querySelectorAll(".patch, .linen path")) {
+  for (const target of svg.querySelectorAll(".patch, .linen path, .button")) {
     target.addEventListener("pointerdown", event => { touch = event.pointerType !== "mouse"; });
     target.addEventListener("pointerenter", event => { if (event.pointerType === "mouse" && !pinned) show(target); });
     target.addEventListener("pointerleave", event => { if (event.pointerType === "mouse" && !pinned) hide(); });
@@ -115,7 +115,7 @@ export function connectMap(map) {
   card.onpointerenter = () => clearTimeout(timer);
   card.onpointerleave = event => { if (event.pointerType === "mouse" && !pinned) hide(); };
   document.addEventListener("pointerdown", event => {
-    if (shown && !card.contains(event.target) && !event.target.closest?.(".patch, .linen path")) hide(true);
+    if (shown && !card.contains(event.target) && !event.target.closest?.(".patch, .linen path, .button")) hide(true);
   });
   document.addEventListener("keydown", event => {
     touch = false;

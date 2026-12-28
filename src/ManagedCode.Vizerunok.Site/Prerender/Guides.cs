@@ -49,16 +49,17 @@ internal sealed partial class Edition
         var facts = schools.Select(s => $"""
             ## {s.Data.Title.In(language)} ({s.Key})
 
+            {Credit(s)}
             {s.Data.Place.In(language)} ({s.Data.Latitude}, {s.Data.Longitude})
             {s.Data.Story.In(language)}
             {s.Data.Technique.In(language)}
             {s.Data.Colors.In(language)}
 
             {T("Motifs", "Мотиви")}
-            {string.Join('\n', s.Motifs.Select(m => $"- {m.Name} — {m.Description}"))}
+            {string.Join('\n', s.Data.Motifs.Select(m => $"- {(m.Name is { } name ? $"{name.In(language)} — " : "")}{m.Description.In(language)}"))}
 
             {T("Sources", "Джерела")}
-            {string.Join('\n', s.Sources.Select(uri => $"- {SourceName(uri)} — {uri.AbsoluteUri}"))}
+            {string.Join('\n', s.Data.Bibliography.Select(b => $"- {b.Title} — {b.Url.AbsoluteUri}"))}
             """);
         Write("llms-full.txt", $"# {HubTitle}\n\n{interpretation}\n\n{string.Join("\n\n", facts)}\n");
     }
