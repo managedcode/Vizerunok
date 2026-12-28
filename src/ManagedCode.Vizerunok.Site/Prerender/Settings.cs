@@ -33,7 +33,7 @@ internal sealed partial class Edition
         <dialog id="{id}" class="bench" aria-labelledby="{id}-title">
           <div class="bench-view"><canvas class="live" width="900" height="900" aria-hidden="true"></canvas></div>
           <div class="bench-body">
-            <h2 id="{id}-title">{title}</h2>
+            <h2 id="{id}-title" tabindex="-1">{title}</h2>
             <p>{lead}</p>
             {body}
           </div>
@@ -113,7 +113,7 @@ internal sealed partial class Edition
 
     private string Share() => $"""
         <dialog id="share" class="share" aria-labelledby="share-title">
-          <h2 id="share-title">{T("A card to share", "Картка, щоб поділитися")}</h2>
+          <h2 id="share-title" tabindex="-1">{T("A card to share", "Картка, щоб поділитися")}</h2>
           <div class="tabs">
             {Radio("size", "wide", T("Post", "Допис"))}{Radio("size", "post", T("Portrait", "Вертикальна"))}{Radio("size", "story", T("Story", "Сторіс"))}
           </div>

@@ -96,6 +96,7 @@ function windows(remember, restore) {
       before = remember();
       dialog.returnValue = "";
       dialog.showModal();
+      dialog.querySelector("h2").focus();
       dialog.querySelector(".bench-body").scrollTop = 0;
       copy(dialog);
     },

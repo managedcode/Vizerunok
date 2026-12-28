@@ -33,18 +33,31 @@ export function shareCards() {
     }
     const edge = wide ? 54 : 84;
     const size = wide ? h - edge * 2 : w - edge * 2;
-    const scale = size / Math.max(picture.width, picture.height);
+    // A white hem with pinked edges keeps a dark pattern apart from its dark shadow.
+    const tooth = wide ? 13 : 20, hem = tooth + 4;
+    const scale = (size - hem * 2) / Math.max(picture.width, picture.height);
     const width = picture.width * scale, height = picture.height * scale;
-    const left = wide ? w - edge - size + (size - width) / 2 : edge + (size - width) / 2;
+    const left = (wide ? w - edge - size : edge) + (size - width) / 2;
     const top = wide ? edge + (size - height) / 2 : (h - 1350) / 2 + edge + (size - height) / 2;
-    ctx.fillStyle = ink;
-    ctx.fillRect(left - 16, top + 18, width, height);
+    function cloth(color, x, y) {
+      const across = width + hem * 2, down = height + hem * 2;
+      const teeth = Math.round(across / tooth / 2), step = across / teeth;
+      ctx.beginPath();
+      ctx.moveTo(x, y + tooth);
+      for (let i = 0; i < teeth; i++) { ctx.lineTo(x + step * (i + .5), y); ctx.lineTo(x + step * (i + 1), y + tooth); }
+      ctx.lineTo(x + across, y + down - tooth);
+      for (let i = teeth; i > 0; i--) { ctx.lineTo(x + step * (i - .5), y + down); ctx.lineTo(x + step * (i - 1), y + down - tooth); }
+      ctx.fillStyle = color;
+      ctx.fill();
+    }
+    cloth(ink, left - hem - 16, top - hem + 18);
+    cloth("white", left - hem, top - hem);
     ctx.drawImage(picture, left, top, width, height);
     const measure = wide ? w - size - edge * 3 : size;
     const base = wide ? 300 : (h - 1350) / 2 + edge + size + 170;
-    text(name, edge - 4, base, measure, wide ? 170 : 210);
-    title.split(" + ").forEach((line, i) => text(line, edge, base + (wide ? 58 : 76) + i * (wide ? 38 : 50), measure, wide ? 32 : 42, true));
-    text("vizerunok.managed-code.com", edge, wide ? h - edge : h - edge + 14, measure, wide ? 25 : 34, true);
+    text(name, edge - 4, base, measure, wide ? 170 : 160);
+    (wide ? title.split(" + ") : [title]).forEach((line, i) => text(line, edge, base + (wide ? 58 : 64) + i * 38, measure, wide ? 32 : 40, true));
+    text("vizerunok.managed-code.com", edge, wide ? h - edge : h - edge + 14, measure, wide ? 25 : 30, true);
     const blob = await new Promise(resolve => canvas.toBlob(resolve));
     if (version !== id || !blob) return;
     file = new File([blob], "vizerunok-" + w + "x" + h + ".png", { type: blob.type });
@@ -67,6 +80,7 @@ export function shareCards() {
   return details => {
     card = details;
     dialog.showModal();
+    dialog.querySelector("h2").focus();
     draw();
   };
 }
