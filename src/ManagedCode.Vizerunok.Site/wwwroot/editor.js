@@ -151,6 +151,7 @@ export async function start(lang, schools, syncLanguage, fail) {
     const canvas = await render(result.svg, title + ", " + o.name);
     if (id !== version) return;
     drawing = { ...result, options: o, title, canvas };
+    document.dispatchEvent(new Event("pattern"));
     show(drawing);
     choose(options.schools, drawing.keys);
     palette.update(o, schools[drawing.key].palette);
@@ -209,6 +210,8 @@ export async function start(lang, schools, syncLanguage, fail) {
   return {
     generate: args => generate({ ...defaults, ...args, schools: args.schools || (args.school ? [args.school] : []) }),
     call,
+    repeat: generate,
+    drawing: () => drawing,
     async open(params) {
       if (params) {
         const parsed = read(params, schools);

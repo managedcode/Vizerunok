@@ -55,18 +55,19 @@ footer :focus-visible { outline-color:white }
 
 /* Colour fields meet in stitches, not along a line */
 .maker,#schools,.faq,footer,.facts,.try { position:relative; --step:clamp(12px,1.5vw,22px) }
-.maker::before,#schools::before,.faq::before,footer::before,.facts::before,.try::before { content:""; position:absolute; left:0; right:0; bottom:calc(100% - 1px); height:calc(var(--step)*2 + 1px); pointer-events:none; background:
+.maker::before,#shirt::before,#schools::before,.faq::before,footer::before,.facts::before,.try::before { content:""; position:absolute; left:0; right:0; bottom:calc(100% - 1px); height:calc(var(--step)*2 + 1px); pointer-events:none; background:
   repeating-linear-gradient(90deg,var(--field) 0 calc(var(--step)*3),#0000 0 calc(var(--step)*4)) 0 100%/100% calc(var(--step) + 1px) no-repeat,
   repeating-linear-gradient(90deg,#0000 0 var(--step),var(--field) 0 calc(var(--step)*2),#0000 0 calc(var(--step)*4)) 0 0/100% calc(var(--step) + 1px) no-repeat }
 .maker,.facts { --field:var(--blue) }
 #schools { --field:var(--sky) }
-.faq,.try { --field:var(--yellow) }
+.try { --field:var(--yellow) }
+.faq { --field:var(--pink) }
 footer { --field:var(--red) }
 .hero.small+#schools::before { content:none }
 
 /* The map is the first screen */
 .hero { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:clamp(20px,2.4vw,48px); padding:clamp(16px,2vw,34px) var(--gut) clamp(52px,5vw,80px); background:var(--pink) }
-.hero h1 { grid-column:1/-1; position:relative; z-index:2; font-size:min(9.7vw,220px); line-height:.86; letter-spacing:-.055em; white-space:nowrap; pointer-events:none }
+.hero h1 { grid-column:1/-1; position:relative; z-index:2; font-size:min(9.6vw,220px); line-height:.86; letter-spacing:-.057em; white-space:nowrap; pointer-events:none }
 .hero.small h1 { font-size:min(5.7vw,132px) }
 .hero-text { position:relative; z-index:2; padding-top:clamp(20px,3.4vw,60px); max-width:390px }
 .hero-text p { font:500 clamp(17px,1.45vw,23px)/1.32 var(--text) }
@@ -225,6 +226,24 @@ legend { padding:0; margin:0 0 12px; font:900 23px/1.05 var(--display); letter-s
 #card { margin:0 auto 24px; max-height:52dvh; width:auto }
 .share .bench-foot { position:sticky; bottom:0; margin-inline:-32px }
 
+/* The shirt */
+#shirt { position:relative; --step:clamp(12px,1.5vw,22px); --field:var(--yellow); display:grid; grid-template-columns:minmax(0,5.6fr) minmax(0,8fr); align-items:center; background:var(--yellow); overflow-x:clip }
+.fitting { padding:var(--gap) 0 var(--gap) var(--gut); z-index:1 }
+.fitting h2 { font-size:clamp(44px,5.5vw,108px) }
+.fitting p { margin-top:24px; max-width:24em; font:500 clamp(17px,1.45vw,23px)/1.35 var(--text) }
+.fitting .tabs { margin:26px 0 0 }
+.fitting .tabs+.tabs { margin-top:10px }
+.fitting .tabs label span { background:white }
+.fitting .tabs label:hover span { background:var(--pink) }
+.fitting .tabs label input:checked+span { background:var(--ink) }
+#shirt canvas { width:100%; height:min(calc(100svh - var(--bar)),1000px); max-width:none; cursor:grab; touch-action:pan-y; opacity:0; transition:opacity .5s }
+#shirt[data-ready] canvas { opacity:1 }
+#shirt canvas:active { cursor:grabbing }
+.sorry { display:none; padding:40px var(--gut); font-weight:600 }
+#shirt[data-failed] canvas { display:none }
+#shirt[data-failed] .sorry { display:block }
+.hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+
 /* Why this one */
 #passport { padding-block:var(--gap) clamp(32px,4vw,64px) }
 #passport>div { display:grid; grid-template-columns:5fr 7fr; gap:14px clamp(24px,4vw,80px) }
@@ -317,7 +336,7 @@ sup a { padding:0 .14em; text-decoration:none; color:var(--red); font-weight:700
 .turn a { flex:1; min-height:clamp(84px,9vw,150px); padding:0 var(--gut); color:white; background:var(--ink) }
 .turn a+a { justify-content:flex-end; text-align:right; background:var(--blue) }
 
-.faq { padding-block:var(--gap); background:var(--yellow) }
+.faq { padding-block:var(--gap); background:var(--pink) }
 .faq dl { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:36px clamp(24px,3vw,56px); margin-top:clamp(32px,4vw,64px) }
 .faq dt { font:700 clamp(22px,1.8vw,30px)/1.05 var(--display); letter-spacing:-.02em }
 .faq dd { margin-top:10px; max-width:52ch }
@@ -347,6 +366,9 @@ sup a { padding:0 .14em; text-decoration:none; color:var(--red); font-weight:700
   .bench-body { padding:20px var(--gut) }
   .bench-foot { padding:12px var(--gut) }
   .bench-foot .solid,.bench-foot .quiet { padding:0 18px; flex:1; max-width:none }
+  #shirt { grid-template-columns:1fr }
+  .fitting { padding:var(--gap) var(--gut) 0 }
+  #shirt canvas { height:min(118vw,78svh) }
   #passport>div,.story,.story-top,.colours .wrap,.proof { grid-template-columns:1fr }
   #passport h2 { grid-row:auto }
   .big-cloth { max-width:520px }

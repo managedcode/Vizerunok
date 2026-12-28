@@ -75,6 +75,14 @@ function home() {
     }, { rootMargin: "500px" });
     watch.observe(section);
   }
+  const shirt = $("shirt");
+  const fitting = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    fitting.disconnect();
+    Promise.all([load(), import("./shirt.js")]).then(([ui, module]) => module.mount(shirt, ui))
+      .catch(() => { shirt.dataset.failed = ""; });
+  }, { rootMargin: "600px" });
+  fitting.observe(shirt);
   if (navigator.modelContext || document.modelContext || window.toolManager) {
     import("./tools.js").then(({ registerTools }) => registerTools(
       [...document.querySelectorAll(".card")].map(link => link.dataset.school),

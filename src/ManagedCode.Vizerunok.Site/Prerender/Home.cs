@@ -17,6 +17,8 @@ internal sealed partial class Edition
           {Map("")}
         </section>
         {Maker()}
+        {Shirt()}
+        {Passport()}
         {Atlas(false)}
         {Questions()}
         <script id="names" type="application/json">{Json(names)}</script>
@@ -40,7 +42,6 @@ internal sealed partial class Edition
             <div id="result"><img src="cover.svg" alt="{names[0]}"></div>
           </div>
         </section>
-        {Passport()}
         """;
 
     private School[] Ring()
@@ -62,6 +63,25 @@ internal sealed partial class Edition
             2 => (size, size - step),
             _ => (size - step, 0),
         };
+    }
+
+    private string Shirt()
+    {
+        static string Choice(string name, string value, string label, bool on = false) =>
+            $"<label><input type=\"radio\" name=\"{name}\" value=\"{value}\"{(on ? " checked" : "")}><span>{label}</span></label>";
+        return $"""
+            <section id="shirt">
+              <div class="fitting">
+                <h2>{T("Try it on a vyshyvanka", "Приміряй на вишиванку")}</h2>
+                <p>{T("Your pattern is already on the sleeves, the neckline and the cuffs. Turn the shirt with your finger or mouse.",
+                "Твій візерунок уже на рукавах, комірі й манжетах. Крути сорочку пальцем або мишею.")}</p>
+                <fieldset class="tabs"><legend class="hidden">{T("Cut", "Крій")}</legend>{Choice("garment", "women", T("Women’s", "Жіноча"), true)}{Choice("garment", "men", T("Men’s", "Чоловіча"))}</fieldset>
+                <fieldset class="tabs"><legend class="hidden">{T("Linen", "Полотно")}</legend>{Choice("linen", "#fbfaf6", T("White linen", "Біле полотно"), true)}{Choice("linen", "#17130f", T("Black linen", "Чорне полотно"))}</fieldset>
+              </div>
+              <canvas tabindex="0" role="img" aria-label="{T("A 3D embroidered shirt with your pattern. Turn it with the arrow keys.", "Об’ємна вишиванка з твоїм візерунком. Повертай її стрілками.")}"></canvas>
+              <p class="sorry">{T("This browser cannot show 3D graphics.", "Цей браузер не вміє показувати об’ємну графіку.")}</p>
+            </section>
+            """;
     }
 
     private string Passport() => $"""
