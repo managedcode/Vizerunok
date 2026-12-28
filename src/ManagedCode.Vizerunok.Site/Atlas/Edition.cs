@@ -6,7 +6,7 @@ using ManagedCode.Vizerunok;
 namespace Atlas;
 
 /// <summary>An ornament of the atlas with what the pages need besides its data folder.</summary>
-internal sealed record Tradition(School Data, string Label, string[] Palette, string Land)
+internal sealed record Tradition(School Data, string Label, string[] Palette, string Land, string Thing)
 {
     internal string Key => Data.Key;
     internal bool Modern => Data.Group == PatternGroup.Modern;
@@ -26,7 +26,7 @@ internal sealed partial class Edition(string root, string data, string url, Patt
     private string Prefix => T("", "uk/");
     internal string Lang => T("en", "uk");
     internal string BaseUrl => url + Prefix;
-    internal IEnumerable<string> Paths => ["", "schools/", "create/", "about/", "sources/", "terms/", .. schools.Select(s => $"schools/{s.Key}/")];
+    internal IEnumerable<string> Paths => ["", "schools/", "kinds/", "create/", "about/", "sources/", "terms/", .. schools.Select(s => $"schools/{s.Key}/")];
 
     private string T(string en, string uk) => language == PatternLanguage.English ? en : uk;
 
@@ -104,7 +104,11 @@ internal sealed partial class Edition(string root, string data, string url, Patt
             var repeat = Artwork.Draw(name, new() { School = key, Shape = PatternShape.Cover, Scheme = PatternScheme.Repeat }, language);
             Write(path + "repeat.svg", repeat.Svg);
             Write(path + "repeat.txt", repeat.Text);
-            schools.Add(new(entry, label, [.. inks.Distinct()], Land(entry)));
+            var sewn = Artwork.Draw(name, new() { School = key, Shape = PatternShape.Strip, Scheme = PatternScheme.Repeat, Grid = 1, Variety = 3 }, language);
+            Write(path + "shirt.svg", sewn.Svg);
+            Write(path + "shirt.txt", sewn.Text);
+            var thing = folder.RootElement.GetProperty("acceptance").GetProperty("object").GetString()!;
+            schools.Add(new(entry, label, [.. inks.Distinct()], Land(entry), thing));
         }
     }
 

@@ -22,6 +22,14 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
+  <script is:inline define:vars={{ lang, other }}>
+    // The chosen language stays. On the first visit the language of the browser decides.
+    try {
+      const chosen = localStorage.getItem("language");
+      const first = (navigator.languages || [navigator.language]).map(l => l.slice(0, 2).toLowerCase()).find(l => l === "uk" || l === "en");
+      if (chosen ? chosen !== lang : lang === "en" && first === "uk") location.replace(other + location.search + location.hash);
+    } catch { /* Without storage every page keeps its own language. */ }
+  </script>
   <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-58X9ZF8M"></script>
   <script is:inline>
     window.dataLayer = window.dataLayer || [];
@@ -49,7 +57,7 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
   <header>
     <a class="brand" href={home}><Star />{brand}</a>
     <nav>
-      {tabs.map(([href, label]) => <a href={href} aria-current={href === home + path ? "page" : undefined}>{label}</a>)}
+      {tabs.map(([href, label]) => <a href={href} aria-current={href === home + path ? "page" : path === "kinds/" && href === home + "schools/" ? "true" : undefined}>{label}</a>)}
       <a id="language" hreflang={t("uk", "en")} href={other}>{t("УКР", "ENG")}</a>
       <a href={repository} aria-label="GitHub" title="GitHub"><GitHub /></a>
     </nav>

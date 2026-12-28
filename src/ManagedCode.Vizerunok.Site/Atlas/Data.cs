@@ -51,7 +51,7 @@ internal sealed partial class Edition
     /// <summary>Everything the pages say in this language. Astro only lays it out.</summary>
     private void WriteData()
     {
-        var social = new[] { "", "schools/", "create/", "about/", "sources/", "terms/" }.ToDictionary(path => path, path => Preview(path, null));
+        var social = new[] { "", "schools/", "kinds/", "create/", "about/", "sources/", "terms/" }.ToDictionary(path => path, path => Preview(path, null));
         Directory.CreateDirectory(data);
         File.WriteAllText(Path.Combine(data, Lang + ".json"), Json(new
         {
@@ -75,6 +75,7 @@ internal sealed partial class Edition
             key = school.Key,
             modern = school.Modern,
             land = school.Land,
+            thing = school.Thing,
             palette = school.Palette,
             title = from.Title.In(language),
             label = school.Label,

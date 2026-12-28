@@ -1,6 +1,7 @@
 import en from "../data/en.json";
 import uk from "../data/uk.json";
 import { museum } from "./names.js";
+import occasions from "./occasions.json";
 
 const editions = { en, uk };
 export const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
@@ -11,13 +12,37 @@ export const languages = () => [{ params: { lang: undefined }, props: { lang: "e
 
 export const json = value => JSON.stringify(value).replaceAll("<", "\\u003c");
 
-/** The atlas goes from the west to the south. The last words are the lands of the data that belong here. */
-const regions = [
-  ["carpathians", "Carpathians and Bukovyna", "Карпати й Буковина", "carpathians"],
-  ["halychyna", "Halychyna and Podillia", "Галичина й Поділля", "podillia"],
-  ["north", "Volyn, Polissia and Chernihiv region", "Волинь, Полісся й Чернігівщина", "north"],
-  ["dnipro", "Dnipro lands and Slobozhanshchyna", "Наддніпрянщина й Слобожанщина", "dnipro"],
-  ["south", "South, east and Crimea", "Південь, схід і Крим", "steppe", "crimea"],
+/** Oblasts: code, the word that names each one in the data, and the names of the two editions. */
+const oblasts = [
+  ["UA-05", "Вінницьк", "Vinnytsia", "Вінниччина"], ["UA-07", "Волинськ", "Volyn", "Волинь"], ["UA-12", "Дніпропетровськ", "Dnipropetrovsk", "Дніпропетровщина"],
+  ["UA-14", "Донецьк", "Donetsk", "Донеччина"], ["UA-18", "Житомирськ", "Zhytomyr", "Житомирщина"], ["UA-21", "Закарпатськ", "Zakarpattia", "Закарпаття"],
+  ["UA-23", "Запорізьк", "Zaporizhzhia", "Запоріжжя"], ["UA-26", "Івано-Франківськ", "Ivano-Frankivsk", "Івано-Франківщина"], ["UA-30", "місто Київ", "Kyiv city", "Київ"],
+  ["UA-32", "Київська", "Kyiv oblast", "Київщина"], ["UA-35", "Кіровоградськ", "Kirovohrad", "Кіровоградщина"], ["UA-43", "Крим", "Crimea", "Крим"],
+  ["UA-09", "Луганськ", "Luhansk", "Луганщина"], ["UA-46", "Львівськ", "Lviv", "Львівщина"], ["UA-48", "Миколаївськ", "Mykolaiv", "Миколаївщина"],
+  ["UA-51", "Одеськ", "Odesa", "Одещина"], ["UA-53", "Полтавськ", "Poltava", "Полтавщина"], ["UA-56", "Рівненськ", "Rivne", "Рівненщина"],
+  ["UA-40", "Севастополь", "Sevastopol", "Севастополь"], ["UA-59", "Сумськ", "Sumy", "Сумщина"], ["UA-61", "Тернопільськ", "Ternopil", "Тернопільщина"],
+  ["UA-63", "Харківськ", "Kharkiv", "Харківщина"], ["UA-65", "Херсонськ", "Kherson", "Херсонщина"], ["UA-68", "Хмельницьк", "Khmelnytskyi", "Хмельниччина"],
+  ["UA-71", "Черкаськ", "Cherkasy", "Черкащина"], ["UA-77", "Чернівецьк", "Chernivtsi", "Чернівеччина"], ["UA-74", "Чернігівськ", "Chernihiv", "Чернігівщина"],
+  ["abroad", "нині Польща", "Now in Poland", "Нині Польща"],
+];
+
+/** What people decorated. The last words are the objects of the data that belong here. */
+const kinds = [
+  ["shirts", "Embroidered shirts", "Вишиванки", "shirts"],
+  ["wedding", "Wedding", "Весільне"],
+  ["feast", "Feasts", "Святкове"],
+  ["rite", "Rites", "Обрядове"],
+  ["rushnyky", "Rushnyky, ritual towels", "Рушники", "rushnyky"],
+  ["carpets", "Carpets and blankets", "Килими, коци, ліжники", "carpets", "runners", "blankets"],
+  ["pysanky", "Pysanky, Easter eggs", "Писанки", "eggs"],
+  ["houses", "Painted houses", "Розпис хат", "walls", "stoves", "facades"],
+  ["dishes", "Dishes and tiles", "Посуд і кахлі", "pottery"],
+  ["cloth", "Skirts, cloth, kerchiefs and belts", "Плахти, тканини, хустки й пояси", "cloth", "kerchiefs", "belts"],
+  ["beads", "Beads and jewellery", "Бісер і прикраси", "collars"],
+  ["wood", "Wood", "Дерево", "wood"],
+  ["metal", "Metal", "Метал", "metal"],
+  ["paper", "Paper", "Папір", "paper"],
+  ["bread", "Gingerbread and ritual bread", "Пряники й обрядовий хліб", "gingerbread"],
 ];
 
 export function edition(lang) {
@@ -31,10 +56,17 @@ export function edition(lang) {
     return n % 10 === 1 ? one : n % 10 >= 2 && n % 10 <= 4 ? few : many;
   };
   const historical = data.schools.filter(s => !s.modern), modern = data.schools.filter(s => s.modern);
-  const lands = regions.map(([key, english, ukrainian, ...parts]) => ({ key, title: t(english, ukrainian), schools: historical.filter(s => parts.includes(s.land)) }));
+  const collect = (groups, of) => groups.map(([key, english, ukrainian, ...parts]) => ({ key, title: t(english, ukrainian), schools: data.schools.filter(s => of(s, key, parts)) })).filter(g => g.schools.length);
+  // An ornament of several oblasts stands in each of them.
+  const homes = Object.fromEntries(editions.uk.schools.map(s => {
+    const named = oblasts.filter(([, word]) => s.oblast.includes(word)).map(([code]) => code);
+    return [s.key, named.includes("abroad") ? ["abroad"] : named.length ? named : [s.code]];
+  }));
+  const lands = collect(oblasts.map(([code, , english, ukrainian]) => [code, english, ukrainian]), (s, code) => homes[s.key].includes(code)).sort((a, b) => a.title.localeCompare(b.title, lang));
+  const shelves = collect(kinds, (s, key, parts) => parts.includes(s.thing) || occasions[s.key]?.[key]);
   const brand = t("Vizerunok", "Візерунок");
   const year = n => n < 0 ? t(`${-n} BC`, `${-n} до н. е.`) : String(n);
-  return { ...data, lang, uk, t, home, plural, historical, modern, lands, brand, year,
+  return { ...data, lang, uk, t, home, plural, historical, modern, lands, shelves, occasions, brand, year,
     page: key => `${home}schools/${key}/`,
     tile: key => `${home}schools/${key}.svg`,
     find: key => data.schools.find(s => s.key === key) };

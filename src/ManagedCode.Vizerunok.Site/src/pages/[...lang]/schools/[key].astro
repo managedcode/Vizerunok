@@ -15,7 +15,7 @@ const index = schools.indexOf(school);
 const previous = schools[(index + schools.length - 1) % schools.length], next = schools[(index + 1) % schools.length];
 const folder = `${home}pictures/${school.key}/`;
 const far = (s: any) => ((s.at[0] - school.at[0]) * .66) ** 2 + (s.at[1] - school.at[1]) ** 2;
-const neighbours = schools.filter(s => s !== school && s.modern === school.modern).sort((a, b) => far(a) - far(b)).slice(0, school.modern ? 4 : 6);
+const neighbours = schools.filter(s => s !== school).sort((a, b) => far(a) - far(b)).slice(0, 8);
 // A thing dated 1940–1960 says so: its year alone is only the end of the span.
 const span = (fact: any) => fact.text.match(new RegExp(`\\b\\d{4}[–-]${fact.year}\\b`))?.[0].replace("-", "–") ?? year(fact.year);
 
@@ -107,7 +107,7 @@ const schema = (url: string, image: string) => ({ "@graph": [
   </article>
   <section class="near-by wrap">
     <h2>{t("Look at these too", "Поглянь і на ці")}</h2>
-    <div class:list={["cards", { round: school.modern }]}>{neighbours.map(s => <Card {lang} school={s} />)}</div>
+    <div class="cards">{neighbours.map(s => <Card {lang} school={s} />)}</div>
   </section>
   <nav class="turn">
     <a rel="prev" href={page(previous.key)}>← {previous.title}</a>

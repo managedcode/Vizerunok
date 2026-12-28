@@ -8,18 +8,6 @@ const field = $("name");
 const lang = document.documentElement.lang;
 const syncLanguage = hash => { language.href = target + hash; };
 
-function redirect() {
-  if (!field || lang !== "en" || !/^uk(-|$)/i.test(navigator.languages[0] || navigator.language)) return false;
-  try {
-    if (localStorage.getItem("language")) return false;
-    localStorage.setItem("language", "uk");
-    location.replace(target + location.hash);
-    return true;
-  } catch {
-    return false;
-  }
-}
-
 language.addEventListener("click", () => {
   try { localStorage.setItem("language", language.hreflang); } catch { /* Storage is optional. */ }
 });
@@ -81,20 +69,34 @@ function constructor(section) {
   $("shuffle").onclick = () => { field.value = another(); draw(); };
   window.addEventListener("hashchange", shared);
   if (!shared()) draw();
-  const shirt = $("shirt");
-  const fitting = new IntersectionObserver(([entry]) => {
-    if (!entry.isIntersecting) return;
-    fitting.disconnect();
-    Promise.all([load(), import("./shirt.js")]).then(([ui, module]) => module.mount(shirt, ui))
-      .catch(() => { shirt.dataset.failed = ""; });
-  }, { rootMargin: "600px" });
-  fitting.observe(shirt);
+  dress($("shirt"), load);
   if (navigator.modelContext || document.modelContext || window.toolManager) {
     Promise.all([import("./tools.js"), catalog]).then(([{ registerTools }, schools]) => registerTools(
       Object.keys(schools),
       [...$("themes").children].map(button => button.value),
       async args => (await load()).generate(args), async method => (await load()).call(method))).catch(() => { /* The tools are optional. */ });
   }
+}
+
+/** Brings a 3D shirt to life when it is about to be seen. */
+function dress(shirt, wardrobe) {
+  const near = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    near.disconnect();
+    Promise.all([wardrobe(), import("./shirt.js")]).then(([ui, module]) => module.mount(shirt, ui))
+      .catch(() => { shirt.dataset.failed = ""; });
+  }, { rootMargin: "600px" });
+  near.observe(shirt);
+}
+
+// The shirt of the first page wears another ornament on every visit.
+function model(shirt) {
+  const [link] = shuffled([...shirt.querySelectorAll(".worn a")]);
+  link.hidden = false;
+  dress(shirt, async () => {
+    const svg = await fetch(link.dataset.strip).then(r => r.ok ? r.text() : Promise.reject(new Error(link.dataset.strip)));
+    return { drawing: () => ({ options: {} }), repeat: async () => ({ svg }) };
+  });
 }
 
 // Music plays only after a press. Its code loads when the pointer comes to the button.
@@ -125,9 +127,10 @@ for (const dialog of document.querySelectorAll("dialog")) {
 }
 
 if ($("invitation") && linked()) location.replace(home + "create/" + location.hash); // Links from before the constructor had a page
-else if (!redirect()) {
+else {
   if ($("map")) connectMap($("map"));
   if ($("invitation")) invitation($("invitation"));
+  if ($("model")) model($("model"));
   if ($("editor")) constructor($("editor"));
   music($("music"));
 }

@@ -10,10 +10,9 @@ import Questions from "../../components/Questions.astro";
 
 export const getStaticPaths = languages;
 const { lang } = Astro.props;
-const { t, brand, social, home, find, historical, modern, plural } = edition(lang);
+const { t, brand, social, home, find, schools } = edition(lang);
 // Different crafts from different ends of the country. The rest is one click away.
-const chosen = ["hutsul", "zastavna", "vybiika", "plakhta", "petrykivka", "kots", "borshchiv", "kosiv", "odesa-kylym", "krolevets", "ornek", "azov-greek"].map(find);
-const fresh = ["samchykivka", "kashtan", "chersonesos", "pivoniia"].map(find);
+const chosen = ["hutsul", "zastavna", "vybiika", "plakhta", "petrykivka", "kots", "kashtan", "borshchiv", "kosiv", "odesa-kylym", "krolevets", "ornek", "azov-greek", "pivoniia", "lemko", "poltava", "chersonesos", "bubnivka"].map(find);
 const lines = t(["Ornaments", "of Ukraine"], ["Орнаменти", "України"]);
 const description = t("Browse Ukrainian ornaments by region, read their stories and make a pattern from a name. Save the drawing and its story.",
   "Досліджуй українські орнаменти за регіонами, читай їхні історії та створи візерунок з імені. Збережи малюнок разом із поясненням.");
@@ -33,18 +32,12 @@ const schema = (url: string, image: string) => ({ "@type": "WebSite", name: bran
     <Map {lang} />
   </section>
   <section id="schools" class="wrap">
-    <div class="group-top"><h2>{t("Historical", "Історичні")}</h2>
-    <p>{t("People made them on shirts, towels, carpets, bowls and eggs, and there is evidence from before 1950. Each page names the museum or the book.",
-      "Їх робили на сорочках, рушниках, килимах, мисках і писанках, і на це є докази до 1950 року. Музей або книжку вказано на сторінці кожного.")}</p></div>
+    <div class="group-top"><h2>{t("Ornaments", "Орнаменти")}</h2>
+    <p>{t("People made them on shirts, towels, carpets, bowls and eggs. Each page names the museum, the book or the author. New drawings carry the word “Modern”.",
+      "Їх робили на сорочках, рушниках, килимах, мисках і писанках. На сторінці кожного вказано музей, книжку або автора. Нові малюнки позначено словом «Сучасний».")}</p></div>
     <div class="cards">{chosen.map(school => <Card {lang} {school} />)}</div>
-    <a class="quiet more" href={home + "schools/"}>{t(`All ${historical.length} historical`, `${plural(historical.length, "", "Увесь", "Усі", "Усі")} ${historical.length} ${plural(historical.length, "", "історичний", "історичні", "історичних")}`)} <span aria-hidden="true">→</span></a>
-  </section>
-  <section id="modern" class="wrap">
-    <div class="group-top"><h2>{t("Modern", "Сучасні")}</h2>
-    <p>{t("New drawings that grow from Ukrainian places, plants and painting schools. Each has an author, a year and a reason.",
-      "Нові малюнки, що виросли з українських місць, рослин і шкіл розпису. Кожен має автора, рік і пояснення.")}</p></div>
-    <div class="cards round">{fresh.map(school => <Card {lang} {school} />)}</div>
-    <a class="quiet more" href={home + "schools/#modern"}>{t(`All ${modern.length} modern`, `${plural(modern.length, "", "Увесь", "Усі", "Усі")} ${modern.length} ${plural(modern.length, "", "сучасний", "сучасні", "сучасних")}`)} <span aria-hidden="true">→</span></a>
+    <div class="more"><a class="solid" href={home + "schools/"}>{t(`All ${schools.length} by oblast`, `Усі ${schools.length} за областями`)} <span aria-hidden="true">→</span></a>
+    <a class="quiet" href={home + "kinds/"}>{t("Shirts, carpets, pysanky …", "Вишиванки, килими, писанки…")} <span aria-hidden="true">→</span></a></div>
   </section>
   <Invitation {lang} />
   <Dressed {lang} />

@@ -4,6 +4,6 @@ const { lang } = Astro.props;
 const { t, home, tile, plural, historical, modern } = edition(lang);
 ---
 <ul class="legend">
-  <li><a href={home + "schools/"}><img src={tile("petrykivka")} alt="" width="44" height="44"><span><b>{historical.length} {plural(historical.length, "historical", "історичний", "історичні", "історичних")}</b> {t("with evidence from before 1950", "з доказами до 1950 року")}</span></a></li>
-  <li><a href={home + "schools/#modern"}><img class="stud" src={tile("kashtan")} alt="" width="44" height="44"><span><b>{modern.length} {plural(modern.length, "modern", "сучасний", "сучасні", "сучасних")}</b> {t("with author and year", "з автором і роком")}</span></a></li>
+  <li><a href={home + "schools/"}><img src={tile("petrykivka")} alt="" width="44" height="44"><span><b>{historical.length} {plural(historical.length, "historical", "історичний", "історичні", "історичних")}</b> {t("from museums, books and studies", "з музеїв, книжок і досліджень")}</span></a></li>
+  <li><a href={home + "schools/"}><img class="stud" src={tile("kashtan")} alt="" width="44" height="44"><span><b>{modern.length} {plural(modern.length, "modern", "сучасний", "сучасні", "сучасних")}</b> {t("with author and year", "з автором і роком")}</span></a></li>
 </ul>

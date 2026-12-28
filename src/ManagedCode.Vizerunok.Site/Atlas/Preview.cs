@@ -27,12 +27,13 @@ internal sealed partial class Edition
             {
                 "" => (string.Join(' ', HomeLines), Count),
                 "schools/" => (HubTitle, Count),
+                "kinds/" => (T("Shirts, carpets, pysanky and more", "Вишиванки, килими, писанки та інше"), Count),
                 "create/" => (T("A pattern from your name", "Візерунок із твого імені"), T("Constructor", "Конструктор")),
                 "about/" => (T("How we check ornaments", "Як ми перевіряємо орнаменти"), Brand),
                 "terms/" => (T("Terms of use", "Умови користування"), Brand),
                 _ => (T("Sources of the atlas", "Джерела атласу"), Count),
             };
-            var shift = Array.IndexOf(["", "schools/", "create/", "about/", "terms/", "sources/"], path) * 9;
+            var shift = Array.IndexOf(["", "schools/", "create/", "about/", "terms/", "sources/", "kinds/"], path) * 9;
             Tradition Tile(int column, int row) => schools[(shift + column * 7 + row * 17) % schools.Count];
             card.Cover(3, (column, row) => Svg($"schools/{Tile(column, row).Key}"));
             card.Words(Brand, title, caption);

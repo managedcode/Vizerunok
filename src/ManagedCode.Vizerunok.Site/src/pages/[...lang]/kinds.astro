@@ -1,0 +1,22 @@
+---
+import { edition, languages } from "../../lib/site.js";
+import Page from "../../layouts/Page.astro";
+import Shelves from "../../components/Shelves.astro";
+import Sorting from "../../components/Sorting.astro";
+
+export const getStaticPaths = languages;
+const { lang } = Astro.props;
+const { t, brand, social, shelves } = edition(lang);
+const name = t("Ukrainian ornaments by kind: shirts, carpets, pysanky", "Українські орнаменти за речами: вишиванки, килими, писанки");
+const lead = t("What people decorated: shirts, wedding things, rushnyky, carpets, Easter eggs, houses and dishes. One ornament may stand on several shelves.",
+  "Що прикрашали: сорочки, весільні речі, рушники, килими, писанки, хати й посуд. Один орнамент може стояти на кількох полицях.");
+const schema = (url: string, image: string) => ({ "@type": "CollectionPage", name, url, inLanguage: lang, image });
+---
+<Page {lang} path="kinds/" title={`${name} | ${brand}`} description={lead} social={social["kinds/"]} {schema}>
+  <section class="page-top wrap">
+    <h1>{t("Ornaments by kind", "Орнаменти за речами")}</h1>
+    <p class="lead">{lead}</p>
+    <Sorting {lang} path="kinds/" />
+  </section>
+  <Shelves {lang} groups={shelves} label={t("Kinds", "Речі")} />
+</Page>

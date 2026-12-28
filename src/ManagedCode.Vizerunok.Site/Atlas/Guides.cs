@@ -26,6 +26,7 @@ internal sealed partial class Edition
 
             - [{T("Map", "Мапа")}]({BaseUrl})
             - [{T("All ornaments by region", "Усі орнаменти за регіонами")}]({BaseUrl}schools/)
+            - [{T("All ornaments by kind", "Усі орнаменти за речами")}]({BaseUrl}kinds/)
             - [{T("All school facts", "Повні відомості про школи")}]({BaseUrl}llms-full.txt)
             {string.Join('\n', index)}
 
