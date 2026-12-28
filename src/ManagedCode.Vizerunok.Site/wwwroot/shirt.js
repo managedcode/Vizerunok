@@ -192,7 +192,10 @@ function flax(linen) {
     ctx.fillStyle = i % 3 ? dark : light;
     ctx.globalAlpha = .02 + random() * .075;
     const at = random() * 1024, from = random() * 1024, length = 40 + random() * 420, thick = random() > .93 ? 2 : 1;
-    if (i % 2) ctx.fillRect(from, at, length, thick); else ctx.fillRect(at, from, thick, length);
+    // A thread that leaves on one side comes back on the other, so the cloth has no joins.
+    for (const start of [from, from - 1024]) {
+      if (i % 2) ctx.fillRect(start, at, length, thick); else ctx.fillRect(at, start, thick, length);
+    }
   }
   return cloths[linen] = canvas;
 }
