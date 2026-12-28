@@ -4,22 +4,33 @@ namespace ManagedCode.Vizerunok.Drawing;
 // The natural pen can have several brush or stitch variants for a single role.
 internal readonly record struct Design(int Main, int Side, int Detail, int Layout)
 {
-    internal static Design Choose(string school, string name, bool calm)
+    internal static Design Choose(string school, string name, bool calm, PatternFigure figure = PatternFigure.Any)
     {
         var alphabet = Motifs.Schools[school];
         var seed = new Seed(school + "/" + name, separator: '#');
-        var n = alphabet.Draw.Length;
-        var a = seed.Next(n);
-        var b = (a + 1 + seed.Next(n - 1)) % n;
-        var c = (b + 1 + seed.Next(n - 1)) % n;
-        // Lots 4 and 5 belong to colours in the prototype.
-        seed.Skip(2);
-        var layout = seed.Next(5);
-        if (!calm) return new(a, b, c, layout);
-        var set = alphabet.Calm;
-        var index = seed.Next(set.Length);
-        a = set[index];
-        b = set[(index + 1 + seed.Next(Math.Max(1, set.Length - 1))) % set.Length];
-        return new(a, b, a, seed.Next(4));
+        var set = alphabet.Allowed(figure, calm);
+        var n = set.Length;
+        if (!calm)
+        {
+            var first = seed.Next(n);
+            var second = (first + 1 + seed.Next(Math.Max(1, n - 1))) % n;
+            var third = (second + 1 + seed.Next(Math.Max(1, n - 1))) % n;
+            seed.Skip(2);
+            return new(set[first], set[second], set[third], seed.Next(5));
+        }
+
+        seed.Skip(6);
+        var a = set[seed.Next(n)];
+        var rest = set.Where(i => i != a).DefaultIfEmpty(a).ToArray();
+        var b = seed.Pick<int>(rest);
+        var c = seed.Pick<int>(rest.Where(i => i != b).DefaultIfEmpty(a).ToArray());
+        // Reserve lot 10 for the third colour even when the palette has only two.
+        seed.Skip(1);
+        if (!alphabet.Central.Contains(a) && !alphabet.Central.Contains(b) && !alphabet.Central.Contains(c))
+        {
+            var central = alphabet.Central.Intersect(set).ToArray();
+            if (central.Length > 0) c = central[seed.Next(central.Length)];
+        }
+        return new(a, b, c, seed.Next(5));
     }
 }

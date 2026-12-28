@@ -20,6 +20,13 @@ public static class Schools
     /// <summary>Finds the school that a name leads to. Every school draws a lot for the name, and the highest lot wins.</summary>
     public static School For(string name) => Choose(NameKey.Normalize(name), All);
 
+    private static readonly Dictionary<PatternFigure, IReadOnlyList<School>> ByFigure =
+        Enum.GetValues<PatternFigure>().ToDictionary(figure => figure, figure => figure == PatternFigure.Any
+            ? All
+            : All.Where(s => Drawing.Motifs.Schools[s.Key].Count(figure) >= 2).ToArray());
+
+    internal static IReadOnlyList<School> Matching(PatternFigure figure) => ByFigure[figure];
+
     // Highest unsigned big-endian prefix of SHA-256(UTF8(key + "/" + name)).
     // A tie goes to the ordinally earlier key, independent of catalogue order.
     internal static School Choose(string normalized, IReadOnlyList<School> schools)

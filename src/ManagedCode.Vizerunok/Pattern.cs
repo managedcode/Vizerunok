@@ -3,8 +3,9 @@ namespace ManagedCode.Vizerunok;
 /// <summary>A generated pattern with its story.</summary>
 public sealed class Pattern
 {
-    internal Pattern(string name, School school, PatternOptions options, string svg, Drawing.DrawingResult drawing)
+    internal Pattern(string name, School school, PatternOptions options, string svg, Drawing.DrawingResult drawing, bool grouped)
     {
+        Grouped = grouped;
         Name = name;
         School = school;
         Options = options;
@@ -12,6 +13,8 @@ public sealed class Pattern
         Drawing = drawing;
         Accessibility = drawing.Report;
     }
+
+    internal bool Grouped { get; }
 
     internal Drawing.DrawingResult Drawing { get; }
 
@@ -21,7 +24,7 @@ public sealed class Pattern
     /// <summary>The school that drew it.</summary>
     public School School { get; }
 
-    /// <summary>The settings that were used.</summary>
+    /// <summary>The settings used to draw the picture, including the resolved roundness and any school assigned by a group.</summary>
     public PatternOptions Options { get; }
 
     /// <summary>The picture, a complete SVG document.</summary>

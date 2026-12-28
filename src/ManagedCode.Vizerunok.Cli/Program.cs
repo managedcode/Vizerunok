@@ -22,12 +22,16 @@ internal static class Program
         var input = new Argument<string>("input.json|-");
         var school = new Option<string>("--school") { Description = "School key (see 'schools')" };
         var shape = new Option<string>("--shape").AcceptOnlyFromAmong("tile", "card", "cover", "strip");
+        var figure = new Option<string>("--figure")
+        {
+            Description = "Match the motifs to a figure (default any). A named school with no match keeps its own motifs.",
+        }.AcceptOnlyFromAmong("any", "round", "square", "triangular");
         var theme = new Option<string>("--theme")
         {
             Description = "traditional, managed-code, managed-code-soft, kupala-night, steppe-and-sky, poppies, carpathian-forest, mono",
         };
         var style = new Option<string>("--style").AcceptOnlyFromAmong("abstract", "natural");
-        var roundness = new Option<string>("--roundness") { HelpName = "0..1" };
+        var roundness = new Option<string>("--roundness") { HelpName = "0..1", Description = "Defaults to 1 for round and 0 otherwise" };
         var calm = new Option<string>("--calm") { HelpName = "0..1" };
         var css = new Option<string>("--css-class");
         var color = new Option<string>("--color") { HelpName = "#RRGGBB" };
@@ -36,10 +40,10 @@ internal static class Program
         var json = new Option<bool>("--json") { Description = "Write JSON to standard output" };
 
         var generate = new Command("generate", "Draw a pattern for each name")
-            { names, school, shape, style, roundness, calm, theme, color, css, language, output };
+            { names, school, shape, figure, style, roundness, calm, theme, color, css, language, output };
         var badge = new Command("badge", "Draw a badge with an optional value")
-            { label, value, school, shape, style, roundness, calm, theme, color, css, language, output };
-        var batch = new Command("batch", "Read a JSON array from a file or stdin (-)")
+            { label, value, school, shape, figure, style, roundness, calm, theme, color, css, language, output };
+        var batch = new Command("batch", "Read a JSON array from a file or stdin (-). Each item needs a name. Optional figure selects any, round, square or triangular motifs. Give neighbours the same group string to spread schools across names.")
             { input, output, json };
         var schools = new Command("schools", "List regional traditions") { json, language };
         var check = new Command("check", "Check palette contrast for every theme") { school, json };
@@ -48,7 +52,7 @@ internal static class Program
 
         PatternOptions Style(ParseResult result) => Options(result.GetValue(school), result.GetValue(shape),
             result.GetValue(theme), result.GetValue(color), result.GetValue(css), result.GetValue(style),
-            Number(result.GetValue(roundness), "roundness"), Number(result.GetValue(calm), "calm"));
+            Number(result.GetValue(roundness), "roundness"), Number(result.GetValue(calm), "calm") ?? 0, result.GetValue(figure));
 
         generate.SetAction(result =>
         {
@@ -110,13 +114,13 @@ internal static class Program
         }
     }
 
-    private static double Number(string? text, string field) =>
-        text is null ? 0 : double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value)
+    private static double? Number(string? text, string field) =>
+        text is null ? null : double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value)
             ? value
             : throw new ArgumentException($"Use a number from 0 to 1 for {field}");
 
     internal static PatternOptions Options(string? school, string? shape, string? theme, string? color, string? cssClass = null,
-        string? style = null, double roundness = 0, double calm = 0)
+        string? style = null, double? roundness = null, double calm = 0, string? figure = null)
     {
         if (color is not null && (color.Length != 7 || color[0] != '#' || !color.Skip(1).All(char.IsAsciiHexDigit)))
         {
@@ -126,6 +130,7 @@ internal static class Program
         return new PatternOptions
         {
             School = school,
+            Figure = Choice<PatternFigure>(figure, "figure"),
             Shape = Choice<PatternShape>(shape, "shape"),
             Theme = Choice<PatternTheme>(theme?.ToLowerInvariant() switch
             {

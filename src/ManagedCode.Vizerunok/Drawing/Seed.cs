@@ -6,7 +6,7 @@ using System.Text;
 namespace ManagedCode.Vizerunok.Drawing;
 
 /// <summary>A stable stream of choices for one key, with notes about what was chosen.</summary>
-internal sealed class Seed(string key, List<LocalizedText>? notes = null, char separator = ':', int role = 0)
+internal sealed class Seed(string key, List<LocalizedText>? notes = null, char separator = ':', int role = 0, PatternFigure figure = PatternFigure.Any)
 {
     private int _count;
 
@@ -24,6 +24,8 @@ internal sealed class Seed(string key, List<LocalizedText>? notes = null, char s
     }
 
     internal int Role => role;
+
+    internal PatternFigure Figure => figure;
 
     internal int First { get; private set; }
 

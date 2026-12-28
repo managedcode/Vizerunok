@@ -271,6 +271,8 @@ internal static class Stitched
     public static void Borshchiv(Pen p, Paint c, Seed v)
     {
         var (first, second, tone) = (v.Next(3), v.Next(3), v.Coin());
+        if (v.Figure == PatternFigure.Round) first = second = 0;
+        if (v.Figure == PatternFigure.Square) first = second = 1;
         v.Say("a fine diamond lattice", "дрібна ромбічна сітка");
         if (first == 0 || second == 0) v.Say("eight-petalled flowers", "восьмипелюсткові квіти");
         foreach (var (x, y) in new[] { (-6, -6), (6, -6), (-6, 6), (6, 6) })
@@ -341,6 +343,8 @@ internal static class Stitched
     public static void Chernihiv(Pen p, Paint c, Seed v)
     {
         var (inside, corner) = (v.Next(3), v.Next(3));
+        if (v.Figure == PatternFigure.Triangular) inside = 2;
+        if (v.Figure == PatternFigure.Square) inside %= 2;
         v.Say("an openwork rhombus, light as a net", "ажурний ромб, легкий, мов сітка");
         p.Rhombus(c.Main, 11.6);
         p.Rhombus(c.Ground, 10.3);
@@ -492,6 +496,8 @@ internal static class Stitched
     {
         string[] wool = [c.Main, c.Ground, c.Second, c.Accent];
         var (shift, steep, start) = (v.Next(4), v.Pick(1, 1, 2), v.Pick(2, 3));
+        if (v.Figure == PatternFigure.Triangular) steep = 2;
+        if (v.Figure == PatternFigure.Square) steep = 1;
         start = steep == 2 ? 2 : start;
         v.Say(steep == 1 ? "wide stepped rhombuses" : "tall stepped waves", steep == 1 ? "широкі східчасті ромби" : "високі східчасті хвилі");
         p.Cells(8, (x, y, _) =>

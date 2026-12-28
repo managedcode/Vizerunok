@@ -37,6 +37,11 @@ internal static partial class Motifs
             t.Cells(8, (x, y) => Role(bands[Math.Max(2, x + y)]));
             t.Rh(Role(bands[0]), 6);
         }
+        else if (t.Calm >= 0.5)
+        {
+            t.Cells(8, (x, y) => Role(bands[Math.Max(1, x + y)]));
+            t.Rh(Role(bands[0]), 5.2);
+        }
         else
         {
             t.Cells(8, (x, y) => Role(bands[x + y]));
@@ -133,6 +138,10 @@ internal static partial class Motifs
         {
             t.Dot(c, 12);
             t.Dot(k, 10.2);
+        }
+        else if (t.Calm >= 0.5)
+        {
+            waist *= 1 + 0.3 * t.Roundness;
         }
         for (var i = 0; i < rays; i++)
         {

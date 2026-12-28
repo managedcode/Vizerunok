@@ -85,7 +85,9 @@ internal static partial class Motifs
         t.Poly(a, (-12, 1.2), (-1, 1.2), (2.6, -2.4), (2.6, -6), (6, -9.4), (9.4, -6), (12, -6), (9.4, -3.4), (9.4, 1.2), (3.4, 7.2), (-6, 7.2));
         t.Poly(c, (6, -9.4), (3.2, -12), (3.2, -8.4), (4.3, -7.7));
         t.Poly(c, (6, -9.4), (6.6, -12), (9.2, -9.4), (7.6, -7.8));
-        t.Rh(g, 1.25, 6, -5.6);
+        // The small eye must survive the calm pen's area cutoff.
+        if (t.Calm >= 0.5) t.Raw(g, T.SoftPath([(6, -6.85), (7.25, -5.6), (6, -4.35), (4.75, -5.6)], t.Roundness));
+        else t.Rh(g, 1.25, 6, -5.6);
         t.Rh(g, 2.7, 1.6, 2.4);
         t.Rh(c, 1.1, 1.6, 2.4);
         foreach (var x in new[] { -2d, 2.4 })
@@ -267,6 +269,20 @@ internal static partial class Motifs
         t.Star(a, b, 12, 5);
         t.Rh(c, 2.6);
         t.Corners(c, 6);
+    }
+
+    private static void PolStep4(T t)
+    {
+        t.Cells(8, (x, y) => Role("aaagbga"[x + y]));
+        t.Rh(g, 4.5);
+    }
+
+    private static void LizZig(T t)
+    {
+        foreach (var (y, color) in new[] { (-12, b), (-4, a), (4, b), (12, a) })
+        {
+            t.Poly(color, (-12, y), (0, y - 8), (12, y), (12, y + 5), (0, y - 3), (-12, y + 5));
+        }
     }
 
     private static void PolStep(T t)
@@ -631,6 +647,15 @@ internal static partial class Motifs
         t.Rh(k, 3.2);
     }
 
+    private static void SorD(T t)
+    {
+        for (var angle = 0; angle < 360; angle += 90)
+        {
+            t.Poly(angle % 180 == 0 ? a : b, Rotate(-12.2, -12, angle), Rotate(12.2, -12, angle), Rotate(0, -1, angle));
+        }
+        t.Rh(c, 3.4);
+    }
+
     private static void OpiFlower(T t)
     {
         t.Outline(k, 1.1);
@@ -648,13 +673,26 @@ internal static partial class Motifs
         t.Outline(k, 1.1);
         foreach (var (x, y) in new (int, double)[] { (-8, -7.6), (0, -7.6), (8, -7.6), (-4, -0.8), (4, -0.8), (0, 6) })
         {
-            t.Dot(y < -5 ? a : y < 3 ? b : c, 3.9, x, y);
+            t.Dot(t.Calm > 0 || y < -5 ? a : y < 3 ? b : c, 3.9, x, y);
         }
         t.Y = 12;
         foreach (var x in new[] { -62, 62 })
         {
             t.Lens(b, x, 1, 13, 3);
         }
+        t.Y = 0;
+    }
+
+    private static void OpiGrapeSoft(T t)
+    {
+        foreach (var (x, y) in new (int, double)[] { (-8, -7.4), (0, -7.4), (8, -7.4), (-4, -0.6), (4, -0.6), (0, 6.2) })
+        {
+            t.Dot(a, 3.7, x, y);
+            t.Dot(c, 1.1, x + 1.1, y - 1.1);
+        }
+        t.Y = 12;
+        t.Lens(b, -64, 1.5, 13, 3.4);
+        t.Lens(b, 64, 1.5, 13, 3.4);
         t.Y = 0;
     }
 
@@ -712,6 +750,11 @@ internal static partial class Motifs
         {
             t.Lens(b, 45 + i * 90, 1, 16.4, 4.4);
             t.Lens(a, i * 90, 1, 11.6, 3.2);
+        }
+        if (t.Calm >= 0.5)
+        {
+            t.Ink = null;
+            for (var i = 0; i < 4; i++) t.Lens(g, i * 90, 4, 10, 1.6);
         }
         t.Dot(c, 3);
     }

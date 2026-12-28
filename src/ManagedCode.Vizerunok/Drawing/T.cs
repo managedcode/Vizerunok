@@ -203,8 +203,10 @@ internal sealed class T(Canvas canvas, double roundness, double calm)
 
     internal void Star(string first, string second, double r, double w)
     {
-        Fold(first, (0, 0), (0, -w), (w, -r), (w, -w));
-        Fold(second, (0, 0), (w, -w), (r, -w), (w, 0));
+        // A little space keeps the eight pointed rays distinct in two-colour stars.
+        var gap = calm >= 0.5 ? 0.055 * r * (1 - roundness) : 0;
+        Fold(first, (gap, -2 * gap), (gap, -w), (w, -r), (w - gap, -w));
+        Fold(second, (2 * gap, -gap), (w, -w + gap), (r, -w), (w, -gap));
     }
 
     // Trace each colour as one region. Right turns at diagonal contacts

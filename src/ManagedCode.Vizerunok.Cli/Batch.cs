@@ -19,6 +19,8 @@ internal static class Batch
             output.Write('[');
         }
 
+        var pending = new List<(BatchItem Item, PatternOptions Options)>();
+        var groups = new Dictionary<string, IEnumerator<Pattern>>(StringComparer.Ordinal);
         try
         {
             await RequireArrayAsync(reader, token);
@@ -30,25 +32,40 @@ internal static class Batch
                 }
 
                 var options = Program.Options(item.School, item.Shape, item.Theme, item.Color, item.CssClass,
-                    item.Style, item.Roundness, item.Calm);
-                var pattern = PatternGenerator.Generate(item.Name, options);
-                if (files is not null)
+                    item.Style, item.Roundness, item.Calm, item.Figure);
+                // Only a group needs lookahead. Buffer requests from the first group onward,
+                // never rendered pictures, so interleaved groups keep the input order.
+                if (item.Group is null && pending.Count == 0)
                 {
-                    files.Write(pattern, PatternLanguage.Both);
+                    Write(item, PatternGenerator.Generate(item.Name, options));
                 }
                 else
                 {
-                    var explanation = new LocalizedText(pattern.Explain(PatternLanguage.English), pattern.Explain(PatternLanguage.Ukrainian));
-                    var result = new BatchResult(item.Id, item.Name, pattern.School.Key, pattern.Svg, explanation, new(pattern.Accessibility.Passes));
-                    var json = JsonSerializer.Serialize(result, CliJson.Context.BatchResult);
-                    if (index > 0)
-                    {
-                        output.Write(',');
-                    }
-
-                    output.Write(json);
+                    pending.Add((item, options));
                 }
+                index++;
+            }
 
+            index -= pending.Count;
+            var members = pending.Where(r => r.Item.Group is not null).ToLookup(r => r.Item.Group!, StringComparer.Ordinal);
+            foreach (var (item, options) in pending)
+            {
+                token.ThrowIfCancellationRequested();
+                if (item.Group is not { } group)
+                {
+                    Write(item, PatternGenerator.Generate(item.Name!, options));
+                }
+                else
+                {
+                    if (!groups.TryGetValue(group, out var patterns))
+                    {
+                        patterns = PatternGenerator.GenerateGroup(members[group].Select(r =>
+                            (r.Item.Name!, (PatternOptions?)r.Options))).GetEnumerator();
+                        groups.Add(group, patterns);
+                    }
+                    patterns.MoveNext();
+                    Write(item, patterns.Current);
+                }
                 index++;
             }
         }
@@ -74,11 +91,28 @@ internal static class Batch
         }
         finally
         {
+            foreach (var patterns in groups.Values) patterns.Dispose();
             await reader.CompleteAsync();
             if (files is null)
             {
                 output.WriteLine(']');
             }
+        }
+
+        void Write(BatchItem item, Pattern pattern)
+        {
+            if (files is not null)
+            {
+                files.Write(pattern, PatternLanguage.Both);
+                return;
+            }
+
+            var explanation = new LocalizedText(pattern.Explain(PatternLanguage.English), pattern.Explain(PatternLanguage.Ukrainian));
+            var result = new BatchResult(item.Id, item.Name!, pattern.School.Key, pattern.Options.Figure.ToString().ToLowerInvariant(),
+                item.Group, pattern.Options.Roundness.GetValueOrDefault(), pattern.Svg, explanation, new(pattern.Accessibility.Passes));
+            var json = JsonSerializer.Serialize(result, CliJson.Context.BatchResult);
+            if (index > 0) output.Write(',');
+            output.Write(json);
         }
     }
 

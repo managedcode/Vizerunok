@@ -1,5 +1,6 @@
 using System.Globalization;
 using System.Runtime.InteropServices;
+using ManagedCode.Vizerunok.Drawing;
 using Point = (double X, double Y);
 
 namespace ManagedCode.Vizerunok.Color;
@@ -14,7 +15,7 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow)
     internal Contacts Union(Contacts other) =>
         new(Pairs | other.Pairs, Area.Zip(other.Area, (a, b) => a + b).ToArray(), Overflow || other.Overflow);
 
-    internal static Contacts Measure(string paths, int horizontal = 0, int vertical = 0, int size = 24)
+    internal static Contacts Measure(string paths, Window? view = null, int size = 24)
     {
         var mask = new Mask(size);
         var remaining = paths.AsSpan();
@@ -29,7 +30,7 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow)
             remaining = remaining[(end + 3)..];
         }
 
-        return mask.Read(horizontal, vertical);
+        return mask.Read(view ?? Window.Full);
     }
 
     private sealed class Mask(int size)
@@ -107,15 +108,17 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow)
             }
         }
 
-        internal Contacts Read(int horizontal, int vertical)
+        internal Contacts Read(Window view)
         {
             var pairs = 0;
             var area = new int[5];
-            var left = horizontal > 0 ? N / 2 : 0;
-            var top = vertical > 0 ? N / 2 : 0;
-            for (var y = top; y < (vertical < 0 ? N / 2 : N); y++)
+            var left = (view.X + 12) * N / 24;
+            var top = (view.Y + 12) * N / 24;
+            var right = left + view.Width * N / 24;
+            var bottom = top + view.Height * N / 24;
+            for (var y = top; y < bottom; y++)
             {
-                for (var x = left; x < (horizontal < 0 ? N / 2 : N); x++)
+                for (var x = left; x < right; x++)
                 {
                     var index = y * N + x;
                     var role = _image[index];

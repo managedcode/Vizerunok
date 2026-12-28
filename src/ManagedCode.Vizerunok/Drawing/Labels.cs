@@ -17,10 +17,10 @@ internal static class Labels
         ["boiko"] = [0, 0, 0, 0],
         ["yavoriv"] = [3, 4, 0],
         ["volyn"] = [0, 1, 3, 0],
-        ["sorokoklyn"] = [0, 0, 0],
+        ["sorokoklyn"] = [0, 0, 0, 0],
         ["borshchiv"] = [0, 3, 0],
-        ["opishnia"] = [0, 1, -1],
-        ["polissia"] = [1, 1, 1],
+        ["opishnia"] = [0, 1, -1, 1],
+        ["polissia"] = [1, 1, 1, 1],
         ["vytynanka"] = [3, 0, 2],
         ["chernihiv"] = [0, 1, 2],
         ["ruzha"] = [0, 2, 0],
@@ -29,7 +29,7 @@ internal static class Labels
         ["kylym"] = [-1, -1, -1],
         ["lemko"] = [2, 1, 5],
         ["horodok"] = [2, 3, 2, 1],
-        ["lizhnyk"] = [0, 0, 0],
+        ["lizhnyk"] = [0, 0, 0, -1],
     };
 
     internal static void Abstract(List<LocalizedText> notes, string key, int index)
@@ -40,6 +40,7 @@ internal static class Labels
             ("krolevets", 0) => new("A bird with a stepped tail stands on a narrow band.", "Птах зі східчастим хвостом стоїть на вузькій смужці."),
             ("krolevets", 1) => new("A tulip opens between two leaves.", "Між двома листками розкривається тюльпан."),
             ("krolevets", _) => new("Zigzags run in parallel rows.", "Зигзаги лягають рівними рядами."),
+            ("lizhnyk", _) => new("Two colours alternate in broad zigzag bands.", "Дві барви чергуються в широких зигзагоподібних смугах."),
             ("kosiv", _) => new("Dark lines trace pairs of waves.", "Темні лінії окреслюють парні хвилі."),
             ("hutsul", 0) => new("One diamond fits inside the next.", "Ромби вкладено один в один."),
             ("hutsul", _) => new("Four diamonds surround a fifth.", "Чотири ромби оточують п’ятий."),

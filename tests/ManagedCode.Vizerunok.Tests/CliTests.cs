@@ -157,6 +157,55 @@ public sealed class CliTests : IDisposable
     }
 
     [Test]
+    public async Task InterleavedGroupsKeepIdsShapesAndExplicitSchools()
+    {
+        const string input = """
+            [{"id":0,"name":"Лада","group":"one","shape":"card"},
+             {"id":1,"name":"Лада","group":"two","school":"hutsul","figure":"square"},
+             {"id":2,"name":"Лада","figure":"round"},
+             {"id":3,"name":"Ірина","group":"one"},
+             {"id":4,"name":"ЛАДА","group":"one","shape":"cover","school":"kosiv","figure":"round","roundness":0}]
+            """;
+        var result = await RunAsync(["batch", "-", "--json"], input);
+        await Assert.That(result.Code).IsEqualTo(0);
+        using var json = JsonDocument.Parse(result.Output);
+        var rows = json.RootElement;
+        await Assert.That(rows.EnumerateArray().Select(r => r.GetProperty("id").GetInt32()).SequenceEqual(Enumerable.Range(0, 5))).IsTrue();
+        await Assert.That(rows[0].GetProperty("school").GetString()).IsEqualTo("kosiv");
+        await Assert.That(rows[4].GetProperty("school").GetString()).IsEqualTo("kosiv");
+        await Assert.That(rows[3].GetProperty("school").GetString()).IsNotEqualTo("kosiv");
+        await Assert.That(rows[1].GetProperty("school").GetString()).IsEqualTo("hutsul");
+        await Assert.That(rows[1].GetProperty("group").GetString()).IsEqualTo("two");
+        await Assert.That(rows[2].GetProperty("group").ValueKind).IsEqualTo(JsonValueKind.Null);
+        await Assert.That(rows[2].GetProperty("figure").GetString()).IsEqualTo("round");
+        await Assert.That(rows[2].GetProperty("roundness").GetDouble()).IsEqualTo(1);
+        await Assert.That(rows[4].GetProperty("roundness").GetDouble()).IsEqualTo(0);
+        await Assert.That(rows[0].GetProperty("explanation").GetProperty("english").GetString()).Contains("for this group");
+        await Assert.That(rows[2].GetProperty("svg").GetString()).IsEqualTo(PatternGenerator.Generate("Лада", new() { Figure = PatternFigure.Round }).Svg);
+
+        result = await RunAsync(["batch", "-", "--output", Output], input);
+        await Assert.That(result.Code).IsEqualTo(0);
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Лада-card.svg"))).IsEqualTo(rows[0].GetProperty("svg").GetString());
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Лада-card.txt"))).Contains("для цієї групи");
+    }
+
+    [Test]
+    [Arguments("round", PatternFigure.Round)]
+    [Arguments("square", PatternFigure.Square)]
+    [Arguments("triangular", PatternFigure.Triangular)]
+    public async Task FigureWorksForGenerateAndBadge(string value, PatternFigure figure)
+    {
+        var options = new PatternOptions { Figure = figure };
+        var result = await RunAsync(["generate", "Леся", "--figure", value, "--output", Output]);
+        await Assert.That(result.Code).IsEqualTo(0);
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Леся.svg"))).IsEqualTo(PatternGenerator.Generate("Леся", options).Svg);
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Леся.txt"))).Contains("--figure " + value);
+        result = await RunAsync(["badge", "Release", "--figure", value, "--output", Output]);
+        await Assert.That(result.Code).IsEqualTo(0);
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Release.svg"))).IsEqualTo(PatternGenerator.GenerateBadge("Release", options: options));
+    }
+
+    [Test]
     public async Task BatchProcessesTwoThousandItemsInOrder()
     {
         var input = "[" + string.Join(',', Enumerable.Range(0, 2000).Select(i => $$"""{"name":"item-{{i}}"}""")) + "]";
@@ -174,6 +223,8 @@ public sealed class CliTests : IDisposable
     [Arguments("""{"name":false}""")]
     [Arguments("""{"name":"x","id":"\uD800"}""")]
     [Arguments("""{"name":"x","shape":"disc"}""")]
+    [Arguments("""{"name":"x","figure":"circle"}""")]
+    [Arguments("""{"name":"x","group":123}""")]
     [Arguments("""{"name":"x","theme":"7"}""")]
     [Arguments("""{"name":"x","school":"missing"}""")]
     [Arguments("""{"name":"x","color":"invalid"}""")]
@@ -268,13 +319,19 @@ public sealed class CliTests : IDisposable
             var theme = Enum.Parse<PatternTheme>(row.GetProperty("theme").GetString()!, true);
             var options = new PatternOptions { School = "petrykivka", Theme = theme };
             string[] names = ["Олена", "Київ", "ManagedCode", "Vizerunok", "dotnet"];
-            var reports = names.Select(n => PatternGenerator.Generate(n, options).Accessibility).ToArray();
+            var reports = names.Select(n => PatternGenerator.Generate(n, options).Accessibility)
+                .Concat(names.Select(n => PatternGenerator.Generate(n, options with
+                {
+                    Shape = PatternShape.Card,
+                    Calm = 0.6,
+                    Roundness = 1,
+                }).Accessibility)).ToArray();
             var valid = reports.All(r => r.Passes);
             foreach (var vision in Enum.GetValues<ColorVision>())
             {
                 var values = reports.SelectMany(r => r.Results).Where(r => r.Vision == vision).ToArray();
                 var actual = row.GetProperty("contrast").GetProperty(vision.ToString());
-                if (values.Length != names.Length)
+                if (values.Length != 2 * names.Length)
                 {
                     valid = false;
                     await Assert.That(actual.ValueKind).IsEqualTo(JsonValueKind.Null);
@@ -351,6 +408,7 @@ public sealed class CliTests : IDisposable
 
     [Test]
     [Arguments("--style", "photo")]
+    [Arguments("--figure", "oval")]
     [Arguments("--roundness", "NaN")]
     [Arguments("--calm", "2")]
     public async Task InvalidDrawingSettingsDoNotCreateFiles(string option, string value)

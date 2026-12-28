@@ -43,8 +43,10 @@ internal static partial class Painted
         var calm = options.Calm >= 0.5;
         string DrawMotif(bool side)
         {
-            var canvas = new Canvas(options.Roundness, side ? options.Calm : 0);
-            var seed = new Seed(key + (side ? "/side" : "/main"), scene.Notes, role: side ? scene.Design.Side : scene.Design.Main);
+            var canvas = new Canvas(options.EffectiveRoundness, side ? options.Calm : 0);
+            var figure = side || Motifs.Schools[school].Count(options.Figure) == 0 ? PatternFigure.Any : options.Figure;
+            var seed = new Seed(key + (side ? "/side" : "/main"), scene.Notes,
+                role: side ? scene.Design.Side : scene.Design.Main, figure: figure);
             var pen = new Pen(canvas, side && !sewn ? -11.5 : 0, 0);
             (side ? art.Side ?? art.Main : art.Main)(pen, Paint.Roles, seed);
             Labels.Natural(scene.Notes, school, side, seed.First);
@@ -58,7 +60,7 @@ internal static partial class Painted
             return scene.Finish(new("one motif filling the square", "один мотив на весь квадрат"));
         }
 
-        var side = school == "boiko" ? main : DrawMotif(true);
+        var side = school == "boiko" && !(calm && options.Shape == PatternShape.Card) ? main : DrawMotif(true);
         if (options.Shape == PatternShape.Card)
         {
             scene.Add(side, paint, 12, 12, flip: !sewn, clip: sewn);
@@ -111,7 +113,7 @@ internal static partial class Painted
             scene.Add(main, paint, 36, 36, 1.85);
         }
 
-        var border = Border(art.Border, options.Roundness, calm);
+        var border = Border(art.Border, options.EffectiveRoundness, calm);
         for (var i = 0; i < 4; i++) scene.Add(border, paint, 36, 36, turn: i * 90, size: 72);
         return scene.Finish(new("a painted border with four corner motifs", "розписана облямівка й чотири кутові мотиви"));
     }

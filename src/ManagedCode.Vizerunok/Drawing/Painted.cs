@@ -212,7 +212,7 @@ internal static partial class Painted
 
     private static void OpishniaMain(Pen pen, Paint c, Seed v)
     {
-        var kind = v.Variant(1, 0, 2);
+        var kind = v.Variant(1, 0, 2, 0);
         if (kind == 0)
         {
             var shift = v.Next(3);
@@ -493,6 +493,8 @@ internal static partial class Painted
     private static void RuzhaMain(Pen pen, Paint c, Seed v)
     {
         var (rays, rim, heart) = (v.Pick(8, 8, 6, 10), v.Next(3), v.Next(3));
+        if (v.Figure == PatternFigure.Round) rim = 0;
+        if (v.Figure == PatternFigure.Triangular && rim == 0) rim = 1;
         (double, double) point(double r, double angle) => Pen.Polar(r, angle);
         var step = 360d / rays;
         if (rim == 0)

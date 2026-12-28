@@ -17,7 +17,6 @@ internal static class Abstract
         var scene = new Scene(school, name, options);
         var alphabet = Motifs.Schools[school];
         var seed = new Seed(school + "/" + name, separator: '#');
-        var count = alphabet.Draw.Length;
         var paints = scene.Paints.Length;
         var (a, b, c, layout) = scene.Design;
         seed.Skip(3);
@@ -26,38 +25,47 @@ internal static class Abstract
         var r = paints > 2 ? (q + 1) % paints : p;
         var calm = options.Calm >= 0.5;
         seed.Skip(calm ? 4 : 1);
+        if (calm && paints > 2)
+        {
+            var remaining = Enumerable.Range(0, paints).Where(i => i != p && i != q).ToArray();
+            r = seed.Pick<int>(remaining);
+        }
 
-        var radial = alphabet.Radial.Contains(a);
+        var guided = options.Figure != PatternFigure.Any && alphabet.Count(options.Figure) > 0;
         var used = new HashSet<int>();
-        void Place(int motif, int paint, double x, double y, double size, bool flip = false, int h = 0, int v = 0)
+        void Place(int motif, int paint, double x, double y, double width, bool flip = false, Window? window = null)
         {
             if (used.Add(motif)) Labels.Abstract(scene.Notes, school, motif);
-            var body = Tile(school, motif, options.Roundness, options.Calm);
-            // The ring is negative space when its ink matches the rays.
-            if (school == "ruzha" && motif == 2 && scene.Paints[paint].Main == scene.Paints[paint].Line)
+            var body = Tile(school, motif, options.EffectiveRoundness, options.Calm);
+            // Leave a gap between rings if the outline would merge into the main colour.
+            if ((school == "ruzha" && motif == 2 || calm && school == "kylym")
+                && scene.Paints[paint].Main == scene.Paints[paint].Line)
             {
                 body = body.Replace("@4", "@0", StringComparison.Ordinal);
             }
-            scene.Add(body, paint, x + size / 2, y + size / 2, size / (h == 0 ? 24 : 12), flip,
-                h: h, v: v, clip: true, groundSize: size);
+            var box = window ?? Window.Full;
+            var scale = width / box.Width;
+            scene.Add(body, paint, x + width / 2, y + box.Height * scale / 2, scale, flip,
+                clip: true, fill: true, window: window);
         }
 
         DrawingResult Crops(int columns, int rows, int size)
         {
-            // A cut may magnify a detail, but must never sever a bird or tree.
+            var allowed = alphabet.Allowed(options.Figure, false);
             for (var j = 0; j < rows; j++)
             {
                 for (var i = 0; i < columns; i++)
                 {
-                    var motif = seed.Next(count);
+                    var motif = seed.Pick<int>(allowed);
+                    if (i == columns - 1 && j == rows - 1 && used.Count == 1 && allowed.Length > 1 && used.Contains(motif))
+                    {
+                        motif = allowed.First(m => m != motif);
+                    }
                     var paint = seed.Next(paints);
                     var h = seed.Next(2) * 2 - 1;
                     var v = seed.Next(2) * 2 - 1;
-                    if (school == "vytynanka" && motif is 0 or 1)
-                    {
-                        h = v = 0;
-                    }
-                    Place(motif, paint, i * size, j * size, size, h: h, v: v);
+                    var crop = guided ? alphabet.Quarter.Contains(motif) : school != "vytynanka" || motif > 1;
+                    Place(motif, paint, i * size, j * size, size, window: crop ? Window.Edge(h, v) : null);
                 }
             }
 
@@ -72,22 +80,16 @@ internal static class Abstract
             case PatternShape.Strip:
                 for (var i = 0; i < 18; i++)
                 {
-                    var m = calm ? (i % 2 == 0 ? a : b) : (i % 4) switch { 1 => b, 3 => c, _ => a };
+                    var m = calm ? (i % 3) switch { 0 => a, 1 => b, _ => c } : (i % 4) switch { 1 => b, 3 => c, _ => a };
                     var paint = calm ? (i % 3) switch { 0 => p, 1 => q, _ => r } : (i % 4) switch { 0 => p, 2 => r, _ => q };
                     Place(m, paint, 24 * i, 0, 24, !calm && i % 4 == 2);
                 }
 
                 return scene.Finish(new("a band of eighteen squares", "смуга з вісімнадцяти квадратів"));
             case PatternShape.Card:
-                if (!calm && layout > 2 && !alphabet.Woven) return Crops(6, 2, 12);
-                if (calm && layout == 3 && radial)
-                {
-                    var side = seed.Next(2) * 2 - 1;
-                    for (var i = 0; i < 3; i++) Place(a, i == 1 ? q : p, i * 24, 0, 24, h: i == 1 ? 1 : -1, v: side);
-                    return scene.Finish(new("three close views of the same motif", "три збільшені фрагменти одного мотиву"));
-                }
-
-                if (!calm && layout % 2 != 0)
+                if (calm) return CalmCard();
+                if (layout > 2 && !alphabet.Woven) return Crops(6, 2, 12);
+                if (layout % 2 != 0)
                 {
                     Place(a, p, 0, 0, 24);
                     Place(a, p, 48, 0, 24, true);
@@ -102,60 +104,24 @@ internal static class Abstract
                     return scene.Finish(new("four small squares between two large ones", "чотири малі квадрати між двома великими"));
                 }
 
-                var end = calm && layout == 2 ? b : a;
-                Place(end, p, 0, 0, 24);
-                Place(calm && layout is 1 or 2 ? a : b, q, 24, 0, 24);
-                Place(end, p, 48, 0, 24, true);
+                Place(a, p, 0, 0, 24);
+                Place(b, q, 24, 0, 24);
+                Place(a, p, 48, 0, 24, true);
                 return scene.Finish(new("a row of three with mirrored ends", "три квадрати із дзеркально відбитими краями"));
         }
 
+        if (calm) return CalmCover();
         if (layout == 4 && !alphabet.Woven) return Crops(4, 4, 18);
-        if (layout is 0 or 4 && (school == "vytynanka" || school == "krolevets" && (b == 0 || !calm && c == 0 || calm && a == 0)))
-        {
-            layout = 1;
-        }
         if (layout is 0 or 4)
         {
-            // Only horizontal reflection, never successive quarter turns.
-            for (var i = 0; i < 3; i++)
+            if (guided ? alphabet.Quarter.Contains(c) && alphabet.Central.Contains(b)
+                : school != "vytynanka" && !(school == "krolevets" && (b == 0 || c == 0)))
             {
-                for (var j = 0; j < 3; j++)
-                {
-                    var rank = (i == 1 ? 1 : 0) + (j == 1 ? 1 : 0);
-                    var motif = rank == 1 ? b : rank == 0 && !calm ? c : a;
-                    var paint = rank == 1 ? q : rank == 0 && !calm ? r : p;
-                    Place(motif, paint, i * 36 - 18, j * 36 - 18, 36, i == 2);
-                }
+                return Lattice(a, b, c);
             }
-
-            return scene.Finish(new("a lattice extending beyond the edges", "сітка, що продовжується за краями квадрата"));
+            layout = 1;
         }
-
-        if (layout == 2)
-        {
-            Place(a, p, 0, 0, 48);
-            (int X, int Y)[] rim = [(2, 0), (2, 1), (2, 2), (1, 2), (0, 2)];
-            for (var i = 0; i < rim.Length; i++)
-            {
-                Place(calm || i % 2 == 0 ? b : c, i % 2 == 0 ? q : r, rim[i].X * 24, rim[i].Y * 24, 24, !calm && i < 3);
-            }
-            return scene.Finish(new("one large square edged by five small ones", "один великий квадрат і п’ять малих уздовж двох боків"));
-        }
-
-        if (calm)
-        {
-            var sign = layout == 3 && radial ? seed.Next(2) * 2 - 1 : 0;
-            for (var i = 0; i < 2; i++)
-            {
-                for (var j = 0; j < 2; j++)
-                {
-                    var m = layout == 1 && i != j ? b : a;
-                    var paint = i != j ? q : sign != 0 && i == 1 ? r : p;
-                    Place(m, paint, i * 36, j * 36, 36, sign == 0 && i == 1, i == 0 ? sign : -sign, j == 0 ? sign : -sign);
-                }
-            }
-            return scene.Finish(new("four squares facing one another", "чотири квадрати, обернені один до одного"));
-        }
+        if (layout == 2) return Rim();
 
         if (layout == 1)
         {
@@ -178,5 +144,120 @@ internal static class Abstract
         Place(a, p, 0, 18, 36);
         Place(a, p, 36, 18, 36, true);
         return scene.Finish(new("a mirrored pair between narrow bands", "дзеркальна пара між вузькими смугами"));
+
+        DrawingResult Lattice(int centre, int edge, int corner)
+        {
+            // Reflect the right corners. Successive quarter turns form a pinwheel.
+            for (var i = 0; i < 3; i++)
+            {
+                for (var j = 0; j < 3; j++)
+                {
+                    var rank = (i == 1 ? 1 : 0) + (j == 1 ? 1 : 0);
+                    var motif = rank == 1 ? edge : rank == 0 ? corner : centre;
+                    var paint = rank == 1 ? q : rank == 0 ? r : p;
+                    Place(motif, paint, i * 36 - 18, j * 36 - 18, 36, i == 2);
+                }
+            }
+            return scene.Finish(new("a lattice extending beyond the edges", "сітка, що продовжується за краями квадрата"));
+        }
+
+        DrawingResult Rim()
+        {
+            Place(a, p, 0, 0, 48);
+            (int X, int Y)[] rim = [(2, 0), (2, 1), (2, 2), (1, 2), (0, 2)];
+            for (var i = 0; i < rim.Length; i++)
+            {
+                Place(i % 2 == 0 ? b : c, i % 2 == 0 ? q : r, rim[i].X * 24, rim[i].Y * 24, 24, !calm && i < 3);
+            }
+            return scene.Finish(new("one large square edged by five small ones", "один великий квадрат і п’ять малих уздовж двох боків"));
+        }
+
+        (int First, int Last) Companions(int centre)
+        {
+            var others = new[] { a, b, c }.Where(m => m != centre).Distinct().ToArray();
+            return (others.Length > 0 ? others[0] : centre, others.Length > 1 ? others[1] : centre);
+        }
+
+        DrawingResult CalmCard()
+        {
+            int[] roles = [a, b, c];
+            var middle = roles.FirstOrDefault(layout == 4 ? alphabet.Quarter.Contains : alphabet.Central.Contains, -1);
+            if (layout == 0 || middle < 0)
+            {
+                Place(a, p, 0, 0, 24);
+                Place(b, q, 24, 0, 24);
+                Place(c, r, 48, 0, 24, true);
+                return scene.Finish(new("a row of three squares", "три квадрати в ряд"));
+            }
+
+            var (first, last) = Companions(middle);
+            if (layout == 1)
+            {
+                Place(middle, p, 0, 0, 12, window: Window.Edge(1, 0));
+                Place(first, q, 12, 0, 24);
+                Place(last, r, 36, 0, 24, true);
+                Place(middle, p, 60, 0, 12, window: Window.Edge(-1, 0));
+                return scene.Finish(new("two squares between matching halves", "два квадрати між половинками одного мотиву"));
+            }
+            if (layout == 4)
+            {
+                Place(first, q, 0, 0, 24);
+                seed.Skip(paints > 2 ? 1 : 2);
+                Place(middle, p, 24, 0, 24, window: Window.Edge(seed.Coin() ? -1 : 1, 1));
+                Place(last, r, 48, 0, 24);
+                return scene.Finish(new("a magnified quarter between two squares", "збільшена чверть мотиву між двома квадратами"));
+            }
+
+            Place(middle, p, layout == 2 ? 0 : 24, 0, 48, window: Window.Middle);
+            var x = layout == 2 ? 48 : 0;
+            if (last == middle)
+            {
+                Place(first, q, x, 0, 24);
+            }
+            else
+            {
+                // Both companions fit beside the enlarged motif without cutting either one.
+                Place(first, q, x, 0, 12);
+                Place(last, r, x + 12, 0, 12);
+                Place(last, r, x, 12, 12);
+                Place(first, q, x + 12, 12, 12);
+            }
+            return scene.Finish(new("a wide detail beside a square panel", "широкий фрагмент поруч із квадратним панно"));
+        }
+
+        DrawingResult CalmCover()
+        {
+            int[] roles = [a, b, c];
+            var quarter = roles.FirstOrDefault(alphabet.Quarter.Contains, -1);
+            var middle = roles.FirstOrDefault(alphabet.Central.Contains, -1);
+            if (layout == 0 && quarter >= 0)
+            {
+                // Only a quarter survives at the corners and half a tile along each edge.
+                var (first, last) = Companions(quarter);
+                if (alphabet.Central.Contains(first)) return Lattice(last, first, quarter);
+                if (alphabet.Central.Contains(last)) return Lattice(first, last, quarter);
+            }
+            if (layout == 1 && quarter >= 0)
+            {
+                var fourth = Enumerable.Range(0, paints).FirstOrDefault(i => i != p && i != q && i != r, p);
+                Place(a, p, 0, 0, 36);
+                Place(b, q, 36, 0, 36);
+                Place(c, r, 0, 36, 36);
+                Place(quarter, fourth, 36, 36, 36, window: Window.Edge(-1, -1));
+                return scene.Finish(new("three squares and one enlarged quarter", "три квадрати й одна збільшена чверть мотиву"));
+            }
+            if (layout is 0 or 2 || middle < 0) return Rim();
+            if (layout == 4)
+            {
+                Place(middle, p, 0, 0, 72);
+                return scene.Finish(new("one motif filling the square", "один мотив на весь квадрат"));
+            }
+
+            var (left, right) = Companions(middle);
+            Place(middle, p, 0, 0, 72, window: Window.Middle);
+            Place(left, q, 0, 36, 36);
+            Place(right, r, 36, 36, 36);
+            return scene.Finish(new("a wide detail above two squares", "широкий фрагмент над двома квадратами"));
+        }
     }
 }

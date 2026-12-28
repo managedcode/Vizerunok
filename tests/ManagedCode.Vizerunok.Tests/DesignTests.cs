@@ -113,12 +113,13 @@ public sealed class DesignTests
     [Test]
     public async Task LatticeCornersAreReflectionsAndCannotBeRotationOnly()
     {
-        var checkedCount = 0;
+        var sharpSchools = new HashSet<string>(StringComparer.Ordinal);
+        var calmSchools = new HashSet<string>(StringComparer.Ordinal);
         foreach (var s in Schools.All)
         {
             foreach (var calm in new[] { 0, 0.6 })
             {
-                for (var i = 0; i < 32; i++)
+                for (var i = 0; i < 80; i++)
                 {
                     var name = FormattableString.Invariant($"sample-{i}");
                     var plan = Design.Choose(s.Key, name, calm >= 0.5);
@@ -136,12 +137,15 @@ public sealed class DesignTests
                         "translate(0 0) scale(1.5)", "translate(0 72) scale(1.5)",
                         "translate(72 0) scale(-1.5 1.5)", "translate(72 72) scale(-1.5 1.5)",
                     })).IsTrue();
-                    checkedCount++;
+                    (calm < 0.5 ? sharpSchools : calmSchools).Add(s.Key);
                     break;
                 }
             }
         }
-        await Assert.That(checkedCount).IsGreaterThan(40);
+        await Assert.That(sharpSchools.SetEquals(Schools.All.Select(s => s.Key).Where(k => k != "vytynanka"))).IsTrue();
+        // A calm lattice needs a safe corner and a second motif that can be split along the edges.
+        await Assert.That(calmSchools.SetEquals(["hutsul", "trypillia", "podillia", "polissia",
+            "chernihiv", "kylym", "lizhnyk", "horodok"])).IsTrue();
     }
 
     [Test]

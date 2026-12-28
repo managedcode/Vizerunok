@@ -62,7 +62,12 @@ internal static class Reports
     private static StyleCheck MeasureStyle(PatternOptions options, ColorVision[] visions)
     {
         string[] names = ["Олена", "Київ", "ManagedCode", "Vizerunok", "dotnet"];
-        var reports = names.Select(name => PatternGenerator.Generate(name, options).Accessibility).ToArray();
+        var calm = options with { Shape = PatternShape.Card, Calm = 0.6, Roundness = 1 };
+        var reports = names.SelectMany(name => new[]
+        {
+            PatternGenerator.Generate(name, options).Accessibility,
+            PatternGenerator.Generate(name, calm).Accessibility,
+        }).ToArray();
         var difference = new Dictionary<string, double>();
         var contrast = new Dictionary<string, double?>();
         foreach (var vision in visions)

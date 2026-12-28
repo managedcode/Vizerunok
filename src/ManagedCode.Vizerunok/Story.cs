@@ -27,12 +27,34 @@ internal static class Story
         var lot = uk
             ? "Кожна школа тягне для імені свій жереб. Виграє найбільше число. Для того самого імені числа завжди однакові, тож і школа та сама."
             : "Each school draws a numbered lot for the name. The highest number wins. The same name always gives each school the same number, so it always leads to the same school.";
-        if (options.School is not null)
+        if (pattern.Grouped)
+        {
+            lot = uk ? "Цю школу вибрано для цієї групи." : "This school was chosen for this group.";
+        }
+        else if (options.School is not null)
         {
             lot = uk ? "Для цього візерунка школу вибрано вручну. За автоматичного вибору кожна школа тягне для імені жереб. Виграє найбільше число, а для того самого імені воно щоразу те саме."
                      : "This school was chosen by hand. In automatic selection each school draws a numbered lot for the name. The highest number wins, and the same name always draws the same lots.";
         }
+        else if (options.Figure != PatternFigure.Any)
+        {
+            lot = uk ? "Серед шкіл, які мають щонайменше два мотиви потрібної форми, виграє школа з найбільшим жеребом для цього імені."
+                     : "Among schools with at least two motifs of the requested figure, the highest lot for this name wins.";
+        }
         Line(lot);
+        if (options.Figure != PatternFigure.Any)
+        {
+            var figure = options.Figure switch
+            {
+                PatternFigure.Round => uk ? "круглі" : "round",
+                PatternFigure.Square => uk ? "квадратні й ромбічні" : "square and diamond",
+                _ => uk ? "трикутні" : "triangular",
+            };
+            var matches = Drawing.Motifs.Schools[school.Key].Count(options.Figure) > 0;
+            Line(uk
+                ? $"Запитано {figure} мотиви. " + (matches ? "Їхня форма визначає вибір основного мотиву." : "У цієї школи таких немає, тож використано її власні мотиви.")
+                : $"You asked for {figure} motifs. " + (matches ? "This guides the choice of the main motif." : "This school has none, so the pattern keeps the school's own motifs."));
+        }
         Line(uk ? $"Композиція — {drawing.Layout.Ukrainian}. Це вільна сучасна інтерпретація традиції."
                 : $"The design takes the form of {drawing.Layout.English}. The drawing is a free modern interpretation of the tradition.");
 
@@ -48,7 +70,7 @@ internal static class Story
         Line();
         var (theme, english, ukrainian) = Theme(options.Theme);
         var palette = options.Color is null ? (uk ? ukrainian : english) : (uk ? $"за кольором {options.Color}" : $"based on {options.Color}");
-        var round = options.Roundness.ToString("R", CultureInfo.InvariantCulture);
+        var round = options.EffectiveRoundness.ToString("R", CultureInfo.InvariantCulture);
         var calm = options.Calm.ToString("R", CultureInfo.InvariantCulture);
         var natural = options.Style == PatternStyle.Natural;
         Line(uk ? $"Стиль {(natural ? "натуральний" : "абстрактний")}. Заокруглення — {round}, спокій — {calm}. Палітра {palette}."
@@ -81,6 +103,7 @@ internal static class Story
         var color = options.Color is null ? "" : " --color " + Quote(options.Color);
         var css = options.CssClass is null ? "" : " --css-class " + Quote(options.CssClass);
         var selected = options.School is null ? "" : " --school " + school.Key;
+        if (options.Figure != PatternFigure.Any) selected += " --figure " + options.Figure.ToString().ToLowerInvariant();
         Line($"vizerunok generate{selected} --shape {options.Shape.ToString().ToLowerInvariant()} --style {(natural ? "natural" : "abstract")} --roundness {round} --calm {calm} --theme {theme}{color}{css} --language both -- {Quote(pattern.Name)}");
         Line();
         Line(uk ? "Джерела" : "Sources");

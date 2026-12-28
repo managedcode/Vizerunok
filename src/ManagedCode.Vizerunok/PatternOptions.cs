@@ -6,7 +6,7 @@ public enum PatternShape
     /// <summary>One square motif, for icons and avatars.</summary>
     Tile,
 
-    /// <summary>A motif between two side motifs, three times wider than tall, for cards.</summary>
+    /// <summary>A composition three times wider than tall, for cards.</summary>
     Card,
 
     /// <summary>A large square composition, for covers and hero sections.</summary>
@@ -14,6 +14,22 @@ public enum PatternShape
 
     /// <summary>A long band, eighteen times wider than tall, for headers and footers.</summary>
     Strip,
+}
+
+/// <summary>The geometry to look for in a school's motifs.</summary>
+public enum PatternFigure
+{
+    /// <summary>Use the full range of motifs, including plants and birds.</summary>
+    Any,
+
+    /// <summary>Use circles, petals, arcs and spirals.</summary>
+    Round,
+
+    /// <summary>Use squares and diamonds.</summary>
+    Square,
+
+    /// <summary>Use triangles, rays and zigzags.</summary>
+    Triangular,
 }
 
 /// <summary>How close a pattern stays to the handmade original.</summary>
@@ -63,14 +79,23 @@ public sealed record PatternOptions
     /// <summary>The composition to draw.</summary>
     public PatternShape Shape { get; init; } = PatternShape.Tile;
 
+    /// <summary>
+    /// Selects motifs and, by default, a school with at least two matches.
+    /// A named school with no match keeps its own motifs. In natural style this guides the central motif.
+    /// </summary>
+    public PatternFigure Figure { get; init; } = PatternFigure.Any;
+
     /// <summary>How close the pattern stays to the handmade original.</summary>
     public PatternStyle Style { get; init; } = PatternStyle.Abstract;
 
     /// <summary>
     /// From 0, sharp geometry, to 1, round shapes: zigzags become waves, stars become petals, and stepped weaving gets soft edges.
+    /// When omitted, this is 1 for <see cref="PatternFigure.Round"/> and 0 for other figures.
     /// In the natural style only brush tips and corners soften.
     /// </summary>
-    public double Roundness { get; init; }
+    public double? Roundness { get; init; }
+
+    internal double EffectiveRoundness => Roundness ?? (Figure == PatternFigure.Round ? 1 : 0);
 
     /// <summary>
     /// From 0, busy, to 1, calm: larger motifs, fewer small details, and fewer changes of color.

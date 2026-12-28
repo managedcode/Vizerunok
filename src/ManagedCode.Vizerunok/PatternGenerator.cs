@@ -6,19 +6,45 @@ using ManagedCode.Vizerunok.Drawing;
 
 namespace ManagedCode.Vizerunok;
 
-/// <summary>Draws Ukrainian folk patterns from names. The same name and options always give the same pattern.</summary>
+/// <summary>Draws Ukrainian folk patterns from names, individually or in groups.</summary>
 public static class PatternGenerator
 {
-    /// <summary>Draws the pattern of a name.</summary>
+    /// <summary>Draws the pattern of a name. The same name and options always give the same picture.</summary>
     /// <param name="name">Any text: a package id, a project, or a person. Case and outer spaces do not matter.</param>
-    /// <param name="options">The school, shape, and colors.</param>
+    /// <param name="options">The school, figure, shape, style and colors.</param>
     /// <exception cref="ArgumentException">The name is empty, or a setting is invalid.</exception>
     public static Pattern Generate(string name, PatternOptions? options = null)
     {
         options ??= new();
         Validate(options);
         var normalized = NameKey.Normalize(name);
-        var school = options.School is null ? Schools.Choose(normalized, Schools.All) : Schools.Get(options.School);
+        var school = options.School is null ? Schools.Choose(normalized, Schools.Matching(options.Figure)) : Schools.Get(options.School);
+        return Draw(name, normalized, school, options, grouped: false);
+    }
+
+    /// <summary>
+    /// Draws a group in input order. All shapes of the same name share a school.
+    /// Up to 24 different names draw distinct schools regardless of order. Longer lists avoid
+    /// the schools of the previous 12 different names, counting each name at its first appearance.
+    /// Explicit schools and figure restrictions take priority when they leave too few schools.
+    /// </summary>
+    /// <param name="items">Names and settings for one group. Use <see langword="null"/> for the default settings.</param>
+    /// <exception cref="ArgumentException">A setting is invalid or one name has conflicting schools or figures.</exception>
+    public static IEnumerable<Pattern> GenerateGroup(IEnumerable<(string Name, PatternOptions? Options)> items)
+    {
+        ArgumentNullException.ThrowIfNull(items);
+        var requests = items.Select(item =>
+        {
+            var options = item.Options ?? new PatternOptions();
+            Validate(options);
+            return (item.Name, Key: NameKey.Normalize(item.Name), Options: options);
+        }).ToArray();
+        var schools = Groups.Assign(requests.Select(r => (r.Key, r.Options)));
+        return requests.Select(r => Draw(r.Name, r.Key, schools[r.Key], r.Options, grouped: true));
+    }
+
+    private static Pattern Draw(string name, string normalized, School school, PatternOptions options, bool grouped)
+    {
         var drawing = options.Style == PatternStyle.Abstract
             ? Abstract.Draw(school.Key, normalized, options)
             : Painted.Draw(school.Key, normalized, options);
@@ -30,16 +56,19 @@ public static class PatternGenerator
             _ => "24 24",
         };
         var svg = $"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 {box}\"{Class(options)}>{drawing.Body}</svg>";
-        return new(name.Trim(), school, options, svg, drawing);
+        var resolved = grouped || options.Roundness is null
+            ? options with { School = grouped ? school.Key : options.School, Roundness = options.EffectiveRoundness }
+            : options;
+        return new(name.Trim(), school, resolved, svg, drawing, grouped);
     }
 
     private static readonly System.Buffers.SearchValues<char> HexDigits = System.Buffers.SearchValues.Create("0123456789abcdefABCDEF");
 
     private static void Validate(PatternOptions options)
     {
-        if (options.Roundness is not (>= 0 and <= 1)) throw new ArgumentOutOfRangeException(nameof(options), "Roundness must be between 0 and 1.");
+        if (options.EffectiveRoundness is not (>= 0 and <= 1)) throw new ArgumentOutOfRangeException(nameof(options), "Roundness must be between 0 and 1.");
         if (options.Calm is not (>= 0 and <= 1)) throw new ArgumentOutOfRangeException(nameof(options), "Calm must be between 0 and 1.");
-        if (!Enum.IsDefined(options.Style) || !Enum.IsDefined(options.Theme) || !Enum.IsDefined(options.Shape))
+        if (!Enum.IsDefined(options.Figure) || !Enum.IsDefined(options.Style) || !Enum.IsDefined(options.Theme) || !Enum.IsDefined(options.Shape))
             throw new ArgumentOutOfRangeException(nameof(options));
         if (options.Color is { } hex && (hex.Length != 7 || hex[0] != '#' || hex.AsSpan(1).ContainsAnyExcept(HexDigits)))
             throw new ArgumentException("Use a color in #RRGGBB format.", nameof(options));
