@@ -46,7 +46,7 @@ p { text-wrap:pretty }
 .solid:disabled,.quiet:disabled { opacity:.4 }
 
 /* One header for every page: the same height, the same links, always at the top */
-header { position:sticky; top:0; z-index:10; display:flex; align-items:center; justify-content:space-between; gap:var(--s3); height:var(--bar); padding-inline:var(--gut); background:white; view-transition-name:header }
+header { position:sticky; top:0; z-index:10; display:flex; align-items:center; justify-content:space-between; gap:var(--s3); height:var(--bar); padding-inline:var(--gut); background:#ffffffb8; -webkit-backdrop-filter:blur(21px) saturate(1.7); backdrop-filter:blur(21px) saturate(1.7); box-shadow:0 1px 0 #15100e14; view-transition-name:header }
 .brand { display:inline-flex; align-items:center; gap:10px; min-height:44px; font:900 27px/1 var(--display); letter-spacing:-.045em; text-decoration:none }
 .brand svg { width:34px; fill:var(--red); transition:rotate .6s var(--ease) }
 .brand:hover svg { rotate:90deg }
@@ -90,6 +90,10 @@ footer .wordmark { font:900 27px/1 var(--display); letter-spacing:-.045em; margi
 .button:is(:hover,:focus-visible) circle { stroke:var(--yellow) }
 .seam { fill:none; stroke:var(--ink); stroke-width:3; stroke-linecap:round; stroke-linejoin:round; pointer-events:none }
 .lift { pointer-events:none }
+#map :is(.patches,.linen,.buttons,.seam) { transition:opacity .3s }
+#map .shore { transition:fill .3s,stroke .3s }
+#map:has(.swatch:not([hidden])) :is(.patches,.linen,.buttons,.seam) { opacity:.45 }
+#map:has(.swatch:not([hidden])) .shore { fill:white; stroke:#8f8c8a }
 .lift .piece { stroke:var(--ink); stroke-width:4; stroke-linejoin:round; animation:lift .32s var(--ease) both }
 .lift .piece:not([fill]) { fill:url(#canvas) }
 .lift .fall { fill:var(--ink); stroke:var(--ink); stroke-width:5; stroke-linejoin:round; animation:sew .32s var(--ease) both }
@@ -98,12 +102,12 @@ footer .wordmark { font:900 27px/1 var(--display); letter-spacing:-.045em; margi
 .tags .off { opacity:0 }
 
 /* The swatch: what it is, where from, since when */
-.swatch { position:absolute; z-index:5; width:min(377px,calc(100vw - 28px)); background:white; box-shadow:0 0 0 1px #15100e1a,0 21px 55px #15100e33; transition:opacity .26s,translate .32s var(--ease),left .36s var(--ease),top .36s var(--ease),display .26s allow-discrete }
+.swatch { position:fixed; z-index:5; max-height:calc(100dvh - var(--bar) - 28px); overflow:auto; width:min(390px,calc(100vw - 28px)); padding:13px; background:white; box-shadow:0 0 0 1px #15100e24,0 5px 13px #15100e2e,0 34px 89px #15100e73; transition:opacity .26s,translate .32s var(--ease),display .26s allow-discrete }
 .swatch[hidden] { opacity:0; translate:0 13px; pointer-events:none }
 @starting-style { .swatch { opacity:0; translate:0 13px } }
 .swatch .cloth { height:133px; background:center/133px }
-.swatch .kind { display:inline-block; margin:var(--s2); padding:7px 11px 8px; background:white; font:700 15px/1 var(--display) }
-.swatch .text { padding:var(--s3) }
+.swatch .kind { display:inline-block; margin:10px; padding:7px 11px 8px; background:white; font:700 15px/1 var(--display) }
+.swatch .text { padding:var(--s3) 8px 8px }
 .swatch h3 { font-size:27px; line-height:1 }
 .swatch .row { margin-top:var(--s2) }
 .swatch .row b,.swatch small { display:block; color:var(--red); font:700 14px/1.2 var(--display) }
@@ -112,7 +116,7 @@ footer .wordmark { font:900 27px/1 var(--display); letter-spacing:-.045em; margi
 .swatch h3+p { margin-top:10px }
 .swatch .go { display:flex; align-items:center; justify-content:space-between; min-height:55px; margin-top:var(--s3); padding:0 var(--s3); color:white; background:var(--ink); font:700 17px/1 var(--display); text-decoration:none; transition:background .3s }
 .swatch .go:hover { background:var(--blue) }
-.swatch .close { display:none; place-items:center; position:absolute; top:var(--s2); right:var(--s2); width:44px; height:44px; background:white; font:700 26px/1 var(--display) }
+.swatch .close { display:none; place-items:center; position:absolute; top:21px; right:21px; width:44px; height:44px; background:white; font:700 26px/1 var(--display) }
 .swatch.pinned .close { display:grid }
 
 /* Constructor: the only strong field of colour on the page */
@@ -144,12 +148,24 @@ footer .wordmark { font:900 27px/1 var(--display); letter-spacing:-.045em; margi
 input[type=range] { grid-column:1/-1; width:100%; height:38px; appearance:none; background:linear-gradient(currentColor,currentColor) center/100% 3px no-repeat }
 input[type=range]::-webkit-slider-thumb { appearance:none; width:26px; height:26px; background:var(--yellow); border:4px solid var(--ink); border-radius:50% }
 input[type=range]::-moz-range-thumb { width:18px; height:18px; background:var(--yellow); border:4px solid var(--ink); border-radius:50% }
-.pickers { display:flex; flex-wrap:wrap; align-items:end; gap:10px 22px }
-.icons { display:flex; flex-wrap:wrap }
-.icons>b { width:100%; margin-bottom:4px; font:600 15px/1.2 var(--text) }
+/* The name decides, or the visitor does */
+.ways { display:grid; grid-template-columns:1fr 1fr; padding:5px; background:#ffffff2b; border-radius:99px }
+.ways label { position:relative }
+.ways input { position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer }
+.ways span { display:grid; place-items:center; min-height:46px; padding:0 var(--s1); font:700 17px/1 var(--display); border-radius:99px; transition:background .3s,color .3s }
+.ways label:hover span { background:#ffffff2b }
+.ways input:checked+span { color:var(--ink); background:white }
+.ways input:focus-visible+span { outline:3px solid var(--yellow); outline-offset:2px }
+.by-name { margin:var(--s1) 0 0; font:500 17px/1.4 var(--text) }
+.by-name b { font-weight:700 }
+.maker[data-way=name] .by-hand,.maker[data-way=hand] .by-name { display:none }
+.pickers { display:grid; gap:var(--s2); margin-top:var(--s1) }
+.icons { display:grid; grid-template-columns:repeat(4,1fr); gap:0 6px }
+.icons>b { grid-column:1/-1; margin-bottom:6px; font:600 15px/1.2 var(--text) }
+#use { margin-top:-5px; font:500 15px/1.35 var(--text) }
 .icons label { position:relative }
 .icons input { position:absolute; inset:0; opacity:0; width:100%; height:100%; cursor:pointer }
-.icons span { display:grid; place-items:center; width:46px; height:46px }
+.icons span { display:grid; justify-items:center; align-content:center; gap:4px; height:68px; font:600 14px/1.1 var(--text); border-radius:var(--r1); transition:background .3s,color .3s }
 .icons svg { width:27px; fill:none; stroke:currentColor; stroke-width:2.4 }
 .icons label:hover span { background:#ffffff2b }
 .icons input:checked+span { color:var(--ink); background:white }
@@ -487,7 +503,7 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
   .button { scale:1.4; transform-box:fill-box; transform-origin:center }
   .group-top,.library section { grid-template-columns:1fr }
   .tally { grid-template-columns:repeat(4,1fr) }
-  .swatch { position:fixed; inset:auto 0 0 0; width:auto; max-height:78dvh; overflow:auto; z-index:20 }
+  .swatch { inset:auto 0 0 0; width:auto; max-height:78dvh; overflow:auto; z-index:20 }
   .swatch .cloth { height:89px; background-size:89px }
   .swatch .close { display:grid }
   .maker { grid-template-columns:1fr; gap:var(--s2) }
@@ -558,7 +574,7 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
 .colours .swatches { border-radius:var(--r2); overflow:hidden }
 .step .face { border-radius:9px }
 .swatch,.bench,.share { border-radius:var(--r2) }
-.swatch { overflow:hidden }
+.swatch { overflow:hidden auto }
 .story-top .where b,.swatch .kind,.swatch .go,.swatch .close,#music,#traditions a,.tabs>button,.tabs label span { border-radius:99px }
 .swatch .go { margin-top:var(--s3) }
 .tabs { gap:var(--s1); flex-wrap:wrap }

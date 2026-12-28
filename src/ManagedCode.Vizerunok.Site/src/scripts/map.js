@@ -19,7 +19,8 @@ export function connectMap(map) {
   map.append(card);
   let shown = null, pinned = false, timer = 0, touch = false;
 
-  const narrow = () => getComputedStyle(card).position === "fixed";
+  const sheet = matchMedia("(width < 1000px)"), header = document.querySelector("header");
+  const narrow = () => sheet.matches;
 
   function raise(shape) {
     lift.replaceChildren();
@@ -60,13 +61,13 @@ export function connectMap(map) {
   function place(shape) {
     card.style.left = card.style.top = "";
     if (narrow()) return;
-    const box = map.getBoundingClientRect(), at = shape.getBoundingClientRect();
-    const width = card.offsetWidth, height = card.offsetHeight, gap = 14;
+    const at = shape.getBoundingClientRect(), gap = 14, ceiling = header.getBoundingClientRect().bottom + gap;
+    const width = card.offsetWidth, height = card.offsetHeight;
     const room = innerWidth - at.right > width + gap * 2;
     const left = room ? at.right + gap : Math.max(gap, at.left - gap - width);
-    const top = Math.max(gap, Math.min(at.top + at.height / 2 - height / 2, innerHeight - height - gap));
-    card.style.left = left - box.left + "px";
-    card.style.top = top - box.top + "px";
+    const top = Math.max(ceiling, Math.min(at.top + at.height / 2 - height / 2, innerHeight - height - gap));
+    card.style.left = left + "px";
+    card.style.top = top + "px";
   }
 
   function show(target, keep = false) {
@@ -121,5 +122,12 @@ export function connectMap(map) {
     touch = false;
     if (event.key === "Escape" && shown) hide(true);
   }, true);
-  addEventListener("scroll", () => { if (shown && !narrow()) hide(true); }, { passive: true });
+  // The swatch always stays whole on the screen: it follows its patch and leaves together with it.
+  const follow = () => {
+    if (!shown || narrow()) return;
+    const shape = shown.matches("a") ? shown.firstElementChild : shown, at = shape.getBoundingClientRect();
+    if (at.bottom < header.getBoundingClientRect().bottom || at.top > innerHeight) hide(true); else place(shape);
+  };
+  addEventListener("scroll", follow, { passive: true });
+  addEventListener("resize", follow);
 }

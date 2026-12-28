@@ -1,6 +1,6 @@
-# The two people in shirts
+# The two shirts
 
-These scripts make `men.glb` and `women.glb` of the website: linen shirts, cut from real pattern pieces, sewn and draped on human bodies.
+These scripts make `men.glb` and `women.glb` of the website: linen shirts, cut from real pattern pieces and sewn. The bodies only give the cloth its shape while it is draped. The website shows the shirts alone.
 
 **Sources, both CC0**
 
@@ -59,11 +59,14 @@ The same with `women`. `./run2.sh men 4` restarts at stage 4 (1 sew, 2 sew2, 3 h
 ## For the website
 
     python3 cuffs.py out/men.glb out/men.lifted.glb
-    python3 pack.py out/men.lifted.glb ../../src/ManagedCode.Vizerunok.Site/public/shirt/men.glb
-    python3 pack.py out/women.glb ../../src/ManagedCode.Vizerunok.Site/public/shirt/women.glb
+    $B -b -P light.py -- $PWD/out/men.lifted.glb $PWD/out/men.light.glb .3
+    $B -b -P light.py -- $PWD/out/women.glb $PWD/out/women.light.glb .3
+    python3 pack.py out/men.light.glb ../../src/ManagedCode.Vizerunok.Site/public/shirt/men.glb
+    python3 pack.py out/women.light.glb ../../src/ManagedCode.Vizerunok.Site/public/shirt/women.glb
     python3 linen.py "$LINEN/rough_linen_diff_2k.jpg" linen.png
 
 `cuffs.py` brings the gathers of the men's sleeves back outside the cuffs; the women's shirt does not need it.
+`light.py` takes the shirt out of the scene, keeps 30 % of its triangles and gives them the light and shade of the full model.
 `pack.py` stores the numbers as short integers, which makes the files a third smaller, and lightens the deepest folds.
 `linen.png` and the relief picture are then reduced to 1024 px and saved as `linen.webp` and `linen-relief.webp`.
 `src/scripts/shirt.js` knows where the embroidery lies: its `CUTS` repeat the numbers of `out/*.zones.json` in centimetres.

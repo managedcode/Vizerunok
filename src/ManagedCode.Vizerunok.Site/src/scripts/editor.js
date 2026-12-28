@@ -14,6 +14,8 @@ const defaults = { style: "abstract", shape: "cover", figure: "any", roundness: 
 const groups = ["shape", "figure"];
 const radios = group => [...document.getElementsByName(group)];
 const error = () => { status.textContent = status.dataset.error; };
+/** Nothing but the format is set, so the name alone makes the pattern. */
+const byName = options => !options.schools.length && Object.keys(defaults).every(key => key === "shape" || options[key] === defaults[key]);
 
 function read(params, schools) {
   const values = { ...defaults, schools: [] };
@@ -43,7 +45,7 @@ function fragment({ schools, ...options }) {
   const params = new URLSearchParams();
   if (schools.length) params.set("school", schools.join("+"));
   for (const [key, value] of Object.entries(options)) {
-    if (value !== "" && value != null) params.set(key, value);
+    if (value !== defaults[key] && value !== "" && value != null) params.set(key, value);
   }
   return "#" + params;
 }
@@ -136,7 +138,7 @@ function show(drawing) {
 export async function start(lang, schools, syncLanguage, fail) {
   const uk = lang === "uk";
   let options = { ...defaults, schools: [] };
-  let call, drawing, version = 0, touched = false, timer;
+  let call, drawing, version = 0, touched = false, timer, handmade;
   const ready = await new Promise(resolve => {
     call = engine(() => resolve(true), () => { fail(); resolve(false); });
   });
@@ -171,6 +173,7 @@ export async function start(lang, schools, syncLanguage, fail) {
     clearTimeout(timer);
     if (!last()) return;
     choose(o.schools, drawing.keys);
+    $("by-name").textContent = o.name + " → " + drawing.title;
     timer = setTimeout(settle, 160, drawing);
   });
 
@@ -193,6 +196,12 @@ export async function start(lang, schools, syncLanguage, fail) {
     update();
   }
 
+  /** "The name decides" puts the choices aside, "I choose" takes them out again. */
+  function decide(way) {
+    $("editor").dataset.way = way;
+    radios("way").find(r => r.value === way).checked = true;
+  }
+
   function update() {
     version++;
     const typed = field.value.trim();
@@ -200,6 +209,7 @@ export async function start(lang, schools, syncLanguage, fail) {
     syncLanguage(typed || touched ? fragment({ name, ...options }) : "");
     status.textContent = "";
     for (const key of groups) radios(key).find(r => r.value === options[key]).checked = true;
+    $("use").textContent = radios("shape").find(r => r.checked).dataset.use;
     $("natural").checked = options.style === "natural";
     $("roundness").value = Math.round(options.roundness * 100);
     $("richness").value = Math.round((1 - options.calm) * 100);
@@ -208,6 +218,13 @@ export async function start(lang, schools, syncLanguage, fail) {
 
   $("settings").oninput = ({ target }) => {
     if (target.id === "repeat") show(drawing);
+    else if (target.name === "way") {
+      const { shape } = options;
+      if (target.value === "name") handmade = options;
+      options = normalize(target.value === "name" ? { ...defaults, schools: [], shape } : { ...options, ...handmade, shape });
+      decide(target.value);
+      update();
+    }
     else if (target.id === "richness") change({ calm: (100 - Number(target.value)) / 100 });
     else if (target.id === "roundness") change({ roundness: Number(target.value) / 100 });
     else if (target.name === "figure") change({ figure: target.value, roundness: target.value === "round" ? 1 : 0 });
@@ -241,6 +258,8 @@ export async function start(lang, schools, syncLanguage, fail) {
         await palette.restore(parsed);
         if (id !== version) return;
         options = parsed;
+        handmade = undefined;
+        decide(byName(options) ? "name" : "hand");
         touched = true;
         $("repeat").checked = false;
       }

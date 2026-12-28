@@ -13,7 +13,6 @@ const count = (kind: string) => all.filter(m => m.kind === kind).length;
 const strip = (list: any[]) => list.map(s => s.key);
 const pick = (keys: string[], n: number) => strip(keys.map(find).filter(Boolean)).slice(0, n);
 const old = pick(["volyn", "krolevets", "kosiv", "borshchiv", "lizhnyk", "putyla"], 5), fresh = strip(modern).slice(0, 5);
-const kulzhynskyi = "https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=";
 
 const rules = [
   [t("It repeats", "Він повторюється"), t("An ornament is a set of motifs that people used again and again. A single picture does not count.", "Орнамент — це набір мотивів, які вживали знову й знову. Окрема картина сюди не входить.")],
@@ -35,23 +34,6 @@ const reading = [
   [t("Red numbers", "Червоні цифри"), t("Each number after a sentence leads to its source at the bottom of the page.", "Кожна цифра після речення веде до свого джерела внизу сторінки.")],
   [t("A pattern from a name", "Візерунок за іменем"), t("The constructor picks a historical ornament for a name and builds a modern composition. It tells nothing about the roots of the person.",
     "Конструктор добирає до імені історичний орнамент і складає сучасну композицію. Про походження людини вона нічого не каже.")],
-];
-// Entries that were here once, with the page that made us change our mind.
-const removed = [
-  [t("Tavrian painting", "Таврійський розпис"), t("The story of it rests on memories written down much later.", "Розповідь про нього спирається на спогади, записані значно пізніше."),
-    [["https://ocnt.com.ua/tavrijskij-rozpis-divo-prichornomorya/", t("Description", "Опис")]]],
-  [t("Samchykivka painting", "Самчиківський розпис"), t("We found no house, object or drawing with a date before 1950. It is now in the modern group.", "Ми не знайшли хати, речі чи замальовки з датою до 1950 року. Тепер він у сучасній групі."),
-    [["https://www.ukrainer.net/samchykivskyy-rozpys/", t("Report", "Репортаж")], [page("samchykivka"), t("Our new drawing", "Наш новий малюнок")]]],
-  [t("Panianky", "Панянки"), t("Painted Christmas gingerbread from Slobozhanshchyna. It is food, and the atlas is about things that last.", "Розписні різдвяні пряники зі Слобожанщини. Це їжа, а атлас про речі, що лишаються."),
-    [["https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/", t("Heritage list", "Перелік спадщини")]]],
-  [t("Gagauz carpets", "Гагаузькі килими"), t("The study describes how the fashion for carpets changed, and the local collection has no dated piece from before 1950.", "У праці описано, як мінялася мода на килими, а в місцевій збірці немає датованого зразка до 1950 року."),
-    [["https://dspace.onu.edu.ua/server/api/core/bitstreams/378621ba-8a80-471f-abd7-b8a786dba36d/content#page=4", t("Study", "Праця")], ["https://thegard.city/articles/486370/hto-taki-gagauzi-z-odeschini", t("Collection in Vynohradivka", "Збірка у Виноградівці")]]],
-  [t("Kobolchyn pottery", "Коболчинська кераміка"), t("The burnished black bowl and the pot wrapped in wire that represent it have no dates.", "Чорна лощена миска й посудина, обплетена дротом, якими її представляють, не мають дат."),
-    [["https://bukcentre.cv.ua/index.php/tradytsiina-kultura/tradytsiini-remesla/5559-bessarabs-ke-goncharstvo-ta-samobutnya-tvorchist-ivana-gonchara.html", t("Regional centre", "Обласний центр")]]],
-  [t("Ruzha and Sorokoklyn", "Ружа й сорококлин"), t("These are names of single Easter egg designs, not of whole traditions. They stay inside the ornaments of their regions.", "Це назви окремих писанок, а не цілих традицій. Вони лишилися всередині орнаментів своїх країв."),
-    [[kulzhynskyi + "148", t("Kulzhynskyi’s catalogue", "Каталог Кульжинського")], [kulzhynskyi + "208", t("Plate XVIII", "Таблиця XVIII")], [page("hutsul-pysanka"), t("Easter eggs of the Kosiv area", "Писанки Косівщини")]]],
-  [t("Tsvitne embroidery", "Вишивка з Цвітного"), t("The shirt was put together from two parts, and nobody knows when the berries were embroidered. A dated shirt from the same oblast took its place.", "Сорочку складено з двох частин, і коли вишили ягідки, невідомо. Її місце зайняла датована сорочка з тієї ж області."),
-    [["https://babayelka.kr.ua/news/82-traditsiini-vishiti-sorochki-kirovohradschini-istoriia-ta-elementi", t("Article", "Стаття")], [page("holovanivsk"), t("Shirt from Holovanivsk district", "Сорочка з Голованівщини")]]],
 ];
 const schema = (url: string, image: string) => ({ "@type": "AboutPage", name, url, inLanguage: lang, image });
 ---
@@ -78,11 +60,6 @@ const schema = (url: string, image: string) => ({ "@type": "AboutPage", name, ur
   <section class="reading wrap" id="interpretation">
     <h2>{t("How to read the evidence", "Як читати докази")}</h2>
     <dl>{reading.map(([title, text]) => <div><dt>{title}</dt><dd>{text}</dd></div>)}</dl>
-  </section>
-  <section class="reading wrap" id="changes">
-    <div><h2>{t("What we removed", "Що ми прибрали")}</h2>
-    <p>{t("Eight entries were in the atlas and left it, because we could not prove them.", "Вісім записів були в атласі, але доказів забракло, і ми їх прибрали.")}</p></div>
-    <dl>{removed.map(([title, text, links]) => <div><dt>{title}</dt><dd>{text} <span class="links">{links.map(([url, label]) => <a href={url}>{label}{url.startsWith("http") && " ↗"}</a>)}</span></dd></div>)}</dl>
   </section>
   <section class="try"><h2>{t("Every source in one place", "Усі джерела в одному місці")}</h2><a class="solid" href={home + "sources/"}>{t("Open the list", "Відкрити список")} →</a></section>
 </Page>

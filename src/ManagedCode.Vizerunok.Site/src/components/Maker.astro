@@ -6,16 +6,16 @@ const { t, names, palettes, home } = edition(lang);
 
 const square = "M5 5H23V23H5Z";
 const figures = [
-  ["any", t("Any figure", "Будь-яка фігура"), "M14 3L17 11L25 14L17 17L14 25L11 17L3 14L11 11Z"],
+  ["any", t("Any", "Будь-яка"), "M14 3L17 11L25 14L17 17L14 25L11 17L3 14L11 11Z"],
   ["round", t("Circles", "Кола"), "M4 14a10 10 0 1 0 20 0a10 10 0 1 0-20 0"],
   ["square", t("Squares", "Квадрати"), square],
   ["triangular", t("Triangles", "Трикутники"), "M14 4L25 23H3Z"],
 ];
 const shapes = [
-  ["tile", t("Tile", "Плитка"), square],
-  ["cover", t("Cover", "Обкладинка"), "M4 4H24V24H4ZM4 9H24M4 19H24"],
-  ["card", t("Card", "Листівка"), "M3 7H25V21H3Z"],
-  ["strip", t("Strip", "Смуга"), "M2 11H26V17H2Z"],
+  ["cover", t("Square", "Квадрат"), square, t("A finished square picture: for a profile, a cover or a print.", "Готова квадратна картинка: на аватарку, обкладинку чи друк.")],
+  ["card", t("Card", "Листівка"), "M3 7H25V21H3Z", t("A wide picture: for a postcard or a banner.", "Широка картинка: на листівку чи банер.")],
+  ["strip", t("Strip", "Смуга"), "M2 11H26V17H2Z", t("A long band: for a towel, a ribbon or the top of a page.", "Довга смуга: на рушник, стрічку чи верх сторінки.")],
+  ["tile", t("Tile", "Плитка"), "M4 4H24V24H4ZM14 4V24M4 14H24", t("One piece that repeats without seams: for cloth, paper or a background.", "Шматок, що повторюється без швів: на тканину, папір чи тло.")],
 ];
 const steps = [
   ["choose", t("Ornament", "Орнамент"), "chosen-name"], ["palette", t("Colours", "Барви"), "palette-name"], ["design", t("Tile", "Плитка"), "design-name"],
@@ -37,7 +37,7 @@ const designs = [
 ];
 const sizes = [["wide", t("Post", "Допис")], ["post", t("Portrait", "Вертикальна")], ["story", t("Story", "Сторіс")]];
 ---
-<section class="maker" id="editor">
+<section class="maker" id="editor" data-way="name">
   <div class="maker-side">
     <div class="maker-top">
       <h1>{t("A pattern from your name", "Візерунок із твого імені")}</h1>
@@ -51,25 +51,31 @@ const sizes = [["wide", t("Post", "Допис")], ["post", t("Portrait", "Вер
       <noscript>{t("Enable JavaScript to draw your name.", "Увімкни JavaScript, щоб намалювати візерунок імені.")}</noscript>
     </div>
     <form id="settings" autocomplete="off">
+      <div class="ways" role="radiogroup" aria-label={t("How to make the pattern", "Як створити візерунок")}>
+        <label><input type="radio" name="way" value="name" checked><span>{t("Generate", "Згенерувати")}</span></label>
+        <label><input type="radio" name="way" value="hand"><span>{t("Customise", "Кастомізувати")}</span></label>
+      </div>
+      <p class="by-name">{t("The name itself picks the ornament and its layout. The same name always gives the same pattern:", "Ім’я саме добирає орнамент і його побудову. Те саме ім’я завжди дає той самий візерунок:")} <b id="by-name"></b></p>
       {steps.map(([id, label, value]) => (
-        <button type="button" id={id} class="step" aria-haspopup="dialog">
+        <button type="button" id={id} class="step by-hand" aria-haspopup="dialog">
           {id === "choose" && <span id="chosen" class="face"></span>}
           {id === "palette" && <span id="colors-row" class="face inks"></span>}
           {id === "design" && <canvas id="design-face" class="face" width="144" height="144"></canvas>}
           <span class="step-text"><small>{label}</small><b id={value}></b></span><em>{t("Change", "Змінити")}</em>
         </button>
       ))}
-      <div class="sliders">
+      <div class="sliders by-hand">
         <label><span>{t("Sharper", "Гостріше")}</span><span>{t("Rounder", "Округліше")}</span><input id="roundness" type="range" min="0" max="100" value="0"></label>
         <label><span>{t("Simpler", "Простіше")}</span><span>{t("Richer", "Багатше")}</span><input id="richness" type="range" min="0" max="100" value="100"></label>
       </div>
       <div class="pickers">
-        {[["figure", t("Figure", "Фігура"), figures], ["shape", t("Format", "Формат"), shapes]].map(([group, label, items]) => (
-          <div role="radiogroup" aria-label={label} class="icons"><b aria-hidden="true">{label}</b>
-            {items.map(([key, title, path]) => <label title={title}><input type="radio" name={group} value={key} aria-label={title} checked={key === "any" || key === "cover"}><span><svg viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg></span></label>)}
+        {[["figure", t("Figures in the pattern", "Фігури у візерунку"), figures], ["shape", t("Format of the picture", "Формат картинки"), shapes]].map(([group, label, items]) => (
+          <div role="radiogroup" aria-label={label} class:list={["icons", { "by-hand": group === "figure" }]}><b aria-hidden="true">{label}</b>
+            {items.map(([key, title, path, use]) => <label><input type="radio" name={group} value={key} data-use={use} checked={key === "any" || key === "cover"}><span><svg viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg>{title}</span></label>)}
           </div>
         ))}
-        <label class="natural"><input type="checkbox" id="natural">{t("Show stitches and brush strokes", "Показати стібки й мазки")}</label>
+        <p id="use" aria-live="polite">{shapes[0][3]}</p>
+        <label class="natural by-hand"><input type="checkbox" id="natural">{t("Show stitches and brush strokes", "Показати стібки й мазки")}</label>
       </div>
       <fieldset id="actions" disabled>
         <button type="button" id="download" class="solid">{t("Download", "Завантажити")}</button>

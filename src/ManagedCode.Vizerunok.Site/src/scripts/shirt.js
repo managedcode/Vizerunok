@@ -1,6 +1,6 @@
 import {
-  BufferAttribute, BufferGeometry, CanvasTexture, Color, DirectionalLight, DoubleSide, Group, HemisphereLight, InterleavedBuffer,
-  InterleavedBufferAttribute, Mesh, MeshDepthMaterial, MeshPhysicalMaterial, MeshStandardMaterial, PCFSoftShadowMap, PerspectiveCamera,
+  BufferAttribute, BufferGeometry, CanvasTexture, Color, DirectionalLight, DoubleSide, HemisphereLight, InterleavedBuffer,
+  InterleavedBufferAttribute, Mesh, MeshDepthMaterial, MeshPhysicalMaterial, PCFSoftShadowMap, PerspectiveCamera,
   RepeatWrapping, RGBADepthPacking, Scene, SRGBColorSpace, TextureLoader, Vector2, WebGLRenderer
 } from "three";
 import { automatic } from "./designer.js";
@@ -8,26 +8,22 @@ import { picture, svgUrl } from "./render.js";
 
 // Where the embroidery lies in the 200 × 200 cm cutting sheet: left, top, width, height, size of one motif (cm), which motif.
 // Everything is mirrored left to right, as on a real shirt.
-// The person is seen from floor to top (metres above the hem); the frame ends where the trousers or the skirt go on.
+// The shirt is tall metres high; the frame leaves a little air around it.
 const CUTS = {
   women: {
     bands: [[142.5, 15.5, 45, 10, 7.4, 0], [154.5, 76.25, 21, 3, 3, 1], [77.5, 146.35, 45, 1.5, 1.5, 1], [71.5, 63.8, 57, 3, 3, 1], [71.5, 133.8, 57, 3, 3, 1]],
     columns: [[101.4, 12.3, 3, 12, 3, 1], [163.5, 26.5, 3, 25, 3, 2], [152.5, 26.5, 3, 25, 3, 2], [174.5, 26.5, 3, 25, 3, 2]],
     cords: [97, 156, 6, 4],
-    tall: .644,
-    floor: -.155,
-    top: .905
+    tall: .644
   },
   men: {
     bands: [[146, 74, 24, 3, 3, 1], [75, 167.4, 50, 2, 2, 1]],
     columns: [[102, 11, 7, 31.5, 7, 0]],
     buttons: [97, 176, 6, 4],
-    tall: .737,
-    floor: -.1,
-    top: .99
+    tall: .737
   }
 };
-const WIDE = .78;
+const WIDE = .78, AIR = .07;
 const SHEET = 200, TILE = 27, CELL = 480;
 const luminance = color => [1, 3, 5].reduce((sum, at, i) => sum + parseInt(color.slice(at, at + 2), 16) / 255 * [.3, .59, .11][i], 0);
 const chroma = color => {
@@ -47,20 +43,15 @@ async function model(name) {
     const Kind = kinds[accessor.componentType];
     return { accessor, view, data: new Kind(file, 28 + length + view.byteOffset, view.byteLength / Kind.BYTES_PER_ELEMENT) };
   };
-  const parts = {};
-  for (const mesh of json.meshes) {
-    const geometry = parts[mesh.name] = new BufferGeometry();
-    const { attributes, indices } = mesh.primitives[0];
-    for (const [key, name, size] of [["POSITION", "position", 3], ["NORMAL", "normal", 3], ["TEXCOORD_0", "uv", 2], ["COLOR_0", "color", 3]]) {
-      if (!(key in attributes)) continue;
-      const { accessor, view, data } = read(attributes[key]);
-      const buffer = new InterleavedBuffer(data, view.byteStride / data.BYTES_PER_ELEMENT);
-      geometry.setAttribute(name, new InterleavedBufferAttribute(buffer, size, 0, accessor.normalized));
-    }
-    const { accessor, data } = read(indices);
-    geometry.setIndex(new BufferAttribute(data.subarray(0, accessor.count), 1));
+  const geometry = new BufferGeometry(), { attributes, indices } = json.meshes[0].primitives[0];
+  for (const [key, name, size] of [["POSITION", "position", 3], ["NORMAL", "normal", 3], ["TEXCOORD_0", "uv", 2], ["COLOR_0", "color", 3]]) {
+    const { accessor, view, data } = read(attributes[key]);
+    const buffer = new InterleavedBuffer(data, view.byteStride / data.BYTES_PER_ELEMENT);
+    geometry.setAttribute(name, new InterleavedBufferAttribute(buffer, size, 0, accessor.normalized));
   }
-  return { parts, scale: json.nodes[0].scale[0] };
+  const { accessor, data } = read(indices);
+  geometry.setIndex(new BufferAttribute(data.subarray(0, accessor.count), 1));
+  return { geometry, scale: json.nodes[0].scale[0] };
 }
 
 const near = (color, other, much) => Math.abs(luminance(color) - luminance(other)) < much && chroma(color) < 40;
@@ -172,8 +163,7 @@ function embroider(canvas, cut, art, linen) {
   page.drawImage(layer, 0, 0);
 }
 
-// The linen moves only below the chest and only away from the body, so it never cuts through the person.
-// The sleeves are gathered at the wrists and stay with the arms.
+// The linen moves only below the chest; the shoulders and the gathered sleeves keep their shape.
 const HANG = `
   uniform vec3 swing; uniform float now, tall, unit;
   float loose(vec3 p) {
@@ -256,19 +246,11 @@ export function mount(section, ui) {
     side: DoubleSide, vertexColors: true
   }), uniforms);
   const shade = sway(new MeshDepthMaterial({ depthPacking: RGBADepthPacking, side: DoubleSide }), uniforms);
-  const person = new Group(), figure = {};
-  for (const [name, material] of Object.entries({
-    shirt: cloth,
-    body: new MeshStandardMaterial({ color: "#a3a7b2", roughness: .78, vertexColors: true }),
-    clothes: new MeshStandardMaterial({ color: "#3a3f4e", roughness: .95, vertexColors: true, side: DoubleSide })
-  })) {
-    const mesh = figure[name] = new Mesh(new BufferGeometry(), material);
-    mesh.castShadow = mesh.receiveShadow = true;
-    mesh.frustumCulled = false;
-    person.add(mesh);
-  }
-  figure.shirt.customDepthMaterial = shade;
-  scene.add(person);
+  const shirt = new Mesh(new BufferGeometry(), cloth);
+  shirt.castShadow = shirt.receiveShadow = true;
+  shirt.frustumCulled = false;
+  shirt.customDepthMaterial = shade;
+  scene.add(shirt);
 
   const models = {}, still = matchMedia("(prefers-reduced-motion: reduce)");
   let kind, front = 0, drawn, version = 0, visible = false, frame = 0, last = 0;
@@ -280,14 +262,14 @@ export function mount(section, ui) {
     if (!drawing) return;
     const wear = chosen("garment"), linen = chosen("linen");
     models[wear] ??= model(wear);
-    const [{ parts, scale }, { svg }, [flax, relief]] = await Promise.all([models[wear],
+    const [{ geometry, scale }, { svg }, [flax, relief]] = await Promise.all([models[wear],
       ui.repeat({ ...drawing.options, ...automatic, shape: "strip", scheme: "repeat", grid: 1, variety: 3 }), scans]);
     const art = await thread(svg, linen);
     if (id !== version) return;
     if (!uniforms.flax.value) { uniforms.flax.value = flax; cloth.normalMap = relief; cloth.needsUpdate = true; }
     const other = kind !== wear;
     if (other && drawn) {
-      // Another person steps in: the first one fades out, then the new one fades in.
+      // Another shirt comes in: the first one fades out, then the new one fades in.
       delete section.dataset.ready;
       await new Promise(done => setTimeout(done, still.matches ? 0 : 320));
       if (id !== version) { section.dataset.ready = ""; return; }
@@ -300,8 +282,8 @@ export function mount(section, ui) {
     if (other || still.matches) uniforms.turn.value = front;
     if (other) {
       kind = wear;
-      for (const [name, mesh] of Object.entries(figure)) mesh.geometry = parts[name];
-      person.scale.setScalar(scale);
+      shirt.geometry = geometry;
+      shirt.scale.setScalar(scale);
       uniforms.unit.value = scale;
       uniforms.tall.value = CUTS[wear].tall;
       fit();
@@ -317,8 +299,8 @@ export function mount(section, ui) {
     renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
-    const { floor, top } = CUTS[kind || "women"], high = Math.max(top - floor, WIDE / camera.aspect);
-    camera.position.set(0, floor + high / 2, high / 2 / Math.tan(camera.fov * Math.PI / 360));
+    const { tall } = CUTS[kind || "women"], high = Math.max(tall + 2 * AIR, WIDE / camera.aspect);
+    camera.position.set(0, tall / 2, high / 2 / Math.tan(camera.fov * Math.PI / 360));
     camera.updateProjectionMatrix();
     run();
   }
@@ -346,7 +328,7 @@ export function mount(section, ui) {
     uniforms.swing.value = [Math.max(-.07, Math.min(.07, lag * .22)), .002 + Math.min(.05, Math.abs(speed) * .009 + Math.abs(lag) * .03), quiet ? 0 : .008 + Math.min(.02, Math.abs(speed) * .004)];
     const step = front - uniforms.turn.value;
     if (step) uniforms.turn.value += Math.sign(step) * Math.min(Math.abs(step), dt / .55);
-    person.rotation.y = yaw;
+    shirt.rotation.y = yaw;
     renderer.render(scene, camera);
     canvas.dataset.yaw = yaw.toFixed(3);
     if (visible && (!quiet || drag || Math.abs(speed) > .01)) run(); else last = 0;
