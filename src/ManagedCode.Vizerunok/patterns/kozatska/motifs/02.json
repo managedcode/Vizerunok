@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Shirtfront, central lozenge with spot.",
+    "uk": "Манишка, центральний ромб із цяткою."
+  },
+  "figure": "Square",
+  "sources": ["detail", "item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "late 19th century",
+      "uk": "кінець ХІХ ст."
+    },
+    "place": {
+      "uk": "Князе-Григорівка, нині Козацька Слобода, колишній Великолепетиський район, Херсонщина, Нижнє Подніпров’я",
+      "en": "Kniaze-Hryhorivka, now Kozatska Sloboda, former Velyka Lepetykha district, Kherson oblast, Lower Dnipro"
+    },
+    "publication": "НМНАПУ · Вишиваний оберіг",
+    "plate": "Фото 27 · PDF 26",
+    "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26"
+  },
+  "drawing": {
+    "grid": ["00000100000", "00001110000", "00011111000", "00111011100", "01110001110", "11100100111", "01110001110", "00111011100", "00011111000", "00001110000", "00000100000"]
+  },
+  "_comment": "НМНАПУ · Оксана Гордієць (кураторка). Museum exhibition, no open image licence identified. Outer turns abut the surrounding scrolls. A single central mark is separated by a white interval. Source detail (pixels): [680, 1697, 794, 1814]."
+}

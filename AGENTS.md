@@ -33,7 +33,7 @@ Serve `src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot` on lo
 
 - Each school lives in one folder under `src/ManagedCode.Vizerunok/patterns`, also available as `patterns/` at the root. Copy `_template` and follow [the guide](docs/AddPattern.md) or [the Ukrainian guide](docs/AddPattern.uk.md). The build embeds the JSON automatically. Ordinary additions and transcriptions need no C# edits.
 - Accept repeatable community ornament on traditional textiles and household objects. Require a documented region and a local museum object or scholarly record attesting use before 1950. A heritage listing alone is insufficient. Exclude individual artworks, personal styles and recent inventions. A revival must continue documented historical objects.
-- Cite every fact and drawing. Preserve published names, mark missing names, omit unsourced meanings and distinguish interpretations from transcriptions with a precise object or plate reference. Check both languages against the original sources. Require at least five motifs for new entries. Never extend the migration exceptions for shorter alphabets or unresolved evidence.
+- Cite every fact and drawing. Preserve published names, mark missing names, omit unsourced meanings and distinguish interpretations from transcriptions with a precise object or plate reference. Check both languages against the original sources. Require five or more distinct, sourced motifs and documented historical evidence for every entry. Include a relevant Wikipedia article when available as a reading aid.
 - Generate pictures and both stories with `vizerunok preview patterns/my-key` and the two README tables with `vizerunok tables`. Include the generated files in the change. Regenerate all previews when the version in the stories changes. CI checks the folders, template and generated files.
 
 ## Preferences
@@ -73,7 +73,7 @@ Use `blazing-fast-dotnet` ([Egor Bogatov’s BlazingFastDotnet](https://github.c
 - Every picture has a matching TXT. Keep the SVG and its story together.
 - Always run the color check. Every named palette and generated harmony must pass in all five views. Keep `Color` alone stable and report primary ink adjustments in both story languages.
 - Prerender a distinct 1200 × 630 PNG and TXT for every page from the engine artwork and bundled Onest. Keep each PNG at most 300 KB. Use the same hashed image URL in Open Graph, Twitter and JSON-LD. Check readability at 300 px and keep the logo and pattern visible in a centered square crop.
-- Always run the color check. Every palette must pass for every kind of color vision.
+- In counted embroidery, weaving and beadwork, never put a pale tint between two neighbouring colours. Use solid contrasting inks. Check traditional, natural and managed palettes.
 - Aim for the feel of a real vyshyvanka with a stylish, modern cut. Use white space and strong Onest type. Keep the interface ink (#17120f) on white. Reserve color for patterns, swatches, the logo star and the caret. Only the shirt panel takes its color from the pattern. Check text contrast at 4.5∶1 or better.
 - Start each visit and reload with an empty field and a random example in the page language. Change both name and palette each time. Use all color themes, never black and white. Stop rotation on interaction or reduced motion.
 - Keep the address clean while editing. Apply shared patterns once and remove the fragment. Ignore old pattern links on reload. Carry chosen settings across language changes.

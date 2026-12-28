@@ -1,0 +1,128 @@
+{
+  "key": "narodychi",
+  "lat": 51.2,
+  "lon": 29.08,
+  "pen": "weave",
+  "schemes": ["Bands", "Repeat"],
+  "schemeSources": ["item"],
+  "layout": {
+    "woven": true
+  },
+  "palettes": [
+    {
+      "ground": "#fffaf2",
+      "main": "#ae142f",
+      "second": "#191621",
+      "accent": "#ae142f",
+      "line": "#191621"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "rushnyky",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "KN-1458 was woven in Narodychi in the second half of the 19th century.",
+      "uk": "Завіску КН-1458 виткали в Народичах у другій половині ХІХ століття.",
+      "sources": ["item"]
+    }
+  },
+  "title": {
+    "en": "Narodychi woven icon towels",
+    "uk": "Ткані завіски з Народичів",
+    "sources": ["item"]
+  },
+  "label": {
+    "en": "Narodychi",
+    "uk": "Народичі",
+    "sources": ["item"]
+  },
+  "region": {
+    "en": "Central Polissia",
+    "uk": "Середнє Полісся",
+    "sources": ["item"]
+  },
+  "oblast": {
+    "en": "Zhytomyr",
+    "uk": "Житомирська",
+    "sources": ["item"]
+  },
+  "place": {
+    "en": "Narodychi, Zhytomyr oblast",
+    "uk": "Народичі, Житомирська область",
+    "sources": ["item"]
+  },
+  "craft": {
+    "en": "Weaving",
+    "uk": "Ткацтво",
+    "sources": ["item"]
+  },
+  "description": {
+    "en": "Broad star bands alternate with thin red stripes.",
+    "uk": "Широкі смуги зірок чергуються з тонкими червоними смужками.",
+    "sources": ["item"]
+  },
+  "technique": {
+    "en": "The museum lists pick-up and inlaid weaving.",
+    "uk": "Музей указує перебірне й закладне ткання.",
+    "sources": ["item"]
+  },
+  "usage": {
+    "en": "The patterned hanging measures 526 by 27 cm.",
+    "uk": "Розмір узорної завіски — 526 на 27 см.",
+    "sources": ["item"]
+  },
+  "colors": {
+    "en": "Red and black threads against white.",
+    "uk": "Червоні й чорні нитки на білому.",
+    "sources": ["item"]
+  },
+  "history": [
+    {
+      "en": "The museum calls this design u kozaky. In the region, households hung long towels above icons.",
+      "uk": "У музеї цей узор названо «у козаки». У регіоні довгі рушники вішали над іконами.",
+      "sources": ["item", "context"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Рушник (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "item",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · КН-1458",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/1950",
+      "supports": {
+        "en": "Woven hanging, bands and the name u kozaky",
+        "uk": "Ткана завіска, смуги та назва «у козаки»"
+      }
+    },
+    {
+      "id": "context",
+      "kind": "News",
+      "title": "Вишивані традиції Житомирського Полісся",
+      "author": null,
+      "year": null,
+      "url": "https://www.ukrinform.ua/rubric-regions/3029644-visivani-tradicii-zitomirskogo-polissa.html",
+      "supports": {
+        "en": "Regional museum, icon hangings",
+        "uk": "Обласний музей, завіски над іконами"
+      }
+    }
+  ]
+}

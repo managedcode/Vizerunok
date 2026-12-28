@@ -8,9 +8,9 @@ namespace ManagedCode.Vizerunok.Tests;
 public sealed class PaletteTests
 {
     [Test]
-    public async Task OriginalThemeAndBrandColorsMatchVersion050()
+    public async Task OriginalThemesAndBrandColorsMatchVersion090()
     {
-        // Captured at 932ffb7. Keep this independent of layout and SVG IDs.
+        // The 0.9 catalogue replaces schools and removes blended inks in counted work. Keep this independent of layout and SVG IDs.
         var colors = new StringBuilder();
         foreach (var theme in Enum.GetValues<PatternTheme>().Take(8))
             foreach (var school in Schools.All)
@@ -21,7 +21,7 @@ public sealed class PaletteTests
             foreach (var paint in Palettes.For("kosiv", new() { Color = $"#{(i * 7919 + 195855):x6}" }))
                 colors.AppendJoin("", paint.Colors);
         var hash = Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(colors.ToString())));
-        await Assert.That(hash).IsEqualTo("cca0ecc3b3e72c83f037d444eabd9802a464402b33866247cbdff21cfe9da596");
+        await Assert.That(hash).IsEqualTo("0d717df8c90921be14fde598dbd14895f2d5a6fac0666d0a76e5943e47486795");
     }
 
     [Test]

@@ -1,5 +1,4 @@
 {
-  "term": 0,
   "name": {
     "en": "Volynska zvizda, the Volyn star",
     "uk": "Волинська звізда"
@@ -12,7 +11,7 @@
   "sources": ["s1"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf"
+    "url": "https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf"
   },
   "drawing": {
     "parts": [
@@ -27,14 +26,14 @@
   "choices": {
     "Any": [
       [
-        [0,1],
-        [2,3]
+        [0, 1],
+        [2, 3]
       ]
     ],
     "Side": [
       [
-        [0,1],
-        [2,3]
+        [0, 1],
+        [2, 3]
       ]
     ]
   },
@@ -131,5 +130,6 @@
         }
       ]
     }
-  ]
+  ],
+  "term": 0
 }

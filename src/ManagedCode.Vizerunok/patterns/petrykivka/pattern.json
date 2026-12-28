@@ -34,34 +34,28 @@
   "lat": 48.7,
   "lon": 34.6,
   "description": {
-    "en": "A fingertip dipped in paint makes a berry.",
-    "uk": "Ягоду можна намалювати одним дотиком пальця.",
-    "sources": ["s1", "s2"]
+    "en": "Small flowers join in a running border.",
+    "uk": "Дрібні квіти поєднуються в бігунець.",
+    "sources": ["object1"]
   },
   "history": [
     {
       "year": null,
-      "en": "Village women once repainted their house walls every spring.",
-      "uk": "Колись селянки наново розмальовували стіни хат щовесни.",
-      "sources": ["s1", "s2"]
-    },
-    {
-      "year": 1936,
-      "en": "Tetiana Pata taught a whole generation of painters at the Petrykivka school that opened in 1936.",
-      "uk": "Тетяна Пата навчила ціле покоління майстрів у петриківській школі, яка працювала з 1936 року.",
-      "sources": ["s1", "s2"]
+      "en": "Tetiana Pata taught at the decorative painting school. The heritage portal dates its opening to 1935 and the encyclopedia to 1936.",
+      "uk": "Тетяна Пата викладала в школі декоративного малювання. Портал «Автентична Україна» датує її відкриття 1935 роком, а енциклопедія — 1936-м.",
+      "sources": ["portal", "ency", "s2"]
     },
     {
       "year": 2013,
-      "en": "UNESCO added the painting to its Representative List in 2013.",
-      "uk": "У 2013 році ЮНЕСКО внесла розпис до Репрезентативного списку.",
+      "en": "UNESCO inscribed Petrykivka painting in 2013.",
+      "uk": "У 2013 році петриківський розпис внесли до списку ЮНЕСКО.",
       "sources": ["s1"]
     }
   ],
   "technique": {
-    "en": "Free brush painting without a stencil, built from a few basic strokes; the traditional thin brush is made of cat hair, and berries can be dabbed with a fingertip.",
-    "uk": "Вільний розпис пензлем без трафарету, складений з кількох основних мазків; традиційний тонкий пензлик роблять із котячої шерсті, а ягоди можуть ставити пальцем.",
-    "sources": ["s1", "s2"]
+    "en": "Painters work freehand without a preliminary outline. A fine brush draws the stems.",
+    "uk": "Малюють від руки без попереднього контуру. Тонким пензликом виводять стебла.",
+    "sources": ["ency", "s1"]
   },
   "usage": {
     "en": "Painters decorated whitewashed house walls with flowers and berries.",
@@ -69,9 +63,9 @@
     "sources": ["s1", "s2"]
   },
   "colors": {
-    "en": "Many bright colours on a white ground, because the first paintings were made on whitewashed walls and white paper. Black and other dark grounds came later.",
-    "uk": "Багато яскравих кольорів на білому тлі, бо спершу малювали на побілених стінах і білому папері. Чорне та інші темні тла з’явилися пізніше.",
-    "sources": ["s1", "s2"]
+    "en": "The 1913 copies show red and yellow flowers against a light ground.",
+    "uk": "На копіях 1913 року червоні й жовті квіти видно на світлому тлі.",
+    "sources": ["object1"]
   },
   "pen": "brush",
   "palettes": [
@@ -105,22 +99,12 @@
     }
   ],
   "schemeSources": ["s1", "s2"],
-  "schemes": [
-    "Axis",
-    "Medallion"
-  ],
+  "schemes": ["Axis", "Medallion"],
   "layout": {
-    "central": [
-      0,
-      3
-    ],
+    "central": [0, 3],
     "side": true,
     "focus": {
-      "Medallion": [
-        0,
-        1,
-        3
-      ]
+      "Medallion": [0, 1, 3]
     }
   },
   "acceptance": {
@@ -133,61 +117,9 @@
       "year": 1913,
       "en": "The museum holds copies of wall paintings made in 1913.",
       "uk": "У музеї зберігають копії стінописів, зроблені 1913 року.",
-      "sources": [
-        "early"
-      ]
+      "sources": ["early"]
     }
   },
-  "sources": [
-    {
-      "id": "s1",
-      "title": "Petrykivka decorative painting (UNESCO ICH)",
-      "author": "UNESCO",
-      "year": null,
-      "kind": "Register",
-      "url": "https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893",
-      "supports": {
-        "en": "Heritage listing",
-        "uk": "Внесення до переліку спадщини"
-      }
-    },
-    {
-      "id": "s2",
-      "title": "Петриківський розпис (Wikipedia)",
-      "author": null,
-      "year": null,
-      "kind": "Wikipedia",
-      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81",
-      "supports": {
-        "en": "Overview and terminology",
-        "uk": "Огляд і термінологія"
-      }
-    },
-    {
-      "id": "s3",
-      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
-      "author": "Міністерство культури України",
-      "year": 2024,
-      "kind": "Register",
-      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
-      "supports": {
-        "en": "Heritage listing",
-        "uk": "Внесення до переліку спадщини"
-      }
-    },
-    {
-      "id": "early",
-      "title": "Історія петриківського декоративного розпису в колекції ДНІМ",
-      "author": null,
-      "year": null,
-      "kind": "Museum",
-      "url": "https://www.museum.dp.ua/uk/petrikovka/",
-      "supports": {
-        "en": "The museum holds copies of wall paintings made in 1913.",
-        "uk": "У музеї зберігають копії стінописів, зроблені 1913 року."
-      }
-    }
-  ],
   "naturalPalettes": [
     {
       "ground": "#fffdf7",
@@ -234,18 +166,78 @@
       "line": "#1a6dff"
     }
   ],
-  "terms": [
+  "sources": [
     {
-      "term": 4,
-      "name": {
-        "en": "Zhar-ptytsia (firebird)",
-        "uk": "Жар-птиця"
-      },
-      "description": {
-        "en": "A fairy-tale bird with patterns all over its body.",
-        "uk": "Казкова птиця з візерунками по всьому тулубу."
-      },
-      "sources": ["s1", "s2"]
+      "id": "s1",
+      "title": "Petrykivka decorative painting (UNESCO ICH)",
+      "author": "UNESCO",
+      "year": null,
+      "kind": "Register",
+      "url": "https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893",
+      "supports": {
+        "en": "Heritage listing",
+        "uk": "Внесення до переліку спадщини"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Петриківський розпис (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "early",
+      "title": "Історія петриківського декоративного розпису в колекції ДНІМ",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://www.museum.dp.ua/uk/petrikovka/",
+      "supports": {
+        "en": "The museum holds copies of wall paintings made in 1913.",
+        "uk": "У музеї зберігають копії стінописів, зроблені 1913 року."
+      }
+    },
+    {
+      "id": "portal",
+      "kind": "Website",
+      "title": "Петриківський розпис · Автентична Україна",
+      "author": null,
+      "year": null,
+      "url": "https://authenticukraine.com.ua/blog/petrikivskij-rozpis",
+      "supports": {
+        "en": "School opening in 1935",
+        "uk": "Відкриття школи у 1935 році"
+      }
+    },
+    {
+      "id": "ency",
+      "kind": "Encyclopedia",
+      "title": "Petrykivka painting · Internet Encyclopedia of Ukraine",
+      "author": null,
+      "year": null,
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPetrykivkapainting.htm",
+      "supports": {
+        "en": "School opening in 1936 and freehand brushwork",
+        "uk": "Відкриття школи у 1936 році й малювання від руки"
+      }
+    },
+    {
+      "id": "object1",
+      "kind": "Museum",
+      "title": "Петриківка 1913 року · petrykivka.org · Арк. 9/10 · 1913",
+      "author": null,
+      "year": null,
+      "url": "https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/",
+      "supports": {
+        "en": "Flower from a running border",
+        "uk": "Квітка зі смуги"
+      }
     }
   ]
 }

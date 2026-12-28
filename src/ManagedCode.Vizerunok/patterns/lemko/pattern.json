@@ -22,46 +22,34 @@
     "sources": ["s1", "s2"]
   },
   "oblast": {
-    "en": "Zakarpattia and neighbouring countries",
-    "uk": "Закарпатська область і сусідні країни",
-    "sources": ["s1", "s2"]
+    "en": "Historical Lemko region, now Poland",
+    "uk": "Історична Лемківщина, нині Польща",
+    "sources": ["paper", "object1", "object2"]
   },
   "place": {
-    "en": "Lemko region in the Carpathians: partly Zakarpattia oblast, mostly today's Poland and Slovakia",
-    "uk": "Лемківщина в Карпатах: частково Закарпатська область, переважно територія сучасних Польщі та Словаччини",
-    "sources": ["s1", "s2"]
+    "en": "Historical Lemko region. The pin-drawn eggs here come from Chornoriky and Lukavytsia in present-day Poland.",
+    "uk": "Історична Лемківщина. Шпилькові зразки походять із Чорнорік та Лукавиці в сучасній Польщі.",
+    "sources": ["paper", "object1", "object2"]
   },
   "lat": 48.9,
   "lon": 22.5,
   "description": {
-    "en": "An ordinary pin draws the pattern on the eggshell.",
-    "uk": "Узор на яйці пишуть звичайною шпилькою.",
-    "sources": ["s1", "s2"]
+    "en": "A pin leaves a widening drop of wax.",
+    "uk": "Шпилька залишає воскову краплю з видовженим кінчиком.",
+    "sources": ["paper"]
   },
   "history": [
     {
       "year": null,
-      "en": "The tool is an ordinary pin, often stuck into a pencil or a wooden handle.",
-      "uk": "Інструмент тут звичайна шпилька, часто встромлена в олівець або дерев’яну ручку.",
-      "sources": ["s1", "s2"]
-    },
-    {
-      "year": 1947,
-      "en": "The Lemkos of Poland were forced out of their villages in 1947.",
-      "uk": "У 1947 році лемків Польщі насильно виселили з їхніх сіл.",
-      "sources": ["s1"]
-    },
-    {
-      "year": null,
-      "en": "The egg maker Anna Kyrpan says that many of them began to dye eggs black only after that; before, the eggs were bright.",
-      "uk": "Писанкарка Анна Кирпан каже, що лише після цього багато хто почав фарбувати писанки в чорний колір, а доти вони були яскравими.",
-      "sources": ["s1"]
+      "en": "The museum dates the Chornoriky examples to 1913 and the Lukavytsia example to 1928.",
+      "uk": "Музей датує зразки з Чорнорік 1913 роком, а з Лукавиці — 1928-м.",
+      "sources": ["object1", "object2", "object3"]
     }
   ],
   "technique": {
-    "en": "Drops of melted wax are placed on the egg with the head of a pin and pulled into short strokes, then the egg is dyed.",
-    "uk": "Краплі розтопленого воску ставлять на яйце головкою шпильки й розтягують у короткі риски, а потім яйце фарбують.",
-    "sources": ["s1", "s2"]
+    "en": "A pin draws short drops of wax before dyeing. This technique also occurs in the Boiko and Sian regions.",
+    "uk": "Перед фарбуванням шпилькою наносять короткі воскові краплі. Так писали також на Бойківщині й Надсянні.",
+    "sources": ["paper"]
   },
   "usage": {
     "en": "A pin draws drops of wax into petals on the eggshell.",
@@ -69,61 +57,47 @@
     "sources": ["s1", "s2"]
   },
   "colors": {
-    "en": "Bright single colours: red, orange, green, blue, violet. Older eggs usually had one colour.",
-    "uk": "Яскраві чисті кольори: червоний, помаранчевий, зелений, синій, фіолетовий. Давніші писанки зазвичай були одноколірними.",
-    "sources": ["s1", "s2"]
+    "en": "On pin-drawn museum eggs of 1913–1928 the ground is usually onion-skin brown. Red, violet and mustard occur, black rarely.",
+    "uk": "На музейних шпилькових писанках 1913–1928 років тло здебільшого цибулясте чи брунатне. Трапляється червоне, фіолетове, гірчичне, зрідка чорне.",
+    "sources": ["paper", "object1", "object2"]
   },
   "pen": "wax",
   "palettes": [
     {
-      "ground": "#1a2a8a",
-      "main": "#ffffff",
-      "second": "#ffc72e",
-      "accent": "#ff5a6e",
-      "line": "#ffffff"
+      "ground": "#895221",
+      "main": "#fff2ca",
+      "second": "#fff2ca",
+      "accent": "#fff2ca",
+      "line": "#fff2ca"
     },
     {
-      "ground": "#d8102a",
-      "main": "#ffffff",
-      "second": "#ffc72e",
-      "accent": "#ffffff",
-      "line": "#ffffff"
-    },
-    {
-      "ground": "#ffc72e",
-      "main": "#15100f",
-      "second": "#d8102a",
-      "accent": "#d8102a",
-      "line": "#15100f"
+      "ground": "#923626",
+      "main": "#fff1cf",
+      "second": "#fff1cf",
+      "accent": "#fff1cf",
+      "line": "#fff1cf"
     }
   ],
-  "schemeSources": ["s1", "s2"],
-  "schemes": [
-    "Radial"
-  ],
+  "schemeSources": ["paper", "object1"],
+  "schemes": ["Radial"],
   "layout": {
-    "central": [
-      0,
-      1,
-      2
-    ],
+    "central": [0, 1, 2],
     "side": true,
     "focus": {
-      "Radial": [
-        0,
-        1
-      ]
+      "Radial": [0, 1]
     }
   },
   "acceptance": {
-    "status": "review",
+    "status": "documented",
     "object": "eggs",
     "repeatable": true,
     "singleAuthor": false,
     "recentInvention": false,
-    "reason": {
-      "en": "A regional object or scholarly record from before 1950 still needs verification.",
-      "uk": "Ще треба перевірити місцевий зразок або наукове свідчення про побутування до 1950 року."
+    "earliest": {
+      "year": 1911,
+      "en": "A Lemko egg from Storozhi Velyki was made with a stylus in 1911. Pin work from Chornoriky is dated 1913.",
+      "uk": "Лемківська писанка зі Сторожів Великих 1911 року виконана писачком. Шпилькові зразки з Чорнорік датовано 1913 роком.",
+      "sources": ["stylus", "object1", "paper"]
     }
   },
   "sources": [
@@ -152,112 +126,76 @@
       }
     },
     {
-      "id": "s3",
-      "title": "Phytomorphic symbols on pysanky (pysanky.info)",
+      "id": "paper",
+      "kind": "Article",
+      "title": "Г. Івашків · Народознавчі зошити 5",
       "author": null,
-      "year": null,
-      "kind": "Website",
-      "url": "https://pysanky.info/Symbols_NEW/Phytomorphic.html",
+      "year": 2024,
+      "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf",
       "supports": {
-        "en": "Local practice and terminology",
-        "uk": "Місцеві звичаї й термінологія"
+        "en": "Lemko pin work and ground colours, pp. 11 and 18 of PDF",
+        "uk": "Шпилькові писанки та кольори тла, сторінки 11 і 18 у файлі"
       }
     },
     {
-      "id": "s4",
-      "title": "Запрошуємо на майстер-клас з малювання лемківської писанки. Державний меморіальний музей Михайла Грушевського у Львові",
+      "id": "stylus",
+      "kind": "Museum",
+      "title": "МЕХП · Сторожі Великі",
       "author": null,
       "year": null,
-      "kind": "Website",
-      "url": "https://dmh.lviv.ua/zaproshuyemo-na-majster-klas-z-malyuvannya-lemkivskoyi-pysanky.html",
+      "url": "https://www.pysanka.org.ua/pysanka/p-021.html",
       "supports": {
-        "en": "Local practice and terminology",
-        "uk": "Місцеві звичаї й термінологія"
+        "en": "Stylus work in 1911",
+        "uk": "Робота писачком 1911 року"
       }
-    }
-  ],
-  "naturalPalettes": [
-    {
-      "ground": "#7d1128",
-      "main": "#ffffff",
-      "second": "#f2b01e",
-      "accent": "#ffffff",
-      "line": "#f2b01e"
     },
     {
-      "ground": "#17264d",
-      "main": "#ffffff",
-      "second": "#f2b01e",
-      "accent": "#ff7a7a",
-      "line": "#8fd0ff"
+      "id": "object1",
+      "kind": "Museum",
+      "title": "МЕХП НАН України · Lviv · ЕП 59145",
+      "author": null,
+      "year": null,
+      "url": "https://www.pysanka.org.ua/pysanka/p-001.html",
+      "supports": {
+        "en": "Pysanka, cross",
+        "uk": "Писанка, хрест"
+      }
     },
     {
-      "ground": "#17120f",
-      "main": "#f2b01e",
-      "second": "#ffffff",
-      "accent": "#d62828",
-      "line": "#ffffff"
-    }
-  ],
-  "managedPalettes": [
-    {
-      "ground": "#1d0a5c",
-      "main": "#93d5ff",
-      "second": "#ffffff",
-      "accent": "#ffd93b",
-      "line": "#ffa8e2"
+      "id": "object2",
+      "kind": "Museum",
+      "title": "МЕХП НАН України · Lviv · ЕП 59173",
+      "author": null,
+      "year": null,
+      "url": "https://www.pysanka.org.ua/pysanka/p-003.html",
+      "supports": {
+        "en": "Pysanka, radiating marks",
+        "uk": "Писанка, радіальні штрихи"
+      }
     },
     {
-      "ground": "#1a6dff",
-      "main": "#ffffff",
-      "second": "#ffd93b",
-      "accent": "#ffffff",
-      "line": "#93d5ff"
+      "id": "object3",
+      "kind": "Museum",
+      "title": "МЕХП НАН України · Lviv · ЕП 59157",
+      "author": null,
+      "year": null,
+      "url": "https://www.pysanka.org.ua/pysanka/p-132.html",
+      "supports": {
+        "en": "Pysanka, upper rosette",
+        "uk": "Писанка, верхня розетка"
+      }
     },
     {
-      "ground": "#512bd4",
-      "main": "#ffd93b",
-      "second": "#ffffff",
-      "accent": "#ffa8e2",
-      "line": "#93d5ff"
-    }
-  ],
-  "terms": [
-    {
-      "term": 0,
-      "name": {
-        "en": "Koma (comma)",
-        "uk": "Кома"
-      },
-      "description": {
-        "en": "A drop with a thin curved tail, the basic stroke.",
-        "uk": "Крапля з тонким вигнутим хвостиком, основний мазок."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 3,
-      "name": {
-        "en": "Blyskavka (lightning)",
-        "uk": "Блискавка"
-      },
-      "description": {
-        "en": "A zigzag of short strokes.",
-        "uk": "Зигзаг із коротких рисок."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 4,
-      "name": {
-        "en": "Doshch (rain)",
-        "uk": "Дощ"
-      },
-      "description": {
-        "en": "Rows of falling drops.",
-        "uk": "Ряди крапель, що падають."
-      },
-      "sources": ["s1", "s2"]
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Лемківщина (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BC%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
     }
   ]
 }

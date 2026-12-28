@@ -1,5 +1,4 @@
 {
-  "term": 2,
   "name": {
     "en": "Kvitka (flower)",
     "uk": "Квітка"
@@ -9,7 +8,7 @@
     "uk": "Пелюстки з крапель довкола центру."
   },
   "figure": "Round",
-  "sources": ["s1","s2"],
+  "sources": ["s1", "s2"],
   "provenance": {
     "kind": "interpretation",
     "url": "https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html"
@@ -42,9 +41,9 @@
   "choices": {
     "Any": [
       [
-        [0,1],
-        [2,3],
-        [4,5]
+        [0, 1],
+        [2, 3],
+        [4, 5]
       ]
     ],
     "Side": 6
@@ -80,8 +79,8 @@
       ],
       "notes": [
         {
-          "en": "Koma (comma). A drop with a thin curved tail, the basic stroke.",
-          "uk": "«Кома». Крапля з тонким вигнутим хвостиком, основний мазок."
+          "en": "Petals made of drops round a centre.",
+          "uk": "Пелюстки з крапель довкола центру."
         }
       ]
     },
@@ -115,8 +114,8 @@
       ],
       "notes": [
         {
-          "en": "Koma (comma). A drop with a thin curved tail, the basic stroke.",
-          "uk": "«Кома». Крапля з тонким вигнутим хвостиком, основний мазок."
+          "en": "Petals made of drops round a centre.",
+          "uk": "Пелюстки з крапель довкола центру."
         }
       ]
     },
@@ -156,8 +155,8 @@
       ],
       "notes": [
         {
-          "en": "Koma (comma). A drop with a thin curved tail, the basic stroke.",
-          "uk": "«Кома». Крапля з тонким вигнутим хвостиком, основний мазок."
+          "en": "Petals made of drops round a centre.",
+          "uk": "Пелюстки з крапель довкола центру."
         }
       ]
     },
@@ -197,8 +196,8 @@
       ],
       "notes": [
         {
-          "en": "Koma (comma). A drop with a thin curved tail, the basic stroke.",
-          "uk": "«Кома». Крапля з тонким вигнутим хвостиком, основний мазок."
+          "en": "Petals made of drops round a centre.",
+          "uk": "Пелюстки з крапель довкола центру."
         }
       ]
     },
@@ -244,8 +243,8 @@
       ],
       "notes": [
         {
-          "en": "Koma (comma). A drop with a thin curved tail, the basic stroke.",
-          "uk": "«Кома». Крапля з тонким вигнутим хвостиком, основний мазок."
+          "en": "Petals made of drops round a centre.",
+          "uk": "Пелюстки з крапель довкола центру."
         }
       ]
     },
@@ -291,8 +290,8 @@
       ],
       "notes": [
         {
-          "en": "Koma (comma). A drop with a thin curved tail, the basic stroke.",
-          "uk": "«Кома». Крапля з тонким вигнутим хвостиком, основний мазок."
+          "en": "Petals made of drops round a centre.",
+          "uk": "Пелюстки з крапель довкола центру."
         }
       ]
     },
@@ -318,8 +317,8 @@
       ],
       "notes": [
         {
-          "en": "Sosonka (horsetail). A stem with short strokes on both sides, like a small pine branch.",
-          "uk": "«Сосонка». Стебло з короткими рисками з обох боків, схоже на соснову гілочку."
+          "en": "Petals made of drops round a centre.",
+          "uk": "Пелюстки з крапель довкола центру."
         }
       ]
     }

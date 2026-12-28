@@ -1,13 +1,12 @@
 “Lviv” · Krolevets weaving
 Krolevets, Sumy oblast
 
-Weaving in Krolevets is first mentioned in a survey of 1765-1769. At the Paris World Exhibition of 1900 a group of Krolevets weavers received a silver award. Brides wore the red towel tied round the waist, a custom still recorded in the 1970s.
+The 1765–1769 survey records 34 weaving households in the guild. Dated towels survive from the 1830s. The bride and her companion tied on red towels to invite wedding guests.
 Woven on a hand loom with four treadles and a shuttle; the red pattern is made in the weaving itself, not embroidered on top.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of one motif filling the square. The drawing is a free modern interpretation of the tradition.
-Derevo zhyttia (tree of life). A plant with a straight stem and side branches, often like a three-armed candlestick.
-Look for a tree of life with tulips.
+Zigzags run in parallel rows.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
@@ -20,6 +19,6 @@ vizerunok generate --school krolevets --shape tile --style natural --roundness 0
 
 Sources
 https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8
-https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
 https://museum.kh.ua/doslidzhennia/publikatsii/804/
-https://www.etnolog.org.ua/pdf/stories/monografiji/2009/ist.dek.myst.pdf#page=58
+https://cnt.sumy.ua/wp-content/uploads/krolevetski-rushnyky-2018-trytoriia.pdf
+https://honchar.org.ua/collections/detail/1861

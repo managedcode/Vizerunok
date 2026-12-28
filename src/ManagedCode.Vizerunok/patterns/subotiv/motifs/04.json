@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Triangle above the openwork.",
+    "uk": "Трикутник над ажуром."
+  },
+  "figure": "Triangular",
+  "sources": ["item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "Early 20th century",
+      "uk": "Початок ХХ століття"
+    },
+    "place": {
+      "en": "Subotiv, Cherkasy oblast",
+      "uk": "Суботів, Черкаська область"
+    },
+    "museum": "Музей Івана Гончара",
+    "inventory": "КН-163",
+    "url": "https://honchar.org.ua/collections/detail/1193"
+  },
+  "drawing": {
+    "grid": ["000000000", "000000000", "221212211", "022121110", "002121100", "000110000", "000000000", "000000000", "000000000"]
+  },
+  "_comment": "Detail 7. Read at the scale of the visible blocks. Thread counts and exact joins are uncertain."
+}

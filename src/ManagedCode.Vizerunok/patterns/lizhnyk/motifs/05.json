@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Vichka (little eyes)",
+    "uk": "Вічка"
+  },
+  "description": {
+    "en": "Lozenges fit one inside another.",
+    "uk": "Ромби вкладено один в один."
+  },
+  "figure": "Square",
+  "sources": ["s1"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://nz.lviv.ua/archiv/2018-5/6.pdf"
+  },
+  "drawing": {
+    "grid": ["000010000", "000121000", "001212100", "012101210", "121000121", "012101210", "001212100", "000121000", "000010000"]
+  },
+  "term": 1
+}

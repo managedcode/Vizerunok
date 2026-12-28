@@ -1,0 +1,24 @@
+“Lviv” · Bird motifs of Holovanivsk district
+Holovanivsk district, Kirovohrad oblast, village unknown
+
+The museum identifies the district of manufacture. The record leaves the village and maker unknown.
+The record lists cross-stitch, verkhoplut and embroidery over gathers.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Red wing within the dark outline.
+Bird facing right.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fffaf2, the main colours are #ae142f and #191621, with #ae142f for accents and #191621 for outlines.
+Traditional palette · Red flowers and dark outlines on pale cloth.
+Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.184.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school holovanivsk --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
+https://honchar.org.ua/collections/detail/3603
+https://babayelka.kr.ua/news/82-traditsiini-vishiti-sorochki-kirovohradschini-istoriia-ta-elementi

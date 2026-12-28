@@ -8,42 +8,46 @@ public sealed class FigureTests
     // One entry per drawing in catalogue order. A dash denotes an unclassified plant or bird.
     private static readonly Dictionary<string, string> Figures = new(StringComparer.Ordinal)
     {
-        ["petrykivka"] = "RR-R",
-        ["krolevets"] = "--ST",
-        ["kosiv"] = "R-R",
-        ["hutsul"] = "SST",
-        ["samchykivka"] = "R--",
-        ["trypillia"] = "RRRR",
-        ["podillia"] = "STT",
-        ["ornek"] = "-R-",
-        ["boiko"] = "TTTT",
-        ["yavoriv"] = "RR-",
-        ["volyn"] = "TTST",
-        ["sorokoklyn"] = "TTTT",
-        ["borshchiv"] = "RRS",
-        ["opishnia"] = "RRRR",
-        ["polissia"] = "SSSS",
-        ["vytynanka"] = "--R",
-        ["chernihiv"] = "STT",
-        ["ruzha"] = "TTR",
-        ["poltava"] = "--T",
-        ["bubnivka"] = "R-R",
-        ["kylym"] = "SSS",
-        ["lemko"] = "RRR",
-        ["horodok"] = "RRRT",
-        ["lizhnyk"] = "SSST",
-        ["tavriia"] = "STRT-S",
-        ["ikanycha"] = "RRSTTS",
-        ["kryvulka"] = "RSTTRS",
-        ["rizba"] = "TRRSST",
-        ["mosiazh"] = "TRRSST",
-        ["plakhta"] = "RSTSTR",
-        ["kots"] = "RSTRTS",
-        ["panianky"] = "RTT-R-",
-        ["bereg"] = "TRSSTR",
-        ["gagauz"] = "T-RSRS",
-        ["vybiika"] = "RRSS-R",
-        ["kobolchyn"] = "RSTRST",
+        ["petrykivka"] = "RR-RR",
+        ["krolevets"] = "--STS",
+        ["kosiv"] = "R-RR-",
+        ["hutsul"] = "SSTSS",
+        ["trypillia"] = "RRRRS",
+        ["podillia"] = "STTSS",
+        ["ornek"] = "-R-RR",
+        ["boiko"] = "TTTTT",
+        ["yavoriv"] = "RR---",
+        ["volyn"] = "TTSTS",
+        ["borshchiv"] = "RRSSS",
+        ["opishnia"] = "RRR-R",
+        ["polissia"] = "SSSSS",
+        ["vytynanka"] = "--R-T",
+        ["chernihiv"] = "STTSS",
+        ["poltava"] = "--TSS",
+        ["bubnivka"] = "R-R--",
+        ["kylym"] = "SSSS-",
+        ["lemko"] = "RRSRR",
+        ["horodok"] = "RRRTR",
+        ["lizhnyk"] = "SSSTS",
+        ["ikanycha"] = "RT--S",
+        ["kryvulka"] = "STTRS",
+        ["rizba"] = "TRSST",
+        ["mosiazh"] = "TRRSS",
+        ["plakhta"] = "RSTSS",
+        ["kots"] = "RSSRS",
+        ["bereg"] = "TRSSR",
+        ["vybiika"] = "RRSS-",
+        ["hirsivka"] = "-TSSS",
+        ["holovanivsk"] = "--TR-",
+        ["hutsul-pysanka"] = "SSTSS",
+        ["kozatska"] = "SSTST",
+        ["malynivka"] = "RT-R-",
+        ["narodychi"] = "STRSS",
+        ["rudivka"] = "RTTTT",
+        ["subotiv"] = "TRSTS",
+        ["volnovakha"] = "RRSR-",
+        ["zhubrovychi"] = "STSST",
+        ["zolotonosha"] = "-RRSR",
     };
 
     [Test]
@@ -58,7 +62,7 @@ public sealed class FigureTests
             var key = school.Key;
             var count = school.Art.Draw.Length;
             await Assert.That(count).IsGreaterThanOrEqualTo(5);
-            if (Figures.ContainsKey(key)) await Assert.That(school.MotifNames.Count).IsEqualTo(count);
+            await Assert.That(school.MotifNames.Count).IsEqualTo(school.Motifs.Select(m => m.Name).OfType<LocalizedText>().Distinct().Count());
             await Assert.That(school.Sources.Distinct().Count()).IsGreaterThanOrEqualTo(2);
             foreach (var calm in new[] { 0, 1 })
             {
@@ -80,7 +84,7 @@ public sealed class FigureTests
                                 Roundness = calm,
                             });
                             var index = tile.Drawing.Design.Main;
-                            var expected = Figures.ContainsKey(key) ? school.Art.Notes[index] : school.Art.Draw[index].Label;
+                            var expected = school.Art.Draw[index].Label;
                             await Assert.That(tile.Drawing.Notes.Single()).IsEqualTo(expected);
                             await Assert.That(tile.Accessibility.Passes).IsTrue().Because($"{key}, {index}, {style}, {theme}, {calm}");
                         }
@@ -193,17 +197,17 @@ public sealed class FigureTests
         {
             var calm = options.Grid == 4 ? Math.Max(0.55, options.Calm) : options.Calm;
             var body = Abstract.Tile(key, i, options.EffectiveRoundness, calm);
-            if (key == "plakhta" && options.Scheme.HasValue || key == "tavriia" && options.Shape == PatternShape.Cover)
+            if (key == "plakhta" && options.Scheme.HasValue)
             {
                 var canvas = new Canvas(options.EffectiveRoundness);
-                alphabet.Draw[i].Render(canvas, calm, false, alphabet.Pen, key == "plakhta" ? "even" : "coast");
+                alphabet.Draw[i].Render(canvas, calm, false, alphabet.Pen, "even");
                 body = canvas.Body();
             }
             paths.TryAdd(Paths(XElement.Parse($"<g>{body}</g>")), i);
         }
         foreach (var clip in root.Descendants(ns + "clipPath"))
             if (Paths(clip) != "M-12 -12h24v24h-24z") throw new InvalidOperationException($"Unexpected crop in {key}.");
-        if (key == "boiko" && options.Shape == PatternShape.Cover)
+        if (alphabet.Layout.Band == "chevrons" && options.Shape == PatternShape.Cover)
         {
             // The continuous chevrons are all triangular and have no separate stamps.
             if (root.Descendants(ns + "path").Count() < 3 || Figures[key].Any(c => c != 'T'))
@@ -214,7 +218,7 @@ public sealed class FigureTests
     }
 
     [Test]
-    [Arguments("sorokoklyn")]
+    [Arguments("rudivka")]
     [Arguments("polissia")]
     [Arguments("lizhnyk")]
     [Arguments("opishnia")]

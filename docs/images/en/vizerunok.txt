@@ -1,14 +1,14 @@
 “Lviv” · Yavoriv toy painting
-Yavoriv, Lviv oblast
+Yavoriv and its surroundings, including Ivano-Frankove and Starychi, Lviv oblast
 
-Local people call these toys "zabavka", from the word for amusing a child, not "ihrashka". A toy-making school opened in Yavoriv in 1886. In 2011 wooden birds, angels and stars from Yavoriv decorated a Christmas tree in the Vatican.
-Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.
+A toy-making school opened in Yavoriv in 1896. In the Yavoriv area the painted willow sprig decorated chests before it appeared on toys.
+Makers shape soft wood and paint the toy by hand.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
 The design takes the form of a central disc encircled by 12 rays and a rim. The drawing is a free modern interpretation of the tradition.
-Kolko (ring). Several circles one inside another, edged with short red and green dashes.
-Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
-Sonechko (little sun). A filled circle in the middle of the rings.
+Sonechko (little sun). Radio Svoboda describes little suns on the toys.
+Toy cart, two-tone strip.
+Kolko (ring). The ZAXID report uses this word for a ring with short strokes around its edge.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #d9102b, the main colours are #ffd87e and #fffaeb, with #fffaeb for accents and #2b0710 for outlines.
@@ -23,24 +23,27 @@ Sources
 https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727
 https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0
 https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html
-https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
-https://lvivskansen.org/bez-kategoriyi/vystavka-yavorivska-igrashka/
+https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=10
+https://nz.lviv.ua/archiv/2022-3/12.pdf
+https://nz.lviv.ua/archiv/2022-3/12.pdf#page=2
+https://nz.lviv.ua/archiv/2022-3/12.pdf#page=5
+https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html
 
 “Kyiv” · Hutsul wood carving
-Yavoriv, Kosiv district, Ivano-Frankivsk region
+Hutsul region. Yavoriv in Kosiv district was home to the Shkribliak family of carvers.
 
 To lay out a ruzha, a carver draws a circle with a compass and divides it into five, six or eight parts.
 Carvers cut triangular notches and fill the spaces between them with close parallel strokes.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
 The design takes the form of a central disc encircled by 12 rays and a rim. The drawing is a free modern interpretation of the tradition.
-Ruzha (compass rosette). Six pointed leaves meet inside a circle.
-Zubtsi (teeth). Rows of triangular cuts enclose small circles.
+Drabynky (little ladders). Short rungs bridge pairs of long lines.
 Ilchaste pysmo (fine hatching). Short parallel cuts follow one edge of each tooth.
+Ruzha (rosette). A circle divided into five, six or eight leaf-shaped rays.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #cd814a, the main colours are #411807 and #793614, with #ffda91 for accents and #411807 for outlines.
-Traditional palette · Honey and chestnut tones suggest the lit and shaded faces of a cut.
+Traditional palette · Inlay contrasts woods of different colours.
 Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.136.
 
 To draw this again, use Vizerunok 0.8.0.
@@ -49,25 +52,26 @@ vizerunok generate --scheme radial --grid 3 --variety 3 --shape cover --style ab
 Sources
 https://nz.lviv.ua/archiv/2012-1/13.pdf
 https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy
-https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
-https://museum.mincult.gov.ua/collections/lozhkar-149667
+https://nz.lviv.ua/archiv/2018-5/13.pdf
+https://kolomyya.org/museum/wood.htm
+https://uk.wikipedia.org/wiki/%D0%A8%D0%BA%D1%80%D1%96%D0%B1%D0%BB%D1%8F%D0%BA%D0%B8
 
 “Odesa” · Örnek
 Crimea, Ukraine
 
-After the deportation of the Crimean Tatars in 1944 the craft went into decline. After the return to Crimea in 1990 Zuleikha Bekirova, one of the oldest embroiderers, taught a first group of 12 girls. UNESCO inscribed Ornek in 2021.
+After her return to Crimea, Zuleikha Bekirova (1913–1999) taught a first group of twelve girls. UNESCO inscribed Örnek in 2021.
 A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wood carving and painting on glass and walls; plant shapes dominate, while in weaving they become geometric.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
 The design takes the form of a central medallion with four matching corners inside a patterned frame. The drawing is a free modern interpretation of the tradition.
+Nişan kisesi pouch, left radiating figure.
 Myhdal (almond). An almond shape or blossom. It is often read as a sign of an unmarried girl.
-Tiulpan (tulip). A tall flower with pointed petals. It is often read as a sign of a young man. A tulip inside a rose is often read as a sign of love or marriage.
 Troianda (rose). A round many-petalled flower. In Ornek it is often read as a sign of a married woman.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #ffd9a8, the main colours are #d8102a and #0a4fb0, with #ffffff for accents and #00432d for outlines.
 Lightness adjusted for visibility #0b6b4b → #00432d.
-Traditional palette · Flowers and trees are most often shown in shades of pink, green, yellow and blue.
+Traditional palette · Colour helps distinguish the plant signs. The museum pouch has metallic embroidery on dark velvet.
 Colour check in five views passed. Minimum contrast 3.23∶1, minimum OKLab distance 0.085.
 
 To draw this again, use Vizerunok 0.8.0.
@@ -77,28 +81,30 @@ Sources
 https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601
 https://www.ornek-crimea.com/about-ornek-en
 https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BD%D0%B5%D0%BA_(%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82)
-https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
 https://www.nmiu.org/exhibits/museum/landmarks/1476
+https://doi.org/10.15407/orientw2025.02.099
 
-“Kharkiv” · Kharkiv kots carpets
-Kharkiv
+“Kharkiv” · Shirtfront from Kozatska Sloboda
+Kozatska Sloboda, formerly Kniaze-Hryhorivka, Kherson oblast
 
-On a horse blanket in the Kharkiv History Museum, the weaver formed part of the pattern by leaving patches without pile.
-Weavers tie long tufts of wool in rows and separate the rows with bands of plain weave.
+The catalogue uses Kniaze-Hryhorivka. The community records the change to Kozatska Sloboda in 2024.
+The caption lists nyzynka, counted satin stitch and shtapivka for the shirt.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
-The design takes the form of a repeating grid of 4 × 4 cells with straight rows. The drawing is a free modern interpretation of the tradition.
-Zubtsi (points). Two points face the sides of the square.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Shirtfront, group of nine lozenges.
+One turned unit of the cuff border.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #15387b, the main colours are #ff736e and #39a774, with #fff0cd for accents and #15387b for outlines.
-Lightness adjusted for visibility #f23a41 → #ff736e.
-Traditional palette · Blue, red and green against cream in this drawing.
-Colour check in five views passed. Minimum contrast 3.07∶1, minimum OKLab distance 0.229.
+On #fffaf2, the main colours are #ae142f and #191621, with #ae142f for accents and #191621 for outlines.
+Traditional palette · Red with a thin black edge on white.
+Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.495.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --scheme repeat --grid 4 --variety 1 --arrangement straight --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kharkiv'
+vizerunok generate --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kharkiv'
 
 Sources
-https://museum.kh.ua/academic/publications.html?n=481
-https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/
+https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
+https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25
+https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26
+https://cnap.vlep-gromada.gov.ua/news/174151-selo-kniaze-grigorivka-pereimenovane-na-selo-kozacka-sloboda

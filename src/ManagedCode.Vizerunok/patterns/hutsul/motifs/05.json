@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Woman’s shoulder inset, pale blue figure.",
+    "uk": "Уставка жіночої сорочки, блакитна фігура."
+  },
+  "figure": "Square",
+  "sources": ["object2"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "early 20th century",
+      "uk": "початок ХХ ст."
+    },
+    "place": {
+      "uk": "Верховинський район, Івано-Франківська область, Гуцульщина",
+      "en": "Verkhovyna district, Ivano-Frankivsk oblast, Hutsul region"
+    },
+    "publication": "Музей Івана Гончара · Ivan Honchar Museum",
+    "plate": "КН-444 · с. 14",
+    "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_444.pdf#page=14"
+  },
+  "drawing": {
+    "grid": ["0000000000000", "0000000000000", "0001000001000", "0011100011100", "0001110111000", "0000111110000", "0000011100000", "0000111110000", "0001110111000", "0011100011100", "0001000001000", "0000000000000", "0000000000000"]
+  },
+  "_comment": "Олена Андрущенко (схема), Дмитро Максименко, Настя Телікова (фото). © Museum chart. Credit required. Commercial use prohibited on p. 2. Front face only. Read vertical runs between the two braid rows and checked colours against the photographed upper band on p. 12. Source detail (pixels): [188, 1079, 356, 1321]."
+}

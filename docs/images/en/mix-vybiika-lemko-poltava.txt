@@ -1,19 +1,19 @@
 “Lviv” · Vybiika block printing
-Drohobych and Sambir, Lviv region
+Boiko region and foothills, around Staryi Sambir, Sambir and Drohobych, Lviv oblast
 
-Printers added tiny nails and pieces of wire to wooden blocks to make dots.
+Ivan Franko recorded the names of the designs in 1904. A museum collection also documents printed skirts in the early 20th century.
 Carved blocks transfer a repeating pattern to cloth. The motif names here come from western Ukraine. The Chernihiv collection offers a comparison.
 
 You asked for a mix of schools. The lead school is Vybiika block printing. It sets the composition, rhythm and colours. Partners — Lemko pysanka and Poltava embroidery.
 The design takes the form of a repeating grid of 4 × 4 cells with alternate rows shifted by half a cell. The drawing is a free modern interpretation of the tradition.
 Vybiika block printing — Ustrikania (small motifs in strips).
-Lemko pysanka — Sosonka (horsetail).
-Poltava embroidery — leaves with openwork centres.
+Lemko pysanka — Pysanka, cross.
+Poltava embroidery — a star flower.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #f6e8cd, the main colours are #143676 and #143676, with #f6e8cd for accents and #143676 for outlines.
-Traditional palette · This design uses indigo or black ink on linen, sometimes both.
+Traditional palette · Dark blue or black paint on linen, sometimes both.
 Colour check in five views passed. Minimum contrast 8.64∶1, minimum OKLab distance 0.580.
 
 To draw this again, use Vizerunok 0.8.0.
@@ -21,14 +21,19 @@ vizerunok generate --school vybiika+lemko+poltava --scheme repeat --grid 4 --var
 
 Sources
 https://nz.lviv.ua/archiv/2020-4/11.pdf
-https://www.museum-ukraine.info/?p=11359
+https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D0%B1%D1%96%D0%B9%D0%BA%D0%B0_%D1%82%D0%BA%D0%B0%D0%BD%D0%B8%D0%BD%D0%B8
 https://www.ifkm.if.ua/page237.html
 https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html
 https://pysanky.info/Lemko/Pysanky.html
-https://pysanky.info/Symbols_NEW/Phytomorphic.html
-https://dmh.lviv.ua/zaproshuyemo-na-majster-klas-z-malyuvannya-lemkivskoyi-pysanky.html
+https://nz.lviv.ua/archiv/2024-5/24.pdf
+https://www.pysanka.org.ua/pysanka/p-021.html
+https://www.pysanka.org.ua/pysanka/p-001.html
+https://www.pysanka.org.ua/pysanka/p-003.html
+https://www.pysanka.org.ua/pysanka/p-132.html
+https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BC%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0
 https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
-https://pednauki.pnpu.edu.ua/article/download/289406/282963/668010
-https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm
-https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://web.archive.org/web/20240913114540/http://pednauki.pnpu.edu.ua/article/download/289406/282963/668010
+https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3
 https://honchar.org.ua/collections/detail/3195
+https://nibu.kyiv.ua/exhibitions/646/
+https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83

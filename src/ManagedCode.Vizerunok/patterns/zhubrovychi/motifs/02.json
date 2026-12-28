@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Woman’s shirt hem, three projections on band edge.",
+    "uk": "Поділ жіночої сорочки, три виступи на краї смуги."
+  },
+  "figure": "Triangular",
+  "sources": ["other"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "late 19th to early 20th century",
+      "uk": "кінець ХІХ – початок ХХ ст."
+    },
+    "place": {
+      "uk": "Жубровичі, колишній Олевський район, Житомирщина, Центральне Полісся",
+      "en": "Zhubrovychi, former Olevsk district, Zhytomyr oblast, Central Polissia"
+    },
+    "museum": "Колекція «Відкрита скриня» · Open Chest",
+    "inventory": "КВС1189",
+    "url": "https://kyiv.ua.museum-digital.org/object/2597"
+  },
+  "drawing": {
+    "grid": ["000000000000", "000000000000", "000000000000", "000000000000", "000000000000", "011001100110", "010101010101", "000000000000", "000000000000", "000000000000", "000000000000", "000000000000"]
+  },
+  "_comment": "Колекція «Відкрита скриня» / Олег Мітюхін. CC BY-NC-SA per object record. The three edge projections are read as stepped blocks. Excludes the continuous tie line. Source detail (pixels): [452, 266, 617, 294]."
+}

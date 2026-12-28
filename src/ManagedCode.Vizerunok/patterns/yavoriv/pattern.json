@@ -4,74 +4,68 @@
   "title": {
     "en": "Yavoriv toy painting",
     "uk": "Яворівська іграшка",
-    "sources": ["s1", "s2"]
+    "sources": ["paper", "interview", "s1", "s2"]
   },
   "label": {
     "uk": "Яворів",
     "en": "Yavoriv",
-    "sources": ["s1", "s2"]
+    "sources": ["paper", "interview", "s1", "s2"]
   },
   "craft": {
     "en": "Painting",
     "uk": "Розпис",
-    "sources": ["s1", "s2"]
+    "sources": ["paper", "interview", "s1", "s2"]
   },
   "region": {
     "en": "Yavoriv area of Galicia",
     "uk": "Яворівщина, Галичина",
-    "sources": ["s1", "s2"]
+    "sources": ["paper", "interview", "s1", "s2"]
   },
   "oblast": {
     "en": "Lviv",
     "uk": "Львівська",
-    "sources": ["s1", "s2"]
+    "sources": ["paper", "interview", "s1", "s2"]
   },
   "place": {
-    "en": "Yavoriv, Lviv oblast",
-    "uk": "Яворів, Львівська область",
-    "sources": ["s1", "s2"]
+    "en": "Yavoriv and its surroundings, including Ivano-Frankove and Starychi, Lviv oblast",
+    "uk": "Яворів та околиці, зокрема Івано-Франкове й Старичі, Львівська область",
+    "sources": ["paper", "interview", "s4"]
   },
   "lat": 49.9,
   "lon": 23.4,
   "description": {
-    "en": "Yavoriv opened a school for toy makers in 1886.",
-    "uk": "Школа іграшкарів у Яворові відкрилася 1886 року.",
-    "sources": ["s1", "s2"]
+    "en": "Rows of brush marks follow the edge of a wooden toy.",
+    "uk": "Ряди мазків тягнуться вздовж краю дерев’яної іграшки.",
+    "sources": ["paper"]
   },
   "history": [
     {
+      "year": 1896,
+      "en": "A toy-making school opened in Yavoriv in 1896.",
+      "uk": "У 1896 році в Яворові відкрили Забавкарську школу.",
+      "sources": ["paper"]
+    },
+    {
       "year": null,
-      "en": "Local people call these toys \"zabavka\", from the word for amusing a child, not \"ihrashka\".",
-      "uk": "Місцеві називають ці іграшки «забавками», від слова «забавляти».",
-      "sources": ["s1", "s3"]
-    },
-    {
-      "year": 1886,
-      "en": "A toy-making school opened in Yavoriv in 1886.",
-      "uk": "У 1886 році в Яворові відкрили школу виготовлення іграшок.",
-      "sources": ["s1", "s2"]
-    },
-    {
-      "year": 2011,
-      "en": "In 2011 wooden birds, angels and stars from Yavoriv decorated a Christmas tree in the Vatican.",
-      "uk": "У 2011 році дерев’яні пташки, ангелики й зірочки з Яворова прикрашали ялинку у Ватикані.",
-      "sources": ["s1", "s3"]
+      "en": "In the Yavoriv area the painted willow sprig decorated chests before it appeared on toys.",
+      "uk": "На Яворівщині вербівкою спершу оздоблювали скрині, згодом — іграшки.",
+      "sources": ["s1", "s3", "paper"]
     }
   ],
   "technique": {
-    "en": "Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.",
-    "uk": "Забавки вирізають із м’якої місцевої деревини, як-от осика, липа чи тополя, і розмальовують від руки швидкими мазками пензля.",
-    "sources": ["s1", "s2"]
+    "en": "Makers shape soft wood and paint the toy by hand.",
+    "uk": "Іграшку вирізають із м’якої деревини й розписують від руки.",
+    "sources": ["paper", "s3"]
   },
   "usage": {
     "en": "Brushstrokes decorate the bodies and wheels of wooden toys.",
     "uk": "Мазками оздоблюють корпуси й коліщата дерев’яних іграшок.",
-    "sources": ["s1", "s2"]
+    "sources": ["paper", "interview", "s1", "s2"]
   },
   "colors": {
     "en": "Red and green patterns, often on a yellow ground, with small white, brown or black details.",
     "uk": "Червоні й зелені мотиви, часто на жовтому тлі, з дрібними білими, коричневими або чорними деталями.",
-    "sources": ["s1", "s2"]
+    "sources": ["paper", "interview", "s1", "s2"]
   },
   "pen": "brush",
   "palettes": [
@@ -98,21 +92,12 @@
     }
   ],
   "schemeSources": ["s1", "s2"],
-  "schemes": [
-    "Radial",
-    "Medallion"
-  ],
+  "schemes": ["Radial", "Medallion"],
   "layout": {
-    "central": [
-      0,
-      1
-    ],
+    "central": [0, 1],
     "side": true,
     "focus": {
-      "Radial": [
-        0,
-        1
-      ]
+      "Radial": [0, 1]
     }
   },
   "acceptance": {
@@ -122,76 +107,12 @@
     "singleAuthor": false,
     "recentInvention": false,
     "earliest": {
-      "year": 1900,
-      "en": "Painted Yavoriv toys reached markets around the turn of the twentieth century.",
-      "uk": "На зламі дев’ятнадцятого й двадцятого століть яворівськими забавками торгували на ринках.",
-      "sources": [
-        "early"
-      ]
+      "year": 1933,
+      "en": "The Lviv Museum of Ethnography dates painted toys from Yavoriv to the first third of the 20th century.",
+      "uk": "Львівський Музей етнографії датує мальовані яворівські іграшки першою третиною ХХ століття.",
+      "sources": ["paper"]
     }
   },
-  "sources": [
-    {
-      "id": "s1",
-      "title": "Яворівська спадщина: народний розпис, забавка, вишивка, пиріг (ZAXID.NET)",
-      "author": null,
-      "year": null,
-      "kind": "News",
-      "url": "https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727",
-      "supports": {
-        "en": "Local practice and makers",
-        "uk": "Місцеві звичаї та майстри"
-      }
-    },
-    {
-      "id": "s2",
-      "title": "Яворівська забавка (Wikipedia)",
-      "author": null,
-      "year": null,
-      "kind": "Wikipedia",
-      "url": "https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0",
-      "supports": {
-        "en": "Overview and terminology",
-        "uk": "Огляд і термінологія"
-      }
-    },
-    {
-      "id": "s3",
-      "title": "Яворівська іграшка: традиція, про яку знають у світі (Radio Svoboda)",
-      "author": null,
-      "year": null,
-      "kind": "News",
-      "url": "https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html",
-      "supports": {
-        "en": "Local practice and makers",
-        "uk": "Місцеві звичаї та майстри"
-      }
-    },
-    {
-      "id": "s4",
-      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
-      "author": "Міністерство культури України",
-      "year": 2024,
-      "kind": "Register",
-      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
-      "supports": {
-        "en": "Heritage listing",
-        "uk": "Внесення до переліку спадщини"
-      }
-    },
-    {
-      "id": "early",
-      "title": "Виставка “Яворівська іграшка” - Шевченківський Гай",
-      "author": null,
-      "year": null,
-      "kind": "Museum",
-      "url": "https://lvivskansen.org/bez-kategoriyi/vystavka-yavorivska-igrashka/",
-      "supports": {
-        "en": "Painted Yavoriv toys reached markets around the turn of the twentieth century.",
-        "uk": "На зламі дев’ятнадцятого й двадцятого століть яворівськими забавками торгували на ринках."
-      }
-    }
-  ],
   "naturalPalettes": [
     {
       "ground": "#ffd23f",
@@ -238,30 +159,102 @@
       "line": "#1d0a5c"
     }
   ],
-  "terms": [
+  "sources": [
     {
-      "term": 1,
-      "name": {
-        "en": "Kvitochka (little flower)",
-        "uk": "Квіточка"
-      },
-      "description": {
-        "en": "A circle or star with dots round it and a ring outside.",
-        "uk": "Кружало або зірка, обведена цяточками, а ззовні кружальцем."
-      },
-      "sources": ["s1", "s2"]
+      "id": "s1",
+      "title": "Яворівська спадщина: народний розпис, забавка, вишивка, пиріг (ZAXID.NET)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
     },
     {
-      "term": 2,
-      "name": {
-        "en": "Ruzha (rosette flower)",
-        "uk": "Ружа"
-      },
-      "description": {
-        "en": "A flower with round petals drawn in one line without lifting the brush.",
-        "uk": "Квітка з круглими пелюстками, наведеними суцільним контуром без відриву пензля."
-      },
-      "sources": ["s1", "s2"]
+      "id": "s2",
+      "title": "Яворівська забавка (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Яворівська іграшка: традиція, про яку знають у світі (Radio Svoboda)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s4",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=10",
+      "supports": {
+        "en": "Heritage listing, p. 10 (2024)",
+        "uk": "Внесення до переліку спадщини, с. 10 (2024)"
+      }
+    },
+    {
+      "id": "paper",
+      "kind": "Article",
+      "title": "Л. Герус · Яворівська іграшка",
+      "author": null,
+      "year": 2022,
+      "url": "https://nz.lviv.ua/archiv/2022-3/12.pdf",
+      "supports": {
+        "en": "Painted horse and cart, figs. 1–2. School history.",
+        "uk": "Мальовані коник і візок, іл. 1–2. Історія школи."
+      }
+    },
+    {
+      "id": "object1",
+      "kind": "Article",
+      "title": "МЕХП · Л. Герус (2022) · Іл. 1 · с. 609",
+      "author": null,
+      "year": null,
+      "url": "https://nz.lviv.ua/archiv/2022-3/12.pdf#page=2",
+      "supports": {
+        "en": "Toy horse, row of strokes",
+        "uk": "Коник, ряд мазків"
+      }
+    },
+    {
+      "id": "object3",
+      "kind": "Article",
+      "title": "МЕХП · Л. Герус (2022) · Іл. 6 · с. 612",
+      "author": null,
+      "year": null,
+      "url": "https://nz.lviv.ua/archiv/2022-3/12.pdf#page=5",
+      "supports": {
+        "en": "Toy cart, two-tone strip",
+        "uk": "Візок, двоколірна смуга"
+      }
+    },
+    {
+      "id": "interview",
+      "kind": "News",
+      "title": "До Яворова по забавки",
+      "author": null,
+      "year": 2020,
+      "url": "https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html",
+      "supports": {
+        "en": "Ukrinform interview on the willow painting style and colours",
+        "uk": "Інтерв’ю Укрінформу про розпис вербівкою й барви"
+      }
     }
   ]
 }

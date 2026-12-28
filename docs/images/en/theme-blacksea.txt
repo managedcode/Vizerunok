@@ -1,14 +1,14 @@
 “Lviv” · Yavoriv toy painting
-Yavoriv, Lviv oblast
+Yavoriv and its surroundings, including Ivano-Frankove and Starychi, Lviv oblast
 
-Local people call these toys "zabavka", from the word for amusing a child, not "ihrashka". A toy-making school opened in Yavoriv in 1886. In 2011 wooden birds, angels and stars from Yavoriv decorated a Christmas tree in the Vatican.
-Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.
+A toy-making school opened in Yavoriv in 1896. In the Yavoriv area the painted willow sprig decorated chests before it appeared on toys.
+Makers shape soft wood and paint the toy by hand.
 
 Each school gets a score based on its key and the name. The highest score wins. With the same set of schools, a name always picks the same school.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Kolko (ring). Several circles one inside another, edged with short red and green dashes.
-Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.
-Sonechko (little sun). A filled circle in the middle of the rings.
+Toy cart, two-tone strip.
+Sonechko (little sun). Radio Svoboda describes little suns on the toys.
+Kolko (ring). The ZAXID report uses this word for a ring with short strokes around its edge.
 
 The style is abstract, with roundness 0 and calm 0. The palette is Black Sea.
 A line of foam breaks the deep blue off the coast of Crimea.
@@ -23,5 +23,8 @@ Sources
 https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727
 https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0
 https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html
-https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
-https://lvivskansen.org/bez-kategoriyi/vystavka-yavorivska-igrashka/
+https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=10
+https://nz.lviv.ua/archiv/2022-3/12.pdf
+https://nz.lviv.ua/archiv/2022-3/12.pdf#page=2
+https://nz.lviv.ua/archiv/2022-3/12.pdf#page=5
+https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html

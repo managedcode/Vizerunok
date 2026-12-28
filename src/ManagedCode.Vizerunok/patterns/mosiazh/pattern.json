@@ -27,16 +27,16 @@
     "sources": ["s1", "s3"]
   },
   "place": {
-    "en": "Brustury, Kosiv district, Ivano-Frankivsk region",
-    "uk": "Брустури, Косівський район, Івано-Франківська область",
-    "sources": ["s1", "s3"]
+    "en": "Hutsul region, including Richka and Brustury in the Kosiv area, Verkhovyna and Krasnoillia",
+    "uk": "Гуцульщина, зокрема Річка й Брустури на Косівщині, Верховина та Красноїлля",
+    "sources": ["s3", "s2"]
   },
   "lat": 48.296,
   "lon": 24.874,
   "description": {
-    "en": "Some necklace clasps measure seven centimetres across.",
-    "uk": "Застібки нашийних прикрас бувають до семи сантиметрів у діаметрі.",
-    "sources": ["s1", "s3"]
+    "en": "Two chased plates form the clasp of a necklace.",
+    "uk": "Дві карбовані пластини утворюють застібку намиста.",
+    "sources": ["s1"]
   },
   "history": [
     {
@@ -57,9 +57,9 @@
     "sources": ["s1", "s3"]
   },
   "colors": {
-    "en": "Bright brass against a dark ground in this drawing.",
-    "uk": "У цьому малюнку латунь сяє на темному тлі.",
-    "sources": ["s1", "s3"]
+    "en": "Brass, later also nickel silver.",
+    "uk": "Латунь, або мосяж, згодом також нейзильбер.",
+    "sources": ["s3"]
   },
   "pen": "carve",
   "palettes": [
@@ -79,17 +79,10 @@
     }
   ],
   "schemeSources": ["s1", "s3"],
-  "schemes": [
-    "Radial"
-  ],
+  "schemes": ["Radial"],
   "layout": {
     "focus": {
-      "Radial": [
-        0,
-        1,
-        2,
-        5
-      ]
+      "Radial": [0, 1, 2]
     },
     "rays": "carved"
   },
@@ -103,9 +96,7 @@
       "en": "A study of Hutsul metalwork covers necklaces in the first half of the nineteenth century.",
       "uk": "У дослідженні гуцульського металіцтва першої половини дев’ятнадцятого століття описано зґарди.",
       "year": 1850,
-      "sources": [
-        "early"
-      ]
+      "sources": ["early"]
     }
   },
   "sources": [
@@ -155,6 +146,18 @@
       "supports": {
         "en": "A study of Hutsul metalwork covers necklaces in the first half of the nineteenth century.",
         "uk": "У дослідженні гуцульського металіцтва першої половини дев’ятнадцятого століття описано зґарди."
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Мосяжництво (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%8F%D0%B6%D0%BD%D0%B8%D1%86%D1%82%D0%B2%D0%BE",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
       }
     }
   ]

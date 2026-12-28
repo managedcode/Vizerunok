@@ -1,0 +1,24 @@
+“Lviv” · Rudivka sleeve, 1914
+Rudivka, Svatove district, Luhansk oblast
+
+The shirt at right in photo 7 has a red and blue sleeve. Other examples on the same plate use whitework.
+Counted crosses on a shirt made from three widths of cloth.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Sleeve, red pairs at the junction.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fffaf4, the main colours are #ac1b2f and #163971, with #ac1b2f for accents and #163971 for outlines.
+Traditional palette · Blue and red on light cloth.
+Colour check in five views passed. Minimum contrast 5.86∶1, minimum OKLab distance 0.496.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school rudivka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
+https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8
+https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9
+https://v-variant.com.ua/vyshyti-sorochky-luhanshchyny-2/

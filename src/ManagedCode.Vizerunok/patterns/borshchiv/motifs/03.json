@@ -1,18 +1,13 @@
 {
-  "term": 0,
-  "name": {
-    "en": "Romb (rhombus)",
-    "uk": "Ромб"
-  },
   "description": {
-    "en": "Diamonds in several colours or in black.",
-    "uk": "Ромби, чорні або кількох кольорів."
+    "en": "Our arrangement of diamonds in contrasting colours.",
+    "uk": "Наше поєднання ромбів контрастних кольорів."
   },
   "figure": "Square",
-  "sources": ["s1","s4"],
+  "sources": ["museum", "object1"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0"
+    "url": "https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html"
   },
   "drawing": {
     "parts": [
@@ -45,70 +40,70 @@
   "choices": {
     "Any": [
       [
-        [0,1],
-        [2,3],
-        [4,5]
+        [0, 1],
+        [2, 3],
+        [4, 5]
       ],
       [
-        [6,7],
-        [8,9],
-        [10,11]
+        [6, 7],
+        [8, 9],
+        [10, 11]
       ],
       [
-        [12,13],
-        [14,15],
-        [16,17]
+        [12, 13],
+        [14, 15],
+        [16, 17]
       ]
     ],
     "Round": [
       [
-        [0,1],
-        [0,1],
-        [0,1]
+        [0, 1],
+        [0, 1],
+        [0, 1]
       ],
       [
-        [0,1],
-        [0,1],
-        [0,1]
+        [0, 1],
+        [0, 1],
+        [0, 1]
       ],
       [
-        [0,1],
-        [0,1],
-        [0,1]
+        [0, 1],
+        [0, 1],
+        [0, 1]
       ]
     ],
     "Square": [
       [
-        [8,9],
-        [8,9],
-        [8,9]
+        [8, 9],
+        [8, 9],
+        [8, 9]
       ],
       [
-        [8,9],
-        [8,9],
-        [8,9]
+        [8, 9],
+        [8, 9],
+        [8, 9]
       ],
       [
-        [8,9],
-        [8,9],
-        [8,9]
+        [8, 9],
+        [8, 9],
+        [8, 9]
       ]
     ],
     "Side": [
       [
-        [0,1],
-        [2,3],
-        [4,5]
+        [0, 1],
+        [2, 3],
+        [4, 5]
       ],
       [
-        [6,7],
-        [8,9],
-        [10,11]
+        [6, 7],
+        [8, 9],
+        [10, 11]
       ],
       [
-        [12,13],
-        [14,15],
-        [16,17]
+        [12, 13],
+        [14, 15],
+        [16, 17]
       ]
     ]
   },
@@ -163,16 +158,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "eight-petalled flowers",
-          "uk": "восьмипелюсткові квіти"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -226,16 +213,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "eight-petalled flowers",
-          "uk": "восьмипелюсткові квіти"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -277,16 +256,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "eight-petalled flowers",
-          "uk": "восьмипелюсткові квіти"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -328,16 +299,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "eight-petalled flowers",
-          "uk": "восьмипелюсткові квіти"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -385,16 +348,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "eight-petalled flowers",
-          "uk": "восьмипелюсткові квіти"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -442,16 +397,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "eight-petalled flowers",
-          "uk": "восьмипелюсткові квіти"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -493,16 +440,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "eight-petalled flowers",
-          "uk": "восьмипелюсткові квіти"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -544,16 +483,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "eight-petalled flowers",
-          "uk": "восьмипелюсткові квіти"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -583,12 +514,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -618,12 +545,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -659,12 +582,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -700,12 +619,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -753,16 +668,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "eight-petalled flowers",
-          "uk": "восьмипелюсткові квіти"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -810,16 +717,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "eight-petalled flowers",
-          "uk": "восьмипелюсткові квіти"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -855,12 +754,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -896,12 +791,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -943,12 +834,8 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     },
@@ -990,14 +877,11 @@
       ],
       "notes": [
         {
-          "en": "a fine diamond lattice",
-          "uk": "дрібна ромбічна сітка"
-        },
-        {
-          "en": "Romb (rhombus). Diamonds in several colours or in black.",
-          "uk": "«Ромб». Ромби, чорні або кількох кольорів."
+          "en": "Our arrangement of diamonds in contrasting colours.",
+          "uk": "Наше поєднання ромбів контрастних кольорів."
         }
       ]
     }
-  ]
+  ],
+  "unnamed": true
 }

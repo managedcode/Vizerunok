@@ -1,18 +1,17 @@
 {
-  "term": 3,
   "name": {
     "en": "Hrebintsi (little combs)",
     "uk": "Гребінці"
   },
   "description": {
-    "en": "A line with a row of short teeth.",
-    "uk": "Лінія з рядом коротких зубців."
+    "en": "The article on Podillia embroidery lists combs among the geometric motifs.",
+    "uk": "У статті про подільську вишиванку серед геометричних мотивів названо гребінці."
   },
   "figure": "Triangular",
-  "sources": ["s1","s2"],
+  "sources": ["s2"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0"
+    "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0"
   },
   "drawing": {
     "parts": [
@@ -48,12 +47,12 @@
   },
   "choices": {
     "Any": [
-      [0,1,2],
-      [3,4,5]
+      [0, 1, 2],
+      [3, 4, 5]
     ],
     "Side": [
-      [0,1,2],
-      [3,4,5]
+      [0, 1, 2],
+      [3, 4, 5]
     ]
   },
   "variants": [
@@ -89,16 +88,8 @@
       ],
       "notes": [
         {
-          "en": "a rhombus with rakes",
-          "uk": "ромб із «грабельками»"
-        },
-        {
-          "en": "a field with a seed in every quarter",
-          "uk": "«засіяне поле» із зерном у кожній чверті"
-        },
-        {
-          "en": "Romb (rhombus). A diamond, often with long sides or lines that run past its corners.",
-          "uk": "«Ромб». Ромб, часто з видовженими сторонами."
+          "en": "The article on Podillia embroidery lists combs among the geometric motifs.",
+          "uk": "У статті про подільську вишиванку серед геометричних мотивів названо гребінці."
         }
       ]
     },
@@ -132,12 +123,8 @@
       ],
       "notes": [
         {
-          "en": "a rhombus with rakes",
-          "uk": "ромб із «грабельками»"
-        },
-        {
-          "en": "Romb (rhombus). A diamond, often with long sides or lines that run past its corners.",
-          "uk": "«Ромб». Ромб, часто з видовженими сторонами."
+          "en": "The article on Podillia embroidery lists combs among the geometric motifs.",
+          "uk": "У статті про подільську вишиванку серед геометричних мотивів названо гребінці."
         }
       ]
     },
@@ -176,16 +163,8 @@
       ],
       "notes": [
         {
-          "en": "a rhombus with rakes",
-          "uk": "ромб із «грабельками»"
-        },
-        {
-          "en": "a rozha star in the middle",
-          "uk": "рожа посередині"
-        },
-        {
-          "en": "Romb (rhombus). A diamond, often with long sides or lines that run past its corners.",
-          "uk": "«Ромб». Ромб, часто з видовженими сторонами."
+          "en": "The article on Podillia embroidery lists combs among the geometric motifs.",
+          "uk": "У статті про подільську вишиванку серед геометричних мотивів названо гребінці."
         }
       ]
     },
@@ -221,16 +200,8 @@
       ],
       "notes": [
         {
-          "en": "a rhombus with rakes",
-          "uk": "ромб із «грабельками»"
-        },
-        {
-          "en": "a field with a seed in every quarter",
-          "uk": "«засіяне поле» із зерном у кожній чверті"
-        },
-        {
-          "en": "Romb (rhombus). A diamond, often with long sides or lines that run past its corners.",
-          "uk": "«Ромб». Ромб, часто з видовженими сторонами."
+          "en": "The article on Podillia embroidery lists combs among the geometric motifs.",
+          "uk": "У статті про подільську вишиванку серед геометричних мотивів названо гребінці."
         }
       ]
     },
@@ -264,12 +235,8 @@
       ],
       "notes": [
         {
-          "en": "a rhombus with rakes",
-          "uk": "ромб із «грабельками»"
-        },
-        {
-          "en": "Romb (rhombus). A diamond, often with long sides or lines that run past its corners.",
-          "uk": "«Ромб». Ромб, часто з видовженими сторонами."
+          "en": "The article on Podillia embroidery lists combs among the geometric motifs.",
+          "uk": "У статті про подільську вишиванку серед геометричних мотивів названо гребінці."
         }
       ]
     },
@@ -308,16 +275,8 @@
       ],
       "notes": [
         {
-          "en": "a rhombus with rakes",
-          "uk": "ромб із «грабельками»"
-        },
-        {
-          "en": "a rozha star in the middle",
-          "uk": "рожа посередині"
-        },
-        {
-          "en": "Romb (rhombus). A diamond, often with long sides or lines that run past its corners.",
-          "uk": "«Ромб». Ромб, часто з видовженими сторонами."
+          "en": "The article on Podillia embroidery lists combs among the geometric motifs.",
+          "uk": "У статті про подільську вишиванку серед геометричних мотивів названо гребінці."
         }
       ]
     }

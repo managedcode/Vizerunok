@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Krolevets towel, lozenge beside paired birds.",
+    "uk": "Кролевецький рушник, ромб збоку від пари птахів."
+  },
+  "figure": "Square",
+  "sources": ["object1"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "mid-19th century",
+      "uk": "середина ХІХ ст."
+    },
+    "place": {
+      "uk": "Кролевець, Конотопський район, Сумська область. Поле регіону в каталозі — Київщина",
+      "en": "Krolevets, Konotop district, Sumy oblast. Museum region field gives Kyiv region"
+    },
+    "museum": "Музей Івана Гончара · Ivan Honchar Museum",
+    "inventory": "КН-1424",
+    "url": "https://honchar.org.ua/collections/detail/1861"
+  },
+  "drawing": {
+    "grid": ["0000000000000000000", "0000000010100000000", "0000000101010000000", "0000001010101000000", "0000010101010100000", "0000101010101010000", "0001010101010101000", "0010101010101010100", "0101010101010101010", "1010101010101010101", "0101010101010101010", "0010101010101010100", "0001010101010101000", "0000101010101010000", "0000010101010100000", "0000001010101000000", "0000000101010000000", "0000000010100000000", "0000000000000000000"]
+  },
+  "_comment": "Музей Івана Гончара · Ivan Honchar Museum. Museum link CC BY-NC 4.0, also displays ND icon. No publication clearance assumed. Staggered floats. Each red mark occupies one of two alternating half-pitch positions. The two tips have two floats each. Source detail (pixels): [583, 889, 1706, 2103]."
+}

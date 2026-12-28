@@ -1,0 +1,19 @@
+{
+  "name": {
+    "en": "Vazon (potted plant)",
+    "uk": "Вазон"
+  },
+  "description": {
+    "en": "A flowering plant rises from a vase.",
+    "uk": "З вазона виростає квітуча рослина."
+  },
+  "figure": "Square",
+  "sources": ["s2", "s1"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf"
+  },
+  "drawing": {
+    "grid": ["000111000", "001313100", "000141000", "220040022", "022242220", "000040000", "001111100", "000111000", "001111100"]
+  }
+}

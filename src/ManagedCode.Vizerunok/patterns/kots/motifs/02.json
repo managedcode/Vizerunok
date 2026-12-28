@@ -1,5 +1,4 @@
 {
-  "term": 1,
   "name": {
     "en": "Romb (diamond)",
     "uk": "Ромб"
@@ -12,7 +11,7 @@
   "sources": ["s1"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://museum.kh.ua/academic/publications.html?n=481"
+    "url": "https://museum.kh.ua/doslidzhennia/publikatsii/481/"
   },
   "flatSmall": true,
   "drawing": {

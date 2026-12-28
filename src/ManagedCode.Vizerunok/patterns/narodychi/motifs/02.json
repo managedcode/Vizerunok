@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Pale triangles against red.",
+    "uk": "Світлі трикутники на червоному."
+  },
+  "figure": "Triangular",
+  "sources": ["item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "Second half of the 19th century",
+      "uk": "Друга половина ХІХ століття"
+    },
+    "place": {
+      "en": "Narodychi, Zhytomyr oblast",
+      "uk": "Народичі, Житомирська область"
+    },
+    "museum": "Музей Івана Гончара",
+    "inventory": "КН-1458",
+    "url": "https://honchar.org.ua/collections/detail/1950"
+  },
+  "drawing": {
+    "grid": ["0000000000", "0000000000", "0000000000", "1111111111", "1000010000", "1100111001", "1111111111", "0000000000", "0000000000", "0000000000"]
+  },
+  "_comment": "Detail 6. Read at the scale of the visible blocks. Thread counts and exact joins are uncertain."
+}

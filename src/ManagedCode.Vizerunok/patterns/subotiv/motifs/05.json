@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Cross and paired caps in the lowest row.",
+    "uk": "Хрест і парні вершинки в нижній смузі."
+  },
+  "figure": "Square",
+  "sources": ["item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "Early 20th century",
+      "uk": "Початок ХХ століття"
+    },
+    "place": {
+      "en": "Subotiv, Cherkasy oblast",
+      "uk": "Суботів, Черкаська область"
+    },
+    "museum": "Музей Івана Гончара",
+    "inventory": "КН-163",
+    "url": "https://honchar.org.ua/collections/detail/1193"
+  },
+  "drawing": {
+    "grid": ["2100012", "0211120", "0021200", "0002000", "0021200", "0211120", "2100012"]
+  },
+  "_comment": "Detail 8. Read at the scale of the visible blocks. Thread counts and exact joins are uncertain."
+}

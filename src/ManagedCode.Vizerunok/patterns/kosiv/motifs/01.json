@@ -1,15 +1,10 @@
 {
-  "term": 0,
-  "name": {
-    "en": "Kvity (flowers)",
-    "uk": "Квіти"
-  },
   "description": {
     "en": "Simple outlined flowers with leaves.",
     "uk": "Прості контурні квіти з листям."
   },
   "figure": "Round",
-  "sources": ["s1","s2","s4"],
+  "sources": ["s1", "s2", "s4"],
   "provenance": {
     "kind": "interpretation",
     "url": "https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456"
@@ -42,13 +37,13 @@
     "Any": [
       0,
       [
-        [1,2,3]
+        [1, 2, 3]
       ],
       [
-        [1,2,3]
+        [1, 2, 3]
       ],
       [
-        [1,2,3]
+        [1, 2, 3]
       ]
     ],
     "Side": 4
@@ -97,8 +92,8 @@
       ],
       "notes": [
         {
-          "en": "Kvity (flowers). Simple outlined flowers with leaves.",
-          "uk": "«Квіти». Прості контурні квіти з листям."
+          "en": "Simple outlined flowers with leaves.",
+          "uk": "Прості контурні квіти з листям."
         }
       ]
     },
@@ -138,8 +133,8 @@
       ],
       "notes": [
         {
-          "en": "Kvity (flowers). Simple outlined flowers with leaves.",
-          "uk": "«Квіти». Прості контурні квіти з листям."
+          "en": "Simple outlined flowers with leaves.",
+          "uk": "Прості контурні квіти з листям."
         }
       ]
     },
@@ -188,8 +183,8 @@
       ],
       "notes": [
         {
-          "en": "Kvity (flowers). Simple outlined flowers with leaves.",
-          "uk": "«Квіти». Прості контурні квіти з листям."
+          "en": "Simple outlined flowers with leaves.",
+          "uk": "Прості контурні квіти з листям."
         }
       ]
     },
@@ -247,8 +242,8 @@
       ],
       "notes": [
         {
-          "en": "Kvity (flowers). Simple outlined flowers with leaves.",
-          "uk": "«Квіти». Прості контурні квіти з листям."
+          "en": "Simple outlined flowers with leaves.",
+          "uk": "Прості контурні квіти з листям."
         }
       ]
     },
@@ -284,10 +279,11 @@
       ],
       "notes": [
         {
-          "en": "Leaves follow a curving stem.",
-          "uk": "Листя тягнеться вздовж вигнутого стебла."
+          "en": "Simple outlined flowers with leaves.",
+          "uk": "Прості контурні квіти з листям."
         }
       ]
     }
-  ]
+  ],
+  "unnamed": true
 }

@@ -1,18 +1,18 @@
 «Lviv» · Яворівська іграшка
-Яворів, Львівська область
+Яворів та околиці, зокрема Івано-Франкове й Старичі, Львівська область
 
-Місцеві називають ці іграшки «забавками», від слова «забавляти». У 1886 році в Яворові відкрили школу виготовлення іграшок. У 2011 році дерев’яні пташки, ангелики й зірочки з Яворова прикрашали ялинку у Ватикані.
-Забавки вирізають із м’якої місцевої деревини, як-от осика, липа чи тополя, і розмальовують від руки швидкими мазками пензля.
+У 1896 році в Яворові відкрили Забавкарську школу. На Яворівщині вербівкою спершу оздоблювали скрині, згодом — іграшки.
+Іграшку вирізають із м’якої деревини й розписують від руки.
 
 Школу обрано вручну. Від імені залежать деталі композиції.
 Композиція — один мотив на весь квадрат. Це вільна сучасна інтерпретація традиції.
-«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок.
+Візок, двоколірна смуга.
 
 Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
 Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
 Тло #d3202f, основні барви #ffd23f і #fffaf0, акцент #fffaf0, контур #2b0d10.
 Традиційні барви · Червоні й зелені мотиви, часто на жовтому тлі, з дрібними білими, коричневими або чорними деталями.
-Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,01∶1, найменша відстань в OKLab — 0,264.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,01∶1, найменша відстань в OKLab — 0,108.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
 vizerunok generate --school yavoriv --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
@@ -21,5 +21,8 @@ vizerunok generate --school yavoriv --shape tile --style natural --roundness 0 -
 https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727
 https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0
 https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html
-https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
-https://lvivskansen.org/bez-kategoriyi/vystavka-yavorivska-igrashka/
+https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=10
+https://nz.lviv.ua/archiv/2022-3/12.pdf
+https://nz.lviv.ua/archiv/2022-3/12.pdf#page=2
+https://nz.lviv.ua/archiv/2022-3/12.pdf#page=5
+https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html

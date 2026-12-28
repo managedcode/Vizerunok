@@ -53,8 +53,8 @@
     },
     {
       "year": 2024,
-      "en": "The Horodok stitch joined the national heritage list in 2024.",
-      "uk": "«Городоцький шов» внесли до Національного переліку у 2024 році.",
+      "en": "In 2024 the national inventory recorded the revival of Horodok stitch after an interruption.",
+      "uk": "У 2024 році Городоцький шов внесли до Національного переліку як відроджену після перерви традицію.",
       "sources": ["s4"]
     }
   ],
@@ -77,35 +77,16 @@
   "palettes": [
     {
       "ground": "#ffffff",
-      "main": "#d9102b",
-      "second": "#15100f",
-      "accent": "#ffb81c",
-      "line": "#15100f"
-    },
-    {
-      "ground": "#d9102b",
-      "main": "#ffffff",
-      "second": "#15100f",
-      "accent": "#ffb81c",
-      "line": "#15100f"
-    },
-    {
-      "ground": "#ffc6d0",
-      "main": "#d8102a",
-      "second": "#ffffff",
-      "accent": "#15100f",
-      "line": "#15100f"
+      "main": "#b01b28",
+      "second": "#151621",
+      "accent": "#b01b28",
+      "line": "#151621"
     }
   ],
   "schemeSources": ["s1"],
-  "schemes": [
-    "Bands"
-  ],
+  "schemes": ["Bands"],
   "layout": {
-    "central": [
-      0,
-      2
-    ]
+    "central": [0, 2]
   },
   "acceptance": {
     "status": "documented",
@@ -118,7 +99,9 @@
       "en": "Exhibition photographs from 1887 show rows of crescents.",
       "uk": "На світлинах з виставки 1887 року видно ряди місячиків.",
       "sources": ["s1"]
-    }
+    },
+    "revival": true,
+    "continuesHistoricalObjects": true
   },
   "sources": [
     {
@@ -146,105 +129,28 @@
       }
     },
     {
-      "id": "s3",
-      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)",
-      "author": null,
-      "year": null,
-      "kind": "News",
-      "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641",
-      "supports": {
-        "en": "Local practice and makers",
-        "uk": "Місцеві звичаї та майстри"
-      }
-    },
-    {
       "id": "s4",
       "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
       "author": "Міністерство культури України",
       "year": 2024,
       "kind": "Register",
-      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=33",
       "supports": {
-        "en": "Heritage listing",
-        "uk": "Внесення до переліку спадщини"
+        "en": "Heritage listing, p. 33 (2024)",
+        "uk": "Внесення до переліку спадщини, с. 33 (2024)"
       }
-    }
-  ],
-  "naturalPalettes": [
-    {
-      "ground": "#ffffff",
-      "main": "#c8102e",
-      "second": "#8f1d2c",
-      "accent": "#1c4fa0",
-      "line": "#c8102e"
     },
     {
-      "ground": "#ffffff",
-      "main": "#c8102e",
-      "second": "#17151a",
-      "accent": "#f2b01e",
-      "line": "#c8102e"
-    },
-    {
-      "ground": "#c8102e",
-      "main": "#ffffff",
-      "second": "#ffc2ca",
-      "accent": "#17151a",
-      "line": "#ffffff"
-    }
-  ],
-  "managedPalettes": [
-    {
-      "ground": "#ffffff",
-      "main": "#d90f6b",
-      "second": "#ffa8e2",
-      "accent": "#1d0a5c",
-      "line": "#d90f6b"
-    },
-    {
-      "ground": "#d90f6b",
-      "main": "#ffffff",
-      "second": "#ffa8e2",
-      "accent": "#ffd93b",
-      "line": "#ffffff"
-    }
-  ],
-  "terms": [
-    {
-      "term": 0,
-      "name": {
-        "en": "Drabynka (little ladder)",
-        "uk": "Драбинка"
-      },
-      "description": {
-        "en": "An openwork band with short bars, also called a chain.",
-        "uk": "Ажурна смуга з короткими перекладинами, яку ще називають ланцюжком."
-      },
-      "sources": ["s1"]
-    },
-    {
-      "term": 4,
-      "name": {
-        "en": "Palmetka (palmette)",
-        "uk": "Пальметка"
-      },
-      "description": {
-        "en": "A flower of four upright strips with curled tips.",
-        "uk": "Квітка з чотирьох вертикальних смужок із загнутими кінчиками."
-      },
-      "sources": ["s1"]
-    },
-    {
-      "term": 5,
-      "name": {
-        "en": "Kulky (little balls)",
-        "uk": "Кульки"
-      },
-      "description": {
-        "en": "Small teeth along the edge.",
-        "uk": "Дрібні зубчики по краю."
-      },
-      "sources": ["s1"]
+      "id": "object1",
+      "kind": "Article",
+      "title": "МЕХП · Т. Куцир (2020) · ЕП 2566 · іл. 7 · с. 802",
+      "author": null,
+      "year": null,
+      "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf#page=6",
+      "supports": {
+        "en": "Woman’s shoulder inset, small flower beside the wavy stem",
+        "uk": "Уставка жіночої сорочки, мала квітка при хвилястій гілці"
+      }
     }
   ]
 }

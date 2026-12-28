@@ -96,7 +96,7 @@ public sealed class DesignTests
     [Test]
     public async Task GeometricMotifsHaveStraightEdgesAtZeroAndContinuousRounding()
     {
-        string[] schools = ["krolevets", "hutsul", "podillia", "volyn", "polissia", "boiko", "kylym", "chernihiv", "lizhnyk", "sorokoklyn"];
+        string[] schools = ["krolevets", "hutsul", "podillia", "volyn", "polissia", "boiko", "kylym", "chernihiv", "lizhnyk", "rudivka"];
         foreach (var key in schools)
         {
             for (var i = 0; i < Schools.Get(key).Art.Draw.Length; i++)

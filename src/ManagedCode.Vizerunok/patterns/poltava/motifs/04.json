@@ -1,0 +1,19 @@
+{
+  "name": {
+    "en": "Romb (rhombus)",
+    "uk": "Ромб"
+  },
+  "description": {
+    "en": "Our diamond encloses a cross.",
+    "uk": "У нашому ромбі вміщено хрест."
+  },
+  "figure": "Square",
+  "sources": ["vue"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83"
+  },
+  "drawing": {
+    "grid": ["000010000", "000101000", "001010100", "010010010", "101111101", "010010010", "001010100", "000101000", "000010000"]
+  }
+}

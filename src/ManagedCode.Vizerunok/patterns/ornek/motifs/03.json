@@ -1,5 +1,4 @@
 {
-  "term": 3,
   "name": {
     "en": "Myhdal (almond)",
     "uk": "Мигдаль"
@@ -8,9 +7,8 @@
     "en": "An almond shape or blossom. It is often read as a sign of an unmarried girl.",
     "uk": "Мигдаль або його цвіт часто пов’язують із незаміжньою дівчиною."
   },
-  "meaning": {"en": "The almond is often read as an unmarried girl.", "uk": "Мигдаль часто тлумачать як образ незаміжньої дівчини."},
   "figure": "Any",
-  "sources": ["s1","s2"],
+  "sources": ["s1", "s2"],
   "provenance": {
     "kind": "interpretation",
     "url": "https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601"
@@ -52,8 +50,8 @@
       ],
       "notes": [
         {
-          "en": "Hvozdyka (carnation). A fan-shaped flower with a toothed edge. It is often read as a sign of an older person, wisdom and experience.",
-          "uk": "«Гвоздика». Віялоподібну квітку із зубчастим краєм часто пов’язують зі старшою людиною, мудрістю й досвідом."
+          "en": "An almond shape or blossom. It is often read as a sign of an unmarried girl.",
+          "uk": "Мигдаль або його цвіт часто пов’язують із незаміжньою дівчиною."
         }
       ]
     },
@@ -73,8 +71,8 @@
       ],
       "notes": [
         {
-          "en": "Myhdal (almond). An almond shape or blossom. It is often read as a sign of an unmarried girl.",
-          "uk": "«Мигдаль». Мигдаль або його цвіт часто пов’язують із незаміжньою дівчиною."
+          "en": "An almond shape or blossom. It is often read as a sign of an unmarried girl.",
+          "uk": "Мигдаль або його цвіт часто пов’язують із незаміжньою дівчиною."
         }
       ]
     }

@@ -1,7 +1,7 @@
 “Lviv” · Boiko embroidery
 Boiko region, spanning parts of Lviv, Ivano-Frankivsk and Zakarpattia regions
 
-Boiko embroidery is sparing: sleeves are never fully covered. Until the 1930s it was mostly geometric and made with hand-spun thread in grey, black, red and blue.
+In the Boiko villages of the Rozhniativ and Dolyna areas, geometric designs in hand-spun grey, black, red and blue thread predominated until the 1930s.
 Stitches are laid over small pleats of gathered cloth, so the seam holds the pleats and makes the pattern at the same time; the nyzynka stitch is also common.
 
 You chose the school. The name determines the details of the design.
@@ -22,4 +22,5 @@ vizerunok generate --school boiko --shape tile --style natural --roundness 0 --c
 Sources
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
 https://nz.lviv.ua/archiv/2009-5-6/25.pdf
-https://visit-uzhhorod.itc.gov.ua/2022/11/23/strong-zakarpatska-vyshyvka-strong/
+https://honchar.org.ua/collections/detail/3297
+https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9%D0%BA%D0%B8

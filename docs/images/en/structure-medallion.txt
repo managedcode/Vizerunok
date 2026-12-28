@@ -1,24 +1,26 @@
-“Lviv” · Gagauz carpets
-Vynohradivka, Odesa region · Budjak, Ukraine
+“Lviv” · Poltava floral carpets of Reshetylivka
+Reshetylivka, Poltava region
 
-In the Gagauz tradition of the Budjak, a dowry carpet could bear the names of the couple.
-Gagauz weavers work in wool, arranging bouquets in rows and framing them with flowers and leaves.
+Reshetylivka carpets with plant motifs joined the national heritage list in 2018.
+Poltava weavers use kruhliannia, a comb weaving technique, for curving plant designs.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a central medallion with four matching corners inside a patterned frame. The drawing is a free modern interpretation of the tradition.
-Buket (bouquet). Three roses share a branching stem.
-Hostri lystky (pointed leaves). Leaves taper to points around a bouquet.
-Vinok (wreath). Roses form a ring around an open centre.
+A medallion grows outwards in steps.
+Stepped bands form a diamond.
+Vazon (potted plant). A flowering plant rises from a vase.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #110f20, the main colours are #ff8ea6 and #e0144d, with #ffd2aa for accents and #009873 for outlines.
-Lightness adjusted for visibility #27a882 → #009873.
-Traditional palette · This drawing sets pink and red roses against a black ground.
-Colour check in five views passed. Minimum contrast 7.43∶1, minimum OKLab distance 0.087.
+On #136b45, the main colours are #ffc02e and #ff8fa0, with #fff0d2 for accents and #1b1f52 for outlines.
+Traditional palette · Soft tones of golden yellow, grey-green, pale blue and pink in Poltava carpets. Old dyes were natural: onion skins, cochineal, oak galls, alder bark.
+Colour check in five views passed. Minimum contrast 3.37∶1, minimum OKLab distance 0.120.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --school gagauz --scheme medallion --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --school kylym --scheme medallion --grid 3 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
-https://dspace.onu.edu.ua/server/api/core/bitstreams/378621ba-8a80-471f-abd7-b8a786dba36d/content
-https://thegard.city/articles/486370/hto-taki-gagauzi-z-odeschini
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm
+https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf
+https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=3
+https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B5_%D0%BA%D0%B8%D0%BB%D0%B8%D0%BC%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE

@@ -1,0 +1,25 @@
+“Lviv” · Red tree rushnyky of Zolotonosha
+Zolotonosha, Cherkasy oblast
+
+KN-681 comes from the town. The second towel, KN-677, comes from Veremiivka in the district.
+Cotton thread fills the shapes with rushnyk stitches on hemp cloth.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+Ritual towel, leaf and cluster.
+Four petals along the left edge.
+Ritual towel, upper flower with open centre.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fff9ec, the main colours are #ae1833 and #ae1833, with #ae1833 for accents and #ae1833 for outlines.
+Traditional palette · Red thread on light hemp.
+Colour check in five views passed. Minimum contrast 5.73∶1, minimum OKLab distance 0.489.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school zolotonosha --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA
+https://honchar.org.ua/collections/detail/1647
+https://honchar.org.ua/collections/detail/1639

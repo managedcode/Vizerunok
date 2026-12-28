@@ -4,73 +4,61 @@
   "title": {
     "en": "Opishnia ceramics",
     "uk": "Опішнянська кераміка",
-    "sources": ["s1", "s2"]
+    "sources": ["early", "object1"]
   },
   "label": {
-    "uk": "Опішня",
     "en": "Opishnia",
-    "sources": ["s1", "s2"]
+    "uk": "Опішня",
+    "sources": ["early", "object1"]
   },
   "craft": {
     "en": "Painted ceramics",
     "uk": "Мальована кераміка",
-    "sources": ["s1", "s2"]
+    "sources": ["early", "object1"]
   },
   "region": {
     "en": "Poltava region",
     "uk": "Полтавщина",
-    "sources": ["s1", "s2"]
+    "sources": ["early", "object1"]
   },
   "oblast": {
     "en": "Poltava",
     "uk": "Полтавська",
-    "sources": ["s1", "s2"]
+    "sources": ["early", "object1"]
   },
   "place": {
     "en": "Opishnia, Poltava oblast",
     "uk": "Опішня, Полтавська область",
-    "sources": ["s1", "s2"]
+    "sources": ["early", "object1"]
   },
   "lat": 50.0,
   "lon": 34.6,
   "description": {
-    "en": "Opishnia had 288 working potters in 1893.",
-    "uk": "У 1893 році в Опішні працювали 288 гончарів.",
-    "sources": ["s1", "s2"]
+    "en": "A scroll follows the rim of a painted bowl.",
+    "uk": "Уздовж краю мальованої миски тягнеться завиток.",
+    "sources": ["object1"]
   },
   "history": [
     {
-      "year": 1893,
-      "en": "In 1893 there were 288 potters working in Opishnia.",
-      "uk": "У 1893 році в Опішні працювали 288 гончарів.",
-      "sources": ["s1", "s2"]
-    },
-    {
-      "year": 1986,
-      "en": "A pottery museum opened here in 1986 and later became the National Museum-Preserve of Ukrainian Pottery.",
-      "uk": "У 1986 році тут заснували Музей гончарства, який згодом став Національним музеєм-заповідником українського гончарства.",
-      "sources": ["s2", "s4"]
-    },
-    {
-      "year": 2012,
-      "en": "Opishnia ceramics has been on the national heritage list since 2012.",
-      "uk": "Опішнянська кераміка входить до Національного переліку з 2012 року.",
-      "sources": ["s3"]
+      "year": null,
+      "en": "The museum preserves painted bowls from Opishnia. The scroll here follows the band on KN-15556.",
+      "uk": "У музеї зберігаються мальовані миски з Опішні. Завиток відтворено за смугою на мисці КН-15556.",
+      "sources": ["early", "object1"]
     }
   ],
   "technique": {
-    "en": "Clay is shaped on a potter's wheel, covered with coloured liquid clay, painted with a rubber bulb that has a thin tip, then glazed and fired; on bowls the wet lines are also pulled with a wire hook (fliandrivka).",
-    "uk": "Глину формують на гончарному крузі, вкривають рідкою кольоровою глиною, розписують гумовою грушею з тонким кінчиком, поливають і випалюють; на мисках вологі лінії ще й розтягують дротяним гачком (фляндрівка).",
-    "sources": ["s1", "s2"]
+    "en": "The Honchar Museum identifies slip painting on the bowls.",
+    "uk": "Музей Гончара зазначає, що миски розписано ангобами.",
+    "sources": ["early", "object1"]
   },
   "usage": {
     "en": "Coloured slip forms patterns inside bowls.",
     "uk": "Кольоровими ангобами розписують миски зсередини.",
-    "sources": ["s1", "s2"]
+    "sources": ["early", "object1", "s1", "s2"]
   },
   "colors": {
-    "en": "A light yellow pattern on a red-brown, white or green ground, with blue, dark brown, bright green or black accents.",
-    "uk": "Світло-жовтий візерунок на червоно-коричневому, білому або зеленому тлі з блакитними, темно-коричневими, яскраво-зеленими чи чорними акцентами.",
+    "en": "The Wikipedia overview describes yellow ornament on red-brown, white or green grounds. The colours here are screen approximations.",
+    "uk": "За оглядом у Вікіпедії, жовтий узор наносили на червоно-коричневе, біле або зелене тло. Тут барви підібрано для екрана.",
     "sources": ["s1", "s2"]
   },
   "pen": "glaze",
@@ -97,23 +85,11 @@
       "line": "#3a1608"
     }
   ],
-  "schemeSources": ["s1", "s2"],
-  "schemes": [
-    "Radial",
-    "Medallion"
-  ],
+  "schemeSources": ["early", "object1"],
+  "schemes": ["Radial", "Medallion"],
   "layout": {
-    "sharp": 3,
-    "central": [
-      0,
-      2
-    ],
+    "central": [0, 2],
     "side": true,
-    "calm": [
-      0,
-      2,
-      3
-    ],
     "outlined": true
   },
   "acceptance": {
@@ -126,73 +102,9 @@
       "year": 1925,
       "en": "A museum bowl from Opishnia dates to the late nineteenth or early twentieth century.",
       "uk": "Музейну миску з Опішні датують кінцем дев’ятнадцятого або початком двадцятого століття.",
-      "sources": [
-        "early"
-      ]
+      "sources": ["early"]
     }
   },
-  "sources": [
-    {
-      "id": "s1",
-      "title": "Опішнянська кераміка (Wikipedia)",
-      "author": null,
-      "year": null,
-      "kind": "Wikipedia",
-      "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0",
-      "supports": {
-        "en": "Overview and terminology",
-        "uk": "Огляд і термінологія"
-      }
-    },
-    {
-      "id": "s2",
-      "title": "Opishnia decorative ceramics (Wikipedia)",
-      "author": null,
-      "year": null,
-      "kind": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics",
-      "supports": {
-        "en": "Overview and terminology",
-        "uk": "Огляд і термінологія"
-      }
-    },
-    {
-      "id": "s3",
-      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
-      "author": "Міністерство культури України",
-      "year": 2024,
-      "kind": "Register",
-      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
-      "supports": {
-        "en": "Heritage listing",
-        "uk": "Внесення до переліку спадщини"
-      }
-    },
-    {
-      "id": "s4",
-      "title": "Меморіальний музей-садиба гончаря Миколи Пошивайла",
-      "author": null,
-      "year": null,
-      "kind": "Museum",
-      "url": "https://opishne-museum.gov.ua/departaments/memorialnyj-muzej-sadyba-goncharya-mykoly-poshyvajla/",
-      "supports": {
-        "en": "Objects and their decoration",
-        "uk": "Предмети та їх оздоблення"
-      }
-    },
-    {
-      "id": "early",
-      "title": "Миска | Музей Івана Гончара",
-      "author": null,
-      "year": null,
-      "kind": "Museum",
-      "url": "https://honchar.org.ua/collections/detail/2086",
-      "supports": {
-        "en": "A museum bowl from Opishnia dates to the late nineteenth or early twentieth century.",
-        "uk": "Музейну миску з Опішні датують кінцем дев’ятнадцятого або початком двадцятого століття."
-      }
-    }
-  ],
   "naturalPalettes": [
     {
       "ground": "#fbeed5",
@@ -239,42 +151,66 @@
       "line": "#1d0a5c"
     }
   ],
-  "terms": [
+  "sources": [
     {
-      "term": 2,
-      "name": {
-        "en": "Kolosky (ears of grain)",
-        "uk": "Колоски"
-      },
-      "description": {
-        "en": "A stem with short grains on both sides.",
-        "uk": "Стебло з короткими зернинами з обох боків."
-      },
-      "sources": ["s1", "s2"]
+      "id": "s1",
+      "title": "Опішнянська кераміка (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
     },
     {
-      "term": 3,
-      "name": {
-        "en": "Hilka (branch)",
-        "uk": "Гілка"
-      },
-      "description": {
-        "en": "A curved branch with leaves, often part of a bouquet.",
-        "uk": "Вигнута гілка з листям, часто частина букета."
-      },
-      "sources": ["s1", "s2"]
+      "id": "s2",
+      "title": "Opishnia decorative ceramics (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
     },
     {
-      "term": 4,
-      "name": {
-        "en": "Vinochok (wreath)",
-        "uk": "Віночок"
-      },
-      "description": {
-        "en": "Flowers and leaves set in a ring.",
-        "uk": "Квіти й листя, укладені колом."
-      },
-      "sources": ["s1", "s2"]
+      "id": "early",
+      "title": "Миска | Музей Івана Гончара",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://honchar.org.ua/collections/detail/2086",
+      "supports": {
+        "en": "A museum bowl from Opishnia dates to the late nineteenth or early twentieth century.",
+        "uk": "Музейну миску з Опішні датують кінцем дев’ятнадцятого або початком двадцятого століття."
+      }
+    },
+    {
+      "id": "object1",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-15556",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/1534",
+      "supports": {
+        "en": "Bowl, scroll along band",
+        "uk": "Миска, завиток при смузі"
+      }
+    },
+    {
+      "id": "object2",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-2281",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2264",
+      "supports": {
+        "en": "Bowl, central flower",
+        "uk": "Миска, квітка в центрі"
+      }
     }
   ]
 }

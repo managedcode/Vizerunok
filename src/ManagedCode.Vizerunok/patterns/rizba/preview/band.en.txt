@@ -1,5 +1,5 @@
 “Lviv” · Hutsul wood carving
-Yavoriv, Kosiv district, Ivano-Frankivsk region
+Hutsul region. Yavoriv in Kosiv district was home to the Shkribliak family of carvers.
 
 To lay out a ruzha, a carver draws a circle with a compass and divides it into five, six or eight parts.
 Carvers cut triangular notches and fill the spaces between them with close parallel strokes.
@@ -7,13 +7,13 @@ Carvers cut triangular notches and fill the spaces between them with close paral
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
 Ilchaste pysmo (fine hatching). Short parallel cuts follow one edge of each tooth.
-Ruzha (compass rosette). Six pointed leaves meet inside a circle.
-Zubtsi (teeth). Rows of triangular cuts enclose small circles.
+Drabynky (little ladders). Short rungs bridge pairs of long lines.
+Ruzha (rosette). A circle divided into five, six or eight leaf-shaped rays.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #e5a060, the main colours are #4b2111 and #99471f, with #ffe3a1 for accents and #4b2111 for outlines.
-Traditional palette · Honey and chestnut tones suggest the lit and shaded faces of a cut.
+Traditional palette · Inlay contrasts woods of different colours.
 Colour check in five views passed. Minimum contrast 6.05∶1, minimum OKLab distance 0.162.
 
 To draw this again, use Vizerunok 0.8.0.
@@ -22,5 +22,6 @@ vizerunok generate --school rizba --scheme bands --grid 1 --variety 3 --shape ca
 Sources
 https://nz.lviv.ua/archiv/2012-1/13.pdf
 https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy
-https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
-https://museum.mincult.gov.ua/collections/lozhkar-149667
+https://nz.lviv.ua/archiv/2018-5/13.pdf
+https://kolomyya.org/museum/wood.htm
+https://uk.wikipedia.org/wiki/%D0%A8%D0%BA%D1%80%D1%96%D0%B1%D0%BB%D1%8F%D0%BA%D0%B8

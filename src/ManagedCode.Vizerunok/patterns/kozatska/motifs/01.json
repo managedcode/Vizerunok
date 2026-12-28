@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Shirtfront, group of nine lozenges.",
+    "uk": "Манишка, дев’ять малих ромбів."
+  },
+  "figure": "Square",
+  "sources": ["detail", "item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "late 19th century",
+      "uk": "кінець ХІХ ст."
+    },
+    "place": {
+      "uk": "Князе-Григорівка, нині Козацька Слобода, колишній Великолепетиський район, Херсонщина, Нижнє Подніпров’я",
+      "en": "Kniaze-Hryhorivka, now Kozatska Sloboda, former Velyka Lepetykha district, Kherson oblast, Lower Dnipro"
+    },
+    "publication": "НМНАПУ · Вишиваний оберіг",
+    "plate": "Фото 27 · PDF 26",
+    "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26"
+  },
+  "drawing": {
+    "grid": ["00000000100000000", "00000001110000000", "00000011011000000", "00000101110100000", "00001110101110000", "00011011011011000", "00101110101110100", "01110101110101110", "11011011011011011", "01110101110101110", "00101110101110100", "00011011011011000", "00001110101110000", "00000101110100000", "00000011011000000", "00000001110000000", "00000000100000000"]
+  },
+  "_comment": "НМНАПУ · Оксана Гордієць (кураторка). Museum exhibition, no open image licence identified. Nine hollow lozenges counted as a group. The adjacent outer frame is excluded. Fuzzy contours make the widths of the joins uncertain. Source detail (pixels): [488, 1662, 641, 1842]."
+}

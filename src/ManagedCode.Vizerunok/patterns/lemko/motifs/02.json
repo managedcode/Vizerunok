@@ -1,5 +1,4 @@
 {
-  "term": 1,
   "name": {
     "en": "Sontse (sun)",
     "uk": "Сонце"
@@ -9,7 +8,7 @@
     "uk": "Риски, що розходяться від однієї точки в усі боки."
   },
   "figure": "Round",
-  "sources": ["s1","s2"],
+  "sources": ["s1", "s2"],
   "provenance": {
     "kind": "interpretation",
     "url": "https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html"
@@ -50,9 +49,9 @@
   "choices": {
     "Any": [
       [
-        [0,1],
-        [2,3],
-        [4,5]
+        [0, 1],
+        [2, 3],
+        [4, 5]
       ]
     ],
     "Side": 6
@@ -88,8 +87,8 @@
       ],
       "notes": [
         {
-          "en": "Koma (comma). A drop with a thin curved tail, the basic stroke.",
-          "uk": "«Кома». Крапля з тонким вигнутим хвостиком, основний мазок."
+          "en": "Strokes that spread from one point in all directions.",
+          "uk": "Риски, що розходяться від однієї точки в усі боки."
         }
       ]
     },
@@ -123,8 +122,8 @@
       ],
       "notes": [
         {
-          "en": "Koma (comma). A drop with a thin curved tail, the basic stroke.",
-          "uk": "«Кома». Крапля з тонким вигнутим хвостиком, основний мазок."
+          "en": "Strokes that spread from one point in all directions.",
+          "uk": "Риски, що розходяться від однієї точки в усі боки."
         }
       ]
     },
@@ -164,8 +163,8 @@
       ],
       "notes": [
         {
-          "en": "Koma (comma). A drop with a thin curved tail, the basic stroke.",
-          "uk": "«Кома». Крапля з тонким вигнутим хвостиком, основний мазок."
+          "en": "Strokes that spread from one point in all directions.",
+          "uk": "Риски, що розходяться від однієї точки в усі боки."
         }
       ]
     },
@@ -205,8 +204,8 @@
       ],
       "notes": [
         {
-          "en": "Koma (comma). A drop with a thin curved tail, the basic stroke.",
-          "uk": "«Кома». Крапля з тонким вигнутим хвостиком, основний мазок."
+          "en": "Strokes that spread from one point in all directions.",
+          "uk": "Риски, що розходяться від однієї точки в усі боки."
         }
       ]
     },
@@ -252,8 +251,8 @@
       ],
       "notes": [
         {
-          "en": "Koma (comma). A drop with a thin curved tail, the basic stroke.",
-          "uk": "«Кома». Крапля з тонким вигнутим хвостиком, основний мазок."
+          "en": "Strokes that spread from one point in all directions.",
+          "uk": "Риски, що розходяться від однієї точки в усі боки."
         }
       ]
     },
@@ -299,8 +298,8 @@
       ],
       "notes": [
         {
-          "en": "Koma (comma). A drop with a thin curved tail, the basic stroke.",
-          "uk": "«Кома». Крапля з тонким вигнутим хвостиком, основний мазок."
+          "en": "Strokes that spread from one point in all directions.",
+          "uk": "Риски, що розходяться від однієї точки в усі боки."
         }
       ]
     },
@@ -326,8 +325,8 @@
       ],
       "notes": [
         {
-          "en": "Sosonka (horsetail). A stem with short strokes on both sides, like a small pine branch.",
-          "uk": "«Сосонка». Стебло з короткими рисками з обох боків, схоже на соснову гілочку."
+          "en": "Strokes that spread from one point in all directions.",
+          "uk": "Риски, що розходяться від однієї точки в усі боки."
         }
       ]
     }

@@ -1,0 +1,129 @@
+{
+  "key": "hirsivka",
+  "lat": 46.64,
+  "lon": 35.39,
+  "pen": "weave",
+  "schemes": ["Bands", "Medallion"],
+  "schemeSources": ["item"],
+  "layout": {
+    "woven": true
+  },
+  "palettes": [
+    {
+      "ground": "#fff9ef",
+      "main": "#38273c",
+      "second": "#74468a",
+      "accent": "#d49b1e",
+      "line": "#74468a"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "rushnyky",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1925,
+      "en": "Chaika dates the four silk pishkiri to the late 19th and early 20th centuries.",
+      "uk": "О. Чайка датує чотири шовкові пішкірі кінцем ХІХ — початком ХХ століття.",
+      "sources": ["item"]
+    }
+  },
+  "title": {
+    "en": "Azov Bulgarian silk towels",
+    "uk": "Шовкові пішкірі болгар Надазов’я",
+    "sources": ["item"]
+  },
+  "label": {
+    "en": "Hirsivka",
+    "uk": "Гірсівка",
+    "sources": ["item"]
+  },
+  "region": {
+    "en": "Azov coast",
+    "uk": "Надазов’я",
+    "sources": ["item"]
+  },
+  "oblast": {
+    "en": "Zaporizhzhia",
+    "uk": "Запорізька",
+    "sources": ["item"]
+  },
+  "place": {
+    "en": "Hirsivka, Zaporizhzhia oblast, where the museum acquired the towels",
+    "uk": "Гірсівка, Запорізька область, місце придбання рушників",
+    "sources": ["item", "context"]
+  },
+  "craft": {
+    "en": "Weaving",
+    "uk": "Ткацтво",
+    "sources": ["item"]
+  },
+  "description": {
+    "en": "A coloured end panel meets a wide strip of white lace.",
+    "uk": "До кольорової смуги на кінці рушника прилягає широке біле мереживо.",
+    "sources": ["item"]
+  },
+  "technique": {
+    "en": "Homespun silk with drawn threads, embroidery and handmade lace.",
+    "uk": "Домотканий шовк оздоблювали мережкою, вишивкою і плетеним мереживом.",
+    "sources": ["item"]
+  },
+  "usage": {
+    "en": "Bulgarian households hung decorative towels on walls and at windows.",
+    "uk": "У болгарських оселях рушниками оздоблювали стіни й вікна.",
+    "sources": ["item"]
+  },
+  "colors": {
+    "en": "Cream silk and brownish ends on Etn-460, white and yellow silk on Etn-461.",
+    "uk": "На Етн-460 шовк кремовий зі світло-коричневими кінцями, на Етн-461 білий із жовтим.",
+    "sources": ["item"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "In June 1981 the regional museum bought four towels in Hirsivka. Their weaving locations are unknown.",
+      "uk": "У червні 1981 року обласний музей придбав у Гірсівці чотири рушники. Де саме їх виткали, невідомо.",
+      "sources": ["item"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Рушник (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "item",
+      "kind": "Article",
+      "title": "Побутові речі болгарського населення Приазов’я в експозиції ЗОКМ",
+      "author": "О. В. Чайка",
+      "year": 2019,
+      "url": "https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18",
+      "supports": {
+        "en": "Museum Bulletin 19, pp. 18–20, fig. 1. Silk towels Etn-459–462.",
+        "uk": "Музейний вісник 19, с. 18–20, іл. 1. Пішкірі Етн-459–462."
+      }
+    },
+    {
+      "id": "context",
+      "kind": "Article",
+      "title": "A. Budnikova · Khortytsia, printed p. 182",
+      "author": null,
+      "year": null,
+      "url": "https://insula.in.ua/wp-content/uploads/2019/08/%D0%97%D0%B0%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B0-%D0%A5%D0%BE%D1%80%D1%82%D0%B8%D1%86%D1%8F.-2018..pdf11.pdf#page=180",
+      "supports": {
+        "en": "Other textiles of the Bulgarian community, apron Tsh-590",
+        "uk": "Інший текстиль болгарської громади, фартух Тш-590"
+      }
+    }
+  ]
+}

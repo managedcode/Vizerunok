@@ -155,7 +155,7 @@ public sealed class CompositionTests
     public async Task TwoByTwoBandsHaveMatchingInkAtBothJoins(PatternStyle style, double roundness)
     {
         const int N = Contacts.Mask.N;
-        foreach (var key in new[] { "boiko", "tavriia", "kryvulka", "volyn" })
+        foreach (var key in new[] { "boiko", "malynivka", "kryvulka", "volyn" })
         {
             foreach (var grid in Grids)
             {

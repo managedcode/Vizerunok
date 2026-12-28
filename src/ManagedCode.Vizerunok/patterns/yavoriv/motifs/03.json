@@ -1,18 +1,17 @@
 {
-  "term": 0,
   "name": {
     "en": "Verbivka (willow twig)",
     "uk": "Вербівка"
   },
   "description": {
-    "en": "A slightly bent stem with drop-shaped leaves.",
-    "uk": "Ледь вигнуте стебло з краплеподібними листочками."
+    "en": "The Ukrinform interview also uses this name for the painting style.",
+    "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
   },
   "figure": "Any",
-  "sources": ["s1","s2"],
+  "sources": ["interview", "s1", "paper"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727"
+    "url": "https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html"
   },
   "drawing": {
     "parts": [
@@ -31,20 +30,20 @@
     "Any": [
       [
         [
-          [0,1,2],
-          [3,4,5]
+          [0, 1, 2],
+          [3, 4, 5]
         ],
         [
-          [6,7,8],
-          [9,10,11]
+          [6, 7, 8],
+          [9, 10, 11]
         ],
         [
-          [12,13,14],
-          [15,16,17]
+          [12, 13, 14],
+          [15, 16, 17]
         ],
         [
-          [18,19,20],
-          [21,22,23]
+          [18, 19, 20],
+          [21, 22, 23]
         ]
       ]
     ],
@@ -90,8 +89,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -135,8 +134,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -182,8 +181,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -226,8 +225,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -271,8 +270,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -318,8 +317,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -364,8 +363,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -411,8 +410,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -460,8 +459,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -506,8 +505,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -553,8 +552,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -602,8 +601,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -650,8 +649,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -699,8 +698,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -750,8 +749,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -798,8 +797,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -847,8 +846,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -898,8 +897,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -948,8 +947,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -999,8 +998,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -1052,8 +1051,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -1102,8 +1101,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -1153,8 +1152,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -1206,8 +1205,8 @@
       ],
       "notes": [
         {
-          "en": "Kolko (ring). Several circles one inside another, edged with short red and green dashes.",
-          "uk": "«Колко». Кілька кіл одне в одному, окреслених низками коротких червоних і зелених рисок."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     },
@@ -1236,8 +1235,8 @@
       ],
       "notes": [
         {
-          "en": "Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.",
-          "uk": "«Вербівка». Ледь вигнуте стебло з краплеподібними листочками."
+          "en": "The Ukrinform interview also uses this name for the painting style.",
+          "uk": "У розмові з Укрінформом так називають і сам спосіб розпису."
         }
       ]
     }

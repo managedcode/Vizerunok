@@ -27,23 +27,29 @@
     "sources": ["s1"]
   },
   "place": {
-    "en": "Kharkiv",
-    "uk": "Харків",
-    "sources": ["s1"]
+    "en": "Kharkiv, Valky and Koviahy, Kharkiv oblast",
+    "uk": "Харків, Валки й Ков’яги на Харківщині",
+    "sources": ["s1", "register"]
   },
   "lat": 49.99,
   "lon": 36.23,
   "description": {
     "en": "On a horse blanket, gaps in the pile form part of the pattern.",
     "uk": "На кінській попоні частину узору утворюють ділянки без ворсу.",
-    "sources": ["s1"]
+    "sources": ["paper", "s2"]
   },
   "history": [
     {
       "year": null,
-      "en": "On a horse blanket in the Kharkiv History Museum, the weaver formed part of the pattern by leaving patches without pile.",
-      "uk": "На попоні з Харківського історичного музею частину узору утворюють ділянки без ворсу.",
-      "sources": ["s1"]
+      "en": "The trade had declined by 1902. The museum preserves three rugs. On the horse blanket, bare areas between tufts form part of the design, according to the Nakypilo interview.",
+      "uk": "До 1902 року промисел занепав. У музеї збереглися три коци. Як розповіли в інтерв’ю «Накипіло», на коці-попоні частину узору утворюють ділянки без ворсу.",
+      "sources": ["s1", "s2", "paper"]
+    },
+    {
+      "year": null,
+      "en": "The revival draws on these examples. The national inventory records the safeguarding practice.",
+      "uk": "За цими зразками ремесло відновлюють. До Національного переліку внесли практику його охорони.",
+      "sources": ["register", "s2"]
     }
   ],
   "technique": {
@@ -54,11 +60,11 @@
   "usage": {
     "en": "Areas with and without pile form a design on a horse blanket.",
     "uk": "На кінській попоні ділянки з ворсом і без нього утворюють узор.",
-    "sources": ["s1"]
+    "sources": ["paper", "s2"]
   },
   "colors": {
-    "en": "Blue, red and green against cream in this drawing.",
-    "uk": "Тут сині, червоні й зелені смуги поєднано з кремовими.",
+    "en": "The museum describes blue, red, white and green wool.",
+    "uk": "Музей описує синю, червону, білу й зелену вовну.",
     "sources": ["s1"]
   },
   "pen": "weave",
@@ -78,10 +84,8 @@
       "line": "#fff1cd"
     }
   ],
-  "schemeSources": ["s1"],
-  "schemes": [
-    "Repeat"
-  ],
+  "schemeSources": ["paper", "s1"],
+  "schemes": ["Repeat"],
   "layout": {
     "close": true,
     "edgeToEdge": true,
@@ -95,11 +99,13 @@
     "singleAuthor": false,
     "recentInvention": false,
     "earliest": {
-      "year": 1814,
-      "en": "The museum documents the production of pile rugs in Kharkiv in 1814.",
-      "uk": "Музей наводить дані про виготовлення коців у Харкові 1814 року.",
-      "sources": ["s1"]
-    }
+      "year": 1900,
+      "en": "The Kharkiv museum records the trade in the 18th century. Pavliuk illustrates surviving 19th-century rugs.",
+      "uk": "Харківський музей простежує промисел від 18 століття. Павлюк наводить зображення збережених коців ХІХ століття.",
+      "sources": ["s1", "paper"]
+    },
+    "revival": true,
+    "continuesHistoricalObjects": true
   },
   "sources": [
     {
@@ -108,7 +114,7 @@
       "author": null,
       "year": null,
       "kind": "Museum",
-      "url": "https://museum.kh.ua/academic/publications.html?n=481",
+      "url": "https://museum.kh.ua/doslidzhennia/publikatsii/481/",
       "supports": {
         "en": "Objects and their decoration",
         "uk": "Предмети та їх оздоблення"
@@ -124,6 +130,42 @@
       "supports": {
         "en": "Local practice and makers",
         "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "register",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "author": "Міністерство культури України",
+      "year": 2024,
+      "kind": "Register",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=29",
+      "supports": {
+        "en": "Heritage listing, p. 29 (2024)",
+        "uk": "Внесення до переліку спадщини, с. 29 (2024)"
+      }
+    },
+    {
+      "id": "paper",
+      "kind": "Article",
+      "title": "Павлюк · Харківське коцарство",
+      "author": null,
+      "year": null,
+      "url": "https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf",
+      "supports": {
+        "en": "Historic pile rugs, illustrations on pp. 5–7 of PDF",
+        "uk": "Історичні коци, ілюстрації на сторінках 5–7 у файлі"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Коц (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%86",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
       }
     }
   ]

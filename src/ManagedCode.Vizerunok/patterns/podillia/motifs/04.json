@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Man’s wedding shirt, central chest strip, yellow bridge.",
+    "uk": "Чоловіча весільна сорочка, середина пазухи, жовта перемичка."
+  },
+  "figure": "Square",
+  "sources": ["object1"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "first half of the 20th century",
+      "uk": "перша половина ХХ ст."
+    },
+    "place": {
+      "uk": "Клембівка, Могилів-Подільський район, Вінницька область, Поділля",
+      "en": "Klembivka, Mohyliv-Podilskyi district, Vinnytsia oblast, Podillia"
+    },
+    "museum": "Музей Івана Гончара · Ivan Honchar Museum",
+    "inventory": "КН-199",
+    "url": "https://honchar.org.ua/collections/detail/2488"
+  },
+  "drawing": {
+    "grid": ["0322230", "0332330", "0333330", "0003000", "0333330", "0332330", "0322230"]
+  },
+  "_comment": "Музей Івана Гончара · Ivan Honchar Museum. Museum link CC BY-NC 4.0, also displays ND icon. No publication clearance assumed. Five bundles across the open join. Colour boundaries read at bundle scale. Fine individual wraps vary in tension. The ground symbol denotes a gap through the join. Source detail (pixels): [2550, 3105, 2844, 3377]."
+}

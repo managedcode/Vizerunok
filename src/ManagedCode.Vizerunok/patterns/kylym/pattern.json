@@ -2,9 +2,9 @@
   "key": "kylym",
   "order": 20,
   "title": {
-    "en": "Reshetylivka carpets",
-    "uk": "Решетилівські килими",
-    "sources": ["s1", "s2"]
+    "en": "Poltava floral carpets of Reshetylivka",
+    "uk": "Полтавські рослинні килими Решетилівки",
+    "sources": ["s2", "s5"]
   },
   "label": {
     "uk": "Килими",
@@ -47,8 +47,8 @@
     }
   ],
   "technique": {
-    "en": "Wool is woven by hand on a loom; for plant patterns Poltava weavers use \"kruhliannia\", in which the thread follows the curved outline of the drawing.",
-    "uk": "Вовну тчуть вручну на верстаті; для рослинних візерунків полтавські ткалі використовують «кругляння», коли нитка йде за вигином малюнка.",
+    "en": "Poltava weavers use kruhliannia, a comb weaving technique, for curving plant designs.",
+    "uk": "Для рослинних узорів із плавними лініями полтавські ткалі використовують гребінкову техніку кругляння.",
     "sources": ["s1", "s2"]
   },
   "usage": {
@@ -86,20 +86,10 @@
     }
   ],
   "schemeSources": ["s1", "s2"],
-  "schemes": [
-    "Medallion"
-  ],
+  "schemes": ["Medallion"],
   "layout": {
-    "central": [
-      0,
-      2
-    ],
-    "woven": true,
-    "sharp": 3,
-    "calm": [
-      0,
-      2
-    ]
+    "central": [0, 2],
+    "woven": true
   },
   "acceptance": {
     "status": "documented",
@@ -108,12 +98,10 @@
     "singleAuthor": false,
     "recentInvention": false,
     "earliest": {
-      "year": 1800,
-      "en": "The Poltava museum describes a regional floral carpet from the eighteenth century.",
-      "uk": "Полтавський музей описує місцевий килим із квітами вісімнадцятого століття.",
-      "sources": [
-        "early"
-      ]
+      "year": 1799,
+      "en": "Kharkovyna records Poltava carpet TK-204 with the woven date 28 March 1799. The attribution of TK-159 to Reshetylivka around 1900 is tentative.",
+      "uk": "Харковина наводить полтавський килим ТК-204 із витканою датою 28 березня 1799 року. Атрибуція ТК-159 як решетилівського килима зламу ХІХ і ХХ століть попередня.",
+      "sources": ["s2"]
     }
   },
   "sources": [
@@ -135,22 +123,10 @@
       "author": "Є. Харковина",
       "year": null,
       "kind": "Article",
-      "url": "https://svr.pnu.edu.ua/wp-content/uploads/sites/5/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf",
+      "url": "https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf",
       "supports": {
         "en": "Regional history and technique",
         "uk": "Історія й техніка в регіоні"
-      }
-    },
-    {
-      "id": "s3",
-      "title": "Reshetylivka. Revival of Carpet Manufacturing (Ukraïner)",
-      "author": null,
-      "year": null,
-      "kind": "News",
-      "url": "https://www.ukrainer.net/?p=11533",
-      "supports": {
-        "en": "Local practice and makers",
-        "uk": "Місцеві звичаї та майстри"
       }
     },
     {
@@ -159,143 +135,35 @@
       "author": "Міністерство культури України",
       "year": 2024,
       "kind": "Register",
-      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3",
       "supports": {
-        "en": "Heritage listing",
-        "uk": "Внесення до переліку спадщини"
+        "en": "Heritage listing, p. 3 (2024)",
+        "uk": "Внесення до переліку спадщини, с. 3 (2024)"
       }
     },
     {
       "id": "s5",
       "title": "Національний перелік елементів нематеріальної культурної спадщини України",
       "author": "Міністерство культури України",
-      "year": null,
+      "year": 2026,
       "kind": "Register",
-      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=3",
       "supports": {
-        "en": "Heritage listing",
-        "uk": "Внесення до переліку спадщини"
+        "en": "Heritage listing, p. 3 (2026)",
+        "uk": "Внесення до переліку спадщини, с. 3 (2026)"
       }
     },
     {
-      "id": "early",
-      "title": "Квіткові мотиви XVІІІ століття | Полтавський художній музей (галерея мистецтв) ім. М. Ярошенка",
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Решетилівське килимарство (Wikipedia)",
       "author": null,
       "year": null,
-      "kind": "Museum",
-      "url": "https://www.gallery.pl.ua/kvitkovi-motivi-xviii-stolittya.html",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B5_%D0%BA%D0%B8%D0%BB%D0%B8%D0%BC%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE",
       "supports": {
-        "en": "The Poltava museum describes a regional floral carpet from the eighteenth century.",
-        "uk": "Полтавський музей описує місцевий килим із квітами вісімнадцятого століття."
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
       }
-    }
-  ],
-  "naturalPalettes": [
-    {
-      "ground": "#1c2340",
-      "main": "#d9485f",
-      "second": "#f6c1ab",
-      "accent": "#f2b01e",
-      "line": "#7fb069"
-    },
-    {
-      "ground": "#17151a",
-      "main": "#d9485f",
-      "second": "#7fb069",
-      "accent": "#f6e7c8",
-      "line": "#f2b01e"
-    },
-    {
-      "ground": "#5a1220",
-      "main": "#f2b01e",
-      "second": "#f6c1ab",
-      "accent": "#7fb069",
-      "line": "#fff3dc"
-    }
-  ],
-  "managedPalettes": [
-    {
-      "ground": "#1d0a5c",
-      "main": "#512bd4",
-      "second": "#b9a2ff",
-      "accent": "#d90f6b",
-      "line": "#ffa8e2"
-    },
-    {
-      "ground": "#512bd4",
-      "main": "#1d0a5c",
-      "second": "#ffa8e2",
-      "accent": "#ffd93b",
-      "line": "#b9a2ff"
-    },
-    {
-      "ground": "#b9a2ff",
-      "main": "#512bd4",
-      "second": "#ffffff",
-      "accent": "#1d0a5c",
-      "line": "#d90f6b"
-    }
-  ],
-  "terms": [
-    {
-      "term": 0,
-      "name": {
-        "en": "Vazon (flowerpot)",
-        "uk": "Вазон"
-      },
-      "description": {
-        "en": "A vase with a branching plant that fills the field of the carpet.",
-        "uk": "Ваза з розгалуженою рослиною, що заповнює поле килима."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 1,
-      "name": {
-        "en": "Hilka (branch)",
-        "uk": "Гілка"
-      },
-      "description": {
-        "en": "A flowering branch, repeated in rows or along the border.",
-        "uk": "Квітуча гілка, що повторюється рядами або вздовж кайми."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 2,
-      "name": {
-        "en": "Buket (bouquet)",
-        "uk": "Букет"
-      },
-      "description": {
-        "en": "A bunch of large flowers with soft petals.",
-        "uk": "Кілька великих квітів із м’якими пелюстками."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 3,
-      "name": {
-        "en": "Vinok (wreath)",
-        "uk": "Вінок"
-      },
-      "description": {
-        "en": "A single or double ring of flowers round the centre.",
-        "uk": "Одинарне або подвійне коло квітів довкола центру."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 4,
-      "name": {
-        "en": "Ptakhy (birds)",
-        "uk": "Птахи"
-      },
-      "description": {
-        "en": "Small birds among the flowers.",
-        "uk": "Невеликі птахи серед квітів."
-      },
-      "sources": ["s1", "s2"]
     }
   ]
 }

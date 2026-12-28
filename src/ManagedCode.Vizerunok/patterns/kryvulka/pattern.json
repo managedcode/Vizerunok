@@ -27,45 +27,45 @@
     "sources": ["s2"]
   },
   "place": {
-    "en": "Lemko region · Present-day centre in Monastyryska, Ternopil region",
-    "uk": "Лемківщина · Сучасний осередок у Монастириськах на Тернопільщині",
-    "sources": ["s2"]
+    "en": "Eastern Lemko region around Komancza, now Poland. The museum in Monastyryska, Ternopil oblast, preserves examples.",
+    "uk": "Східна Лемківщина, околиці Команчі, нині Польща. Зразки зберігає музей у Монастириськах на Тернопільщині.",
+    "sources": ["early", "s3", "s4"]
   },
   "lat": 49.09,
   "lon": 25.18,
   "description": {
-    "en": "Three bands of beads form a collar.",
-    "uk": "Із трьох смуг бісеру виплітають широкий комір.",
-    "sources": ["s2"]
+    "en": "The lower edge of the wide collar can end in loops or fringe.",
+    "uk": "Нижній край широкого коміра можуть завершувати петельки або торочки.",
+    "sources": ["early", "s2"]
   },
   "history": [
     {
       "year": null,
-      "en": "Lemkos were deported from their homeland.",
-      "uk": "Лемків депортували з рідної землі.",
-      "sources": ["s1", "s3"]
+      "en": "After deportation Lemko communities in Ternopil and Lviv oblasts kept the craft alive.",
+      "uk": "Після депортації кривульки продовжували плести в лемківських громадах Тернопільщини й Львівщини.",
+      "sources": ["early", "s2"]
     },
     {
-      "year": null,
-      "en": "The Lemko Village museum in Monastyryska preserves their heritage.",
-      "uk": "У Монастириськах їхню спадщину зберігає музейний комплекс «Лемківське село».",
-      "sources": ["s3"]
+      "year": 2026,
+      "en": "The national inventory added the collar on 5 January 2026 as entry 119.",
+      "uk": "Кривульку внесли до Національного переліку 5 січня 2026 року за номером 119.",
+      "sources": ["s4"]
     }
   ],
   "technique": {
-    "en": "Small beads strung in three bands of different widths form a broad, rounded collar.",
-    "uk": "З дрібного бісеру виплітають широкий заокруглений комір. Узор розміщують на трьох смугах різної ширини.",
-    "sources": ["s2"]
+    "en": "Small beads form a broad curved network with a narrow neckband and a decorated lower edge.",
+    "uk": "Дрібний бісер виплітають у широку заокруглену сітку з вузькою смужкою біля шиї й оздобленим нижнім краєм.",
+    "sources": ["early", "s2"]
   },
   "usage": {
-    "en": "Three bands of beads form a wide collar worn around the neck.",
-    "uk": "Три смуги бісеру утворюють широкий комір, який носять на шиї.",
-    "sources": ["s2"]
+    "en": "Women wore the curved bead collar at the neck.",
+    "uk": "Жінки носили заокруглений бісерний комір на шиї.",
+    "sources": ["early", "s2"]
   },
   "colors": {
-    "en": "Red stands out against contrasting beads. This drawing pairs it with turquoise and gold.",
-    "uk": "Серед різнобарвного бісеру переважає червоний. Тут його поєднано з бірюзовим і золотистим.",
-    "sources": ["s2"]
+    "en": "Red stands out among the multicoloured beads.",
+    "uk": "Серед різнобарвного бісеру вирізняється червоний.",
+    "sources": ["early", "s2"]
   },
   "pen": "bead",
   "palettes": [
@@ -84,10 +84,8 @@
       "line": "#ffa624"
     }
   ],
-  "schemeSources": ["s2"],
-  "schemes": [
-    "Bands"
-  ],
+  "schemeSources": ["early", "s2"],
+  "schemes": ["Bands"],
   "layout": {
     "band": "collar",
     "bandVariety": 1
@@ -102,24 +100,10 @@
       "year": 1900,
       "en": "At the turn of the twentieth century linen began to replace horsehair in the collars.",
       "uk": "На зламі дев’ятнадцятого й двадцятого століть у кривульках кінський волос почали замінювати лляною ниткою.",
-      "sources": [
-        "early"
-      ]
+      "sources": ["early"]
     }
   },
   "sources": [
-    {
-      "id": "s1",
-      "title": "Лемківська кривуля і киселиця з Тернопільщини увійшли до національного переліку НКС",
-      "author": null,
-      "year": null,
-      "kind": "News",
-      "url": "https://suspilne.media/ternopil/1209124-dva-elementi-lemkivskoi-kulturi-z-ternopilsini-uvijsli-do-nacionalnogo-pereliku/",
-      "supports": {
-        "en": "Local practice and makers",
-        "uk": "Місцеві звичаї та майстри"
-      }
-    },
     {
       "id": "s2",
       "title": "Департамент культури та туризму Тернопільської ОВА. Кривулька",
@@ -148,12 +132,12 @@
       "id": "s4",
       "title": "Національний перелік елементів нематеріальної культурної спадщини України",
       "author": "Міністерство культури України",
-      "year": null,
+      "year": 2026,
       "kind": "Register",
-      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=27",
       "supports": {
-        "en": "Heritage listing",
-        "uk": "Внесення до переліку спадщини"
+        "en": "Heritage listing, p. 27 (2026)",
+        "uk": "Внесення до переліку спадщини, с. 27 (2026)"
       }
     },
     {
@@ -166,6 +150,18 @@
       "supports": {
         "en": "At the turn of the twentieth century linen began to replace horsehair in the collars.",
         "uk": "На зламі дев’ятнадцятого й двадцятого століть у кривульках кінський волос почали замінювати лляною ниткою."
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Ґердан (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D2%90%D0%B5%D1%80%D0%B4%D0%B0%D0%BD",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
       }
     }
   ]

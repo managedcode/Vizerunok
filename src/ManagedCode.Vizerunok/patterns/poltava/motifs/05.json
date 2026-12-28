@@ -1,0 +1,19 @@
+{
+  "name": {
+    "en": "Skisnyi khrest (diagonal cross)",
+    "uk": "Скісний хрест"
+  },
+  "description": {
+    "en": "Our version of a diagonal cross in a square.",
+    "uk": "Наша версія косого хреста у квадраті."
+  },
+  "figure": "Square",
+  "sources": ["vue"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83"
+  },
+  "drawing": {
+    "grid": ["111111111", "110000011", "101000101", "100101001", "100010001", "100101001", "101000101", "110000011", "111111111"]
+  }
+}

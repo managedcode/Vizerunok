@@ -1,18 +1,17 @@
 {
-  "term": 4,
   "name": {
     "en": "Ochkate (ringed dots)",
     "uk": "Очкате"
   },
   "description": {
-    "en": "A ring surrounds each raised dot.",
-    "uk": "Кожну опуклу цятку обведено кільцем."
+    "en": "In our drawing, a ring surrounds each raised dot.",
+    "uk": "На нашому малюнку кожну опуклу цятку обведено кільцем."
   },
   "figure": "Square",
-  "sources": ["s1","s3"],
+  "sources": ["s2", "s3"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://ntp.kolomyya.org/museum/publications/05.htm"
+    "url": "https://zaxid.net/traditsiyu_mosyazhnitstva_gutsulshhini_vnesli_do_nematerialnoyi_kulturnoyi_spadshhini_n1613629"
   },
   "drawing": {
     "parts": [

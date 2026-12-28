@@ -1,19 +1,19 @@
 «Київ» · Вибійка
-Дрогобич і Самбір, Львівська область
+Бойківщина й Підгір’я, Старосамбірщина, Самбір і Дрогобич, Львівська область
 
-Щоб вибити цятки, у дерев’яні дошки вставляли дротики й дрібні цвяшки.
+Іван Франко записав назви узорів 1904 року. Музейна збірка також засвідчує вибійчані спідниці на початку ХХ століття.
 Різьбленою дошкою на полотно наносять повторюваний узор. Назви мотивів походять із заходу України. Для порівняння наводимо й чернігівську збірку.
 
 На твоє прохання тут поєднано кілька шкіл. Провідна школа — Вибійка. Вона визначає композицію, ритм і палітру. Школи-партнерки — Лемківська писанка і Полтавська вишивка.
 Композиція — сітка з 4 × 4 клітинок, кожен другий ряд зсунуто на пів клітинки. Це вільна сучасна інтерпретація традиції.
-Вибійка — «Дуганистий».
-Лемківська писанка — «Сосонка».
-Полтавська вишивка — «ламана гілка», стебло з поворотами, «Ламане дерево».
+Вибійка — «Устріканя».
+Лемківська писанка — Риски, що розходяться від однієї точки в усі боки.
+Полтавська вишивка — квітка-зірка.
 
 Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
 Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
 Тло #f2e3c9, основні барви #201e2e і #201e2e, акцент #f2e3c9, контур #201e2e.
-Традиційні барви · На лляному тлі тут темно-синя або чорна фарба, іноді обидві.
+Традиційні барви · Темно-синя чи чорна фарба на полотні, іноді обидві.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 12,58∶1, найменша відстань в OKLab — 0,671.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
@@ -21,14 +21,19 @@ vizerunok generate --school vybiika+lemko+poltava --scheme repeat --grid 4 --var
 
 Джерела
 https://nz.lviv.ua/archiv/2020-4/11.pdf
-https://www.museum-ukraine.info/?p=11359
+https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D0%B1%D1%96%D0%B9%D0%BA%D0%B0_%D1%82%D0%BA%D0%B0%D0%BD%D0%B8%D0%BD%D0%B8
 https://www.ifkm.if.ua/page237.html
 https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html
 https://pysanky.info/Lemko/Pysanky.html
-https://pysanky.info/Symbols_NEW/Phytomorphic.html
-https://dmh.lviv.ua/zaproshuyemo-na-majster-klas-z-malyuvannya-lemkivskoyi-pysanky.html
+https://nz.lviv.ua/archiv/2024-5/24.pdf
+https://www.pysanka.org.ua/pysanka/p-021.html
+https://www.pysanka.org.ua/pysanka/p-001.html
+https://www.pysanka.org.ua/pysanka/p-003.html
+https://www.pysanka.org.ua/pysanka/p-132.html
+https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BC%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0
 https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
-https://pednauki.pnpu.edu.ua/article/download/289406/282963/668010
-https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm
-https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://web.archive.org/web/20240913114540/http://pednauki.pnpu.edu.ua/article/download/289406/282963/668010
+https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3
 https://honchar.org.ua/collections/detail/3195
+https://nibu.kyiv.ua/exhibitions/646/
+https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83

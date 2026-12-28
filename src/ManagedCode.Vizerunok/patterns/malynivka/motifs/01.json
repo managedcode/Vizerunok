@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Sleeve, small scroll.",
+    "uk": "Рукав, малий завиток."
+  },
+  "figure": "Round",
+  "sources": ["detail", "item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "late 19th to early 20th century, group",
+      "uk": "кінець ХІХ – початок ХХ ст., група"
+    },
+    "place": {
+      "uk": "Запоріжжя, група сіл Чубарівка, Малинівка та Попівка. Ймовірно Малинівка, колишній Гуляйпільський район",
+      "en": "Zaporizhzhia oblast, Chubarivka, Malynivka and Popivka group. Possibly Malynivka, former Huliaipole district"
+    },
+    "publication": "НМНАПУ · Вишиваний оберіг",
+    "plate": "Фото 20 · PDF 21",
+    "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21"
+  },
+  "drawing": {
+    "grid": ["0011100", "0100010", "1001001", "1010101", "1000101", "0111001", "0000001"]
+  },
+  "_comment": "НМНАПУ · Оксана Гордієць (кураторка). Museum exhibition, no open image licence identified. Small element in the left-hand detail. Foreshortening and blur limit the count. Village association follows visual matching only. Source detail (pixels): [559, 818, 624, 881]."
+}

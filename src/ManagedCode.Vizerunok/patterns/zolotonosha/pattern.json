@@ -1,0 +1,127 @@
+{
+  "key": "zolotonosha",
+  "lat": 49.67,
+  "lon": 32.04,
+  "pen": "stitch",
+  "schemes": ["Axis", "Bands"],
+  "schemeSources": ["item"],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#fff9ec",
+      "main": "#ae1833",
+      "second": "#ae1833",
+      "accent": "#ae1833",
+      "line": "#ae1833"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "rushnyky",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The museum dates the Zolotonosha rushnyk KN-681 to the late 19th century.",
+      "uk": "Музей датує золотоніський рушник КН-681 кінцем ХІХ століття.",
+      "sources": ["item"]
+    }
+  },
+  "title": {
+    "en": "Red tree rushnyky of Zolotonosha",
+    "uk": "Золотоніські рушники з червоним деревом",
+    "sources": ["item"]
+  },
+  "label": {
+    "en": "Zolotonosha",
+    "uk": "Золотоноша",
+    "sources": ["item"]
+  },
+  "region": {
+    "en": "Middle Dnipro",
+    "uk": "Середня Наддніпрянщина",
+    "sources": ["item"]
+  },
+  "oblast": {
+    "en": "Cherkasy",
+    "uk": "Черкаська",
+    "sources": ["item"]
+  },
+  "place": {
+    "en": "Zolotonosha, Cherkasy oblast",
+    "uk": "Золотоноша, Черкаська область",
+    "sources": ["item"]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": ["item"]
+  },
+  "description": {
+    "en": "A tall flowering tree grows from a little pot above a vine.",
+    "uk": "Над виноградною лозою з маленького горщика виростає високе квітуче дерево.",
+    "sources": ["item"]
+  },
+  "technique": {
+    "en": "Cotton thread fills the shapes with rushnyk stitches on hemp cloth.",
+    "uk": "На конопляному полотні фігури заповнено рушниковими швами бавовняною ниткою.",
+    "sources": ["item"]
+  },
+  "usage": {
+    "en": "The central stem rises between two narrow flowering borders.",
+    "uk": "Середнє стебло здіймається між двома вузькими квітчастими облямівками.",
+    "sources": ["item"]
+  },
+  "colors": {
+    "en": "Red thread on light hemp.",
+    "uk": "Червона нитка на світлому конопляному полотні.",
+    "sources": ["item"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "KN-681 comes from the town. The second towel, KN-677, comes from Veremiivka in the district.",
+      "uk": "КН-681 походить із міста. Другий рушник, КН-677, походить із Вереміївки на Золотоніщині.",
+      "sources": ["item", "compare"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Рушник (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "item",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · КН-681",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/1647",
+      "supports": {
+        "en": "Tree, pot and grapevine",
+        "uk": "Дерево, горщик і виноградна лоза"
+      }
+    },
+    {
+      "id": "compare",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · КН-677",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/1639",
+      "supports": {
+        "en": "Veremiivka towel",
+        "uk": "Рушник із Вереміївки"
+      }
+    }
+  ]
+}

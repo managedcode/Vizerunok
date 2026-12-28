@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Alternating dark and light steps above the lozenge.",
+    "uk": "Темні й світлі сходинки над ромбом."
+  },
+  "figure": "Square",
+  "sources": ["item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "Second half of the 19th century",
+      "uk": "Друга половина ХІХ століття"
+    },
+    "place": {
+      "en": "Narodychi, Zhytomyr oblast",
+      "uk": "Народичі, Житомирська область"
+    },
+    "museum": "Музей Івана Гончара",
+    "inventory": "КН-1458",
+    "url": "https://honchar.org.ua/collections/detail/1950"
+  },
+  "drawing": {
+    "grid": ["0000000000", "0000000000", "0000000000", "1111111111", "1222110001", "2222210000", "1111111111", "0000000000", "0000000000", "0000000000"]
+  },
+  "_comment": "Detail 8. Read at the scale of the visible blocks. Thread counts and exact joins are uncertain."
+}

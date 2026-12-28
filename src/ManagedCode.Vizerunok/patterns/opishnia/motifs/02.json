@@ -1,15 +1,10 @@
 {
-  "term": 1,
-  "name": {
-    "en": "Hrona (bunches of grapes)",
-    "uk": "Грона"
-  },
   "description": {
-    "en": "Clusters of round berries.",
-    "uk": "Скупчення круглих ягід."
+    "en": "A cluster of berries in our version of the plant ornament described on Wikipedia.",
+    "uk": "Гроно ягід у нашому варіанті рослинного орнаменту, описаного у Вікіпедії."
   },
   "figure": "Round",
-  "sources": ["s1","s2"],
+  "sources": ["s1", "s2"],
   "provenance": {
     "kind": "interpretation",
     "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0"
@@ -55,9 +50,9 @@
   "choices": {
     "Any": [
       [
-        [0,1,2],
-        [3,4,5],
-        [0,1,2]
+        [0, 1, 2],
+        [3, 4, 5],
+        [0, 1, 2]
       ]
     ],
     "Side": 6
@@ -122,8 +117,8 @@
       ],
       "notes": [
         {
-          "en": "Hrona (bunches of grapes). Clusters of round berries.",
-          "uk": "«Грона». Скупчення круглих ягід."
+          "en": "A cluster of berries in our version of the plant ornament described on Wikipedia.",
+          "uk": "Гроно ягід у нашому варіанті рослинного орнаменту, описаного у Вікіпедії."
         }
       ]
     },
@@ -183,8 +178,8 @@
       ],
       "notes": [
         {
-          "en": "Hrona (bunches of grapes). Clusters of round berries.",
-          "uk": "«Грона». Скупчення круглих ягід."
+          "en": "A cluster of berries in our version of the plant ornament described on Wikipedia.",
+          "uk": "Гроно ягід у нашому варіанті рослинного орнаменту, описаного у Вікіпедії."
         }
       ]
     },
@@ -253,8 +248,8 @@
       ],
       "notes": [
         {
-          "en": "Hrona (bunches of grapes). Clusters of round berries.",
-          "uk": "«Грона». Скупчення круглих ягід."
+          "en": "A cluster of berries in our version of the plant ornament described on Wikipedia.",
+          "uk": "Гроно ягід у нашому варіанті рослинного орнаменту, описаного у Вікіпедії."
         }
       ]
     },
@@ -317,8 +312,8 @@
       ],
       "notes": [
         {
-          "en": "Hrona (bunches of grapes). Clusters of round berries.",
-          "uk": "«Грона». Скупчення круглих ягід."
+          "en": "A cluster of berries in our version of the plant ornament described on Wikipedia.",
+          "uk": "Гроно ягід у нашому варіанті рослинного орнаменту, описаного у Вікіпедії."
         }
       ]
     },
@@ -378,8 +373,8 @@
       ],
       "notes": [
         {
-          "en": "Hrona (bunches of grapes). Clusters of round berries.",
-          "uk": "«Грона». Скупчення круглих ягід."
+          "en": "A cluster of berries in our version of the plant ornament described on Wikipedia.",
+          "uk": "Гроно ягід у нашому варіанті рослинного орнаменту, описаного у Вікіпедії."
         }
       ]
     },
@@ -448,8 +443,8 @@
       ],
       "notes": [
         {
-          "en": "Hrona (bunches of grapes). Clusters of round berries.",
-          "uk": "«Грона». Скупчення круглих ягід."
+          "en": "A cluster of berries in our version of the plant ornament described on Wikipedia.",
+          "uk": "Гроно ягід у нашому варіанті рослинного орнаменту, описаного у Вікіпедії."
         }
       ]
     },
@@ -472,10 +467,11 @@
       ],
       "notes": [
         {
-          "en": "Hilka (branch). A curved branch with leaves, often part of a bouquet.",
-          "uk": "«Гілка». Вигнута гілка з листям, часто частина букета."
+          "en": "A cluster of berries in our version of the plant ornament described on Wikipedia.",
+          "uk": "Гроно ягід у нашому варіанті рослинного орнаменту, описаного у Вікіпедії."
         }
       ]
     }
-  ]
+  ],
+  "unnamed": true
 }

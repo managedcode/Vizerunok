@@ -1,5 +1,4 @@
 {
-  "term": 2,
   "name": {
     "en": "Kalyna (guelder rose)",
     "uk": "Калина"
@@ -9,7 +8,7 @@
     "uk": "Грона круглих ягід."
   },
   "figure": "Round",
-  "sources": ["s1","s2"],
+  "sources": ["s1", "s2"],
   "provenance": {
     "kind": "interpretation",
     "url": "https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893"
@@ -33,11 +32,11 @@
   },
   "choices": {
     "Any": [
-      [0,1,2]
+      [0, 1, 2]
     ],
     "Side": [
-      [3,4],
-      [5,6]
+      [3, 4],
+      [5, 6]
     ]
   },
   "variants": [

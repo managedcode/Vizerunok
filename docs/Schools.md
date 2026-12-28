@@ -1,1087 +1,1379 @@
 [Ukrainian guide](Schools.uk.md) · [Vizerunok](../README.md)
 
-# 36 schools of ornament in Ukraine
+# 40 entries in the ornament catalogue
 
 <a id="interpretation"></a>
 
-## Tradition and interpretation
+## Reading the evidence
 
-Each entry cites the sources for its places, techniques, colors and motifs. We use “school” for a local tradition, a craft or a family of designs.
+The name selects a modern composition. It says nothing about ancestry. A transcription follows a particular object or plate. Some photographs resolve blocks of colour but leave individual stitches uncertain. The linked drawing file records the detail, credit and limits. An interpretation adapts a documented motif. Our layouts and screen colours are modern choices.
 
-Matching a name to a pattern is our invention. The drawing, its rhythm and its palette are modern interpretations. A pattern says nothing about your ancestry. Readings of symbols vary, so we use “often read as”.
+The date gives the earliest evidence identified here. The entry may describe an earlier period than the particular drawing. Registration dates only record recognition. A collecting locality can differ from the workshop. Source titles are given as published. Numbers link to the evidence for each statement.
 
-### On regional differences and readings of symbols
+<a id="changes"></a>
 
-- [Ukrainian ethnologist on symbols in vyshyvankas (RBC-Ukraine, interview with Shchybria)](<https://newsukraine.rbc.ua/interview/ukrainian-ethnologist-symbols-in-vyshyvankas-1747291351.html>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Борщівська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>)
-- [Ornament (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm>)
-- [Правда і вигадки про українські вишиванки (ZAXID.NET, Oksana Kosmina)](<https://zaxid.net/pravda_i_vigadki_pro_ukrayinski_vishivanki_n1509141>)
-- [Ornek, a Crimean Tatar ornament and knowledge about it (UNESCO ICH)](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>)
+## Changes in 0.8.0
+
+Seven keys were removed. The dates and drawings below explain how we distinguished a community tradition from a single design.
+
+- The account of [`tavriia`](<https://ocnt.com.ua/tavrijskij-rozpis-divo-prichornomorya/>) depends on later recollections. The material for [`samchykivka`](<https://www.ukrainer.net/samchykivskyy-rozpys/>) gives no identifiable pre-1950 house, object or survey plate.
+- [`panianky`](<https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/>) is decorated Christmas baking. Food falls outside this catalogue’s scope.
+- [`gagauz`](<https://dspace.onu.edu.ua/server/api/core/bitstreams/378621ba-8a80-471f-abd7-b8a786dba36d/content#page=4>) describes changes in carpet fashion. The [local collection](<https://thegard.city/articles/486370/hto-taki-gagauzi-z-odeschini>) in Vynohradivka lacks a dated example establishing a pre-1950 Odesa pattern.
+- The [regional centre](<https://bukcentre.cv.ua/index.php/tradytsiina-kultura/tradytsiini-remesla/5559-bessarabs-ke-goncharstvo-ta-samobutnya-tvorchist-ivana-gonchara.html>) documents pottery in `kobolchyn`. Its burnished black bowl and wire-bound vessel are undated.
+- [`ruzha`](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=148>) and [`sorokoklyn`](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=149>) identify individual designs. Kulzhynskyi’s [plate XVIII](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208>) includes no. 1221 from around Nemyriv, Podillia. The [Kosiv examples](#hutsul-pysanka) have their own museum records.
+
+The report on [`tsvitne`](<https://babayelka.kr.ua/news/82-traditsiini-vishiti-sorochki-kirovohradschini-istoriia-ta-elementi>) describes a shirt assembled from two parts. It gives no secure date for the berry embroidery. The [Holovanivsk district shirt](#holovanivsk) has a museum date. [Trypillia](#trypillia) remains a separately labelled archaeological entry.
 
 ## Index
 
-[Petrykivka painting](#petrykivka) · [Krolevets weaving](#krolevets) · [Kosiv ceramics](#kosiv) · [Hutsul embroidery](#hutsul) · [Samchykivka painting](#samchykivka) · [Trypillia pottery](#trypillia) · [Podillia embroidery](#podillia) · [Örnek](#ornek) · [Boiko embroidery](#boiko) · [Yavoriv toy painting](#yavoriv) · [Volyn embroidery](#volyn) · [The “forty wedges” pysanka](#sorokoklyn) · [Borshchiv embroidery](#borshchiv) · [Opishnia ceramics](#opishnia) · [Polissia embroidery](#polissia) · [Vytynanka paper cutting](#vytynanka) · [Chernihiv embroidery](#chernihiv) · [The “ruzha” pysanka](#ruzha) · [Poltava embroidery](#poltava) · [Bubnivka ceramics](#bubnivka) · [Reshetylivka carpets](#kylym) · [Lemko pysanka](#lemko) · [Horodok stitch](#horodok) · [Lizhnyk wool weaving](#lizhnyk) · [Tavriia painting](#tavriia) · [Ikanycha pysanka](#ikanycha) · [Lemko bead collar](#kryvulka) · [Hutsul wood carving](#rizba) · [Hutsul brasswork](#mosiazh) · [Plakhta weaving](#plakhta) · [Kharkiv kots carpets](#kots) · [Sloboda gingerbread](#panianky) · [Bereg weaving](#bereg) · [Gagauz carpets](#gagauz) · [Vybiika block printing](#vybiika) · [Kobolchyn smoked pottery](#kobolchyn)
+[Petrykivka painting](#petrykivka) · [Krolevets weaving](#krolevets) · [Kosiv ceramics](#kosiv) · [Hutsul embroidery](#hutsul) · [Trypillia archaeological ornament](#trypillia) · [Klembivka nyz embroidery](#podillia) · [Örnek](#ornek) · [Boiko embroidery](#boiko) · [Yavoriv toy painting](#yavoriv) · [Volyn embroidery](#volyn) · [Borshchiv embroidery](#borshchiv) · [Opishnia ceramics](#opishnia) · [Polissia embroidery](#polissia) · [Vytynanka paper cutting](#vytynanka) · [Chernihiv embroidery](#chernihiv) · [Poltava embroidery](#poltava) · [Bubnivka ceramics](#bubnivka) · [Poltava floral carpets of Reshetylivka](#kylym) · [Lemko pysanka](#lemko) · [Horodok stitch](#horodok) · [Lizhnyk wool weaving](#lizhnyk) · [Ikanycha pysanka](#ikanycha) · [Lemko bead collar](#kryvulka) · [Hutsul wood carving](#rizba) · [Hutsul brasswork](#mosiazh) · [Plakhty of Chernihiv region](#plakhta) · [Kharkiv kots carpets](#kots) · [Bereg weaving and cross-stitch](#bereg) · [Vybiika block printing](#vybiika) · [Azov Bulgarian silk towels](#hirsivka) · [Bird motifs of Holovanivsk district](#holovanivsk) · [Hutsul pysanky of the Kosiv area](#hutsul-pysanka) · [Shirtfront from Kozatska Sloboda](#kozatska) · [Zaporizhzhia scroll bands](#malynivka) · [Narodychi woven icon towels](#narodychi) · [Rudivka sleeve, 1914](#rudivka) · [Embroidered towels of Subotiv](#subotiv) · [Rose sleeves from the Volnovakha area](#volnovakha) · [Zhubrovychi shirts with woven hems](#zhubrovychi) · [Red tree rushnyky of Zolotonosha](#zolotonosha)
 
 <a id="petrykivka"></a>
 
 ## Petrykivka painting
 
-**Petrykivka, Dnipropetrovsk oblast** · `petrykivka`
+[`petrykivka`](../src/ManagedCode.Vizerunok/patterns/petrykivka/pattern.json) · Petrykivka, Dnipropetrovsk oblast [1](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>) [2](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>)
 
-Village women once repainted their house walls every spring. Tetiana Pata taught a whole generation of painters at the Petrykivka school that opened in 1936. UNESCO added the painting to its Representative List in 2013.
+**Earliest evidence** — The museum holds copies of wall paintings made in 1913. [3](<https://www.museum.dp.ua/uk/petrikovka/>)
 
-**Technique.** Free brush painting without a stencil, built from a few basic strokes. The traditional thin brush is made of cat hair, and berries can be dabbed with a fingertip.
+Tetiana Pata taught at the decorative painting school. The heritage portal dates its opening to 1935 and the encyclopedia to 1936. [4](<https://authenticukraine.com.ua/blog/petrikivskij-rozpis>) [5](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPetrykivkapainting.htm>) [2](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>) UNESCO inscribed Petrykivka painting in 2013. [1](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>)
 
-**Colors.** Many bright colours on a white ground, because the first paintings were made on whitewashed walls and white paper. Black and other dark grounds came later.
+**Technique** — Painters work freehand without a preliminary outline. A fine brush draws the stems. [5](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPetrykivkapainting.htm>) [1](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>)
 
-**Our composition.** We set a large bloom or a cluster of berries in a frame, or pair brushstrokes on either side of a stem. [Design reference](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>)
+**Use** — Painters decorated whitewashed house walls with flowers and berries. [1](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>) [2](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>)
+
+**Colours** — The 1913 copies show red and yellow flowers against a light ground. [6](<https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/>)
+
+**Our composition** — pairs along an axis or a central medallion and border. [1](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>) [2](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>)
 
 ### Motifs
 
-- **Tsybulka (little onion).** An invented flower that does not grow in nature. The name means "little onion".
-- **Kucheriavka (curly flower).** An invented flower. The name means "curly one".
-- **Kalyna (guelder rose).** Clusters of round berries.
-- **Paporot (fern).** A long feathery leaf, close to an acanthus leaf.
-- **Zhar-ptytsia (firebird).** A fairy-tale bird with patterns all over its body.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/petrykivka/motifs/01.json) — **Kucheriavka (curly flower)** — An invented flower; the name means "curly one". [1](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>) [2](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/petrykivka/motifs/02.json) — **Tsybulka (little onion)** — An invented flower that does not grow in nature; the name means "little onion". [1](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>) [2](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/petrykivka/motifs/03.json) — **Paporot (fern)** — A long feathery leaf, close to an acanthus leaf. [1](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>) [2](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/petrykivka/motifs/04.json) — **Kalyna (guelder rose)** — Clusters of round berries. [1](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>) [2](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>)
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/petrykivka/motifs/05.json) — Unnamed. Flower from a running border. [6](<https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/>) · Petrykivka, now Dnipropetrovsk oblast, Dnipro region, 1913 CE
 
 ### Sources
 
-- [Petrykivka decorative painting (UNESCO ICH)](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>)
-- [Петриківський розпис (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+1. [Petrykivka decorative painting (UNESCO ICH)](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>) — Heritage listing
+2. [Петриківський розпис (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>) — Overview and terminology
+3. [Історія петриківського декоративного розпису в колекції ДНІМ](<https://www.museum.dp.ua/uk/petrikovka/>) — The museum holds copies of wall paintings made in 1913.
+4. [Петриківський розпис · Автентична Україна](<https://authenticukraine.com.ua/blog/petrikivskij-rozpis>) — School opening in 1935
+5. [Petrykivka painting · Internet Encyclopedia of Ukraine](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPetrykivkapainting.htm>) — School opening in 1936 and freehand brushwork
+6. [Петриківка 1913 року · petrykivka.org · Арк. 9/10 · 1913](<https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/>) — Flower from a running border
 
 <a id="krolevets"></a>
 
 ## Krolevets weaving
 
-**Krolevets, Sumy oblast** · `krolevets`
+[`krolevets`](../src/ManagedCode.Vizerunok/patterns/krolevets/pattern.json) · Krolevets, Sumy oblast [3](<https://cnt.sumy.ua/wp-content/uploads/krolevetski-rushnyky-2018-trytoriia.pdf>) [2](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>)
 
-Weaving in Krolevets is first mentioned in a survey of 1765-1769. At the Paris World Exhibition of 1900 a group of Krolevets weavers received a silver award. Brides wore the red towel tied round the waist, a custom still recorded in the 1970s.
+**Earliest evidence** — Puryha describes towels bearing the woven dates 1837 and 1841. [3](<https://cnt.sumy.ua/wp-content/uploads/krolevetski-rushnyky-2018-trytoriia.pdf>)
 
-**Technique.** Woven on a hand loom with four treadles and a shuttle. The weaver builds the red pattern directly into the cloth.
+The 1765–1769 survey records 34 weaving households in the guild. Dated towels survive from the 1830s. [3](<https://cnt.sumy.ua/wp-content/uploads/krolevetski-rushnyky-2018-trytoriia.pdf>) The bride and her companion tied on red towels to invite wedding guests. [1](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>) [3](<https://cnt.sumy.ua/wp-content/uploads/krolevetski-rushnyky-2018-trytoriia.pdf>)
 
-**Colors.** Red and white.
+**Technique** — Woven on a hand loom with four treadles and a shuttle; the red pattern is made in the weaving itself, not embroidered on top. [1](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>) [2](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>)
 
-**Our composition.** We take the diamonds and birds of woven towels and arrange them in bands or in pairs along the vertical axis. [Design reference](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>)
+**Use** — Red bands run across the ends of white ceremonial towels. [1](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>) [2](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>)
+
+**Colours** — Red and white. [1](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>) [2](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>)
+
+**Our composition** — pairs along an axis or parallel bands. [3](<https://cnt.sumy.ua/wp-content/uploads/krolevetski-rushnyky-2018-trytoriia.pdf>) [4](<https://honchar.org.ua/collections/detail/1861>)
 
 ### Motifs
 
-- **Romb (rhombus).** A diamond shape, repeated in rows.
-- **Zhaba (frog).** A diamond with hooks on its corners.
-- **Hrabelky (little rakes).** A row of short teeth, like a rake.
-- **Povna rozha (full rosette).** An eight-pointed star or rosette.
-- **Derevo zhyttia (tree of life).** A plant with a straight stem and side branches, often like a three-armed candlestick.
-- **Dvoholovyi orel (two-headed eagle).** A bird with two heads and open or lowered wings.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/krolevets/motifs/01.json) — Unnamed. A bird with a stepped tail stands on a narrow band. [1](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>) [2](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/krolevets/motifs/02.json) — Unnamed. A tulip opens between two leaves. [1](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>) [2](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/krolevets/motifs/03.json) — **Romb (rhombus)** — A diamond shape, repeated in rows. [1](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>) [2](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/krolevets/motifs/04.json) — Unnamed. Zigzags run in parallel rows. [1](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>) [2](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>)
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/krolevets/motifs/05.json) — Unnamed. Krolevets towel, lozenge beside paired birds. [4](<https://honchar.org.ua/collections/detail/1861>) · Krolevets, Konotop district, Sumy oblast. Museum region field gives Kyiv region, mid-19th century
 
 ### Sources
 
-- [Кролевецькі рушники (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
-- [До питання про наукову атрибуцію колекції рушників Харківського історичного музею](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>)
+1. [Кролевецькі рушники (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D1%96_%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8>) — Overview and terminology
+2. [До питання про наукову атрибуцію колекції рушників Харківського історичного музею](<https://museum.kh.ua/doslidzhennia/publikatsii/804/>) — Regional history and technique
+3. [Кролевецькі рушники. Історія, семантика, технологія](<https://cnt.sumy.ua/wp-content/uploads/krolevetski-rushnyky-2018-trytoriia.pdf>) — Edges on p. 8, guild on p. 15, dated towels on pp. 18–19, loom on p. 22
+4. [Музей Івана Гончара · Ivan Honchar Museum · КН-1424](<https://honchar.org.ua/collections/detail/1861>) — Krolevets towel, lozenge beside paired birds
 
 <a id="kosiv"></a>
 
 ## Kosiv ceramics
 
-**Kosiv, Pistyn and Kuty, Ivano-Frankivsk region** · `kosiv`
+[`kosiv`](../src/ManagedCode.Vizerunok/patterns/kosiv/pattern.json) · Kosiv and Pistyn in Ivano-Frankivsk oblast. The tradition also includes Kuty. [1](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>) [3](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>)
 
-In the kiln the green paint runs a little, and potters call these marks "tears". At the Kolomyia exhibition of 1880 Emperor Franz Joseph bought a tiled stove by the Kosiv master Oleksa Bakhmatiuk. UNESCO inscribed the tradition in 2019.
+**Earliest evidence** — The library illustrates a tile dated 1840. The Fihol collection also documents tiles from the mid-19th century. [3](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>) [4](<https://nz.lviv.ua/archiv/2012-4/18.pdf>)
 
-**Technique.** Local grey clay is covered with white clay, the drawing is scratched through it with a metal point, then the piece is fired, coloured with metal oxides, glazed and fired again.
+The KNUKiM library illustrates a painted stove tile dated 1840. [3](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>) UNESCO inscribed the tradition in 2019. [1](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>)
 
-**Colors.** Green, yellow and brown on a white or cream ground. Sometimes a little blue.
+**Technique** — Local grey clay is covered with white clay, the drawing is scratched through it with a metal point, then the piece is fired, coloured with metal oxides, glazed and fired again. [1](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>) [2](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [3](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>)
 
-**Our composition.** We give the flower a circular rim for a bowl or four matching corners for a stove tile. [Design reference](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>)
+**Use** — Potters outlined and coloured motifs on bowls and stove tiles. [1](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>) [2](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [3](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>)
+
+**Colours** — Green, yellow and brown on a white or cream ground; sometimes a little blue. [1](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>) [2](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [3](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>)
+
+**Our composition** — motifs around a centre or a central medallion and border. [1](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>) [2](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [3](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>)
 
 ### Motifs
 
-- **Kvity (flowers).** Simple outlined flowers with leaves.
-- **Olen (deer).** A deer drawn in a thin scratched outline.
-- **Ptashky (birds).** Small birds among branches and flowers.
-- **Myslyvets (hunter).** A figure of a hunter from a Hutsul everyday scene.
-- **Muzyky (musicians).** Figures of village musicians.
-- **Sviatyi Mykolai (Saint Nicholas).** The figure of the saint.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/kosiv/motifs/01.json) — Unnamed. Simple outlined flowers with leaves. [1](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>) [2](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [3](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/kosiv/motifs/02.json) — Unnamed. Simple outlined flowers with leaves. [1](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>) [2](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [3](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/kosiv/motifs/03.json) — Unnamed. Dark lines trace pairs of waves. [1](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>) [2](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [3](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>)
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/kosiv/motifs/04.json) — Unnamed. Bowl, semicircle on rim. [5](<https://honchar.org.ua/collections/detail/1938>) · Kosiv, Kosiv district, Ivano-Frankivsk oblast, Hutsul region, late 19th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/kosiv/motifs/05.json) — Unnamed. Bowl, three-part sprig. [6](<https://honchar.org.ua/collections/detail/2124>) · Pistyn, Kosiv district, Ivano-Frankivsk oblast, Hutsul region, second half of the 19th century
 
 ### Sources
 
-- [Tradition of Kosiv painted ceramics (UNESCO ICH)](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>)
-- [Косівська мальована кераміка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
-- [Косівська мальована кераміка. Наукова бібліотека КНУКіМ](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>)
+1. [Tradition of Kosiv painted ceramics (UNESCO ICH)](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>) — Heritage listing
+2. [Косівська мальована кераміка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) — Overview and terminology
+3. [Косівська мальована кераміка. Наукова бібліотека КНУКіМ](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>) — Local practice and terminology
+4. [Косівські кахлі зі збірки Фіголів](<https://nz.lviv.ua/archiv/2012-4/18.pdf>) — Mid-19th-century tiles
+5. [Музей Івана Гончара · Ivan Honchar Museum · КН-2279](<https://honchar.org.ua/collections/detail/1938>) — Bowl, semicircle on rim
+6. [Музей Івана Гончара · Ivan Honchar Museum · КН-2599](<https://honchar.org.ua/collections/detail/2124>) — Bowl, three-part sprig
 
 <a id="hutsul"></a>
 
 ## Hutsul embroidery
 
-**Kosmach, Ivano-Frankivsk oblast (Hutsul region)** · `hutsul`
+[`hutsul`](../src/ManagedCode.Vizerunok/patterns/hutsul/pattern.json) · Hutsulshchyna [1](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [2](<https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C>) [3](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82>) [4](<https://kyiv.ua.museum-digital.org/object/3073>)
 
-Hutsul embroidery varies by village. Orange and red dominate in Kosmach, while Vorokhta favors blue, violet and black. Some Kosmach shoulder patterns had their own name, "kniahynky", and were made for weddings.
+**Earliest evidence** — Shukhevych exhibited embroidery from the Hutsul region and Pokuttia in 1885. [6](<https://nz.lviv.ua/archiv/2025-4/9.pdf>)
 
-**Technique.** Nyz, or nyzynka, is a counted running stitch worked from the wrong side of the cloth over an odd number of threads. The gaps are then filled with other colours. Many Kosmach patterns are also made in cross-stitch.
+Shukhevych’s embroidery samples entered the National Museum in Lviv in 1912–1918. [6](<https://nz.lviv.ua/archiv/2025-4/9.pdf>)
 
-**Colors.** Kosmach is known for orange and red, with yellow, black, green and a little blue. Other Hutsul villages use other colours.
+**Technique** — Nyz or nyzynka is worked from the reverse, usually over an odd number of threads. Other colours fill the spaces. Fine cross-stitch predominates in Kosmach. [1](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [2](<https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C>) [4](<https://kyiv.ua.museum-digital.org/object/3073>)
 
-**Our composition.** We repeat the diamonds in a field or set a broad row between two narrow sleeve bands. [Design reference](<https://kyiv.ua.museum-digital.org/object/3073>)
+**Use** — Dense bands decorate the shoulder panels of shirts. [1](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [2](<https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C>) [3](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82>) [4](<https://kyiv.ua.museum-digital.org/object/3073>)
 
-### Motifs
+**Colours** — Orange, red, yellow, black, blue and green occur together on the Kosmach example. [4](<https://kyiv.ua.museum-digital.org/object/3073>)
 
-- **Kryvulka (zigzag).** A broken zigzag line.
-- **Drabynka (little ladder).** Two parallel lines joined by short bars.
-- **Smerichky (little spruces).** Small stepped spruce-tree shapes.
-- **Baraniachi rohy (ram horns).** A pair of curls turned in opposite directions.
-- **Ruzhi (rosettes).** Flower-like stars with petals round a centre.
-
-### Sources
-
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Низь (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C>)
-- [Гуцульський орнамент (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82>)
-- [Kosmach shirt, museum record (museum-digital Kyiv)](<https://kyiv.ua.museum-digital.org/object/3073>)
-- [Embroidery (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CM%5CEmbroidery.htm>)
-
-<a id="samchykivka"></a>
-
-## Samchykivka painting
-
-**Samchyky, Khmelnytskyi oblast (between Volyn and Podillia)** · `samchykivka`
-
-Painted houses could still be seen in Samchyky in the 1950s, then the custom almost died out. From the 1960s the ethnographer Oleksandr Pazhymskyi and local artists rebuilt it from the few examples left. In 2018 a project painted 10 houses, the school and the bus stops of the village.
-
-**Technique.** Painting with large serrated shapes that look like tapestry, first on house walls and today also on plates, paper and wood.
-
-**Colors.** Mainly yellow, green, blue and red, with violet, brown and black as extra colours. The ground is most often white.
-
-**Our composition.** We pair the large serrated leaves along a stem or gather them around a central flower. [Design reference](<https://er.knutd.edu.ua/bitstream/123456789/11200/1/NRMSE2018_V1_P107-108.pdf>)
+**Our composition** — parallel bands or a repeating field. [1](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [2](<https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C>) [3](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82>) [4](<https://kyiv.ua.museum-digital.org/object/3073>)
 
 ### Motifs
 
-- **Kosytsi (stylised flowers).** Stylised flower elements.
-- **Zirky (stars).** Small star shapes between the larger figures.
-- **Krapky (dots).** Rows or groups of dots that fill and frame shapes.
-- **Ptakhy (birds).** Birds with a serrated outline.
-- **Postat liudyny (human figure).** People in scenes from folk tales and village customs.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/hutsul/motifs/01.json) — Unnamed. Nested lozenges in our rendering. [4](<https://kyiv.ua.museum-digital.org/object/3073>) [5](<https://honchar.org.ua/collections/detail/3081>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/hutsul/motifs/02.json) — Unnamed. Our version of a counted shoulder field. [4](<https://kyiv.ua.museum-digital.org/object/3073>) [5](<https://honchar.org.ua/collections/detail/3081>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/hutsul/motifs/03.json) — Unnamed. A zigzag in our drawing. [4](<https://kyiv.ua.museum-digital.org/object/3073>) [5](<https://honchar.org.ua/collections/detail/3081>)
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/hutsul/motifs/04.json) — Unnamed. Woman’s shoulder inset, red and green pair. [7](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_444.pdf#page=14>) · Verkhovyna district, Ivano-Frankivsk oblast, Hutsul region, early 20th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/hutsul/motifs/05.json) — Unnamed. Woman’s shoulder inset, pale blue figure. [7](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_444.pdf#page=14>) · Verkhovyna district, Ivano-Frankivsk oblast, Hutsul region, early 20th century
 
 ### Sources
 
-- [Самчиківський розпис (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>)
-- [Особливості самчиківського розпису в оздобленні декоративних подушок вишивкою (KNUTD, 2018)](<https://er.knutd.edu.ua/bitstream/123456789/11200/1/NRMSE2018_V1_P107-108.pdf>)
-- [О. Самборська. Особливості використання мотивів самчиківського розпису (VSPU repository)](<https://dspace.vspu.edu.ua/bitstreams/abffad20-c3cc-4c1b-a764-e0625f1a571c/download>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+1. [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
+2. [Низь (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C>) — Overview and terminology
+3. [Гуцульський орнамент (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82>) — Overview and terminology
+4. [Kosmach shirt, museum record (museum-digital Kyiv)](<https://kyiv.ua.museum-digital.org/object/3073>) — Objects and their decoration
+5. [Вбрання жіноче святкове. Гуцульщина | Музей Івана Гончара](<https://honchar.org.ua/collections/detail/3081>) — An early twentieth-century Hutsul embroidered shirt forms part of the museum ensemble.
+6. [Л. Собуцька · Збірка Володимира Шухевича](<https://nz.lviv.ua/archiv/2025-4/9.pdf>) — Exhibition of 1885 and museum acquisitions
+7. [Музей Івана Гончара · Ivan Honchar Museum · КН-444 · с. 14](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_444.pdf#page=14>) — Woman’s shoulder inset, red and green pair
 
 <a id="trypillia"></a>
 
-## Trypillia pottery
+## Trypillia archaeological ornament
 
-**Trypillia, Kyiv oblast (the culture covered lands from the Carpathians to the Dnipro)** · `trypillia`
+[`trypillia`](../src/ManagedCode.Vizerunok/patterns/trypillia/pattern.json) · Zalishchyky group on the Dniester, represented by Zalishchyky in Ternopil oblast [2](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>) [4](<https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4>)
 
-This is an archaeological culture of about 5000-3000 BC, named after a village near Kyiv where Vikentii Khvoika dug in 1897. About 2,300 of its sites are known in Ukraine. At one of its largest settlements, Talianky, traces of a hundred or more large kilns were found.
+**Earliest evidence** — Tkachuk dates the Zalishchyky group to about 4200–4000 BCE. [4](<https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4>) [2](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>)
 
-**Technique.** Pots were built by hand, covered with a thin layer of liquid clay, painted with one, two or three paints and fired in two-level kilns.
+The village of Trypillia in Kyiv oblast gave the culture its name. All five shapes here follow Yakovyshyna’s table 8 for the Zalishchyky group. [1](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm>) [2](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>) The descriptions are modern. The potters’ words are unknown. No continuity with modern folk embroidery is assumed. [2](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>)
 
-**Colors.** White, red, light to dark brown and black, on an orange, reddish or white ground.
+**Technique** — Painted pottery, traced here from published diagrams. [2](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>)
 
-**Our composition.** We carry the spiral along a band or wind a ring of smaller marks around it. [Design reference](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>)
+**Use** — Curves and closed shapes recur on painted pottery. [2](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>)
+
+**Colours** — The plate is monochrome. The screen colours are modern choices. [2](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>)
+
+**Our composition** — parallel bands or motifs around a centre. [2](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>)
 
 ### Motifs
 
-- **Spiral.** A line or band of parallel lines that coils round the pot.
-- **S-podibna spiral (S-shaped spiral).** Two coils joined into the letter S.
-- **Hirlianda (garland).** Hanging arcs repeated in a row under the rim.
-- **Kolo z navskisnoiu liniieiu (circle with a slanting line).** A circle crossed by one diagonal line.
-- **Ovaly (ovals).** Two ovals placed on both sides of a diagonal line.
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/trypillia/motifs/01.json) — Unnamed. Spiral with a long curved tail. [5](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11>) [4](<https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4>) · Zalishchyky group, Upper and Middle Dniester, About 4200–4000 BCE
+- [02 · transcription](../src/ManagedCode.Vizerunok/patterns/trypillia/motifs/02.json) — Unnamed. Open loop with a double contour. [5](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11>) [4](<https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4>) · Zalishchyky group, Upper and Middle Dniester, About 4200–4000 BCE
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/trypillia/motifs/03.json) — Unnamed. S-shaped spiral. [5](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11>) [4](<https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4>) · Zalishchyky group, Upper and Middle Dniester, About 4200–4000 BCE
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/trypillia/motifs/04.json) — Unnamed. Ring with a central spot. [5](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11>) [4](<https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4>) · Zalishchyky group, Upper and Middle Dniester, About 4200–4000 BCE
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/trypillia/motifs/05.json) — Unnamed. Double rhombus. [5](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11>) [4](<https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4>) · Zalishchyky group, Upper and Middle Dniester, About 4200–4000 BCE
 
 ### Sources
 
-- [Trypillia culture (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm>)
-- [Я. Яковишина. Розписний орнамент керамічного посуду Заліщицької групи Трипілля (2012)](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>)
-- [Ceramics / Кераміка (University of Kansas, CREES)](<https://crees.ku.edu/ukrainian-ceramics>)
-- [Трипільська культура (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0>)
+1. [Trypillia culture (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm>) — Historical and regional context
+2. [Я. Яковишина. Розписний орнамент керамічного посуду Заліщицької групи Трипілля (2012)](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>) — Regional history and technique
+3. [Трипільська культура (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0>) — Overview and terminology
+4. [Т. Ткачук · Контакти енеолітичних культур та їх локальних груп](<https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4>) — Zalishchyky group chronology
+5. [Я. Яковишина · МДАПВ 16 (2012) · Табл. 8 · II.3 · с. 133](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11>) — Painted vessel, plate element
 
 <a id="podillia"></a>
 
-## Podillia embroidery
+## Klembivka nyz embroidery
 
-**Klembivka, Vinnytsia oblast (East Podillia)** · `podillia`
+[`podillia`](../src/ManagedCode.Vizerunok/patterns/podillia/pattern.json) · Klembivka, Yalanets, Stina and Horodkivka, Eastern Podillia, Vinnytsia oblast [3](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=8>) [2](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0>) [6](<https://honchar.org.ua/collections/detail/2488>)
 
-In 1892 the writer Mykhailo Kotsiubynskyi wrote about the gifted embroiderers of Klembivka in an article on Podillia women's work for the Chicago exhibition. In the early 20th century their work was sold in England, Germany and Denmark. The Klembivka shirt "with a flower" joined the national heritage list in 2020.
+**Earliest evidence** — The museum records use of a Klembivka wedding shirt from 1932. Its open join is distinct from nyz embroidery. [6](<https://honchar.org.ua/collections/detail/2488>)
 
-**Technique.** Counted nyz stitch worked from the wrong side of the cloth, usually in black or red, with small touches of another colour added from the front.
+Ukrinform attributes an account of Klembivka embroiderers preparing for the Chicago exhibition to Mykhailo Kotsiubynskyi in the early 1890s. The original article remains unconfirmed. [5](<https://www.ukrinform.ua/rubric-culture/3904533-klembivska-kvitka-edina-v-sviti-arhaicna-i-prekrasna.html>) [4](<https://files.znu.edu.ua/files/Bibliobooks/Inshi84/0064555.pdf#page=19>) The technique for the Klembivka shirt with a flower joined the national inventory on 13 October 2020. [3](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=8>)
 
-**Colors.** Mainly black or red, with some yellow. Wedding shirts could be white on white.
+**Technique** — The account of the Klembivka shirt on Wikipedia describes nyz, a counted stitch worked from the reverse of the cloth. [1](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0>) [2](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0>)
 
-**Our composition.** We line up hooked diamonds and combs in sleeve bands or repeat them in a field of reflected pairs. [Design reference](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0>)
+**Use** — Geometric embroidery decorates the shirtfront and shoulder inset. [6](<https://honchar.org.ua/collections/detail/2488>) [3](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=8>) [5](<https://www.ukrinform.ua/rubric-culture/3904533-klembivska-kvitka-edina-v-sviti-arhaicna-i-prekrasna.html>)
+
+**Colours** — The museum shirt combines black, red, blue and yellow. Wikipedia also describes white wedding embroidery. [6](<https://honchar.org.ua/collections/detail/2488>) [1](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0>)
+
+**Our composition** — parallel bands or a repeating field. [1](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0>) [6](<https://honchar.org.ua/collections/detail/2488>)
 
 ### Motifs
 
-- **Romb (rhombus).** A diamond, often with long sides or lines that run past its corners.
-- **Romb z hachkamy (hooked rhombus).** A diamond with small hooks along its edge.
-- **Sosonka (little pine).** A straight stem with short slanting needles on both sides.
-- **Hrebintsi (little combs).** A line with a row of short teeth.
-- **Kvitka (flower).** A complex geometric figure in the middle of the yoke of a Klembivka shirt. It is called a flower but is built from crosses and diamonds.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/podillia/motifs/01.json) — Unnamed. In our design a diamond has a hook on each side. [2](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/podillia/motifs/02.json) — **Hrebintsi (little combs)** — The article on Podillia embroidery lists combs among the geometric motifs. [2](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/podillia/motifs/03.json) — **Kvitka (flower)** — The shoulder inset bears a geometric motif called a flower. [5](<https://www.ukrinform.ua/rubric-culture/3904533-klembivska-kvitka-edina-v-sviti-arhaicna-i-prekrasna.html>) [3](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=8>) [1](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0>)
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/podillia/motifs/04.json) — Unnamed. Man’s wedding shirt, central chest strip, yellow bridge. [6](<https://honchar.org.ua/collections/detail/2488>) · Klembivka, Mohyliv-Podilskyi district, Vinnytsia oblast, Podillia, first half of the 20th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/podillia/motifs/05.json) — Unnamed. Man’s wedding shirt, framed unit on chest. [6](<https://honchar.org.ua/collections/detail/2488>) · Klembivka, Mohyliv-Podilskyi district, Vinnytsia oblast, Eastern Podillia, first half of the 20th century
 
 ### Sources
 
-- [Клембівська сорочка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0>)
-- [Подільська вишиванка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
+1. [Клембівська сорочка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0>) — Overview and terminology
+2. [Подільська вишиванка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B0>) — Overview and terminology
+3. [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=8>) — Heritage listing, p. 8 (2024)
+4. [Відомості про клембівських вишивальниць, с. 19](<https://files.znu.edu.ua/files/Bibliobooks/Inshi84/0064555.pdf#page=19>) — Published discussion of the 1892 report on Klembivka
+5. [Клембівська квітка](<https://www.ukrinform.ua/rubric-culture/3904533-klembivska-kvitka-edina-v-sviti-arhaicna-i-prekrasna.html>) — Retrospective account of the Chicago exhibition
+6. [Музей Івана Гончара · Ivan Honchar Museum · КН-199](<https://honchar.org.ua/collections/detail/2488>) — Man’s wedding shirt, central chest strip, yellow bridge
 
 <a id="ornek"></a>
 
 ## Örnek
 
-**Crimea, Ukraine** · `ornek`
+[`ornek`](../src/ManagedCode.Vizerunok/patterns/ornek/pattern.json) · Crimea, Ukraine [1](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>) [2](<https://www.ornek-crimea.com/about-ornek-en>)
 
-After the deportation of the Crimean Tatars in 1944 the craft went into decline. After the return to Crimea in 1990 Zuleikha Bekirova, one of the oldest embroiderers, taught a first group of 12 girls. UNESCO inscribed Ornek in 2021.
+**Earliest evidence** — Savchenko dates the museum group of embroidered pouches from the late 18th to the early 20th century. Pouch T-5742 is dated 1800–1900. [5](<https://doi.org/10.15407/orientw2025.02.099>) [4](<https://www.nmiu.org/exhibits/museum/landmarks/1476>)
 
-**Technique.** A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wood carving and painting on glass and walls. Plant shapes dominate, while in weaving they become geometric.
+After her return to Crimea, Zuleikha Bekirova (1913–1999) taught a first group of twelve girls. [2](<https://www.ornek-crimea.com/about-ornek-en>) UNESCO inscribed Örnek in 2021. [1](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>)
 
-**Colors.** Flowers and trees are most often shown in shades of pink, green, yellow and blue.
+**Technique** — A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wood carving and painting on glass and walls; plant shapes dominate, while in weaving they become geometric. [1](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>) [2](<https://www.ornek-crimea.com/about-ornek-en>)
 
-**Our composition.** We set plant forms on either side of a stem or let smaller flowers frame a single bloom. [Design reference](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>)
+**Use** — Makers combine signs in embroidery, weaving and pottery. [1](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>) [2](<https://www.ornek-crimea.com/about-ornek-en>)
+
+**Colours** — Colour helps distinguish the plant signs. The museum pouch has metallic embroidery on dark velvet. [1](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>) [4](<https://www.nmiu.org/exhibits/museum/landmarks/1476>)
+
+**Our composition** — pairs along an axis or a central medallion and border. [1](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>) [2](<https://www.ornek-crimea.com/about-ornek-en>)
 
 ### Motifs
 
-- **Troianda (rose).** A round many-petalled flower. In Örnek it is often read as a married woman.
-- **Tiulpan (tulip).** A tall flower with pointed petals. It is often read as a young man. A tulip inside a rose is often read as love or marriage.
-- **Kyparys (cypress).** A narrow upright tree. A cypress or a poplar is often read as an adult man.
-- **Myhdal (almond).** An almond shape or blossom. It is often read as an unmarried girl.
-- **Hvozdyka (carnation).** A fan-shaped flower with a toothed edge. It is often read as an older person, wisdom and experience.
-- **Kobek (navel).** A rhombus used in weaving. The Crimean Tatar word means "navel".
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/ornek/motifs/01.json) — **Tiulpan (tulip)** — A tall flower with pointed petals. It is often read as a sign of a young man. A tulip inside a rose is often read as a sign of love or marriage. [1](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>) [2](<https://www.ornek-crimea.com/about-ornek-en>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/ornek/motifs/02.json) — **Troianda (rose)** — A round many-petalled flower. In Ornek it is often read as a sign of a married woman. [1](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>) [2](<https://www.ornek-crimea.com/about-ornek-en>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/ornek/motifs/03.json) — **Myhdal (almond)** — An almond shape or blossom. It is often read as a sign of an unmarried girl. [1](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>) [2](<https://www.ornek-crimea.com/about-ornek-en>)
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/ornek/motifs/04.json) — Unnamed. Nişan kisesi pouch, flower with dots. [4](<https://www.nmiu.org/exhibits/museum/landmarks/1476>) · Crimea, Crimean Tatar, village unspecified, 1800–1900 CE
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/ornek/motifs/05.json) — Unnamed. Nişan kisesi pouch, left radiating figure. [4](<https://www.nmiu.org/exhibits/museum/landmarks/1476>) · Crimea, Crimean Tatar, village unspecified, 1800–1900 CE
 
 ### Sources
 
-- [Ornek, a Crimean Tatar ornament and knowledge about it (UNESCO ICH)](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>)
-- [What is Ornek? (ornek-crimea.com)](<https://www.ornek-crimea.com/about-ornek-en>)
-- [Орнек (орнамент) (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BD%D0%B5%D0%BA_(%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82)>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+1. [Ornek, a Crimean Tatar ornament and knowledge about it (UNESCO ICH)](<https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601>) — Heritage listing
+2. [What is Ornek? (ornek-crimea.com)](<https://www.ornek-crimea.com/about-ornek-en>) — Local practice and terminology
+3. [Орнек (орнамент) (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BD%D0%B5%D0%BA_(%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82)>) — Overview and terminology
+4. [Кисет. Нішан кисесі](<https://www.nmiu.org/exhibits/museum/landmarks/1476>) — A velvet pouch from Crimea bears embroidered Örnek on both faces. The museum dates it to 1800–1900.
+5. [О. Савченко · Східний світ, 2025, № 2](<https://doi.org/10.15407/orientw2025.02.099>) — Embroidered pouches in the National Museum
 
 <a id="boiko"></a>
 
 ## Boiko embroidery
 
-**Boiko region, spanning parts of Lviv, Ivano-Frankivsk and Zakarpattia regions** · `boiko`
+[`boiko`](../src/ManagedCode.Vizerunok/patterns/boiko/pattern.json) · Boiko region, spanning parts of Lviv, Ivano-Frankivsk and Zakarpattia regions [1](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [2](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
 
-Boiko embroiderers leave part of the sleeve bare. Until the 1930s it was mostly geometric and made with hand-spun thread in grey, black, red and blue.
+**Earliest evidence** — Semchuk illustrates an early 20th-century shirt from Vytvytsia in figure 5. [2](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
 
-**Technique.** Stitches are laid over small pleats of gathered cloth, so the seam holds the pleats and makes the pattern at the same time. The nyzynka stitch is also common.
+In the Boiko villages of the Rozhniativ and Dolyna areas, geometric designs in hand-spun grey, black, red and blue thread predominated until the 1930s. [2](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
 
-**Colors.** Mostly red, often with blue or black.
+**Technique** — Stitches are laid over small pleats of gathered cloth, so the seam holds the pleats and makes the pattern at the same time; the nyzynka stitch is also common. [1](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [2](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
 
-**Our composition.** We run the pleated zigzags in opposite bands with a narrow row of diamonds between them. [Design reference](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
+**Use** — Stitches secure pleats and leave part of the sleeve plain. [1](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [2](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
+
+**Colours** — Mostly red, often with blue or black. [1](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [2](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
+
+**Our composition** — parallel bands. [1](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [2](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
 
 ### Motifs
 
-- **Kryvulka (zigzag).** A broken zigzag line, the base of most patterns on pleats.
-- **Kvadrat z krapkoiu (square with a dot).** A square divided crosswise with a dot inside.
-- **Vosmypeliustkova rozetka (eight-petal rosette).** A geometric flower with eight petals.
-- **Derevo zhyttia (tree of life).** A small upright plant, often three in a row above the shoulder band.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/boiko/motifs/01.json) — **Kryvulka (zigzag)** — A broken zigzag line, the base of most patterns on pleats. [1](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [2](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/boiko/motifs/02.json) — **Kryvulka (zigzag)** — A broken zigzag line, the base of most patterns on pleats. [1](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [2](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/boiko/motifs/03.json) — **Kryvulka (zigzag)** — A broken zigzag line, the base of most patterns on pleats. [1](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [2](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/boiko/motifs/04.json) — **Kryvulka (zigzag)** — A broken zigzag line, the base of most patterns on pleats. [1](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [2](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/boiko/motifs/05.json) — Unnamed. Woman’s shirtfront, triangle at side band. [3](<https://honchar.org.ua/collections/detail/3297>) · Shchyrets, Lviv district and oblast, Boiko region per catalogue, 1930 CE
 
 ### Sources
 
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Л. Семчук. Вишивка в народному одязі Рожнятівщини та Долинщини (Народознавчі зошити, 2009)](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>)
-- [Закарпатська вишивка](<https://visit-uzhhorod.itc.gov.ua/2022/11/23/strong-zakarpatska-vyshyvka-strong/>)
+1. [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
+2. [Л. Семчук. Вишивка в народному одязі Рожнятівщини та Долинщини (Народознавчі зошити, 2009)](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>) — Regional history and technique
+3. [Музей Івана Гончара · Ivan Honchar Museum · КН-14819](<https://honchar.org.ua/collections/detail/3297>) — Woman’s shirtfront, triangle at side band
+4. [Бойки (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9%D0%BA%D0%B8>) — Further reading
 
 <a id="yavoriv"></a>
 
 ## Yavoriv toy painting
 
-**Yavoriv, Lviv oblast** · `yavoriv`
+[`yavoriv`](../src/ManagedCode.Vizerunok/patterns/yavoriv/pattern.json) · Yavoriv and its surroundings, including Ivano-Frankove and Starychi, Lviv oblast [5](<https://nz.lviv.ua/archiv/2022-3/12.pdf>) [8](<https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html>) [4](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=10>)
 
-Local people call these toys "zabavka", from the word for amusing a child, not "ihrashka". A toy-making school opened in Yavoriv in 1886. In 2011 wooden birds, angels and stars from Yavoriv decorated a Christmas tree in the Vatican.
+**Earliest evidence** — The Lviv Museum of Ethnography dates painted toys from Yavoriv to the first third of the 20th century. [5](<https://nz.lviv.ua/archiv/2022-3/12.pdf>)
 
-**Technique.** Toys are cut from soft local wood such as aspen, lime or poplar and painted by hand with quick brush strokes.
+A toy-making school opened in Yavoriv in 1896. [5](<https://nz.lviv.ua/archiv/2022-3/12.pdf>) In the Yavoriv area the painted willow sprig decorated chests before it appeared on toys. [1](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>) [3](<https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html>) [5](<https://nz.lviv.ua/archiv/2022-3/12.pdf>)
 
-**Colors.** Red and green patterns, often on a yellow ground, with small white, brown or black details.
+**Technique** — Makers shape soft wood and paint the toy by hand. [5](<https://nz.lviv.ua/archiv/2022-3/12.pdf>) [3](<https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html>)
 
-**Our composition.** We fan the strokes out from a centre like the spokes of a toy wheel or use twigs to frame the field. [Design reference](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>)
+**Use** — Brushstrokes decorate the bodies and wheels of wooden toys. [5](<https://nz.lviv.ua/archiv/2022-3/12.pdf>) [8](<https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html>) [1](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>) [2](<https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0>)
+
+**Colours** — Red and green patterns, often on a yellow ground, with small white, brown or black details. [5](<https://nz.lviv.ua/archiv/2022-3/12.pdf>) [8](<https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html>) [1](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>) [2](<https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0>)
+
+**Our composition** — motifs around a centre or a central medallion and border. [1](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>) [2](<https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0>)
 
 ### Motifs
 
-- **Verbivka (willow twig).** A slightly bent stem with drop-shaped leaves.
-- **Kvitochka (little flower).** A circle or star with dots round it and a ring outside.
-- **Ruzha (rosette flower).** A flower with round petals drawn in one line without lifting the brush.
-- **Kolko (ring).** Several circles one inside another, edged with short red and green dashes.
-- **Sonechko (little sun).** A filled circle in the middle of the rings.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/yavoriv/motifs/01.json) — **Kolko (ring)** — The ZAXID report uses this word for a ring with short strokes around its edge. [1](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/yavoriv/motifs/02.json) — **Sonechko (little sun)** — Radio Svoboda describes little suns on the toys. [1](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>) [3](<https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/yavoriv/motifs/03.json) — **Verbivka (willow twig)** — The Ukrinform interview also uses this name for the painting style. [8](<https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html>) [1](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>) [5](<https://nz.lviv.ua/archiv/2022-3/12.pdf>)
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/yavoriv/motifs/04.json) — Unnamed. Toy horse, row of strokes. [6](<https://nz.lviv.ua/archiv/2022-3/12.pdf#page=2>) · Yavoriv, Lviv oblast, Galicia, first third of 20th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/yavoriv/motifs/05.json) — Unnamed. Toy cart, two-tone strip. [7](<https://nz.lviv.ua/archiv/2022-3/12.pdf#page=5>) · Yavoriv, Lviv oblast, Galicia, late 1950s
 
 ### Sources
 
-- [Яворівська спадщина: народний розпис, забавка, вишивка, пиріг (ZAXID.NET)](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>)
-- [Яворівська забавка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0>)
-- [Яворівська іграшка: традиція, про яку знають у світі (Radio Svoboda)](<https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+1. [Яворівська спадщина: народний розпис, забавка, вишивка, пиріг (ZAXID.NET)](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>) — Local practice and makers
+2. [Яворівська забавка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0>) — Overview and terminology
+3. [Яворівська іграшка: традиція, про яку знають у світі (Radio Svoboda)](<https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html>) — Local practice and makers
+4. [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=10>) — Heritage listing, p. 10 (2024)
+5. [Л. Герус · Яворівська іграшка](<https://nz.lviv.ua/archiv/2022-3/12.pdf>) — Painted horse and cart, figs. 1–2. School history.
+6. [МЕХП · Л. Герус (2022) · Іл. 1 · с. 609](<https://nz.lviv.ua/archiv/2022-3/12.pdf#page=2>) — Toy horse, row of strokes
+7. [МЕХП · Л. Герус (2022) · Іл. 6 · с. 612](<https://nz.lviv.ua/archiv/2022-3/12.pdf#page=5>) — Toy cart, two-tone strip
+8. [До Яворова по забавки](<https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html>) — Ukrinform interview on the willow painting style and colours
 
 <a id="volyn"></a>
 
 ## Volyn embroidery
 
-**Volyn, Volyn and Rivne oblasts (centered on Lutsk)** · `volyn`
+[`volyn`](../src/ManagedCode.Vizerunok/patterns/volyn/pattern.json) · Volyn and Rivne oblasts, including Kysylyn, the Hoshcha and Zdolbuniv areas and Tuchyn [1](<https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf>) [3](<https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9>) [4](<https://honchar.org.ua/collections/detail/3215>)
 
-The eight-pointed star was so common on women's shirts here that it got a local name, the "Volyn star". Researchers show it on a late 19th-century shirt from the Hoshcha area and on a cuff of 1912 from the Zdolbuniv area.
+**Earliest evidence** — The museum dates the embroidered man’s shirt from Kysylyn to 1865. [4](<https://honchar.org.ua/collections/detail/3215>)
 
-**Technique.** Counted cross-stitch on dense linen. Men's shirts were often worked in satin stitch.
+The eight-pointed star is called zvizda or vitriak. Nataliia Bendiuk illustrates it on a late 19th-century woman’s shirt from the Hoshcha area and a man’s cuff from the Zdolbuniv area dated 1912. [1](<https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf>)
 
-**Colors.** Mainly red, often with black.
+**Technique** — Weaving and counted running and filling stitches decorated shirts. Cross-stitch spread around the turn of the 20th century. Men’s shirts often have satin stitch. [3](<https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9>) [2](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) [4](<https://honchar.org.ua/collections/detail/3215>)
 
-**Our composition.** We alternate stars in mirrored rows or give a broad band of stars two fine borders. [Design reference](<https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf>)
+**Use** — Women embroidered stars on shirts, including the cuffs. [1](<https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf>)
 
-### Motifs
+**Colours** — Mainly red, often with black. [1](<https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf>) [4](<https://honchar.org.ua/collections/detail/3215>)
 
-- **Volynska zvizda, the Volyn star.** An eight-pointed star, also called "vitriak" (windmill).
-- **Rozha (eight-petalled flower).** A flower with eight petals.
-- **Lileika (little lily).** A lily turned into a geometric shape.
-- **Romb (rhombus).** A diamond, alone or in rows.
-
-### Sources
-
-- [Н. Бендюк. Квіткова символіка у декоративно-ужитковому мистецтві Волині (Острозький краєзнавчий збірник)](<https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Волинський стрій (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9>)
-- [Т. Шнуренко. Символіка та колористичні особливості традиційних жіночих сорочок Полісся (2018)](<https://isp.pano.pl.ua/article/download/148174/149404>)
-
-<a id="sorokoklyn"></a>
-
-## The “forty wedges” pysanka
-
-**Kosmach, Ivano-Frankivsk oblast (Hutsul region). The pattern is known in almost all of Ukraine** · `sorokoklyn`
-
-The name means "forty wedges", but the usual pattern has 48 triangles. The old meaning, if there was one, is lost. Today the pattern is often read as the forty days of Lent. Hutsul pysanka joined the national heritage list in 2018.
-
-**Technique.** Lines are drawn on a raw egg with melted beeswax, and the egg is dipped in dyes from light to dark. The wax keeps each colour.
-
-**Colors.** Hutsul eggs feature bright yellow, orange and red with a little green on a black ground.
-
-**Our composition.** We take the triangular divisions of the egg and arrange the wedges around a single centre. [Design reference](<https://pysanky.info/Sorokoklyn/40_Triangles.html>)
+**Our composition** — parallel bands or a repeating field. [1](<https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf>) [4](<https://honchar.org.ua/collections/detail/3215>)
 
 ### Motifs
 
-- **Sorokoklyn (forty wedges).** A net of lines that divides the whole egg into small triangles.
-- **Romb (rhombus).** A diamond shape.
-- **Zyhzah (zigzag).** A broken line round the egg.
-- **Khrest (cross).** A straight or slanting cross.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/volyn/motifs/01.json) — **Volynska zvizda, the Volyn star** — An eight-pointed star, also called "vitriak" (windmill). [1](<https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/volyn/motifs/02.json) — **Rozha (eight-petalled flower)** — A flower with eight petals. [1](<https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/volyn/motifs/03.json) — **Romb (rhombus)** — A diamond, alone or in rows. [1](<https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/volyn/motifs/04.json) — **Volynska zvizda, the Volyn star** — An eight-pointed star, also called "vitriak" (windmill). [1](<https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf>)
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/volyn/motifs/05.json) — Unnamed. Man’s shirt, red figure on the chest. [4](<https://honchar.org.ua/collections/detail/3215>) · Kysylyn, Volodymyr district, Volyn oblast, Volyn, 1865 CE
 
 ### Sources
 
-- [Sorokoklyn: 40 Triangles (pysanky.info)](<https://pysanky.info/Sorokoklyn/40_Triangles.html>)
-- [Sorokoklyn (pysanky.info, Geometric symbols)](<https://pysanky.info/Symbols_NEW/Geometric_Gallery/Pages/Sorokoklyn.html>)
-- [Гуцульська писанка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+1. [Н. Бендюк. Квіткова символіка у декоративно-ужитковому мистецтві Волині (Острозький краєзнавчий збірник)](<https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf>) — The star on the Hoshcha shirt and the 1912 cuff
+2. [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
+3. [Волинський стрій (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9>) — Overview and terminology
+4. [Музей Івана Гончара · Ivan Honchar Museum · КН-6560](<https://honchar.org.ua/collections/detail/3215>) — Man’s shirt, red figure on the chest
 
 <a id="borshchiv"></a>
 
 ## Borshchiv embroidery
 
-**Borshchiv area, Ternopil region** · `borshchiv`
+[`borshchiv`](../src/ManagedCode.Vizerunok/patterns/borshchiv/pattern.json) · Borshchiv area, Ternopil region [7](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=7>) [4](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15>) [1](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) [2](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
 
-A local legend links the black thread to mourning for men killed in raids. Wool from black sheep was also easy to find.
+**Earliest evidence** — Radio Svoboda reports a late 19th-century shirt from Horoshova in the Borshchiv museum. The Honchar catalogue documents an early 20th-century example from Lanivtsi. [3](<https://www.radiosvoboda.org/a/festyval-borshchivska-vyshyvanka/29481976.html>) [4](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15>)
 
-**Technique.** Very dense embroidery in wool thread on white hemp cloth. The sleeve is worked in three tiers with several stitches, including a raised one called verkhoplut.
+The Borshchiv museum collection includes a late 19th-century shirt from Horoshova, according to Radio Svoboda. [3](<https://www.radiosvoboda.org/a/festyval-borshchivska-vyshyvanka/29481976.html>)
 
-**Colors.** Mostly black, with small amounts of brown, dark red, blue, violet or yellow. Red shirts were also made.
+**Technique** — The Ternopil museum describes dense wool embroidery and the raised stitch verkhoplut. [6](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>) [2](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
 
-**Our composition.** We echo the three tiers of a sleeve with a dense middle band and two rows of smaller stitches. [Design reference](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>)
+**Use** — Museum staff describe sleeves densely embroidered in dark wool. [6](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>)
+
+**Colours** — Black predominates on many shirts. Accents include cherry red, brown, blue, violet and yellow. [4](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15>) [6](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>) [1](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) [2](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
+
+**Our composition** — parallel bands. [4](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15>) [5](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=18>) [6](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>)
 
 ### Motifs
 
-- **Romb (rhombus).** Diamonds in several colours or in black.
-- **Lamana liniia (broken line).** A zigzag band.
-- **Spiral.** A curl or coil on the sleeve.
-- **Kvity (flowers).** Stylised flowers, typical of the villages of Kryvche and Hermakivka.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/borshchiv/motifs/01.json) — Unnamed. Our arrangement of diamonds in contrasting colours. [6](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>) [4](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/borshchiv/motifs/02.json) — Unnamed. The Ternopil museum describes multicoloured plant ornament on shirts from Kryvche. [6](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/borshchiv/motifs/03.json) — Unnamed. Our arrangement of diamonds in contrasting colours. [6](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>) [4](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15>)
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/borshchiv/motifs/04.json) — Unnamed. Man’s lower sleeve, purple figure. [4](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15>) · Lanivtsi, Chortkiv district (formerly Borshchiv), Ternopil oblast, Podillia, early 20th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/borshchiv/motifs/05.json) — Unnamed. Blue unit on the shirtfront. [5](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=18>) · Lanivtsi, Chortkiv district (formerly Borshchiv), Ternopil oblast, Podillia, early 20th century
 
 ### Sources
 
-- [Борщівська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>)
-- [Історія вишиванки: Коли чорне — не тільки журба (Ukrinform)](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>)
-- [Роскошь и нищета борщевской сорочки (ZN.UA)](<https://zn.ua/ART/roskosh-i-nischeta-borschevskoy-sorochki-294542_.html>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
-- [Національний перелік елементів нематеріальної культурної спадщини України](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1>)
+1. [Борщівська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Overview and terminology
+2. [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
+3. [Борщівська вишиванка · Радіо Свобода](<https://www.radiosvoboda.org/a/festyval-borshchivska-vyshyvanka/29481976.html>) — Museum collection, Horoshova shirt
+4. [Музей Івана Гончара · Ivan Honchar Museum · КН-10417 · с. 15](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15>) — Man’s lower sleeve, purple figure
+5. [Музей Івана Гончара · Ivan Honchar Museum · КН-10417 · с. 18](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=18>) — Blue unit on the shirtfront
+6. [Історія вишиванки. Коли чорне — не тільки журба](<https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html>) — Ukrinform interviews Ternopil museum staff about shirts from Kryvche and black wool
+7. [Національний перелік · 024н.к.с.](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=7>) — Borshchiv communities, entry 024, p. 7 (2024)
 
 <a id="opishnia"></a>
 
 ## Opishnia ceramics
 
-**Opishnia, Poltava oblast** · `opishnia`
+[`opishnia`](../src/ManagedCode.Vizerunok/patterns/opishnia/pattern.json) · Opishnia, Poltava oblast [3](<https://honchar.org.ua/collections/detail/2086>) [4](<https://honchar.org.ua/collections/detail/1534>)
 
-In 1893 there were 288 potters working in Opishnia. A pottery museum opened here in 1986 and later became the National Museum-Preserve of Ukrainian Pottery. Opishnia ceramics has been on the national heritage list since 2012.
+**Earliest evidence** — A museum bowl from Opishnia dates to the late nineteenth or early twentieth century. [3](<https://honchar.org.ua/collections/detail/2086>)
 
-**Technique.** Clay is shaped on a potter's wheel, covered with coloured liquid clay, painted with a rubber bulb that has a thin tip, then glazed and fired. On bowls the wet lines are also pulled with a wire hook (fliandrivka).
+The museum preserves painted bowls from Opishnia. The scroll here follows the band on KN-15556. [3](<https://honchar.org.ua/collections/detail/2086>) [4](<https://honchar.org.ua/collections/detail/1534>)
 
-**Colors.** A light yellow pattern on a red-brown, white or green ground, with blue, dark brown, bright green or black accents.
+**Technique** — The Honchar Museum identifies slip painting on the bowls. [3](<https://honchar.org.ua/collections/detail/2086>) [4](<https://honchar.org.ua/collections/detail/1534>)
 
-**Our composition.** We surround the main flower or bunch of grapes with a round rim or a square frame of smaller motifs. [Design reference](<https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics>)
+**Use** — Coloured slip forms patterns inside bowls. [3](<https://honchar.org.ua/collections/detail/2086>) [4](<https://honchar.org.ua/collections/detail/1534>) [1](<https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [2](<https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics>)
+
+**Colours** — The Wikipedia overview describes yellow ornament on red-brown, white or green grounds. The colours here are screen approximations. [1](<https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [2](<https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics>)
+
+**Our composition** — motifs around a centre or a central medallion and border. [3](<https://honchar.org.ua/collections/detail/2086>) [4](<https://honchar.org.ua/collections/detail/1534>)
 
 ### Motifs
 
-- **Kvity (flowers).** Large simple flowers without sharp angles.
-- **Hrona (bunches of grapes).** Clusters of round berries.
-- **Kolosky (ears of grain).** A stem with short grains on both sides.
-- **Hilka (branch).** A curved branch with leaves, often part of a bouquet.
-- **Vinochok (wreath).** Flowers and leaves set in a ring.
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/opishnia/motifs/01.json) — Unnamed. Bowl, central flower. [5](<https://honchar.org.ua/collections/detail/2264>) · Opishnia, Poltava district and oblast, Poltava region, late 19th to early 20th century
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/opishnia/motifs/02.json) — Unnamed. A cluster of berries in our version of the plant ornament described on Wikipedia. [1](<https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [2](<https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/opishnia/motifs/03.json) — Unnamed. Our drawing follows the circular bands inside the bowl. [3](<https://honchar.org.ua/collections/detail/2086>) [4](<https://honchar.org.ua/collections/detail/1534>)
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/opishnia/motifs/04.json) — Unnamed. Bowl, loop with leaf. [3](<https://honchar.org.ua/collections/detail/2086>) · Opishnia, Poltava district and oblast, Poltava region, late 19th to early 20th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/opishnia/motifs/05.json) — Unnamed. Bowl, scroll along band. [4](<https://honchar.org.ua/collections/detail/1534>) · Opishnia, Poltava district and oblast, Poltava region, early 20th century
 
 ### Sources
 
-- [Опішнянська кераміка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>)
-- [Opishnia decorative ceramics (Wikipedia)](<https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
-- [Меморіальний музей-садиба гончаря Миколи Пошивайла](<https://opishne-museum.gov.ua/departaments/memorialnyj-muzej-sadyba-goncharya-mykoly-poshyvajla/>)
+1. [Опішнянська кераміка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) — Overview and terminology
+2. [Opishnia decorative ceramics (Wikipedia)](<https://en.wikipedia.org/wiki/Opishnia_decorative_ceramics>) — Overview and terminology
+3. [Миска | Музей Івана Гончара](<https://honchar.org.ua/collections/detail/2086>) — A museum bowl from Opishnia dates to the late nineteenth or early twentieth century.
+4. [Музей Івана Гончара · Ivan Honchar Museum · КН-15556](<https://honchar.org.ua/collections/detail/1534>) — Bowl, scroll along band
+5. [Музей Івана Гончара · Ivan Honchar Museum · КН-2281](<https://honchar.org.ua/collections/detail/2264>) — Bowl, central flower
 
 <a id="polissia"></a>
 
 ## Polissia embroidery
 
-**Polissia, northern parts of Rivne, Volyn, Zhytomyr and Kyiv oblasts (Sarny, Rivne oblast)** · `polissia`
+[`polissia`](../src/ManagedCode.Vizerunok/patterns/polissia/pattern.json) · Polissia: the north of Rivne, Volyn, Zhytomyr and Kyiv oblasts (example: Sarny, Rivne oblast) [2](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>) [1](<https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F>) [3](<https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163>)
 
-Counted stitches give this embroidery the look of woven cloth. A neighbouring tradition survives in Obukhovychi, where weavers make patterns on a loom.
+**Earliest evidence** — A shirt from Hlynne dates to the late nineteenth century. [3](<https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163>)
 
-**Technique.** In zavolikannia, the embroiderer counts the threads of the linen and draws a red thread through them with a needle.
+Counted stitches give the cloth a woven appearance. [4](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf#page=9>) [2](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>)
 
-**Colors.** Red on white, sometimes with a thin black or blue stripe.
+**Technique** — In zavolikannia, the embroiderer counts the threads of the linen and draws a red thread through them with a needle. [2](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>) [1](<https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F>) [3](<https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163>)
 
-**Our composition.** We set stepped diamonds in even bands or repeat them in facing pairs across the cloth. [Design reference](<https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F>)
+**Use** — Rows of counted stitches form bands on shirts. [2](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>) [1](<https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F>) [3](<https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163>)
+
+**Colours** — Red on white, sometimes with a thin black or blue stripe. [2](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>) [1](<https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F>) [3](<https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163>)
+
+**Our composition** — parallel bands or a repeating field. [2](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>) [4](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf#page=9>)
 
 ### Motifs
 
-- **Rozetka (rosette).** A figure with four, six or eight points, the most common motif here.
-- **Romb (rhombus).** Diamonds, single or one inside another.
-- **Vosmykutna zirka (eight-pointed star).** A star with eight points.
-- **Lamana liniia (broken line).** A zigzag line that runs along the band.
-- **Podzoby (pecks).** Rows of tiny geometric marks between the wide bands.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/polissia/motifs/01.json) — Unnamed. Diamonds, single or one inside another. [2](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>) [3](<https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/polissia/motifs/02.json) — Unnamed. Diamonds, single or one inside another. [2](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>) [3](<https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/polissia/motifs/03.json) — Unnamed. Diamonds, single or one inside another. [2](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>) [3](<https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/polissia/motifs/04.json) — Unnamed. Diamonds, single or one inside another. [2](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>) [3](<https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163>)
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/polissia/motifs/05.json) — Unnamed. Woman’s shirt, upper shoulder figure. [4](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf#page=9>) · Kysorychi, Sarny district, Rivne oblast, Western Polissia, first half of the 20th century
 
 ### Sources
 
-- [Заволікання (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Ornament (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm>)
-- [Т. Шнуренко. Символіка та колористичні особливості традиційних жіночих сорочок Полісся (2018)](<https://isp.pano.pl.ua/article/download/148174/149404>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
-- [Волинський музейний вісник, с. 274](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>)
-- [Обуховицьке ткацтво – новий елемент Національного переліку нематеріальної культурної спадщини України](<https://mincult.gov.ua/news/obukhovytske-tkatstvo-novyy-element-natsionalnoho-pereliku-nematerialnoi-kulturnoi-spadshchyny-ukrainy/>)
+1. [Заволікання (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F>) — Overview and terminology
+2. [Волинський музейний вісник, с. 274](<https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274>) — History and examples
+3. [Рівненська область, Сарненський район. Кін. ХІХ ст. | Музей Івана Гончара](<https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163>) — A shirt from Hlynne dates to the late nineteenth century.
+4. [Музей Івана Гончара · Ivan Honchar Museum · КН-16415 · с. 9](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf#page=9>) — Woman’s shirt, upper shoulder figure
 
 <a id="vytynanka"></a>
 
 ## Vytynanka paper cutting
 
-**Across Ukraine, especially Podillia (Sainka, Vinnytsia oblast)** · `vytynanka`
+[`vytynanka`](../src/ManagedCode.Vizerunok/patterns/vytynanka/pattern.json) · Across Ukraine. Podillia became a leading centre in the 1920s and 1930s. [4](<https://esu.com.ua/article-34221>) [1](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0>)
 
-From the mid-19th century, cut paper decorated the walls, beams, windows and stoves of village houses. In 1969 an exhibition in Kyiv made the cutters of one Podillia village, Sainka, known across the country.
+**Earliest evidence** — Paper cutouts from western Podillia were shown in Ternopil in 1887. [3](<https://vocnt.org.ua/statti/vitinanka_kosakivskiy>)
 
-**Technique.** Paper is folded in two, four or eight and cut with scissors or a knife, so the pattern comes out symmetrical when it is opened.
+Village families decorated their homes with paper cutouts in the 19th century. [4](<https://esu.com.ua/article-34221>) [3](<https://vocnt.org.ua/statti/vitinanka_kosakivskiy>) Shukhevych exhibited cutouts in Kolomyia in 1912. The National Museum in Lviv preserves examples from the Buchach area. [5](<https://nz.lviv.ua/archiv/2025-4/9.pdf>) [4](<https://esu.com.ua/article-34221>)
 
-**Colors.** White or one-colour paper. Podillia pieces were usually cut from a single sheet, so they have one colour.
+**Technique** — Paper is folded in two, four or eight and cut with scissors or a knife, so the pattern comes out symmetrical when it is opened. [4](<https://esu.com.ua/article-34221>) [2](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
 
-**Our composition.** We use the fold as an upright axis and mirror birds or rosettes across it. [Design reference](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
+**Use** — Paper cutouts brightened walls, windows, beams and stoves. [4](<https://esu.com.ua/article-34221>) [2](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
+
+**Colours** — Cutouts may be monochrome or combine several colours of paper. [4](<https://esu.com.ua/article-34221>) [2](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
+
+**Our composition** — pairs along an axis. [4](<https://esu.com.ua/article-34221>) [2](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
 
 ### Motifs
 
-- **Derevo (tree).** A plant built round a vertical line, often with birds on the branches.
-- **Vazon (flowerpot).** A pot with a branching flower that grows straight up.
-- **Rozetka (rosette).** A round openwork star or flower.
-- **Ptashky (birds).** Birds, alone or on the branches of a tree.
-- **Strichka (ribbon).** A narrow strip with a pattern along one or both edges.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/vytynanka/motifs/01.json) — **Ptashky (birds)** — Birds, alone or on the branches of a tree. [4](<https://esu.com.ua/article-34221>) [2](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/vytynanka/motifs/02.json) — **Derevo (tree)** — A plant built round a vertical line, often with birds on the branches. [4](<https://esu.com.ua/article-34221>) [2](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/vytynanka/motifs/03.json) — **Rozetka (rosette)** — A round openwork star or flower. [4](<https://esu.com.ua/article-34221>) [2](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/vytynanka/motifs/04.json) — **Vazon (potted plant)** — A vessel and stem cut along the fold. [4](<https://esu.com.ua/article-34221>) [2](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
+- [05 · interpretation](../src/ManagedCode.Vizerunok/patterns/vytynanka/motifs/05.json) — **Strichka (strip)** — Our folded strip repeats one cut along the edge. [4](<https://esu.com.ua/article-34221>) [2](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
 
 ### Sources
 
-- [Витинанка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0>)
-- [З. Косицька. Петриківка – давній осередок витинанки в Україні (Studia Ucrainica Varsoviensia 9)](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>)
-- [Нове життя для українських витинанок (24tv.ua)](<https://24tv.ua/nove_zhittya_dlya_ukrayinskih_vitinanok_n1104655>)
+1. [Витинанка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0>) — Overview and terminology
+2. [З. Косицька. Петриківка – давній осередок витинанки в Україні (Studia Ucrainica Varsoviensia 9)](<https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download>) — Regional history and technique
+3. [З історії подільської витинанки](<https://vocnt.org.ua/statti/vitinanka_kosakivskiy>) — Paper cutouts from western Podillia were shown in Ternopil in 1887.
+4. [Витинанка · Енциклопедія Сучасної України](<https://esu.com.ua/article-34221>) — Domestic cut paper and regional centres
+5. [Л. Собуцька · Збірка Володимира Шухевича](<https://nz.lviv.ua/archiv/2025-4/9.pdf>) — Cut paper at the 1912 exhibition and in Lviv collections
 
 <a id="chernihiv"></a>
 
 ## Chernihiv embroidery
 
-**Chernihiv region, Chernihiv oblast** · `chernihiv`
+[`chernihiv`](../src/ManagedCode.Vizerunok/patterns/chernihiv/pattern.json) · Chernihiv region, Chernihiv oblast [1](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>)
 
-The holes of the cutwork make the cloth look light and airy. Plant patterns became common here only in the early 20th century. Before that geometric figures prevailed. Vira Zaichenko of the Chernihiv history museum wrote several books and catalogues about this embroidery.
+**Earliest evidence** — Pyskun and Horelko describe trees on 18th- and 19th-century towels. The Baturyn shirt dates to the late 19th century. [1](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>) [3](<https://honchar.org.ua/to-learn/sorochka-zhinocha-dodilna-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-u-zirky-kin-i86>)
 
-**Technique.** Embroiderers combine counted satin stitch in white thread with cutwork. They stitch around tiny squares and cut out the cloth inside.
+Geometric embroidery predominated on shirts before the early 20th century, when floral designs spread widely. [1](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>) Rushnyky already carried trees and potted plants in the 18th and 19th centuries. [1](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>)
 
-**Colors.** White on white is most common. The thread could have a grey, bluish or brown tint, and white was also combined with red.
+**Technique** — Counted satin stitch in white thread combined with cutwork: small squares are edged with thread and the cloth inside them is cut away. [1](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>)
 
-**Our composition.** We space diamonds and stars in bands or mirrored rows so that the open ground shows between them. [Design reference](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>)
+**Use** — Cutwork leaves small openings in embroidered shirts. [1](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>)
 
-### Motifs
+**Colours** — White on white is most common; the thread could have a grey, bluish or brown tint, and white was also combined with red. [1](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>)
 
-- **Romb (rhombus).** A diamond in many variants, the most popular geometric figure here.
-- **Zirka (star).** A geometric star, usually with eight points.
-- **Meandr (meander).** A line that turns at right angles again and again.
-- **Derevo zhyttia (tree of life).** An upright plant with even branches, common on towels.
-- **Dubovyi lyst (oak leaf).** A stylised leaf with a wavy edge.
-
-### Sources
-
-- [Пискун, Горелько. Художньо-стилістичні особливості традиційної вишивки Чернігівщини (2021)](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Вирізування (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%80%D1%96%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F>)
-
-<a id="ruzha"></a>
-
-## The “ruzha” pysanka
-
-**Podillia, Vinnytsia oblast** · `ruzha`
-
-Ruzha can mean a rose or a mallow. Here the flower has eight points. The star is often read as a sign of the sun.
-
-**Technique.** The pattern is written on an egg with melted beeswax and a small metal tube on a handle, and the egg is dipped in dyes from light to dark.
-
-**Colors.** Yellow or gold, red and black.
-
-**Our composition.** We place a star at the centre and divide the rim into equal sectors for the smaller marks. [Design reference](<https://pysanky.info/Podillia/Pattern_Star.html>)
+**Our composition** — parallel bands or a repeating field. [1](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>)
 
 ### Motifs
 
-- **Ruzha (eight-pointed star).** A large eight-pointed star set in a circle, close to a flower with eight petals.
-- **Zirka (small star).** A smaller eight-pointed star built on a square, used in bands.
-- **Trykutnyky (triangles).** Small triangles that divide the surface of the egg.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/chernihiv/motifs/01.json) — **Romb (rhombus)** — A diamond in many variants, the most popular geometric figure here. [1](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/chernihiv/motifs/02.json) — **Zirka (star)** — A star in a geometric band. [1](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/chernihiv/motifs/03.json) — **Meandr (meander)** — A line that turns at right angles again and again. [1](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>)
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/chernihiv/motifs/04.json) — Unnamed. Woman’s sleeve, upper band. [4](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_12105.pdf#page=9>) · Smiach, Koriukivka district, Chernihiv oblast, Eastern Polissia, early 20th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/chernihiv/motifs/05.json) — Unnamed. Woman’s sleeve, undulating band. [4](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_12105.pdf#page=9>) · Smiach, Koriukivka district, Chernihiv oblast, Eastern Polissia, early 20th century
 
 ### Sources
 
-- [Podillia pysanky: star pattern (pysanky.info)](<https://pysanky.info/Podillia/Pattern_Star.html>)
-- [Phytomorphic symbols on pysanky (pysanky.info)](<https://pysanky.info/Symbols_NEW/Phytomorphic.html>)
-- [Easter egg (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CA%5CEasteregg.htm>)
-- [Pysanka, Ukrainian tradition and art of decorating eggs (UNESCO ICH)](<https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134>)
-- [Ружа. Київський столичний університет імені Бориса Грінченка](<https://wiki.kubg.edu.ua/%D0%A0%D1%83%D0%B6%D0%B0>)
+1. [Пискун, Горелько. Художньо-стилістичні особливості традиційної вишивки Чернігівщини (2021)](<https://epub.chnpu.edu.ua/jspui/bitstream/123456789/11835/1/%d0%9f%d0%b8%d1%81%d0%ba%d1%83%d0%bd_%d0%a5%d1%83%d0%b4%d0%be%d0%b6%d0%bd%d1%8c%d0%be-%d1%81%d1%82%d0%b8%d0%bb%d1%96%d1%81%d1%82%d0%b8%d1%87%d0%bd%d1%96%20%d0%be%d1%81%d0%be%d0%b1%d0%bb%d0%b8%d0%b2%d0%be%d1%81%d1%82%d1%96.pdf>) — Regional history and technique
+2. [Вирізування (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%80%D1%96%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F>) — Overview and terminology
+3. [Чернігівська область, Ніжинський район. Кін. ХІХ ст. | Музей Івана Гончара](<https://honchar.org.ua/to-learn/sorochka-zhinocha-dodilna-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-u-zirky-kin-i86>) — A shirt from Baturyn dates to the end of the nineteenth century.
+4. [Музей Івана Гончара · Ivan Honchar Museum · КН-12105 · с. 9](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_12105.pdf#page=9>) — Woman’s sleeve, upper band
 
 <a id="poltava"></a>
 
 ## Poltava embroidery
 
-**Reshetylivka, Poltava oblast** · `poltava`
+[`poltava`](../src/ManagedCode.Vizerunok/patterns/poltava/pattern.json) · Poltava oblast, with a workshop in Reshetylivka [4](<https://honchar.org.ua/collections/detail/3195>) [5](<https://nibu.kyiv.ua/exhibitions/646/>)
 
-As the light changes, the raised white pattern shines from one side and almost disappears from the other. In 1969 Reshetylivka embroiderers made a dress for the actress Sophia Loren. The technique joined the national heritage list in 2017.
+**Earliest evidence** — The museum records white thread on a Poltava shirt from the first half of the twentieth century. [4](<https://honchar.org.ua/collections/detail/3195>)
 
-**Technique.** Embroiderers work in white thread on white cloth. A piece can combine five to seven techniques, including satin stitch, drawn-thread work, cutwork and small eyelets.
+The library dates the Reshetylivka workshop to 1905. The historic shirt cited here documents the wider Poltava region. [5](<https://nibu.kyiv.ua/exhibitions/646/>) [4](<https://honchar.org.ua/collections/detail/3195>) Reshetylivka whitework joined the national inventory in 2017. [3](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3>)
 
-**Colors.** White on white, sometimes with unbleached or ash-grey thread for contrast.
+**Technique** — White thread on white cloth, with five to seven techniques in one piece: satin stitch, drawn-thread work, cutwork and small eyelets. [6](<https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83>) [5](<https://nibu.kyiv.ua/exhibitions/646/>)
 
-**Our composition.** We pair the branches across a vertical stem or give the light stitches a darker border above and below. [Design reference](<https://pednauki.pnpu.edu.ua/article/download/289406/282963/668010>)
+**Use** — Raised white stitches decorate white shirts and dresses. [6](<https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83>) [5](<https://nibu.kyiv.ua/exhibitions/646/>)
+
+**Colours** — White on white, sometimes with unbleached or ash-grey thread for contrast. [6](<https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83>) [5](<https://nibu.kyiv.ua/exhibitions/646/>)
+
+**Our composition** — parallel bands or pairs along an axis. [6](<https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83>) [5](<https://nibu.kyiv.ua/exhibitions/646/>)
 
 ### Motifs
 
-- **Hilka (branch).** A branch with stylised leaves.
-- **Lamane derevo (broken tree).** A branch whose stem bends at angles.
-- **Khmelyk (hops).** A stylised hop plant.
-- **Barvinok (periwinkle).** A stylised periwinkle.
-- **Romb (rhombus).** A diamond, often joined with crosses and star shapes.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/poltava/motifs/01.json) — **Barvinok (periwinkle)** — A stylised periwinkle. [1](<https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) [2](<https://web.archive.org/web/20240913114540/http://pednauki.pnpu.edu.ua/article/download/289406/282963/668010>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/poltava/motifs/02.json) — **Lamane derevo (broken tree)** — A branch whose stem bends at angles. [1](<https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) [2](<https://web.archive.org/web/20240913114540/http://pednauki.pnpu.edu.ua/article/download/289406/282963/668010>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/poltava/motifs/03.json) — Unnamed. A small star nestles inside a larger one. [1](<https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) [2](<https://web.archive.org/web/20240913114540/http://pednauki.pnpu.edu.ua/article/download/289406/282963/668010>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/poltava/motifs/04.json) — **Romb (rhombus)** — Our diamond encloses a cross. [6](<https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83>)
+- [05 · interpretation](../src/ManagedCode.Vizerunok/patterns/poltava/motifs/05.json) — **Skisnyi khrest (diagonal cross)** — Our version of a diagonal cross in a square. [6](<https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83>)
 
 ### Sources
 
-- [Решетилівська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>)
-- [М. Кондратенко, В. Титаренко. З історії вишивки «білим по білому» на Полтавщині (Педагогічні науки, 2023)](<https://pednauki.pnpu.edu.ua/article/download/289406/282963/668010>)
-- [Ornament (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+1. [Решетилівська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Overview and terminology
+2. [М. Кондратенко, В. Титаренко. З історії вишивки «білим по білому» на Полтавщині (Педагогічні науки, 2023)](<https://web.archive.org/web/20240913114540/http://pednauki.pnpu.edu.ua/article/download/289406/282963/668010>) — Regional history and technique
+3. [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3>) — Heritage listing, p. 3 (2024)
+4. [Сорочка вишита жіноча | Музей Івана Гончара](<https://honchar.org.ua/collections/detail/3195>) — The museum records white thread on a Poltava shirt from the first half of the twentieth century.
+5. [Національна історична бібліотека України · Решетилівка](<https://nibu.kyiv.ua/exhibitions/646/>) — Embroidery workshop and whitework techniques
+6. [Білим по білому · ВУЕ](<https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83>) — Stitches and geometric motifs (encyclopedia)
 
 <a id="bubnivka"></a>
 
 ## Bubnivka ceramics
 
-**Bubnivka, Haisyn raion, Vinnytsia oblast** · `bubnivka`
+[`bubnivka`](../src/ManagedCode.Vizerunok/patterns/bubnivka/pattern.json) · Bubnivka, Haisyn raion, Vinnytsia oblast [3](<https://museum.vinnytsia.ua/exhibitions/2021/from-origin-to-present>) [1](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>) [2](<https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>)
 
-Brothers Yakym and Yakiv Herasymenko made Bubnivka bowls famous far beyond the village. In 1935 they worked in Kyiv.
+**Earliest evidence** — The museum traces the pottery tradition to the middle of the nineteenth century. [3](<https://museum.vinnytsia.ua/exhibitions/2021/from-origin-to-present>)
 
-**Technique.** Liquid coloured clay is poured in fast lines from a cow horn with a quill (today a rubber bulb) onto a wet red ground. Some lines are then pulled with a wire.
+Brothers Yakym and Yakiv Herasymenko made Bubnivka bowls famous far beyond the village. [5](<https://esu.com.ua/article-29186>) [1](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>) In 1935 they worked in Kyiv. [5](<https://esu.com.ua/article-29186>) [1](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>)
 
-**Colors.** White, black and green on a red-brown ground.
+**Technique** — In the Ukrinform account the potter draws in coloured slip with a horn and quill, then pulls lines through the wet slip. [1](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>) [4](<https://vue.gov.ua/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>)
 
-**Our composition.** We give the painted flower a wreath of radiating strokes or a frame with matching corners. [Design reference](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>)
+**Use** — Potters draw lines of coloured slip inside bowls. [6](<https://honchar.org.ua/collections/detail/2217>) [7](<https://honchar.org.ua/collections/detail/1898>) [1](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>) [2](<https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>)
+
+**Colours** — Cream, green and dark brown marks on reddish clay. [4](<https://vue.gov.ua/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [6](<https://honchar.org.ua/collections/detail/2217>) [7](<https://honchar.org.ua/collections/detail/1898>)
+
+**Our composition** — motifs around a centre or a central medallion and border. [4](<https://vue.gov.ua/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [6](<https://honchar.org.ua/collections/detail/2217>)
 
 ### Motifs
 
-- **Vylohy (lyre-shaped flowers).** A lyre-shaped flower, similar to a tulip.
-- **Vynohrad (grapes).** A bunch of round drops.
-- **Kosytsi (plant motifs).** A plant element of the painting.
-- **Sosonka (little pine).** A stem with short slanting strokes on both sides.
-- **Kucheriava kvitka (curly flower).** A flower with curled petals.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/bubnivka/motifs/01.json) — Unnamed. Spaska described a flower made of dots and strokes as curly. [1](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>) [4](<https://vue.gov.ua/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/bubnivka/motifs/02.json) — **Vylohy (lyre-shaped flowers)** — A lyre-shaped flower, similar to a tulip. [4](<https://vue.gov.ua/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [1](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/bubnivka/motifs/03.json) — **Kosytsi (flowers)** — A recurring element of painted decoration. [4](<https://vue.gov.ua/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) [1](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>)
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/bubnivka/motifs/04.json) — Unnamed. Bowl, group of cream strokes. [6](<https://honchar.org.ua/collections/detail/2217>) · Bubnivka, Haisyn district, Vinnytsia oblast, Podillia, early 20th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/bubnivka/motifs/05.json) — Unnamed. Shallow bowl, green wave. [7](<https://honchar.org.ua/collections/detail/1898>) · Bubnivka, Haisyn district, Vinnytsia oblast, Podillia, early 20th century
 
 ### Sources
 
-- [Бубнівська кераміка: від ремесла до мистецтва (Ukrinform)](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>)
-- [Бубнівська кераміка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+1. [Бубнівська кераміка: від ремесла до мистецтва (Ukrinform)](<https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html>) — Local practice and makers
+2. [Бубнівська кераміка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) — Overview and terminology
+3. [Від витоків до сьогодення — Вінницький обласний краєзнавчий музей](<https://museum.vinnytsia.ua/exhibitions/2021/from-origin-to-present>) — The museum traces the pottery tradition to the middle of the nineteenth century.
+4. [Бубнівська кераміка · ВУЕ](<https://vue.gov.ua/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) — Traditional elements and painted pottery (encyclopedia)
+5. [Герасименки · ЕСУ](<https://esu.com.ua/article-29186>) — Bubnivka potters
+6. [Музей Івана Гончара · Ivan Honchar Museum · КН-25968](<https://honchar.org.ua/collections/detail/2217>) — Bowl, group of cream strokes
+7. [Музей Івана Гончара · Ivan Honchar Museum · КН-2285](<https://honchar.org.ua/collections/detail/1898>) — Shallow bowl, green wave
 
 <a id="kylym"></a>
 
-## Reshetylivka carpets
+## Poltava floral carpets of Reshetylivka
 
-**Reshetylivka, Poltava region** · `kylym`
+[`kylym`](../src/ManagedCode.Vizerunok/patterns/kylym/pattern.json) · Reshetylivka, Poltava region [1](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>) [2](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>)
 
-Reshetylivka carpets with plant motifs joined the national heritage list in 2018.
+**Earliest evidence** — Kharkovyna records Poltava carpet TK-204 with the woven date 28 March 1799. The attribution of TK-159 to Reshetylivka around 1900 is tentative. [2](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>)
 
-**Technique.** Wool is woven by hand on a loom. For plant patterns Poltava weavers use "kruhliannia", in which the thread follows the curved outline of the drawing.
+Reshetylivka carpets with plant motifs joined the national heritage list in 2018. [3](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3>) [4](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=3>)
 
-**Colors.** Soft tones of golden yellow, grey-green, pale blue and pink in Poltava carpets. Dyers used onion skins, cochineal, oak galls and alder bark.
+**Technique** — Poltava weavers use kruhliannia, a comb weaving technique, for curving plant designs. [1](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>) [2](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>)
 
-**Our composition.** We interpret the carpet field as a stepped medallion enclosed by a border on all four sides. [Design reference](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>)
+**Use** — Weavers fill wool carpets with plant motifs. [1](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>) [2](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>)
+
+**Colours** — Soft tones of golden yellow, grey-green, pale blue and pink in Poltava carpets. Old dyes were natural: onion skins, cochineal, oak galls, alder bark. [1](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>) [2](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>)
+
+**Our composition** — a central medallion and border. [1](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>) [2](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>)
 
 ### Motifs
 
-- **Vazon (flowerpot).** A vase with a branching plant that fills the field of the carpet.
-- **Hilka (branch).** A flowering branch, repeated in rows or along the border.
-- **Buket (bouquet).** A bunch of large flowers with soft petals.
-- **Vinok (wreath).** A single or double ring of flowers round the centre.
-- **Ptakhy (birds).** Small birds among the flowers.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/kylym/motifs/01.json) — Unnamed. A medallion grows outwards in steps. [1](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>) [2](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/kylym/motifs/02.json) — Unnamed. A stylised flower takes shape in steps. [1](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>) [2](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/kylym/motifs/03.json) — Unnamed. Stepped bands form a diamond. [1](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>) [2](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/kylym/motifs/04.json) — **Vazon (potted plant)** — A flowering plant rises from a vase. [2](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>) [1](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>)
+- [05 · interpretation](../src/ManagedCode.Vizerunok/patterns/kylym/motifs/05.json) — **Hilka (branch)** — A branch with leaves on both sides. [2](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>) [1](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>)
 
 ### Sources
 
-- [Kilim weaving (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>)
-- [Є. Харковина. Мистецтво килимарства Полтавщини XVIII – початку XXI століть в художній культурі України (dissertation)](<https://svr.pnu.edu.ua/wp-content/uploads/sites/5/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>)
-- [Reshetylivka. Revival of Carpet Manufacturing (Ukraïner)](<https://www.ukrainer.net/?p=11533>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
-- [Національний перелік елементів нематеріальної культурної спадщини України](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1>)
+1. [Kilim weaving (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CI%5CKilimweaving.htm>) — Historical and regional context
+2. [Є. Харковина. Мистецтво килимарства Полтавщини XVIII – початку XXI століть в художній культурі України (dissertation)](<https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf>) — Regional history and technique
+3. [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3>) — Heritage listing, p. 3 (2024)
+4. [Національний перелік елементів нематеріальної культурної спадщини України](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=3>) — Heritage listing, p. 3 (2026)
+5. [Решетилівське килимарство (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B5_%D0%BA%D0%B8%D0%BB%D0%B8%D0%BC%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE>) — Further reading
 
 <a id="lemko"></a>
 
 ## Lemko pysanka
 
-**Lemko region in the Carpathians, mostly in present-day Poland and Slovakia and partly in Zakarpattia oblast** · `lemko`
+[`lemko`](../src/ManagedCode.Vizerunok/patterns/lemko/pattern.json) · Historical Lemko region. The pin-drawn eggs here come from Chornoriky and Lukavytsia in present-day Poland. [3](<https://nz.lviv.ua/archiv/2024-5/24.pdf>) [5](<https://www.pysanka.org.ua/pysanka/p-001.html>) [6](<https://www.pysanka.org.ua/pysanka/p-003.html>)
 
-The tool is an ordinary pin, often stuck into a pencil or a wooden handle. The Lemkos of Poland were forced out of their villages in 1947. The egg maker Anna Kyrpan says that many of them began to dye eggs black only after that. Before, the eggs were bright.
+**Earliest evidence** — A Lemko egg from Storozhi Velyki was made with a stylus in 1911. Pin work from Chornoriky is dated 1913. [4](<https://www.pysanka.org.ua/pysanka/p-021.html>) [5](<https://www.pysanka.org.ua/pysanka/p-001.html>) [3](<https://nz.lviv.ua/archiv/2024-5/24.pdf>)
 
-**Technique.** Drops of melted wax are placed on the egg with the head of a pin and pulled into short strokes, then the egg is dyed.
+The museum dates the Chornoriky examples to 1913 and the Lukavytsia example to 1928. [5](<https://www.pysanka.org.ua/pysanka/p-001.html>) [6](<https://www.pysanka.org.ua/pysanka/p-003.html>) [7](<https://www.pysanka.org.ua/pysanka/p-132.html>)
 
-**Colors.** The palette includes bright red, orange, green, blue and violet. Older eggs usually had one colour.
+**Technique** — A pin draws short drops of wax before dyeing. This technique also occurs in the Boiko and Sian regions. [3](<https://nz.lviv.ua/archiv/2024-5/24.pdf>)
 
-**Our composition.** We gather the short wax strokes into a central rosette and repeat smaller marks around its rim. [Design reference](<https://pysanky.info/Lemko/Pysanky.html>)
+**Use** — A pin draws drops of wax into petals on the eggshell. [1](<https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html>) [2](<https://pysanky.info/Lemko/Pysanky.html>)
+
+**Colours** — On pin-drawn museum eggs of 1913–1928 the ground is usually onion-skin brown. Red, violet and mustard occur, black rarely. [3](<https://nz.lviv.ua/archiv/2024-5/24.pdf>) [5](<https://www.pysanka.org.ua/pysanka/p-001.html>) [6](<https://www.pysanka.org.ua/pysanka/p-003.html>)
+
+**Our composition** — motifs around a centre. [3](<https://nz.lviv.ua/archiv/2024-5/24.pdf>) [5](<https://www.pysanka.org.ua/pysanka/p-001.html>)
 
 ### Motifs
 
-- **Koma (comma).** A drop with a thin curved tail, the basic stroke.
-- **Sontse (sun).** Strokes that spread from one point in all directions.
-- **Kvitka (flower).** Petals made of drops round a centre.
-- **Blyskavka (lightning).** A zigzag of short strokes.
-- **Doshch (rain).** Rows of falling drops.
-- **Sosonka (horsetail).** A stem with short strokes on both sides, like a small pine branch.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/lemko/motifs/01.json) — **Kvitka (flower)** — Petals made of drops round a centre. [1](<https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html>) [2](<https://pysanky.info/Lemko/Pysanky.html>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/lemko/motifs/02.json) — **Sontse (sun)** — Strokes that spread from one point in all directions. [1](<https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html>) [2](<https://pysanky.info/Lemko/Pysanky.html>)
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/lemko/motifs/03.json) — Unnamed. Pysanka, cross. [5](<https://www.pysanka.org.ua/pysanka/p-001.html>) · Chornoriky, Krosno county, Subcarpathian voivodeship, Poland, Lemko region, 1913 CE
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/lemko/motifs/04.json) — Unnamed. Pysanka, radiating marks. [6](<https://www.pysanka.org.ua/pysanka/p-003.html>) · Lukavytsia, Lisko county, Subcarpathian voivodeship, Poland, Lemko region, 1928 CE
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/lemko/motifs/05.json) — Unnamed. Pysanka, upper rosette. [7](<https://www.pysanka.org.ua/pysanka/p-132.html>) · Chornoriky, Krosno county, Subcarpathian voivodeship, Poland, Lemko region, 1913 CE
 
 ### Sources
 
-- [Лемківська писанка: просто, швидко і стильно (Ukrinform)](<https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html>)
-- [Lemko pysanky (pysanky.info)](<https://pysanky.info/Lemko/Pysanky.html>)
-- [Phytomorphic symbols on pysanky (pysanky.info)](<https://pysanky.info/Symbols_NEW/Phytomorphic.html>)
-- [Запрошуємо на майстер-клас з малювання лемківської писанки. Державний меморіальний музей Михайла Грушевського у Львові](<https://dmh.lviv.ua/zaproshuyemo-na-majster-klas-z-malyuvannya-lemkivskoyi-pysanky.html>)
+1. [Лемківська писанка: просто, швидко і стильно (Ukrinform)](<https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html>) — Local practice and makers
+2. [Lemko pysanky (pysanky.info)](<https://pysanky.info/Lemko/Pysanky.html>) — Local practice and terminology
+3. [Г. Івашків · Народознавчі зошити 5](<https://nz.lviv.ua/archiv/2024-5/24.pdf>) — Lemko pin work and ground colours, pp. 11 and 18 of PDF
+4. [МЕХП · Сторожі Великі](<https://www.pysanka.org.ua/pysanka/p-021.html>) — Stylus work in 1911
+5. [МЕХП НАН України · Lviv · ЕП 59145](<https://www.pysanka.org.ua/pysanka/p-001.html>) — Pysanka, cross
+6. [МЕХП НАН України · Lviv · ЕП 59173](<https://www.pysanka.org.ua/pysanka/p-003.html>) — Pysanka, radiating marks
+7. [МЕХП НАН України · Lviv · ЕП 59157](<https://www.pysanka.org.ua/pysanka/p-132.html>) — Pysanka, upper rosette
+8. [Лемківщина (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BC%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0>) — Further reading
 
 <a id="horodok"></a>
 
 ## Horodok stitch
 
-**Horodok, Lviv oblast** · `horodok`
+[`horodok`](../src/ManagedCode.Vizerunok/patterns/horodok/pattern.json) · Horodok, Lviv oblast [1](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
 
-Rows of "moons" can be seen on shirts in photographs from a Ternopil exhibition of 1887. Later the simpler cross-stitch pushed this embroidery out. The Horodok stitch joined the national heritage list in 2024.
+**Earliest evidence** — Exhibition photographs from 1887 show rows of crescents. [1](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
 
-**Technique.** The technique combines several stitches. Chain and buttonhole stitches make openwork "ladders", and dense satin stitch makes raised shapes between them.
+Rows of "moons" can be seen on shirts in photographs from a Ternopil exhibition of 1887. [1](<https://nz.lviv.ua/archiv/2020-4/6.pdf>) Later the simpler cross-stitch pushed this embroidery out. [1](<https://nz.lviv.ua/archiv/2020-4/6.pdf>) In 2024 the national inventory recorded the revival of Horodok stitch after an interruption. [3](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=33>)
 
-**Colors.** Mostly red, with white lines and a little black or blue.
+**Technique** — Not one stitch but a fixed set: chain and buttonhole stitches make openwork "ladders", and dense satin stitch makes raised shapes between them. [1](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
 
-**Our composition.** We give the little moons and zigzags a broad central row with two finer bands alongside it. [Design reference](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
+**Use** — Rows of embroidered crescents decorate shirts. [1](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
+
+**Colours** — Mostly red, with white lines and a little black or blue. [1](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
+
+**Our composition** — parallel bands. [1](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
 
 ### Motifs
 
-- **Drabynka (little ladder).** An openwork band with short bars, also called a chain.
-- **Kryvulka (zigzag).** A wavy or broken line, also called "vuzhyk" (little grass snake).
-- **Misiachyky (little moons).** Round raised rosettes worked very densely.
-- **Polovynkovi misiachyky (half moons).** Halves of the same rosettes, set along the zigzag.
-- **Palmetka (palmette).** A flower of four upright strips with curled tips.
-- **Kulky (little balls).** Small teeth along the edge.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/horodok/motifs/01.json) — **Misiachyky (little moons)** — Round raised rosettes worked very densely. [1](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/horodok/motifs/02.json) — **Polovynkovi misiachyky (half moons)** — Halves of the same rosettes, set along the zigzag. [1](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/horodok/motifs/03.json) — **Misiachyky (little moons)** — Round raised rosettes worked very densely. [1](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/horodok/motifs/04.json) — **Kryvulka (zigzag)** — A wavy or broken line, also called "vuzhyk" (little grass snake). [1](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/horodok/motifs/05.json) — Unnamed. Woman’s shoulder inset, small flower beside the wavy stem. [4](<https://nz.lviv.ua/archiv/2020-4/6.pdf#page=6>) · Horodok, Lviv oblast, Galicia, 19th century
 
 ### Sources
 
-- [Т. Куцир. Городоцький осередок народної вишивки: історія, сучасний стан, перспективи розвитку (Народознавчі зошити, 2020)](<https://nz.lviv.ua/archiv/2020-4/6.pdf>)
-- [Городоцький шов (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%88%D0%BE%D0%B2>)
-- [Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
+1. [Т. Куцир. Городоцький осередок народної вишивки: історія, сучасний стан, перспективи розвитку (Народознавчі зошити, 2020)](<https://nz.lviv.ua/archiv/2020-4/6.pdf>) — Regional history and technique
+2. [Городоцький шов (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%88%D0%BE%D0%B2>) — Overview and terminology
+3. [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=33>) — Heritage listing, p. 33 (2024)
+4. [МЕХП · Т. Куцир (2020) · ЕП 2566 · іл. 7 · с. 802](<https://nz.lviv.ua/archiv/2020-4/6.pdf#page=6>) — Woman’s shoulder inset, small flower beside the wavy stem
 
 <a id="lizhnyk"></a>
 
 ## Lizhnyk wool weaving
 
-**Yavoriv, Kosiv raion, Ivano-Frankivsk oblast (Hutsul region)** · `lizhnyk`
+[`lizhnyk`](../src/ManagedCode.Vizerunok/patterns/lizhnyk/pattern.json) · Yavoriv, Kosiv raion, Ivano-Frankivsk oblast (Hutsul region) [1](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) [2](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>)
 
-Washing in falling water takes from 4 hours in summer to 10 hours in winter, and the blanket shrinks by about a fifth. A lizhnyk was part of a bride's dowry. The weaving joined the national heritage list in 2020.
+**Earliest evidence** — Yavoriv weavers began making patterned blankets in the late 19th and early 20th centuries. Earlier examples had stripes. [1](<https://nz.lviv.ua/archiv/2018-5/6.pdf>)
 
-**Technique.** Thick sheep's wool yarn is woven on a hand loom, then the blanket is beaten for hours by falling water in a wooden tub until it becomes dense and fluffy.
+Yavoriv weavers began making patterned blankets in the late 19th and early 20th centuries. Earlier examples had stripes. [1](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) Fulling for several hours in flowing water thickens the wool and shrinks the blanket. [1](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) [3](<https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html>)
 
-**Colors.** The wool comes in white, gray, brown and black. Patterned blankets add bright dyed colours.
+**Technique** — Thick sheep's wool yarn is woven on a hand loom, then the blanket is beaten for hours by falling water in a wooden tub until it becomes dense and fluffy. [1](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) [2](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>)
 
-**Our composition.** We repeat the stepped wool shapes in a field or set them in a wide band between smaller repeats. [Design reference](<https://nz.lviv.ua/archiv/2018-5/6.pdf>)
+**Use** — Bands of wool form a thick blanket that could be part of a dowry. [1](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) [2](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>)
 
-### Motifs
+**Colours** — Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours. [1](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) [2](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>)
 
-- **Kryvuli (zigzags).** Wide zigzag bands in several colours.
-- **Vichka (little eyes).** Diamonds one inside another.
-- **Kochila (wheels).** Large concentric diamond figures set in a grid.
-- **Klyntsi (wedges).** Toothed triangles along a band.
-- **Skosyky (slants).** Short slanting steps that build a toothed edge.
-
-### Sources
-
-- [О. Никорак. Традиції українського народного ліжникарства в творчості сучасних мистців (Народознавчі зошити, 2018)](<https://nz.lviv.ua/archiv/2018-5/6.pdf>)
-- [Ліжник (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>)
-- [Гуцульські ліжники, які пасують до зимових свят (Ukrinform)](<https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html>)
-- [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf>)
-
-<a id="tavriia"></a>
-
-## Tavriia painting
-
-**Kutsurub, Mykolaiv region** · `tavriia`
-
-In Kutsurub, Liubov Paraniuk painted a bus shelter in the colours of the coast.
-
-**Technique.** On pale walls, painters used brushstrokes to suggest waves, sails and the mesh of a fishing net.
-
-**Colors.** White and misty blue, with a touch of orange in this drawing.
-
-**Our composition.** We build a seascape in bands, with the main figure above three rows of waves. [Design reference](<https://ocnt.com.ua/tavrijskij-rozpis-divo-prichornomorya/>)
+**Our composition** — parallel bands or a repeating field. [1](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) [2](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>)
 
 ### Motifs
 
-- **Matula (fishing net).** A net hangs in a shallow arc above the waves.
-- **Choven (boat).** The hull rides just above the crests.
-- **Khvyli (waves).** Three crests curl towards the shore.
-- **Vitrylo (sail).** Two sails rise on either side of the mast.
-- **Zhuravlyk (crane).** A crane stretches its neck and trails its legs over the water.
-- **Vichka siti (net mesh).** Wide diamonds hang from a line of floats.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/lizhnyk/motifs/01.json) — **Kryvuli (zigzags)** — Wide zigzag bands in several colours. [1](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) [2](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/lizhnyk/motifs/02.json) — **Kryvuli (zigzags)** — Wide zigzag bands in several colours. [1](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) [2](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/lizhnyk/motifs/03.json) — **Kryvuli (zigzags)** — Wide zigzag bands in several colours. [1](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) [2](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/lizhnyk/motifs/04.json) — Unnamed. Two colours alternate in broad zigzag bands. [1](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) [2](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>)
+- [05 · interpretation](../src/ManagedCode.Vizerunok/patterns/lizhnyk/motifs/05.json) — **Vichka (little eyes)** — Lozenges fit one inside another. [1](<https://nz.lviv.ua/archiv/2018-5/6.pdf>)
 
 ### Sources
 
-- [Таврійський розпис: диво Причорномор’я](<https://ocnt.com.ua/tavrijskij-rozpis-divo-prichornomorya/>)
-- [Особливості техніки таврійського розпису на Миколаївщині](<https://suspilne.media/amp/mykolaiv/156581-osoblivosti-tehniki-tavrijskogo-rozpisu-na-mikolaivsini-rozpovidae-majstrina/>)
-- [Національний перелік елементів нематеріальної культурної спадщини України](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1>)
+1. [О. Никорак. Традиції українського народного ліжникарства в творчості сучасних мистців (Народознавчі зошити, 2018)](<https://nz.lviv.ua/archiv/2018-5/6.pdf>) — Regional history and technique
+2. [Ліжник (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA>) — Overview and terminology
+3. [Гуцульські ліжники, які пасують до зимових свят (Ukrinform)](<https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html>) — Local practice and makers
 
 <a id="ikanycha"></a>
 
 ## Ikanycha pysanka
 
-**Mariupol, Donetsk region, Ukraine · Azov Greeks** · `ikanycha`
+[`ikanycha`](../src/ManagedCode.Vizerunok/patterns/ikanycha/pattern.json) · Greek villages around Mariupol, including Malyi Yanisol, Cherdakly and Bohatyr, Donetsk oblast [1](<https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515>) [2](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>)
 
-Mariupol is under Russian occupation. Makers used surviving photographs to recreate eggs from the city’s museum.
+**Earliest evidence** — The Honchar Museum traces the practice to the late 19th century. A museum researcher reports a collection in 1904. The surviving drawings are dated 1928. [1](<https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515>) [2](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>) [3](<https://static.ukrinform.com/photos/2026_04/1775051983-716.jpg>)
 
-**Technique.** Wax covers the lines that should stay white as the egg goes into successively darker dyes.
+According to the museum researcher interviewed by Ukrinform, nearly 500 eggs were collected for the Mariupol gymnasium in 1904. Museum staff recorded designs on cards in 1928. [2](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>) [3](<https://static.ukrinform.com/photos/2026_04/1775051983-716.jpg>) [4](<https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg>) After the loss of the Mariupol collection in 2022, Zoia Stashuk used digitised cards to reconstruct more than a hundred eggs. These drawings follow the cards directly. [1](<https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515>) [2](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>) [3](<https://static.ukrinform.com/photos/2026_04/1775051983-716.jpg>) [4](<https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg>)
 
-**Colors.** White outlines, red and sometimes yellow on black.
+**Technique** — Wax covers the lines that should stay white as the egg goes into successively darker dyes. [1](<https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515>) [2](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>)
 
-**Our composition.** We use chains of ovals to divide the field into bands or to circle a flower. [Design reference](<https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515>)
+**Use** — Plant forms repeat around the egg. The photographs give no individual village for these details. [3](<https://static.ukrinform.com/photos/2026_04/1775051983-716.jpg>) [4](<https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg>) [2](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>)
+
+**Colours** — The cards show pale outlines, red and yellow against a dark ground. [3](<https://static.ukrinform.com/photos/2026_04/1775051983-716.jpg>) [4](<https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg>)
+
+**Our composition** — parallel bands or motifs around a centre. [3](<https://static.ukrinform.com/photos/2026_04/1775051983-716.jpg>) [4](<https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg>)
 
 ### Motifs
 
-- **Kvitka (flower).** Petals of unequal length fan out above a chain.
-- **Peliustky (petals).** Long petals alternate with shorter ones around a ring.
-- **Lantsiuzhok (chain).** Small ovals link up in vertical rows.
-- **Derevtse (little tree).** A flowering tree grows from a trunk of oval links.
-- **Parostky (shoots).** Two shoots rise from the linked trunk towards a flower.
-- **Ovaly (ovals).** Chains of ovals run across the square.
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/ikanycha/motifs/01.json) — Unnamed. Egg record drawing, upper left blossom. [3](<https://static.ukrinform.com/photos/2026_04/1775051983-716.jpg>) [2](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>) · Greek communities of the Azov coast, Donetsk region, individual village unresolved, 1928, record card
+- [02 · transcription](../src/ManagedCode.Vizerunok/patterns/ikanycha/motifs/02.json) — Unnamed. Egg record drawing, upper shoot. [4](<https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg>) [2](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>) · Greek communities of the Azov coast, Donetsk region, individual village unresolved, 1928, record card
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/ikanycha/motifs/03.json) — Unnamed. Egg record drawing, opposed pair. [4](<https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg>) [2](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>) · Greek communities of the Azov coast, Donetsk region, individual village unresolved, 1928, record card
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/ikanycha/motifs/04.json) — Unnamed. Opposed leaves, second card from left. [4](<https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg>) [2](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>) · Greek communities of the Azov coast, Donetsk region, individual village unresolved, 1928, record card
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/ikanycha/motifs/05.json) — Unnamed. Lozenge between opposed flowers on the fourth card. [4](<https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg>) [2](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>) · Greek communities of the Azov coast, Donetsk region, individual village unresolved, 1928, record card
 
 ### Sources
 
-- [Іканича | Маріупольська писанка](<https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515>)
-- [«Іканича» – відроджена писанка маріупольських греків](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>)
-- [Оновлено дату тимчасової окупації Маріуполя](<https://mininfra.gov.ua/news/onovleno-datu-zavershennia-boiovykh-dii-u-mariupoli>)
+1. [Іканича | Маріупольська писанка](<https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515>) — Objects and their decoration
+2. [«Іканича» – відроджена писанка маріупольських греків](<https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html>) — Local practice and makers
+3. [Маріупольський краєзнавчий музей · картка № 126 · Укрінформ](<https://static.ukrinform.com/photos/2026_04/1775051983-716.jpg>) — Photograph of the 1928 sketch record
+4. [Маріупольський краєзнавчий музей · група карток · Укрінформ](<https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg>) — Photograph of the 1928 sketch record
+5. [Писанка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0>) — Further reading
 
 <a id="kryvulka"></a>
 
 ## Lemko bead collar
 
-**Lemko region · Present-day centre in Monastyryska, Ternopil region** · `kryvulka`
+[`kryvulka`](../src/ManagedCode.Vizerunok/patterns/kryvulka/pattern.json) · Eastern Lemko region around Komancza, now Poland. The museum in Monastyryska, Ternopil oblast, preserves examples. [4](<https://nz.lviv.ua/archiv/2024-4/26.pdf#page=3>) [2](<https://lemkovillage.org.ua/>) [3](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=27>)
 
-Lemkos were deported from their homeland. The Lemko Village museum in Monastyryska preserves their heritage.
+**Earliest evidence** — At the turn of the twentieth century linen began to replace horsehair in the collars. [4](<https://nz.lviv.ua/archiv/2024-4/26.pdf#page=3>)
 
-**Technique.** Small beads strung in three bands of different widths form a broad, rounded collar.
+After deportation Lemko communities in Ternopil and Lviv oblasts kept the craft alive. [4](<https://nz.lviv.ua/archiv/2024-4/26.pdf#page=3>) [1](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>) The national inventory added the collar on 5 January 2026 as entry 119. [3](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=27>)
 
-**Colors.** Red stands out against contrasting beads. This drawing pairs it with turquoise and gold.
+**Technique** — Small beads form a broad curved network with a narrow neckband and a decorated lower edge. [4](<https://nz.lviv.ua/archiv/2024-4/26.pdf#page=3>) [1](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>)
 
-**Our composition.** We follow the curve of the collar with successive arcs of beads between two fine strings. [Design reference](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>)
+**Use** — Women wore the curved bead collar at the neck. [4](<https://nz.lviv.ua/archiv/2024-4/26.pdf#page=3>) [1](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>)
+
+**Colours** — Red stands out among the multicoloured beads. [4](<https://nz.lviv.ua/archiv/2024-4/26.pdf#page=3>) [1](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>)
+
+**Our composition** — parallel bands. [4](<https://nz.lviv.ua/archiv/2024-4/26.pdf#page=3>) [1](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>)
 
 ### Motifs
 
-- **Duhy (arcs).** Rows of beads follow the curve of the collar.
-- **Romby (diamonds).** Beads of a different colour trace diamonds.
-- **Zygzag (zigzag).** A broken line winds through the beadwork.
-- **Trykutnyky (triangles).** Rows of beads form triangular points.
-- **Pidvisky (pendants).** Round pendants hang along the outer arc.
-- **Krapky (dots).** Contrasting dots pick out the rows of diamonds.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/kryvulka/motifs/01.json) — Unnamed. Beads of a different colour trace diamonds. [1](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/kryvulka/motifs/02.json) — Unnamed. A broken line winds through the beadwork. [1](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/kryvulka/motifs/03.json) — Unnamed. Rows of beads form triangular points. [1](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/kryvulka/motifs/04.json) — Unnamed. Bead loops or fringes finish the lower edge. [4](<https://nz.lviv.ua/archiv/2024-4/26.pdf#page=3>) [1](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>)
+- [05 · interpretation](../src/ManagedCode.Vizerunok/patterns/kryvulka/motifs/05.json) — Unnamed. Contrasting dots pick out the rows of diamonds. [1](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>)
 
 ### Sources
 
-- [Лемківська кривуля і киселиця з Тернопільщини увійшли до національного переліку НКС](<https://suspilne.media/ternopil/1209124-dva-elementi-lemkivskoi-kulturi-z-ternopilsini-uvijsli-do-nacionalnogo-pereliku/>)
-- [Департамент культури та туризму Тернопільської ОВА. Кривулька](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>)
-- [Музейний комплекс «Лемківське село»](<https://lemkovillage.org.ua/>)
-- [Національний перелік елементів нематеріальної культурної спадщини України](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1>)
+1. [Департамент культури та туризму Тернопільської ОВА. Кривулька](<https://culture.te.gov.ua/media/uploads/%D0%BD%D0%BA%D1%81_%D0%B7_%D0%BA%D1%80%D0%B8%D0%B2%D1%83%D0%BB%D0%B5%D1%8E_%281%29.pdf#page=33>) — Local practice and terminology
+2. [Музейний комплекс «Лемківське село»](<https://lemkovillage.org.ua/>) — Objects and their decoration
+3. [Національний перелік елементів нематеріальної культурної спадщини України](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=27>) — Heritage listing, p. 27 (2026)
+4. [Лемківська «кривулька» («крайча», «криза», «силянка», «королька») До 80-ї річниці початку депортації… 975](<https://nz.lviv.ua/archiv/2024-4/26.pdf#page=3>) — At the turn of the twentieth century linen began to replace horsehair in the collars.
+5. [Ґердан (Wikipedia)](<https://uk.wikipedia.org/wiki/%D2%90%D0%B5%D1%80%D0%B4%D0%B0%D0%BD>) — Further reading
 
 <a id="rizba"></a>
 
 ## Hutsul wood carving
 
-**Yavoriv, Kosiv district, Ivano-Frankivsk region** · `rizba`
+[`rizba`](../src/ManagedCode.Vizerunok/patterns/rizba/pattern.json) · Hutsul region. Yavoriv in Kosiv district was home to the Shkribliak family of carvers. [4](<https://kolomyya.org/museum/wood.htm>) [2](<https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy>)
 
-To lay out a ruzha, a carver draws a circle with a compass and divides it into five, six or eight parts.
+**Earliest evidence** — The museum records 18th-century carved wood from the Kosiv area. [4](<https://kolomyya.org/museum/wood.htm>) [3](<https://nz.lviv.ua/archiv/2018-5/13.pdf>)
 
-**Technique.** Carvers cut triangular notches and fill the spaces between them with close parallel strokes.
+To lay out a ruzha, a carver draws a circle with a compass and divides it into five, six or eight parts. [1](<https://nz.lviv.ua/archiv/2012-1/13.pdf>)
 
-**Colors.** Honey and chestnut tones suggest the lit and shaded faces of a cut.
+**Technique** — Carvers cut triangular notches and fill the spaces between them with close parallel strokes. [1](<https://nz.lviv.ua/archiv/2012-1/13.pdf>)
 
-**Our composition.** We carry the divisions of the compass rosette out into a ring of smaller carved marks. [Design reference](<https://nz.lviv.ua/archiv/2012-1/13.pdf>)
+**Use** — Carvers cut geometric ornaments into wooden utensils. [1](<https://nz.lviv.ua/archiv/2012-1/13.pdf>)
+
+**Colours** — Inlay contrasts woods of different colours. [1](<https://nz.lviv.ua/archiv/2012-1/13.pdf>) [4](<https://kolomyya.org/museum/wood.htm>)
+
+**Our composition** — motifs around a centre. [1](<https://nz.lviv.ua/archiv/2012-1/13.pdf>) [3](<https://nz.lviv.ua/archiv/2018-5/13.pdf>)
 
 ### Motifs
 
-- **Ilchaste pysmo (fine hatching).** Short parallel cuts follow one edge of each tooth.
-- **Ruzha (compass rosette).** Six pointed leaves meet inside a circle.
-- **Vosmypromeneva ruzha (eight-ray rosette).** Light and dark facets divide eight rays.
-- **Drabynky (little ladders).** Short rungs bridge pairs of long lines.
-- **Kruzhechky (drilled rings).** Each diamond holds a small ring.
-- **Zubtsi (teeth).** Rows of triangular cuts enclose small circles.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/rizba/motifs/01.json) — **Ilchaste pysmo (fine hatching)** — Short parallel cuts follow one edge of each tooth. [1](<https://nz.lviv.ua/archiv/2012-1/13.pdf>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/rizba/motifs/02.json) — **Ruzha (rosette)** — A circle divided into five, six or eight leaf-shaped rays. [1](<https://nz.lviv.ua/archiv/2012-1/13.pdf>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/rizba/motifs/03.json) — **Drabynky (little ladders)** — Short rungs bridge pairs of long lines. [1](<https://nz.lviv.ua/archiv/2012-1/13.pdf>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/rizba/motifs/04.json) — **Kruzhechky (little circles)** — Round inlays of a different wood colour. [1](<https://nz.lviv.ua/archiv/2012-1/13.pdf>)
+- [05 · interpretation](../src/ManagedCode.Vizerunok/patterns/rizba/motifs/05.json) — **Zubtsi (teeth)** — A row of triangles, called teeth with heads when topped by circles. [1](<https://nz.lviv.ua/archiv/2012-1/13.pdf>)
 
 ### Sources
 
-- [Дмитро Скільський. Технічні прийоми художньої обробки деревини](<https://nz.lviv.ua/archiv/2012-1/13.pdf>)
-- [Відтепер традиція гуцульського художнього дереворізьблення серед Національного переліку елементів нематеріальної культурної спадщини України](<https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy>)
-- [Національний перелік елементів нематеріальної культурної спадщини України](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1>)
+1. [Дмитро Скільський. Технічні прийоми художньої обробки деревини](<https://nz.lviv.ua/archiv/2012-1/13.pdf>) — Regional history and technique
+2. [Відтепер традиція гуцульського художнього дереворізьблення серед Національного переліку елементів нематеріальної культурної спадщини України](<https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy>) — Local practice and makers
+3. [Ю. Юсипчук · Різьблення та металірство](<https://nz.lviv.ua/archiv/2018-5/13.pdf>) — Carving in the first half of the 19th century
+4. [Музей народного мистецтва Гуцульщини та Покуття · Дерево](<https://kolomyya.org/museum/wood.htm>) — Carved objects from the Kosiv area
+5. [Шкрібляки (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A8%D0%BA%D1%80%D1%96%D0%B1%D0%BB%D1%8F%D0%BA%D0%B8>) — Further reading
 
 <a id="mosiazh"></a>
 
 ## Hutsul brasswork
 
-**Brustury, Kosiv district, Ivano-Frankivsk region** · `mosiazh`
+[`mosiazh`](../src/ManagedCode.Vizerunok/patterns/mosiazh/pattern.json) · Hutsul region, including Richka and Brustury in the Kosiv area, Verkhovyna and Krasnoillia [3](<https://esu.com.ua/article-69400>) [2](<https://zaxid.net/traditsiyu_mosyazhnitstva_gutsulshhini_vnesli_do_nematerialnoyi_kulturnoyi_spadshhini_n1613629>)
 
-Some clasps on Hutsul necklaces measure seven centimetres across.
+**Earliest evidence** — A study of Hutsul metalwork covers necklaces in the first half of the nineteenth century. [4](<https://lib-repo.pnu.edu.ua/bitstream/123456789/15520/1/%E2%84%965%20%D0%AE%D1%81%D0%B8%D0%BF%D1%87%D1%83%D0%BA%20%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BE%D0%B7%D0%BD%D0%B0%D0%B2%D1%87%D1%96%20%D0%B7%D0%BE%D1%88%D0%B8%D1%82%D0%B8.pdf#page=6>)
 
-**Technique.** Metalworkers ornament the two plates of a clasp by chasing or cutting openwork into the metal.
+Some clasps on Hutsul necklaces measure seven centimetres across. [1](<https://ntp.kolomyya.org/museum/publications/05.htm>)
 
-**Colors.** Bright brass against a dark ground in this drawing.
+**Technique** — Metalworkers ornament the two plates of a clasp by chasing or cutting openwork into the metal. [1](<https://ntp.kolomyya.org/museum/publications/05.htm>) [3](<https://esu.com.ua/article-69400>)
 
-**Our composition.** We set the brass disc at the centre and space the smaller punched motifs evenly around it. [Design reference](<https://ntp.kolomyya.org/museum/publications/05.htm>)
+**Use** — Chased designs decorate the two halves of necklace clasps. [1](<https://ntp.kolomyya.org/museum/publications/05.htm>) [3](<https://esu.com.ua/article-69400>)
+
+**Colours** — Brass, later also nickel silver. [3](<https://esu.com.ua/article-69400>)
+
+**Our composition** — motifs around a centre. [1](<https://ntp.kolomyya.org/museum/publications/05.htm>) [3](<https://esu.com.ua/article-69400>)
 
 ### Motifs
 
-- **Kryvulka (zigzag).** A fine zigzag circles the rays.
-- **Chepraha (clasp).** Rays spread across a round clasp plate.
-- **Ruzha (rosette).** Eight points fill the inner circle.
-- **Hrabelky (little rakes).** Three short teeth rise from a crossbar.
-- **Ochkate (ringed dots).** A ring surrounds each raised dot.
-- **Promeni (rays).** Tiny rakes radiate from a central ring.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/mosiazh/motifs/01.json) — **Kryvulka (zigzag)** — In our drawing, a fine zigzag circles the rays. [2](<https://zaxid.net/traditsiyu_mosyazhnitstva_gutsulshhini_vnesli_do_nematerialnoyi_kulturnoyi_spadshhini_n1613629>) [3](<https://esu.com.ua/article-69400>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/mosiazh/motifs/02.json) — **Sontse (sun)** — A wheel with four, six or eight spokes. [1](<https://ntp.kolomyya.org/museum/publications/05.htm>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/mosiazh/motifs/03.json) — **Ruzha (rosette)** — The museum describes a six-armed rosette. Our version has eight rays. [1](<https://ntp.kolomyya.org/museum/publications/05.htm>) [2](<https://zaxid.net/traditsiyu_mosyazhnitstva_gutsulshhini_vnesli_do_nematerialnoyi_kulturnoyi_spadshhini_n1613629>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/mosiazh/motifs/04.json) — **Hrabelky (little rakes)** — In our drawing, three short teeth rise from a crossbar. [2](<https://zaxid.net/traditsiyu_mosyazhnitstva_gutsulshhini_vnesli_do_nematerialnoyi_kulturnoyi_spadshhini_n1613629>) [3](<https://esu.com.ua/article-69400>)
+- [05 · interpretation](../src/ManagedCode.Vizerunok/patterns/mosiazh/motifs/05.json) — **Ochkate (ringed dots)** — In our drawing, a ring surrounds each raised dot. [2](<https://zaxid.net/traditsiyu_mosyazhnitstva_gutsulshhini_vnesli_do_nematerialnoyi_kulturnoyi_spadshhini_n1613629>) [3](<https://esu.com.ua/article-69400>)
 
 ### Sources
 
-- [Гуцульські прикраси. Коломийський музей народного мистецтва Гуцульщини і Покуття](<https://ntp.kolomyya.org/museum/publications/05.htm>)
-- [Традицію мосяжництва Гуцульщини внесли до нематеріальної культурної спадщини](<https://zaxid.net/traditsiyu_mosyazhnitstva_gutsulshhini_vnesli_do_nematerialnoyi_kulturnoyi_spadshhini_n1613629>)
-- [Мосяжництво. Енциклопедія Сучасної України](<https://esu.com.ua/article-69400>)
+1. [Гуцульські прикраси. Коломийський музей народного мистецтва Гуцульщини і Покуття](<https://ntp.kolomyya.org/museum/publications/05.htm>) — Objects and their decoration
+2. [Традицію мосяжництва Гуцульщини внесли до нематеріальної культурної спадщини](<https://zaxid.net/traditsiyu_mosyazhnitstva_gutsulshhini_vnesli_do_nematerialnoyi_kulturnoyi_spadshhini_n1613629>) — Local practice and makers
+3. [Мосяжництво. Енциклопедія Сучасної України](<https://esu.com.ua/article-69400>) — Regional history and technique
+4. [Різьблення та металірство на Гуцульщині у першій половині ХІХ століття](<https://lib-repo.pnu.edu.ua/bitstream/123456789/15520/1/%E2%84%965%20%D0%AE%D1%81%D0%B8%D0%BF%D1%87%D1%83%D0%BA%20%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BE%D0%B7%D0%BD%D0%B0%D0%B2%D1%87%D1%96%20%D0%B7%D0%BE%D1%88%D0%B8%D1%82%D0%B8.pdf#page=6>) — A study of Hutsul metalwork covers necklaces in the first half of the nineteenth century.
+5. [Мосяжництво (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%8F%D0%B6%D0%BD%D0%B8%D1%86%D1%82%D0%B2%D0%BE>) — Further reading
 
 <a id="plakhta"></a>
 
-## Plakhta weaving
+## Plakhty of Chernihiv region
 
-**Dihtiari, Chernihiv region** · `plakhta`
+[`plakhta`](../src/ManagedCode.Vizerunok/patterns/plakhta/pattern.json) · Chernihiv oblast, Left Bank Ukraine [1](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>)
 
-Weavers in Dihtiari made checked plakhtas for choirs and dance groups.
+**Earliest evidence** — The Chernihiv Historical Museum holds a late 18th-century plakhta from the Tarnovsky collection, I-122. [1](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>)
 
-**Technique.** Coloured warp and weft bands cross to form checks. Weavers fill the checks with small geometric motifs.
+The oldest example in the Chernihiv collection dates to the late 18th century. [1](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>) Women wore plakhty throughout Chernihiv region. In the 20th century the Dihtiari cooperative wove them for choirs and dance groups. [1](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>) [2](<https://www.museum-ukraine.info/?p=11557>)
 
-**Colors.** Raspberry grounds occur in central Chernihiv region. Here they alternate with indigo and ochre.
+**Technique** — Coloured warp and weft bands cross to form checks. Weavers fill the checks with small geometric motifs. [1](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>)
 
-**Our composition.** We turn each woven check into one cell and alternate the grounds in a checkerboard. [Design reference](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>)
+**Use** — Weavers fill checks with motifs on a wrap worn at the waist. [1](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>)
+
+**Colours** — On I-122 white cotton, mustard silk and red wool stand out against blue. [1](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>)
+
+**Our composition** — a repeating field. [1](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>)
 
 ### Motifs
 
-- **Rozetka (rosette).** A flower fits inside a single check.
-- **Chotyrychastynnyi romb (four-part diamond).** Four small diamonds make a larger one.
-- **Zirka (star).** Each star has eight long points and a tiny diamond at its centre.
-- **Kartky (checks).** Thin stripes divide the cloth into squares.
-- **Promeni (rays).** Six rays point towards the edges of a check.
-- **Peliustky (petals).** Eight petals surround a tiny diamond.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/plakhta/motifs/01.json) — **Rozetka (rosette)** — A flower fits inside a single check. [1](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/plakhta/motifs/02.json) — **Chotyrychastynnyi romb (four-part diamond)** — Four small diamonds make a larger one. [1](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/plakhta/motifs/03.json) — **Zirka (star)** — Each star has eight long points and a tiny diamond at its centre. [1](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/plakhta/motifs/04.json) — **Kartky (checks)** — Thin stripes divide the cloth into squares. [1](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>)
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/plakhta/motifs/05.json) — Unnamed. Full plakhta, four white float groups. [3](<https://honchar.org.ua/collections/detail/2812>) · Makyshyn, Chernihiv district and oblast, Eastern Polissia, late 19th century
 
 ### Sources
 
-- [Віра Зайченко. Плахти Чернігівського історичного музею імені В. В. Тарновського](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>)
-- [Плахти Чернігівського історичного музею імені В. В. Тарновського](<https://www.museum-ukraine.info/?p=11557>)
-- [Художній текстиль. М. Сеник](<https://kc.cnu.edu.ua/wp-content/uploads/sites/18/2018/04/%D1%81%D0%BF%D0%B5%D1%86%D1%96%D0%B0%D0%BB%D1%96%D0%B7%D0%B0%D1%86%D1%96%D1%8F-1-%D0%BA%D1%83%D1%80%D1%81-%D0%A1%D0%95%D0%9D%D0%98%D0%9A.pdf#page=23>)
+1. [Віра Зайченко. Плахти Чернігівського історичного музею імені В. В. Тарновського](<https://choim.org/wp-content/uploads/2017/01/%D0%A1%D0%BA%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D1%86%D1%8F-%E2%84%96-11.pdf#page=13>) — Objects and their decoration
+2. [Плахти Чернігівського історичного музею імені В. В. Тарновського](<https://www.museum-ukraine.info/?p=11557>) — Local practice and makers
+3. [Музей Івана Гончара · Ivan Honchar Museum · КН-1030](<https://honchar.org.ua/collections/detail/2812>) — Full plakhta, four white float groups
+4. [Плахта (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B0%D1%85%D1%82%D0%B0>) — Further reading
 
 <a id="kots"></a>
 
 ## Kharkiv kots carpets
 
-**Kharkiv** · `kots`
+[`kots`](../src/ManagedCode.Vizerunok/patterns/kots/pattern.json) · Kharkiv, Valky and Koviahy, Kharkiv oblast [1](<https://museum.kh.ua/doslidzhennia/publikatsii/481/>) [3](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=29>)
 
-On a horse blanket in the Kharkiv History Museum, the weaver formed part of the pattern by leaving patches without pile.
+**Earliest evidence** — The Kharkiv museum records the trade in the 18th century. Pavliuk illustrates surviving 19th-century rugs. [1](<https://museum.kh.ua/doslidzhennia/publikatsii/481/>) [4](<https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf>)
 
-**Technique.** Weavers tie long tufts of wool in rows and separate the rows with bands of plain weave.
+The trade had declined by 1902. The museum preserves three rugs. On the horse blanket, bare areas between tufts form part of the design, according to the Nakypilo interview. [1](<https://museum.kh.ua/doslidzhennia/publikatsii/481/>) [2](<https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/>) [4](<https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf>) The revival draws on these examples. The national inventory records the safeguarding practice. [3](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=29>) [2](<https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/>)
 
-**Colors.** Blue, red and green against cream in this drawing.
+**Technique** — Weavers tie long tufts of wool in rows and separate the rows with bands of plain weave. [1](<https://museum.kh.ua/doslidzhennia/publikatsii/481/>)
 
-**Our composition.** We repeat a diamond at a fixed interval so neighbouring corners form a second lattice. [Design reference](<https://museum.kh.ua/academic/publications.html?n=481>)
+**Use** — Areas with and without pile form a design on a horse blanket. [4](<https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf>) [2](<https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/>)
 
-### Motifs
+**Colours** — The museum describes blue, red, white and green wool. [1](<https://museum.kh.ua/doslidzhennia/publikatsii/481/>)
 
-- **Sitka (lattice).** Wide diagonal bands frame a circle.
-- **Romb (diamond).** A small diamond sits inside a larger one.
-- **Kuty (angles).** Two points face up and down inside a diamond.
-- **Kolo (circle).** A disc fills the gap where the bands meet.
-- **Zubtsi (points).** Two points face the sides of the square.
-- **Pivkola (semicircles).** Half circles meet the edges of the lattice.
-
-### Sources
-
-- [Розвиток коцарства на Харківщині. Харківський історичний музей](<https://museum.kh.ua/academic/publications.html?n=481>)
-- [Відновити забуте: традиційне харківське коцарство](<https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/>)
-
-<a id="panianky"></a>
-
-## Sloboda gingerbread
-
-**Kotelva, Poltava region** · `panianky`
-
-In Kotelva, bakers tint Christmas gingerbread pink with beet juice.
-
-**Technique.** Bakers cut out figures with tin cutters and pipe curls of icing. The rooster and star come from the Kharkiv region.
-
-**Colors.** Pink dough and white icing, with touches of yellow and blue in this drawing.
-
-**Our composition.** We give one iced figure the centre and repeat smaller figures around it as a frame. [Design reference](<https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/>)
+**Our composition** — a repeating field. [4](<https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf>) [1](<https://museum.kh.ua/doslidzhennia/publikatsii/481/>)
 
 ### Motifs
 
-- **Zavytky (curls).** Five icing curls circle the centre.
-- **Zirka (star).** Icing follows the points of the star.
-- **Panianka (lady).** Two curls decorate a wide skirt.
-- **Konyk (little horse).** A curl sits below the horse’s raised head.
-- **Spirali (spirals).** Six spirals turn in a ring.
-- **Pivnyk (rooster).** The tail feathers echo the curve of the wing.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/kots/motifs/01.json) — **Rombova sitka (diamond lattice)** — Our version of a lattice of diamonds. [4](<https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf>) [1](<https://museum.kh.ua/doslidzhennia/publikatsii/481/>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/kots/motifs/02.json) — **Romb (diamond)** — A small diamond sits inside a larger one. [1](<https://museum.kh.ua/doslidzhennia/publikatsii/481/>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/kots/motifs/03.json) — **Kaima (border)** — Our border follows the lozenge grid. [4](<https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf>) [1](<https://museum.kh.ua/doslidzhennia/publikatsii/481/>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/kots/motifs/04.json) — Unnamed. Circle after Babenko’s description as reported by Nakypilo. [2](<https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/>) [4](<https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf>)
+- [05 · interpretation](../src/ManagedCode.Vizerunok/patterns/kots/motifs/05.json) — Unnamed. Semicircles after Babenko’s description as reported by Nakypilo. [2](<https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/>) [4](<https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf>)
 
 ### Sources
 
-- [Традицію випікання різдвяних пряників на Слобожанщині внесли до Національного переліку нематеріальної спадщини України](<https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/>)
-- [Полтавські «панянки» — у Національному переліку нематеріальної культурної спадщини](<https://np.pl.ua/2025/07/21/poltavski-panianky-u-natsionalnomu-pereliku-nematerialnoi-kulturnoi-spadshchyny/>)
-- [Національний перелік елементів нематеріальної культурної спадщини України](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1>)
+1. [Розвиток коцарства на Харківщині. Харківський історичний музей](<https://museum.kh.ua/doslidzhennia/publikatsii/481/>) — Objects and their decoration
+2. [Відновити забуте: традиційне харківське коцарство](<https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/>) — Local practice and makers
+3. [Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=29>) — Heritage listing, p. 29 (2024)
+4. [Павлюк · Харківське коцарство](<https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf>) — Historic pile rugs, illustrations on pp. 5–7 of PDF
+5. [Коц (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%86>) — Further reading
 
 <a id="bereg"></a>
 
-## Bereg weaving
+## Bereg weaving and cross-stitch
 
-**Velyki Berehy, Zakarpattia · Hungarian community** · `bereg`
+[`bereg`](../src/ManagedCode.Vizerunok/patterns/bereg/pattern.json) · Hungarian communities of historic Bereg in Zakarpattia. Velyki Berehy is a modern teaching centre. [1](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>) [2](<https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32>) [3](<https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/>)
 
-A weaving museum opened inside the school in Velyki Berehy in 1992.
+**Earliest evidence** — The Polonyi Museum in Berehove preserves two embroidered men’s aprons from Velyka Dobron, early 20th century. The museum dates the spread of red and black in Bereg embroidery to the 19th and 20th centuries. [1](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>)
 
-**Technique.** Weavers pick out patterns in bands. Some of the same plant motifs also appear in cross-stitch.
+The regional association describes red and blue or red and black embroidery on towels and tablecloths before the 1930s. The Velyki Berehy school museum opened in 1992. [3](<https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/>) [2](<https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32>)
 
-**Colors.** Red and blue on white in this design.
+**Technique** — Weavers pick out patterns in bands. Some of the same plant motifs also appear in cross-stitch. [1](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>)
 
-**Our composition.** We arrange the woven plants in bands or pair them on either side of a central stem. [Design reference](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>)
+**Use** — Weavers pick out bands of plant motifs on cloth. [1](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>)
 
-### Motifs
+**Colours** — Red and blue are the oldest pairing reported by the museum. Red and black spread in the 19th and 20th centuries. [1](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>)
 
-- **Tiulpan (tulip).** Three stepped petals rise above two leaves.
-- **Hvozdyka (carnation).** The flower has a broad, notched crown.
-- **Zholud (acorn).** A broad cap sits on a tapered nut.
-- **Dubovyi lystok (oak leaf).** The lobes of the leaf spread out in pairs.
-- **Buton tiulpana (tulip bud).** A small diamond opens in the bud.
-- **Hranat (pomegranate).** A little crown tops the rounded fruit.
-
-### Sources
-
-- [The Katalin Polónyi Museum of Textiles and the Bereg woven products](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>)
-- [Дослідження туристичних ресурсів Великоберезької ОТГ (Берегівський район)](<https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32>)
-- [Beregi szőttes és nagyberegi szőttesmúzeum](<https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/>)
-
-<a id="gagauz"></a>
-
-## Gagauz carpets
-
-**Vynohradivka, Odesa region · Budjak, Ukraine** · `gagauz`
-
-In the Gagauz tradition of the Budjak, a dowry carpet could bear the names of the couple.
-
-**Technique.** Gagauz weavers work in wool, arranging bouquets in rows and framing them with flowers and leaves.
-
-**Colors.** This drawing sets pink and red roses against a black ground.
-
-**Our composition.** We draw a medallion in the carpet field and repeat small motifs along all four edges. [Design reference](<https://dspace.onu.edu.ua/server/api/core/bitstreams/378621ba-8a80-471f-abd7-b8a786dba36d/content>)
+**Our composition** — pairs along an axis or parallel bands. [1](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>) [3](<https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/>)
 
 ### Motifs
 
-- **Buket (bouquet).** Three roses share a branching stem.
-- **Olen (deer).** A deer with branching antlers lifts one hoof.
-- **Vinok (wreath).** Roses form a ring around an open centre.
-- **Troianda (rose).** A stepped rose fills a square between four leaves.
-- **Hostri lystky (pointed leaves).** Leaves taper to points around a bouquet.
-- **Obliamivka (border).** Four leaves mark the corners around a rose.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/bereg/motifs/01.json) — **Tiulpan (tulip)** — Three stepped petals rise above two leaves. [3](<https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/>) [2](<https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32>) [1](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/bereg/motifs/02.json) — **Hvozdyka (carnation)** — The flower has a broad, notched crown. [3](<https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/>) [2](<https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32>) [1](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/bereg/motifs/03.json) — **Zholud (acorn)** — A broad cap sits on a tapered nut. [3](<https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/>) [2](<https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32>) [1](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/bereg/motifs/04.json) — **Dubovyi lystok (oak leaf)** — The lobes of the leaf spread out in pairs. [3](<https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/>) [2](<https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32>) [1](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>)
+- [05 · interpretation](../src/ManagedCode.Vizerunok/patterns/bereg/motifs/05.json) — **Hranat (pomegranate)** — A little crown tops the rounded fruit. [3](<https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/>) [2](<https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32>) [1](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>)
 
 ### Sources
 
-- [І. Борлак, А. Стрельцова. Ткацькі вироби гагаузів: орнаментика та функціональне призначення](<https://dspace.onu.edu.ua/server/api/core/bitstreams/378621ba-8a80-471f-abd7-b8a786dba36d/content>)
-- [«Ми — християни тюркського походження»: як у Виноградівці бережуть спадщину гагаузів](<https://thegard.city/articles/486370/hto-taki-gagauzi-z-odeschini>)
+1. [The Katalin Polónyi Museum of Textiles and the Bereg woven products](<https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/>) — Objects and their decoration
+2. [Дослідження туристичних ресурсів Великоберезької ОТГ (Берегівський район)](<https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32>) — Regional history and technique
+3. [Beregi szőttes és nagyberegi szőttesmúzeum](<https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/>) — Local practice and terminology
+4. [Bereg cross stitch](<https://en.wikipedia.org/wiki/Bereg_cross_stitch>) — Further reading
 
 <a id="vybiika"></a>
 
 ## Vybiika block printing
 
-**Drohobych and Sambir, Lviv region** · `vybiika`
+[`vybiika`](../src/ManagedCode.Vizerunok/patterns/vybiika/pattern.json) · Boiko region and foothills, around Staryi Sambir, Sambir and Drohobych, Lviv oblast [1](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
 
-Printers added tiny nails and pieces of wire to wooden blocks to make dots.
+**Earliest evidence** — Boliuk describes late 19th-century printing blocks from Halivka. [1](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
 
-**Technique.** Carved blocks transfer a repeating pattern to cloth. The motif names here come from western Ukraine. The Chernihiv collection offers a comparison.
+Ivan Franko recorded the names of the designs in 1904. [1](<https://nz.lviv.ua/archiv/2020-4/11.pdf>) A museum collection also documents printed skirts in the early 20th century. [3](<https://www.ifkm.if.ua/page237.html>)
 
-**Colors.** This design uses indigo or black ink on linen, sometimes both.
+**Technique** — Carved blocks transfer a repeating pattern to cloth. The motif names here come from western Ukraine. The Chernihiv collection offers a comparison. [1](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
 
-**Our composition.** We shift every other row of block prints by half a cell to carry the pattern across the cloth. [Design reference](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
+**Use** — Printers repeat a block across cloth for garments. [1](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
 
-### Motifs
+**Colours** — Dark blue or black paint on linen, sometimes both. [1](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
 
-- **Barvinkania (flower).** Eight petals surround the centre.
-- **Dziabkania (dots).** Larger and smaller dots repeat in rows.
-- **Duhanystyi (stripes).** Thin stripes run beside heavier lines.
-- **Ustrikania (small motifs in strips).** Tiny diamonds line up in narrow strips.
-- **Haluzania (branch).** Leaves follow a curving branch.
-- **Barvinkania na shist peliustok (six-petalled flower).** Six petals open around a ring.
-
-### Sources
-
-- [Олег Болюк. Кліше для вибійки Західної України: типи форм, види різьби, мотиви декору](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
-- [Вибійка Чернігівського історичного музею імені В. В. Тарновського](<https://www.museum-ukraine.info/?p=11359>)
-
-<a id="kobolchyn"></a>
-
-## Kobolchyn smoked pottery
-
-**Kobolchyn, Chernivtsi region** · `kobolchyn`
-
-Potters rolled a tiny toothed wheel inside mixing bowls to draw fine spirals.
-
-**Technique.** One smoked jug in the Lviv collection has crossed four-row bands, circles in the gaps and a zigzag above them.
-
-**Colors.** Silvery grey marks on near-black clay in this drawing.
-
-**Our composition.** We bring the impressed marks of a smoked vessel onto a flat disc in concentric rings. [Design reference](<https://irbis-nbuv.gov.ua/cgi-bin/irbis_nbuv/cgiirbis_64.exe?C21COM=2&I21DBN=UJRN&IMAGE_FILE_DOWNLOAD=1&Image_file_name=PDF%2Fhjyfcnui_2018_1.pdf&P21DBN=UJRN&Z21ID=#page=58>)
+**Our composition** — a repeating field. [1](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
 
 ### Motifs
 
-- **Spiral (spiral).** Short marks turn twice around the centre.
-- **Kola (circles).** Rings fill the gaps between crossing bands.
-- **Kryvulka (zigzag).** A fine zigzag runs beside a row of marks.
-- **Rysky (short marks).** Three turns of small impressions form a spiral.
-- **Perekhreshcheni smuhy (crossed bands).** Each diagonal has four rows of dots.
-- **Zubchyky (little teeth).** A vertical zigzag follows the dotted bands.
+- [01 · interpretation](../src/ManagedCode.Vizerunok/patterns/vybiika/motifs/01.json) — **Barvinkania (flower)** — Eight petals surround the centre. [1](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
+- [02 · interpretation](../src/ManagedCode.Vizerunok/patterns/vybiika/motifs/02.json) — **Dziabkania (dots)** — Larger and smaller dots repeat in rows. [1](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
+- [03 · interpretation](../src/ManagedCode.Vizerunok/patterns/vybiika/motifs/03.json) — **Duhanystyi (stripes)** — Thin stripes run beside heavier lines. [1](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
+- [04 · interpretation](../src/ManagedCode.Vizerunok/patterns/vybiika/motifs/04.json) — **Ustrikania (small motifs in strips)** — Tiny diamonds line up in narrow strips. [1](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
+- [05 · interpretation](../src/ManagedCode.Vizerunok/patterns/vybiika/motifs/05.json) — **Haluzania (branch)** — Leaves follow a curving branch. [1](<https://nz.lviv.ua/archiv/2020-4/11.pdf>)
 
 ### Sources
 
-- [Н. Боренько. Традиційна кераміка Буковини XIX–XX ст. Історичний і культурний аспекти, с. 58](<https://irbis-nbuv.gov.ua/cgi-bin/irbis_nbuv/cgiirbis_64.exe?C21COM=2&I21DBN=UJRN&IMAGE_FILE_DOWNLOAD=1&Image_file_name=PDF%2Fhjyfcnui_2018_1.pdf&P21DBN=UJRN&Z21ID=#page=58>)
-- [Гончарство у Коболчині зникає? Що подивитися у музеї майстра Івана Гончара на Буковині](<https://suspilne.media/chernivtsi/1399564-vid-257-majstriv-do-dvoh-na-bukovini-goncar-zberigae-remeslo-ake-u-seli-znikae/>)
-- [Національний перелік елементів нематеріальної культурної спадщини України](<https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1>)
+1. [Олег Болюк. Кліше для вибійки Західної України: типи форм, види різьби, мотиви декору](<https://nz.lviv.ua/archiv/2020-4/11.pdf>) — Regional history and technique
+2. [Вибійка тканини (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D0%B1%D1%96%D0%B9%D0%BA%D0%B0_%D1%82%D0%BA%D0%B0%D0%BD%D0%B8%D0%BD%D0%B8>) — Further reading
+3. [Стародавнє мистецтво вибійки. Бойківські вибійкові спідниц з фондової збірки Івано-Франківського краєзнавчого музею](<https://www.ifkm.if.ua/page237.html>) — The museum describes printed skirts from the early twentieth century.
 
-## Further reading
+<a id="hirsivka"></a>
 
-### World Vyshyvanka Day
+## Azov Bulgarian silk towels
 
-- [Всесвітній день вишиванки (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%92%D1%81%D0%B5%D1%81%D0%B2%D1%96%D1%82%D0%BD%D1%96%D0%B9_%D0%B4%D0%B5%D0%BD%D1%8C_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%BA%D0%B8>)
-- [Vyshyvanka Day (Wikipedia)](<https://en.wikipedia.org/wiki/Vyshyvanka_Day>)
+[`hirsivka`](../src/ManagedCode.Vizerunok/patterns/hirsivka/pattern.json) · Hirsivka, Zaporizhzhia oblast, where the museum acquired the towels [2](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>) [3](<https://insula.in.ua/wp-content/uploads/2019/08/%D0%97%D0%B0%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B0-%D0%A5%D0%BE%D1%80%D1%82%D0%B8%D1%86%D1%8F.-2018..pdf11.pdf#page=180>)
 
-### Pysanka making
+**Earliest evidence** — Chaika dates the four silk pishkiri to the late 19th and early 20th centuries. [2](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>)
 
-- [Pysanka, Ukrainian tradition and art of decorating eggs (UNESCO ICH)](<https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134>)
-- [Українська нематеріальна культурна спадщина у міжнародних списках ЮНЕСКО (Ministry of Culture of Ukraine, 12.12.2024)](<https://mcsc.gov.ua/wp-content/uploads/2024/12/ukrayinska_nks_u_mizhnarodnyh_spyskah_yunesko_12.12.24.pdf>)
+In June 1981 the regional museum bought four towels in Hirsivka. Their weaving locations are unknown. [2](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>)
 
-### Ornament at Mizyn
+**Technique** — Homespun silk with drawn threads, embroidery and handmade lace. [2](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>)
 
-- [Мізинська стоянка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D0%B7%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BA%D0%B0>)
-- [Mizyn archeological site (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CM%5CI%5CMizynarcheologicalsite.htm>)
-- [Rhombus in the ancient Eastern European culture: the thread of millennia or independent multiplication? (A. Chubur, abstract, CEEOL)](<https://ceeol.com/search/article-detail?id=271175>)
-- [Ice Age carvers used mammoth tusk patterns to create unique art (University of York, EurekAlert, 2026)](<https://www.eurekalert.org/news-releases/1144102>)
-- [Ornament (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm>)
+**Use** — Bulgarian households hung decorative towels on walls and at windows. [2](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>)
+
+**Colours** — Cream silk and brownish ends on Etn-460, white and yellow silk on Etn-461. [2](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>)
+
+**Our composition** — parallel bands or a central medallion and border. [2](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>)
+
+### Motifs
+
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/hirsivka/motifs/01.json) — Unnamed. Dragon in the centre of the towel. [2](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>) · Hirsivka, acquisition only, Late 19th to early 20th century
+- [02 · transcription](../src/ManagedCode.Vizerunok/patterns/hirsivka/motifs/02.json) — Unnamed. Folded wing, left of the neck. [2](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>) · Hirsivka, acquisition only, Late 19th to early 20th century
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/hirsivka/motifs/03.json) — Unnamed. Crossing of the yellow stripes above the dragon. [2](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>) · Hirsivka, acquisition only, Late 19th to early 20th century
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/hirsivka/motifs/04.json) — Unnamed. Dark stepped corner on the right towel. [2](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>) · Hirsivka, acquisition only, Late 19th to early 20th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/hirsivka/motifs/05.json) — Unnamed. Small angular unit at the left edge. [2](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>) · Hirsivka, acquisition only, Late 19th to early 20th century
+
+### Sources
+
+1. [Рушник (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA>) — Further reading
+2. [Побутові речі болгарського населення Приазов’я в експозиції ЗОКМ](<https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18>) — Museum Bulletin 19, pp. 18–20, fig. 1. Silk towels Etn-459–462.
+3. [A. Budnikova · Khortytsia, printed p. 182](<https://insula.in.ua/wp-content/uploads/2019/08/%D0%97%D0%B0%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B0-%D0%A5%D0%BE%D1%80%D1%82%D0%B8%D1%86%D1%8F.-2018..pdf11.pdf#page=180>) — Other textiles of the Bulgarian community, apron Tsh-590
+
+<a id="holovanivsk"></a>
+
+## Bird motifs of Holovanivsk district
+
+[`holovanivsk`](../src/ManagedCode.Vizerunok/patterns/holovanivsk/pattern.json) · Holovanivsk district, Kirovohrad oblast, village unknown [2](<https://honchar.org.ua/collections/detail/3603>)
+
+**Earliest evidence** — The museum assigns shirt KN-21619 to the first half of the 20th century. [2](<https://honchar.org.ua/collections/detail/3603>)
+
+The museum identifies the district of manufacture. The record leaves the village and maker unknown. [2](<https://honchar.org.ua/collections/detail/3603>)
+
+**Technique** — The record lists cross-stitch, verkhoplut and embroidery over gathers. [2](<https://honchar.org.ua/collections/detail/3603>)
+
+**Use** — Paired birds occupy the shoulders. Small flowers line the collar. [2](<https://honchar.org.ua/collections/detail/3603>)
+
+**Colours** — Red flowers and dark outlines on pale cloth. [2](<https://honchar.org.ua/collections/detail/3603>) [3](<https://babayelka.kr.ua/news/82-traditsiini-vishiti-sorochki-kirovohradschini-istoriia-ta-elementi>)
+
+**Our composition** — parallel bands or a repeating field. [2](<https://honchar.org.ua/collections/detail/3603>)
+
+### Motifs
+
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/holovanivsk/motifs/01.json) — Unnamed. Bird facing right. [2](<https://honchar.org.ua/collections/detail/3603>) · Holovanivsk district, Kirovohrad oblast, village unknown, First half of the 20th century
+- [02 · transcription](../src/ManagedCode.Vizerunok/patterns/holovanivsk/motifs/02.json) — Unnamed. Red wing within the dark outline. [2](<https://honchar.org.ua/collections/detail/3603>) · Holovanivsk district, Kirovohrad oblast, village unknown, First half of the 20th century
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/holovanivsk/motifs/03.json) — Unnamed. Sloping tail feathers. [2](<https://honchar.org.ua/collections/detail/3603>) · Holovanivsk district, Kirovohrad oblast, village unknown, First half of the 20th century
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/holovanivsk/motifs/04.json) — Unnamed. Flower between two leaves. [2](<https://honchar.org.ua/collections/detail/3603>) · Holovanivsk district, Kirovohrad oblast, village unknown, First half of the 20th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/holovanivsk/motifs/05.json) — Unnamed. Upright bud between the birds. [2](<https://honchar.org.ua/collections/detail/3603>) · Holovanivsk district, Kirovohrad oblast, village unknown, First half of the 20th century
+
+### Sources
+
+1. [Українська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
+2. [Музей Івана Гончара · КН-21619](<https://honchar.org.ua/collections/detail/3603>) — Place of creation, stitches, collar and shoulders
+3. [Baba Yelka · Tsvitne field account](<https://babayelka.kr.ua/news/82-traditsiini-vishiti-sorochki-kirovohradschini-istoriia-ta-elementi>) — Regional field survey, embroidery in red and black
+
+<a id="hutsul-pysanka"></a>
+
+## Hutsul pysanky of the Kosiv area
+
+[`hutsul-pysanka`](../src/ManagedCode.Vizerunok/patterns/hutsul-pysanka/pattern.json) · Moskalivka and Pistyn, historic Kosiv county, Ivano-Frankivsk oblast [2](<https://www.pysanka.org.ua/pysanka/p-238.html>) [3](<https://www.pysanka.org.ua/pysanka/p-049.html>) [4](<https://www.pysanka.org.ua/pysanka/p-060.html>)
+
+**Earliest evidence** — The museum dates the Moskalivka egg EP 54762 to 1890. [2](<https://www.pysanka.org.ua/pysanka/p-238.html>)
+
+The 1911 egg is recorded only to Kosiv county. The wedge designs on plate XVIII of Kulzhynskyi’s 1899 catalogue come from Podillia and are excluded here. [4](<https://www.pysanka.org.ua/pysanka/p-060.html>) [5](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208>)
+
+**Technique** — Wax lines made with a stylus reserve successive colours. [2](<https://www.pysanka.org.ua/pysanka/p-238.html>) [3](<https://www.pysanka.org.ua/pysanka/p-049.html>) [6](<https://nz.lviv.ua/archiv/2024-5/24.pdf#page=20>)
+
+**Use** — The bands cross on the egg from Moskalivka. On the Pistyn egg triangles fill the space between bands. [2](<https://www.pysanka.org.ua/pysanka/p-238.html>) [3](<https://www.pysanka.org.ua/pysanka/p-049.html>) [6](<https://nz.lviv.ua/archiv/2024-5/24.pdf#page=20>)
+
+**Colours** — Light lines, yellow and green on a reddish ground in the Pistyn example. [2](<https://www.pysanka.org.ua/pysanka/p-238.html>) [3](<https://www.pysanka.org.ua/pysanka/p-049.html>) [6](<https://nz.lviv.ua/archiv/2024-5/24.pdf#page=20>)
+
+**Our composition** — motifs around a centre or parallel bands. [2](<https://www.pysanka.org.ua/pysanka/p-238.html>) [3](<https://www.pysanka.org.ua/pysanka/p-049.html>) [4](<https://www.pysanka.org.ua/pysanka/p-060.html>)
+
+### Motifs
+
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/hutsul-pysanka/motifs/01.json) — Unnamed. Pysanka, crossing of bands. [2](<https://www.pysanka.org.ua/pysanka/p-238.html>) · Moskalivka, Kosiv county, Ivano-Frankivsk oblast, Hutsul region, 1890 CE
+- [02 · transcription](../src/ManagedCode.Vizerunok/patterns/hutsul-pysanka/motifs/02.json) — Unnamed. Pysanka, field between bands. [3](<https://www.pysanka.org.ua/pysanka/p-049.html>) · Pistyn, Kosiv county, Ivano-Frankivsk oblast, Hutsul region, first third of 20th century
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/hutsul-pysanka/motifs/03.json) — Unnamed. Pysanka, eight sectors. [4](<https://www.pysanka.org.ua/pysanka/p-060.html>) · Kosiv county, Ivano-Frankivsk oblast, Hutsul region, 1911 CE
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/hutsul-pysanka/motifs/04.json) — Unnamed. Cross above the triangular fields. [3](<https://www.pysanka.org.ua/pysanka/p-049.html>) · Pistyn, Kosiv county, Ivano-Frankivsk oblast, Hutsul region, first third of 20th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/hutsul-pysanka/motifs/05.json) — Unnamed. Crosshatching beside the triangles. [3](<https://www.pysanka.org.ua/pysanka/p-049.html>) · Pistyn, Kosiv county, Ivano-Frankivsk oblast, Hutsul region, first third of 20th century
+
+### Sources
+
+1. [Гуцульська писанка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0>) — Further reading
+2. [МЕХП НАН України · Lviv · ЕП 54762](<https://www.pysanka.org.ua/pysanka/p-238.html>) — Pysanka, crossing of bands
+3. [МЕХП НАН України · Lviv · ЕП 57176](<https://www.pysanka.org.ua/pysanka/p-049.html>) — Pysanka, field between bands
+4. [МЕХП НАН України · Lviv · ЕП 57849](<https://www.pysanka.org.ua/pysanka/p-060.html>) — Pysanka, eight sectors
+5. [С. Кульжинський · Описание коллекции народных писанок](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208>) — Plate 18, Podillia comparison only
+6. [Г. Івашків · Народознавчі зошити 5](<https://nz.lviv.ua/archiv/2024-5/24.pdf#page=20>) — Pysanky from Pistyn
+
+<a id="kozatska"></a>
+
+## Shirtfront from Kozatska Sloboda
+
+[`kozatska`](../src/ManagedCode.Vizerunok/patterns/kozatska/pattern.json) · Kozatska Sloboda, formerly Kniaze-Hryhorivka, Kherson oblast [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) [4](<https://cnap.vlep-gromada.gov.ua/news/174151-selo-kniaze-grigorivka-pereimenovane-na-selo-kozacka-sloboda>)
+
+**Earliest evidence** — The museum dates the man’s shirt in photo 26 to the late 19th century. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>)
+
+The catalogue uses Kniaze-Hryhorivka. The community records the change to Kozatska Sloboda in 2024. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) [4](<https://cnap.vlep-gromada.gov.ua/news/174151-selo-kniaze-grigorivka-pereimenovane-na-selo-kozacka-sloboda>)
+
+**Technique** — The caption lists nyzynka, counted satin stitch and shtapivka for the shirt. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26>)
+
+**Use** — Diamond bands on the cuff echo the geometry of the shirtfront. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26>)
+
+**Colours** — Red with a thin black edge on white. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26>)
+
+**Our composition** — parallel bands or a repeating field. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26>)
+
+### Motifs
+
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/kozatska/motifs/01.json) — Unnamed. Shirtfront, group of nine lozenges. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) · Kniaze-Hryhorivka, now Kozatska Sloboda, former Velyka Lepetykha district, Kherson oblast, Lower Dnipro, late 19th century
+- [02 · transcription](../src/ManagedCode.Vizerunok/patterns/kozatska/motifs/02.json) — Unnamed. Shirtfront, central lozenge with spot. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) · Kniaze-Hryhorivka, now Kozatska Sloboda, former Velyka Lepetykha district, Kherson oblast, Lower Dnipro, late 19th century
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/kozatska/motifs/03.json) — Unnamed. Shirtfront, six teeth of black edging. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) · Kniaze-Hryhorivka, now Kozatska Sloboda, former Velyka Lepetykha district, Kherson oblast, Lower Dnipro, late 19th century
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/kozatska/motifs/04.json) — Unnamed. Toothed diamond on the cuff. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) · Kniaze-Hryhorivka, now Kozatska Sloboda, former Velyka Lepetykha district, Kherson oblast, Lower Dnipro, late 19th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/kozatska/motifs/05.json) — Unnamed. One turned unit of the cuff border. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) · Kniaze-Hryhorivka, now Kozatska Sloboda, former Velyka Lepetykha district, Kherson oblast, Lower Dnipro, late 19th century
+
+### Sources
+
+1. [Українська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
+2. [НМНАПУ · Вишиваний оберіг · с. 25](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25>) — Shirt catalogue, p. 25
+3. [НМНАПУ · Вишиваний оберіг · с. 26](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26>) — Enlarged embroidery, photo 27
+4. [Velyka Lepetykha community · name change](<https://cnap.vlep-gromada.gov.ua/news/174151-selo-kniaze-grigorivka-pereimenovane-na-selo-kozacka-sloboda>) — Village name change
+
+<a id="malynivka"></a>
+
+## Zaporizhzhia scroll bands
+
+[`malynivka`](../src/ManagedCode.Vizerunok/patterns/malynivka/pattern.json) · Malynivka, Popivka and Fedorivka (Chubarivka in the catalogue), Zaporizhzhia oblast [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) [4](<https://fedorivkarada.gov.ua/news/23-informatsiia_pro_fedorivsku_silsku_radu_pologivskogo_raionu_zaporizkoi_oblasti.html>)
+
+**Earliest evidence** — Pyrohiv dates the Malynivka and Chubarivka shirts to the late 19th century. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>)
+
+Photo 19 groups shirts from three villages. The left detail in photo 20 may be from Malynivka, but has no separate village caption. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21>)
+
+**Technique** — Cross-stitch on homespun cloth. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21>)
+
+**Use** — Two bands cross the sleeve above separate sprigs. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21>)
+
+**Colours** — Red and black on pale cloth. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21>)
+
+**Our composition** — parallel bands or a repeating field. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21>)
+
+### Motifs
+
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/malynivka/motifs/01.json) — Unnamed. Sleeve, small scroll. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) · Zaporizhzhia oblast, Chubarivka, Malynivka and Popivka group. Possibly Malynivka, former Huliaipole district, late 19th to early 20th century, group
+- [02 · transcription](../src/ManagedCode.Vizerunok/patterns/malynivka/motifs/02.json) — Unnamed. Sleeve, three red petals. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) · Zaporizhzhia oblast, Chubarivka, Malynivka and Popivka group. Possibly Malynivka, former Huliaipole district, late 19th to early 20th century, group
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/malynivka/motifs/03.json) — Unnamed. Sleeve, two-colour bud. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) · Zaporizhzhia oblast, Chubarivka, Malynivka and Popivka group. Possibly Malynivka, former Huliaipole district, late 19th to early 20th century, group
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/malynivka/motifs/04.json) — Unnamed. Dark double turn in the middle band at left. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) · Zaporizhzhia oblast, Chubarivka, Malynivka and Popivka group. Possibly Malynivka, former Huliaipole district, late 19th to early 20th century, group
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/malynivka/motifs/05.json) — Unnamed. Hanging bouquet on the left sleeve. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) · Zaporizhzhia oblast, Chubarivka, Malynivka and Popivka group. Possibly Malynivka, former Huliaipole district, late 19th to early 20th century, group
+
+### Sources
+
+1. [Українська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
+2. [НМНАПУ · Вишиваний оберіг · с. 20](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=20>) — Shirt catalogue, p. 20
+3. [НМНАПУ · Вишиваний оберіг · с. 21](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21>) — Enlarged embroidery, photo 20
+4. [Fedorivka council · Chubarivka in the catalogue](<https://fedorivkarada.gov.ua/news/23-informatsiia_pro_fedorivsku_silsku_radu_pologivskogo_raionu_zaporizkoi_oblasti.html>) — Village name change
+
+<a id="narodychi"></a>
+
+## Narodychi woven icon towels
+
+[`narodychi`](../src/ManagedCode.Vizerunok/patterns/narodychi/pattern.json) · Narodychi, Zhytomyr oblast [2](<https://honchar.org.ua/collections/detail/1950>)
+
+**Earliest evidence** — KN-1458 was woven in Narodychi in the second half of the 19th century. [2](<https://honchar.org.ua/collections/detail/1950>)
+
+The museum calls this design u kozaky. In the region, households hung long towels above icons. [2](<https://honchar.org.ua/collections/detail/1950>) [3](<https://www.ukrinform.ua/rubric-regions/3029644-visivani-tradicii-zitomirskogo-polissa.html>)
+
+**Technique** — The museum lists pick-up and inlaid weaving. [2](<https://honchar.org.ua/collections/detail/1950>)
+
+**Use** — The patterned hanging measures 526 by 27 cm. [2](<https://honchar.org.ua/collections/detail/1950>)
+
+**Colours** — Red and black threads against white. [2](<https://honchar.org.ua/collections/detail/1950>)
+
+**Our composition** — parallel bands or a repeating field. [2](<https://honchar.org.ua/collections/detail/1950>)
+
+### Motifs
+
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/narodychi/motifs/01.json) — Unnamed. Two-tone stepped cross. [2](<https://honchar.org.ua/collections/detail/1950>) · Narodychi, Zhytomyr oblast, Second half of the 19th century
+- [02 · transcription](../src/ManagedCode.Vizerunok/patterns/narodychi/motifs/02.json) — Unnamed. Pale triangles against red. [2](<https://honchar.org.ua/collections/detail/1950>) · Narodychi, Zhytomyr oblast, Second half of the 19th century
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/narodychi/motifs/03.json) — Unnamed. Eight-point star with a red heart. [2](<https://honchar.org.ua/collections/detail/1950>) · Narodychi, Zhytomyr oblast, Second half of the 19th century
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/narodychi/motifs/04.json) — Unnamed. Small dark rhombus inside a pale star. [2](<https://honchar.org.ua/collections/detail/1950>) · Narodychi, Zhytomyr oblast, Second half of the 19th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/narodychi/motifs/05.json) — Unnamed. Alternating dark and light steps above the lozenge. [2](<https://honchar.org.ua/collections/detail/1950>) · Narodychi, Zhytomyr oblast, Second half of the 19th century
+
+### Sources
+
+1. [Рушник (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA>) — Further reading
+2. [Музей Івана Гончара · КН-1458](<https://honchar.org.ua/collections/detail/1950>) — Woven hanging, bands and the name u kozaky
+3. [Вишивані традиції Житомирського Полісся](<https://www.ukrinform.ua/rubric-regions/3029644-visivani-tradicii-zitomirskogo-polissa.html>) — Regional museum, icon hangings
+
+<a id="rudivka"></a>
+
+## Rudivka sleeve, 1914
+
+[`rudivka`](../src/ManagedCode.Vizerunok/patterns/rudivka/pattern.json) · Rudivka, Svatove district, Luhansk oblast [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>)
+
+**Earliest evidence** — Pyrohiv dates the full-length Rudivka shirt in photo 7 to 1914. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>)
+
+The shirt at right in photo 7 has a red and blue sleeve. Other examples on the same plate use whitework. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>)
+
+**Technique** — Counted crosses on a shirt made from three widths of cloth. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9>)
+
+**Use** — A line of small flowers runs beside the long branches on the sleeve. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9>)
+
+**Colours** — Blue and red on light cloth. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9>)
+
+**Our composition** — parallel bands or a repeating field. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9>)
+
+### Motifs
+
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/rudivka/motifs/01.json) — Unnamed. Sleeve, two-colour flower. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>) · Rudivka, Svatove district, Luhansk oblast, Slobozhanshchyna, 1914 CE
+- [02 · transcription](../src/ManagedCode.Vizerunok/patterns/rudivka/motifs/02.json) — Unnamed. Sleeve, seven blue offshoots. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>) · Rudivka, Svatove district, Luhansk oblast, Slobozhanshchyna, 1914 CE
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/rudivka/motifs/03.json) — Unnamed. Sleeve, red pairs at the junction. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>) · Rudivka, Svatove district, Luhansk oblast, Slobozhanshchyna, 1914 CE
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/rudivka/motifs/04.json) — Unnamed. Fork at the very top of the blue stem. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>) · Rudivka, Svatove district, Luhansk oblast, Slobozhanshchyna, 1914 CE
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/rudivka/motifs/05.json) — Unnamed. Foot of the flower, blue stitches between the red petals. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>) · Rudivka, Svatove district, Luhansk oblast, Slobozhanshchyna, 1914 CE
+
+### Sources
+
+1. [Українська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
+2. [НМНАПУ · Вишиваний оберіг · с. 8](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=8>) — Shirt catalogue, p. 8
+3. [НМНАПУ · Вишиваний оберіг · с. 9](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9>) — Enlarged embroidery, photo 8
+4. [«Унікальний код регіону»: у Києві презентували видання про вишиті сорочки Луганщини](<https://v-variant.com.ua/vyshyti-sorochky-luhanshchyny-2/>) — Skhidnyi Variant on the regional album of embroidered shirts
+
+<a id="subotiv"></a>
+
+## Embroidered towels of Subotiv
+
+[`subotiv`](../src/ManagedCode.Vizerunok/patterns/subotiv/pattern.json) · Subotiv, Cherkasy oblast [2](<https://honchar.org.ua/collections/detail/1193>)
+
+**Earliest evidence** — The museum dates the towel KN-163 from Subotiv to the early 20th century. [2](<https://honchar.org.ua/collections/detail/1193>)
+
+The museum numbers ten bands. Some stitches recur in several of them. [3](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_163.pdf#page=1>)
+
+**Technique** — Cutwork with windows, satin stitch, retiaz and cross-stitch. [2](<https://honchar.org.ua/collections/detail/1193>) [3](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_163.pdf#page=1>)
+
+**Use** — Ten embroidered bands run across the end. [2](<https://honchar.org.ua/collections/detail/1193>) [3](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_163.pdf#page=1>)
+
+**Colours** — Red, black and white on light fabric. [2](<https://honchar.org.ua/collections/detail/1193>) [3](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_163.pdf#page=1>)
+
+**Our composition** — parallel bands or a repeating field. [2](<https://honchar.org.ua/collections/detail/1193>)
+
+### Motifs
+
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/subotiv/motifs/01.json) — Unnamed. Leaf fan along the outer edge. [2](<https://honchar.org.ua/collections/detail/1193>) · Subotiv, Cherkasy oblast, Early 20th century
+- [02 · transcription](../src/ManagedCode.Vizerunok/patterns/subotiv/motifs/02.json) — Unnamed. Rosette with an open centre. [2](<https://honchar.org.ua/collections/detail/1193>) · Subotiv, Cherkasy oblast, Early 20th century
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/subotiv/motifs/03.json) — Unnamed. Small cross between the fans. [2](<https://honchar.org.ua/collections/detail/1193>) · Subotiv, Cherkasy oblast, Early 20th century
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/subotiv/motifs/04.json) — Unnamed. Triangle above the openwork. [2](<https://honchar.org.ua/collections/detail/1193>) · Subotiv, Cherkasy oblast, Early 20th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/subotiv/motifs/05.json) — Unnamed. Cross and paired caps in the lowest row. [2](<https://honchar.org.ua/collections/detail/1193>) · Subotiv, Cherkasy oblast, Early 20th century
+
+### Sources
+
+1. [Рушник (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA>) — Further reading
+2. [Музей Івана Гончара · КН-163](<https://honchar.org.ua/collections/detail/1193>) — Embroidered towel, ten bands
+3. [Shuliar and Holubnycha · chart of КН-163](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_163.pdf#page=1>) — O. Shuliar and N. Holubnycha, band sequence, photos by N. Telikova
+4. [S. Kosiak · regional comparison, printed pp. 95–96](<https://er.chdtu.edu.ua/bitstream/ChSTU/1900/1/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE-%D1%96%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%BD%D0%B0%20%D1%81%D0%BF%D0%B0%D0%B4%D1%89%D0%B8%D0%BD%D0%B0_%D0%A7%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D0%B0%201.pdf#page=96>) — Regional comparison, pp. 95–96
+
+<a id="volnovakha"></a>
+
+## Rose sleeves from the Volnovakha area
+
+[`volnovakha`](../src/ManagedCode.Vizerunok/patterns/volnovakha/pattern.json) · Yehorivka, Zachativka and Nikolske, Volnovakha district, Donetsk oblast [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>)
+
+**Earliest evidence** — The three shirts in photo 17 date to the early 20th century. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>)
+
+The museum names the villages as a group. Photo 18 gives no village for the detail. Printed flower designs circulated widely. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19>) [4](<https://honchar.org.ua/events/lektsiya-pro-brokarivsku-vyshyvku-oleksandra-storchaj-i535>)
+
+**Technique** — Cross-stitch with small changes of colour inside the blooms. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19>)
+
+**Use** — Roses run across the upper sleeve and stand apart below the gathers. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19>)
+
+**Colours** — Red petals and black leaves on white. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19>)
+
+**Our composition** — parallel bands or a repeating field. [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>) [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19>)
+
+### Motifs
+
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/volnovakha/motifs/01.json) — Unnamed. Sleeve, flower on narrow edging. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>) · Yehorivka, Zachativka and Nikolske group, Volnovakha district, Donetsk oblast, Steppe. Village of this piece unconfirmed, early 20th century
+- [02 · transcription](../src/ManagedCode.Vizerunok/patterns/volnovakha/motifs/02.json) — Unnamed. Sleeve, flower with white openings. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>) · Yehorivka, Zachativka and Nikolske group, Volnovakha district, Donetsk oblast, Steppe. Village of this piece unconfirmed, early 20th century
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/volnovakha/motifs/03.json) — Unnamed. Sleeve, link in lozenge chain. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>) · Yehorivka, Zachativka and Nikolske group, Volnovakha district, Donetsk oblast, Steppe. Village of this piece unconfirmed, early 20th century
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/volnovakha/motifs/04.json) — Unnamed. Rose below the gathers, leftmost sprig. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>) · Yehorivka, Zachativka and Nikolske group, Volnovakha district, Donetsk oblast, Steppe. Village of this piece unconfirmed, early 20th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/volnovakha/motifs/05.json) — Unnamed. Small sprig below the gathers on the left. [3](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19>) [2](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>) · Yehorivka, Zachativka and Nikolske group, Volnovakha district, Donetsk oblast, Steppe. Village of this piece unconfirmed, early 20th century
+
+### Sources
+
+1. [Українська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
+2. [НМНАПУ · Вишиваний оберіг · с. 18](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18>) — Shirt catalogue, p. 18
+3. [НМНАПУ · Вишиваний оберіг · с. 19](<https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19>) — Enlarged embroidery, photo 18
+4. [Honchar Museum · Oleksandra Storchai on printed patterns](<https://honchar.org.ua/events/lektsiya-pro-brokarivsku-vyshyvku-oleksandra-storchaj-i535>) — Circulation of printed designs
+
+<a id="zhubrovychi"></a>
+
+## Zhubrovychi shirts with woven hems
+
+[`zhubrovychi`](../src/ManagedCode.Vizerunok/patterns/zhubrovychi/pattern.json) · Zhubrovychi, former Olevsk district, Zhytomyr oblast [2](<https://kyiv.ua.museum-digital.org/object/2596>) [3](<https://kyiv.ua.museum-digital.org/object/2597>)
+
+**Earliest evidence** — Open Chest dates both shirts to the late 19th or early 20th century. [2](<https://kyiv.ua.museum-digital.org/object/2596>) [3](<https://kyiv.ua.museum-digital.org/object/2597>)
+
+The record for KVS1188 lists diamonds, crosses, waves and grapes. The second record describes geometric ornament. [2](<https://kyiv.ua.museum-digital.org/object/2596>) [3](<https://kyiv.ua.museum-digital.org/object/2597>)
+
+**Technique** — The sleeves are embroidered. The hem bands are woven into homespun linen. [2](<https://kyiv.ua.museum-digital.org/object/2596>) [3](<https://kyiv.ua.museum-digital.org/object/2597>)
+
+**Use** — A broad sleeve field contrasts with the narrow band at the hem. [2](<https://kyiv.ua.museum-digital.org/object/2596>) [3](<https://kyiv.ua.museum-digital.org/object/2597>)
+
+**Colours** — KVS1188 has red and black hem stripes of unequal width. [2](<https://kyiv.ua.museum-digital.org/object/2596>) [3](<https://kyiv.ua.museum-digital.org/object/2597>)
+
+**Our composition** — parallel bands or a repeating field. [2](<https://kyiv.ua.museum-digital.org/object/2596>) [3](<https://kyiv.ua.museum-digital.org/object/2597>)
+
+### Motifs
+
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/zhubrovychi/motifs/01.json) — Unnamed. Woman’s shirt hem, main unit of band. [3](<https://kyiv.ua.museum-digital.org/object/2597>) · Zhubrovychi, former Olevsk district, Zhytomyr oblast, Central Polissia, late 19th to early 20th century
+- [02 · transcription](../src/ManagedCode.Vizerunok/patterns/zhubrovychi/motifs/02.json) — Unnamed. Woman’s shirt hem, three projections on band edge. [3](<https://kyiv.ua.museum-digital.org/object/2597>) · Zhubrovychi, former Olevsk district, Zhytomyr oblast, Central Polissia, late 19th to early 20th century
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/zhubrovychi/motifs/03.json) — Unnamed. Woman’s shirt hem, unequal woven stripes. [2](<https://kyiv.ua.museum-digital.org/object/2596>) · Zhubrovychi, former Olevsk district, Zhytomyr oblast, Central Polissia, late 19th to early 20th century
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/zhubrovychi/motifs/04.json) — Unnamed. Woman’s sleeve, lozenge to right of intersection. [3](<https://kyiv.ua.museum-digital.org/object/2597>) · Zhubrovychi, former Olevsk district, Zhytomyr oblast, Central Polissia, late 19th to early 20th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/zhubrovychi/motifs/05.json) — Unnamed. Crown of the embroidered sleeve band. [2](<https://kyiv.ua.museum-digital.org/object/2596>) · Zhubrovychi, former Olevsk district, Zhytomyr oblast, Central Polissia, late 19th to early 20th century
+
+### Sources
+
+1. [Українська вишивка (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Further reading
+2. [Відкрита скриня · КВС1188](<https://kyiv.ua.museum-digital.org/object/2596>) — Sleeve and woven hem
+3. [Відкрита скриня · КВС1189](<https://kyiv.ua.museum-digital.org/object/2597>) — Sleeve and woven hem
+
+<a id="zolotonosha"></a>
+
+## Red tree rushnyky of Zolotonosha
+
+[`zolotonosha`](../src/ManagedCode.Vizerunok/patterns/zolotonosha/pattern.json) · Zolotonosha, Cherkasy oblast [2](<https://honchar.org.ua/collections/detail/1647>)
+
+**Earliest evidence** — The museum dates the Zolotonosha rushnyk KN-681 to the late 19th century. [2](<https://honchar.org.ua/collections/detail/1647>)
+
+KN-681 comes from the town. The second towel, KN-677, comes from Veremiivka in the district. [2](<https://honchar.org.ua/collections/detail/1647>) [3](<https://honchar.org.ua/collections/detail/1639>)
+
+**Technique** — Cotton thread fills the shapes with rushnyk stitches on hemp cloth. [2](<https://honchar.org.ua/collections/detail/1647>)
+
+**Use** — The central stem rises between two narrow flowering borders. [2](<https://honchar.org.ua/collections/detail/1647>)
+
+**Colours** — Red thread on light hemp. [2](<https://honchar.org.ua/collections/detail/1647>)
+
+**Our composition** — pairs along an axis or parallel bands. [2](<https://honchar.org.ua/collections/detail/1647>)
+
+### Motifs
+
+- [01 · transcription](../src/ManagedCode.Vizerunok/patterns/zolotonosha/motifs/01.json) — Unnamed. Ritual towel, leaf and cluster. [2](<https://honchar.org.ua/collections/detail/1647>) · Zolotonosha, Zolotonosha district, Cherkasy oblast, Middle Dnipro, late 19th century
+- [02 · transcription](../src/ManagedCode.Vizerunok/patterns/zolotonosha/motifs/02.json) — Unnamed. Ritual towel, upper flower with open centre. [2](<https://honchar.org.ua/collections/detail/1647>) · Zolotonosha, Zolotonosha district, Cherkasy oblast, Middle Dnipro, late 19th century
+- [03 · transcription](../src/ManagedCode.Vizerunok/patterns/zolotonosha/motifs/03.json) — Unnamed. Ritual towel, flower to left of stem. [2](<https://honchar.org.ua/collections/detail/1647>) · Zolotonosha, Zolotonosha district, Cherkasy oblast, Middle Dnipro, late 19th century
+- [04 · transcription](../src/ManagedCode.Vizerunok/patterns/zolotonosha/motifs/04.json) — Unnamed. The little pot at the foot of the tree. [2](<https://honchar.org.ua/collections/detail/1647>) · Zolotonosha, Zolotonosha district, Cherkasy oblast, Middle Dnipro, late 19th century
+- [05 · transcription](../src/ManagedCode.Vizerunok/patterns/zolotonosha/motifs/05.json) — Unnamed. Four petals along the left edge. [2](<https://honchar.org.ua/collections/detail/1647>) · Zolotonosha, Zolotonosha district, Cherkasy oblast, Middle Dnipro, late 19th century
+
+### Sources
+
+1. [Рушник (Wikipedia)](<https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA>) — Further reading
+2. [Музей Івана Гончара · КН-681](<https://honchar.org.ua/collections/detail/1647>) — Tree, pot and grapevine
+3. [Музей Івана Гончара · КН-677](<https://honchar.org.ua/collections/detail/1639>) — Veremiivka towel

@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Two-tone stepped cross.",
+    "uk": "Двоколірний східчастий хрест."
+  },
+  "figure": "Square",
+  "sources": ["item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "Second half of the 19th century",
+      "uk": "Друга половина ХІХ століття"
+    },
+    "place": {
+      "en": "Narodychi, Zhytomyr oblast",
+      "uk": "Народичі, Житомирська область"
+    },
+    "museum": "Музей Івана Гончара",
+    "inventory": "КН-1458",
+    "url": "https://honchar.org.ua/collections/detail/1950"
+  },
+  "drawing": {
+    "grid": ["00122000", "01122200", "11122220", "00022220", "22200000", "22211110", "02211100", "00211000"]
+  },
+  "_comment": "Detail 5. Read at the scale of the visible blocks. Thread counts and exact joins are uncertain."
+}

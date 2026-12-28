@@ -1,0 +1,23 @@
+“Lviv” · Narodychi woven icon towels
+Narodychi, Zhytomyr oblast
+
+The museum calls this design u kozaky. In the region, households hung long towels above icons.
+The museum lists pick-up and inlaid weaving.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Eight-point star with a red heart.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fffaf2, the main colours are #ae142f and #191621, with #ae142f for accents and #191621 for outlines.
+Traditional palette · Red and black threads against white.
+Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.184.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school narodychi --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA
+https://honchar.org.ua/collections/detail/1950
+https://www.ukrinform.ua/rubric-regions/3029644-visivani-tradicii-zitomirskogo-polissa.html

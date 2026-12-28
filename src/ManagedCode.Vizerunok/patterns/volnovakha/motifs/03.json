@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Sleeve, link in lozenge chain.",
+    "uk": "Рукав, ланка ромбічної сітки."
+  },
+  "figure": "Square",
+  "sources": ["detail", "item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "early 20th century",
+      "uk": "початок ХХ ст."
+    },
+    "place": {
+      "uk": "Єгорівка, Зачатівка, Нікольське, Волноваський район, Донеччина, Степ. Село окремої речі не встановлене",
+      "en": "Yehorivka, Zachativka and Nikolske group, Volnovakha district, Donetsk oblast, Steppe. Village of this piece unconfirmed"
+    },
+    "publication": "НМНАПУ · Вишиваний оберіг",
+    "plate": "Фото 18 · PDF 19",
+    "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19"
+  },
+  "drawing": {
+    "grid": ["0001000", "0010100", "0100010", "1000001", "0100010", "0010100", "0001000"]
+  },
+  "_comment": "НМНАПУ · Оксана Гордієць (кураторка). Museum exhibition, no open image licence identified. Single loop in the open chain. Shared side junctions and cloth fold obscure the exact edge steps. Source detail (pixels): [1103, 850, 1194, 927]."
+}

@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Foot of the flower, blue stitches between the red petals.",
+    "uk": "Нижня частина квітки, сині стібки між червоними пелюстками."
+  },
+  "figure": "Triangular",
+  "sources": ["detail", "item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "1914 CE",
+      "uk": "1914 р."
+    },
+    "place": {
+      "uk": "Рудівка, Сватівський район, Луганська область, Слобожанщина",
+      "en": "Rudivka, Svatove district, Luhansk oblast, Slobozhanshchyna"
+    },
+    "publication": "НМНАПУ · Вишиваний оберіг",
+    "plate": "Фото 8 · PDF 9",
+    "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9"
+  },
+  "drawing": {
+    "grid": ["000000000", "000020000", "020121020", "002121200", "001222100", "011121110", "000222000", "000020000", "000000000"]
+  },
+  "_comment": "Bounded detail. The photograph resolves the outline but not every thread. Spacing and joins are approximate."
+}

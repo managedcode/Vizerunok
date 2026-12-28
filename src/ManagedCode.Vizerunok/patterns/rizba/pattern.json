@@ -27,9 +27,9 @@
     "sources": ["s1"]
   },
   "place": {
-    "en": "Yavoriv, Kosiv district, Ivano-Frankivsk region",
-    "uk": "Яворів, Косівський район, Івано-Франківська область",
-    "sources": ["s1"]
+    "en": "Hutsul region. Yavoriv in Kosiv district was home to the Shkribliak family of carvers.",
+    "uk": "Гуцульщина. З Яворова Косівського району походить родина різьбярів Шкрібляків.",
+    "sources": ["wood", "s2"]
   },
   "lat": 48.221,
   "lon": 25.021,
@@ -57,9 +57,9 @@
     "sources": ["s1"]
   },
   "colors": {
-    "en": "Honey and chestnut tones suggest the lit and shaded faces of a cut.",
-    "uk": "Медові й каштанові відтінки передають світло й тінь на гранях заглибини.",
-    "sources": ["s1"]
+    "en": "Inlay contrasts woods of different colours.",
+    "uk": "Для інкрустації поєднують деревину різних кольорів.",
+    "sources": ["s1", "wood"]
   },
   "pen": "carve",
   "palettes": [
@@ -78,16 +78,11 @@
       "line": "#411807"
     }
   ],
-  "schemeSources": ["s1"],
-  "schemes": [
-    "Radial"
-  ],
+  "schemeSources": ["s1", "paper"],
+  "schemes": ["Radial"],
   "layout": {
     "focus": {
-      "Radial": [
-        1,
-        2
-      ]
+      "Radial": [1, 2]
     },
     "rays": "carved"
   },
@@ -98,12 +93,10 @@
     "singleAuthor": false,
     "recentInvention": false,
     "earliest": {
-      "year": 1925,
-      "en": "A carved spoon rack from Yavoriv dates to the late nineteenth or early twentieth century.",
-      "uk": "Різьблений ложкар з Яворова датують кінцем дев’ятнадцятого або початком двадцятого століття.",
-      "sources": [
-        "early"
-      ]
+      "year": 1800,
+      "en": "The museum records 18th-century carved wood from the Kosiv area.",
+      "uk": "Музей описує різьблені дерев’яні речі з Косівщини 18 століття.",
+      "sources": ["wood", "paper"]
     }
   },
   "sources": [
@@ -132,27 +125,39 @@
       }
     },
     {
-      "id": "s3",
-      "title": "Національний перелік елементів нематеріальної культурної спадщини України",
-      "author": "Міністерство культури України",
-      "year": null,
-      "kind": "Register",
-      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1",
+      "id": "paper",
+      "kind": "Article",
+      "title": "Ю. Юсипчук · Різьблення та металірство",
+      "author": null,
+      "year": 2018,
+      "url": "https://nz.lviv.ua/archiv/2018-5/13.pdf",
       "supports": {
-        "en": "Heritage listing",
-        "uk": "Внесення до переліку спадщини"
+        "en": "Carving in the first half of the 19th century",
+        "uk": "Різьблення першої половини ХІХ століття"
       }
     },
     {
-      "id": "early",
-      "title": "Ложкар · Музейний фонд України",
-      "author": "Міністерство культури України",
-      "year": null,
+      "id": "wood",
       "kind": "Museum",
-      "url": "https://museum.mincult.gov.ua/collections/lozhkar-149667",
+      "title": "Музей народного мистецтва Гуцульщини та Покуття · Дерево",
+      "author": null,
+      "year": null,
+      "url": "https://kolomyya.org/museum/wood.htm",
       "supports": {
-        "en": "A carved spoon rack from Yavoriv dates to the late nineteenth or early twentieth century.",
-        "uk": "Різьблений ложкар з Яворова датують кінцем дев’ятнадцятого або початком двадцятого століття."
+        "en": "Carved objects from the Kosiv area",
+        "uk": "Різьблені речі з Косівщини"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Шкрібляки (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%BA%D1%80%D1%96%D0%B1%D0%BB%D1%8F%D0%BA%D0%B8",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
       }
     }
   ]

@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Sleeve, two-colour bud.",
+    "uk": "Рукав, двоколірний пуп’янок."
+  },
+  "figure": "Any",
+  "sources": ["detail", "item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "late 19th to early 20th century, group",
+      "uk": "кінець ХІХ – початок ХХ ст., група"
+    },
+    "place": {
+      "uk": "Запоріжжя, група сіл Чубарівка, Малинівка та Попівка. Ймовірно Малинівка, колишній Гуляйпільський район",
+      "en": "Zaporizhzhia oblast, Chubarivka, Malynivka and Popivka group. Possibly Malynivka, former Huliaipole district"
+    },
+    "publication": "НМНАПУ · Вишиваний оберіг",
+    "plate": "Фото 20 · PDF 21",
+    "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=21"
+  },
+  "drawing": {
+    "grid": ["00011011000", "00100100100", "00101110100", "00001010000", "00011011000", "00011011000", "00211011200", "02211011220", "22221012222", "02222222220", "00022222000"]
+  },
+  "_comment": "НМНАПУ · Оксана Гордієць (кураторка). Museum exhibition, no open image licence identified. Small element in the left-hand detail. Foreshortening and blur limit the count. Village association follows visual matching only. Source detail (pixels): [602, 1115, 711, 1219]."
+}

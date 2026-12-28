@@ -2,9 +2,9 @@
   "key": "bereg",
   "order": 32,
   "title": {
-    "en": "Bereg weaving",
-    "uk": "Березьке ткацтво",
-    "sources": ["s1"]
+    "en": "Bereg weaving and cross-stitch",
+    "uk": "Березьке ткацтво і вишивка хрестиком",
+    "sources": ["s1", "s3"]
   },
   "label": {
     "uk": "Береги",
@@ -12,9 +12,9 @@
     "sources": ["s1"]
   },
   "craft": {
-    "en": "Weaving",
-    "uk": "Ткацтво",
-    "sources": ["s1"]
+    "en": "Weaving and cross-stitch",
+    "uk": "Ткацтво й вишивка хрестиком",
+    "sources": ["s1", "s3"]
   },
   "region": {
     "en": "Bereg, Transcarpathia",
@@ -27,9 +27,9 @@
     "sources": ["s1"]
   },
   "place": {
-    "en": "Velyki Berehy, Zakarpattia · Hungarian community",
-    "uk": "Великі Береги, Закарпаття · Угорська громада",
-    "sources": ["s1"]
+    "en": "Hungarian communities of historic Bereg in Zakarpattia. Velyki Berehy is a modern teaching centre.",
+    "uk": "Угорські громади історичного комітату Берег на Закарпатті. Великі Береги — сучасний осередок навчання.",
+    "sources": ["s1", "s2", "s3"]
   },
   "lat": 48.232,
   "lon": 22.75,
@@ -40,10 +40,10 @@
   },
   "history": [
     {
-      "year": 1992,
-      "en": "A weaving museum opened inside the school in Velyki Berehy in 1992.",
-      "uk": "У 1992 році в школі Великих Берегів відкрили музей ткацтва.",
-      "sources": ["s1"]
+      "year": null,
+      "en": "The regional association describes red and blue or red and black embroidery on towels and tablecloths before the 1930s. The Velyki Berehy school museum opened in 1992.",
+      "uk": "За описом крайового товариства, до 1930-х років на рушниках і скатертинах вишивали червоним із синім або чорним. Шкільний музей у Великих Берегах відкрився 1992 року.",
+      "sources": ["s3", "s2"]
     }
   ],
   "technique": {
@@ -57,8 +57,8 @@
     "sources": ["s1"]
   },
   "colors": {
-    "en": "Red and blue on white in this design.",
-    "uk": "Червоний і синій на білому тлі.",
+    "en": "Red and blue are the oldest pairing reported by the museum. Red and black spread in the 19th and 20th centuries.",
+    "uk": "За даними музею, найдавніше поєднання — червоний із синім. У ХІХ–ХХ століттях поширилося поєднання червоного з чорним.",
     "sources": ["s1"]
   },
   "pen": "weave",
@@ -78,24 +78,23 @@
       "line": "#104aa2"
     }
   ],
-  "schemeSources": ["s1"],
-  "schemes": [
-    "Axis",
-    "Bands"
-  ],
+  "schemeSources": ["s1", "s3"],
+  "schemes": ["Axis", "Bands"],
   "layout": {
     "pairs": true,
     "pairFirst": false
   },
   "acceptance": {
-    "status": "review",
+    "status": "documented",
     "object": "cloth",
     "repeatable": true,
     "singleAuthor": false,
     "recentInvention": false,
-    "reason": {
-      "en": "A regional object or scholarly record from before 1950 still needs verification.",
-      "uk": "Ще треба перевірити місцевий зразок або наукове свідчення про побутування до 1950 року."
+    "earliest": {
+      "year": 1925,
+      "en": "The Polonyi Museum in Berehove preserves two embroidered men’s aprons from Velyka Dobron, early 20th century. The museum dates the spread of red and black in Bereg embroidery to the 19th and 20th centuries.",
+      "uk": "Музей Полоні в Берегові зберігає два вишиті чоловічі фартухи початку ХХ століття з Великої Доброні. Поширення червоного з чорним у березькій вишивці музей датує ХІХ–ХХ століттями.",
+      "sources": ["s1"]
     }
   },
   "sources": [
@@ -133,6 +132,18 @@
       "supports": {
         "en": "Local practice and terminology",
         "uk": "Місцеві звичаї й термінологія"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Bereg cross stitch",
+      "author": null,
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Bereg_cross_stitch",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
       }
     }
   ]

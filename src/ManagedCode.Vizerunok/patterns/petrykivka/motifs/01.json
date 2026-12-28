@@ -1,5 +1,4 @@
 {
-  "term": 1,
   "name": {
     "en": "Kucheriavka (curly flower)",
     "uk": "Кучерявка"
@@ -9,7 +8,7 @@
     "uk": "Вигадана квітка; назва означає «кучерява»."
   },
   "figure": "Round",
-  "sources": ["s1","s2"],
+  "sources": ["s1", "s2"],
   "provenance": {
     "kind": "interpretation",
     "url": "https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893"
@@ -43,14 +42,14 @@
   "choices": {
     "Any": [
       [
-        [0,1,2,3,4],
-        [5,6,7,8,9],
-        [10,11,12,13,14]
+        [0, 1, 2, 3, 4],
+        [5, 6, 7, 8, 9],
+        [10, 11, 12, 13, 14]
       ]
     ],
     "Side": [
-      [15,16],
-      [17,18]
+      [15, 16],
+      [17, 18]
     ]
   },
   "variants": [

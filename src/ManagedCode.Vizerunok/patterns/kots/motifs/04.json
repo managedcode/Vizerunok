@@ -1,18 +1,13 @@
 {
-  "term": 3,
-  "name": {
-    "en": "Kolo (circle)",
-    "uk": "Коло"
-  },
   "description": {
-    "en": "A disc fills the gap where the bands meet.",
-    "uk": "Круг заповнює проміжок між смугами."
+    "en": "Circle after Babenko’s description as reported by Nakypilo.",
+    "uk": "Коло за описом Бабенка в переказі видання «Накипіло»."
   },
   "figure": "Round",
-  "sources": ["s1"],
+  "sources": ["s2", "paper"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://museum.kh.ua/academic/publications.html?n=481"
+    "url": "https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/"
   },
   "flatSmall": true,
   "drawing": {
@@ -454,5 +449,6 @@
         {"shape":"dot","role":1,"args":[0,0,1.64]}
       ]
     }
-  }
+  },
+  "unnamed": true
 }

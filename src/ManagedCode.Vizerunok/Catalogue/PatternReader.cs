@@ -71,8 +71,8 @@ internal sealed partial class PatternReader
                     year.IsNull ? null : year.Int(1, DateTime.UtcNow.Year), kind, url, source["supports"].Bilingual());
                 if (!_sources.TryAdd(id, record)) throw source.Error($"duplicate source id '{id}'");
             }
-            if (_sources.Values.Select(s => s.Url).Distinct().Count() < 2)
-                throw root["sources"].Error("supply at least two distinct sources");
+            if (_sources.Values.Where(s => s.Kind != SourceKind.Wikipedia).Select(s => s.Url).Distinct().Count() < 2)
+                throw root["sources"].Error("supply at least two distinct sources besides Wikipedia");
             LocalizedText Fact(string name)
             {
                 var field = root[name];
@@ -80,7 +80,7 @@ internal sealed partial class PatternReader
                 return field.Bilingual();
             }
 
-            var evidence = Evidence(root["acceptance"], key);
+            var evidence = Evidence(root["acceptance"]);
             var history = root["history"].Items(1).Select(Dated).ToArray();
             LocalizedText Story() => new(string.Join(' ', history.Select(f => f.Text.English)), string.Join(' ', history.Select(f => f.Text.Ukrainian)));
             if (root.Optional("terms") is { } terms)
@@ -94,17 +94,7 @@ internal sealed partial class PatternReader
 
             var motifs = names.Where(n => n != pattern).Order(StringComparer.Ordinal)
                 .Select(file => Parse(file, open, node => ReadMotif(node, Path.GetFileNameWithoutExtension(file)))).ToArray();
-            // Only the original shorter alphabets keep their indexed slots. Adding or removing
-            // slots changes the deterministic selection even for unmodified motifs.
-            var minimum = key switch
-            {
-                "borshchiv" or "bubnivka" or "chernihiv" or "hutsul" or "kosiv" or "kylym" or "lemko" or "ornek"
-                    or "podillia" or "poltava" or "ruzha" or "samchykivka" or "vytynanka" or "yavoriv" => 3,
-                "boiko" or "horodok" or "krolevets" or "lizhnyk" or "opishnia" or "petrykivka" or "polissia"
-                    or "sorokoklyn" or "trypillia" or "volyn" => 4,
-                _ => 5,
-            };
-            if (motifs.Length < minimum) throw root.Error($"motifs/ needs at least {minimum} motifs, found {motifs.Length}");
+            if (motifs.Length < 5) throw root.Error($"motifs/ needs at least 5 motifs, found {motifs.Length}");
             var schemes = root["schemes"].Items(1).Select(s => s.EnumValue<PatternScheme>()).ToArray();
             if (schemes.Distinct().Count() != schemes.Length) throw root["schemes"].Error("duplicate scheme");
             _citations.Add("schemes", Cite(root, "schemeSources"));
@@ -151,22 +141,14 @@ internal sealed partial class PatternReader
 
     private PatternFact Dated(Field field) => new(field.Bilingual(), field.Optional("year")?.Int(-10000, DateTime.UtcNow.Year), Cite(field));
 
-    private PatternEvidence Evidence(Field f, string key)
+    private PatternEvidence Evidence(Field f)
     {
-        var status = f["status"].OneOf("documented", "review");
+        var status = f["status"].Text();
+        if (status != "documented") throw f.Error("requires documented regional evidence before 1950");
         var material = f["object"].OneOf("shirts", "rushnyky", "carpets", "runners", "kerchiefs", "belts", "cloth", "blankets",
-            "collars", "pottery", "wood", "metal", "eggs", "walls", "stoves", "paper", "gingerbread");
+            "collars", "pottery", "wood", "metal", "eggs", "walls", "stoves", "paper");
         if (!f["repeatable"].Boolean() || f["singleAuthor"].Boolean() || f["recentInvention"].Boolean())
             throw f.Error("requires repeatable ornament from a community tradition, excluding single artists and recent inventions");
-        if (status == "review")
-        {
-            // Frozen migration debt. These entries remain reproducible while awaiting historical research.
-            // No new folder may choose this status. Remove keys as the missing evidence is supplied.
-            if (key is not ("samchykivka" or "ruzha" or "lemko" or "tavriia" or "panianky" or "bereg" or "gagauz" or "kobolchyn"))
-                throw f.Error("new entries require documented regional evidence before 1950");
-            return new(status, material, null, f["reason"].Bilingual());
-        }
-        if (material == "gingerbread") throw f.Error("expected a traditional textile or household object");
         var earliest = Dated(f["earliest"]);
         if (earliest.Year is null or 0 or >= 1950 || !earliest.Sources.Any(s =>
             _sources[s].Kind is SourceKind.Museum or SourceKind.Article or SourceKind.Book))
@@ -191,7 +173,7 @@ internal sealed partial class PatternReader
         var source = f["provenance"];
         var kind = source["kind"].OneOf("interpretation", "transcription");
         var link = source["url"].Link();
-        if (!refs.Any(r => _sources[r].Url == link)) throw source["url"].Error("cite this URL in the motif's source IDs");
+        if (!refs.Any(r => _sources[r].Url.AbsoluteUri == link.AbsoluteUri)) throw source["url"].Error("cite this URL in the motif's source IDs");
         var provenance = new MotifProvenance(kind, link, source.Optional("museum")?.Text(), source.Optional("inventory")?.Text(),
             source.Optional("publication")?.Text(), source.Optional("plate")?.Text(), source.Optional("date")?.Bilingual(), source.Optional("place")?.Bilingual());
         if (kind == "transcription" && (provenance.Date is null || provenance.Place is null ||

@@ -1,0 +1,39 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Crosshatching beside the triangles.",
+    "uk": "Сітка збоку від трикутників."
+  },
+  "figure": "Square",
+  "sources": ["object2"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "first third of 20th century",
+      "uk": "перша третина ХХ ст."
+    },
+    "place": {
+      "uk": "Пістинь, повіт Косів, Івано-Франківська область, Гуцульщина",
+      "en": "Pistyn, Kosiv county, Ivano-Frankivsk oblast, Hutsul region"
+    },
+    "museum": "МЕХП НАН України · Lviv",
+    "inventory": "ЕП 57176",
+    "url": "https://www.pysanka.org.ua/pysanka/p-049.html"
+  },
+  "drawing": {
+    "parts": [
+      {"shape":"polygon","role":1,"args":[-6,-10,6,-10,6,10,-6,10]},
+      {"shape":"line","role":2,"args":[0.52,-5,-9,5,-2]},
+      {"shape":"line","role":2,"args":[0.52,-5,-6,5,1]},
+      {"shape":"line","role":2,"args":[0.52,-5,-3,5,4]},
+      {"shape":"line","role":2,"args":[0.52,-5,0,5,7]},
+      {"shape":"line","role":2,"args":[0.52,-5,3,5,10]},
+      {"shape":"line","role":2,"args":[0.52,5,-9,-5,-2]},
+      {"shape":"line","role":2,"args":[0.52,5,-6,-5,1]},
+      {"shape":"line","role":2,"args":[0.52,5,-3,-5,4]},
+      {"shape":"line","role":2,"args":[0.52,5,0,-5,7]},
+      {"shape":"line","role":2,"args":[0.52,5,3,-5,10]}
+    ]
+  },
+  "_comment": "Pistyn, visible upper cross and left lattice. Lines reduced to the principal divisions. Curvature omitted."
+}

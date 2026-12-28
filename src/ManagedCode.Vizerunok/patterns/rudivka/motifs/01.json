@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Sleeve, two-colour flower.",
+    "uk": "Рукав, двоколірна квітка."
+  },
+  "figure": "Round",
+  "sources": ["detail", "item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "1914 CE",
+      "uk": "1914 р."
+    },
+    "place": {
+      "uk": "Рудівка, Сватівський район, Луганська область, Слобожанщина",
+      "en": "Rudivka, Svatove district, Luhansk oblast, Slobozhanshchyna"
+    },
+    "publication": "НМНАПУ · Вишиваний оберіг",
+    "plate": "Фото 8 · PDF 9",
+    "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9"
+  },
+  "drawing": {
+    "grid": ["0000001100011000000", "0000011110111100000", "0000011110111100000", "0001101110111011000", "0011110110110111100", "0001111012101111000", "0011111122211111100", "0000000020200000000", "0000001112111000000", "0020100112110010200", "0220110012100110220", "0001110202020111000", "0000002200022000000", "0000022010102200000", "0000000110110000000", "0000001112111000000", "0000002220222000000", "0000000220220000000", "0000000020200000000"]
+  },
+  "_comment": "НМНАПУ · Оксана Гордієць (кураторка). Museum exhibition, no open image licence identified. Slanted stitch lattice read from the isolated flower. Stitch transitions between the blue stem and the upper petals are uncertain. Source detail (pixels): [1707, 640, 2025, 974]."
+}

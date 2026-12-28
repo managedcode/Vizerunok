@@ -1,17 +1,17 @@
 “Lviv” · Lemko pysanka
-Lemko region in the Carpathians: partly Zakarpattia oblast, mostly today's Poland and Slovakia
+Historical Lemko region. The pin-drawn eggs here come from Chornoriky and Lukavytsia in present-day Poland.
 
-The tool is an ordinary pin, often stuck into a pencil or a wooden handle. The Lemkos of Poland were forced out of their villages in 1947. The egg maker Anna Kyrpan says that many of them began to dye eggs black only after that; before, the eggs were bright.
-Drops of melted wax are placed on the egg with the head of a pin and pulled into short strokes, then the egg is dyed.
+The museum dates the Chornoriky examples to 1913 and the Lukavytsia example to 1928.
+A pin draws short drops of wax before dyeing. This technique also occurs in the Boiko and Sian regions.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Sosonka (horsetail). A stem with short strokes on both sides, like a small pine branch.
+Pysanka, cross.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #d8102a, the main colours are #ffffff and #ffc72e, with #ffffff for accents and #ffffff for outlines.
-Traditional palette · Bright single colours: red, orange, green, blue, violet. Older eggs usually had one colour.
-Colour check in five views passed. Minimum contrast 4.28∶1, minimum OKLab distance 0.146.
+On #895221, the main colours are #fff2ca and #fff2ca, with #fff2ca for accents and #fff2ca for outlines.
+Traditional palette · On pin-drawn museum eggs of 1913–1928 the ground is usually onion-skin brown. Red, violet and mustard occur, black rarely.
+Colour check in five views passed. Minimum contrast 5.40∶1, minimum OKLab distance 0.466.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school lemko --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -19,5 +19,9 @@ vizerunok generate --school lemko --shape tile --style abstract --roundness 0 --
 Sources
 https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html
 https://pysanky.info/Lemko/Pysanky.html
-https://pysanky.info/Symbols_NEW/Phytomorphic.html
-https://dmh.lviv.ua/zaproshuyemo-na-majster-klas-z-malyuvannya-lemkivskoyi-pysanky.html
+https://nz.lviv.ua/archiv/2024-5/24.pdf
+https://www.pysanka.org.ua/pysanka/p-021.html
+https://www.pysanka.org.ua/pysanka/p-001.html
+https://www.pysanka.org.ua/pysanka/p-003.html
+https://www.pysanka.org.ua/pysanka/p-132.html
+https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BC%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0

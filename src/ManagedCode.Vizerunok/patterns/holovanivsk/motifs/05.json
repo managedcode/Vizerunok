@@ -1,0 +1,31 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Upright bud between the birds.",
+    "uk": "Брунька між птахами."
+  },
+  "figure": "Any",
+  "sources": ["item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "First half of the 20th century",
+      "uk": "Перша половина ХХ століття"
+    },
+    "place": {
+      "en": "Holovanivsk district, Kirovohrad oblast, village unknown",
+      "uk": "Голованівський район, Кіровоградська область, село невідоме"
+    },
+    "museum": "Музей Івана Гончара",
+    "inventory": "КН-21619",
+    "url": "https://honchar.org.ua/collections/detail/3603"
+  },
+  "drawing": {
+    "parts": [
+      {"shape":"polygon","role":1,"args":[-5.71,9.59,-5.71,10.04,-4.34,10.04,-4.34,9.59,-4.79,9.13,-5.25,9.13]},
+      {"shape":"polygon","role":1,"args":[-0.23,-9.13,-1.6,-8.22,-1.6,-5.02,-2.05,-4.57,-1.6,-4.11,-2.51,-3.2,-2.97,-3.2,-4.34,-1.83,-4.79,-1.83,-4.79,-0.91,-5.71,0.0,-5.71,2.28,-5.25,2.28,-4.79,2.74,-4.79,3.2,-2.51,3.2,-2.05,2.74,-0.23,2.74,-0.23,2.28,0.68,1.37,1.14,1.37,1.14,0.91,2.51,-1.37,2.51,-2.74,1.14,-4.11,1.14,-6.85,0.68,-7.3,0.68,-8.22]},
+      {"shape":"polygon","role":0,"args":[-0.23,-2.74,0.23,-2.28,0.23,-1.37,-0.23,-0.91,-1.14,-0.91,-1.6,-0.46,-2.05,0.91,-2.97,1.83,-4.34,1.83,-4.79,1.37,-4.79,0.46,-3.88,-0.46,-3.42,-0.46,-1.6,-2.28]}
+    ]
+  },
+  "_comment": "Detail 6, shoulder. Read at the scale of the visible blocks. Thread counts and exact joins are uncertain."
+}

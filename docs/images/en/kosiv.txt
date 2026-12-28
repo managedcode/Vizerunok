@@ -1,12 +1,12 @@
 “Lviv” · Kosiv ceramics
-Kosiv, Pistyn and Kuty, Ivano-Frankivsk region
+Kosiv and Pistyn in Ivano-Frankivsk oblast. The tradition also includes Kuty.
 
-In the kiln the green paint runs a little, and potters call these marks "tears". At the Kolomyia exhibition of 1880 Emperor Franz Joseph bought a tiled stove by the Kosiv master Oleksa Bakhmatiuk. UNESCO inscribed the tradition in 2019.
+The KNUKiM library illustrates a painted stove tile dated 1840. UNESCO inscribed the tradition in 2019.
 Local grey clay is covered with white clay, the drawing is scratched through it with a metal point, then the piece is fired, coloured with metal oxides, glazed and fired again.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Kvity (flowers). Simple outlined flowers with leaves.
+Dark lines trace pairs of waves.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #ffc02e, the main colours are #0b7d3c and #fff3d1, with #ffffff for accents and #3b1a0c for outlines.
@@ -19,6 +19,7 @@ vizerunok generate --school kosiv --shape tile --style abstract --roundness 0 --
 Sources
 https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456
 https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0
-https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
 https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/
-https://www.ifkm.if.ua/page227.html
+https://nz.lviv.ua/archiv/2012-4/18.pdf
+https://honchar.org.ua/collections/detail/1938
+https://honchar.org.ua/collections/detail/2124

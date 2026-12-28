@@ -1,12 +1,7 @@
 {
-  "term": 1,
-  "name": {
-    "en": "Zirka (star)",
-    "uk": "Зірка"
-  },
   "description": {
-    "en": "A geometric star, usually with eight points.",
-    "uk": "Геометрична зірка, зазвичай восьмикутна."
+    "en": "A star in a geometric band.",
+    "uk": "Зірка в геометричній смузі."
   },
   "figure": "Triangular",
   "sources": ["s1"],
@@ -27,24 +22,24 @@
   },
   "choices": {
     "Any": [
-      [0,1,2],
-      [3,4,5],
-      [6,7,8]
+      [0, 1, 2],
+      [3, 4, 5],
+      [6, 7, 8]
     ],
     "Square": [
-      [0,1,2],
-      [3,4,5],
-      [0,1,2]
+      [0, 1, 2],
+      [3, 4, 5],
+      [0, 1, 2]
     ],
     "Triangular": [
-      [6,7,8],
-      [6,7,8],
-      [6,7,8]
+      [6, 7, 8],
+      [6, 7, 8],
+      [6, 7, 8]
     ],
     "Side": [
-      [0,1,2],
-      [3,4,5],
-      [6,7,8]
+      [0, 1, 2],
+      [3, 4, 5],
+      [6, 7, 8]
     ]
   },
   "variants": [
@@ -78,16 +73,8 @@
       ],
       "notes": [
         {
-          "en": "an openwork rhombus, light as a net",
-          "uk": "ажурний ромб, легкий, мов сітка"
-        },
-        {
-          "en": "nine cut holes",
-          "uk": "дев'ять вирізаних віконець"
-        },
-        {
-          "en": "Romb (rhombus). A diamond in many variants, the most popular geometric figure here.",
-          "uk": "«Ромб». Ромб у багатьох варіантах, найпопулярніша геометрична фігура в цьому краї."
+          "en": "A star in a geometric band.",
+          "uk": "Зірка в геометричній смузі."
         }
       ]
     },
@@ -121,16 +108,8 @@
       ],
       "notes": [
         {
-          "en": "an openwork rhombus, light as a net",
-          "uk": "ажурний ромб, легкий, мов сітка"
-        },
-        {
-          "en": "nine cut holes",
-          "uk": "дев'ять вирізаних віконець"
-        },
-        {
-          "en": "Romb (rhombus). A diamond in many variants, the most popular geometric figure here.",
-          "uk": "«Ромб». Ромб у багатьох варіантах, найпопулярніша геометрична фігура в цьому краї."
+          "en": "A star in a geometric band.",
+          "uk": "Зірка в геометричній смузі."
         }
       ]
     },
@@ -164,16 +143,8 @@
       ],
       "notes": [
         {
-          "en": "an openwork rhombus, light as a net",
-          "uk": "ажурний ромб, легкий, мов сітка"
-        },
-        {
-          "en": "nine cut holes",
-          "uk": "дев'ять вирізаних віконець"
-        },
-        {
-          "en": "Romb (rhombus). A diamond in many variants, the most popular geometric figure here.",
-          "uk": "«Ромб». Ромб у багатьох варіантах, найпопулярніша геометрична фігура в цьому краї."
+          "en": "A star in a geometric band.",
+          "uk": "Зірка в геометричній смузі."
         }
       ]
     },
@@ -223,16 +194,8 @@
       ],
       "notes": [
         {
-          "en": "an openwork rhombus, light as a net",
-          "uk": "ажурний ромб, легкий, мов сітка"
-        },
-        {
-          "en": "a net of small holes",
-          "uk": "сітка дрібних віконець"
-        },
-        {
-          "en": "Romb (rhombus). A diamond in many variants, the most popular geometric figure here.",
-          "uk": "«Ромб». Ромб у багатьох варіантах, найпопулярніша геометрична фігура в цьому краї."
+          "en": "A star in a geometric band.",
+          "uk": "Зірка в геометричній смузі."
         }
       ]
     },
@@ -282,16 +245,8 @@
       ],
       "notes": [
         {
-          "en": "an openwork rhombus, light as a net",
-          "uk": "ажурний ромб, легкий, мов сітка"
-        },
-        {
-          "en": "a net of small holes",
-          "uk": "сітка дрібних віконець"
-        },
-        {
-          "en": "Romb (rhombus). A diamond in many variants, the most popular geometric figure here.",
-          "uk": "«Ромб». Ромб у багатьох варіантах, найпопулярніша геометрична фігура в цьому краї."
+          "en": "A star in a geometric band.",
+          "uk": "Зірка в геометричній смузі."
         }
       ]
     },
@@ -341,16 +296,8 @@
       ],
       "notes": [
         {
-          "en": "an openwork rhombus, light as a net",
-          "uk": "ажурний ромб, легкий, мов сітка"
-        },
-        {
-          "en": "a net of small holes",
-          "uk": "сітка дрібних віконець"
-        },
-        {
-          "en": "Romb (rhombus). A diamond in many variants, the most popular geometric figure here.",
-          "uk": "«Ромб». Ромб у багатьох варіантах, найпопулярніша геометрична фігура в цьому краї."
+          "en": "A star in a geometric band.",
+          "uk": "Зірка в геометричній смузі."
         }
       ]
     },
@@ -383,16 +330,8 @@
       ],
       "notes": [
         {
-          "en": "an openwork rhombus, light as a net",
-          "uk": "ажурний ромб, легкий, мов сітка"
-        },
-        {
-          "en": "a rozha flower in the middle",
-          "uk": "рожа посередині"
-        },
-        {
-          "en": "Romb (rhombus). A diamond in many variants, the most popular geometric figure here.",
-          "uk": "«Ромб». Ромб у багатьох варіантах, найпопулярніша геометрична фігура в цьому краї."
+          "en": "A star in a geometric band.",
+          "uk": "Зірка в геометричній смузі."
         }
       ]
     },
@@ -425,16 +364,8 @@
       ],
       "notes": [
         {
-          "en": "an openwork rhombus, light as a net",
-          "uk": "ажурний ромб, легкий, мов сітка"
-        },
-        {
-          "en": "a rozha flower in the middle",
-          "uk": "рожа посередині"
-        },
-        {
-          "en": "Romb (rhombus). A diamond in many variants, the most popular geometric figure here.",
-          "uk": "«Ромб». Ромб у багатьох варіантах, найпопулярніша геометрична фігура в цьому краї."
+          "en": "A star in a geometric band.",
+          "uk": "Зірка в геометричній смузі."
         }
       ]
     },
@@ -467,18 +398,14 @@
       ],
       "notes": [
         {
-          "en": "an openwork rhombus, light as a net",
-          "uk": "ажурний ромб, легкий, мов сітка"
-        },
-        {
-          "en": "a rozha flower in the middle",
-          "uk": "рожа посередині"
-        },
-        {
-          "en": "Romb (rhombus). A diamond in many variants, the most popular geometric figure here.",
-          "uk": "«Ромб». Ромб у багатьох варіантах, найпопулярніша геометрична фігура в цьому краї."
+          "en": "A star in a geometric band.",
+          "uk": "Зірка в геометричній смузі."
         }
       ]
     }
-  ]
+  ],
+  "name": {
+    "en": "Zirka (star)",
+    "uk": "Зірка"
+  }
 }

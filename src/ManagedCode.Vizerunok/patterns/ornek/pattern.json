@@ -40,21 +40,15 @@
   },
   "history": [
     {
-      "year": 1944,
-      "en": "After the deportation of the Crimean Tatars in 1944 the craft went into decline.",
-      "uk": "Після депортації кримських татар 1944 року ремесло занепало.",
-      "sources": ["s1", "s2", "s3"]
-    },
-    {
-      "year": 1990,
-      "en": "After the return to Crimea in 1990 Zuleikha Bekirova, one of the oldest embroiderers, taught a first group of 12 girls.",
-      "uk": "Після повернення до Криму 1990 року Зулейха Бекірова, одна з найстарших вишивальниць, навчила першу групу з 12 дівчат.",
-      "sources": ["s2", "s3"]
+      "year": null,
+      "en": "After her return to Crimea, Zuleikha Bekirova (1913–1999) taught a first group of twelve girls.",
+      "uk": "Після повернення до Криму Зулейха Бекірова (1913–1999) навчила першу групу з дванадцяти дівчат.",
+      "sources": ["s2"]
     },
     {
       "year": 2021,
-      "en": "UNESCO inscribed Ornek in 2021.",
-      "uk": "ЮНЕСКО внесла орнек до списку у 2021 році.",
+      "en": "UNESCO inscribed Örnek in 2021.",
+      "uk": "У 2021 році орьнек внесли до списку ЮНЕСКО.",
       "sources": ["s1"]
     }
   ],
@@ -69,9 +63,9 @@
     "sources": ["s1", "s2"]
   },
   "colors": {
-    "en": "Flowers and trees are most often shown in shades of pink, green, yellow and blue.",
-    "uk": "Квіти й дерева найчастіше зображують у відтінках рожевого, зеленого, жовтого і синього.",
-    "sources": ["s1", "s2"]
+    "en": "Colour helps distinguish the plant signs. The museum pouch has metallic embroidery on dark velvet.",
+    "uk": "Добір кольорів підкреслює рослинні знаки. На музейному кисеті металеві нитки видно на темному оксамиті.",
+    "sources": ["s1", "early"]
   },
   "pen": "stitch",
   "palettes": [
@@ -98,14 +92,9 @@
     }
   ],
   "schemeSources": ["s1", "s2"],
-  "schemes": [
-    "Axis",
-    "Medallion"
-  ],
+  "schemes": ["Axis", "Medallion"],
   "layout": {
-    "central": [
-      1
-    ],
+    "central": [1],
     "side": true
   },
   "acceptance": {
@@ -116,13 +105,34 @@
     "recentInvention": false,
     "earliest": {
       "year": 1900,
-      "en": "A velvet pouch from Crimea bears embroidered Örnek on both faces. The museum dates it to 1800–1900.",
-      "uk": "На обох боках оксамитового кисета з Криму вишито орьнек. Музей датує його 1800–1900 роками.",
-      "sources": [
-        "early"
-      ]
+      "en": "Savchenko dates the museum group of embroidered pouches from the late 18th to the early 20th century. Pouch T-5742 is dated 1800–1900.",
+      "uk": "Савченко датує музейну групу вишитих кисетів кінцем 18 — початком 20 століття. Кисет Т-5742 датовано 1800–1900 роками.",
+      "sources": ["study", "early"]
     }
   },
+  "naturalPalettes": [
+    {
+      "ground": "#ffffff",
+      "main": "#1f6fb5",
+      "second": "#d3202f",
+      "accent": "#f2b01e",
+      "line": "#17633c"
+    },
+    {
+      "ground": "#0f4c81",
+      "main": "#ffffff",
+      "second": "#5fc3e4",
+      "accent": "#f2b01e",
+      "line": "#a9dcc0"
+    },
+    {
+      "ground": "#f7ead0",
+      "main": "#c8102e",
+      "second": "#1f6fb5",
+      "accent": "#f2b01e",
+      "line": "#17633c"
+    }
+  ],
   "sources": [
     {
       "id": "s1",
@@ -161,18 +171,6 @@
       }
     },
     {
-      "id": "s4",
-      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
-      "author": "Міністерство культури України",
-      "year": 2024,
-      "kind": "Register",
-      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
-      "supports": {
-        "en": "Heritage listing",
-        "uk": "Внесення до переліку спадщини"
-      }
-    },
-    {
       "id": "early",
       "title": "Кисет. Нішан кисесі",
       "author": "Національний музей історії України",
@@ -183,90 +181,18 @@
         "en": "A velvet pouch from Crimea bears embroidered Örnek on both faces. The museum dates it to 1800–1900.",
         "uk": "На обох боках оксамитового кисета з Криму вишито орьнек. Музей датує його 1800–1900 роками."
       }
-    }
-  ],
-  "naturalPalettes": [
-    {
-      "ground": "#ffffff",
-      "main": "#1f6fb5",
-      "second": "#d3202f",
-      "accent": "#f2b01e",
-      "line": "#17633c"
     },
     {
-      "ground": "#0f4c81",
-      "main": "#ffffff",
-      "second": "#5fc3e4",
-      "accent": "#f2b01e",
-      "line": "#a9dcc0"
-    },
-    {
-      "ground": "#f7ead0",
-      "main": "#c8102e",
-      "second": "#1f6fb5",
-      "accent": "#f2b01e",
-      "line": "#17633c"
-    }
-  ],
-  "managedPalettes": [
-    {
-      "ground": "#dcf1ff",
-      "main": "#1a6dff",
-      "second": "#93d5ff",
-      "accent": "#d90f6b",
-      "line": "#1d0a5c"
-    },
-    {
-      "ground": "#1a6dff",
-      "main": "#ffffff",
-      "second": "#93d5ff",
-      "accent": "#ffd93b",
-      "line": "#1d0a5c"
-    },
-    {
-      "ground": "#93d5ff",
-      "main": "#d90f6b",
-      "second": "#ffa8e2",
-      "accent": "#ffd93b",
-      "line": "#1d0a5c"
-    }
-  ],
-  "terms": [
-    {
-      "term": 2,
-      "name": {
-        "en": "Kyparys (cypress)",
-        "uk": "Кипарис"
-      },
-      "description": {
-        "en": "A narrow upright tree. A cypress or a poplar is often read as a sign of an adult man.",
-        "uk": "У стрункому дереві часто вбачають образ дорослого чоловіка."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 4,
-      "name": {
-        "en": "Hvozdyka (carnation)",
-        "uk": "Гвоздика"
-      },
-      "description": {
-        "en": "A fan-shaped flower with a toothed edge. It is often read as a sign of an older person, wisdom and experience.",
-        "uk": "Віялоподібну квітку із зубчастим краєм часто пов’язують зі старшою людиною, мудрістю й досвідом."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 5,
-      "name": {
-        "en": "Kobek (navel)",
-        "uk": "Кобек"
-      },
-      "description": {
-        "en": "A rhombus used in weaving; the Crimean Tatar word means \"navel\".",
-        "uk": "Ромб, який використовують у ткацтві; кримськотатарською слово означає «пуп»."
-      },
-      "sources": ["s1", "s2"]
+      "id": "study",
+      "kind": "Article",
+      "title": "О. Савченко · Східний світ, 2025, № 2",
+      "author": null,
+      "year": 2025,
+      "url": "https://doi.org/10.15407/orientw2025.02.099",
+      "supports": {
+        "en": "Embroidered pouches in the National Museum",
+        "uk": "Вишиті кисети Національного музею"
+      }
     }
   ]
 }

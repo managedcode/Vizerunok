@@ -49,12 +49,12 @@ void Draw(string folder, PatternLanguage language, string[] names)
         Arrangement = PatternArrangement.Checkerboard,
     });
     Example("structure-bands", cover with { School = "hutsul", Scheme = PatternScheme.Bands });
-    Example("structure-medallion", cover with { School = "gagauz", Scheme = PatternScheme.Medallion });
+    Example("structure-medallion", cover with { School = "kylym", Scheme = PatternScheme.Medallion });
     Example("structure-radial", cover with { School = "mosiazh", Scheme = PatternScheme.Radial });
     Example("structure-axis", cover with { School = "vytynanka", Scheme = PatternScheme.Axis });
     Example("mix-hutsul-kosiv", cover with { Schools = ["hutsul", "kosiv"] });
     var natural = cover with { Style = PatternStyle.Natural };
-    Example("mix-petrykivka-ruzha", natural with { Schools = ["petrykivka", "ruzha"] });
+    Example("mix-petrykivka-hutsul-pysanka", natural with { Schools = ["petrykivka", "hutsul-pysanka"] });
     Example("mix-kryvulka-rizba", natural with { Schools = ["kryvulka", "rizba"] });
     Example("mix-vybiika-lemko-poltava", natural with { Schools = ["vybiika", "lemko", "poltava"] });
     foreach (var school in Schools.All)

@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Sleeve, red pairs at the junction.",
+    "uk": "Рукав, червоні пари на зламі."
+  },
+  "figure": "Triangular",
+  "sources": ["detail", "item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "1914 CE",
+      "uk": "1914 р."
+    },
+    "place": {
+      "uk": "Рудівка, Сватівський район, Луганська область, Слобожанщина",
+      "en": "Rudivka, Svatove district, Luhansk oblast, Slobozhanshchyna"
+    },
+    "publication": "НМНАПУ · Вишиваний оберіг",
+    "plate": "Фото 8 · PDF 9",
+    "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9"
+  },
+  "drawing": {
+    "grid": ["00000000000000000", "00000000000000000", "00000000000000000", "00100000200000100", "01100000200000110", "11101000200010111", "00011000200011000", "00111010201011100", "00000110201100000", "00001110201110000", "00000001010000000", "00000011011000000", "00000111011100000", "00000000000000000", "00000000000000000", "00000000000000000", "00000000000000000"]
+  },
+  "_comment": "НМНАПУ · Оксана Гордієць (кураторка). Museum exhibition, no open image licence identified. Three descending red branches on each side. The centre turns from blue to red below this section. Source detail (pixels): [716, 555, 1001, 690]."
+}

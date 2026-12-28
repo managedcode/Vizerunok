@@ -66,15 +66,15 @@ public sealed class MixTests
     [Test]
     public async Task PartnerOrderDoesNotChangeTheDesignOrInlineIds()
     {
-        var settings = new PatternOptions { Schools = ["kryvulka", "tavriia", "rizba"], CssClass = "A&B" };
+        var settings = new PatternOptions { Schools = ["kryvulka", "malynivka", "rizba"], CssClass = "A&B" };
         foreach (var style in Enum.GetValues<PatternStyle>())
         {
             foreach (var shape in Enum.GetValues<PatternShape>())
             {
                 var options = settings with { Shape = shape, Style = style };
                 var first = PatternGenerator.Generate("Ruta", options);
-                var other = PatternGenerator.Generate("Ruta", options with { Schools = ["Kryvulka", "RIZBA", "tavriia"] });
-                var swapped = PatternGenerator.Generate("Ruta", options with { Schools = ["tavriia", "kryvulka", "rizba"] });
+                var other = PatternGenerator.Generate("Ruta", options with { Schools = ["Kryvulka", "RIZBA", "malynivka"] });
+                var swapped = PatternGenerator.Generate("Ruta", options with { Schools = ["malynivka", "kryvulka", "rizba"] });
                 var pair = PatternGenerator.Generate("Ruta", options with { Schools = ["kryvulka", "rizba"] });
                 await Assert.That(first.Svg).IsEqualTo(other.Svg);
                 await Assert.That(first.Explain()).IsEqualTo(other.Explain());

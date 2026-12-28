@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Sleeve, flower with white openings.",
+    "uk": "Рукав, квітка з білими проміжками."
+  },
+  "figure": "Round",
+  "sources": ["detail", "item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "early 20th century",
+      "uk": "початок ХХ ст."
+    },
+    "place": {
+      "uk": "Єгорівка, Зачатівка, Нікольське, Волноваський район, Донеччина, Степ. Село окремої речі не встановлене",
+      "en": "Yehorivka, Zachativka and Nikolske group, Volnovakha district, Donetsk oblast, Steppe. Village of this piece unconfirmed"
+    },
+    "publication": "НМНАПУ · Вишиваний оберіг",
+    "plate": "Фото 18 · PDF 19",
+    "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19"
+  },
+  "drawing": {
+    "grid": ["0110110", "1111111", "1102011", "1122211", "1102011", "1111111", "0110110"]
+  },
+  "_comment": "НМНАПУ · Оксана Гордієць (кураторка). Museum exhibition, no open image licence identified. Four light spaces counted on the diagonal. The lower left outline is foreshortened. Source detail (pixels): [973, 851, 1055, 933]."
+}

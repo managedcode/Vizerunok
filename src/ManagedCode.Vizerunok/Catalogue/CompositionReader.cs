@@ -1,3 +1,4 @@
+using ManagedCode.Vizerunok.Color;
 using ManagedCode.Vizerunok.Drawing;
 
 namespace ManagedCode.Vizerunok;
@@ -31,15 +32,17 @@ internal sealed partial class PatternReader
                 throw settings.Error($"calm needs a {figure} motif");
         }
 
+        var pen = root["pen"].OneOf("stitch", "weave", "bead", "brush", "glaze", "carve", "print", "cut", "wax");
+        var counted = pen is "stitch" or "weave" or "bead";
         return new Alphabet
         {
             Order = root.Optional("order")?.Int(0, int.MaxValue) ?? int.MaxValue,
-            Pen = root["pen"].OneOf("stitch", "weave", "bead", "brush", "glaze", "carve", "print", "cut", "wax", "icing"),
+            Pen = pen,
             Draw = motifs,
             Notes = _terms.Values.Select(t => t.Label).ToArray(),
-            Palettes = Paints(root["palettes"]),
-            Natural = root.Has("naturalPalettes") ? Paints(root["naturalPalettes"]) : null,
-            Managed = root.Has("managedPalettes") ? Paints(root["managedPalettes"]) : null,
+            Palettes = Paints(root["palettes"], counted),
+            Natural = root.Has("naturalPalettes") ? Paints(root["naturalPalettes"], counted) : null,
+            Managed = root.Has("managedPalettes") ? Paints(root["managedPalettes"], counted) : null,
             Calm = calm,
             Central = settings.Has("central") ? Indices(settings["central"]) : [],
             Sharp = all.Take(settings.Optional("sharp")?.Int(1, motifs.Length) ?? motifs.Length).ToArray(),
@@ -54,7 +57,7 @@ internal sealed partial class PatternReader
         };
     }
 
-    private static Paint[] Paints(Field field) => field.Items(1).Select(p =>
+    private static Paint[] Paints(Field field, bool counted) => field.Items(1).Select(p =>
     {
         string Color(string role)
         {
@@ -65,6 +68,33 @@ internal sealed partial class PatternReader
         }
         var paint = new Paint(Color("ground"), Color("main"), Color("second"), Color("accent"), Color("line"));
         if (paint.Ground == paint.Main) throw p.Error("ground and main must be different");
+        if (counted) CheckTints(p, paint);
         return paint;
     }).ToArray();
+
+    // Roles can meet across a repeat or exchange places between adjacent tiles.
+    // Check the palette before contrast correction can disguise a blended edge.
+    private static void CheckTints(Field field, Paint paint)
+    {
+        var colors = paint.Colors.Distinct(StringComparer.Ordinal).Select(hex => new Swatch(hex)).ToArray();
+        foreach (var color in colors)
+        {
+            var tint = color.Views[0].Lab;
+            if (tint.L < 0.7) continue;
+            foreach (var first in colors)
+            {
+                var dark = first.Views[0].Lab;
+                if (dark.L >= tint.L) continue;
+                foreach (var last in colors)
+                {
+                    var light = last.Views[0].Lab;
+                    if (light.L <= tint.L || light.L - dark.L < 0.25) continue;
+                    var fraction = (tint.L - dark.L) / (light.L - dark.L);
+                    var blend = new Lab(tint.L, dark.A + fraction * (light.A - dark.A), dark.B + fraction * (light.B - dark.B));
+                    if (tint.Distance(blend) <= 0.05)
+                        throw field.Error($"pale tint {color.Hex} between {first.Hex} and {last.Hex} in counted work");
+                }
+            }
+        }
+    }
 }

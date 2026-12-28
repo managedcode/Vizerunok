@@ -1,0 +1,163 @@
+{
+  "key": "hutsul-pysanka",
+  "lat": 48.33,
+  "lon": 25.09,
+  "pen": "wax",
+  "schemes": ["Radial", "Bands"],
+  "schemeSources": ["object1", "object2", "object3"],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#853820",
+      "main": "#fff0c4",
+      "second": "#345721",
+      "accent": "#efb82a",
+      "line": "#345721"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1890,
+      "en": "The museum dates the Moskalivka egg EP 54762 to 1890.",
+      "uk": "Музей датує писанку ЕП 54762 з Москалівки 1890 роком.",
+      "sources": ["object1"]
+    }
+  },
+  "title": {
+    "en": "Hutsul pysanky of the Kosiv area",
+    "uk": "Гуцульські писанки Косівщини",
+    "sources": ["object1", "object2", "object3"]
+  },
+  "label": {
+    "en": "Kosiv pysanky",
+    "uk": "Писанки Косівщини",
+    "sources": ["object1", "object2", "object3"]
+  },
+  "region": {
+    "en": "Hutsul region",
+    "uk": "Гуцульщина",
+    "sources": ["object1", "object2", "object3"]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": ["object1", "object2", "object3"]
+  },
+  "place": {
+    "en": "Moskalivka and Pistyn, historic Kosiv county, Ivano-Frankivsk oblast",
+    "uk": "Москалівка й Пістинь, колишній Косівський повіт, Івано-Франківська область",
+    "sources": ["object1", "object2", "object3"]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": ["object1", "object2", "object3"]
+  },
+  "description": {
+    "en": "Lines divide the surface into fields of crosses and triangles.",
+    "uk": "Лінії ділять поверхню на поля з хрестами та трикутниками.",
+    "sources": ["object1", "object2", "study"]
+  },
+  "technique": {
+    "en": "Wax lines made with a stylus reserve successive colours.",
+    "uk": "Писачком наносять воскові лінії, зберігаючи попередні кольори.",
+    "sources": ["object1", "object2", "study"]
+  },
+  "usage": {
+    "en": "The bands cross on the egg from Moskalivka. On the Pistyn egg triangles fill the space between bands.",
+    "uk": "На писанці з Москалівки смуги перетинаються. На писанці з Пістиня проміжки між смугами заповнюють трикутники.",
+    "sources": ["object1", "object2", "study"]
+  },
+  "colors": {
+    "en": "Light lines, yellow and green on a reddish ground in the Pistyn example.",
+    "uk": "На писанці з Пістиня світлі лінії, жовтий і зелений на червонуватому тлі.",
+    "sources": ["object1", "object2", "study"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The 1911 egg is recorded only to Kosiv county. The wedge designs on plate XVIII of Kulzhynskyi’s 1899 catalogue come from Podillia and are excluded here.",
+      "uk": "Для писанки 1911 року зазначено лише Косівський повіт. Зразки з клинцями на таблиці 18 каталогу Кульжинського 1899 року походять із Поділля, тож тут їх не використано.",
+      "sources": ["object3", "catalogue"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Гуцульська писанка (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "object1",
+      "kind": "Museum",
+      "title": "МЕХП НАН України · Lviv · ЕП 54762",
+      "author": null,
+      "year": null,
+      "url": "https://www.pysanka.org.ua/pysanka/p-238.html",
+      "supports": {
+        "en": "Pysanka, crossing of bands",
+        "uk": "Писанка, перетин смуг"
+      }
+    },
+    {
+      "id": "object2",
+      "kind": "Museum",
+      "title": "МЕХП НАН України · Lviv · ЕП 57176",
+      "author": null,
+      "year": null,
+      "url": "https://www.pysanka.org.ua/pysanka/p-049.html",
+      "supports": {
+        "en": "Pysanka, field between bands",
+        "uk": "Писанка, поле між смугами"
+      }
+    },
+    {
+      "id": "object3",
+      "kind": "Museum",
+      "title": "МЕХП НАН України · Lviv · ЕП 57849",
+      "author": null,
+      "year": null,
+      "url": "https://www.pysanka.org.ua/pysanka/p-060.html",
+      "supports": {
+        "en": "Pysanka, eight sectors",
+        "uk": "Писанка, вісім секторів"
+      }
+    },
+    {
+      "id": "catalogue",
+      "kind": "Book",
+      "title": "С. Кульжинський · Описание коллекции народных писанок",
+      "author": null,
+      "year": 1899,
+      "url": "https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208",
+      "supports": {
+        "en": "Plate 18, Podillia comparison only",
+        "uk": "Таблиця 18, подільські зразки для порівняння"
+      }
+    },
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Г. Івашків · Народознавчі зошити 5",
+      "author": null,
+      "year": 2024,
+      "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf#page=20",
+      "supports": {
+        "en": "Pysanky from Pistyn",
+        "uk": "Писанки з Пістиня"
+      }
+    }
+  ]
+}

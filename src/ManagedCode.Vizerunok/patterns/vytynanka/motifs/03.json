@@ -1,5 +1,4 @@
 {
-  "term": 2,
   "name": {
     "en": "Rozetka (rosette)",
     "uk": "Розетка"
@@ -9,10 +8,10 @@
     "uk": "Кругла ажурна зірка або квітка."
   },
   "figure": "Round",
-  "sources": ["s1","s2"],
+  "sources": ["esu", "s2"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0"
+    "url": "https://esu.com.ua/article-34221"
   },
   "drawing": {
     "parts": [
@@ -46,9 +45,9 @@
   "choices": {
     "Any": [
       [
-        [0,1,2],
-        [3,4,5],
-        [6,7,8]
+        [0, 1, 2],
+        [3, 4, 5],
+        [6, 7, 8]
       ]
     ],
     "Side": 9

@@ -1,15 +1,10 @@
 {
-  "term": 4,
-  "name": {
-    "en": "Kucheriava kvitka (curly flower)",
-    "uk": "Кучерява квітка"
-  },
   "description": {
-    "en": "A flower with curled petals.",
-    "uk": "Квітка із закрученими пелюстками."
+    "en": "Spaska described a flower made of dots and strokes as curly.",
+    "uk": "Спаська описала квітку з крапок і рисок як кучеряву."
   },
   "figure": "Round",
-  "sources": ["s1","s2"],
+  "sources": ["s1", "vue"],
   "provenance": {
     "kind": "interpretation",
     "url": "https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html"
@@ -38,7 +33,7 @@
   },
   "choices": {
     "Any": [
-      [0,1,2,3]
+      [0, 1, 2, 3]
     ],
     "Side": 4
   },
@@ -81,8 +76,8 @@
       ],
       "notes": [
         {
-          "en": "Kucheriava kvitka (curly flower). A flower with curled petals.",
-          "uk": "«Кучерява квітка». Квітка із закрученими пелюстками."
+          "en": "Spaska described a flower made of dots and strokes as curly.",
+          "uk": "Спаська описала квітку з крапок і рисок як кучеряву."
         }
       ]
     },
@@ -130,8 +125,8 @@
       ],
       "notes": [
         {
-          "en": "Kucheriava kvitka (curly flower). A flower with curled petals.",
-          "uk": "«Кучерява квітка». Квітка із закрученими пелюстками."
+          "en": "Spaska described a flower made of dots and strokes as curly.",
+          "uk": "Спаська описала квітку з крапок і рисок як кучеряву."
         }
       ]
     },
@@ -185,8 +180,8 @@
       ],
       "notes": [
         {
-          "en": "Kucheriava kvitka (curly flower). A flower with curled petals.",
-          "uk": "«Кучерява квітка». Квітка із закрученими пелюстками."
+          "en": "Spaska described a flower made of dots and strokes as curly.",
+          "uk": "Спаська описала квітку з крапок і рисок як кучеряву."
         }
       ]
     },
@@ -246,8 +241,8 @@
       ],
       "notes": [
         {
-          "en": "Kucheriava kvitka (curly flower). A flower with curled petals.",
-          "uk": "«Кучерява квітка». Квітка із закрученими пелюстками."
+          "en": "Spaska described a flower made of dots and strokes as curly.",
+          "uk": "Спаська описала квітку з крапок і рисок як кучеряву."
         }
       ]
     },
@@ -267,10 +262,11 @@
       ],
       "notes": [
         {
-          "en": "Kosytsi (plant motifs). A plant element of the painting.",
-          "uk": "«Косиці». Рослинний елемент розпису."
+          "en": "Spaska described a flower made of dots and strokes as curly.",
+          "uk": "Спаська описала квітку з крапок і рисок як кучеряву."
         }
       ]
     }
-  ]
+  ],
+  "unnamed": true
 }

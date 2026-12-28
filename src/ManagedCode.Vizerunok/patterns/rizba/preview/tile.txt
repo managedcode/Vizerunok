@@ -1,5 +1,5 @@
 «Lviv» · Гуцульське різьблення
-Яворів, Косівський район, Івано-Франківська область
+Гуцульщина. З Яворова Косівського району походить родина різьбярів Шкрібляків.
 
 Щоб розмітити ружу, різьбяр креслить циркулем коло й ділить його на п’ять, шість або вісім частин.
 Майстри вирізають трикутні заглибини, а проміжки між ними заповнюють густими паралельними штрихами.
@@ -11,7 +11,7 @@
 Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
 Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
 Тло #e5a060, основні барви #4b2111 і #99471f, акцент #ffe3a1, контур #4b2111.
-Традиційні барви · Медові й каштанові відтінки передають світло й тінь на гранях заглибини.
+Традиційні барви · Для інкрустації поєднують деревину різних кольорів.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 6,05∶1, найменша відстань в OKLab — 0,162.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
@@ -20,5 +20,6 @@ vizerunok generate --school rizba --shape tile --style natural --roundness 0 --c
 Джерела
 https://nz.lviv.ua/archiv/2012-1/13.pdf
 https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy
-https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=1
-https://museum.mincult.gov.ua/collections/lozhkar-149667
+https://nz.lviv.ua/archiv/2018-5/13.pdf
+https://kolomyya.org/museum/wood.htm
+https://uk.wikipedia.org/wiki/%D0%A8%D0%BA%D1%80%D1%96%D0%B1%D0%BB%D1%8F%D0%BA%D0%B8

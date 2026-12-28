@@ -1,18 +1,13 @@
 {
-  "term": 0,
-  "name": {
-    "en": "Sitka (lattice)",
-    "uk": "Сітка"
-  },
   "description": {
-    "en": "Wide diagonal bands frame a circle.",
-    "uk": "Широкі навскісні смуги обрамляють коло."
+    "en": "Our version of a lattice of diamonds.",
+    "uk": "Наш варіант сітки з ромбів."
   },
   "figure": "Round",
-  "sources": ["s1"],
+  "sources": ["paper", "s1"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://museum.kh.ua/academic/publications.html?n=481"
+    "url": "https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf"
   },
   "flatSmall": true,
   "drawing": {
@@ -478,5 +473,9 @@
         {"shape":"dot","role":1,"args":[0,0,2.64]}
       ]
     }
+  },
+  "name": {
+    "en": "Rombova sitka (diamond lattice)",
+    "uk": "Ромбова сітка"
   }
 }

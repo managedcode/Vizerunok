@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Rosette with an open centre.",
+    "uk": "Розетка з відкритою серединою."
+  },
+  "figure": "Round",
+  "sources": ["item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "Early 20th century",
+      "uk": "Початок ХХ століття"
+    },
+    "place": {
+      "en": "Subotiv, Cherkasy oblast",
+      "uk": "Суботів, Черкаська область"
+    },
+    "museum": "Музей Івана Гончара",
+    "inventory": "КН-163",
+    "url": "https://honchar.org.ua/collections/detail/1193"
+  },
+  "drawing": {
+    "grid": ["0201020", "1021201", "0200020", "1100011", "0200020", "1021201", "0201020"]
+  },
+  "_comment": "Detail 5. Read at the scale of the visible blocks. Thread counts and exact joins are uncertain."
+}

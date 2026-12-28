@@ -1,20 +1,20 @@
 “Lviv” · Horodok stitch
 Horodok, Lviv oblast
 
-Rows of "moons" can be seen on shirts in photographs from a Ternopil exhibition of 1887. Later the simpler cross-stitch pushed this embroidery out. The Horodok stitch joined the national heritage list in 2024.
+Rows of "moons" can be seen on shirts in photographs from a Ternopil exhibition of 1887. Later the simpler cross-stitch pushed this embroidery out. In 2024 the national inventory recorded the revival of Horodok stitch after an interruption.
 Not one stitch but a fixed set: chain and buttonhole stitches make openwork "ladders", and dense satin stitch makes raised shapes between them.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+Woman’s shoulder inset, small flower beside the wavy stem.
 Misiachyky (little moons). Round raised rosettes worked very densely.
-Look for half-moons that close into a ring, a snake chain between half-moons and half-moons back to back around a rhombus.
+Look for half-moons that close into a ring and half-moons back to back around a rhombus.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #ffffff, the main colours are #c8102e and #881527, with #1c4fa0 for accents and #c8102e for outlines.
-Lightness adjusted for visibility #8f1d2c → #881527.
+On #ffffff, the main colours are #b01b28 and #151621, with #b01b28 for accents and #151621 for outlines.
 Traditional palette · Mostly red, with white lines and a little black or blue.
-Colour check in five views passed. Minimum contrast 4.88∶1, minimum OKLab distance 0.090.
+Colour check in five views passed. Minimum contrast 5.87∶1, minimum OKLab distance 0.198.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school horodok --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -22,5 +22,5 @@ vizerunok generate --school horodok --scheme bands --grid 1 --variety 3 --shape 
 Sources
 https://nz.lviv.ua/archiv/2020-4/6.pdf
 https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%88%D0%BE%D0%B2
-https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
-https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
+https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=33
+https://nz.lviv.ua/archiv/2020-4/6.pdf#page=6

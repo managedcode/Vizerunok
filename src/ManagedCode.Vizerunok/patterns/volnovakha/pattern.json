@@ -1,0 +1,139 @@
+{
+  "key": "volnovakha",
+  "lat": 47.71,
+  "lon": 37.22,
+  "pen": "stitch",
+  "schemes": ["Bands", "Repeat"],
+  "schemeSources": ["item", "detail"],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#fffaf2",
+      "main": "#ae142f",
+      "second": "#191621",
+      "accent": "#ae142f",
+      "line": "#191621"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1925,
+      "en": "The three shirts in photo 17 date to the early 20th century.",
+      "uk": "Три сорочки на фото 17 датовано початком ХХ століття.",
+      "sources": ["item"]
+    }
+  },
+  "title": {
+    "en": "Rose sleeves from the Volnovakha area",
+    "uk": "Рукави з трояндами з Волновахи й околиць",
+    "sources": ["item"]
+  },
+  "label": {
+    "en": "Volnovakha area",
+    "uk": "Волноващина",
+    "sources": ["item"]
+  },
+  "region": {
+    "en": "Steppe",
+    "uk": "Степ",
+    "sources": ["item"]
+  },
+  "oblast": {
+    "en": "Donetsk",
+    "uk": "Донецька",
+    "sources": ["item"]
+  },
+  "place": {
+    "en": "Yehorivka, Zachativka and Nikolske, Volnovakha district, Donetsk oblast",
+    "uk": "Єгорівка, Зачатівка та Нікольське, Волноваський район, Донецька область",
+    "sources": ["item"]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": ["item"]
+  },
+  "description": {
+    "en": "A fine chain of diamonds joins two rows of roses.",
+    "uk": "Тонкий ланцюжок ромбів поєднує два ряди троянд.",
+    "sources": ["item", "detail"]
+  },
+  "technique": {
+    "en": "Cross-stitch with small changes of colour inside the blooms.",
+    "uk": "Хрестик зі зміною барви всередині квіток.",
+    "sources": ["item", "detail"]
+  },
+  "usage": {
+    "en": "Roses run across the upper sleeve and stand apart below the gathers.",
+    "uk": "Угорі рукава троянди утворюють смуги, під збірками розміщені окремо.",
+    "sources": ["item", "detail"]
+  },
+  "colors": {
+    "en": "Red petals and black leaves on white.",
+    "uk": "Червоні пелюстки й чорне листя на білому.",
+    "sources": ["item", "detail"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The museum names the villages as a group. Photo 18 gives no village for the detail. Printed flower designs circulated widely.",
+      "uk": "Музей називає села разом. На фото 18 село для фрагмента не зазначено. Друковані квіткові узори поширювалися в різних краях.",
+      "sources": ["item", "detail", "context"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Українська вишивка (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "item",
+      "kind": "Museum",
+      "title": "НМНАПУ · Вишиваний оберіг · с. 18",
+      "author": "Оксана Гордієць",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18",
+      "supports": {
+        "en": "Shirt catalogue, p. 18",
+        "uk": "Каталог сорочок, с. 18"
+      }
+    },
+    {
+      "id": "detail",
+      "kind": "Museum",
+      "title": "НМНАПУ · Вишиваний оберіг · с. 19",
+      "author": "Оксана Гордієць",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19",
+      "supports": {
+        "en": "Enlarged embroidery, photo 18",
+        "uk": "Фрагмент вишивки, фото 18"
+      }
+    },
+    {
+      "id": "context",
+      "kind": "Museum",
+      "title": "Honchar Museum · Oleksandra Storchai on printed patterns",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/events/lektsiya-pro-brokarivsku-vyshyvku-oleksandra-storchaj-i535",
+      "supports": {
+        "en": "Circulation of printed designs",
+        "uk": "Поширення друкованих узорів"
+      }
+    }
+  ]
+}

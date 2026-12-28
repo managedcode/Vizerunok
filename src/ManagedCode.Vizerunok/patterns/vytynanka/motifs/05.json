@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Strichka (strip)",
+    "uk": "Стрічка"
+  },
+  "description": {
+    "en": "Our folded strip repeats one cut along the edge.",
+    "uk": "У нашій стрічці вздовж краю повторюється один виріз."
+  },
+  "figure": "Triangular",
+  "sources": ["esu", "s2"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://esu.com.ua/article-34221"
+  },
+  "drawing": {
+    "parts": [
+      {"shape":"polygon","role":1,"args":[-11,5,-11,-4,-5,2,0,-4,5,2,11,-4,11,5]}
+    ]
+  }
+}

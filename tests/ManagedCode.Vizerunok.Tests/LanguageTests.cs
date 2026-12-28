@@ -24,7 +24,7 @@ public sealed partial class LanguageTests
     [Test]
     public async Task MotifsUseLocalNamesAndEnglishMeanings()
     {
-        var pattern = PatternGenerator.Generate("Леся", new() { Shape = PatternShape.Cover });
+        var pattern = PatternGenerator.Generate("Леся", new() { School = "volyn", Shape = PatternShape.Cover });
         await Assert.That(pattern.Explain(PatternLanguage.English)).Contains("Volynska zvizda, the Volyn star");
         await Assert.That(pattern.Explain()).Contains("«Волинська звізда»");
         foreach (var school in Schools.All)

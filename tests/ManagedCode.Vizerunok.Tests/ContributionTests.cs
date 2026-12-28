@@ -48,9 +48,45 @@ public sealed class ContributionTests : IDisposable
             await Assert.That(school.History.All(f => f.Sources.Count > 0 && f.Sources.All(ids.Contains))).IsTrue();
             await Assert.That(school.Motifs.All(m => m.Sources.Count > 0 && m.Sources.All(ids.Contains))).IsTrue();
             await Assert.That(school.Citations["usage"].All(ids.Contains)).IsTrue();
-            await Assert.That(school.Evidence.Earliest is { Year: < 1950 } || school.Evidence.Reason is not null).IsTrue();
+            await Assert.That(school.Evidence.Status).IsEqualTo("documented");
+            await Assert.That(school.Evidence.Earliest is { Year: < 1950 }).IsTrue();
+            await Assert.That(school.Motifs.Count).IsGreaterThanOrEqualTo(5);
+            await Assert.That(school.Bibliography.Where(s => s.Kind != SourceKind.Wikipedia)
+                .Select(s => s.Url).Distinct().Count()).IsGreaterThanOrEqualTo(2);
         }
         await Assert.That(Schools.Get("volyn").Wikipedia!.Host).IsEqualTo("uk.wikipedia.org");
+    }
+
+    [Test]
+    public async Task PolissiaUsesSolidRedOnWhiteWithDarkDetails()
+    {
+        foreach (var paint in Schools.Get("polissia").Art.Palettes)
+        {
+            await Assert.That(paint.Ground).IsEqualTo("#ffffff");
+            await Assert.That(paint.Main).IsEqualTo("#b21026");
+            await Assert.That(paint.Accent).IsEqualTo(paint.Main);
+            await Assert.That(paint.Second is "#171512" or "#143666").IsTrue();
+            await Assert.That(paint.Line).IsEqualTo(paint.Second);
+        }
+    }
+
+    [Test]
+    [Arguments("stitch", "palettes")]
+    [Arguments("weave", "naturalPalettes")]
+    [Arguments("bead", "managedPalettes")]
+    public async Task CountedPalettesRejectPaleBlendsBetweenRedAndWhite(string pen, string set)
+    {
+        var folder = Example();
+        Edit(Path.Combine(folder, "pattern.json"), node =>
+        {
+            node["pen"] = pen;
+            var palette = node["palettes"]!.DeepClone();
+            palette[0]!["second"] = "#ffb3c0";
+            node[set] = palette;
+        });
+        var result = await RunAsync("validate", folder);
+        await Assert.That(result.Exit).IsNotEqualTo(0);
+        await Assert.That(result.Error).Contains("pale tint");
     }
 
     [Test]
@@ -97,6 +133,7 @@ public sealed class ContributionTests : IDisposable
 
     [Test]
     [Arguments("sources", "sources")]
+    [Arguments("single", "sources")]
     [Arguments("region", "region")]
     [Arguments("translation", "uk")]
     [Arguments("mixed", "en")]
@@ -130,6 +167,10 @@ public sealed class ContributionTests : IDisposable
             switch (problem)
             {
                 case "sources": node["sources"] = new JsonArray(); break;
+                case "single":
+                    node["sources"]!.AsArray().RemoveAt(3);
+                    node["sources"]!.AsArray().RemoveAt(1);
+                    break;
                 case "region": node.AsObject().Remove("region"); break;
                 case "translation": node["usage"]!.AsObject().Remove("uk"); break;
                 case "mixed": node["title"]!["en"] = "Some вишивка"; break;
@@ -146,7 +187,7 @@ public sealed class ContributionTests : IDisposable
                     node["acceptance"]!["revival"] = true;
                     node["acceptance"]!["continuesHistoricalObjects"] = false;
                     break;
-                case "mismatch": node["provenance"]!["url"] = "https://example.com"; break;
+                case "mismatch": node["provenance"]!["url"] = node["provenance"]!["url"]!.GetValue<string>() + "#page=99"; break;
                 case "palette": node["palettes"]![0]!["main"] = "#ffffff"; break;
                 case "provenance": node.AsObject().Remove("provenance"); break;
                 case "transcription": node["provenance"]!["kind"] = "transcription"; break;

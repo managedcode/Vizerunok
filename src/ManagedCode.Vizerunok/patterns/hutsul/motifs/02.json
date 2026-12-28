@@ -1,14 +1,13 @@
 {
-  "unnamed": true,
   "description": {
-    "en": "Four diamonds surround a fifth.",
-    "uk": "Чотири ромби оточують п’ятий."
+    "en": "Our version of a counted shoulder field.",
+    "uk": "Наше відтворення ліченого узору на уставці."
   },
   "figure": "Square",
-  "sources": ["s1","s2","s3","s4"],
+  "sources": ["s4", "early"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641"
+    "url": "https://kyiv.ua.museum-digital.org/object/3073"
   },
   "drawing": {
     "parts": [
@@ -100,8 +99,8 @@
       ],
       "notes": [
         {
-          "en": "a field of small rhombuses",
-          "uk": "поле з дрібних ромбів"
+          "en": "Our version of a counted shoulder field.",
+          "uk": "Наше відтворення ліченого узору на уставці."
         }
       ]
     },
@@ -133,8 +132,8 @@
       ],
       "notes": [
         {
-          "en": "a field of small rhombuses",
-          "uk": "поле з дрібних ромбів"
+          "en": "Our version of a counted shoulder field.",
+          "uk": "Наше відтворення ліченого узору на уставці."
         }
       ]
     },
@@ -166,8 +165,8 @@
       ],
       "notes": [
         {
-          "en": "a field of small rhombuses",
-          "uk": "поле з дрібних ромбів"
+          "en": "Our version of a counted shoulder field.",
+          "uk": "Наше відтворення ліченого узору на уставці."
         }
       ]
     },
@@ -199,8 +198,8 @@
       ],
       "notes": [
         {
-          "en": "a field of small rhombuses",
-          "uk": "поле з дрібних ромбів"
+          "en": "Our version of a counted shoulder field.",
+          "uk": "Наше відтворення ліченого узору на уставці."
         }
       ]
     },
@@ -232,8 +231,8 @@
       ],
       "notes": [
         {
-          "en": "a field of small rhombuses",
-          "uk": "поле з дрібних ромбів"
+          "en": "Our version of a counted shoulder field.",
+          "uk": "Наше відтворення ліченого узору на уставці."
         }
       ]
     },
@@ -265,8 +264,8 @@
       ],
       "notes": [
         {
-          "en": "a field of small rhombuses",
-          "uk": "поле з дрібних ромбів"
+          "en": "Our version of a counted shoulder field.",
+          "uk": "Наше відтворення ліченого узору на уставці."
         }
       ]
     },
@@ -298,8 +297,8 @@
       ],
       "notes": [
         {
-          "en": "a field of small rhombuses",
-          "uk": "поле з дрібних ромбів"
+          "en": "Our version of a counted shoulder field.",
+          "uk": "Наше відтворення ліченого узору на уставці."
         }
       ]
     },
@@ -331,10 +330,11 @@
       ],
       "notes": [
         {
-          "en": "a field of small rhombuses",
-          "uk": "поле з дрібних ромбів"
+          "en": "Our version of a counted shoulder field.",
+          "uk": "Наше відтворення ліченого узору на уставці."
         }
       ]
     }
-  ]
+  ],
+  "unnamed": true
 }

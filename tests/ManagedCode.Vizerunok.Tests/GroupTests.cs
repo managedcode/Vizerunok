@@ -15,7 +15,7 @@ public sealed class GroupTests
         await Assert.That(Group(names.Reverse()).Reverse().Select(p => p.School).SequenceEqual(patterns.Select(p => p.School))).IsTrue();
 
         var sample = Group(["Лада", "Ірина", "Мрія", "Дніпро", "Львів"]);
-        await Assert.That(sample.Select(p => p.School.Key).SequenceEqual(["borshchiv", "lemko", "panianky", "krolevets", "poltava"])).IsTrue();
+        await Assert.That(sample.Select(p => p.School.Key).SequenceEqual(["borshchiv", "lemko", "rizba", "malynivka", "poltava"])).IsTrue();
         await Assert.That(sample[0].Explain(PatternLanguage.English)).Contains("for this group");
         await Assert.That(sample[0].Explain()).Contains("для цієї групи");
         await Assert.That(sample[0].Explain()).Contains("--school borshchiv");
@@ -37,7 +37,7 @@ public sealed class GroupTests
             await Assert.That(previous.Contains(patterns[i].School)).IsFalse();
         }
         await Assert.That(patterns[0].School.Key).IsEqualTo("vybiika");
-        await Assert.That(patterns[Schools.All.Count].School.Key).IsEqualTo("plakhta");
+        await Assert.That(patterns[Schools.All.Count].School.Key).IsEqualTo("podillia");
     }
 
     [Test]

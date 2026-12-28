@@ -1,18 +1,18 @@
 “Lviv” · Ikanycha pysanka
-Mariupol, Donetsk region, Ukraine · Azov Greeks
+Greek villages around Mariupol, including Malyi Yanisol, Cherdakly and Bohatyr, Donetsk oblast
 
-Mariupol is under Russian occupation. Makers used surviving photographs to recreate eggs from the city’s museum.
+According to the museum researcher interviewed by Ukrinform, nearly 500 eggs were collected for the Mariupol gymnasium in 1904. Museum staff recorded designs on cards in 1928. After the loss of the Mariupol collection in 2022, Zoia Stashuk used digitised cards to reconstruct more than a hundred eggs. These drawings follow the cards directly.
 Wax covers the lines that should stay white as the egg goes into successively darker dyes.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Kvitka (flower). Petals of unequal length fan out above a chain.
+Lozenge between opposed flowers on the fourth card.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #100e19, the main colours are #f23936 and #ffc427, with #fffced for accents and #fffced for outlines.
-Traditional palette · White outlines, red and sometimes yellow on black.
-Colour check in five views passed. Minimum contrast 3.40∶1, minimum OKLab distance 0.142.
+On #19131c, the main colours are #f6d391 and #c52d23, with #e5a026 for accents and #c52d23 for outlines.
+Traditional palette · The cards show pale outlines, red and yellow against a dark ground.
+Colour check in five views passed. Minimum contrast 12.09∶1, minimum OKLab distance 0.260.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school ikanycha --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -20,4 +20,6 @@ vizerunok generate --school ikanycha --shape tile --style natural --roundness 0 
 Sources
 https://honchar.org.ua/exhibitions/ikanycha-mariupolska-pysanka-i515
 https://www.ukrinform.ua/rubric-culture/4108011-ikanica-vidrodzena-pisanka-mariupolskih-grekiv.html
-https://mininfra.gov.ua/news/onovleno-datu-zavershennia-boiovykh-dii-u-mariupoli
+https://static.ukrinform.com/photos/2026_04/1775051983-716.jpg
+https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0

@@ -1,29 +1,24 @@
 «Lviv» · Поліська вишивка
 Полісся: північ Рівненської, Волинської, Житомирської та Київської областей (приклад: Сарни, Рівненська область)
 
-Лічені стібки нагадують тканий узор. Поруч із вишивкою на Поліссі збереглося й ткацтво, зокрема в Обуховичах на Київщині.
+Лічені стібки нагадують тканий узор.
 Вишиваючи заволіканням, майстриня лічить нитки полотна й протягує між ними голку з червоною ниткою.
 
 Школу обрано вручну. Від імені залежать деталі композиції.
 Композиція — сітка з 4 × 4 клітинок, сусідні клітинки попарно віддзеркалено. Це вільна сучасна інтерпретація традиції.
-«Ромб». Ромби, окремі або вписані один в одного.
-У візерунку є тканий ромб зі сходинками і рівні смуги згори та знизу.
+Ромби, окремі або вписані один в одного.
 
 Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
 Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
-Тло #fbf3e2, основні барви #b3202a і #17151a, акцент #b3202a, контур #b3202a.
+Тло #ffffff, основні барви #b21026 і #171512, акцент #b21026, контур #171512.
 Традиційні барви · Червоний на білому, інколи з тонкою чорною або синьою смугою.
-Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,15∶1, найменша відстань в OKLab — 0,210.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,90∶1, найменша відстань в OKLab — 0,193.
 
 Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
 vizerunok generate --school polissia --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела
 https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B2%D0%BE%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F
-https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
-https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm
-https://isp.pano.pl.ua/article/download/148174/149404
-https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
 https://www.istvolyn.info/storage/uploads/dtKcx59AKM4dvGRXfcsQejXUSuDemke7gN7BjybR.pdf#page=274
-https://mincult.gov.ua/news/obukhovytske-tkatstvo-novyy-element-natsionalnoho-pereliku-nematerialnoi-kulturnoi-spadshchyny-ukrainy/
 https://honchar.org.ua/to-learn/sorochka-cholovicha-vyshyta-chervonymy-ta-chornymy-nytkamy-ornament-geometrychnyj-v-zirochky-1-1-1-1-i163
+https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf#page=9

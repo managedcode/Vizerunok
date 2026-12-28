@@ -1,14 +1,13 @@
 {
-  "unnamed": true,
   "description": {
-    "en": "One diamond fits inside the next.",
-    "uk": "Ромби вкладено один в один."
+    "en": "Nested lozenges in our rendering.",
+    "uk": "У нашому малюнку ромби вкладено один в один."
   },
   "figure": "Square",
-  "sources": ["s1","s2","s3","s4"],
+  "sources": ["s4", "early"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641"
+    "url": "https://kyiv.ua.museum-digital.org/object/3073"
   },
   "drawing": {
     "parts": [
@@ -100,8 +99,8 @@
       ],
       "notes": [
         {
-          "en": "nested rhombuses with teeth, set close together without empty cloth",
-          "uk": "вкладені ромби із зубцями, щільно, без порожнього полотна"
+          "en": "Nested lozenges in our rendering.",
+          "uk": "У нашому малюнку ромби вкладено один в один."
         }
       ]
     },
@@ -143,8 +142,8 @@
       ],
       "notes": [
         {
-          "en": "nested rhombuses with teeth, set close together without empty cloth",
-          "uk": "вкладені ромби із зубцями, щільно, без порожнього полотна"
+          "en": "Nested lozenges in our rendering.",
+          "uk": "У нашому малюнку ромби вкладено один в один."
         }
       ]
     },
@@ -186,8 +185,8 @@
       ],
       "notes": [
         {
-          "en": "nested rhombuses with teeth, set close together without empty cloth",
-          "uk": "вкладені ромби із зубцями, щільно, без порожнього полотна"
+          "en": "Nested lozenges in our rendering.",
+          "uk": "У нашому малюнку ромби вкладено один в один."
         }
       ]
     },
@@ -229,8 +228,8 @@
       ],
       "notes": [
         {
-          "en": "nested rhombuses with teeth, set close together without empty cloth",
-          "uk": "вкладені ромби із зубцями, щільно, без порожнього полотна"
+          "en": "Nested lozenges in our rendering.",
+          "uk": "У нашому малюнку ромби вкладено один в один."
         }
       ]
     },
@@ -272,8 +271,8 @@
       ],
       "notes": [
         {
-          "en": "nested rhombuses with teeth, set close together without empty cloth",
-          "uk": "вкладені ромби із зубцями, щільно, без порожнього полотна"
+          "en": "Nested lozenges in our rendering.",
+          "uk": "У нашому малюнку ромби вкладено один в один."
         }
       ]
     },
@@ -315,8 +314,8 @@
       ],
       "notes": [
         {
-          "en": "nested rhombuses with teeth, set close together without empty cloth",
-          "uk": "вкладені ромби із зубцями, щільно, без порожнього полотна"
+          "en": "Nested lozenges in our rendering.",
+          "uk": "У нашому малюнку ромби вкладено один в один."
         }
       ]
     },
@@ -358,8 +357,8 @@
       ],
       "notes": [
         {
-          "en": "nested rhombuses with teeth, set close together without empty cloth",
-          "uk": "вкладені ромби із зубцями, щільно, без порожнього полотна"
+          "en": "Nested lozenges in our rendering.",
+          "uk": "У нашому малюнку ромби вкладено один в один."
         }
       ]
     },
@@ -401,10 +400,11 @@
       ],
       "notes": [
         {
-          "en": "nested rhombuses with teeth, set close together without empty cloth",
-          "uk": "вкладені ромби із зубцями, щільно, без порожнього полотна"
+          "en": "Nested lozenges in our rendering.",
+          "uk": "У нашому малюнку ромби вкладено один в один."
         }
       ]
     }
-  ]
+  ],
+  "unnamed": true
 }

@@ -1,8 +1,8 @@
 “Lviv” · Volyn embroidery
-Volyn: Volyn and Rivne oblasts (centre: Lutsk)
+Volyn and Rivne oblasts, including Kysylyn, the Hoshcha and Zdolbuniv areas and Tuchyn
 
-The eight-pointed star was so common on women's shirts here that it got a local name, the "Volyn star". Researchers show it on a late 19th-century shirt from the Hoshcha area and on a cuff of 1912 from the Zdolbuniv area.
-Counted cross-stitch on dense linen; men's shirts were often worked in satin stitch.
+The eight-pointed star is called zvizda or vitriak. Nataliia Bendiuk illustrates it on a late 19th-century woman’s shirt from the Hoshcha area and a man’s cuff from the Zdolbuniv area dated 1912.
+Weaving and counted running and filling stitches decorated shirts. Cross-stitch spread around the turn of the 20th century. Men’s shirts often have satin stitch.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
@@ -17,7 +17,7 @@ To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school volyn --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
-https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf
+https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
 https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9
-https://isp.pano.pl.ua/article/download/148174/149404
+https://honchar.org.ua/collections/detail/3215

@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Woman’s shoulder inset, red and green pair.",
+    "uk": "Уставка жіночої сорочки, червона й зелена фігури."
+  },
+  "figure": "Square",
+  "sources": ["object2"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "early 20th century",
+      "uk": "початок ХХ ст."
+    },
+    "place": {
+      "uk": "Верховинський район, Івано-Франківська область, Гуцульщина",
+      "en": "Verkhovyna district, Ivano-Frankivsk oblast, Hutsul region"
+    },
+    "publication": "Музей Івана Гончара · Ivan Honchar Museum",
+    "plate": "КН-444 · с. 14",
+    "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_444.pdf#page=14"
+  },
+  "drawing": {
+    "grid": ["000000000000000000", "000000000000000000", "000000000000000000", "000000000000000000", "000111000020000020", "001111100222000222", "011111110022202220", "111000111002222200", "111000111000222000", "111000111002222200", "011111110022202220", "001111100222000222", "000111000020000020", "000000000000000000", "000000000000000000", "000000000000000000", "000000000000000000", "000000000000000000"]
+  },
+  "_comment": "Олена Андрущенко (схема), Дмитро Максименко, Настя Телікова (фото). © Museum chart. Credit required. Commercial use prohibited on p. 2. Front face only. Read vertical runs between the two braid rows and checked colours against the photographed upper band on p. 12. Source detail (pixels): [356, 1079, 691, 1321]."
+}

@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Crossing of the yellow stripes above the dragon.",
+    "uk": "Перетин жовтих смуг над драконом."
+  },
+  "figure": "Square",
+  "sources": ["item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "Late 19th to early 20th century",
+      "uk": "Кінець ХІХ — початок ХХ століття"
+    },
+    "place": {
+      "en": "Hirsivka, acquisition only",
+      "uk": "Гірсівка, місце придбання"
+    },
+    "publication": "О. Чайка · Запорізький обласний краєзнавчий музей",
+    "plate": "Музейний вісник 19 · с. 18, іл. 1 · Етн-461",
+    "url": "https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18"
+  },
+  "drawing": {
+    "grid": ["000330000", "000330000", "000330000", "111111111", "000330000", "000330000", "000330000", "000330000", "000330000"]
+  },
+  "_comment": "Small group photograph. Approximate outlines, not a stitch count. Individual numbers follow the catalogue descriptions on p. 20 where identifiable."
+}

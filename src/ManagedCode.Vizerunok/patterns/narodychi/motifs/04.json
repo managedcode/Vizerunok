@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Small dark rhombus inside a pale star.",
+    "uk": "Темний ромб у світлій зірці."
+  },
+  "figure": "Square",
+  "sources": ["item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "Second half of the 19th century",
+      "uk": "Друга половина ХІХ століття"
+    },
+    "place": {
+      "en": "Narodychi, Zhytomyr oblast",
+      "uk": "Народичі, Житомирська область"
+    },
+    "museum": "Музей Івана Гончара",
+    "inventory": "КН-1458",
+    "url": "https://honchar.org.ua/collections/detail/1950"
+  },
+  "drawing": {
+    "grid": ["111101111", "011000110", "000020000", "100222001", "110222011", "100222001", "000020000", "011000110", "111101111"]
+  },
+  "_comment": "Detail 7. Read at the scale of the visible blocks. Thread counts and exact joins are uncertain."
+}

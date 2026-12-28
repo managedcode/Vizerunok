@@ -27,29 +27,29 @@
     "sources": ["s1", "s2"]
   },
   "place": {
-    "en": "Mariupol, Donetsk region, Ukraine · Azov Greeks",
-    "uk": "Маріуполь, Донецька область, Україна · Надазовські греки",
+    "en": "Greek villages around Mariupol, including Malyi Yanisol, Cherdakly and Bohatyr, Donetsk oblast",
+    "uk": "Грецькі села довкола Маріуполя, зокрема Малий Янісоль, Чердакли й Богатир, Донецька область",
     "sources": ["s1", "s2"]
   },
   "lat": 47.1,
   "lon": 37.55,
   "description": {
-    "en": "Photographs helped makers recreate the Azov Greeks’ pysanky.",
-    "uk": "За світлинами майстрині відтворили писанки надазовських греків.",
-    "sources": ["s1", "s2"]
+    "en": "Light stems link red and yellow forms on card 126.",
+    "uk": "Світлі стебла з’єднують червоні й жовті фігури на картці 126.",
+    "sources": ["card1"]
   },
   "history": [
     {
       "year": null,
-      "en": "Mariupol is under Russian occupation.",
-      "uk": "Маріуполь перебуває під російською окупацією.",
-      "sources": ["s3"]
+      "en": "According to the museum researcher interviewed by Ukrinform, nearly 500 eggs were collected for the Mariupol gymnasium in 1904. Museum staff recorded designs on cards in 1928.",
+      "uk": "За розповіддю музейниці Укрінформу, 1904 року для Маріупольської гімназії зібрали майже 500 писанок. У 1928 році музейники замалювали узори на картках.",
+      "sources": ["s2", "card1", "card2"]
     },
     {
       "year": null,
-      "en": "Makers used surviving photographs to recreate eggs from the city’s museum.",
-      "uk": "За вцілілими світлинами майстрині відтворили писанки з міського музею.",
-      "sources": ["s1", "s2"]
+      "en": "After the loss of the Mariupol collection in 2022, Zoia Stashuk used digitised cards to reconstruct more than a hundred eggs. These drawings follow the cards directly.",
+      "uk": "Після втрати маріупольської збірки 2022 року Зоя Сташук за оцифрованими картками відтворила понад сто писанок. Ці малюнки виконано безпосередньо за картками.",
+      "sources": ["s1", "s2", "card1", "card2"]
     }
   ],
   "technique": {
@@ -58,53 +58,27 @@
     "sources": ["s1", "s2"]
   },
   "usage": {
-    "en": "Wax lines protect parts of the egg through successive dye baths.",
-    "uk": "Воскові лінії зберігають колір окремих частин писанки під час послідовного фарбування.",
-    "sources": ["s1", "s2"]
+    "en": "Plant forms repeat around the egg. The photographs give no individual village for these details.",
+    "uk": "Рослинні форми повторюються довкола яйця. Для цих фрагментів на світлинах не вказано окремих сіл.",
+    "sources": ["card1", "card2", "s2"]
   },
   "colors": {
-    "en": "White outlines, red and sometimes yellow on black.",
-    "uk": "Білі контури, червоний і подекуди жовтий на чорному тлі.",
-    "sources": ["s1", "s2"]
+    "en": "The cards show pale outlines, red and yellow against a dark ground.",
+    "uk": "На картках світлі контури, червоний і жовтий на темному тлі.",
+    "sources": ["card1", "card2"]
   },
   "pen": "wax",
   "palettes": [
     {
-      "ground": "#100e19",
-      "main": "#f23936",
-      "second": "#ffc427",
-      "accent": "#fffced",
-      "line": "#fffced"
-    },
-    {
-      "ground": "#100e19",
-      "main": "#d7222c",
-      "second": "#ffce33",
-      "accent": "#fffced",
-      "line": "#fffced"
+      "ground": "#19131c",
+      "main": "#f6d391",
+      "second": "#c52d23",
+      "accent": "#e5a026",
+      "line": "#c52d23"
     }
   ],
-  "schemeSources": ["s1", "s2"],
-  "schemes": [
-    "Bands",
-    "Radial"
-  ],
-  "layout": {
-    "focus": {
-      "Radial": [
-        0,
-        1,
-        3,
-        4
-      ],
-      "Bands": [
-        0,
-        1,
-        3,
-        4
-      ]
-    }
-  },
+  "schemeSources": ["card1", "card2"],
+  "schemes": ["Bands", "Radial"],
   "acceptance": {
     "status": "documented",
     "object": "eggs",
@@ -113,9 +87,9 @@
     "recentInvention": false,
     "earliest": {
       "year": 1900,
-      "en": "The museum dates the Azov Greek egg tradition to the late nineteenth century.",
-      "uk": "Музей датує традицію писанкарства греків Надазов’я кінцем дев’ятнадцятого століття.",
-      "sources": ["s1"]
+      "en": "The Honchar Museum traces the practice to the late 19th century. A museum researcher reports a collection in 1904. The surviving drawings are dated 1928.",
+      "uk": "Музей Гончара відносить традицію до кінця ХІХ століття. Музейниця повідомляє про збір 1904 року. Збережені замальовки датовано 1928 роком.",
+      "sources": ["s1", "s2", "card1"]
     },
     "revival": true,
     "continuesHistoricalObjects": true
@@ -146,15 +120,39 @@
       }
     },
     {
-      "id": "s3",
-      "title": "Оновлено дату тимчасової окупації Маріуполя",
+      "id": "card1",
+      "kind": "Museum",
+      "title": "Маріупольський краєзнавчий музей · картка № 126 · Укрінформ",
+      "author": null,
+      "year": 1928,
+      "url": "https://static.ukrinform.com/photos/2026_04/1775051983-716.jpg",
+      "supports": {
+        "en": "Photograph of the 1928 sketch record",
+        "uk": "Фото картки із замальовкою 1928 року"
+      }
+    },
+    {
+      "id": "card2",
+      "kind": "Museum",
+      "title": "Маріупольський краєзнавчий музей · група карток · Укрінформ",
+      "author": null,
+      "year": 1928,
+      "url": "https://static.ukrinform.com/photos/2026_04/1775051982-446.jpg",
+      "supports": {
+        "en": "Photograph of the 1928 sketch record",
+        "uk": "Фото картки із замальовкою 1928 року"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Писанка (Wikipedia)",
       "author": null,
       "year": null,
-      "kind": "Website",
-      "url": "https://mininfra.gov.ua/news/onovleno-datu-zavershennia-boiovykh-dii-u-mariupoli",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0",
       "supports": {
-        "en": "Occupation of Mariupol",
-        "uk": "Окупація Маріуполя"
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
       }
     }
   ]

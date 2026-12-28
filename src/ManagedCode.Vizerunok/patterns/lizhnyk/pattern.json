@@ -34,28 +34,22 @@
   "lat": 48.2,
   "lon": 25.0,
   "description": {
-    "en": "Fulling in water shrinks a wool blanket by about a fifth.",
-    "uk": "Після валяння у воді ліжник меншає приблизно на п’яту частину.",
-    "sources": ["s1", "s2"]
+    "en": "Fulling for several hours in flowing water thickens the wool and shrinks the blanket.",
+    "uk": "За кілька годин валяння у проточній воді вовна ущільнюється, а ліжник меншає.",
+    "sources": ["s1", "s3"]
   },
   "history": [
     {
       "year": null,
-      "en": "Washing in falling water takes from 4 hours in summer to 10 hours in winter, and the blanket shrinks by about a fifth.",
-      "uk": "Валяння у воді триває від 4 годин улітку до 10 годин узимку, і ліжник зменшується приблизно на п’яту частину.",
-      "sources": ["s1", "s3"]
+      "en": "Yavoriv weavers began making patterned blankets in the late 19th and early 20th centuries. Earlier examples had stripes.",
+      "uk": "В Яворові візерунчасті ліжники почали ткати наприкінці ХІХ — на початку ХХ століття. Давніші мали смуги.",
+      "sources": ["s1"]
     },
     {
       "year": null,
-      "en": "A lizhnyk was part of a bride's dowry.",
-      "uk": "Ліжник входив до посагу нареченої.",
-      "sources": ["s1", "s2"]
-    },
-    {
-      "year": 2020,
-      "en": "The weaving joined the national heritage list in 2020.",
-      "uk": "Ліжникарство внесли до Національного переліку у 2020 році.",
-      "sources": ["s4"]
+      "en": "Fulling for several hours in flowing water thickens the wool and shrinks the blanket.",
+      "uk": "За кілька годин валяння у проточній воді вовна ущільнюється, а ліжник меншає.",
+      "sources": ["s1", "s3"]
     }
   ],
   "technique": {
@@ -91,19 +85,10 @@
     }
   ],
   "schemeSources": ["s1", "s2"],
-  "schemes": [
-    "Bands",
-    "Repeat"
-  ],
+  "schemes": ["Bands", "Repeat"],
   "layout": {
-    "central": [
-      0,
-      1,
-      2,
-      3
-    ],
-    "woven": true,
-    "sharp": 3
+    "central": [0, 1, 2, 3],
+    "woven": true
   },
   "acceptance": {
     "status": "documented",
@@ -112,12 +97,35 @@
     "singleAuthor": false,
     "recentInvention": false,
     "earliest": {
-      "year": 1900,
-      "en": "Research describes the wool blankets and their colours at the turn of the twentieth century.",
-      "uk": "У дослідженні описано ліжники та їхні барви на зламі дев’ятнадцятого й двадцятого століть.",
+      "year": 1925,
+      "en": "Yavoriv weavers began making patterned blankets in the late 19th and early 20th centuries. Earlier examples had stripes.",
+      "uk": "В Яворові візерунчасті ліжники почали ткати наприкінці ХІХ — на початку ХХ століття. Давніші мали смуги.",
       "sources": ["s1"]
     }
   },
+  "naturalPalettes": [
+    {
+      "ground": "#f3ede2",
+      "main": "#2a2624",
+      "second": "#a39a90",
+      "accent": "#c8102e",
+      "line": "#2a2624"
+    },
+    {
+      "ground": "#f3ede2",
+      "main": "#7a4a2b",
+      "second": "#2a2624",
+      "accent": "#aa2131",
+      "line": "#2a2624"
+    },
+    {
+      "ground": "#f3ede2",
+      "main": "#2a2624",
+      "second": "#d62828",
+      "accent": "#2f8f4e",
+      "line": "#2a2624"
+    }
+  ],
   "sources": [
     {
       "id": "s1",
@@ -154,114 +162,6 @@
         "en": "Local practice and makers",
         "uk": "Місцеві звичаї та майстри"
       }
-    },
-    {
-      "id": "s4",
-      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
-      "author": "Міністерство культури України",
-      "year": 2024,
-      "kind": "Register",
-      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
-      "supports": {
-        "en": "Heritage listing",
-        "uk": "Внесення до переліку спадщини"
-      }
-    }
-  ],
-  "naturalPalettes": [
-    {
-      "ground": "#f3ede2",
-      "main": "#2a2624",
-      "second": "#a39a90",
-      "accent": "#c8102e",
-      "line": "#2a2624"
-    },
-    {
-      "ground": "#f3ede2",
-      "main": "#7a4a2b",
-      "second": "#2a2624",
-      "accent": "#d9b98c",
-      "line": "#2a2624"
-    },
-    {
-      "ground": "#f3ede2",
-      "main": "#2a2624",
-      "second": "#d62828",
-      "accent": "#2f8f4e",
-      "line": "#2a2624"
-    }
-  ],
-  "managedPalettes": [
-    {
-      "ground": "#dcf1ff",
-      "main": "#1d0a5c",
-      "second": "#1a6dff",
-      "accent": "#d90f6b",
-      "line": "#1d0a5c"
-    },
-    {
-      "ground": "#1a6dff",
-      "main": "#1d0a5c",
-      "second": "#ffffff",
-      "accent": "#ffd93b",
-      "line": "#ffffff"
-    },
-    {
-      "ground": "#93d5ff",
-      "main": "#1d0a5c",
-      "second": "#ffffff",
-      "accent": "#1a6dff",
-      "line": "#1d0a5c"
-    }
-  ],
-  "terms": [
-    {
-      "term": 1,
-      "name": {
-        "en": "Vichka (little eyes)",
-        "uk": "Вічка"
-      },
-      "description": {
-        "en": "Diamonds one inside another.",
-        "uk": "Ромби, вписані один в одного."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 2,
-      "name": {
-        "en": "Kochila (wheels)",
-        "uk": "Кочіла"
-      },
-      "description": {
-        "en": "Large concentric diamond figures set in a grid.",
-        "uk": "Великі концентричні ромбічні фігури, розміщені сіткою."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 3,
-      "name": {
-        "en": "Klyntsi (wedges)",
-        "uk": "Клинці"
-      },
-      "description": {
-        "en": "Toothed triangles along a band.",
-        "uk": "Зубчасті трикутники вздовж смуги."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 4,
-      "name": {
-        "en": "Skosyky (slants)",
-        "uk": "Скосики"
-      },
-      "description": {
-        "en": "Short slanting steps that build a toothed edge.",
-        "uk": "Короткі скісні сходинки, що утворюють зубчастий край."
-      },
-      "sources": ["s1", "s2"]
     }
   ]
 }

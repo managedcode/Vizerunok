@@ -34,28 +34,22 @@
   "lat": 48.3,
   "lon": 24.8,
   "description": {
-    "en": "Kosmach favors orange and red, Vorokhta blue and violet.",
-    "uk": "У Космачі люблять помаранчеве й червоне, у Ворохті — синє й фіолетове.",
-    "sources": ["s1", "s2", "s3", "s4"]
+    "en": "The Kosmach shirt combines orange and red with darker threads.",
+    "uk": "На космацькій сорочці жовтогарячі й червоні нитки поєднано з темними.",
+    "sources": ["s4"]
   },
   "history": [
     {
       "year": null,
-      "en": "Hutsul embroidery differs from village to village: Kosmach is orange and red, while Vorokhta is blue, violet and black.",
-      "uk": "Гуцульська вишивка різна в різних селах: у Космачі вона помаранчева й червона, а у Ворохті синьо-фіолетово-чорна.",
-      "sources": ["s1", "s4"]
-    },
-    {
-      "year": null,
-      "en": "Some Kosmach shoulder patterns had their own name, \"kniahynky\", and were made for weddings.",
-      "uk": "Деякі космацькі узори на уставках мали власну назву, «княгиньки», і їх вишивали на весілля.",
-      "sources": ["s1"]
+      "en": "Shukhevych’s embroidery samples entered the National Museum in Lviv in 1912–1918.",
+      "uk": "У 1912–1918 роках зразки вишивки зі збірки Шухевича надійшли до Національного музею у Львові.",
+      "sources": ["paper"]
     }
   ],
   "technique": {
-    "en": "Nyz, or nyzynka, is a counted running stitch worked from the wrong side of the cloth over an odd number of threads; the gaps are then filled with other colours. Many Kosmach patterns are also made in cross-stitch.",
-    "uk": "Низь, або низинку, вишивають із вивороту полотна через непарну кількість ниток. Проміжки заповнюють нитками інших кольорів.",
-    "sources": ["s1", "s2", "s3", "s4"]
+    "en": "Nyz or nyzynka is worked from the reverse, usually over an odd number of threads. Other colours fill the spaces. Fine cross-stitch predominates in Kosmach.",
+    "uk": "Низь, або низинку, вишивають із вивороту, зазвичай через непарну кількість ниток. Проміжки заповнюють іншими кольорами. У Космачі переважає дрібний хрестик.",
+    "sources": ["s1", "s2", "s4"]
   },
   "usage": {
     "en": "Dense bands decorate the shoulder panels of shirts.",
@@ -63,9 +57,9 @@
     "sources": ["s1", "s2", "s3", "s4"]
   },
   "colors": {
-    "en": "Kosmach is known for orange and red, with yellow, black, green and a little blue. Other Hutsul villages use other colours.",
-    "uk": "Космач відомий помаранчевим і червоним кольорами з додаванням жовтого, чорного, зеленого й трохи синього. В інших гуцульських селах кольори інші.",
-    "sources": ["s1", "s2", "s3", "s4"]
+    "en": "Orange, red, yellow, black, blue and green occur together on the Kosmach example.",
+    "uk": "На зразку з Космача поєднано жовтогарячий, червоний, жовтий, чорний, синій та зелений.",
+    "sources": ["s4"]
   },
   "pen": "stitch",
   "palettes": [
@@ -92,15 +86,9 @@
     }
   ],
   "schemeSources": ["s1", "s2", "s3", "s4"],
-  "schemes": [
-    "Bands",
-    "Repeat"
-  ],
+  "schemes": ["Bands", "Repeat"],
   "layout": {
-    "central": [
-      0,
-      2
-    ]
+    "central": [0, 2]
   },
   "acceptance": {
     "status": "documented",
@@ -109,14 +97,58 @@
     "singleAuthor": false,
     "recentInvention": false,
     "earliest": {
-      "year": 1925,
-      "en": "An early twentieth-century Hutsul embroidered shirt forms part of the museum ensemble.",
-      "uk": "До музейного строю входить гуцульська вишита сорочка початку двадцятого століття.",
-      "sources": [
-        "early"
-      ]
+      "year": 1885,
+      "en": "Shukhevych exhibited embroidery from the Hutsul region and Pokuttia in 1885.",
+      "uk": "У 1885 році Шухевич показав вишивки з Гуцульщини й Покуття.",
+      "sources": ["paper"]
     }
   },
+  "naturalPalettes": [
+    {
+      "ground": "#17120f",
+      "main": "#d62828",
+      "second": "#f2a516",
+      "accent": "#f6e7c8",
+      "line": "#2f8f4e"
+    },
+    {
+      "ground": "#17120f",
+      "main": "#f2a516",
+      "second": "#d62828",
+      "accent": "#2f8f4e",
+      "line": "#f6e7c8"
+    },
+    {
+      "ground": "#fbf3e2",
+      "main": "#b3202a",
+      "second": "#17120f",
+      "accent": "#f2a516",
+      "line": "#2f8f4e"
+    }
+  ],
+  "managedPalettes": [
+    {
+      "ground": "#1d0a5c",
+      "main": "#1a6dff",
+      "second": "#93d5ff",
+      "accent": "#ffd93b",
+      "line": "#d90f6b"
+    },
+    {
+      "ground": "#1d0a5c",
+      "main": "#d90f6b",
+      "second": "#ffa8e2",
+      "accent": "#ffd93b",
+      "line": "#1a6dff"
+    },
+    {
+      "ground": "#dcf1ff",
+      "main": "#1d0a5c",
+      "second": "#1a6dff",
+      "accent": "#d90f6b",
+      "line": "#ffd93b"
+    }
+  ],
   "sources": [
     {
       "id": "s1",
@@ -167,18 +199,6 @@
       }
     },
     {
-      "id": "s5",
-      "title": "Embroidery (Internet Encyclopedia of Ukraine)",
-      "author": null,
-      "year": null,
-      "kind": "Encyclopedia",
-      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CM%5CEmbroidery.htm",
-      "supports": {
-        "en": "Historical and regional context",
-        "uk": "Історичний і регіональний контекст"
-      }
-    },
-    {
       "id": "early",
       "title": "Вбрання жіноче святкове. Гуцульщина | Музей Івана Гончара",
       "author": null,
@@ -189,102 +209,30 @@
         "en": "An early twentieth-century Hutsul embroidered shirt forms part of the museum ensemble.",
         "uk": "До музейного строю входить гуцульська вишита сорочка початку двадцятого століття."
       }
-    }
-  ],
-  "naturalPalettes": [
-    {
-      "ground": "#17120f",
-      "main": "#d62828",
-      "second": "#f2a516",
-      "accent": "#f6e7c8",
-      "line": "#2f8f4e"
     },
     {
-      "ground": "#17120f",
-      "main": "#f2a516",
-      "second": "#d62828",
-      "accent": "#2f8f4e",
-      "line": "#f6e7c8"
+      "id": "paper",
+      "kind": "Article",
+      "title": "Л. Собуцька · Збірка Володимира Шухевича",
+      "author": null,
+      "year": 2025,
+      "url": "https://nz.lviv.ua/archiv/2025-4/9.pdf",
+      "supports": {
+        "en": "Exhibition of 1885 and museum acquisitions",
+        "uk": "Виставка 1885 року й надходження до музею"
+      }
     },
     {
-      "ground": "#fbf3e2",
-      "main": "#b3202a",
-      "second": "#17120f",
-      "accent": "#f2a516",
-      "line": "#2f8f4e"
-    }
-  ],
-  "managedPalettes": [
-    {
-      "ground": "#1d0a5c",
-      "main": "#1a6dff",
-      "second": "#93d5ff",
-      "accent": "#ffd93b",
-      "line": "#d90f6b"
-    },
-    {
-      "ground": "#1d0a5c",
-      "main": "#d90f6b",
-      "second": "#ffa8e2",
-      "accent": "#ffd93b",
-      "line": "#1a6dff"
-    },
-    {
-      "ground": "#dcf1ff",
-      "main": "#1d0a5c",
-      "second": "#1a6dff",
-      "accent": "#d90f6b",
-      "line": "#ffd93b"
-    }
-  ],
-  "terms": [
-    {
-      "term": 1,
-      "name": {
-        "en": "Drabynka (little ladder)",
-        "uk": "Драбинка"
-      },
-      "description": {
-        "en": "Two parallel lines joined by short bars.",
-        "uk": "Дві паралельні лінії, з’єднані короткими перекладинами."
-      },
-      "sources": ["s1", "s2", "s3", "s4"]
-    },
-    {
-      "term": 2,
-      "name": {
-        "en": "Smerichky (little spruces)",
-        "uk": "Смерічки"
-      },
-      "description": {
-        "en": "Small stepped spruce-tree shapes.",
-        "uk": "Маленькі ступінчасті ялинки."
-      },
-      "sources": ["s1", "s2", "s3", "s4"]
-    },
-    {
-      "term": 3,
-      "name": {
-        "en": "Baraniachi rohy (ram horns)",
-        "uk": "Баранячі роги"
-      },
-      "description": {
-        "en": "A pair of curls turned in opposite directions.",
-        "uk": "Пара завитків, повернутих у різні боки."
-      },
-      "sources": ["s1", "s2", "s3", "s4"]
-    },
-    {
-      "term": 4,
-      "name": {
-        "en": "Ruzhi (rosettes)",
-        "uk": "Ружі"
-      },
-      "description": {
-        "en": "Flower-like stars with petals round a centre.",
-        "uk": "Квітки-зірки з пелюстками довкола центру."
-      },
-      "sources": ["s1", "s2", "s3", "s4"]
+      "id": "object2",
+      "kind": "Book",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-444 · с. 14",
+      "author": null,
+      "year": null,
+      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_444.pdf#page=14",
+      "supports": {
+        "en": "Woman’s shoulder inset, red and green pair",
+        "uk": "Уставка жіночої сорочки, червона й зелена фігури"
+      }
     }
   ]
 }

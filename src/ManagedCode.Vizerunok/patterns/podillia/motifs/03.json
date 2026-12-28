@@ -1,18 +1,17 @@
 {
-  "term": 4,
   "name": {
     "en": "Kvitka (flower)",
     "uk": "Квітка"
   },
   "description": {
-    "en": "A complex geometric figure in the middle of the yoke of a Klembivka shirt; it is called a flower but is built from crosses and diamonds.",
-    "uk": "Складна геометрична фігура посередині ґестки клембівської сорочки; її називають квіткою, хоча вона складена з хрестів і ромбів."
+    "en": "The shoulder inset bears a geometric motif called a flower.",
+    "uk": "На уставці вишито геометричний мотив, який називають квіткою."
   },
   "figure": "Triangular",
-  "sources": ["s1","s2"],
+  "sources": ["press", "s3", "s1"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%BC%D0%B1%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0"
+    "url": "https://www.ukrinform.ua/rubric-culture/3904533-klembivska-kvitka-edina-v-sviti-arhaicna-i-prekrasna.html"
   },
   "drawing": {
     "parts": [
@@ -25,8 +24,8 @@
     ]
   },
   "choices": {
-    "Any": [0,1],
-    "Side": [0,1]
+    "Any": [0, 1],
+    "Side": [0, 1]
   },
   "variants": [
     {
@@ -64,16 +63,8 @@
       ],
       "notes": [
         {
-          "en": "a rhombus with rays",
-          "uk": "ромб із промінцями"
-        },
-        {
-          "en": "a rozha star in the middle",
-          "uk": "рожа посередині"
-        },
-        {
-          "en": "Romb (rhombus). A diamond, often with long sides or lines that run past its corners.",
-          "uk": "«Ромб». Ромб, часто з видовженими сторонами."
+          "en": "The shoulder inset bears a geometric motif called a flower.",
+          "uk": "На уставці вишито геометричний мотив, який називають квіткою."
         }
       ]
     },
@@ -112,16 +103,8 @@
       ],
       "notes": [
         {
-          "en": "a rhombus with rays",
-          "uk": "ромб із промінцями"
-        },
-        {
-          "en": "a rozha star in the middle",
-          "uk": "рожа посередині"
-        },
-        {
-          "en": "Romb (rhombus). A diamond, often with long sides or lines that run past its corners.",
-          "uk": "«Ромб». Ромб, часто з видовженими сторонами."
+          "en": "The shoulder inset bears a geometric motif called a flower.",
+          "uk": "На уставці вишито геометричний мотив, який називають квіткою."
         }
       ]
     }

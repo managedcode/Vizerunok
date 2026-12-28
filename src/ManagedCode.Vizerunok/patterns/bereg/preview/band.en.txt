@@ -1,19 +1,19 @@
-“Lviv” · Bereg weaving
-Velyki Berehy, Zakarpattia · Hungarian community
+“Lviv” · Bereg weaving and cross-stitch
+Hungarian communities of historic Bereg in Zakarpattia. Velyki Berehy is a modern teaching centre.
 
-A weaving museum opened inside the school in Velyki Berehy in 1992.
+The regional association describes red and blue or red and black embroidery on towels and tablecloths before the 1930s. The Velyki Berehy school museum opened in 1992.
 Weavers pick out patterns in bands. Some of the same plant motifs also appear in cross-stitch.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Hranat (pomegranate). A little crown tops the rounded fruit.
+Tiulpan (tulip). Three stepped petals rise above two leaves.
 Zholud (acorn). A broad cap sits on a tapered nut.
-Buton tiulpana (tulip bud). A small diamond opens in the bud.
+Hranat (pomegranate). A little crown tops the rounded fruit.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #fff8ed, the main colours are #d41432 and #1148a2, with #fff8ed for accents and #d41432 for outlines.
-Traditional palette · Red and blue on white in this design.
+Traditional palette · Red and blue are the oldest pairing reported by the museum. Red and black spread in the 19th and 20th centuries.
 Colour check in five views passed. Minimum contrast 4.18∶1, minimum OKLab distance 0.109.
 
 To draw this again, use Vizerunok 0.8.0.
@@ -23,3 +23,4 @@ Sources
 https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/
 https://dspace.kme.org.ua/server/api/core/bitstreams/77adae4f-5d44-4cd0-9346-86caa2990a5d/content#page=32
 https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/
+https://en.wikipedia.org/wiki/Bereg_cross_stitch

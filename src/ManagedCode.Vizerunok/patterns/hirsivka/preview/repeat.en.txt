@@ -1,0 +1,24 @@
+“Lviv” · Azov Bulgarian silk towels
+Hirsivka, Zaporizhzhia oblast, where the museum acquired the towels
+
+In June 1981 the regional museum bought four towels in Hirsivka. Their weaving locations are unknown.
+Homespun silk with drawn threads, embroidery and handmade lace.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Dragon in the centre of the towel.
+Crossing of the yellow stripes above the dragon.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fff9ef, the main colours are #38273c and #74468a, with #d49b1e for accents and #74468a for outlines.
+Traditional palette · Cream silk and brownish ends on Etn-460, white and yellow silk on Etn-461.
+Colour check in five views passed. Minimum contrast 12.99∶1, minimum OKLab distance 0.166.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school hirsivka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA
+https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049210.pdf#page=18
+https://insula.in.ua/wp-content/uploads/2019/08/%D0%97%D0%B0%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B0-%D0%A5%D0%BE%D1%80%D1%82%D0%B8%D1%86%D1%8F.-2018..pdf11.pdf#page=180

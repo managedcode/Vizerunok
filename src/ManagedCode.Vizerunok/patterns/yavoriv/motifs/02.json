@@ -1,15 +1,14 @@
 {
-  "term": 4,
   "name": {
     "en": "Sonechko (little sun)",
     "uk": "Сонечко"
   },
   "description": {
-    "en": "A filled circle in the middle of the rings.",
-    "uk": "Суцільно замальований круг у центрі колка."
+    "en": "Radio Svoboda describes little suns on the toys.",
+    "uk": "Радіо Свобода згадує сонечка на іграшках."
   },
   "figure": "Round",
-  "sources": ["s1","s2"],
+  "sources": ["s1", "s3"],
   "provenance": {
     "kind": "interpretation",
     "url": "https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727"
@@ -38,7 +37,7 @@
   },
   "choices": {
     "Any": [
-      [0,1,2]
+      [0, 1, 2]
     ],
     "Side": 3
   },
@@ -67,8 +66,8 @@
       ],
       "notes": [
         {
-          "en": "Kvitochka (little flower). A circle or star with dots round it and a ring outside.",
-          "uk": "«Квіточка». Кружало або зірка, обведена цяточками, а ззовні кружальцем."
+          "en": "Radio Svoboda describes little suns on the toys.",
+          "uk": "Радіо Свобода згадує сонечка на іграшках."
         }
       ]
     },
@@ -100,8 +99,8 @@
       ],
       "notes": [
         {
-          "en": "Kvitochka (little flower). A circle or star with dots round it and a ring outside.",
-          "uk": "«Квіточка». Кружало або зірка, обведена цяточками, а ззовні кружальцем."
+          "en": "Radio Svoboda describes little suns on the toys.",
+          "uk": "Радіо Свобода згадує сонечка на іграшках."
         }
       ]
     },
@@ -137,8 +136,8 @@
       ],
       "notes": [
         {
-          "en": "Kvitochka (little flower). A circle or star with dots round it and a ring outside.",
-          "uk": "«Квіточка». Кружало або зірка, обведена цяточками, а ззовні кружальцем."
+          "en": "Radio Svoboda describes little suns on the toys.",
+          "uk": "Радіо Свобода згадує сонечка на іграшках."
         }
       ]
     },
@@ -167,8 +166,8 @@
       ],
       "notes": [
         {
-          "en": "Verbivka (willow twig). A slightly bent stem with drop-shaped leaves.",
-          "uk": "«Вербівка». Ледь вигнуте стебло з краплеподібними листочками."
+          "en": "Radio Svoboda describes little suns on the toys.",
+          "uk": "Радіо Свобода згадує сонечка на іграшках."
         }
       ]
     }

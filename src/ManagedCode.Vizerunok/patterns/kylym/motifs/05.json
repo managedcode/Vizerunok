@@ -1,0 +1,19 @@
+{
+  "name": {
+    "en": "Hilka (branch)",
+    "uk": "Гілка"
+  },
+  "description": {
+    "en": "A branch with leaves on both sides.",
+    "uk": "Гілка з листям обабіч."
+  },
+  "figure": "Any",
+  "sources": ["s2", "s1"],
+  "provenance": {
+    "kind": "interpretation",
+    "url": "https://svr.cnu.edu.ua/wp-content/uploads/sites/23/2021/05/%D0%A5%D0%90%D0%A0%D0%9A%D0%9E%D0%92%D0%98%D0%9D%D0%90-%D0%94%D0%98%D0%A1%D0%95%D0%A0%D0%A2%D0%90%D0%A6%D0%86%D0%AF-%D0%9D%D0%90-%D0%A1%D0%90%D0%99%D0%A2.pdf"
+  },
+  "drawing": {
+    "grid": ["000010000", "000111000", "330010033", "033010330", "000111000", "220010022", "022010220", "000111000", "000010000"]
+  }
+}

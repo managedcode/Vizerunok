@@ -1,5 +1,4 @@
 {
-  "term": 0,
   "name": {
     "en": "Tsybulka (little onion)",
     "uk": "Цибулька"
@@ -9,7 +8,7 @@
     "uk": "Вигадана квітка, якої немає в природі; назва походить від цибулі."
   },
   "figure": "Round",
-  "sources": ["s1","s2"],
+  "sources": ["s1", "s2"],
   "provenance": {
     "kind": "interpretation",
     "url": "https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893"
@@ -35,11 +34,11 @@
   },
   "choices": {
     "Any": [
-      [0,1,2]
+      [0, 1, 2]
     ],
     "Side": [
-      [3,4],
-      [5,6]
+      [3, 4],
+      [5, 6]
     ]
   },
   "variants": [

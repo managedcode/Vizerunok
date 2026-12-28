@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Leaf fan along the outer edge.",
+    "uk": "Віяло листків на зовнішньому краї."
+  },
+  "figure": "Triangular",
+  "sources": ["item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "Early 20th century",
+      "uk": "Початок ХХ століття"
+    },
+    "place": {
+      "en": "Subotiv, Cherkasy oblast",
+      "uk": "Суботів, Черкаська область"
+    },
+    "museum": "Музей Івана Гончара",
+    "inventory": "КН-163",
+    "url": "https://honchar.org.ua/collections/detail/1193"
+  },
+  "drawing": {
+    "grid": ["000000", "100002", "110022", "011220", "002200", "000000"]
+  },
+  "_comment": "Detail 4. Read at the scale of the visible blocks. Thread counts and exact joins are uncertain."
+}

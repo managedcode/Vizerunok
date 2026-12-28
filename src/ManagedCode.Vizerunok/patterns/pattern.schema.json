@@ -23,7 +23,7 @@
     "technique": { "$ref": "#/$defs/fact" },
     "usage": { "$ref": "#/$defs/fact" },
     "colors": { "$ref": "#/$defs/fact" },
-    "pen": { "enum": ["stitch", "weave", "bead", "brush", "glaze", "carve", "print", "cut", "wax", "icing"] },
+    "pen": { "enum": ["stitch", "weave", "bead", "brush", "glaze", "carve", "print", "cut", "wax"] },
     "palettes": { "$ref": "#/$defs/paints" },
     "naturalPalettes": { "$ref": "#/$defs/paints" },
     "managedPalettes": { "$ref": "#/$defs/paints" },
@@ -34,8 +34,10 @@
     "schemeSources": { "$ref": "#/$defs/ids" },
     "acceptance": {
       "type": "object",
-      "required": ["status", "object", "repeatable", "singleAuthor", "recentInvention"],
+      "required": ["status", "object", "repeatable", "singleAuthor", "recentInvention", "earliest"],
       "properties": {
+        "status": { "const": "documented" },
+        "object": { "$ref": "#/$defs/object" },
         "repeatable": { "const": true },
         "singleAuthor": { "const": false },
         "recentInvention": { "const": false },
@@ -52,6 +54,7 @@
     },
     "sources": {
       "type": "array", "minItems": 2,
+      "contains": { "properties": { "kind": { "enum": ["Museum", "Article", "Book"] } } },
       "items": {
         "type": "object",
         "required": ["id", "title", "author", "year", "kind", "url", "supports"],
@@ -67,34 +70,6 @@
       }
     }
   },
-  "oneOf": [
-    {
-      "properties": {
-        "acceptance": {
-          "required": ["earliest"],
-          "properties": {
-            "status": { "const": "documented" },
-            "object": { "$ref": "#/$defs/object" }
-          }
-        },
-        "sources": { "contains": { "properties": { "kind": { "enum": ["Museum", "Article", "Book"] } } } }
-      }
-    },
-    {
-      "description": "Only existing entries retained for reproduction pending historical review.",
-      "properties": {
-        "key": { "enum": ["samchykivka", "ruzha", "lemko", "tavriia", "panianky", "bereg", "gagauz", "kobolchyn"] },
-        "acceptance": {
-          "required": ["reason"],
-          "properties": {
-            "status": { "const": "review" },
-            "object": { "anyOf": [{ "$ref": "#/$defs/object" }, { "const": "gingerbread" }] },
-            "reason": { "$ref": "#/$defs/bilingual" }
-          }
-        }
-      }
-    }
-  ],
   "$defs": {
     "object": { "enum": ["shirts", "rushnyky", "carpets", "runners", "kerchiefs", "belts", "cloth", "blankets", "collars", "pottery", "wood", "metal", "eggs", "walls", "stoves", "paper"] },
     "text": { "type": "string", "pattern": "\\S" },

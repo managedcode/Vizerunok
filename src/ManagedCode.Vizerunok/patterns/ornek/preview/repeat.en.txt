@@ -1,20 +1,20 @@
 “Lviv” · Örnek
 Crimea, Ukraine
 
-After the deportation of the Crimean Tatars in 1944 the craft went into decline. After the return to Crimea in 1990 Zuleikha Bekirova, one of the oldest embroiderers, taught a first group of 12 girls. UNESCO inscribed Ornek in 2021.
+After her return to Crimea, Zuleikha Bekirova (1913–1999) taught a first group of twelve girls. UNESCO inscribed Örnek in 2021.
 A system of signs used in embroidery, weaving, pottery, engraving, jewellery, wood carving and painting on glass and walls; plant shapes dominate, while in weaving they become geometric.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Tiulpan (tulip). A tall flower with pointed petals. It is often read as a sign of a young man. A tulip inside a rose is often read as a sign of love or marriage.
-Myhdal (almond). An almond shape or blossom. It is often read as a sign of an unmarried girl.
+A round many-petalled flower. In Ornek it is often read as a sign of a married woman.
+Nişan kisesi pouch, left radiating figure.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #0f4c81, the main colours are #ffffff and #5fc3e4, with #ffca6d for accents and #a9dcc0 for outlines.
-Lightness adjusted for visibility #f2b01e → #ffca6d.
-Traditional palette · Flowers and trees are most often shown in shades of pink, green, yellow and blue.
-Colour check in five views passed. Minimum contrast 8.09∶1, minimum OKLab distance 0.081.
+On #0f4c81, the main colours are #ffffff and #5fc3e4, with #f2b01e for accents and #afe3c6 for outlines.
+Lightness adjusted for visibility #a9dcc0 → #afe3c6.
+Traditional palette · Colour helps distinguish the plant signs. The museum pouch has metallic embroidery on dark velvet.
+Colour check in five views passed. Minimum contrast 8.09∶1, minimum OKLab distance 0.086.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school ornek --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -23,5 +23,5 @@ Sources
 https://ich.unesco.org/en/RL/ornek-a-crimean-tatar-ornament-and-knowledge-about-it-01601
 https://www.ornek-crimea.com/about-ornek-en
 https://uk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BD%D0%B5%D0%BA_(%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82)
-https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
 https://www.nmiu.org/exhibits/museum/landmarks/1476
+https://doi.org/10.15407/orientw2025.02.099

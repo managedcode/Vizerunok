@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Man’s wedding shirt, framed unit on chest.",
+    "uk": "Весільна чоловіча сорочка, обрамлена фігура на пазусі."
+  },
+  "figure": "Square",
+  "sources": ["object1"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "first half of the 20th century",
+      "uk": "перша половина ХХ ст."
+    },
+    "place": {
+      "uk": "Клембівка, Могилів-Подільський район, Вінницька область, Східне Поділля",
+      "en": "Klembivka, Mohyliv-Podilskyi district, Vinnytsia oblast, Eastern Podillia"
+    },
+    "museum": "Музей Івана Гончара · Ivan Honchar Museum",
+    "inventory": "КН-199",
+    "url": "https://honchar.org.ua/collections/detail/2488"
+  },
+  "drawing": {
+    "grid": ["000331330000", "000311130000", "000012100000", "000112210000", "000112210000", "000211220000", "000221220000", "000222120000", "000122110000", "000112110000", "000311130000", "000331330000"]
+  },
+  "_comment": "Музей Івана Гончара · Ivan Honchar Museum. Museum link CC BY-NC 4.0, also displays ND icon. No publication clearance assumed. Five bundles sampled at twelve levels. Dots mark the visible dark openings. Slopes of the diagonal across the middle are approximate. Source detail (pixels): [2542, 2102, 2840, 2606]."
+}

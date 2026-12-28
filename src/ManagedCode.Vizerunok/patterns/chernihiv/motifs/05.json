@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Woman’s sleeve, undulating band.",
+    "uk": "Рукав жіночої сорочки, хвиляста смуга."
+  },
+  "figure": "Square",
+  "sources": ["object1"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "early 20th century",
+      "uk": "початок ХХ ст."
+    },
+    "place": {
+      "uk": "Смяч, Корюківський район, Чернігівська область, Східне Полісся",
+      "en": "Smiach, Koriukivka district, Chernihiv oblast, Eastern Polissia"
+    },
+    "publication": "Музей Івана Гончара · Ivan Honchar Museum",
+    "plate": "КН-12105 · с. 9",
+    "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_12105.pdf#page=9"
+  },
+  "drawing": {
+    "grid": ["00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000222200000000", "11000022222222000011", "11110000222200001111", "00111100000000111100", "00001111000011110000", "22000011111111000022", "22220000111100002222", "22000000000000000022", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000"]
+  },
+  "_comment": "Оксана Шуляр, Уляна Опанович (схема), Дмитро Максименко, Настя Телікова (фото). © Museum chart. Credit required. Commercial use prohibited on p. 2. Horizontal thread runs read from the enlarged diagram. White thread is distinct from exposed cloth. Colours from the sleeve photograph on p. 7. Source detail (pixels): [83, 1255, 291, 1359]."
+}

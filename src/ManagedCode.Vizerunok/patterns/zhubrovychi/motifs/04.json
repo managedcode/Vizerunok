@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Woman’s sleeve, lozenge to right of intersection.",
+    "uk": "Рукав жіночої сорочки, ромб праворуч від перехрестя."
+  },
+  "figure": "Square",
+  "sources": ["other"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "late 19th to early 20th century",
+      "uk": "кінець ХІХ – початок ХХ ст."
+    },
+    "place": {
+      "uk": "Жубровичі, колишній Олевський район, Житомирщина, Центральне Полісся",
+      "en": "Zhubrovychi, former Olevsk district, Zhytomyr oblast, Central Polissia"
+    },
+    "museum": "Колекція «Відкрита скриня» · Open Chest",
+    "inventory": "КВС1189",
+    "url": "https://kyiv.ua.museum-digital.org/object/2597"
+  },
+  "drawing": {
+    "grid": ["0001000", "0011100", "0112110", "1122211", "0112110", "0011100", "0001000"]
+  },
+  "_comment": "Колекція «Відкрита скриня» / Олег Мітюхін. CC BY-NC-SA per object record. Only the diamond touching the grey crossing is selected. Adjacent red arms are masked. The width of each edge step needs a larger detail. Source detail (pixels): [236, 247, 272, 281]."
+}

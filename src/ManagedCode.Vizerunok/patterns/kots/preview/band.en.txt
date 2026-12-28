@@ -1,25 +1,28 @@
 “Lviv” · Kharkiv kots carpets
-Kharkiv
+Kharkiv, Valky and Koviahy, Kharkiv oblast
 
-On a horse blanket in the Kharkiv History Museum, the weaver formed part of the pattern by leaving patches without pile.
+The trade had declined by 1902. The museum preserves three rugs. On the horse blanket, bare areas between tufts form part of the design, according to the Nakypilo interview. The revival draws on these examples. The national inventory records the safeguarding practice.
 Weavers tie long tufts of wool in rows and separate the rows with bands of plain weave.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Kolo (circle). A disc fills the gap where the bands meet.
-Zubtsi (points). Two points face the sides of the square.
-Romb (diamond). A small diamond sits inside a larger one.
+Kaima (border). Our border follows the lozenge grid.
+Circle after Babenko’s description as reported by Nakypilo.
+Rombova sitka (diamond lattice). Our version of a lattice of diamonds.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #fff1cd, the main colours are #174490 and #cb1436, with #388f75 for accents and #fff1cd for outlines.
 Lightness adjusted for visibility #18775e → #388f75.
-Traditional palette · Blue, red and green against cream in this drawing.
+Traditional palette · The museum describes blue, red, white and green wool.
 Colour check in five views passed. Minimum contrast 7.23∶1, minimum OKLab distance 0.087.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school kots --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
-https://museum.kh.ua/academic/publications.html?n=481
+https://museum.kh.ua/doslidzhennia/publikatsii/481/
 https://radio.nakypilo.ua/vidnovyty-zabute-tradyczijne-harkivske-koczarstvo/
+https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=29
+https://www.culturology.academy/wp-content/uploads/KD27_Pavliuk.pdf
+https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%86

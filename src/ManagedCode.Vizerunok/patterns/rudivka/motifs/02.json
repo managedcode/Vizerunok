@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Sleeve, seven blue offshoots.",
+    "uk": "Рукав, сім синіх відгалужень."
+  },
+  "figure": "Triangular",
+  "sources": ["detail", "item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "1914 CE",
+      "uk": "1914 р."
+    },
+    "place": {
+      "uk": "Рудівка, Сватівський район, Луганська область, Слобожанщина",
+      "en": "Rudivka, Svatove district, Luhansk oblast, Slobozhanshchyna"
+    },
+    "publication": "НМНАПУ · Вишиваний оберіг",
+    "plate": "Фото 8 · PDF 9",
+    "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9"
+  },
+  "drawing": {
+    "grid": ["000000000000000200000", "000000000000000220000", "000000000000000222200", "000000000000020000000", "000000000000022000000", "000000000000022220000", "000000000002000000000", "000000000002200000000", "000000000002222000000", "000000000200000000000", "000000000220000000000", "000000000222200000000", "000000020000000000000", "000000022000000000000", "000000022220000000000", "000002000000000000000", "000002200000000000000", "000002222000000000000", "000200000000000000000", "000220000000000000000", "000222200000000000000"]
+  },
+  "_comment": "НМНАПУ · Оксана Гордієць (кураторка). Museum exhibition, no open image licence identified. Seven adjacent blue marks on the same diagonal. Each spans two column steps to the next. The junction of adjacent marks is blurred. Source detail (pixels): [1198, 416, 1444, 689]."
+}

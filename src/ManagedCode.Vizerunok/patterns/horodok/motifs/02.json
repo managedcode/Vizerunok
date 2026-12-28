@@ -1,5 +1,4 @@
 {
-  "term": 3,
   "name": {
     "en": "Polovynkovi misiachyky (half moons)",
     "uk": "Половинкові місячики"
@@ -69,5 +68,6 @@
         }
       ]
     }
-  ]
+  ],
+  "term": 1
 }

@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Woman’s shoulder inset, small flower beside the wavy stem.",
+    "uk": "Уставка жіночої сорочки, мала квітка при хвилястій гілці."
+  },
+  "figure": "Round",
+  "sources": ["object1"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "19th century",
+      "uk": "ХІХ ст."
+    },
+    "place": {
+      "uk": "Городок, Львівська область, Галичина",
+      "en": "Horodok, Lviv oblast, Galicia"
+    },
+    "publication": "МЕХП · Т. Куцир (2020)",
+    "plate": "ЕП 2566 · іл. 7 · с. 802",
+    "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf#page=6"
+  },
+  "drawing": {
+    "grid": ["00000", "01110", "11011", "01110", "00000"]
+  },
+  "_comment": "Т. Куцир · Українські народні вишивки. Львівська область, 1961, табл. 26. © article 2020. No open licence verified for reproduced chart. Samples describe printed ink and paper. This is a geometric detail in the chart of the regional shirt. The chart alone cannot recover thread colour or stitch order. Source detail (pixels): [281, 1080, 309, 1102]."
+}

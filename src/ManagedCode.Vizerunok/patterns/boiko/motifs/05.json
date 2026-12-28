@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Woman’s shirtfront, triangle at side band.",
+    "uk": "Пазуха жіночої сорочки, трикутник при бічній смузі."
+  },
+  "figure": "Triangular",
+  "sources": ["object3"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "1930 CE",
+      "uk": "1930 р."
+    },
+    "place": {
+      "uk": "Щирець, Львівський район, Львівська область, Бойківщина за каталогом",
+      "en": "Shchyrets, Lviv district and oblast, Boiko region per catalogue"
+    },
+    "museum": "Музей Івана Гончара · Ivan Honchar Museum",
+    "inventory": "КН-14819",
+    "url": "https://honchar.org.ua/collections/detail/3297"
+  },
+  "drawing": {
+    "grid": ["0000020", "0000220", "0002210", "0022110", "0002210", "0000220", "0000020"]
+  },
+  "_comment": "Музей Івана Гончара · Ivan Honchar Museum. Museum link CC BY-NC 4.0, also displays ND icon. No publication clearance assumed. Read the bounded figure alone. Dots outside its silhouette are a mask. Neighbouring stitches stay in the comparison photograph. Source detail (pixels): [1248, 3416, 1343, 3592]."
+}

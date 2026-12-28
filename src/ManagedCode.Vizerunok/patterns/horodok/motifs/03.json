@@ -1,5 +1,4 @@
 {
-  "term": 2,
   "name": {
     "en": "Misiachyky (little moons)",
     "uk": "Місячики"
@@ -53,5 +52,6 @@
         }
       ]
     }
-  ]
+  ],
+  "term": 0
 }

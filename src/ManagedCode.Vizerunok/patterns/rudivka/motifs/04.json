@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Fork at the very top of the blue stem.",
+    "uk": "Розвилка на верхівці синього стебла."
+  },
+  "figure": "Triangular",
+  "sources": ["detail", "item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "1914 CE",
+      "uk": "1914 р."
+    },
+    "place": {
+      "uk": "Рудівка, Сватівський район, Луганська область, Слобожанщина",
+      "en": "Rudivka, Svatove district, Luhansk oblast, Slobozhanshchyna"
+    },
+    "publication": "НМНАПУ · Вишиваний оберіг",
+    "plate": "Фото 8 · PDF 9",
+    "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=9"
+  },
+  "drawing": {
+    "grid": ["200000002", "020020020", "002020200", "000222000", "000020000", "000020000", "000020000", "000020000", "000020000"]
+  },
+  "_comment": "Bounded detail. The photograph resolves the outline but not every thread. Spacing and joins are approximate."
+}

@@ -8,7 +8,7 @@ A pattern is one regional tradition. The tool calls it a *school*. A motif is on
 
 Find two independent pages a reader can open. Start with a museum object, a scholarly study or an illustrated book. At least one must show the ornament on a traditional object **in the region before 1950**. A recent publication can describe an old shirt. Record both dates separately.
 
-Look for a repeated ornament shared by a community. A listing in a heritage register needs historical evidence alongside it. For a revival, trace the pattern back to documented historical objects. Leave out single scenes, one person's style and recent inventions. If the date, region or connection is uncertain, collect more evidence before submitting. Some drawings from older versions remain available for reproduction with a visible `review` flag. New entries require `documented`.
+Look for a repeated ornament shared by a community. A listing in a heritage register needs historical evidence alongside it. For a revival, trace the pattern back to documented historical objects. Leave out single scenes, one person's style and recent inventions. If the date, region or connection is uncertain, collect more evidence before submitting. Every folder needs `documented` status and at least five distinct motifs. Link to Wikipedia when an article exists, in addition to the two sources. Use the exact page or inventory link in the drawing and its source entry. Record a collection place separately from a place of manufacture.
 
 Open a terminal in the folder containing `Vizerunok.slnx`. With the .NET 10 SDK, build the local tool once **before editing**.
 
@@ -65,6 +65,8 @@ Keep at least five distinct files in `motifs/`. Name them `01.json`, `02.json` a
 ### Counted work
 
 Find the shortest complete repeat. Count the threads, squares or beads across and down. Copy one row at a time from the top left. Use the same number of rows and columns, up to 96. Pad a short side with background cells and check the spacing in the repeat. Preserve leading zeros by keeping each row inside quotes.
+
+In counted embroidery, weaving and beadwork use solid colours. Never put a pale intermediate tint between neighbouring colours. For example, use red and thin black or blue details on white for Polissia. Roles can touch across repeats, so the validator checks every combination in the traditional, natural and managed palettes. It rejects a colour with OKLab lightness of at least 0.70 within 0.05 of the blend of two other colours at that lightness when the endpoints differ by at least 0.25 in lightness.
 
 In `palettes`, choose five `#RRGGBB` colours. Each digit points to one role. `0` is `ground`, `1` is `main`, `2` is `second`, `3` is `accent` and `4` is `line`. Match the fabric first. Give the main shape a clear difference in lightness. Two roles can share one ink. The following practice diamond has a contrasting centre.
 

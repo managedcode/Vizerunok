@@ -2,76 +2,70 @@
   "key": "trypillia",
   "order": 5,
   "title": {
-    "en": "Trypillia pottery",
-    "uk": "Трипільська кераміка",
-    "sources": ["s1", "s2"]
+    "en": "Trypillia archaeological ornament",
+    "uk": "Археологічний орнамент Трипілля",
+    "sources": ["s2"]
   },
   "label": {
-    "uk": "Трипілля",
-    "en": "Trypillia",
-    "sources": ["s1", "s2"]
+    "en": "Zalishchyky",
+    "uk": "Заліщики",
+    "sources": ["s2"]
   },
   "craft": {
-    "en": "Painting",
-    "uk": "Розпис",
-    "sources": ["s1", "s2"]
+    "en": "Archaeological pottery",
+    "uk": "Археологічна кераміка",
+    "sources": ["s2"]
   },
   "region": {
-    "en": "Carpathians to the Dnipro",
-    "uk": "Від Карпат до Дніпра",
-    "sources": ["s1", "s2"]
+    "en": "Upper and Middle Dniester",
+    "uk": "Верхнє та Середнє Подністров’я",
+    "sources": ["s2"]
   },
   "oblast": {
-    "en": "Kyiv and other regions",
-    "uk": "Київська та інші області",
-    "sources": ["s1", "s2"]
+    "en": "Ternopil and neighbouring areas",
+    "uk": "Тернопільська та сусідні області",
+    "sources": ["s2", "paper"]
   },
   "place": {
-    "en": "Trypillia, Kyiv oblast (the culture covered lands from the Carpathians to the Dnipro)",
-    "uk": "Трипілля, Київська область (культура охоплювала землі від Карпат до Дніпра)",
-    "sources": ["s1", "s2"]
+    "en": "Zalishchyky group on the Dniester, represented by Zalishchyky in Ternopil oblast",
+    "uk": "Заліщицька група на Дністрі, орієнтир — Заліщики на Тернопільщині",
+    "sources": ["s2", "paper"]
   },
-  "lat": 50.1,
-  "lon": 30.8,
+  "lat": 48.64,
+  "lon": 25.74,
   "description": {
-    "en": "The culture takes its name from a village near Kyiv.",
-    "uk": "Назву культурі дало село Трипілля під Києвом.",
-    "sources": ["s1", "s2"]
+    "en": "Archaeological designs from painted vessels of the Zalishchyky group.",
+    "uk": "Археологічні зразки з розписного посуду заліщицької групи.",
+    "sources": ["s2"]
   },
   "history": [
     {
       "year": null,
-      "en": "This is an archaeological culture of about 5000-3000 BC, named after a village near Kyiv where Vikentii Khvoika dug in 1897.",
-      "uk": "Це археологічна культура приблизно 5000-3000 років до н. е., названа за селом під Києвом, де 1897 року копав Вікентій Хвойка.",
-      "sources": ["s1"]
+      "en": "The village of Trypillia in Kyiv oblast gave the culture its name. All five shapes here follow Yakovyshyna’s table 8 for the Zalishchyky group.",
+      "uk": "Назва культури походить від села Трипілля на Київщині. Усі п’ять фігур відтворено за таблицею 8 Яковишиної для заліщицької групи.",
+      "sources": ["s1", "s2"]
     },
     {
       "year": null,
-      "en": "About 2,300 of its sites are known in Ukraine.",
-      "uk": "В Україні відомо близько 2300 її пам’яток.",
-      "sources": ["s1"]
-    },
-    {
-      "year": null,
-      "en": "At one of its largest settlements, Talianky, traces of a hundred or more large kilns were found.",
-      "uk": "В одному з найбільших поселень, Тальянках, знайшли сліди ста або більше великих горнів.",
-      "sources": ["s1", "s3"]
+      "en": "The descriptions are modern. The potters’ words are unknown. No continuity with modern folk embroidery is assumed.",
+      "uk": "Описи сучасні. Як називали ці фігури гончарі, невідомо. Тяглість до сучасної народної вишивки не встановлена.",
+      "sources": ["s2"]
     }
   ],
   "technique": {
-    "en": "Pots were built by hand, covered with a thin layer of liquid clay, painted with one, two or three paints and fired in two-level kilns.",
-    "uk": "Посуд ліпили вручну, вкривали тонким шаром рідкої глини, розписували однією, двома або трьома фарбами й випалювали у двоярусних горнах.",
-    "sources": ["s1", "s2"]
+    "en": "Painted pottery, traced here from published diagrams.",
+    "uk": "Розпис кераміки відтворено за опублікованими схемами.",
+    "sources": ["s2"]
   },
   "usage": {
-    "en": "Painted bands follow the curves of clay vessels.",
-    "uk": "Мальовані смуги огинають тулуб глиняної посудини.",
-    "sources": ["s1", "s2"]
+    "en": "Curves and closed shapes recur on painted pottery.",
+    "uk": "На розписному посуді повторюються криві та замкнуті фігури.",
+    "sources": ["s2"]
   },
   "colors": {
-    "en": "White, red, light to dark brown and black, on an orange, reddish or white ground.",
-    "uk": "Білий, червоний, коричневий від світлого до темного та чорний на помаранчевому, червонуватому або білому тлі.",
-    "sources": ["s1", "s2"]
+    "en": "The plate is monochrome. The screen colours are modern choices.",
+    "uk": "Таблиця чорно-біла. Кольори для екрана дібрано нині.",
+    "sources": ["s2"]
   },
   "pen": "brush",
   "palettes": [
@@ -97,28 +91,8 @@
       "line": "#2a0f0a"
     }
   ],
-  "schemeSources": ["s1", "s2"],
-  "schemes": [
-    "Bands",
-    "Radial"
-  ],
-  "layout": {
-    "central": [
-      0,
-      2,
-      3
-    ],
-    "side": true,
-    "focus": {
-      "Radial": [
-        0,
-        2
-      ],
-      "Bands": [
-        0
-      ]
-    }
-  },
+  "schemeSources": ["s2"],
+  "schemes": ["Bands", "Radial"],
   "acceptance": {
     "status": "documented",
     "object": "pottery",
@@ -126,62 +100,12 @@
     "singleAuthor": false,
     "recentInvention": false,
     "earliest": {
-      "year": -3000,
-      "en": "Painted pottery belongs to the Trypillia culture of about 5000–3000 BCE.",
-      "uk": "Розписаний посуд належить до трипільської культури приблизно 5000–3000 років до нашої ери.",
-      "sources": ["s2"]
+      "year": -4000,
+      "en": "Tkachuk dates the Zalishchyky group to about 4200–4000 BCE.",
+      "uk": "Ткачук датує заліщицьку групу приблизно 4200–4000 роками до нашої ери.",
+      "sources": ["paper", "s2"]
     }
   },
-  "sources": [
-    {
-      "id": "s1",
-      "title": "Trypillia culture (Internet Encyclopedia of Ukraine)",
-      "author": null,
-      "year": null,
-      "kind": "Encyclopedia",
-      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm",
-      "supports": {
-        "en": "Historical and regional context",
-        "uk": "Історичний і регіональний контекст"
-      }
-    },
-    {
-      "id": "s2",
-      "title": "Я. Яковишина. Розписний орнамент керамічного посуду Заліщицької групи Трипілля (2012)",
-      "author": "Я. Яковишина",
-      "year": 2012,
-      "kind": "Article",
-      "url": "https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf",
-      "supports": {
-        "en": "Regional history and technique",
-        "uk": "Історія й техніка в регіоні"
-      }
-    },
-    {
-      "id": "s3",
-      "title": "Ceramics / Кераміка (University of Kansas, CREES)",
-      "author": null,
-      "year": null,
-      "kind": "Website",
-      "url": "https://crees.ku.edu/ukrainian-ceramics",
-      "supports": {
-        "en": "Local practice and terminology",
-        "uk": "Місцеві звичаї й термінологія"
-      }
-    },
-    {
-      "id": "s4",
-      "title": "Трипільська культура (Wikipedia)",
-      "author": null,
-      "year": null,
-      "kind": "Wikipedia",
-      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
-      "supports": {
-        "en": "Overview and terminology",
-        "uk": "Огляд і термінологія"
-      }
-    }
-  ],
   "naturalPalettes": [
     {
       "ground": "#e49a5f",
@@ -228,42 +152,66 @@
       "line": "#1d0a5c"
     }
   ],
-  "terms": [
+  "sources": [
     {
-      "term": 1,
-      "name": {
-        "en": "S-podibna spiral (S-shaped spiral)",
-        "uk": "Подвійна спіраль"
-      },
-      "description": {
-        "en": "Two coils joined into the letter S.",
-        "uk": "Два з’єднані завитки, закручені в протилежні боки."
-      },
-      "sources": ["s1", "s2"]
+      "id": "s1",
+      "title": "Trypillia culture (Internet Encyclopedia of Ukraine)",
+      "author": null,
+      "year": null,
+      "kind": "Encyclopedia",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm",
+      "supports": {
+        "en": "Historical and regional context",
+        "uk": "Історичний і регіональний контекст"
+      }
     },
     {
-      "term": 3,
-      "name": {
-        "en": "Kolo z navskisnoiu liniieiu (circle with a slanting line)",
-        "uk": "Коло з навскісною лінією"
-      },
-      "description": {
-        "en": "A circle crossed by one diagonal line.",
-        "uk": "Коло, перетнуте однією навскісною лінією."
-      },
-      "sources": ["s1", "s2"]
+      "id": "s2",
+      "title": "Я. Яковишина. Розписний орнамент керамічного посуду Заліщицької групи Трипілля (2012)",
+      "author": "Я. Яковишина",
+      "year": 2012,
+      "kind": "Article",
+      "url": "https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
     },
     {
-      "term": 4,
-      "name": {
-        "en": "Ovaly (ovals)",
-        "uk": "Овали"
-      },
-      "description": {
-        "en": "Two ovals placed on both sides of a diagonal line.",
-        "uk": "Два овали по обидва боки діагональної лінії."
-      },
-      "sources": ["s1", "s2"]
+      "id": "s4",
+      "title": "Трипільська культура (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "paper",
+      "kind": "Article",
+      "title": "Т. Ткачук · Контакти енеолітичних культур та їх локальних груп",
+      "author": null,
+      "year": 2017,
+      "url": "https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4",
+      "supports": {
+        "en": "Zalishchyky group chronology",
+        "uk": "Хронологія заліщицької групи"
+      }
+    },
+    {
+      "id": "object1",
+      "kind": "Book",
+      "title": "Я. Яковишина · МДАПВ 16 (2012) · Табл. 8 · II.3 · с. 133",
+      "author": null,
+      "year": null,
+      "url": "https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11",
+      "supports": {
+        "en": "Painted vessel, plate element",
+        "uk": "Розписаний посуд, елемент з таблиці"
+      }
     }
   ]
 }

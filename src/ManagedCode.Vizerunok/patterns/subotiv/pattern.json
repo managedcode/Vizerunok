@@ -1,0 +1,139 @@
+{
+  "key": "subotiv",
+  "lat": 49.09,
+  "lon": 32.55,
+  "pen": "stitch",
+  "schemes": ["Bands", "Repeat"],
+  "schemeSources": ["item"],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#fffaf2",
+      "main": "#ae142f",
+      "second": "#191621",
+      "accent": "#ae142f",
+      "line": "#191621"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "rushnyky",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1925,
+      "en": "The museum dates the towel KN-163 from Subotiv to the early 20th century.",
+      "uk": "Музей датує рушник КН-163 із Суботова початком ХХ століття.",
+      "sources": ["item"]
+    }
+  },
+  "title": {
+    "en": "Embroidered towels of Subotiv",
+    "uk": "Вишиті рушники Суботова",
+    "sources": ["item"]
+  },
+  "label": {
+    "en": "Subotiv",
+    "uk": "Суботів",
+    "sources": ["item"]
+  },
+  "region": {
+    "en": "Middle Dnipro",
+    "uk": "Середня Наддніпрянщина",
+    "sources": ["item", "region"]
+  },
+  "oblast": {
+    "en": "Cherkasy",
+    "uk": "Черкаська",
+    "sources": ["item"]
+  },
+  "place": {
+    "en": "Subotiv, Cherkasy oblast",
+    "uk": "Суботів, Черкаська область",
+    "sources": ["item"]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": ["item"]
+  },
+  "description": {
+    "en": "A row of small rosettes separates two broader rows of openwork.",
+    "uk": "Ряд дрібних розеток розділяє ширші смуги ажуру.",
+    "sources": ["item", "context"]
+  },
+  "technique": {
+    "en": "Cutwork with windows, satin stitch, retiaz and cross-stitch.",
+    "uk": "Вирізування з віконцем, гладь, ретязь і хрестик.",
+    "sources": ["item", "context"]
+  },
+  "usage": {
+    "en": "Ten embroidered bands run across the end.",
+    "uk": "Упоперек кінця рушника йдуть десять вишитих смуг.",
+    "sources": ["item", "context"]
+  },
+  "colors": {
+    "en": "Red, black and white on light fabric.",
+    "uk": "Червоне, чорне й біле на світлому полотні.",
+    "sources": ["item", "context"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The museum numbers ten bands. Some stitches recur in several of them.",
+      "uk": "Музей нумерує десять смуг. Деякі шви повторюються в кількох смугах.",
+      "sources": ["context"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Рушник (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "item",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · КН-163",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/1193",
+      "supports": {
+        "en": "Embroidered towel, ten bands",
+        "uk": "Вишитий рушник, десять смуг"
+      }
+    },
+    {
+      "id": "context",
+      "kind": "Book",
+      "title": "Shuliar and Holubnycha · chart of КН-163",
+      "author": null,
+      "year": null,
+      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_163.pdf#page=1",
+      "supports": {
+        "en": "O. Shuliar and N. Holubnycha, band sequence, photos by N. Telikova",
+        "uk": "О. Шуляр і Н. Голубнича, послідовність смуг, фото Н. Телікової"
+      }
+    },
+    {
+      "id": "region",
+      "kind": "Article",
+      "title": "S. Kosiak · regional comparison, printed pp. 95–96",
+      "author": null,
+      "year": null,
+      "url": "https://er.chdtu.edu.ua/bitstream/ChSTU/1900/1/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE-%D1%96%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%BD%D0%B0%20%D1%81%D0%BF%D0%B0%D0%B4%D1%89%D0%B8%D0%BD%D0%B0_%D0%A7%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D0%B0%201.pdf#page=96",
+      "supports": {
+        "en": "Regional comparison, pp. 95–96",
+        "uk": "Порівняння з іншими рушниками краю, с. 95–96"
+      }
+    }
+  ]
+}

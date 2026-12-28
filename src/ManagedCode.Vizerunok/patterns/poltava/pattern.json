@@ -27,9 +27,9 @@
     "sources": ["s1", "s2"]
   },
   "place": {
-    "en": "Reshetylivka, Poltava oblast",
-    "uk": "Решетилівка, Полтавська область",
-    "sources": ["s1", "s2"]
+    "en": "Poltava oblast, with a workshop in Reshetylivka",
+    "uk": "Полтавщина, зокрема майстерня в Решетилівці",
+    "sources": ["early", "library"]
   },
   "lat": 49.6,
   "lon": 34.1,
@@ -41,72 +41,46 @@
   "history": [
     {
       "year": null,
-      "en": "The raised white pattern changes with the light: from one side it shines, from another it almost disappears.",
-      "uk": "Рельєфний білий узор змінюється від світла: з одного боку блищить, з іншого майже зникає.",
-      "sources": ["s1", "s2"]
-    },
-    {
-      "year": 1969,
-      "en": "In 1969 Reshetylivka embroiderers made a dress for the actress Sophia Loren.",
-      "uk": "У 1969 році решетилівські майстрині зробили сукню для акторки Софі Лорен.",
-      "sources": ["s2"]
+      "en": "The library dates the Reshetylivka workshop to 1905. The historic shirt cited here documents the wider Poltava region.",
+      "uk": "Бібліотека датує відкриття майстерні в Решетилівці 1905 роком. Наведена музейна сорочка представляє ширшу традицію Полтавщини.",
+      "sources": ["library", "early"]
     },
     {
       "year": 2017,
-      "en": "The technique joined the national heritage list in 2017.",
-      "uk": "Техніку внесли до Національного переліку у 2017 році.",
+      "en": "Reshetylivka whitework joined the national inventory in 2017.",
+      "uk": "Решетилівську вишивку білим по білому внесли до Національного переліку 2017 року.",
       "sources": ["s4"]
     }
   ],
   "technique": {
     "en": "White thread on white cloth, with five to seven techniques in one piece: satin stitch, drawn-thread work, cutwork and small eyelets.",
     "uk": "Біла нитка на білому полотні, п’ять-сім технік в одному виробі: лиштва, мережка, вирізування та дрібні «солов’їні вічка».",
-    "sources": ["s1", "s2"]
+    "sources": ["vue", "library"]
   },
   "usage": {
     "en": "Raised white stitches decorate white shirts and dresses.",
     "uk": "Рельєфною білою вишивкою оздоблюють білі сорочки й сукні.",
-    "sources": ["s1", "s2"]
+    "sources": ["vue", "library"]
   },
   "colors": {
     "en": "White on white, sometimes with unbleached or ash-grey thread for contrast.",
     "uk": "Білим по білому, інколи з невибіленою або попелястою ниткою для контрасту.",
-    "sources": ["s1", "s2"]
+    "sources": ["vue", "library"]
   },
   "pen": "stitch",
   "palettes": [
     {
-      "ground": "#c3dccf",
-      "main": "#2a665c",
-      "second": "#ffffff",
-      "accent": "#f0b95a",
-      "line": "#2a665c"
-    },
-    {
-      "ground": "#3a776c",
-      "main": "#ffffff",
-      "second": "#c3dccf",
-      "accent": "#f0b95a",
-      "line": "#ffffff"
-    },
-    {
-      "ground": "#fff7e6",
-      "main": "#3a776c",
-      "second": "#eab54f",
-      "accent": "#c3dccf",
-      "line": "#3a776c"
+      "ground": "#fffdf4",
+      "main": "#596064",
+      "second": "#fffdf4",
+      "accent": "#596064",
+      "line": "#596064"
     }
   ],
-  "schemeSources": ["s1", "s2"],
-  "schemes": [
-    "Bands",
-    "Axis"
-  ],
+  "schemeSources": ["vue", "library"],
+  "schemes": ["Bands", "Axis"],
   "layout": {
-    "central": [
-      0,
-      2
-    ]
+    "central": [0, 2]
   },
   "acceptance": {
     "status": "documented",
@@ -118,9 +92,7 @@
       "year": 1949,
       "en": "The museum records white thread on a Poltava shirt from the first half of the twentieth century.",
       "uk": "У музейному описі сорочки з Полтавщини першої половини двадцятого століття згадано біль.",
-      "sources": [
-        "early"
-      ]
+      "sources": ["early"]
     }
   },
   "sources": [
@@ -142,22 +114,10 @@
       "author": "М. Кондратенко, В. Титаренко",
       "year": 2023,
       "kind": "Article",
-      "url": "https://pednauki.pnpu.edu.ua/article/download/289406/282963/668010",
+      "url": "https://web.archive.org/web/20240913114540/http://pednauki.pnpu.edu.ua/article/download/289406/282963/668010",
       "supports": {
         "en": "Regional history and technique",
         "uk": "Історія й техніка в регіоні"
-      }
-    },
-    {
-      "id": "s3",
-      "title": "Ornament (Internet Encyclopedia of Ukraine)",
-      "author": null,
-      "year": null,
-      "kind": "Encyclopedia",
-      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrnament.htm",
-      "supports": {
-        "en": "Historical and regional context",
-        "uk": "Історичний і регіональний контекст"
       }
     },
     {
@@ -166,10 +126,10 @@
       "author": "Міністерство культури України",
       "year": 2024,
       "kind": "Register",
-      "url": "https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=3",
       "supports": {
-        "en": "Heritage listing",
-        "uk": "Внесення до переліку спадщини"
+        "en": "Heritage listing, p. 3 (2024)",
+        "uk": "Внесення до переліку спадщини, с. 3 (2024)"
       }
     },
     {
@@ -183,83 +143,30 @@
         "en": "The museum records white thread on a Poltava shirt from the first half of the twentieth century.",
         "uk": "У музейному описі сорочки з Полтавщини першої половини двадцятого століття згадано біль."
       }
-    }
-  ],
-  "naturalPalettes": [
-    {
-      "ground": "#8d7a5c",
-      "main": "#ffffff",
-      "second": "#dccfb6",
-      "accent": "#ffffff",
-      "line": "#ffffff"
     },
     {
-      "ground": "#667f86",
-      "main": "#ffffff",
-      "second": "#c4d6d8",
-      "accent": "#ffffff",
-      "line": "#ffffff"
+      "id": "library",
+      "kind": "Website",
+      "title": "Національна історична бібліотека України · Решетилівка",
+      "author": null,
+      "year": null,
+      "url": "https://nibu.kyiv.ua/exhibitions/646/",
+      "supports": {
+        "en": "Embroidery workshop and whitework techniques",
+        "uk": "Майстерня й техніки білої вишивки"
+      }
     },
     {
-      "ground": "#fbf6ec",
-      "main": "#8d7a5c",
-      "second": "#cdbb98",
-      "accent": "#8d7a5c",
-      "line": "#8d7a5c"
-    }
-  ],
-  "managedPalettes": [
-    {
-      "ground": "#512bd4",
-      "main": "#ffffff",
-      "second": "#b9a2ff",
-      "accent": "#ffffff",
-      "line": "#ffffff"
-    },
-    {
-      "ground": "#ece5ff",
-      "main": "#512bd4",
-      "second": "#b9a2ff",
-      "accent": "#512bd4",
-      "line": "#512bd4"
-    }
-  ],
-  "terms": [
-    {
-      "term": 0,
-      "name": {
-        "en": "Hilka (branch)",
-        "uk": "Гілка"
-      },
-      "description": {
-        "en": "A branch with stylised leaves.",
-        "uk": "Гілка зі стилізованим листям."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 2,
-      "name": {
-        "en": "Khmelyk (hops)",
-        "uk": "Хмелик"
-      },
-      "description": {
-        "en": "A stylised hop plant.",
-        "uk": "Стилізована рослина хмелю."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 4,
-      "name": {
-        "en": "Romb (rhombus)",
-        "uk": "Ромб"
-      },
-      "description": {
-        "en": "A diamond, often joined with crosses and star shapes.",
-        "uk": "Ромб, часто поєднаний із хрестами та зірчастими фігурами."
-      },
-      "sources": ["s1", "s2"]
+      "id": "vue",
+      "kind": "Encyclopedia",
+      "title": "Білим по білому · ВУЕ",
+      "author": null,
+      "year": null,
+      "url": "https://vue.gov.ua/%D0%91%D1%96%D0%BB%D0%B8%D0%BC_%D0%BF%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%BC%D1%83",
+      "supports": {
+        "en": "Stitches and geometric motifs (encyclopedia)",
+        "uk": "Шви й геометричні мотиви"
+      }
     }
   ]
 }

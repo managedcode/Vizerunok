@@ -27,35 +27,29 @@
     "sources": ["s1"]
   },
   "place": {
-    "en": "Volyn: Volyn and Rivne oblasts (centre: Lutsk)",
-    "uk": "Волинь: Волинська та Рівненська області (центр: Луцьк)",
-    "sources": ["s1", "s3"]
+    "en": "Volyn and Rivne oblasts, including Kysylyn, the Hoshcha and Zdolbuniv areas and Tuchyn",
+    "uk": "Волинська й Рівненська області, зокрема Кисилин, Гощанщина, Здолбунівщина й Тучин",
+    "sources": ["s1", "s3", "object1"]
   },
-  "lat": 50.7,
-  "lon": 25.3,
+  "lat": 50.87,
+  "lon": 24.82,
   "description": {
-    "en": "A local eight-pointed motif came to be called the Volyn star.",
-    "uk": "Восьмикутну зірку тут назвали «волинською звіздою».",
+    "en": "Bendiuk calls the eight-pointed figure the Volyn star.",
+    "uk": "Бендюк називає восьмикутну фігуру волинською звіздою.",
     "sources": ["s1"]
   },
   "history": [
     {
       "year": null,
-      "en": "The eight-pointed star was so common on women's shirts here that it got a local name, the \"Volyn star\".",
-      "uk": "Восьмикутна зірка була тут такою поширеною на жіночих сорочках, що отримала місцеву назву «волинська звізда».",
-      "sources": ["s1"]
-    },
-    {
-      "year": 1912,
-      "en": "Researchers show it on a late 19th-century shirt from the Hoshcha area and on a cuff of 1912 from the Zdolbuniv area.",
-      "uk": "Дослідники показують її на сорочці кінця ХІХ століття з Гощанщини та на манжеті 1912 року зі Здолбунівщини.",
+      "en": "The eight-pointed star is called zvizda or vitriak. Nataliia Bendiuk illustrates it on a late 19th-century woman’s shirt from the Hoshcha area and a man’s cuff from the Zdolbuniv area dated 1912.",
+      "uk": "Восьмикутну зірку називають звіздою або вітряком. Наталія Бендюк показує її на жіночій сорочці кінця ХІХ століття з Гощанщини та чоловічому манжеті 1912 року зі Здолбунівщини.",
       "sources": ["s1"]
     }
   ],
   "technique": {
-    "en": "Counted cross-stitch on dense linen; men's shirts were often worked in satin stitch.",
-    "uk": "Лічильний хрестик на щільному лляному полотні; чоловічі сорочки часто вишивали гладдю.",
-    "sources": ["s2", "s3"]
+    "en": "Weaving and counted running and filling stitches decorated shirts. Cross-stitch spread around the turn of the 20th century. Men’s shirts often have satin stitch.",
+    "uk": "Сорочки оздоблювали тканням, заволіканням і настилуванням. На зламі ХІХ і ХХ століть поширився хрестик. Чоловічі сорочки часто вишивали гладдю.",
+    "sources": ["s3", "s2", "object1"]
   },
   "usage": {
     "en": "Women embroidered stars on shirts, including the cuffs.",
@@ -65,7 +59,7 @@
   "colors": {
     "en": "Mainly red, often with black.",
     "uk": "Переважно червоний, часто з чорним.",
-    "sources": ["s2", "s4"]
+    "sources": ["s1", "object1"]
   },
   "pen": "stitch",
   "palettes": [
@@ -91,18 +85,10 @@
       "line": "#ffffff"
     }
   ],
-  "schemeSources": ["s1"],
-  "schemes": [
-    "Bands",
-    "Repeat"
-  ],
+  "schemeSources": ["s1", "object1"],
+  "schemes": ["Bands", "Repeat"],
   "layout": {
-    "central": [
-      0,
-      1,
-      2,
-      3
-    ],
+    "central": [0, 1, 2, 3],
     "woven": true
   },
   "acceptance": {
@@ -112,62 +98,12 @@
     "singleAuthor": false,
     "recentInvention": false,
     "earliest": {
-      "year": 1900,
-      "en": "A shirt from the Hoshcha area bears a star from the late nineteenth century.",
-      "uk": "На сорочці з Гощанщини кінця дев’ятнадцятого століття вишита зірка.",
-      "sources": ["s1"]
+      "year": 1865,
+      "en": "The museum dates the embroidered man’s shirt from Kysylyn to 1865.",
+      "uk": "Музей датує вишиту чоловічу сорочку з Кисилина 1865 роком.",
+      "sources": ["object1"]
     }
   },
-  "sources": [
-    {
-      "id": "s1",
-      "title": "Н. Бендюк. Квіткова символіка у декоративно-ужитковому мистецтві Волині (Острозький краєзнавчий збірник)",
-      "author": "Наталя Бендюк",
-      "year": 2012,
-      "kind": "Article",
-      "url": "https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf",
-      "supports": {
-        "en": "The star on the Hoshcha shirt and the 1912 cuff",
-        "uk": "Зірка на сорочці з Гощанщини та манжеті 1912 року"
-      }
-    },
-    {
-      "id": "s2",
-      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)",
-      "author": null,
-      "year": null,
-      "kind": "News",
-      "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641",
-      "supports": {
-        "en": "Local practice and makers",
-        "uk": "Місцеві звичаї та майстри"
-      }
-    },
-    {
-      "id": "s3",
-      "title": "Волинський стрій (Wikipedia)",
-      "author": null,
-      "year": null,
-      "kind": "Wikipedia",
-      "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9",
-      "supports": {
-        "en": "Overview and terminology",
-        "uk": "Огляд і термінологія"
-      }
-    },
-    {
-      "id": "s4",
-      "title": "Т. Шнуренко. Символіка та колористичні особливості традиційних жіночих сорочок Полісся (2018)",
-      "author": "Т. Шнуренко",
-      "year": 2018,
-      "kind": "Article",
-      "url": "https://isp.pano.pl.ua/article/download/148174/149404",
-      "supports": {
-        "en": "Regional history and technique",
-        "uk": "Історія й техніка в регіоні"
-      }
-    }
-  ],
   "naturalPalettes": [
     {
       "ground": "#ffffff",
@@ -207,18 +143,54 @@
       "line": "#1d0a5c"
     }
   ],
-  "terms": [
+  "sources": [
     {
-      "term": 2,
-      "name": {
-        "en": "Lileika (little lily)",
-        "uk": "Лілейка"
-      },
-      "description": {
-        "en": "A lily turned into a geometric shape.",
-        "uk": "Лілія, зведена до геометричної форми."
-      },
-      "sources": ["s1"]
+      "id": "s1",
+      "title": "Н. Бендюк. Квіткова символіка у декоративно-ужитковому мистецтві Волині (Острозький краєзнавчий збірник)",
+      "author": "Наталя Бендюк",
+      "year": 2012,
+      "kind": "Article",
+      "url": "https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf",
+      "supports": {
+        "en": "The star on the Hoshcha shirt and the 1912 cuff",
+        "uk": "Зірка на сорочці з Гощанщини та манжеті 1912 року"
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)",
+      "author": null,
+      "year": null,
+      "kind": "News",
+      "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641",
+      "supports": {
+        "en": "Local practice and makers",
+        "uk": "Місцеві звичаї та майстри"
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Волинський стрій (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    },
+    {
+      "id": "object1",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-6560",
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/3215",
+      "supports": {
+        "en": "Man’s shirt, red figure on the chest",
+        "uk": "Чоловіча сорочка, червона фігура на пазусі"
+      }
     }
   ]
 }

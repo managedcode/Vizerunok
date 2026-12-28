@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "One turned unit of the cuff border.",
+    "uk": "Один поворот облямівки манжета."
+  },
+  "figure": "Triangular",
+  "sources": ["detail", "item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "late 19th century",
+      "uk": "кінець ХІХ ст."
+    },
+    "place": {
+      "uk": "Князе-Григорівка, нині Козацька Слобода, колишній Великолепетиський район, Херсонщина, Нижнє Подніпров’я",
+      "en": "Kniaze-Hryhorivka, now Kozatska Sloboda, former Velyka Lepetykha district, Kherson oblast, Lower Dnipro"
+    },
+    "publication": "НМНАПУ · Вишиваний оберіг",
+    "plate": "Фото 27–28 · с. 26, нижня смуга манжета",
+    "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26"
+  },
+  "drawing": {
+    "grid": ["000000000000000", "000000000000000", "000000000000000", "110110110000000", "011011011000000", "101101101100000", "110110110110000", "111011011011000", "111101101101100", "111110110110110", "111111011011011", "000000000000000", "000000000000000", "000000000000000", "000000000000000"]
+  },
+  "_comment": "Bounded detail. The photograph resolves the outline but not every thread. Spacing and joins are approximate."
+}

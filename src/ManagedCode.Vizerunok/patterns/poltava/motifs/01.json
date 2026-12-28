@@ -1,5 +1,4 @@
 {
-  "term": 3,
   "name": {
     "en": "Barvinok (periwinkle)",
     "uk": "Барвінок"
@@ -9,7 +8,7 @@
     "uk": "Стилізований барвінок."
   },
   "figure": "Any",
-  "sources": ["s1","s2"],
+  "sources": ["s1", "s2"],
   "provenance": {
     "kind": "interpretation",
     "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0"

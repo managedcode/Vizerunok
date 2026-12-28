@@ -2,15 +2,15 @@
 Bubnivka, Haisyn raion, Vinnytsia oblast
 
 Brothers Yakym and Yakiv Herasymenko made Bubnivka bowls famous far beyond the village. In 1935 they worked in Kyiv.
-Liquid coloured clay is poured in fast lines from a cow horn with a quill (today a rubber bulb) onto a wet red ground; some lines are then pulled with a wire.
+In the Ukrinform account the potter draws in coloured slip with a horn and quill, then pulls lines through the wet slip.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Kucheriava kvitka (curly flower). A flower with curled petals.
+Vylohy (lyre-shaped flowers). A lyre-shaped flower, similar to a tulip.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #ffb13b, the main colours are #8a2312 and #fff0d2, with #fff0d2 for accents and #3a0f06 for outlines.
-Traditional palette · White, black and green on a red-brown ground.
+Traditional palette · Cream, green and dark brown marks on reddish clay.
 Colour check in five views passed. Minimum contrast 8.44∶1, minimum OKLab distance 0.146.
 
 To draw this again, use Vizerunok 0.8.0.
@@ -19,5 +19,8 @@ vizerunok generate --school bubnivka --shape tile --style abstract --roundness 0
 Sources
 https://www.ukrinform.ua/rubric-culture/4088411-bubnivska-keramika-vid-remesla-do-mistectva.html
 https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0
-https://mcip.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf
 https://museum.vinnytsia.ua/exhibitions/2021/from-origin-to-present
+https://vue.gov.ua/%D0%91%D1%83%D0%B1%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0
+https://esu.com.ua/article-29186
+https://honchar.org.ua/collections/detail/2217
+https://honchar.org.ua/collections/detail/1898

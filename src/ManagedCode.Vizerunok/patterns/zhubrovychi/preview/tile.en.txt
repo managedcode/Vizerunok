@@ -1,0 +1,23 @@
+“Lviv” · Zhubrovychi shirts with woven hems
+Zhubrovychi, former Olevsk district, Zhytomyr oblast
+
+The record for KVS1188 lists diamonds, crosses, waves and grapes. The second record describes geometric ornament.
+The sleeves are embroidered. The hem bands are woven into homespun linen.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Woman’s shirt hem, unequal woven stripes.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fffaf2, the main colours are #ae142f and #191621, with #ae142f for accents and #191621 for outlines.
+Traditional palette · KVS1188 has red and black hem stripes of unequal width.
+Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.495.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school zhubrovychi --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
+https://kyiv.ua.museum-digital.org/object/2596
+https://kyiv.ua.museum-digital.org/object/2597

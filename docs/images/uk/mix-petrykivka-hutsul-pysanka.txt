@@ -1,0 +1,34 @@
+«Київ» · Петриківський розпис
+Петриківка, Дніпропетровська область
+
+Тетяна Пата викладала в школі декоративного малювання. Портал «Автентична Україна» датує її відкриття 1935 роком, а енциклопедія — 1936-м. У 2013 році петриківський розпис внесли до списку ЮНЕСКО.
+Малюють від руки без попереднього контуру. Тонким пензликом виводять стебла.
+
+На твоє прохання тут поєднано кілька шкіл. Провідна школа — Петриківський розпис. Вона визначає композицію, ритм і палітру. Школа-партнерка — Гуцульські писанки Косівщини.
+Композиція — центральний медальйон і чотири однакові кутові мотиви в облямівці. Це вільна сучасна інтерпретація традиції.
+Петриківський розпис — «Кучерявка».
+Гуцульські писанки Косівщини — Писанка, поле між смугами.
+
+Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
+Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
+Тло #fffdf7, основні барви #2456c7 і #80acee, акцент #ffb81c, контур #005328.
+Для кращої видимості змінено світлоту #8fbcff → #80acee, #1d6b3c → #005328.
+Традиційні барви · На копіях 1913 року червоні й жовті квіти видно на світлому тлі.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,46∶1, найменша відстань в OKLab — 0,083.
+
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+vizerunok generate --school petrykivka+hutsul-pysanka --scheme medallion --grid 3 --variety 3 --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
+
+Джерела
+https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81
+https://www.museum.dp.ua/uk/petrikovka/
+https://authenticukraine.com.ua/blog/petrikivskij-rozpis
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPetrykivkapainting.htm
+https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/
+https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0
+https://www.pysanka.org.ua/pysanka/p-238.html
+https://www.pysanka.org.ua/pysanka/p-049.html
+https://www.pysanka.org.ua/pysanka/p-060.html
+https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208
+https://nz.lviv.ua/archiv/2024-5/24.pdf#page=20

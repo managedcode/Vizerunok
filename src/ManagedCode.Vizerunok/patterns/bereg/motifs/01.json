@@ -1,5 +1,4 @@
 {
-  "term": 0,
   "name": {
     "en": "Tiulpan (tulip)",
     "uk": "Тюльпан"
@@ -9,10 +8,10 @@
     "uk": "Над двома листками здіймаються три східчасті пелюстки."
   },
   "figure": "Triangular",
-  "sources": ["s1"],
+  "sources": ["s3", "s2", "s1"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://cbc-artspace.com/locations/a-polonyi-katalin-textilmuzeum-es-a-beregi-szottes-muzej-tekstilyu-imeni-katalina-poloniya-ta-berezkogo-tkacztva/"
+    "url": "https://www.karpataljainepfoiskola.hu/nagyberegi-szottes/"
   },
   "drawing": {
     "parts": [

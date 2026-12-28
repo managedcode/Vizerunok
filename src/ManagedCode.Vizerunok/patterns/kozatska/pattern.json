@@ -1,0 +1,139 @@
+{
+  "key": "kozatska",
+  "lat": 47.12,
+  "lon": 33.86,
+  "pen": "stitch",
+  "schemes": ["Bands", "Repeat"],
+  "schemeSources": ["item", "detail"],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#fffaf2",
+      "main": "#ae142f",
+      "second": "#191621",
+      "accent": "#ae142f",
+      "line": "#191621"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The museum dates the man’s shirt in photo 26 to the late 19th century.",
+      "uk": "Музей датує чоловічу сорочку на фото 26 кінцем ХІХ століття.",
+      "sources": ["item"]
+    }
+  },
+  "title": {
+    "en": "Shirtfront from Kozatska Sloboda",
+    "uk": "Манишка з Козацької Слободи",
+    "sources": ["item", "context"]
+  },
+  "label": {
+    "en": "Kozatska Sloboda",
+    "uk": "Козацька Слобода",
+    "sources": ["item", "context"]
+  },
+  "region": {
+    "en": "Lower Dnipro",
+    "uk": "Нижня Наддніпрянщина",
+    "sources": ["item"]
+  },
+  "oblast": {
+    "en": "Kherson",
+    "uk": "Херсонська",
+    "sources": ["item"]
+  },
+  "place": {
+    "en": "Kozatska Sloboda, formerly Kniaze-Hryhorivka, Kherson oblast",
+    "uk": "Козацька Слобода, раніше Князе-Григорівка, Херсонська область",
+    "sources": ["item", "context"]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": ["item"]
+  },
+  "description": {
+    "en": "Small flowers flank the broad centre of the shirtfront.",
+    "uk": "Обабіч широкої середньої смуги манишки йдуть дрібні квіти.",
+    "sources": ["item", "detail"]
+  },
+  "technique": {
+    "en": "The caption lists nyzynka, counted satin stitch and shtapivka for the shirt.",
+    "uk": "У підписі до сорочки названо низинку, лічильну гладь і штапівку.",
+    "sources": ["item", "detail"]
+  },
+  "usage": {
+    "en": "Diamond bands on the cuff echo the geometry of the shirtfront.",
+    "uk": "Ромбічні смуги на манжеті перегукуються з геометрією манишки.",
+    "sources": ["item", "detail"]
+  },
+  "colors": {
+    "en": "Red with a thin black edge on white.",
+    "uk": "Червоний із тонкою чорною облямівкою на білому.",
+    "sources": ["item", "detail"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The catalogue uses Kniaze-Hryhorivka. The community records the change to Kozatska Sloboda in 2024.",
+      "uk": "У каталозі село назване Князе-Григорівкою. За повідомленням громади, 2024 року його перейменували на Козацьку Слободу.",
+      "sources": ["item", "context"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Українська вишивка (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "item",
+      "kind": "Museum",
+      "title": "НМНАПУ · Вишиваний оберіг · с. 25",
+      "author": "Оксана Гордієць",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=25",
+      "supports": {
+        "en": "Shirt catalogue, p. 25",
+        "uk": "Каталог сорочок, с. 25"
+      }
+    },
+    {
+      "id": "detail",
+      "kind": "Museum",
+      "title": "НМНАПУ · Вишиваний оберіг · с. 26",
+      "author": "Оксана Гордієць",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=26",
+      "supports": {
+        "en": "Enlarged embroidery, photo 27",
+        "uk": "Фрагмент вишивки, фото 27"
+      }
+    },
+    {
+      "id": "context",
+      "kind": "Website",
+      "title": "Velyka Lepetykha community · name change",
+      "author": null,
+      "year": null,
+      "url": "https://cnap.vlep-gromada.gov.ua/news/174151-selo-kniaze-grigorivka-pereimenovane-na-selo-kozacka-sloboda",
+      "supports": {
+        "en": "Village name change",
+        "uk": "Перейменування села"
+      }
+    }
+  ]
+}

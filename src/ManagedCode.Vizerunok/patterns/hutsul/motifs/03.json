@@ -1,18 +1,13 @@
 {
-  "term": 0,
-  "name": {
-    "en": "Kryvulka (zigzag)",
-    "uk": "Кривулька"
-  },
   "description": {
-    "en": "A broken zigzag line.",
-    "uk": "Ламана зигзагоподібна лінія."
+    "en": "A zigzag in our drawing.",
+    "uk": "Зигзаг у нашому малюнку."
   },
   "figure": "Triangular",
-  "sources": ["s1","s2","s3","s4"],
+  "sources": ["s4", "early"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641"
+    "url": "https://kyiv.ua.museum-digital.org/object/3073"
   },
   "drawing": {
     "parts": [
@@ -96,12 +91,8 @@
       ],
       "notes": [
         {
-          "en": "spruce branches that grow from a small rhombus",
-          "uk": "«смерічки», що ростуть із маленького ромба"
-        },
-        {
-          "en": "Smerichky (little spruces). Small stepped spruce-tree shapes.",
-          "uk": "«Смерічки». Маленькі ступінчасті ялинки."
+          "en": "A zigzag in our drawing.",
+          "uk": "Зигзаг у нашому малюнку."
         }
       ]
     },
@@ -127,12 +118,8 @@
       ],
       "notes": [
         {
-          "en": "spruce branches that grow from a small rhombus",
-          "uk": "«смерічки», що ростуть із маленького ромба"
-        },
-        {
-          "en": "Smerichky (little spruces). Small stepped spruce-tree shapes.",
-          "uk": "«Смерічки». Маленькі ступінчасті ялинки."
+          "en": "A zigzag in our drawing.",
+          "uk": "Зигзаг у нашому малюнку."
         }
       ]
     },
@@ -158,12 +145,8 @@
       ],
       "notes": [
         {
-          "en": "spruce branches that grow from a small rhombus",
-          "uk": "«смерічки», що ростуть із маленького ромба"
-        },
-        {
-          "en": "Smerichky (little spruces). Small stepped spruce-tree shapes.",
-          "uk": "«Смерічки». Маленькі ступінчасті ялинки."
+          "en": "A zigzag in our drawing.",
+          "uk": "Зигзаг у нашому малюнку."
         }
       ]
     },
@@ -189,12 +172,8 @@
       ],
       "notes": [
         {
-          "en": "spruce branches that grow from a small rhombus",
-          "uk": "«смерічки», що ростуть із маленького ромба"
-        },
-        {
-          "en": "Smerichky (little spruces). Small stepped spruce-tree shapes.",
-          "uk": "«Смерічки». Маленькі ступінчасті ялинки."
+          "en": "A zigzag in our drawing.",
+          "uk": "Зигзаг у нашому малюнку."
         }
       ]
     },
@@ -220,12 +199,8 @@
       ],
       "notes": [
         {
-          "en": "spruce branches that grow from a small rhombus",
-          "uk": "«смерічки», що ростуть із маленького ромба"
-        },
-        {
-          "en": "Smerichky (little spruces). Small stepped spruce-tree shapes.",
-          "uk": "«Смерічки». Маленькі ступінчасті ялинки."
+          "en": "A zigzag in our drawing.",
+          "uk": "Зигзаг у нашому малюнку."
         }
       ]
     },
@@ -251,12 +226,8 @@
       ],
       "notes": [
         {
-          "en": "spruce branches that grow from a small rhombus",
-          "uk": "«смерічки», що ростуть із маленького ромба"
-        },
-        {
-          "en": "Smerichky (little spruces). Small stepped spruce-tree shapes.",
-          "uk": "«Смерічки». Маленькі ступінчасті ялинки."
+          "en": "A zigzag in our drawing.",
+          "uk": "Зигзаг у нашому малюнку."
         }
       ]
     },
@@ -282,12 +253,8 @@
       ],
       "notes": [
         {
-          "en": "spruce branches that grow from a small rhombus",
-          "uk": "«смерічки», що ростуть із маленького ромба"
-        },
-        {
-          "en": "Smerichky (little spruces). Small stepped spruce-tree shapes.",
-          "uk": "«Смерічки». Маленькі ступінчасті ялинки."
+          "en": "A zigzag in our drawing.",
+          "uk": "Зигзаг у нашому малюнку."
         }
       ]
     },
@@ -313,14 +280,11 @@
       ],
       "notes": [
         {
-          "en": "spruce branches that grow from a small rhombus",
-          "uk": "«смерічки», що ростуть із маленького ромба"
-        },
-        {
-          "en": "Smerichky (little spruces). Small stepped spruce-tree shapes.",
-          "uk": "«Смерічки». Маленькі ступінчасті ялинки."
+          "en": "A zigzag in our drawing.",
+          "uk": "Зигзаг у нашому малюнку."
         }
       ]
     }
-  ]
+  ],
+  "unnamed": true
 }

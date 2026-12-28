@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Man’s shirt, red figure on the chest.",
+    "uk": "Чоловіча сорочка, червона фігура на пазусі."
+  },
+  "figure": "Square",
+  "sources": ["object1"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "1865 CE",
+      "uk": "1865 р."
+    },
+    "place": {
+      "uk": "Кисилин, Володимирський район, Волинська область, Волинь",
+      "en": "Kysylyn, Volodymyr district, Volyn oblast, Volyn"
+    },
+    "museum": "Музей Івана Гончара · Ivan Honchar Museum",
+    "inventory": "КН-6560",
+    "url": "https://honchar.org.ua/collections/detail/3215"
+  },
+  "drawing": {
+    "grid": ["00000100000", "00001110000", "00111111100", "00111111100", "01110201110", "11112121111", "01110201110", "00111111100", "00111111100", "00001110000", "00000100000"]
+  },
+  "_comment": "Музей Івана Гончара · Ivan Honchar Museum. Museum link CC BY-NC 4.0, also displays ND icon. No publication clearance assumed. Counted the uneven shoulders and four ground openings. The upper right diagonal continues to the adjacent repeat and is outside this figure. Source detail (pixels): [1382, 2971, 1704, 3285]."
+}

@@ -41,15 +41,9 @@
   "history": [
     {
       "year": null,
-      "en": "Boiko embroidery is sparing: sleeves are never fully covered.",
-      "uk": "Бойківська вишивка ощадлива: рукав ніколи не зашивали повністю.",
-      "sources": ["s1", "s2"]
-    },
-    {
-      "year": null,
-      "en": "Until the 1930s it was mostly geometric and made with hand-spun thread in grey, black, red and blue.",
-      "uk": "До 1930-х років вона була переважно геометричною, а шили її нитками ручного прядіння сірого, чорного, червоного та синього кольорів.",
-      "sources": ["s1", "s2"]
+      "en": "In the Boiko villages of the Rozhniativ and Dolyna areas, geometric designs in hand-spun grey, black, red and blue thread predominated until the 1930s.",
+      "uk": "У бойківських селах Рожнятівщини й Долинщини до 1930-х років переважали геометричні узори з ручнопрядених сірих, чорних, червоних і синіх ниток.",
+      "sources": ["s2"]
     }
   ],
   "technique": {
@@ -85,18 +79,11 @@
     }
   ],
   "schemeSources": ["s1", "s2"],
-  "schemes": [
-    "Bands"
-  ],
+  "schemes": ["Bands"],
   "layout": {
-    "central": [
-      0,
-      1,
-      2,
-      3
-    ],
-    "band": "chevrons",
-    "bandVariety": 2
+    "central": [0, 1, 2, 3],
+    "bandVariety": 2,
+    "band": "chevrons"
   },
   "acceptance": {
     "status": "documented",
@@ -105,12 +92,35 @@
     "singleAuthor": false,
     "recentInvention": false,
     "earliest": {
-      "year": 1939,
-      "en": "Descriptions of Boiko dress document geometric embroidery before the end of the 1930s.",
-      "uk": "В описах бойківського одягу засвідчено геометричну вишивку до кінця тридцятих років двадцятого століття.",
+      "year": 1925,
+      "en": "Semchuk illustrates an early 20th-century shirt from Vytvytsia in figure 5.",
+      "uk": "На ілюстрації 5 Семчук показує сорочку початку ХХ століття з Витвиці.",
       "sources": ["s2"]
     }
   },
+  "naturalPalettes": [
+    {
+      "ground": "#fffaf0",
+      "main": "#c8102e",
+      "second": "#1c4fa0",
+      "accent": "#17151a",
+      "line": "#17151a"
+    },
+    {
+      "ground": "#fffaf0",
+      "main": "#1c4fa0",
+      "second": "#c8102e",
+      "accent": "#f2b01e",
+      "line": "#17151a"
+    },
+    {
+      "ground": "#fffaf0",
+      "main": "#c8102e",
+      "second": "#17151a",
+      "accent": "#f2b01e",
+      "line": "#17151a"
+    }
+  ],
   "sources": [
     {
       "id": "s1",
@@ -137,100 +147,28 @@
       }
     },
     {
-      "id": "s3",
-      "title": "Закарпатська вишивка",
+      "id": "object3",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-14819",
       "author": null,
       "year": null,
-      "kind": "Website",
-      "url": "https://visit-uzhhorod.itc.gov.ua/2022/11/23/strong-zakarpatska-vyshyvka-strong/",
+      "url": "https://honchar.org.ua/collections/detail/3297",
       "supports": {
-        "en": "Local practice and terminology",
-        "uk": "Місцеві звичаї й термінологія"
+        "en": "Woman’s shirtfront, triangle at side band",
+        "uk": "Пазуха жіночої сорочки, трикутник при бічній смузі"
       }
-    }
-  ],
-  "naturalPalettes": [
-    {
-      "ground": "#fffaf0",
-      "main": "#c8102e",
-      "second": "#1c4fa0",
-      "accent": "#17151a",
-      "line": "#17151a"
     },
     {
-      "ground": "#fffaf0",
-      "main": "#1c4fa0",
-      "second": "#c8102e",
-      "accent": "#f2b01e",
-      "line": "#17151a"
-    },
-    {
-      "ground": "#fffaf0",
-      "main": "#c8102e",
-      "second": "#17151a",
-      "accent": "#f2b01e",
-      "line": "#17151a"
-    }
-  ],
-  "managedPalettes": [
-    {
-      "ground": "#dcf1ff",
-      "main": "#1a6dff",
-      "second": "#1d0a5c",
-      "accent": "#ffffff",
-      "line": "#1d0a5c"
-    },
-    {
-      "ground": "#ffffff",
-      "main": "#1a6dff",
-      "second": "#1d0a5c",
-      "accent": "#ffd93b",
-      "line": "#1d0a5c"
-    },
-    {
-      "ground": "#dcf1ff",
-      "main": "#512bd4",
-      "second": "#1a6dff",
-      "accent": "#d90f6b",
-      "line": "#1d0a5c"
-    }
-  ],
-  "terms": [
-    {
-      "term": 1,
-      "name": {
-        "en": "Kvadrat z krapkoiu (square with a dot)",
-        "uk": "Квадрат з крапкою"
-      },
-      "description": {
-        "en": "A square divided crosswise with a dot inside.",
-        "uk": "Квадрат, поділений навхрест, із крапкою всередині."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 2,
-      "name": {
-        "en": "Vosmypeliustkova rozetka (eight-petal rosette)",
-        "uk": "Восьмипелюсткова розетка"
-      },
-      "description": {
-        "en": "A geometric flower with eight petals.",
-        "uk": "Геометрична квітка з вісьмома пелюстками."
-      },
-      "sources": ["s1", "s2"]
-    },
-    {
-      "term": 3,
-      "name": {
-        "en": "Derevo zhyttia (tree of life)",
-        "uk": "Дерево життя"
-      },
-      "description": {
-        "en": "A small upright plant, often three in a row above the shoulder band.",
-        "uk": "Невелика пряма рослина, часто три поруч над смугою уставки."
-      },
-      "sources": ["s1", "s2"]
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Бойки (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9%D0%BA%D0%B8",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
     }
   ]
 }

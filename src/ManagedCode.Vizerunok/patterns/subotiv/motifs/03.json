@@ -1,0 +1,27 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Small cross between the fans.",
+    "uk": "Хрестик між віялами."
+  },
+  "figure": "Square",
+  "sources": ["item"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "Early 20th century",
+      "uk": "Початок ХХ століття"
+    },
+    "place": {
+      "en": "Subotiv, Cherkasy oblast",
+      "uk": "Суботів, Черкаська область"
+    },
+    "museum": "Музей Івана Гончара",
+    "inventory": "КН-163",
+    "url": "https://honchar.org.ua/collections/detail/1193"
+  },
+  "drawing": {
+    "grid": ["102", "010", "201"]
+  },
+  "_comment": "Detail 5. Read at the scale of the visible blocks. Thread counts and exact joins are uncertain."
+}

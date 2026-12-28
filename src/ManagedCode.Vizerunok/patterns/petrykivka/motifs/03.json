@@ -1,5 +1,4 @@
 {
-  "term": 3,
   "name": {
     "en": "Paporot (fern)",
     "uk": "Папороть"
@@ -9,7 +8,7 @@
     "uk": "Довгий пірчастий листок, схожий на листок аканта."
   },
   "figure": "Any",
-  "sources": ["s1","s2"],
+  "sources": ["s1", "s2"],
   "provenance": {
     "kind": "interpretation",
     "url": "https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893"
@@ -30,14 +29,14 @@
   "choices": {
     "Any": [
       [
-        [0,1,2],
-        [3,4,5],
-        [6,7,8]
+        [0, 1, 2],
+        [3, 4, 5],
+        [6, 7, 8]
       ]
     ],
     "Side": [
-      [9,10],
-      [11,12]
+      [9, 10],
+      [11, 12]
     ]
   },
   "variants": [

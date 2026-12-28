@@ -1,0 +1,129 @@
+{
+  "key": "zhubrovychi",
+  "lat": 51.07,
+  "lon": 27.89,
+  "pen": "weave",
+  "schemes": ["Bands", "Repeat"],
+  "schemeSources": ["item", "other"],
+  "layout": {
+    "woven": true
+  },
+  "palettes": [
+    {
+      "ground": "#fffaf2",
+      "main": "#ae142f",
+      "second": "#191621",
+      "accent": "#ae142f",
+      "line": "#191621"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1925,
+      "en": "Open Chest dates both shirts to the late 19th or early 20th century.",
+      "uk": "«Відкрита скриня» датує обидві сорочки кінцем ХІХ — початком ХХ століття.",
+      "sources": ["item", "other"]
+    }
+  },
+  "title": {
+    "en": "Zhubrovychi shirts with woven hems",
+    "uk": "Сорочки з Жубровичів із тканими подолами",
+    "sources": ["item", "other"]
+  },
+  "label": {
+    "en": "Zhubrovychi",
+    "uk": "Жубровичі",
+    "sources": ["item", "other"]
+  },
+  "region": {
+    "en": "Central Polissia",
+    "uk": "Середнє Полісся",
+    "sources": ["item", "other"]
+  },
+  "oblast": {
+    "en": "Zhytomyr",
+    "uk": "Житомирська",
+    "sources": ["item", "other"]
+  },
+  "place": {
+    "en": "Zhubrovychi, former Olevsk district, Zhytomyr oblast",
+    "uk": "Жубровичі, колишній Олевський район, Житомирська область",
+    "sources": ["item", "other"]
+  },
+  "craft": {
+    "en": "Weaving and embroidery",
+    "uk": "Ткацтво й вишивка",
+    "sources": ["item", "other"]
+  },
+  "description": {
+    "en": "Rows of embroidered lozenges meet narrow woven stripes on the same shirt.",
+    "uk": "На одній сорочці поєднано ряди вишитих ромбів і вузькі ткані смуги.",
+    "sources": ["item", "other"]
+  },
+  "technique": {
+    "en": "The sleeves are embroidered. The hem bands are woven into homespun linen.",
+    "uk": "Рукави вишито. Смуги подолу виткано на домотканому лляному полотні.",
+    "sources": ["item", "other"]
+  },
+  "usage": {
+    "en": "A broad sleeve field contrasts with the narrow band at the hem.",
+    "uk": "Широкому полю на рукаві відповідає вузька смуга на подолі.",
+    "sources": ["item", "other"]
+  },
+  "colors": {
+    "en": "KVS1188 has red and black hem stripes of unequal width.",
+    "uk": "По подолу КВС1188 ідуть червоні й чорні смуги різної ширини.",
+    "sources": ["item", "other"]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The record for KVS1188 lists diamonds, crosses, waves and grapes. The second record describes geometric ornament.",
+      "uk": "В описі КВС1188 названо ромби, хрести, хвильки й виноград. В описі другої сорочки йдеться про геометричний орнамент.",
+      "sources": ["item", "other"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Українська вишивка (Wikipedia)",
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "item",
+      "kind": "Museum",
+      "title": "Відкрита скриня · КВС1188",
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2596",
+      "supports": {
+        "en": "Sleeve and woven hem",
+        "uk": "Рукав і тканий поділ"
+      }
+    },
+    {
+      "id": "other",
+      "kind": "Museum",
+      "title": "Відкрита скриня · КВС1189",
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2597",
+      "supports": {
+        "en": "Sleeve and woven hem",
+        "uk": "Рукав і тканий поділ"
+      }
+    }
+  ]
+}

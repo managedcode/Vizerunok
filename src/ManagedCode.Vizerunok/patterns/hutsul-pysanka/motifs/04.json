@@ -1,0 +1,32 @@
+{
+  "unnamed": true,
+  "description": {
+    "en": "Cross above the triangular fields.",
+    "uk": "Хрест над трикутними полями."
+  },
+  "figure": "Square",
+  "sources": ["object2"],
+  "provenance": {
+    "kind": "transcription",
+    "date": {
+      "en": "first third of 20th century",
+      "uk": "перша третина ХХ ст."
+    },
+    "place": {
+      "uk": "Пістинь, повіт Косів, Івано-Франківська область, Гуцульщина",
+      "en": "Pistyn, Kosiv county, Ivano-Frankivsk oblast, Hutsul region"
+    },
+    "museum": "МЕХП НАН України · Lviv",
+    "inventory": "ЕП 57176",
+    "url": "https://www.pysanka.org.ua/pysanka/p-049.html"
+  },
+  "drawing": {
+    "parts": [
+      {"shape":"polygon","role":1,"args":[-3,-10,3,-10,3,-3,10,-3,10,3,3,3,3,9,-3,9,-3,3,-10,3,-10,-3,-3,-3]},
+      {"shape":"polygon","role":3,"args":[-2,-9,2,-9,2,8,-2,8]},
+      {"shape":"polygon","role":3,"args":[-9,-2,9,-2,9,2,-9,2]},
+      {"shape":"polygon","role":1,"args":[-2,-2,2,-2,2,2,-2,2]}
+    ]
+  },
+  "_comment": "Pistyn, visible upper cross and left lattice. Lines reduced to the principal divisions. Curvature omitted."
+}

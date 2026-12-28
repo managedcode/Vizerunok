@@ -1,5 +1,4 @@
 {
-  "term": 1,
   "name": {
     "en": "Rozha (eight-petalled flower)",
     "uk": "Рожа"
@@ -12,7 +11,7 @@
   "sources": ["s1"],
   "provenance": {
     "kind": "interpretation",
-    "url": "https://eprints.oa.edu.ua/2921/1/Bendiuk%20Nataliia.pdf"
+    "url": "https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf"
   },
   "drawing": {
     "parts": [
@@ -22,10 +21,10 @@
   },
   "choices": {
     "Any": [
-      [0,1]
+      [0, 1]
     ],
     "Side": [
-      [0,1]
+      [0, 1]
     ]
   },
   "variants": [
@@ -97,5 +96,6 @@
         }
       ]
     }
-  ]
+  ],
+  "term": 1
 }

@@ -1,0 +1,34 @@
+“Lviv” · Petrykivka painting
+Petrykivka, Dnipropetrovsk oblast
+
+Tetiana Pata taught at the decorative painting school. The heritage portal dates its opening to 1935 and the encyclopedia to 1936. UNESCO inscribed Petrykivka painting in 2013.
+Painters work freehand without a preliminary outline. A fine brush draws the stems.
+
+You asked for a mix of schools. The lead school is Petrykivka painting. It sets the composition, rhythm and colours. Partner — Hutsul pysanky of the Kosiv area.
+The design takes the form of a central medallion with four matching corners inside a patterned frame. The drawing is a free modern interpretation of the tradition.
+Petrykivka painting — Tsybulka (little onion). Flower from a running border.
+Hutsul pysanky of the Kosiv area — Pysanka, field between bands.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fffdf7, the main colours are #2456c7 and #80acee, with #ffb81c for accents and #005328 for outlines.
+Lightness adjusted for visibility #8fbcff → #80acee, #1d6b3c → #005328.
+Traditional palette · The 1913 copies show red and yellow flowers against a light ground.
+Colour check in five views passed. Minimum contrast 5.46∶1, minimum OKLab distance 0.083.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school petrykivka+hutsul-pysanka --scheme medallion --grid 3 --variety 3 --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81
+https://www.museum.dp.ua/uk/petrikovka/
+https://authenticukraine.com.ua/blog/petrikivskij-rozpis
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPetrykivkapainting.htm
+https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/
+https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0
+https://www.pysanka.org.ua/pysanka/p-238.html
+https://www.pysanka.org.ua/pysanka/p-049.html
+https://www.pysanka.org.ua/pysanka/p-060.html
+https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208
+https://nz.lviv.ua/archiv/2024-5/24.pdf#page=20

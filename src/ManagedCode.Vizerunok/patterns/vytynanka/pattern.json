@@ -4,68 +4,68 @@
   "title": {
     "en": "Vytynanka paper cutting",
     "uk": "Витинанка",
-    "sources": ["s1", "s2"]
+    "sources": ["esu", "s2"]
   },
   "label": {
+    "en": "Paper cutting",
     "uk": "Витинанка",
-    "en": "Vytynanka",
-    "sources": ["s1", "s2"]
+    "sources": ["esu"]
   },
   "craft": {
     "en": "Paper cutting",
     "uk": "Витинання",
-    "sources": ["s1", "s2"]
+    "sources": ["esu", "s2"]
   },
   "region": {
-    "en": "Podillia and other regions",
-    "uk": "Поділля та інші регіони",
-    "sources": ["s1", "s2"]
+    "en": "Ukraine, including Podillia",
+    "uk": "Україна, зокрема Поділля",
+    "sources": ["esu", "early"]
   },
   "oblast": {
-    "en": "Vinnytsia and other oblasts",
-    "uk": "Вінницька та інші області",
-    "sources": ["s1", "s2"]
+    "en": "Ternopil and other oblasts",
+    "uk": "Тернопільська та інші області",
+    "sources": ["paper", "early"]
   },
   "place": {
-    "en": "All of Ukraine; Podillia was the main region (example: Sainka, Vinnytsia oblast)",
-    "uk": "Уся Україна; головним осередком було Поділля (приклад: Саїнка, Вінницька область)",
-    "sources": ["s1", "s2"]
+    "en": "Across Ukraine. Podillia became a leading centre in the 1920s and 1930s.",
+    "uk": "По всій Україні. У 1920–1930-х роках провідним осередком стало Поділля.",
+    "sources": ["esu", "s1"]
   },
-  "lat": 48.5,
-  "lon": 28.2,
+  "lat": 49.06,
+  "lon": 25.39,
   "description": {
     "en": "Paper cutouts brightened windows and stoves.",
     "uk": "Паперовими витинанками прикрашали і вікна, і печі.",
-    "sources": ["s1", "s2"]
+    "sources": ["esu", "s2"]
   },
   "history": [
     {
       "year": null,
-      "en": "Village houses were decorated with cut paper from the mid-19th century: on walls, beams, windows and stoves.",
-      "uk": "Сільські хати прикрашали витинанками із середини ХІХ століття: стіни, сволоки, вікна й печі.",
-      "sources": ["s1", "s2"]
+      "en": "Village families decorated their homes with paper cutouts in the 19th century.",
+      "uk": "У ХІХ столітті сільські оселі прикрашали витинанками.",
+      "sources": ["esu", "early"]
     },
     {
-      "year": 1969,
-      "en": "In 1969 an exhibition in Kyiv made the cutters of one Podillia village, Sainka, known across the country.",
-      "uk": "У 1969 році виставка в Києві зробила відомими майстрів одного подільського села, Саїнки.",
-      "sources": ["s1"]
+      "year": null,
+      "en": "Shukhevych exhibited cutouts in Kolomyia in 1912. The National Museum in Lviv preserves examples from the Buchach area.",
+      "uk": "У 1912 році Шухевич показав витинанки в Коломиї. Національний музей у Львові зберігає зразки з Бучаччини.",
+      "sources": ["paper", "esu"]
     }
   ],
   "technique": {
     "en": "Paper is folded in two, four or eight and cut with scissors or a knife, so the pattern comes out symmetrical when it is opened.",
     "uk": "Папір складають удвоє, вчетверо або ввосьмеро й вирізають ножицями чи ножем, тому після розгортання візерунок виходить симетричним.",
-    "sources": ["s1", "s2"]
+    "sources": ["esu", "s2"]
   },
   "usage": {
     "en": "Paper cutouts brightened walls, windows, beams and stoves.",
     "uk": "Паперовими витинанками прикрашали стіни, вікна, сволоки та печі.",
-    "sources": ["s1", "s2"]
+    "sources": ["esu", "s2"]
   },
   "colors": {
-    "en": "White or one-colour paper; Podillia pieces were usually cut from a single sheet, so they have one colour.",
-    "uk": "Білий або одноколірний папір; подільські витинанки зазвичай вирізали з одного аркуша, тому вони одного кольору.",
-    "sources": ["s1", "s2"]
+    "en": "Cutouts may be monochrome or combine several colours of paper.",
+    "uk": "Витинанки бувають одноколірні та з паперу кількох барв.",
+    "sources": ["esu", "s2"]
   },
   "pen": "cut",
   "palettes": [
@@ -98,20 +98,13 @@
       "line": "#15100f"
     }
   ],
-  "schemeSources": ["s1", "s2"],
-  "schemes": [
-    "Axis"
-  ],
+  "schemeSources": ["esu", "s2"],
+  "schemes": ["Axis"],
   "layout": {
-    "central": [
-      2
-    ],
+    "central": [2],
     "side": true,
     "focus": {
-      "Axis": [
-        1,
-        2
-      ]
+      "Axis": [1, 2]
     },
     "pairs": true,
     "pairFirst": true
@@ -126,61 +119,9 @@
       "year": 1887,
       "en": "Paper cutouts from western Podillia were shown in Ternopil in 1887.",
       "uk": "Західноподільські витинанки експонували в Тернополі 1887 року.",
-      "sources": [
-        "early"
-      ]
+      "sources": ["early"]
     }
   },
-  "sources": [
-    {
-      "id": "s1",
-      "title": "Витинанка (Wikipedia)",
-      "author": null,
-      "year": null,
-      "kind": "Wikipedia",
-      "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0",
-      "supports": {
-        "en": "Overview and terminology",
-        "uk": "Огляд і термінологія"
-      }
-    },
-    {
-      "id": "s2",
-      "title": "З. Косицька. Петриківка – давній осередок витинанки в Україні (Studia Ucrainica Varsoviensia 9)",
-      "author": "З. Косицька",
-      "year": null,
-      "kind": "Article",
-      "url": "https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download",
-      "supports": {
-        "en": "Regional history and technique",
-        "uk": "Історія й техніка в регіоні"
-      }
-    },
-    {
-      "id": "s3",
-      "title": "Нове життя для українських витинанок (24tv.ua)",
-      "author": null,
-      "year": null,
-      "kind": "News",
-      "url": "https://24tv.ua/nove_zhittya_dlya_ukrayinskih_vitinanok_n1104655",
-      "supports": {
-        "en": "Local practice and makers",
-        "uk": "Місцеві звичаї та майстри"
-      }
-    },
-    {
-      "id": "early",
-      "title": "З історії подільської витинанки",
-      "author": null,
-      "year": null,
-      "kind": "Article",
-      "url": "https://vocnt.org.ua/statti/vitinanka_kosakivskiy",
-      "supports": {
-        "en": "Paper cutouts from western Podillia were shown in Ternopil in 1887.",
-        "uk": "Західноподільські витинанки експонували в Тернополі 1887 року."
-      }
-    }
-  ],
   "naturalPalettes": [
     {
       "ground": "#ffffff",
@@ -234,30 +175,66 @@
       "line": "#1d0a5c"
     }
   ],
-  "terms": [
+  "sources": [
     {
-      "term": 1,
-      "name": {
-        "en": "Vazon (flowerpot)",
-        "uk": "Вазон"
-      },
-      "description": {
-        "en": "A pot with a branching flower that grows straight up.",
-        "uk": "Горщик із розгалуженою квіткою, що росте вгору."
-      },
-      "sources": ["s1", "s2"]
+      "id": "s1",
+      "title": "Витинанка (Wikipedia)",
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%D0%BD%D0%BA%D0%B0",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
     },
     {
-      "term": 4,
-      "name": {
-        "en": "Strichka (ribbon)",
-        "uk": "Стрічка"
-      },
-      "description": {
-        "en": "A narrow strip with a pattern along one or both edges.",
-        "uk": "Вузька смужка з орнаментом уздовж одного або обох країв."
-      },
-      "sources": ["s1", "s2"]
+      "id": "s2",
+      "title": "З. Косицька. Петриківка – давній осередок витинанки в Україні (Studia Ucrainica Varsoviensia 9)",
+      "author": "З. Косицька",
+      "year": null,
+      "kind": "Article",
+      "url": "https://api.sopw.openform.pl/open/journal_article_files/019cd966-0146-7158-9c41-e703840ceb30/download",
+      "supports": {
+        "en": "Regional history and technique",
+        "uk": "Історія й техніка в регіоні"
+      }
+    },
+    {
+      "id": "early",
+      "title": "З історії подільської витинанки",
+      "author": null,
+      "year": null,
+      "kind": "Article",
+      "url": "https://vocnt.org.ua/statti/vitinanka_kosakivskiy",
+      "supports": {
+        "en": "Paper cutouts from western Podillia were shown in Ternopil in 1887.",
+        "uk": "Західноподільські витинанки експонували в Тернополі 1887 року."
+      }
+    },
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Витинанка · Енциклопедія Сучасної України",
+      "author": null,
+      "year": null,
+      "url": "https://esu.com.ua/article-34221",
+      "supports": {
+        "en": "Domestic cut paper and regional centres",
+        "uk": "Хатні витинанки й осередки"
+      }
+    },
+    {
+      "id": "paper",
+      "kind": "Article",
+      "title": "Л. Собуцька · Збірка Володимира Шухевича",
+      "author": null,
+      "year": 2025,
+      "url": "https://nz.lviv.ua/archiv/2025-4/9.pdf",
+      "supports": {
+        "en": "Cut paper at the 1912 exhibition and in Lviv collections",
+        "uk": "Витинанки на виставці 1912 року й у львівських збірках"
+      }
     }
   ]
 }

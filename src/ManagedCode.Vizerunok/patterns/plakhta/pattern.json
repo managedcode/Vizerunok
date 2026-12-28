@@ -2,8 +2,8 @@
   "key": "plakhta",
   "order": 29,
   "title": {
-    "en": "Plakhta weaving",
-    "uk": "Плахта",
+    "en": "Plakhty of Chernihiv region",
+    "uk": "Плахти Чернігівщини",
     "sources": ["s1"]
   },
   "label": {
@@ -27,8 +27,8 @@
     "sources": ["s1"]
   },
   "place": {
-    "en": "Dihtiari, Chernihiv region",
-    "uk": "Дігтярі, Чернігівська область",
+    "en": "Chernihiv oblast, Left Bank Ukraine",
+    "uk": "Чернігівщина, Лівобережна Україна",
     "sources": ["s1"]
   },
   "lat": 50.581,
@@ -40,10 +40,15 @@
   },
   "history": [
     {
-      "year": null,
-      "en": "Weavers in Dihtiari made checked plakhtas for choirs and dance groups.",
-      "uk": "У Дігтярях ткали картаті плахти для хорів і танцювальних колективів.",
+      "en": "The oldest example in the Chernihiv collection dates to the late 18th century.",
+      "uk": "Найдавніша плахта в чернігівській збірці походить з кінця 18 століття.",
       "sources": ["s1"]
+    },
+    {
+      "year": null,
+      "en": "Women wore plakhty throughout Chernihiv region. In the 20th century the Dihtiari cooperative wove them for choirs and dance groups.",
+      "uk": "Плахти носили по всій Чернігівщині. У ХХ столітті артіль у Дігтярях ткала їх для хорів і танцювальних колективів.",
+      "sources": ["s1", "s2"]
     }
   ],
   "technique": {
@@ -57,8 +62,8 @@
     "sources": ["s1"]
   },
   "colors": {
-    "en": "Raspberry grounds occur in central Chernihiv region. Here they alternate with indigo and ochre.",
-    "uk": "На плахтах із центральної Чернігівщини трапляється малинове тло. Тут до нього додано індиго й охру.",
+    "en": "On I-122 white cotton, mustard silk and red wool stand out against blue.",
+    "uk": "На плахті И-122 на синьому тлі видно білу бавовну, гірчичний шовк і червону вовну.",
     "sources": ["s1"]
   },
   "pen": "weave",
@@ -79,9 +84,7 @@
     }
   ],
   "schemeSources": ["s1"],
-  "schemes": [
-    "Repeat"
-  ],
+  "schemes": ["Repeat"],
   "layout": {
     "close": true,
     "checks": true,
@@ -94,12 +97,10 @@
     "singleAuthor": false,
     "recentInvention": false,
     "earliest": {
-      "year": 1850,
-      "en": "The Chernihiv museum holds a plakhta from the first half of the nineteenth century.",
-      "uk": "У Чернігівському музеї є плахта першої половини дев’ятнадцятого століття.",
-      "sources": [
-        "early"
-      ]
+      "year": 1800,
+      "en": "The Chernihiv Historical Museum holds a late 18th-century plakhta from the Tarnovsky collection, I-122.",
+      "uk": "Чернігівський історичний музей зберігає плахту кінця 18 століття зі збірки Тарновського, И-122.",
+      "sources": ["s1"]
     }
   },
   "sources": [
@@ -128,27 +129,27 @@
       }
     },
     {
-      "id": "s3",
-      "title": "Художній текстиль. М. Сеник",
+      "id": "object1",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-1030",
       "author": null,
       "year": null,
-      "kind": "Book",
-      "url": "https://kc.cnu.edu.ua/wp-content/uploads/sites/18/2018/04/%D1%81%D0%BF%D0%B5%D1%86%D1%96%D0%B0%D0%BB%D1%96%D0%B7%D0%B0%D1%86%D1%96%D1%8F-1-%D0%BA%D1%83%D1%80%D1%81-%D0%A1%D0%95%D0%9D%D0%98%D0%9A.pdf#page=23",
+      "url": "https://honchar.org.ua/collections/detail/2812",
       "supports": {
-        "en": "History and examples",
-        "uk": "Історія та приклади"
+        "en": "Full plakhta, four white float groups",
+        "uk": "Повна плахта, чотири групи білих ниток"
       }
     },
     {
-      "id": "early",
-      "title": "Плахта першої половини ХІХ ст. – Чернігівський обласний історичний музей ім. В.В. Тарновського",
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Плахта (Wikipedia)",
       "author": null,
       "year": null,
-      "kind": "Museum",
-      "url": "https://choim.org/%D0%BF%D0%BB%D0%B0%D1%85%D1%82%D0%B0-%D0%BF%D0%B5%D1%80%D1%88%D0%BE%D1%97-%D0%BF%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8-%D1%85%D1%96%D1%85-%D1%81%D1%82/",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B0%D1%85%D1%82%D0%B0",
       "supports": {
-        "en": "The Chernihiv museum holds a plakhta from the first half of the nineteenth century.",
-        "uk": "У Чернігівському музеї є плахта першої половини дев’ятнадцятого століття."
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
       }
     }
   ]
