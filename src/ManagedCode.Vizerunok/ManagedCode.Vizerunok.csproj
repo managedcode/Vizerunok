@@ -8,6 +8,16 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <InternalsVisibleTo Include="ManagedCode.Vizerunok.Tests" />
+    <EmbeddedResource Include="Data/Facts.json;Data/Unicode.bin" />
     <None Include="../../README.md" Pack="true" PackagePath="/" Visible="false" />
   </ItemGroup>
+  <Target Name="WriteLibraryVersion" BeforeTargets="CoreCompile">
+    <WriteLinesToFile File="$(IntermediateOutputPath)LibraryVersion.g.cs"
+      Lines='namespace ManagedCode.Vizerunok%3B internal static class LibraryVersion { internal const string Value = "$(Version)"%3B }'
+      Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <ItemGroup>
+      <Compile Include="$(IntermediateOutputPath)LibraryVersion.g.cs" />
+    </ItemGroup>
+  </Target>
 </Project>

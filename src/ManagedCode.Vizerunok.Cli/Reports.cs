@@ -37,11 +37,14 @@ internal static class Reports
         }
         else
         {
-            output.WriteLine($"School\tTheme\t{string.Join('\t', visions)}\tResult");
+            output.WriteLine($"School\tTheme\tStyle\t{string.Join('\t', visions)}\tResult");
             foreach (var row in rows)
             {
-                var values = row.Contrast.Values.Select(ratio => ratio?.ToString("F2", CultureInfo.InvariantCulture) ?? "n/a");
-                output.WriteLine($"{row.School}\t{row.Theme}\t{string.Join('\t', values)}\t{(row.Passes ? "pass" : "fail")}");
+                foreach (var style in row.Styles)
+                {
+                    var values = style.Contrast.Values.Select(ratio => ratio?.ToString("F2", CultureInfo.InvariantCulture) ?? "n/a");
+                    output.WriteLine($"{row.School}\t{row.Theme}\t{style.Style}\t{string.Join('\t', values)}\t{(style.Passes ? "pass" : "fail")}");
+                }
             }
         }
 
@@ -50,17 +53,26 @@ internal static class Reports
 
     private static CheckRow Measure(string school, PatternTheme theme, ColorVision[] visions)
     {
-        var options = new PatternOptions { School = school, Theme = theme };
+        var styles = Enum.GetValues<PatternStyle>().Select(style => MeasureStyle(
+            new PatternOptions { School = school, Theme = theme, Style = style }, visions)).ToArray();
+        // Keep the original abstract summary for existing JSON clients.
+        return new CheckRow(school, theme.ToString().ToLowerInvariant(), styles[0].Contrast, styles.All(s => s.Passes), styles);
+    }
+
+    private static StyleCheck MeasureStyle(PatternOptions options, ColorVision[] visions)
+    {
         string[] names = ["Олена", "Київ", "ManagedCode", "Vizerunok", "dotnet"];
         var reports = names.Select(name => PatternGenerator.Generate(name, options).Accessibility).ToArray();
+        var difference = new Dictionary<string, double>();
         var contrast = new Dictionary<string, double?>();
         foreach (var vision in visions)
         {
             var samples = reports.Select(report => report.Results.SingleOrDefault(r => r.Vision == vision)).ToArray();
+            difference[vision.ToString()] = samples.Min(s => s?.ColorDifference ?? 0);
             contrast[vision.ToString()] = samples.Any(sample => sample is null) ? null : samples.Min(sample => sample!.ShapeContrast);
         }
 
         var passes = reports.All(report => report.Passes) && contrast.Values.All(ratio => ratio.HasValue);
-        return new CheckRow(school, theme.ToString().ToLowerInvariant(), contrast, passes);
+        return new StyleCheck(options.Style.ToString().ToLowerInvariant(), contrast, difference, passes);
     }
 }

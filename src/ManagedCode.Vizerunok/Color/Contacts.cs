@@ -1,0 +1,255 @@
+using System.Globalization;
+using System.Runtime.InteropServices;
+using Point = (double X, double Y);
+
+namespace ManagedCode.Vizerunok.Color;
+
+// Paint an indexed mask from the final, rounded path data in painter's order.
+// No blended edge pixels: only visible horizontal/vertical neighbours count.
+// Masks are local to motifs, independent of their palette and display size.
+internal sealed record Contacts(int Pairs, int[] Area, bool Overflow)
+{
+    internal static int Bit(int i, int j) => i == j ? 0 : 1 << (5 * Math.Min(i, j) + Math.Max(i, j));
+
+    internal Contacts Union(Contacts other) =>
+        new(Pairs | other.Pairs, Area.Zip(other.Area, (a, b) => a + b).ToArray(), Overflow || other.Overflow);
+
+    internal static Contacts Measure(string paths, int horizontal = 0, int vertical = 0, int size = 24)
+    {
+        var mask = new Mask(size);
+        var remaining = paths.AsSpan();
+        while (!remaining.IsEmpty)
+        {
+            var start = remaining.IndexOf(" d=\"".AsSpan(), StringComparison.Ordinal);
+            var style = remaining[..start];
+            remaining = remaining[(start + 4)..];
+            var end = remaining.IndexOf('"');
+            var parser = new PathReader(remaining[..end]);
+            parser.Draw(mask, style);
+            remaining = remaining[(end + 3)..];
+        }
+
+        return mask.Read(horizontal, vertical);
+    }
+
+    private sealed class Mask(int size)
+    {
+        private const int N = 192;
+        private readonly byte[] _image = new byte[N * N];
+        private readonly List<(double X, int Sign)>?[] _rows = new List<(double, int)>[N];
+        private bool _overflow;
+        private int _top = N, _bottom;
+
+        internal Point Map(Point p, double radius = 0)
+        {
+            _overflow |= Math.Max(Math.Abs(p.X), Math.Abs(p.Y)) + radius > size * 0.5;
+            return (N / 2 + p.X * N / size, N / 2 + p.Y * N / size);
+        }
+
+        private static int Pixel(double value) => Math.Clamp((int)Math.Ceiling(value - 0.5), 0, N);
+
+        internal void Edge(Point a, Point b)
+        {
+            var sign = a.Y < b.Y ? 1 : -1;
+            if (sign < 0) (a, b) = (b, a);
+            var from = Pixel(a.Y);
+            var to = Pixel(b.Y);
+            _top = Math.Min(_top, from);
+            _bottom = Math.Max(_bottom, to);
+            for (var y = from; y < to; y++)
+            {
+                var x = a.X + (b.X - a.X) * (y + 0.5 - a.Y) / (b.Y - a.Y);
+                (_rows[y] ??= []).Add((x, sign));
+            }
+        }
+
+        internal void Fill(byte role, bool evenOdd)
+        {
+            for (var y = _top; y < _bottom; y++)
+            {
+                if (_rows[y] is not { Count: > 0 } row) continue;
+                var hits = CollectionsMarshal.AsSpan(row);
+                hits.Sort();
+                var winding = 0;
+                var start = 0;
+                foreach (var hit in hits)
+                {
+                    if (winding == 0) start = Pixel(hit.X);
+                    winding = evenOdd ? winding ^ 1 : winding + hit.Sign;
+                    if (winding == 0) _image.AsSpan(y * N + start, Pixel(hit.X) - start).Fill(role);
+                }
+                row.Clear();
+            }
+            (_top, _bottom) = (N, 0);
+        }
+
+        // A round stroke is the union of the capsules along its centreline.
+        internal void Stroke(Point a, Point b, byte role, double width)
+        {
+            var r = width * N / (2 * size);
+            var dx = b.X - a.X;
+            var dy = b.Y - a.Y;
+            var len = dx * dx + dy * dy;
+            var left = Pixel(Math.Min(a.X, b.X) - r);
+            var right = Pixel(Math.Max(a.X, b.X) + r);
+            var bottom = Pixel(Math.Max(a.Y, b.Y) + r);
+            for (var y = Pixel(Math.Min(a.Y, b.Y) - r); y < bottom; y++)
+            {
+                var py = y + 0.5 - a.Y;
+                for (var x = left; x < right; x++)
+                {
+                    var px = x + 0.5 - a.X;
+                    var t = len == 0 ? 0 : Math.Clamp((px * dx + py * dy) / len, 0, 1);
+                    var u = px - t * dx;
+                    var v = py - t * dy;
+                    if (u * u + v * v <= r * r) _image[y * N + x] = role;
+                }
+            }
+        }
+
+        internal Contacts Read(int horizontal, int vertical)
+        {
+            var pairs = 0;
+            var area = new int[5];
+            var left = horizontal > 0 ? N / 2 : 0;
+            var top = vertical > 0 ? N / 2 : 0;
+            for (var y = top; y < (vertical < 0 ? N / 2 : N); y++)
+            {
+                for (var x = left; x < (horizontal < 0 ? N / 2 : N); x++)
+                {
+                    var index = y * N + x;
+                    var role = _image[index];
+                    area[role]++;
+                    if (x != left) pairs |= Bit(role, _image[index - 1]);
+                    if (y != top) pairs |= Bit(role, _image[index - N]);
+                }
+            }
+
+            return new(pairs, area, _overflow);
+        }
+    }
+
+    // Only the SVG path commands emitted by the two pens are needed here.
+    private ref struct PathReader(ReadOnlySpan<char> source)
+    {
+        private ReadOnlySpan<char> _data = source;
+        private readonly List<(Point A, Point B)> _edges = [];
+
+        private double Number()
+        {
+            _data = _data.TrimStart();
+            var n = _data[0] == '-' ? 1 : 0;
+            while (n < _data.Length && (char.IsAsciiDigit(_data[n]) || _data[n] == '.')) n++;
+            var result = double.Parse(_data[..n], CultureInfo.InvariantCulture);
+            _data = _data[n..];
+            return result;
+        }
+
+        private Point Pair() => (Number(), Number());
+
+        private void Line(Point from, Point to) => _edges.Add((from, to));
+
+        private void Curve(Point a, Point b, Point c, Point d)
+        {
+            var last = a;
+            for (var i = 1; i <= 16; i++)
+            {
+                var t = i / 16d;
+                var u = 1 - t;
+                double At(double w, double x, double y, double z) => u * u * u * w + 3 * t * u * u * x + 3 * t * t * u * y + t * t * t * z;
+                Point p = (At(a.X, b.X, c.X, d.X), At(a.Y, b.Y, c.Y, d.Y));
+                Line(last, p);
+                last = p;
+            }
+        }
+
+        private Point Arc(Point from, bool relative)
+        {
+            var radius = Number();
+            Number();
+            Number();
+            var large = Number() != 0;
+            var sweep = Number() != 0;
+            var to = Pair();
+            if (relative) to = (from.X + to.X, from.Y + to.Y);
+            var dx = (to.X - from.X) / 2;
+            var dy = (to.Y - from.Y) / 2;
+            var dist = dx * dx + dy * dy;
+            if (dist == 0) return to;
+            var factor = (large == sweep ? -1 : 1) * Math.Sqrt(Math.Max(0, radius * radius / dist - 1));
+            var cx = from.X + dx - dy * factor;
+            var cy = from.Y + dy + dx * factor;
+            var a = Math.Atan2(from.Y - cy, from.X - cx);
+            var delta = Math.Atan2(to.Y - cy, to.X - cx) - a;
+            if (sweep && delta < 0) delta += Math.Tau;
+            if (!sweep && delta > 0) delta -= Math.Tau;
+            var last = from;
+            radius = Math.Max(radius, Math.Sqrt(dist));
+            for (var i = 1; i < 32; i++)
+            {
+                var (sin, cos) = Math.SinCos(a + i * delta / 32);
+                Point point = (cx + radius * cos, cy + radius * sin);
+                Line(last, point);
+                last = point;
+            }
+            Line(last, to);
+            return to;
+        }
+
+        internal void Draw(Mask mask, ReadOnlySpan<char> style)
+        {
+            Point current = default, first = default;
+            var cmd = 'M';
+            while (!_data.IsEmpty)
+            {
+                _data = _data.TrimStart();
+                if (char.IsAsciiLetter(_data[0]))
+                {
+                    cmd = _data[0];
+                    _data = _data[1..];
+                }
+                var prev = current;
+                switch (cmd)
+                {
+                    case 'M': first = current = Pair(); cmd = 'L'; continue;
+                    case 'L': current = Pair(); break;
+                    case 'z': current = first; break;
+                    case 'h': current.X += Number(); break;
+                    case 'v': current.Y += Number(); break;
+                    case 'H': current.X = Number(); break;
+                    case 'V': current.Y = Number(); break;
+                    case 'a':
+                    case 'A': current = Arc(prev, cmd == 'a'); continue;
+                    case 'C':
+                        var b = Pair();
+                        var c = Pair();
+                        current = Pair();
+                        Curve(prev, b, c, current);
+                        continue;
+                    case 'Q':
+                        var q = Pair();
+                        current = Pair();
+                        Point Control(Point p) => ((p.X + 2 * q.X) / 3, (p.Y + 2 * q.Y) / 3);
+                        Curve(prev, Control(prev), Control(current), current);
+                        continue;
+                    default: throw new InvalidOperationException($"Unexpected command {cmd}");
+                }
+                Line(prev, current);
+            }
+
+            var fill = style.IndexOf("fill=\"@", StringComparison.Ordinal);
+            var stroke = style.IndexOf("stroke=\"@", StringComparison.Ordinal);
+            if (fill >= 0)
+            {
+                foreach (var (a, b) in _edges) mask.Edge(mask.Map(a), mask.Map(b));
+                mask.Fill((byte)(style[fill + 7] - '0'), style.Contains("evenodd", StringComparison.Ordinal));
+            }
+            if (stroke >= 0)
+            {
+                var value = style[(style.IndexOf("stroke-width=\"", StringComparison.Ordinal) + 14)..];
+                var width = double.Parse(value[..value.IndexOf('"')], CultureInfo.InvariantCulture);
+                foreach (var (a, b) in _edges) mask.Stroke(mask.Map(a, width / 2), mask.Map(b, width / 2), (byte)(style[stroke + 9] - '0'), width);
+            }
+        }
+    }
+}

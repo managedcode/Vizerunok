@@ -33,12 +33,18 @@ jobs:
       - name: Install and run the packed tool
         run: |
           temp=$(mktemp -d)
-          dotnet tool install vizerunok --source "$PWD/artifacts/packages" --tool-path "$temp/tools"
+          version=$(dotnet msbuild src/ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj -nologo -v:q -getProperty:Version)
+          test -s "artifacts/packages/ManagedCode.Vizerunok.$version.nupkg"
+          test -s "artifacts/packages/Vizerunok.$version.nupkg"
+          dotnet tool install Vizerunok --version "$version" --source "$PWD/artifacts/packages" --tool-path "$temp/tools"
+          "$temp/tools/vizerunok" check
           "$temp/tools/vizerunok" generate Vizerunok --output "$temp/pictures"
           test -s "$temp/pictures/Vizerunok.svg"
           test -s "$temp/pictures/Vizerunok.txt"
       - uses: actions/upload-artifact@v7.0.1
         with:
           name: packages
-          path: artifacts/packages/*.nupkg
+          path: |
+            artifacts/packages/ManagedCode.Vizerunok.*.nupkg
+            artifacts/packages/Vizerunok.*.nupkg
           if-no-files-found: error

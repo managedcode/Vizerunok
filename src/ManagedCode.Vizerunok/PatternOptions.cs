@@ -68,11 +68,13 @@ public sealed record PatternOptions
 
     /// <summary>
     /// From 0, sharp geometry, to 1, round shapes: zigzags become waves, stars become petals, and stepped weaving gets soft edges.
+    /// In the natural style only brush tips and corners soften.
     /// </summary>
     public double Roundness { get; init; }
 
     /// <summary>
     /// From 0, busy, to 1, calm: larger motifs, fewer small details, and fewer changes of color.
+    /// In the natural style it simplifies side details and borders, keeping the central motif.
     /// </summary>
     public double Calm { get; init; }
 

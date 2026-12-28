@@ -5,7 +5,7 @@ using System.Text.Json.Serialization;
 namespace ManagedCode.Vizerunok.Cli;
 
 internal sealed record BatchItem(string? Name, string? School, string? Shape, string? Theme,
-    string? Color, string? CssClass, JsonElement? Id);
+    string? Color, string? CssClass, JsonElement? Id, string? Style, double Roundness, double Calm);
 
 internal sealed record BatchResult(JsonElement? Id, string Name, string School, string Svg,
     LocalizedText Explanation, AccessibilitySummary Accessibility);
@@ -14,7 +14,9 @@ internal sealed record AccessibilitySummary(bool Passes);
 
 internal sealed record SchoolRow(string Key, string Title, string Place);
 
-internal sealed record CheckRow(string School, string Theme, Dictionary<string, double?> Contrast, bool Passes);
+internal sealed record StyleCheck(string Style, Dictionary<string, double?> Contrast, Dictionary<string, double> ColorDifference, bool Passes);
+
+internal sealed record CheckRow(string School, string Theme, Dictionary<string, double?> Contrast, bool Passes, StyleCheck[] Styles);
 
 [JsonSourceGenerationOptions(PropertyNamingPolicy = JsonKnownNamingPolicy.CamelCase)]
 [JsonSerializable(typeof(BatchItem))]

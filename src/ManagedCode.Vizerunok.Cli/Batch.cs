@@ -29,7 +29,8 @@ internal static class Batch
                     throw new ArgumentException("A name is required");
                 }
 
-                var options = Program.Options(item.School, item.Shape, item.Theme, item.Color, item.CssClass);
+                var options = Program.Options(item.School, item.Shape, item.Theme, item.Color, item.CssClass,
+                    item.Style, item.Roundness, item.Calm);
                 var pattern = PatternGenerator.Generate(item.Name, options);
                 if (files is not null)
                 {

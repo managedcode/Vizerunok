@@ -12,7 +12,16 @@ public sealed partial class EngineContractTests
         from school in Schools.All
         from shape in Enum.GetValues<PatternShape>()
         from theme in Enum.GetValues<PatternTheme>()
-        select new PatternOptions { School = school.Key, Shape = shape, Theme = theme };
+        from style in Enum.GetValues<PatternStyle>()
+        select new PatternOptions
+        {
+            School = school.Key,
+            Shape = shape,
+            Theme = theme,
+            Style = style,
+            Roundness = style == PatternStyle.Natural ? 0.5 : 0,
+            Calm = style == PatternStyle.Natural ? 0.6 : 0,
+        };
 
     [Test]
     [MethodDataSource(nameof(Cases))]

@@ -5,6 +5,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Update="golden-sha256.txt" CopyToOutputDirectory="PreserveNewest" />
     <PackageReference Include="TUnit" />
     <ProjectReference Include="../../src/ManagedCode.Vizerunok.Cli/ManagedCode.Vizerunok.Cli.csproj" />
     <ProjectReference Include="../../src/ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj" />

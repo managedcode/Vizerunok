@@ -75,7 +75,7 @@ jobs:
           DRAFT: ${{ steps.release.outputs.draft }}
         run: |
           tag="v$VERSION"
-          packages=(artifacts/packages/{ManagedCode.Vizerunok,vizerunok}."$VERSION".nupkg)
+          packages=(artifacts/packages/{ManagedCode.Vizerunok,Vizerunok}."$VERSION".nupkg)
           missing=()
           if [[ "$DRAFT" == true ]]; then
             draft=$(gh release view "$tag" --json targetCommitish,assets)

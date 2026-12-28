@@ -296,4 +296,67 @@ public sealed class CliTests : IDisposable
             await Assert.That(table.Output).Contains(school.Key);
         }
     }
+
+    [Test]
+    [Arguments("traditional", PatternTheme.Traditional)]
+    [Arguments("managed-code", PatternTheme.ManagedCode)]
+    [Arguments("managed-code-soft", PatternTheme.ManagedCodeSoft)]
+    [Arguments("kupala-night", PatternTheme.KupalaNight)]
+    [Arguments("steppe-and-sky", PatternTheme.SteppeAndSky)]
+    [Arguments("poppies", PatternTheme.Poppies)]
+    [Arguments("carpathian-forest", PatternTheme.CarpathianForest)]
+    [Arguments("mono", PatternTheme.Mono)]
+    public async Task DrawingOptionsMatchBetweenCliBatchAndLibrary(string theme, PatternTheme color)
+    {
+        var expected = PatternGenerator.Generate("Леся", new PatternOptions
+        {
+            Style = PatternStyle.Natural,
+            Theme = color,
+            Roundness = 0.37,
+            Calm = 0.61,
+            Shape = PatternShape.Card,
+        });
+        var result = await RunAsync(["generate", "Леся", "--shape", "card", "--style", "natural", "--roundness", "0.37",
+            "--calm", "0.61", "--theme", theme, "--output", Output]);
+        await Assert.That(result.Code).IsEqualTo(0);
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Леся-card.svg"))).IsEqualTo(expected.Svg);
+
+        var compact = theme.Replace("-", "", StringComparison.Ordinal);
+        result = await RunAsync(["batch", "-", "--json"], $$"""
+            [{"name":"Леся","shape":"card","theme":"{{compact}}","style":"natural","roundness":0.37,"calm":0.61}]
+            """);
+        await Assert.That(result.Code).IsEqualTo(0);
+        using var batch = JsonDocument.Parse(result.Output);
+        await Assert.That(batch.RootElement[0].GetProperty("svg").GetString()).IsEqualTo(expected.Svg);
+    }
+
+    [Test]
+    public async Task CheckMeasuresBothStyles()
+    {
+        var result = await RunAsync(["check", "--school", "hutsul", "--json"]);
+        await Assert.That(result.Code).IsEqualTo(0);
+        using var doc = JsonDocument.Parse(result.Output);
+        foreach (var row in doc.RootElement.EnumerateArray())
+        {
+            var styles = row.GetProperty("styles");
+            await Assert.That(styles.GetArrayLength()).IsEqualTo(2);
+            await Assert.That(styles[0].GetProperty("style").GetString()).IsEqualTo("abstract");
+            await Assert.That(styles[1].GetProperty("style").GetString()).IsEqualTo("natural");
+            foreach (var value in styles[1].GetProperty("colorDifference").EnumerateObject())
+            {
+                await Assert.That(value.Value.GetDouble()).IsGreaterThanOrEqualTo(AccessibilityReport.MinimumColorDifference);
+            }
+        }
+    }
+
+    [Test]
+    [Arguments("--style", "photo")]
+    [Arguments("--roundness", "NaN")]
+    [Arguments("--calm", "2")]
+    public async Task InvalidDrawingSettingsDoNotCreateFiles(string option, string value)
+    {
+        var result = await RunAsync(["generate", "Леся", option, value, "--output", Output]);
+        await Assert.That(result.Code).IsEqualTo(2);
+        await Assert.That(_directory.GetFiles()).IsEmpty();
+    }
 }

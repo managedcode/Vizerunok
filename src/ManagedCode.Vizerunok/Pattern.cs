@@ -3,14 +3,17 @@ namespace ManagedCode.Vizerunok;
 /// <summary>A generated pattern with its story.</summary>
 public sealed class Pattern
 {
-    internal Pattern(string name, School school, PatternOptions options, string svg, AccessibilityReport accessibility)
+    internal Pattern(string name, School school, PatternOptions options, string svg, Drawing.DrawingResult drawing)
     {
         Name = name;
         School = school;
         Options = options;
         Svg = svg;
-        Accessibility = accessibility;
+        Drawing = drawing;
+        Accessibility = drawing.Report;
     }
+
+    internal Drawing.DrawingResult Drawing { get; }
 
     /// <summary>The name that the pattern belongs to.</summary>
     public string Name { get; }
@@ -28,5 +31,5 @@ public sealed class Pattern
     public AccessibilityReport Accessibility { get; }
 
     /// <summary>Tells why this name got this pattern: the school, the motifs, the colors, the story, and the sources.</summary>
-    public string Explain(PatternLanguage language = PatternLanguage.Both) => $"{Name}: {School.Title.In(language)}\n";
+    public string Explain(PatternLanguage language = PatternLanguage.Both) => Story.Write(this, language);
 }

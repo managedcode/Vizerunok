@@ -1,14 +1,15 @@
+using System.Text.Json;
+using ManagedCode.Vizerunok.Drawing;
+
 namespace ManagedCode.Vizerunok;
 
 /// <summary>All schools that the generator can draw.</summary>
 public static class Schools
 {
+    internal static readonly Dictionary<string, LocalizedText[]> Motifs = new(StringComparer.Ordinal);
+
     /// <summary>Every school, in a stable order.</summary>
-    public static IReadOnlyList<School> All { get; } =
-    [
-        Stub("petrykivka", "Petrykivka painting", "Петриківський розпис"),
-        Stub("krolevets", "Krolevets weaving", "Кролевецьке ткацтво"),
-    ];
+    public static IReadOnlyList<School> All { get; } = Read();
 
     /// <summary>Finds a school by its key.</summary>
     /// <exception cref="ArgumentException">There is no such school.</exception>
@@ -17,22 +18,53 @@ public static class Schools
         ?? throw new ArgumentException($"There is no school '{key}'. Known schools: {string.Join(", ", All.Select(school => school.Key))}.", nameof(key));
 
     /// <summary>Finds the school that a name leads to. Every school draws a lot for the name, and the highest lot wins.</summary>
-    public static School For(string name)
+    public static School For(string name) => Choose(NameKey.Normalize(name), All);
+
+    // Highest unsigned big-endian prefix of SHA-256(UTF8(key + "/" + name)).
+    // A tie goes to the ordinally earlier key, independent of catalogue order.
+    internal static School Choose(string normalized, IReadOnlyList<School> schools)
     {
-        ArgumentException.ThrowIfNullOrWhiteSpace(name);
-        return All[0];
+        var winner = schools[0];
+        ulong best = 0;
+        foreach (var candidate in schools)
+        {
+            var score = Seed.Score(candidate.Key + "/" + normalized);
+            if (score > best || (score == best && string.CompareOrdinal(candidate.Key, winner.Key) < 0))
+            {
+                winner = candidate;
+                best = score;
+            }
+        }
+
+        return winner;
     }
 
-    private static School Stub(string key, string english, string ukrainian) => new()
+    private static System.Collections.ObjectModel.ReadOnlyCollection<School> Read()
     {
-        Key = key,
-        Title = new(english, ukrainian),
-        Place = new("", ""),
-        Technique = new("", ""),
-        Colors = new("", ""),
-        Story = new("", ""),
-        Latitude = 0,
-        Longitude = 0,
-        Sources = [],
-    };
+        using var stream = typeof(Schools).Assembly.GetManifestResourceStream("ManagedCode.Vizerunok.Data.Facts.json")!;
+        using var facts = JsonDocument.Parse(stream);
+        var schools = new List<School>();
+        foreach (var item in facts.RootElement.GetProperty("traditions").EnumerateObject())
+        {
+            var data = item.Value;
+            LocalizedText Text(string key) => new(data.GetProperty(key).GetProperty("en").GetString()!, data.GetProperty(key).GetProperty("uk").GetString()!);
+            schools.Add(new School
+            {
+                Key = item.Name,
+                Title = Text("title"),
+                Place = Text("place"),
+                Technique = Text("technique"),
+                Colors = Text("colors"),
+                Story = Text("story"),
+                Latitude = data.GetProperty("lat").GetDouble(),
+                Longitude = data.GetProperty("lon").GetDouble(),
+                Sources = Array.AsReadOnly(data.GetProperty("sources").EnumerateArray().Select(s => new Uri(s.GetProperty("url").GetString()!)).ToArray()),
+            });
+            Motifs[item.Name] = data.GetProperty("motifs").EnumerateArray().Select(m => new LocalizedText(
+                $"{m.GetProperty("en")} ({m.GetProperty("uk")}). {m.GetProperty("description").GetProperty("en")}",
+                $"«{m.GetProperty("uk")}». {m.GetProperty("description").GetProperty("uk")}")).ToArray();
+        }
+
+        return schools.AsReadOnly();
+    }
 }

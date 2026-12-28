@@ -1,3 +1,9 @@
+using System.Globalization;
+using System.Text;
+using System.Xml;
+using ManagedCode.Vizerunok.Color;
+using ManagedCode.Vizerunok.Drawing;
+
 namespace ManagedCode.Vizerunok;
 
 /// <summary>Draws Ukrainian folk patterns from names. The same name and options always give the same pattern.</summary>
@@ -6,15 +12,109 @@ public static class PatternGenerator
     /// <summary>Draws the pattern of a name.</summary>
     /// <param name="name">Any text: a package id, a project, or a person. Case and outer spaces do not matter.</param>
     /// <param name="options">The school, shape, and colors.</param>
-    /// <exception cref="ArgumentException">The name is empty, or the school or the color is unknown.</exception>
+    /// <exception cref="ArgumentException">The name is empty, or a setting is invalid.</exception>
     public static Pattern Generate(string name, PatternOptions? options = null)
     {
-        ArgumentException.ThrowIfNullOrWhiteSpace(name);
-        options ??= new PatternOptions();
-        var school = options.School is null ? Schools.For(name) : Schools.Get(options.School);
-        return new Pattern(name.Trim(), school, options, "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"></svg>", new AccessibilityReport([]));
+        options ??= new();
+        Validate(options);
+        var normalized = NameKey.Normalize(name);
+        var school = options.School is null ? Schools.Choose(normalized, Schools.All) : Schools.Get(options.School);
+        var drawing = options.Style == PatternStyle.Abstract
+            ? Abstract.Draw(school.Key, normalized, options)
+            : Painted.Draw(school.Key, normalized, options);
+        var box = options.Shape switch
+        {
+            PatternShape.Card => "72 24",
+            PatternShape.Cover => "72 72",
+            PatternShape.Strip => "432 24",
+            _ => "24 24",
+        };
+        var svg = $"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 {box}\"{Class(options)}>{drawing.Body}</svg>";
+        return new(name.Trim(), school, options, svg, drawing);
+    }
+
+    private static readonly System.Buffers.SearchValues<char> HexDigits = System.Buffers.SearchValues.Create("0123456789abcdefABCDEF");
+
+    private static void Validate(PatternOptions options)
+    {
+        if (options.Roundness is not (>= 0 and <= 1)) throw new ArgumentOutOfRangeException(nameof(options), "Roundness must be between 0 and 1.");
+        if (options.Calm is not (>= 0 and <= 1)) throw new ArgumentOutOfRangeException(nameof(options), "Calm must be between 0 and 1.");
+        if (!Enum.IsDefined(options.Style) || !Enum.IsDefined(options.Theme) || !Enum.IsDefined(options.Shape))
+            throw new ArgumentOutOfRangeException(nameof(options));
+        if (options.Color is { } hex && (hex.Length != 7 || hex[0] != '#' || hex.AsSpan(1).ContainsAnyExcept(HexDigits)))
+            throw new ArgumentException("Use a color in #RRGGBB format.", nameof(options));
+    }
+
+    private static string Class(PatternOptions options) => options.CssClass is { } css ? $" class=\"{Escape(css)}\"" : "";
+
+    private static string Escape(string value)
+    {
+        var result = new StringBuilder();
+        foreach (var rune in value.EnumerateRunes())
+        {
+            result.Append(rune.Value switch
+            {
+                '&' => "&amp;",
+                '<' => "&lt;",
+                '>' => "&gt;",
+                '"' => "&quot;",
+                '\'' => "&apos;",
+                _ => !rune.IsBmp || XmlConvert.IsXmlChar((char)rune.Value) ? rune.ToString() : "�",
+            });
+        }
+        return result.ToString();
     }
 
     /// <summary>Draws a badge: the pattern of the label, the label itself, and an optional value.</summary>
-    public static string GenerateBadge(string label, string? value = null, PatternOptions? options = null) => Generate(label, options).Svg;
+    public static string GenerateBadge(string label, string? value = null, PatternOptions? options = null)
+    {
+        options ??= new();
+        var tile = Generate(label, options with { Shape = PatternShape.Tile });
+        var colors = tile.Drawing.Palettes[0].Colors;
+        var left = colors[0];
+        var right = colors[1];
+        var split = 48 + TextWidth(label);
+        var width = split + (string.IsNullOrEmpty(value) ? 0 : TextWidth(value) + 20);
+        var title = Escape(string.IsNullOrEmpty(value) ? label : label + " · " + value);
+        var svg = new StringBuilder();
+        svg.Append(CultureInfo.InvariantCulture, $"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"{width}\" height=\"28\" viewBox=\"0 0 {width} 28\" role=\"img\"{Class(options)}><title>{title}</title>");
+        svg.Append(CultureInfo.InvariantCulture, $"<rect width=\"{width}\" height=\"28\" rx=\"6\" fill=\"{left}\"/>");
+        var id = "b" + Seed.Score(tile.Svg + title).ToString("x16", CultureInfo.InvariantCulture);
+        svg.Append($"<clipPath id=\"{id}\"><rect x=\"4\" y=\"4\" width=\"20\" height=\"20\" rx=\"2\"/></clipPath>");
+        svg.Append($"<g clip-path=\"url(#{id})\"><g transform=\"translate(4 4) scale(.83)\">{tile.Drawing.Body}</g></g>");
+        if (!string.IsNullOrEmpty(value))
+        {
+            svg.Append(CultureInfo.InvariantCulture, $"<path fill=\"{right}\" d=\"M{split} 0H{width - 6}q6 0 6 6v16q0 6-6 6H{split}z\"/>");
+        }
+        svg.Append("<g font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\">");
+        Text(label, 28, split, left);
+        if (!string.IsNullOrEmpty(value)) Text(value, split, width, right);
+        return svg.Append("</g></svg>").ToString();
+
+        void Text(string content, int from, int to, string ground)
+        {
+            var ink = new Swatch(ground).Views[0].Luminance > 0.179 ? "#000000" : "#ffffff";
+            svg.Append($"<text x=\"{Canvas.Number((from + to) / 2d)}\" y=\"18.5\" fill=\"{ink}\" textLength=\"{Canvas.Number(to - from - 20)}\" lengthAdjust=\"spacingAndGlyphs\">{Escape(content)}</text>");
+        }
+    }
+
+    private static int TextWidth(string text)
+    {
+        // Advances in tenths of a pixel, measured at 12 px in the bold Arial fallback.
+        ReadOnlySpan<byte> latin = [33, 40, 57, 67, 67, 107, 87, 29, 40, 40, 47, 70, 33, 40, 33, 33, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 40, 40, 70, 70, 70, 73, 117, 87, 87, 87, 87, 80, 73, 93, 87, 33, 67, 87, 73, 100, 87, 93, 80, 93, 87, 80, 73, 87, 80, 113, 80, 80, 73, 40, 33, 40, 70, 67, 40, 67, 73, 67, 73, 67, 40, 73, 73, 33, 33, 67, 33, 107, 73, 73, 73, 73, 47, 67, 40, 73, 67, 93, 67, 67, 60, 47, 34, 47, 70];
+        ReadOnlySpan<byte> cyrillic = [80, 80, 106, 72, 85, 80, 33, 33, 67, 131, 128, 105, 73, 86, 75, 86, 87, 86, 87, 68, 85, 80, 108, 75, 86, 86, 73, 84, 100, 87, 93, 86, 80, 87, 73, 75, 102, 80, 88, 84, 121, 122, 104, 117, 86, 85, 124, 86, 67, 74, 74, 50, 76, 67, 85, 60, 74, 74, 60, 76, 89, 72, 73, 72, 73, 67, 59, 67, 105, 67, 74, 70, 100, 101, 87, 102, 74, 66, 102, 70, 67, 67, 73, 50, 66, 67, 33, 33, 33, 116, 109, 73, 60, 74, 67, 72];
+        var width = 0;
+        foreach (var rune in text.EnumerateRunes())
+        {
+            width += rune.Value switch
+            {
+                >= 32 and < 127 => latin[rune.Value - 32],
+                >= 0x400 and < 0x460 => cyrillic[rune.Value - 0x400],
+                _ when Rune.GetUnicodeCategory(rune) is UnicodeCategory.NonSpacingMark or UnicodeCategory.Format => 0,
+                >= 0x2e80 => 120,
+                _ => 80,
+            };
+        }
+        return Math.Max(1, (width + 9) / 10);
+    }
 }
