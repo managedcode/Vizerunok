@@ -66,7 +66,7 @@ https://xoxm.art/wp-content/uploads/2025/11/poyasnennya-do-shem-3.pdf
 За іменем і ключем кожної історичної школи програма обчислює число. Виграє школа з найбільшим числом.
 Композиція — горизонтальна смуга з повторюваними мотивами між двома вузькими облямівками. Це вільна сучасна інтерпретація традиції.
 Манжет чоловічої сорочки: чорні й сині зірки в золотистій сітці, між ними червоні бруньки, по краях чорні зубчики.
-Пазуха: синій хрест із роздвоєних пелюсток у східчастих золотистих обводах на чорному.
+Поздовжні смуги на рукаві: дрібні сині й червоні квітки чергуються, поміж ними золотисті зірочки та лелітки, по краях чорний ажур.
 Рукав із рядами чорних зубчастих квіток, що торкаються одна одної. Над ними чорна смуга з білими зубчастими ромбами.
 
 Стиль абстрактний. Округлість — 0, спокій — 0. Палітра традиційна.
@@ -81,8 +81,8 @@ vizerunok generate --scheme bands --grid 3 --variety 3 --shape cover --style abs
 https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
 https://www.radiosvoboda.org/a/festyval-borshchivska-vyshyvanka/29481976.html
-https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15
-https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=18
+https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=10
+https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=16
 https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html
 https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=7
 https://honchar.org.ua/collections/detail/1728
@@ -97,8 +97,8 @@ https://kyiv.ua.museum-digital.org/object/2581
 
 За іменем і ключем кожної історичної школи програма обчислює число. Виграє школа з найбільшим числом.
 Композиція — сітка з 4 × 4 клітинок, сусідні клітинки попарно віддзеркалено. Це вільна сучасна інтерпретація традиції.
-Червона квітка з вісьмома пелюстками, картатою серединкою, тонким стеблом і трьома вирізними листками.
-Стебло з похиленими дзвіночками обабіч. Чорний і червоний яруси чергуються, на стеблі малий ромб.
+Дрібні червоні квітки з вісьмома пелюстками, кожна на тонкому стеблі з трьома вирізними листками. Ряди зсунуто.
+Прямі стебла з похиленими дзвіночками обабіч, чорними й червоними по черзі. Між стеблами стоять малі двоколірні хрести.
 
 Стиль абстрактний. Округлість — 0, спокій — 0. Палітра традиційна.
 Тло #fbf8f1, основні барви #b8182e і #1e1a20, акцент #96673c, контур #8f8678.

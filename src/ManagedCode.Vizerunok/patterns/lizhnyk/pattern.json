@@ -34,9 +34,9 @@
   "lat": 48.2,
   "lon": 25.0,
   "description": {
-    "en": "Fulling for several hours in flowing water thickens the wool and shrinks the blanket.",
-    "uk": "За кілька годин валяння у проточній воді вовна ущільнюється, а ліжник меншає.",
-    "sources": ["s1", "s3"]
+    "en": "Bright stepped lozenges on thick, fluffy wool. Hours of fulling in flowing water make it so.",
+    "uk": "Яскраві східчасті ромби на товстій пухнастій вовні. Такою вона стає після кількох годин валяння у проточній воді.",
+    "sources": ["s1", "s2", "s3"]
   },
   "history": [
     {
@@ -142,7 +142,7 @@
     },
     {
       "id": "s2",
-      "title": "Ліжник (Wikipedia)",
+      "title": "Ліжник",
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -154,7 +154,7 @@
     },
     {
       "id": "s3",
-      "title": "Гуцульські ліжники, які пасують до зимових свят (Ukrinform)",
+      "title": "Гуцульські ліжники, які пасують до зимових свят (Укрінформ)",
       "author": null,
       "year": null,
       "kind": "News",

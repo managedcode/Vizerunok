@@ -4,17 +4,17 @@ Designed by Vizerunok in 2026.
 Inspiration — Grows from the horse chestnut, the street tree that became a sign of Kyiv.
 
 The first mention of chestnuts in Kyiv dates from 1798–1799 and concerns gardens in Podil. A chestnut branch entered the city’s coat of arms by Florian Yuriev and Borys Dovhan. It stayed there until 1995. Vizerunok drew this ornament.
-Large flat leaflets and petals, separated by a thin gap of the ground.
+Built of petals, thin stems, veins and dots. The ground shows through between them as a fine line.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square.
-Chestnut flower with five white petals, yellow and red inside, with a green centre.
+A running branch with leaves, candles, small flowers and closed spiny shells.
 
 The style is natural, with roundness 0 and calm 0. The palette is the designer’s own.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #1a38c4, the main colours are #5fcb4a and #ffffff, with #ffdc6b for accents and #d5381f for outlines.
-Designer’s palette · White petals with yellow and red spots and green leaves come from the tree. The cobalt ground is our choice.
-Colour check in five views passed. Minimum contrast 3.36∶1, minimum OKLab distance 0.098.
+On #1b3557, the main colours are #7dac61 and #fbf5e6, with #ecbc4e for accents and #c0502f for outlines.
+Designer’s palette · White petals with yellow and red spots and green leaves come from the tree. The deep blue ground is our choice.
+Colour check in five views passed. Minimum contrast 4.51∶1, minimum OKLab distance 0.094.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school kashtan --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

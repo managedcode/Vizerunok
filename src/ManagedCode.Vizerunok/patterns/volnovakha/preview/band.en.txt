@@ -6,9 +6,9 @@ Cross-stitch with small changes of colour inside the blooms.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Four red-hearted black leaves around a red centre, with thin leaves between them.
-Large rose with black petal lines and a dark heart ringed in white.
-Two rows of small red flowers with a net of red lozenges between them.
+Bouquets with a round red flower, three buds and curled black leaves between thin chains of loops.
+Red roses with a dark heart ringed in white stand beside pairs of black leaves. A border of small flowers runs between the rows.
+Rows of small red flowers with black leaflets, with a net of thin red lozenges between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

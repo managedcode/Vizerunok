@@ -13,10 +13,10 @@
   },
   "palettes": [
     {
-      "ground": "#8fd3f7",
-      "main": "#850a2a",
-      "second": "#35a863",
-      "accent": "#d91225",
+      "ground": "#a9c8d8",
+      "main": "#7a1228",
+      "second": "#5e9a5a",
+      "accent": "#c3272f",
       "line": "#ffffff"
     }
   ],
@@ -71,13 +71,13 @@
     "sources": ["register"]
   },
   "description": {
-    "en": "Large glossy cherries, red and dark red, with green leaves and white blossom on sky blue.",
-    "uk": "Великі блискучі черешні, червоні й темно-червоні, із зеленим листям і білим цвітом на небесно-блакитному.",
+    "en": "Red and dark red cherries on thin stalks, with veined green leaves and white blossom on pale blue.",
+    "uk": "Червоні й темно-червоні черешні на тонких хвостиках, із зеленим листям у прожилках і білим цвітом на блідо-блакитному.",
     "sources": ["register", "wiki"]
   },
   "technique": {
-    "en": "Full circles, thick stalks and one white highlight on each berry.",
-    "uk": "Повні кола, товсті хвостики й один білий відблиск на кожній ягоді.",
+    "en": "Round fruit with fine shading strokes and one white highlight. Stalks are thin, and the leaves have white veins.",
+    "uk": "Круглі плоди з тонкими рисками тіні й одним білим відблиском. Хвостики тонкі, на листках білі прожилки.",
     "sources": ["register"]
   },
   "usage": {
@@ -86,8 +86,8 @@
     "sources": ["register"]
   },
   "colors": {
-    "en": "Two reds follow the skin of the fruit, from red to dark red. The sky blue ground is our choice.",
-    "uk": "Два червоні йдуть від шкірки плодів, від червоної до темно-червоної. Небесне тло ми вибрали самі.",
+    "en": "Two reds follow the skin of the fruit, from red to dark red. The pale blue ground is our choice.",
+    "uk": "Два червоні йдуть від шкірки плодів, від червоної до темно-червоної. Блідо-блакитне тло ми вибрали самі.",
     "sources": ["register"]
   },
   "history": [
@@ -162,7 +162,7 @@
     {
       "id": "wiki",
       "kind": "Wikipedia",
-      "title": "Prunus avium (Wikipedia)",
+      "title": "Prunus avium",
       "author": null,
       "year": null,
       "url": "https://en.wikipedia.org/wiki/Prunus_avium",

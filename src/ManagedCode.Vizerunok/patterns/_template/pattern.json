@@ -1,6 +1,6 @@
 {
   "$schema": "../pattern.schema.json",
-  "_comment": "Set key to the folder name. Replace all examples. For historical patterns keep documented and cite pre-1950 evidence. For modern patterns replace acceptance with only status (modern), object, repeatable (true), author, year, basis and rights. Cite place in both groups.",
+  "_comment": "Copy this folder. Change key to the folder name. Replace every example, including sources and earliest evidence.",
   "key": "volyn-example",
   "title": {
     "en": "Volyn embroidery",
@@ -104,7 +104,7 @@
     },
     {
       "id": "s2",
-      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)",
+      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, інтерв’ю з Тетяною Куцир)",
       "author": null,
       "year": null,
       "kind": "News",
@@ -116,7 +116,7 @@
     },
     {
       "id": "s3",
-      "title": "Волинський стрій (Wikipedia)",
+      "title": "Волинський стрій",
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -129,7 +129,7 @@
     {
       "id": "object1",
       "kind": "Museum",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-6560",
+      "title": "Музей Івана Гончара · КН-6560",
       "author": null,
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/3215",

@@ -7,7 +7,7 @@ The account of the Klembivka shirt on Wikipedia describes nyz, a counted stitch 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
 Strip down the shirtfront: stars with split rays on both sides of a chain of dotted rhombuses.
-Upright strip of black and red stepped lozenges on yellow, with dotted lines and feathery green edges.
+Shirtfront: a band of open rhombuses with combs and coloured curls, beside it a yellow strip with small lozenges and toothed edges.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

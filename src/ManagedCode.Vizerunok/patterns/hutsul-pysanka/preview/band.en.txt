@@ -1,21 +1,20 @@
 “Lviv” · Hutsul pysanky of the Kosiv area
-Historical pattern · Moskalivka and Pistyn, historic Kosiv county, Ivano-Frankivsk oblast
+Historical pattern · Kosiv, Moskalivka and Pistyn, historic Kosiv county, Ivano-Frankivsk oblast
 
-The 1911 egg is recorded only to Kosiv county. The wedge designs on plate XVIII of Kulzhynskyi’s 1899 catalogue come from Podillia and are excluded here.
+The two eggs of 1911 are recorded only to Kosiv county. The wedge designs on plate XVIII of Kulzhynskyi’s 1899 catalogue come from Podillia and are excluded here.
 Wax lines made with a stylus reserve successive colours.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Double lines cross corner to corner and leave four yellow triangles with a lattice.
-Four crossing bands make an eight-part star with yellow triangles between them.
-Four lines through the centre cut the field into eight sectors, dotted and dark by turns.
+Bands cross in the middle, dotted lines run between them. Small yellow triangles are filled with a net, white leaves with dots.
+Two deer with branching antlers face each other inside a white ring of waves. A fir twig stands between them.
+Horses walk one after another between rows of small triangles. Waves curl along both edges.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #853820, the main colours are #fff0c4 and #527740, with #efb82a for accents and #527740 for outlines.
-Lightness adjusted for visibility #345721 → #527740.
-Traditional palette · Light lines, yellow and green on a reddish ground in the Pistyn example.
-Colour check in five views passed. Minimum contrast 6.60∶1, minimum OKLab distance 0.081.
+On #6b2015, the main colours are #fff0c4 and #4d7d2c, with #efb82a for accents and #d0701f for outlines.
+Traditional palette · White lines, yellow, orange and green on a dark red ground.
+Colour check in five views passed. Minimum contrast 9.31∶1, minimum OKLab distance 0.148.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school hutsul-pysanka --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -27,3 +26,6 @@ https://www.pysanka.org.ua/pysanka/p-049.html
 https://www.pysanka.org.ua/pysanka/p-060.html
 https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208
 https://nz.lviv.ua/archiv/2024-5/24.pdf#page=20
+https://www.pysanka.org.ua/pysanka/p-057.html
+https://www.pysanka.org.ua/pysanka/p-071.html
+https://www.pysanka.org.ua/pysanka/p-052.html

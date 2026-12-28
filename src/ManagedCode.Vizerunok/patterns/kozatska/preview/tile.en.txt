@@ -6,13 +6,13 @@ The caption lists nyzynka, counted satin stitch and shtapivka for the shirt.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Cuff border: triangles between slanting combs, mirrored on both sides of a black toothed line.
+Rows of the cuff: triangles between slanting combs, a black toothed line and small red lozenges with grey crosses.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #fffaf2, the main colours are #ae142f and #191621, with #a89a86 for accents and #191621 for outlines.
 Traditional palette · Red and black on white. Part of the embroidery is white on white. Our drawings show it in warm grey.
-Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.495.
+Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.292.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school kozatska --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

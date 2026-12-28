@@ -34,8 +34,8 @@
   "lat": 49.6,
   "lon": 34.1,
   "description": {
-    "en": "Turn the fabric and the white relief glows, then almost disappears.",
-    "uk": "Повернеш полотно до світла — біла вишивка то блищить, то зникає.",
+    "en": "White thread on white linen: turn it to the light and the pattern glows, then almost disappears. We draw it in grey so that you can see it.",
+    "uk": "Біла нитка на білому полотні: повернеш до світла, і узор то блищить, то зникає. Ми малюємо його сірим, щоб було видно.",
     "sources": ["s1", "s2"]
   },
   "history": [
@@ -98,7 +98,7 @@
   "sources": [
     {
       "id": "s1",
-      "title": "Решетилівська вишивка (Wikipedia)",
+      "title": "Решетилівська вишивка",
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -122,7 +122,7 @@
     },
     {
       "id": "s4",
-      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024)",
       "author": "Міністерство культури України",
       "year": 2024,
       "kind": "Register",
@@ -170,7 +170,7 @@
     },
     {
       "id": "myrhorod",
-      "title": "museum-digital · Відкрита скриня · Сорочка жіноча КВС0141",
+      "title": "Колекція «Відкрита скриня» · Сорочка жіноча КВС0141",
       "author": null,
       "year": null,
       "kind": "Museum",
@@ -182,7 +182,7 @@
     },
     {
       "id": "hadiach",
-      "title": "museum-digital · Відкрита скриня · Сорочка жіноча КВС1431",
+      "title": "Колекція «Відкрита скриня» · Сорочка жіноча КВС1431",
       "author": null,
       "year": null,
       "kind": "Museum",

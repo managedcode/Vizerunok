@@ -58,9 +58,9 @@
     "sources": ["museum", "s4", "beads", "black"]
   },
   "usage": {
-    "en": "The sleeve is embroidered from the shoulder down: a wide band on top, rows of flowers or slanting stripes below. Narrow strips run along the front.",
-    "uk": "Рукав вишивали від плеча: угорі широка смуга, нижче ряди квіток або скісні смуги. Уздовж пазухи йдуть вузькі смужки.",
-    "sources": ["beads", "black", "museum"]
+    "en": "The sleeve is embroidered from the shoulder down: a wide band on top, rows of flowers or slanting stripes below. Narrow strips run along the front. On a man’s shirt from Lanivtsi, strips of small flowers on white cloth run down to a dense band at the hem of the sleeve.",
+    "uk": "Рукав вишивали від плеча: угорі широка смуга, нижче ряди квіток або скісні смуги. Уздовж пазухи йдуть вузькі смужки. На чоловічій сорочці з Ланівців смуги дрібних квіток на білому полотні спускаються до густої облямівки внизу рукава.",
+    "sources": ["beads", "black", "museum", "object1"]
   },
   "colors": {
     "en": "Black predominates. Accents are red, cherry, blue, yellow, white, green, violet and brown. Our blue, yellow and white follow the beads.",
@@ -121,7 +121,7 @@
   "sources": [
     {
       "id": "s1",
-      "title": "Борщівська вишивка (Wikipedia)",
+      "title": "Борщівська вишивка",
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -133,7 +133,7 @@
     },
     {
       "id": "s4",
-      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)",
+      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, інтерв’ю з Тетяною Куцир)",
       "author": null,
       "year": null,
       "kind": "News",
@@ -158,25 +158,25 @@
     {
       "id": "object1",
       "kind": "Book",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-10417 · с. 15",
+      "title": "Музей Івана Гончара · КН-10417 · с. 10",
       "author": null,
       "year": null,
-      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15",
+      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=10",
       "supports": {
-        "en": "Man’s lower sleeve, purple figure",
-        "uk": "Низ рукава чоловічої сорочки, фіолетова фігура"
+        "en": "Photograph of the sleeves of a man’s shirt",
+        "uk": "Світлина рукавів чоловічої сорочки"
       }
     },
     {
       "id": "object3",
       "kind": "Book",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-10417 · с. 18",
+      "title": "Музей Івана Гончара · КН-10417 · с. 16",
       "author": null,
       "year": null,
-      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=18",
+      "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=16",
       "supports": {
-        "en": "Blue unit on the shirtfront",
-        "uk": "Синя фігура на пазусі чоловічої сорочки"
+        "en": "Photograph of the band on the shirtfront",
+        "uk": "Світлина смуги на пазусі сорочки"
       }
     },
     {
@@ -230,7 +230,7 @@
     {
       "id": "man",
       "kind": "Museum",
-      "title": "museum-digital · Відкрита скриня · Сорочка чоловіча КВС0762",
+      "title": "Колекція «Відкрита скриня» · Сорочка чоловіча КВС0762",
       "author": null,
       "year": null,
       "url": "https://kyiv.ua.museum-digital.org/object/2581",

@@ -34,8 +34,8 @@
   "lat": 51.5,
   "lon": 31.3,
   "description": {
-    "en": "Red and black petals, stars and roses cover the shoulders and sleeves of shirts.",
-    "uk": "Червоно-чорні пелюстки, зірки й рожі вкривають плечі та рукави сорочок.",
+    "en": "Red and black petals, stars and roses on white shirts.",
+    "uk": "Червоно-чорні пелюстки, зірки й рожі на білих сорочках.",
     "sources": ["object1", "object2", "object3"]
   },
   "history": [
@@ -80,7 +80,7 @@
   "schemeSources": ["object2", "object3"],
   "schemes": ["Bands", "Repeat"],
   "layout": {
-    "central": [0, 2],
+    "central": [0, 1],
     "woven": true
   },
   "acceptance": {
@@ -136,7 +136,7 @@
     {
       "id": "object1",
       "kind": "Book",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-12105",
+      "title": "Музей Івана Гончара · КН-12105",
       "author": null,
       "year": null,
       "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_12105.pdf",
@@ -148,7 +148,7 @@
     {
       "id": "object2",
       "kind": "Book",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-366",
+      "title": "Музей Івана Гончара · КН-366",
       "author": null,
       "year": null,
       "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_366.pdf",
@@ -160,7 +160,7 @@
     {
       "id": "object3",
       "kind": "Book",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-21318",
+      "title": "Музей Івана Гончара · КН-21318",
       "author": null,
       "year": null,
       "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_21318.pdf",

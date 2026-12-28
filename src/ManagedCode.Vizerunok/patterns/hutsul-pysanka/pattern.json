@@ -3,16 +3,37 @@
   "lat": 48.33,
   "lon": 25.09,
   "pen": "wax",
-  "schemes": ["Radial", "Bands"],
-  "schemeSources": ["object1", "object2", "object3"],
-  "layout": {},
+  "schemes": [
+    "Radial",
+    "Bands"
+  ],
+  "schemeSources": [
+    "object1",
+    "object2",
+    "object3"
+  ],
+  "layout": {
+    "central": [
+      0,
+      1,
+      3
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0,
+        1,
+        3
+      ]
+    }
+  },
   "palettes": [
     {
-      "ground": "#853820",
+      "ground": "#6b2015",
       "main": "#fff0c4",
-      "second": "#345721",
+      "second": "#4d7d2c",
       "accent": "#efb82a",
-      "line": "#345721"
+      "line": "#d0701f"
     }
   ],
   "acceptance": {
@@ -25,72 +46,120 @@
       "year": 1890,
       "en": "The museum dates the Moskalivka egg EP 54762 to 1890.",
       "uk": "Музей датує писанку ЕП 54762 з Москалівки 1890 роком.",
-      "sources": ["object1"]
+      "sources": [
+        "object1"
+      ]
     }
   },
   "title": {
     "en": "Hutsul pysanky of the Kosiv area",
     "uk": "Гуцульські писанки Косівщини",
-    "sources": ["object1", "object2", "object3"]
+    "sources": [
+      "object1",
+      "object2",
+      "object3"
+    ]
   },
   "label": {
     "en": "Kosiv pysanky",
     "uk": "Писанки Косівщини",
-    "sources": ["object1", "object2", "object3"]
+    "sources": [
+      "object1",
+      "object2",
+      "object3"
+    ]
   },
   "region": {
     "en": "Hutsul region",
     "uk": "Гуцульщина",
-    "sources": ["object1", "object2", "object3"]
+    "sources": [
+      "object1",
+      "object2",
+      "object3"
+    ]
   },
   "oblast": {
     "en": "Ivano-Frankivsk",
     "uk": "Івано-Франківська",
-    "sources": ["object1", "object2", "object3"]
+    "sources": [
+      "object1",
+      "object2",
+      "object3"
+    ]
   },
   "place": {
-    "en": "Moskalivka and Pistyn, historic Kosiv county, Ivano-Frankivsk oblast",
-    "uk": "Москалівка й Пістинь, колишній Косівський повіт, Івано-Франківська область",
-    "sources": ["object1", "object2", "object3"]
+    "en": "Kosiv, Moskalivka and Pistyn, historic Kosiv county, Ivano-Frankivsk oblast",
+    "uk": "Косів, Москалівка й Пістинь, колишній Косівський повіт, Івано-Франківська область",
+    "sources": [
+      "object1",
+      "object2",
+      "object4",
+      "object5"
+    ]
   },
   "craft": {
     "en": "Pysanky",
     "uk": "Писанкарство",
-    "sources": ["object1", "object2", "object3"]
+    "sources": [
+      "object1",
+      "object2",
+      "object3"
+    ]
   },
   "description": {
-    "en": "Lines divide the surface into fields of crosses and triangles.",
-    "uk": "Лінії ділять поверхню на поля з хрестами та трикутниками.",
-    "sources": ["object1", "object2", "study"]
+    "en": "Fine white lines divide the egg into many small fields with nets, combs and dots. Deer and horses stand among them.",
+    "uk": "Тонкі білі лінії ділять яйце на безліч дрібних полів із сіткою, гребінцями й крапками. Серед них стоять олені й коники.",
+    "sources": [
+      "object1",
+      "object2",
+      "object4",
+      "object5"
+    ]
   },
   "technique": {
     "en": "Wax lines made with a stylus reserve successive colours.",
     "uk": "Писачком наносять воскові лінії, зберігаючи попередні кольори.",
-    "sources": ["object1", "object2", "study"]
+    "sources": [
+      "object1",
+      "object2",
+      "study"
+    ]
   },
   "usage": {
-    "en": "The bands cross on the egg from Moskalivka. On the Pistyn egg triangles fill the space between bands.",
-    "uk": "На писанці з Москалівки смуги перетинаються. На писанці з Пістиня проміжки між смугами заповнюють трикутники.",
-    "sources": ["object1", "object2", "study"]
+    "en": "The bands cross on the egg from Moskalivka. On the Pistyn egg triangles fill the space between bands. On an egg from Kosiv horses walk between them.",
+    "uk": "На писанці з Москалівки смуги перетинаються. На писанці з Пістиня проміжки між смугами заповнюють трикутники. На писанці з Косова між смугами йдуть коники.",
+    "sources": [
+      "object1",
+      "object2",
+      "object5"
+    ]
   },
   "colors": {
-    "en": "Light lines, yellow and green on a reddish ground in the Pistyn example.",
-    "uk": "На писанці з Пістиня світлі лінії, жовтий і зелений на червонуватому тлі.",
-    "sources": ["object1", "object2", "study"]
+    "en": "White lines, yellow, orange and green on a dark red ground.",
+    "uk": "Білі лінії, жовтий, помаранчевий і зелений на темно-червоному тлі.",
+    "sources": [
+      "object2",
+      "object4",
+      "object5"
+    ]
   },
   "history": [
     {
       "year": null,
-      "en": "The 1911 egg is recorded only to Kosiv county. The wedge designs on plate XVIII of Kulzhynskyi’s 1899 catalogue come from Podillia and are excluded here.",
-      "uk": "Для писанки 1911 року зазначено лише Косівський повіт. Зразки з клинцями на таблиці 18 каталогу Кульжинського 1899 року походять із Поділля, тож тут їх не використано.",
-      "sources": ["object3", "catalogue"]
+      "en": "The two eggs of 1911 are recorded only to Kosiv county. The wedge designs on plate XVIII of Kulzhynskyi’s 1899 catalogue come from Podillia and are excluded here.",
+      "uk": "Для двох писанок 1911 року зазначено лише Косівський повіт. Зразки з клинцями на таблиці 18 каталогу Кульжинського 1899 року походять із Поділля, тож тут їх не використано.",
+      "sources": [
+        "object3",
+        "object6",
+        "catalogue"
+      ]
     }
   ],
   "sources": [
     {
       "id": "wiki",
       "kind": "Wikipedia",
-      "title": "Гуцульська писанка (Wikipedia)",
+      "title": "Гуцульська писанка",
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0",
@@ -102,7 +171,7 @@
     {
       "id": "object1",
       "kind": "Museum",
-      "title": "МЕХП НАН України · Lviv · ЕП 54762",
+      "title": "Музей етнографії та художнього промислу, Львів · ЕП 54762",
       "author": null,
       "year": null,
       "url": "https://www.pysanka.org.ua/pysanka/p-238.html",
@@ -114,7 +183,7 @@
     {
       "id": "object2",
       "kind": "Museum",
-      "title": "МЕХП НАН України · Lviv · ЕП 57176",
+      "title": "Музей етнографії та художнього промислу, Львів · ЕП 57176",
       "author": null,
       "year": null,
       "url": "https://www.pysanka.org.ua/pysanka/p-049.html",
@@ -126,7 +195,7 @@
     {
       "id": "object3",
       "kind": "Museum",
-      "title": "МЕХП НАН України · Lviv · ЕП 57849",
+      "title": "Музей етнографії та художнього промислу, Львів · ЕП 57849",
       "author": null,
       "year": null,
       "url": "https://www.pysanka.org.ua/pysanka/p-060.html",
@@ -158,6 +227,51 @@
         "en": "Pysanky from Pistyn",
         "uk": "Писанки з Пістиня"
       }
+    },
+    {
+      "id": "object4",
+      "kind": "Museum",
+      "title": "Музей етнографії та художнього промислу, Львів · ЕП 57774",
+      "author": null,
+      "year": null,
+      "url": "https://www.pysanka.org.ua/pysanka/p-057.html",
+      "supports": {
+        "en": "Pysanka, two deer in a ring of waves",
+        "uk": "Писанка, двоє оленів у колі з хвильками"
+      }
+    },
+    {
+      "id": "object5",
+      "kind": "Museum",
+      "title": "Музей етнографії та художнього промислу, Львів · ЕП 57744",
+      "author": null,
+      "year": null,
+      "url": "https://www.pysanka.org.ua/pysanka/p-071.html",
+      "supports": {
+        "en": "Pysanka, horses between bands",
+        "uk": "Писанка, коники між смугами"
+      }
+    },
+    {
+      "id": "object6",
+      "kind": "Museum",
+      "title": "Музей етнографії та художнього промислу, Львів · ЕП 57855",
+      "author": null,
+      "year": null,
+      "url": "https://www.pysanka.org.ua/pysanka/p-052.html",
+      "supports": {
+        "en": "Pysanka, tiers with combs",
+        "uk": "Писанка, яруси з гребінцями"
+      }
+    }
+  ],
+  "naturalPalettes": [
+    {
+      "ground": "#6b2015",
+      "main": "#fff0c4",
+      "second": "#4d7d2c",
+      "accent": "#efb82a",
+      "line": "#d0701f"
     }
   ]
 }

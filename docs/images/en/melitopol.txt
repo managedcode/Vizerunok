@@ -4,16 +4,16 @@ Designed by Vizerunok in 2026.
 Inspiration — Grows from the sweet cherry of the Melitopol orchards.
 
 Orchards have grown around Melitopol since the early 19th century. A horticulture station was founded under Mykhailo Sydorenko. Local cherry varieties were later bred there. The Melitopol area gave about a quarter of Ukraine’s sweet cherries, 70 to 80 thousand tonnes a year in all. The cherry of Melitopol was registered as a designation of origin on 12 October. Vizerunok drew this ornament. It is not a historical pattern of the area.
-Full circles, thick stalks and one white highlight on each berry.
+Round fruit with fine shading strokes and one white highlight. Stalks are thin, and the leaves have white veins.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square.
-Zigzag of stalks with a cherry at every turn and leaves between.
+A garland with cherries and blossom in its bends, between two edges of beads.
 
 The style is abstract, with roundness 0 and calm 0. The palette is the designer’s own.
-On #8fd3f7, the main colours are #850a2a and #35a863, with #d91225 for accents and #ffffff for outlines.
-Designer’s palette · Two reds follow the skin of the fruit, from red to dark red. The sky blue ground is our choice.
-Colour check in five views passed. Minimum contrast 5.17∶1, minimum OKLab distance 0.090.
+On #a9c8d8, the main colours are #7a1228 and #5e9a5a, with #c3272f for accents and #ffffff for outlines.
+Designer’s palette · Two reds follow the skin of the fruit, from red to dark red. The pale blue ground is our choice.
+Colour check in five views passed. Minimum contrast 5.34∶1, minimum OKLab distance 0.088.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school melitopol --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

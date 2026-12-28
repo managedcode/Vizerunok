@@ -6,8 +6,8 @@ Wax covers the lines that should stay white as the egg goes into successively da
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-A red rhombus on a light line, with yellow and red leaves bending around it.
-A flower like an eye with red rays, on a stem with two buds.
+A little tree with a trunk of small ovals. A flower opens at the top, leaves and buds with red rays sit on the branches.
+A striped flower with short lashes grows on a thin stem. Buds with red and light rays sit on bent branches beside it.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

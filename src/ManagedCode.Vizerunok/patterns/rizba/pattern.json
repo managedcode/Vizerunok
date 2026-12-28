@@ -47,11 +47,9 @@
   "lat": 48.221,
   "lon": 25.021,
   "description": {
-    "en": "The carver starts a rosette with a compass.",
-    "uk": "Ружу розмічають циркулем.",
-    "sources": [
-      "s1"
-    ]
+    "en": "A round rosette of petals, suns, notches and rows of strokes cut into dark wood. The carver first lays out the rosette with a compass.",
+    "uk": "Кругла ружа з пелюсток, сонця, зубчики й ряди рисок, вирізані в темному дереві. Ружу спершу розмічають циркулем.",
+    "sources": ["s1"]
   },
   "history": [
     {
@@ -195,7 +193,7 @@
     {
       "id": "wiki",
       "kind": "Wikipedia",
-      "title": "Шкрібляки (Wikipedia)",
+      "title": "Шкрібляки",
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%BA%D1%80%D1%96%D0%B1%D0%BB%D1%8F%D0%BA%D0%B8",

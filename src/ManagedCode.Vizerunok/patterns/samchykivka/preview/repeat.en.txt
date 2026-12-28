@@ -4,17 +4,17 @@ Designed by Vizerunok in 2026.
 Inspiration — Grows from Samchykivka, the wall painting of Samchyky village. Oleksandr Pazhymskyi began collecting its motifs in the 1960s and later taught them at an art school.
 
 In the 1960s Oleksandr Pazhymskyi searched the villages of his district for painted stoves, chests and walls. The old painted house in Samchyky was already whitewashed. The age of the older painting is not established. Researchers describe today’s Samchykivka as a young school. Samchykivka painting entered Ukraine’s national list of intangible heritage. Vizerunok drew these five motifs.
-Flat colour without dark outlines. Forms are built of whole petals and dots.
+Flat colour without dark outlines. Petals lie in layers, with fine strokes, veins and dots on top.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with straight rows.
-Endless wave. Thick blue wave with a yellow core and a red flower in every bend.
+Endless wave. A blue wave with a yellow core, a red flower in every bend and clusters of berries.
 
 The style is natural, with roundness 0 and calm 0. The palette is the designer’s own.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #ffffff, the main colours are #dd1225 and #044cc0, with #ffc61a for accents and #35a863 for outlines.
-Designer’s palette · Red, blue, yellow and green on white, the main colours of the painting.
-Colour check in five views passed. Minimum contrast 4.11∶1, minimum OKLab distance 0.094.
+On #fdf8ec, the main colours are #bf2620 and #1d3f7d, with #e8ae30 for accents and #4c9560 for outlines.
+Designer’s palette · Red, blue, yellow and green on white are the main colours of the painting. We made them calmer and the white warmer.
+Colour check in five views passed. Minimum contrast 4.78∶1, minimum OKLab distance 0.090.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school samchykivka --scheme repeat --grid 4 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

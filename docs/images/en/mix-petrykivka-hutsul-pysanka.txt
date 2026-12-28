@@ -1,6 +1,6 @@
 “Lviv” · Petrykivka painting
 Petrykivka painting · Historical pattern · Petrykivka, Dnipropetrovsk oblast
-Hutsul pysanky of the Kosiv area · Historical pattern · Moskalivka and Pistyn, historic Kosiv county, Ivano-Frankivsk oblast
+Hutsul pysanky of the Kosiv area · Historical pattern · Kosiv, Moskalivka and Pistyn, historic Kosiv county, Ivano-Frankivsk oblast
 
 In 1913 Yevheniia Evenbakh copied the paintings of the village. Four of the motifs follow those sheets. Tetiana Pata taught at the decorative painting school. The heritage portal dates its opening to 1935 and the encyclopedia to 1936. UNESCO inscribed Petrykivka painting in 2013.
 Painters work freehand without a preliminary outline. A fine brush draws the stems.
@@ -8,12 +8,12 @@ Painters work freehand without a preliminary outline. A fine brush draws the ste
 You asked for a mix of schools. The lead school is Petrykivka painting. It sets the composition, rhythm and colours. Partner — Hutsul pysanky of the Kosiv area.
 The design takes the form of a central medallion with four matching corners inside a patterned frame. The drawing is a free modern interpretation of the tradition.
 Petrykivka painting — A red flower rests in the bend of a green stem. Yellow and blue flowers hang at its sides. A large flower painted in three rows of single strokes. Buds and feathery leaves stand round it.
-Hutsul pysanky of the Kosiv area — Double lines cross corner to corner and leave four yellow triangles with a lattice.
+Hutsul pysanky of the Kosiv area — Bands cross in the middle, dotted lines run between them. Small yellow triangles are filled with a net, white leaves with dots.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #ffffff, the main colours are #2f529c and #e3a52c, with #c53939 for accents and #1c4813 for outlines.
-Lightness adjusted for visibility #b3262b → #c53939, #43703a → #1c4813.
+On #ffffff, the main colours are #2f529c and #e3a52c, with #820011 for accents and #4b7942 for outlines.
+Lightness adjusted for visibility #b3262b → #820011, #43703a → #4b7942.
 Traditional palette · The 1913 copies show red, yellow and blue flowers with olive leaves on a light ground. We made the greens cooler and replaced the pink with blue. The colour set led by blue is our choice.
 Colour check in five views passed. Minimum contrast 6.83∶1, minimum OKLab distance 0.082.
 
@@ -33,3 +33,6 @@ https://www.pysanka.org.ua/pysanka/p-049.html
 https://www.pysanka.org.ua/pysanka/p-060.html
 https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208
 https://nz.lviv.ua/archiv/2024-5/24.pdf#page=20
+https://www.pysanka.org.ua/pysanka/p-057.html
+https://www.pysanka.org.ua/pysanka/p-071.html
+https://www.pysanka.org.ua/pysanka/p-052.html

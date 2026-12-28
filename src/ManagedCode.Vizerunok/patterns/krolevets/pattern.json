@@ -157,7 +157,7 @@
   "sources": [
     {
       "id": "s1",
-      "title": "Кролевецькі рушники (Wikipedia)",
+      "title": "Кролевецькі рушники",
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -194,7 +194,7 @@
     {
       "id": "object1",
       "kind": "Museum",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-1424",
+      "title": "Музей Івана Гончара · КН-1424",
       "author": null,
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/1861",

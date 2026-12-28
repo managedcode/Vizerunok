@@ -4,68 +4,109 @@
   "title": {
     "en": "Ikanycha pysanka",
     "uk": "Писанка «Іканича»",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "label": {
     "uk": "Іканича",
     "en": "Ikanycha",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "craft": {
     "en": "Wax resist",
     "uk": "Писанкарство",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "region": {
     "en": "Azov coast",
     "uk": "Надазов’я",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "oblast": {
     "en": "Donetsk",
     "uk": "Донецька",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "place": {
     "en": "Greek villages around Mariupol, including Malyi Yanisol, Cherdakly and Bohatyr, Donetsk oblast",
     "uk": "Грецькі села довкола Маріуполя, зокрема Малий Янісоль, Чердакли й Богатир, Донецька область",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "lat": 47.1,
   "lon": 37.55,
   "description": {
-    "en": "Light stems link red and yellow forms on card 126.",
-    "uk": "Світлі стебла з’єднують червоні й жовті фігури на картці 126.",
-    "sources": ["card1"]
+    "en": "Thin light stems carry red and yellow flowers, leaves and buds with rays. Chains of small ovals run between them.",
+    "uk": "На тонких світлих стеблах червоні й жовті квіти, листки та бруньки з променями. Між ними тягнуться ланцюжки дрібних овалів.",
+    "sources": [
+      "card1",
+      "card2",
+      "s2"
+    ]
   },
   "history": [
     {
       "year": null,
       "en": "According to the museum researcher interviewed by Ukrinform, nearly 500 eggs were collected for the Mariupol gymnasium in 1904. Museum staff recorded designs on cards in 1928.",
       "uk": "За розповіддю музейниці Укрінформу, 1904 року для Маріупольської гімназії зібрали майже 500 писанок. У 1928 році музейники замалювали узори на картках.",
-      "sources": ["s2", "card1", "card2"]
+      "sources": [
+        "s2",
+        "card1",
+        "card2"
+      ]
     },
     {
       "year": null,
       "en": "After the loss of the Mariupol collection in 2022, Zoia Stashuk used digitised cards to reconstruct more than a hundred eggs. These drawings follow the cards directly.",
       "uk": "Після втрати маріупольської збірки 2022 року Зоя Сташук за оцифрованими картками відтворила понад сто писанок. Ці малюнки виконано безпосередньо за картками.",
-      "sources": ["s1", "s2", "card1", "card2"]
+      "sources": [
+        "s1",
+        "s2",
+        "card1",
+        "card2"
+      ]
     }
   ],
   "technique": {
     "en": "Wax covers the lines that should stay white as the egg goes into successively darker dyes.",
     "uk": "Воском закривають лінії, які мають залишитися білими. Яйце занурюють у щораз темнішу фарбу.",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "usage": {
     "en": "Plant forms repeat around the egg. The photographs give no individual village for these details.",
     "uk": "Рослинні форми повторюються довкола яйця. Для цих фрагментів на світлинах не вказано окремих сіл.",
-    "sources": ["card1", "card2", "s2"]
+    "sources": [
+      "card1",
+      "card2",
+      "s2"
+    ]
   },
   "colors": {
     "en": "The cards show pale outlines, red and yellow against a dark ground.",
     "uk": "На картках світлі контури, червоний і жовтий на темному тлі.",
-    "sources": ["card1", "card2"]
+    "sources": [
+      "card1",
+      "card2"
+    ]
   },
   "pen": "wax",
   "palettes": [
@@ -77,8 +118,14 @@
       "line": "#c52d23"
     }
   ],
-  "schemeSources": ["card1", "card2"],
-  "schemes": ["Bands", "Radial"],
+  "schemeSources": [
+    "card1",
+    "card2"
+  ],
+  "schemes": [
+    "Bands",
+    "Radial"
+  ],
   "acceptance": {
     "status": "documented",
     "object": "eggs",
@@ -89,7 +136,11 @@
       "year": 1900,
       "en": "The Honchar Museum traces the practice to the late 19th century. A museum researcher reports a collection in 1904. The surviving drawings are dated 1928.",
       "uk": "Музей Гончара відносить традицію до кінця ХІХ століття. Музейниця повідомляє про збір 1904 року. Збережені замальовки датовано 1928 роком.",
-      "sources": ["s1", "s2", "card1"]
+      "sources": [
+        "s1",
+        "s2",
+        "card1"
+      ]
     },
     "revival": true,
     "continuesHistoricalObjects": true
@@ -146,7 +197,7 @@
     {
       "id": "wiki",
       "kind": "Wikipedia",
-      "title": "Писанка (Wikipedia)",
+      "title": "Писанка",
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0",

@@ -6,13 +6,13 @@ Weaving and counted running and filling stitches decorated shirts. Cross-stitch 
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Red flowers and black four-part figures alternate over the shirt front. Pairs of red stitches join the flowers aslant.
+Red flowers and black four-part figures alternate over the shirt front. Small crosses of red and black stitches stand between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #ffffff, the main colours are #c8102e and #17151a, with #c8102e for accents and #17151a for outlines.
 Traditional palette · Mainly red, often with black. The photo of the 1912 cuff has faded, so its colours here are our choice.
-Colour check in five views passed. Minimum contrast 4.88∶1, minimum OKLab distance 0.225.
+Colour check in five views passed. Minimum contrast 4.88∶1, minimum OKLab distance 0.463.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school volyn --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

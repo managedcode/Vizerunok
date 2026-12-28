@@ -238,7 +238,7 @@
   "sources": [
     {
       "id": "s1",
-      "title": "Бубнівська кераміка: від ремесла до мистецтва (Ukrinform)",
+      "title": "Бубнівська кераміка: від ремесла до мистецтва (Укрінформ)",
       "author": null,
       "year": null,
       "kind": "News",
@@ -250,7 +250,7 @@
     },
     {
       "id": "s2",
-      "title": "Бубнівська кераміка (Wikipedia)",
+      "title": "Бубнівська кераміка",
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -299,7 +299,7 @@
     {
       "id": "object1",
       "kind": "Museum",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-25968",
+      "title": "Музей Івана Гончара · КН-25968",
       "author": null,
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/2217",
@@ -311,7 +311,7 @@
     {
       "id": "object2",
       "kind": "Museum",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-2285",
+      "title": "Музей Івана Гончара · КН-2285",
       "author": null,
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/1898",
@@ -323,7 +323,7 @@
     {
       "id": "object3",
       "kind": "Museum",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-2490",
+      "title": "Музей Івана Гончара · КН-2490",
       "author": null,
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/2205",

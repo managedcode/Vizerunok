@@ -6,7 +6,7 @@ Stitches are laid over small pleats of gathered cloth, so the seam holds the ple
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Upright bands from a sleeve. White-hearted diamonds stand in dark nested frames between dotted zigzag lines, and branching teeth run out over the cloth.
+Upright bands from a sleeve. Small stepped diamonds run in chains between thin upright lines, and fir-like twigs reach out over the cloth.
 A thin dark net from a shirt front. Each window holds a stepped frame and small bright squares set corner to corner, and the frames change colour.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.

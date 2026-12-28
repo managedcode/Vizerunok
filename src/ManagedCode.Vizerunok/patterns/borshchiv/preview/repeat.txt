@@ -6,8 +6,8 @@
 
 Школу обрано вручну. Від імені залежать деталі композиції.
 Композиція — сітка з 4 × 4 клітинок, сусідні клітинки попарно віддзеркалено. Це вільна сучасна інтерпретація традиції.
-Верх рукава: на густому чорному полі від червоного ромба розходяться сині й жовті промені. Над і під ним малі сині ромби.
-Пазуха: синій хрест із роздвоєних пелюсток у східчастих золотистих обводах на чорному.
+Рукав, густо вишитий чорною вовною. Посередині тягнуться ромби з променями, обабіч білі й червоні лінії, дрібні квадратики та квітки з бісеру.
+Поздовжні смуги на рукаві: дрібні сині й червоні квітки чергуються, поміж ними золотисті зірочки та лелітки, по краях чорний ажур.
 
 Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
 Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
@@ -22,8 +22,8 @@ vizerunok generate --school borshchiv --scheme repeat --grid 4 --variety 2 --arr
 https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
 https://www.radiosvoboda.org/a/festyval-borshchivska-vyshyvanka/29481976.html
-https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15
-https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=18
+https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=10
+https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=16
 https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html
 https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=7
 https://honchar.org.ua/collections/detail/1728

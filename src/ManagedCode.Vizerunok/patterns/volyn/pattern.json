@@ -34,9 +34,9 @@
   "lat": 50.87,
   "lon": 24.82,
   "description": {
-    "en": "Bendiuk calls the eight-pointed figure the Volyn star.",
-    "uk": "Бендюк називає восьмикутну фігуру волинською звіздою.",
-    "sources": ["s1"]
+    "en": "The eight-pointed star known as the Volyn star, flowers and small slanting rows, embroidered mostly in red and black.",
+    "uk": "Восьмикутна «волинська звізда», квіти й дрібні скісні ряди, вишиті переважно червоним і чорним.",
+    "sources": ["s1", "object1"]
   },
   "history": [
     {
@@ -158,7 +158,7 @@
     },
     {
       "id": "s2",
-      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)",
+      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, інтерв’ю з Тетяною Куцир)",
       "author": null,
       "year": null,
       "kind": "News",
@@ -170,7 +170,7 @@
     },
     {
       "id": "s3",
-      "title": "Волинський стрій (Wikipedia)",
+      "title": "Волинський стрій",
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -183,7 +183,7 @@
     {
       "id": "object1",
       "kind": "Museum",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-6560",
+      "title": "Музей Івана Гончара · КН-6560",
       "author": null,
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/3215",

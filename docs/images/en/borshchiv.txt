@@ -6,12 +6,12 @@ Counted wool stitches lie side by side and hide the cloth: cross-stitch, satin s
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Upper sleeve: on dense black wool a red rhombus sends out blue and yellow rays. Small blue rhombuses stand above and below it.
+Sleeve in dense black wool. Down the middle run rhombuses with rays, beside them white and red lines, small squares and bead flowers.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #f7efe0, the main colours are #17130f and #c8102e, with #f2b01e for accents and #4b7fe8 for outlines.
 Traditional palette · Black predominates. Accents are red, cherry, blue, yellow, white, green, violet and brown. Our blue, yellow and white follow the beads.
-Colour check in five views passed. Minimum contrast 16.06∶1, minimum OKLab distance 0.233.
+Colour check in five views passed. Minimum contrast 16.06∶1, minimum OKLab distance 0.160.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school borshchiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
@@ -20,8 +20,8 @@ Sources
 https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
 https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
 https://www.radiosvoboda.org/a/festyval-borshchivska-vyshyvanka/29481976.html
-https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15
-https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=18
+https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=10
+https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=16
 https://www.ukrinform.ua/rubric-regions/3300122-istoria-visivanki-koli-corne-ne-tilki-zurba.html
 https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=7
 https://honchar.org.ua/collections/detail/1728

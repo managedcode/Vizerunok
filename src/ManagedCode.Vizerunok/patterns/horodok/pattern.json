@@ -34,8 +34,8 @@
   "lat": 49.8,
   "lon": 23.7,
   "description": {
-    "en": "Photographs from 1887 show rows of little moons on shirts.",
-    "uk": "На світлинах 1887 року на сорочках видно ряди «місячиків».",
+    "en": "Dense rows of red half-moons, circles and bars with openwork “ladders” between them. The half-moons are called “little moons”.",
+    "uk": "Густі ряди червоних півкіл, кружалець і стовпчиків, а між ними ажурні «драбинки». Півкола називають «місячиками».",
     "sources": ["s1"]
   },
   "history": [
@@ -119,7 +119,7 @@
     },
     {
       "id": "s2",
-      "title": "Городоцький шов (Wikipedia)",
+      "title": "Городоцький шов",
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -131,7 +131,7 @@
     },
     {
       "id": "s4",
-      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Ministry of Culture of Ukraine, July 2024)",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України (Міністерство культури України, липень 2024)",
       "author": "Міністерство культури України",
       "year": 2024,
       "kind": "Register",
@@ -144,7 +144,7 @@
     {
       "id": "object1",
       "kind": "Article",
-      "title": "МЕХП · Т. Куцир (2020) · ЕП 2566 · іл. 7 · с. 802",
+      "title": "Музей етнографії та художнього промислу · Т. Куцир (2020) · ЕП 2566 · іл. 7 · с. 802",
       "author": null,
       "year": null,
       "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf#page=6",

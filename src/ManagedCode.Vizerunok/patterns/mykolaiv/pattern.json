@@ -3,15 +3,11 @@
   "lat": 47.35694,
   "lon": 31.23778,
   "pen": "stitch",
-  "schemes": [
-    "Bands",
-    "Repeat"
-  ],
-  "schemeSources": [
-    "details",
-    "flowers"
-  ],
-  "layout": {},
+  "schemes": ["Bands", "Repeat"],
+  "schemeSources": ["details", "flowers"],
+  "layout": {
+
+  },
   "palettes": [
     {
       "ground": "#fbf8f1",
@@ -31,126 +27,84 @@
       "year": 1900,
       "en": "The white rushnyk is dated to the late 19th century. The shirts date from the early 20th century.",
       "uk": "Білий рушник датовано кінцем ХІХ століття. Сорочки датовано початком ХХ століття.",
-      "sources": [
-        "rushnyk",
-        "shirts"
-      ]
+      "sources": ["rushnyk", "shirts"]
     }
   },
   "title": {
     "en": "Shirts and a white rushnyk from Mykolaiv oblast",
     "uk": "Сорочки й білий рушник із Миколаївщини",
-    "sources": [
-      "shirts",
-      "rushnyk"
-    ]
+    "sources": ["shirts", "rushnyk"]
   },
   "label": {
     "en": "Mykolaiv area",
     "uk": "Миколаївщина",
-    "sources": [
-      "shirts"
-    ]
+    "sources": ["shirts"]
   },
   "region": {
     "en": "Steppe",
     "uk": "Степ",
-    "sources": [
-      "shirts"
-    ]
+    "sources": ["shirts"]
   },
   "oblast": {
     "en": "Mykolaiv",
     "uk": "Миколаївська",
-    "sources": [
-      "shirts",
-      "wiki"
-    ]
+    "sources": ["shirts", "wiki"]
   },
   "place": {
     "en": "Veselynove, Pidhorodnia station and the former Voznesensk povit, Mykolaiv oblast",
     "uk": "Веселинове, станція Підгородня та колишній Вознесенський повіт, Миколаївська область",
-    "sources": [
-      "shirts",
-      "rushnyk"
-    ]
+    "sources": ["shirts", "rushnyk"]
   },
   "craft": {
     "en": "Embroidery",
     "uk": "Вишивка",
-    "sources": [
-      "shirts",
-      "rushnyk"
-    ]
+    "sources": ["shirts", "rushnyk"]
   },
   "description": {
-    "en": "Red and black crosses, bells, oak leaves and flowers on white shirts. A white rushnyk has a band of openwork lozenges.",
-    "uk": "Червоно-чорні хрести, дзвіночки, дубове листя й квітки на білих сорочках. На білому рушнику смуга ажурних ромбів.",
-    "sources": [
-      "details",
-      "flowers",
-      "rushnyk"
-    ]
+    "en": "Oak leaves with acorns, bells, small crosses, roses and flowers on white shirts. A white rushnyk has a band of openwork lozenges.",
+    "uk": "Дубове листя з жолудями, дзвіночки, малі хрести, троянди й квітки на білих сорочках. На білому рушнику смуга ажурних ромбів.",
+    "sources": ["details", "flowers", "rushnyk"]
   },
   "technique": {
     "en": "The shirts have cross-stitch, cutwork and counted satin stitch. The rushnyk is worked with white homespun thread on homespun linen.",
     "uk": "На сорочках хрестик, вирізування й лічильна гладь. Рушник вишитий білою домашньою ниткою на домотканому полотні.",
-    "sources": [
-      "shirts",
-      "man",
-      "rushnyk"
-    ]
+    "sources": ["shirts", "man", "rushnyk"]
   },
   "usage": {
     "en": "Shirts, among them one for a man, and a rushnyk 220 × 50 cm.",
     "uk": "Сорочки, серед них одна чоловіча, та рушник 220 × 50 см.",
-    "sources": [
-      "shirts",
-      "man",
-      "rushnyk"
-    ]
+    "sources": ["shirts", "man", "rushnyk"]
   },
   "colors": {
     "en": "Red and black on white, light brown on the man’s shirt. The rushnyk is white on white. We darkened its ground so that the thread can be seen.",
     "uk": "Червоний і чорний на білому, світло-коричневий на чоловічій сорочці. Рушник білий по білому. Ми затемнили його тло, щоб було видно нитку.",
-    "sources": [
-      "details",
-      "man",
-      "rushnyk"
-    ]
+    "sources": ["details", "man", "rushnyk"]
   },
   "history": [
     {
       "year": null,
       "en": "The Pyrohiv museum shows shirts of the early 20th century from Veselynove and Pidhorodnia station. Some are of homespun linen, others of factory cloth.",
       "uk": "Музей у Пирогові показує сорочки початку ХХ століття з Веселинового та станції Підгородня. Одні з домотканого полотна, інші з фабричного.",
-      "sources": [
-        "shirts",
-        "man"
-      ]
+      "sources": ["shirts", "man"]
     },
     {
       "year": 2019,
       "en": "The white rushnyk of the late 19th century was found in Yuzhnoukrainsk. It comes from the former Voznesensk povit.",
       "uk": "Білий рушник кінця ХІХ століття знайшли в Южноукраїнську. Він походить із колишнього Вознесенського повіту.",
-      "sources": [
-        "rushnyk"
-      ]
+      "sources": ["rushnyk"]
     },
     {
       "year": null,
       "en": "Vases of flowers cross-stitched in two or three colours are found in central Odesa oblast. The researcher Viacheslav Kushnir points to many similar pieces in Mykolaiv oblast.",
       "uk": "У центрі Одещини трапляються вазони, вишиті хрестиком у два-три кольори. Дослідник В’ячеслав Кушнір указує на багато подібних виробів на Миколаївщині.",
-      "sources": [
-        "kushnir"
-      ]
+      "sources": ["kushnir"]
     }
   ],
   "sources": [
     {
       "id": "wiki",
       "kind": "Wikipedia",
-      "title": "Веселинове (Wikipedia)",
+      "title": "Веселинове",
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D1%81%D0%B5%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D0%B5",
@@ -162,7 +116,7 @@
     {
       "id": "shirts",
       "kind": "Museum",
-      "title": "НМНАПУ · Вишиваний оберіг · с. 28",
+      "title": "Музей народної архітектури та побуту України · «Вишиваний оберіг» · с. 28",
       "author": "Оксана Гордієць",
       "year": null,
       "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=28",
@@ -174,7 +128,7 @@
     {
       "id": "details",
       "kind": "Museum",
-      "title": "НМНАПУ · Вишиваний оберіг · с. 29",
+      "title": "Музей народної архітектури та побуту України · «Вишиваний оберіг» · с. 29",
       "author": "Оксана Гордієць",
       "year": null,
       "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=29",
@@ -186,7 +140,7 @@
     {
       "id": "flowers",
       "kind": "Museum",
-      "title": "НМНАПУ · Вишиваний оберіг · с. 30",
+      "title": "Музей народної архітектури та побуту України · «Вишиваний оберіг» · с. 30",
       "author": "Оксана Гордієць",
       "year": null,
       "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=30",
@@ -198,7 +152,7 @@
     {
       "id": "man",
       "kind": "Museum",
-      "title": "НМНАПУ · Вишиваний оберіг · с. 31",
+      "title": "Музей народної архітектури та побуту України · «Вишиваний оберіг» · с. 31",
       "author": "Оксана Гордієць",
       "year": null,
       "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=31",
@@ -210,7 +164,7 @@
     {
       "id": "mandetail",
       "kind": "Museum",
-      "title": "НМНАПУ · Вишиваний оберіг · с. 32",
+      "title": "Музей народної архітектури та побуту України · «Вишиваний оберіг» · с. 32",
       "author": "Оксана Гордієць",
       "year": null,
       "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=32",
@@ -222,7 +176,7 @@
     {
       "id": "rushnyk",
       "kind": "Museum",
-      "title": "museum-digital · Відкрита скриня · КВС1085",
+      "title": "Колекція «Відкрита скриня» · КВС1085",
       "author": null,
       "year": null,
       "url": "https://kyiv.ua.museum-digital.org/object/1588",

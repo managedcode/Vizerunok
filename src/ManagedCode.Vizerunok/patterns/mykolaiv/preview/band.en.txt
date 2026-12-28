@@ -8,7 +8,7 @@ You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
 Straight stem with slanting branches and curled hooks below them. Two brown stars with eight petals sit beside the stem.
 White lozenges in double lines with a small flower inside, and half flowers along the edges.
-Cross of double lines with a jagged half star in each quarter. Red and black quarters take turns.
+Rows of black oak leaves with red veins and pairs of red acorns. Borders of small flowers and a thin chain run between them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

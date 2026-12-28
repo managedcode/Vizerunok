@@ -6,9 +6,9 @@ Homespun silk with drawn threads, embroidery and handmade lace.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Large lozenge with a toothed dark edge and a small two-coloured lozenge at each corner.
-Yellow stripes crossing in a check, with a dark lozenge in each window.
-Winged dragon rearing up, with bared claws and a curling tongue.
+Lozenges with a thin wavy edge hold a flower and four round eyes. Chequered lozenges and tiny crosses stand between them.
+Thin yellow stripes cross in a check with dotted purple lines. Small lozenges sit in the windows.
+Winged dragons rear up with bared claws and a curling tongue. A small lozenge lies at their feet.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

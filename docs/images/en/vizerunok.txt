@@ -94,12 +94,12 @@ The caption lists nyzynka, counted satin stitch and shtapivka for the shirt.
 Each historical school gets a score based on its key and the name. The highest score wins.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
 Centre of the shirtfront: nine small lozenges inside a large one, paired hooks around it and black toothed lines along the edges.
-Cuff border: triangles between slanting combs, mirrored on both sides of a black toothed line.
+Rows of the cuff: triangles between slanting combs, a black toothed line and small red lozenges with grey crosses.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #fffaf2, the main colours are #ae142f and #191621, with #a89a86 for accents and #191621 for outlines.
 Traditional palette · Red and black on white. Part of the embroidery is white on white. Our drawings show it in warm grey.
-Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.495.
+Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.292.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kharkiv'

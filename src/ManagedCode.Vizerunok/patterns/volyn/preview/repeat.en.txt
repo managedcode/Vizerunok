@@ -6,7 +6,7 @@ Weaving and counted running and filling stitches decorated shirts. Cross-stitch 
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Red flowers and black four-part figures alternate over the shirt front. Pairs of red stitches join the flowers aslant.
+Red flowers and black four-part figures alternate over the shirt front. Small crosses of red and black stitches stand between them.
 The collar of the same shirt. Slanting lines of black and red stitches alternate with chains of small red squares under a toothed edge.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.

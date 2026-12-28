@@ -4,62 +4,103 @@
   "title": {
     "en": "Lemko pysanka",
     "uk": "Лемківська писанка",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "label": {
     "uk": "Лемки",
     "en": "Lemko",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "craft": {
     "en": "Wax resist",
     "uk": "Писанкарство",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "region": {
     "en": "Lemko region",
     "uk": "Лемківщина",
-    "sources": ["s1", "s2"]
+    "sources": [
+      "s1",
+      "s2"
+    ]
   },
   "oblast": {
     "en": "Historical Lemko region, now Poland",
     "uk": "Історична Лемківщина, нині Польща",
-    "sources": ["paper", "object1", "object2"]
+    "sources": [
+      "paper",
+      "object1",
+      "object2"
+    ]
   },
   "place": {
     "en": "Historical Lemko region. The pin-drawn eggs here come from Chornoriky and Lukavytsia in present-day Poland.",
     "uk": "Історична Лемківщина. Шпилькові зразки походять із Чорнорік та Лукавиці в сучасній Польщі.",
-    "sources": ["paper", "object1", "object2"]
+    "sources": [
+      "paper",
+      "object1",
+      "object2"
+    ]
   },
   "lat": 48.9,
   "lon": 22.5,
   "description": {
-    "en": "A pin leaves a widening drop of wax.",
-    "uk": "Шпилька залишає воскову краплю з видовженим кінчиком.",
-    "sources": ["paper"]
+    "en": "White drops with thin tails gather into suns, flowers, fans and twigs.",
+    "uk": "Білі краплі з тонкими хвостиками складаються в сонця, квіти, віяла й гілки.",
+    "sources": [
+      "paper",
+      "object1",
+      "object2",
+      "object3",
+      "object4"
+    ]
   },
   "history": [
     {
       "year": null,
-      "en": "The museum dates the Chornoriky examples to 1913 and the Lukavytsia example to 1928.",
-      "uk": "Музей датує зразки з Чорнорік 1913 роком, а з Лукавиці — 1928-м.",
-      "sources": ["object1", "object2", "object3"]
+      "en": "The museum dates the Chornoriky examples to 1913 and the two from Lukavytsia to 1928.",
+      "uk": "Музей датує зразки з Чорнорік 1913 роком, а два з Лукавиці — 1928-м.",
+      "sources": [
+        "object1",
+        "object2",
+        "object3",
+        "object4"
+      ]
     }
   ],
   "technique": {
     "en": "A pin draws short drops of wax before dyeing. This technique also occurs in the Boiko and Sian regions.",
     "uk": "Перед фарбуванням шпилькою наносять короткі воскові краплі. Так писали також на Бойківщині й Надсянні.",
-    "sources": ["paper"]
+    "sources": [
+      "paper"
+    ]
   },
   "usage": {
-    "en": "A pin draws drops of wax into petals on the eggshell.",
-    "uk": "Шпилькою витягують краплі воску в пелюстки на шкаралупі.",
-    "sources": ["s1", "s2"]
+    "en": "A pin draws drops of wax into petals, rays and needles on the eggshell.",
+    "uk": "Шпилькою витягують краплі воску в пелюстки, промені й хвоїнки на шкаралупі.",
+    "sources": [
+      "s1",
+      "s2",
+      "object4"
+    ]
   },
   "colors": {
     "en": "On pin-drawn museum eggs of 1913–1928 the ground is usually onion-skin brown. Red, violet and mustard occur, black rarely.",
     "uk": "На музейних шпилькових писанках 1913–1928 років тло здебільшого цибулясте чи брунатне. Трапляється червоне, фіолетове, гірчичне, зрідка чорне.",
-    "sources": ["paper", "object1", "object2"]
+    "sources": [
+      "paper",
+      "object1",
+      "object2"
+    ]
   },
   "pen": "wax",
   "palettes": [
@@ -78,13 +119,25 @@
       "line": "#fff1cf"
     }
   ],
-  "schemeSources": ["paper", "object1"],
-  "schemes": ["Radial"],
+  "schemeSources": [
+    "paper",
+    "object1"
+  ],
+  "schemes": [
+    "Radial"
+  ],
   "layout": {
-    "central": [0, 1, 2],
+    "central": [
+      0,
+      1,
+      2
+    ],
     "side": true,
     "focus": {
-      "Radial": [0, 1]
+      "Radial": [
+        0,
+        1
+      ]
     }
   },
   "acceptance": {
@@ -97,13 +150,17 @@
       "year": 1911,
       "en": "A Lemko egg from Storozhi Velyki was made with a stylus in 1911. Pin work from Chornoriky is dated 1913.",
       "uk": "Лемківська писанка зі Сторожів Великих 1911 року виконана писачком. Шпилькові зразки з Чорнорік датовано 1913 роком.",
-      "sources": ["stylus", "object1", "paper"]
+      "sources": [
+        "stylus",
+        "object1",
+        "paper"
+      ]
     }
   },
   "sources": [
     {
       "id": "s1",
-      "title": "Лемківська писанка: просто, швидко і стильно (Ukrinform)",
+      "title": "Лемківська писанка: просто, швидко і стильно (Укрінформ)",
       "author": null,
       "year": null,
       "kind": "News",
@@ -152,7 +209,7 @@
     {
       "id": "object1",
       "kind": "Museum",
-      "title": "МЕХП НАН України · Lviv · ЕП 59145",
+      "title": "Музей етнографії та художнього промислу, Львів · ЕП 59145",
       "author": null,
       "year": null,
       "url": "https://www.pysanka.org.ua/pysanka/p-001.html",
@@ -164,7 +221,7 @@
     {
       "id": "object2",
       "kind": "Museum",
-      "title": "МЕХП НАН України · Lviv · ЕП 59173",
+      "title": "Музей етнографії та художнього промислу, Львів · ЕП 59173",
       "author": null,
       "year": null,
       "url": "https://www.pysanka.org.ua/pysanka/p-003.html",
@@ -176,7 +233,7 @@
     {
       "id": "object3",
       "kind": "Museum",
-      "title": "МЕХП НАН України · Lviv · ЕП 59157",
+      "title": "Музей етнографії та художнього промислу, Львів · ЕП 59157",
       "author": null,
       "year": null,
       "url": "https://www.pysanka.org.ua/pysanka/p-132.html",
@@ -188,13 +245,25 @@
     {
       "id": "wiki",
       "kind": "Wikipedia",
-      "title": "Лемківщина (Wikipedia)",
+      "title": "Лемківщина",
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BC%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0",
       "supports": {
         "en": "Further reading",
         "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "object4",
+      "kind": "Museum",
+      "title": "Музей етнографії та художнього промислу, Львів · ЕП 59172",
+      "author": null,
+      "year": null,
+      "url": "https://www.pysanka.org.ua/pysanka/p-002.html",
+      "supports": {
+        "en": "Pysanka, twig of drops",
+        "uk": "Писанка, гілка з крапель"
       }
     }
   ]

@@ -5,7 +5,9 @@
   "pen": "stitch",
   "schemes": ["Bands", "Repeat"],
   "schemeSources": ["item", "detail"],
-  "layout": {},
+  "layout": {
+
+  },
   "palettes": [
     {
       "ground": "#fffaf2",
@@ -59,8 +61,8 @@
     "sources": ["item"]
   },
   "description": {
-    "en": "A fine chain of diamonds joins two rows of roses.",
-    "uk": "Тонкий ланцюжок ромбів поєднує два ряди троянд.",
+    "en": "Rows of red roses with black leaves, small flowers and a net of thin lozenges on white sleeves.",
+    "uk": "Ряди червоних троянд із чорним листям, дрібні квітки й сітка тонких ромбів на білих рукавах.",
     "sources": ["item", "detail"]
   },
   "technique": {
@@ -90,7 +92,7 @@
     {
       "id": "wiki",
       "kind": "Wikipedia",
-      "title": "Українська вишивка (Wikipedia)",
+      "title": "Українська вишивка",
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0",
@@ -102,7 +104,7 @@
     {
       "id": "item",
       "kind": "Museum",
-      "title": "НМНАПУ · Вишиваний оберіг · с. 18",
+      "title": "Музей народної архітектури та побуту України · «Вишиваний оберіг» · с. 18",
       "author": "Оксана Гордієць",
       "year": null,
       "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=18",
@@ -114,7 +116,7 @@
     {
       "id": "detail",
       "kind": "Museum",
-      "title": "НМНАПУ · Вишиваний оберіг · с. 19",
+      "title": "Музей народної архітектури та побуту України · «Вишиваний оберіг» · с. 19",
       "author": "Оксана Гордієць",
       "year": null,
       "url": "https://www.pyrohiv.com/upload/product/1737590400/file_6792507e74b95.pdf#page=19",

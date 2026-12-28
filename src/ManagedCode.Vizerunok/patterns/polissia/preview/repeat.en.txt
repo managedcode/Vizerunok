@@ -6,14 +6,14 @@ In zavolikannia, the embroiderer counts the threads of the linen and draws a red
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
-Rhombuses with a white stem inside fill a band between two blue threads. A plaited zigzag runs below.
-Red double lines weave into a net of rhombuses with combs and little crosses inside. Black lines close the band.
+Red rhombuses with a white stem and white veins lie between two light blue threads. Below runs a chain of small open rhombuses.
+Red double lines cross in a net. Its rhombuses hold small stars and toothed rings, and a chain of tiny rhombuses runs below between black lines.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
 On #ffffff, the main colours are #b21026 and #171512, with #7f93c9 for accents and #171512 for outlines.
 Traditional palette · Red on white, with thin black or light blue lines.
-Colour check in five views passed. Minimum contrast 5.90∶1, minimum OKLab distance 0.203.
+Colour check in five views passed. Minimum contrast 5.90∶1, minimum OKLab distance 0.193.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school polissia --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

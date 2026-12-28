@@ -137,25 +137,25 @@
     {
       "id": "object1",
       "kind": "Book",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-16415",
+      "title": "Музей Івана Гончара · КН-16415",
       "author": null,
       "year": null,
       "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_16415.pdf",
       "supports": {
-        "en": "Woman’s shirt from Kysorychi: charts of shoulder, sleeve and collar, pp. 8–17",
-        "uk": "Жіноча сорочка з Кисоричів: схеми уставки, рукава й коміра, с. 8–17"
+        "en": "Woman’s shirt from Kysorychi: photograph, p. 3, shoulder, sleeve and collar, pp. 8–17",
+        "uk": "Жіноча сорочка з Кисоричів: світлина, с. 3, уставка, рукав і комір, с. 8–17"
       }
     },
     {
       "id": "object2",
       "kind": "Book",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-21988",
+      "title": "Музей Івана Гончара · КН-21988",
       "author": null,
       "year": null,
       "url": "https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_21988.pdf",
       "supports": {
-        "en": "Man’s shirt from Hlynne: charts of chest, cuff, sleeve and hem, pp. 9–17",
-        "uk": "Чоловіча сорочка з Глинного: схеми манишки, манжета, рукава й подолу, с. 9–17"
+        "en": "Man’s shirt from Hlynne: photograph, p. 3, chest, cuff, sleeve and hem, pp. 9–17",
+        "uk": "Чоловіча сорочка з Глинного: світлина, с. 3, манишка, манжет, рукав і поділ, с. 9–17"
       }
     }
   ]

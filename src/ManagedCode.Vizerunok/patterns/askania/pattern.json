@@ -13,11 +13,11 @@
   },
   "palettes": [
     {
-      "ground": "#ffca1f",
-      "main": "#c5001f",
-      "second": "#3a869f",
+      "ground": "#e5b857",
+      "main": "#a81f1c",
+      "second": "#3c7683",
       "accent": "#fffaf0",
-      "line": "#152a4a"
+      "line": "#1b2a45"
     }
   ],
   "acceptance": {
@@ -71,13 +71,13 @@
     "sources": ["tulip"]
   },
   "description": {
-    "en": "Red tulips with blue-grey leaves on bright yellow, and feather grass bent by the wind.",
-    "uk": "Червоні тюльпани із сизим листям на яскраво-жовтому й ковила, яку хилить вітер.",
+    "en": "Red tulips with blue-grey veined leaves and thin feather grass on ochre yellow.",
+    "uk": "Червоні тюльпани із сизим листям у прожилках і тонка ковила на вохристо-жовтому.",
     "sources": ["tulip", "stipa"]
   },
   "technique": {
-    "en": "Large flat shapes. A thin gap of the ground separates the petals.",
-    "uk": "Великі пласкі форми. Пелюстки розділяє тонкий просвіт тла.",
+    "en": "Petals and leaves carry fine strokes in the colour of the ground. The grass is drawn in thin curved lines with short hairs.",
+    "uk": "На пелюстках і листках тонкі риски кольору тла. Ковилу намальовано тонкими вигнутими лініями з короткими волосками.",
     "sources": ["tulip"]
   },
   "usage": {
@@ -86,8 +86,8 @@
     "sources": ["tulip"]
   },
   "colors": {
-    "en": "Red flowers, blue-grey leaves and white grass come from the plants. The yellow ground and dark blue are our choice.",
-    "uk": "Червоні квіти, сизе листя й біла ковила взяті від рослин. Жовте тло й темно-синій ми вибрали самі.",
+    "en": "Red flowers, blue-grey leaves and white grass come from the plants. The ochre ground and dark blue are our choice.",
+    "uk": "Червоні квіти, сизе листя й біла ковила взяті від рослин. Вохристе тло й темно-синій ми вибрали самі.",
     "sources": ["tulip", "stipa"]
   },
   "history": [
@@ -150,7 +150,7 @@
     {
       "id": "wiki",
       "kind": "Wikipedia",
-      "title": "Тюльпан Шренка (Wikipedia)",
+      "title": "Тюльпан Шренка",
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD_%D0%A8%D1%80%D0%B5%D0%BD%D0%BA%D0%B0",

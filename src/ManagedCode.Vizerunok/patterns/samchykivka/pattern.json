@@ -13,11 +13,11 @@
   },
   "palettes": [
     {
-      "ground": "#ffffff",
-      "main": "#dd1225",
-      "second": "#044cc0",
-      "accent": "#ffc61a",
-      "line": "#35a863"
+      "ground": "#fdf8ec",
+      "main": "#bf2620",
+      "second": "#1d3f7d",
+      "accent": "#e8ae30",
+      "line": "#4c9560"
     }
   ],
   "acceptance": {
@@ -71,13 +71,13 @@
     "sources": ["pravda"]
   },
   "description": {
-    "en": "Broad lobed flowers with yellow tongues of flame inside, green leaves, a thick wave and rows of pointed petals on white.",
-    "uk": "Великі лапаті квіти з жовтими язиками всередині, зелене листя, товста хвиля й ряди гострих пелюсток на білому.",
+    "en": "Layered flowers with yellow tongues of flame, a bush in a pot, a wave with berries, rowan and rows of pointed petals on warm white.",
+    "uk": "Квіти в кілька шарів із жовтими язиками, кущ у вазоні, хвиля з ягодами, горобина й ряди гострих пелюсток на теплому білому.",
     "sources": ["plate", "pravda"]
   },
   "technique": {
-    "en": "Flat colour without dark outlines. Forms are built of whole petals and dots.",
-    "uk": "Пласкі плями без темного контуру. Форми складено із цілих пелюсток і крапок.",
+    "en": "Flat colour without dark outlines. Petals lie in layers, with fine strokes, veins and dots on top.",
+    "uk": "Пласкі плями без темного контуру. Пелюстки лежать шарами, поверх них тонкі риски, прожилки й крапки.",
     "sources": ["samborska"]
   },
   "usage": {
@@ -86,8 +86,8 @@
     "sources": ["ukrinform"]
   },
   "colors": {
-    "en": "Red, blue, yellow and green on white, the main colours of the painting.",
-    "uk": "Червоний, синій, жовтий і зелений на білому, основні кольори розпису.",
+    "en": "Red, blue, yellow and green on white are the main colours of the painting. We made them calmer and the white warmer.",
+    "uk": "Червоний, синій, жовтий і зелений на білому є основними кольорами розпису. Ми взяли спокійніші відтінки й тепліший білий.",
     "sources": ["pravda", "samborska"]
   },
   "history": [
@@ -156,7 +156,7 @@
     {
       "id": "village",
       "kind": "Wikipedia",
-      "title": "Самчики (Wikipedia)",
+      "title": "Самчики",
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D0%B8",
@@ -180,7 +180,7 @@
     {
       "id": "wiki",
       "kind": "Wikipedia",
-      "title": "Самчиківський розпис (Wikipedia)",
+      "title": "Самчиківський розпис",
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81",

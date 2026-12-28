@@ -215,7 +215,7 @@
   "sources": [
     {
       "id": "s1",
-      "title": "Опішнянська кераміка (Wikipedia)",
+      "title": "Опішнянська кераміка",
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -227,7 +227,7 @@
     },
     {
       "id": "s2",
-      "title": "Opishnia decorative ceramics (Wikipedia)",
+      "title": "Opishnia decorative ceramics",
       "author": null,
       "year": null,
       "kind": "Wikipedia",
@@ -252,7 +252,7 @@
     {
       "id": "object1",
       "kind": "Museum",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-15556",
+      "title": "Музей Івана Гончара · КН-15556",
       "author": null,
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/1534",
@@ -264,7 +264,7 @@
     {
       "id": "object2",
       "kind": "Museum",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-2281",
+      "title": "Музей Івана Гончара · КН-2281",
       "author": null,
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/2264",

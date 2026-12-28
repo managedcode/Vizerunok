@@ -6,14 +6,13 @@ Metalworkers ornament the two plates of a clasp by chasing or cutting openwork i
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Ruzha (rosette). The museum describes a six-armed rosette. Our version has eight rays.
+Ruzha (rosette). A rosette with six pointed arms inside a ring of twisted wire. Little horseshoes stand round the edge.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #17131b, the main colours are #ffca43 and #b1742d, with #fff1a6 for accents and #f8cf64 for outlines.
-Lightness adjusted for visibility #ffd66b → #f8cf64.
+On #17131b, the main colours are #ffca43 and #b1742d, with #fff1a6 for accents and #ffd66b for outlines.
 Traditional palette · Brass, later also nickel silver.
-Colour check in five views passed. Minimum contrast 11.05∶1, minimum OKLab distance 0.086.
+Colour check in five views passed. Minimum contrast 11.05∶1, minimum OKLab distance 0.093.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school mosiazh --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

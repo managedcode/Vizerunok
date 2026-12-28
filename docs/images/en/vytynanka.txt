@@ -6,12 +6,12 @@ Paper is folded in two, four or eight and cut with scissors or a knife, so the p
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Ptashky (birds). Birds, alone or on the branches of a tree.
+Ptashky (birds). Two birds with fan tails face each other under a large flower. Fine cuts show the feathers, the wings and the veins of the leaves.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #ffc72e, the main colours are #15100f and #15100f, with #d9102b for accents and #15100f for outlines.
 Traditional palette · Cutouts may be monochrome or combine several colours of paper.
-Colour check in five views passed. Minimum contrast 11.08∶1, minimum OKLab distance 0.664.
+Colour check in five views passed. Minimum contrast 11.08∶1, minimum OKLab distance 0.271.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school vytynanka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

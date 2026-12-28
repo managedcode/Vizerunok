@@ -34,8 +34,8 @@
   "lat": 49.09,
   "lon": 25.18,
   "description": {
-    "en": "The lower edge of the wide collar can end in loops or fringe.",
-    "uk": "Нижній край широкого коміра можуть завершувати петельки або торочки.",
+    "en": "A wide curved collar of small multicoloured beads, with red standing out. Its lower edge ends in loops or fringe.",
+    "uk": "Широкий заокруглений комір із дрібного різнобарвного бісеру, серед якого вирізняється червоний. Нижній край завершують петельки або торочки.",
     "sources": ["early", "s2"]
   },
   "history": [
@@ -155,7 +155,7 @@
     {
       "id": "wiki",
       "kind": "Wikipedia",
-      "title": "Ґердан (Wikipedia)",
+      "title": "Ґердан",
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D2%90%D0%B5%D1%80%D0%B4%D0%B0%D0%BD",

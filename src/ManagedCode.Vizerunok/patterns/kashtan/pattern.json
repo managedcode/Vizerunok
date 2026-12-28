@@ -16,11 +16,11 @@
   },
   "palettes": [
     {
-      "ground": "#1a38c4",
-      "main": "#5fcb4a",
-      "second": "#ffffff",
-      "accent": "#ffdc6b",
-      "line": "#d5381f"
+      "ground": "#1b3557",
+      "main": "#7dac61",
+      "second": "#fbf5e6",
+      "accent": "#ecbc4e",
+      "line": "#c0502f"
     }
   ],
   "acceptance": {
@@ -74,13 +74,13 @@
     "sources": ["telegraf"]
   },
   "description": {
-    "en": "Light green leaves, white flowers with yellow and red spots and a glossy nut on cobalt blue.",
-    "uk": "Світло-зелене листя, білі квіти з жовтими й червоними плямами та блискучий каштан на кобальтовому.",
+    "en": "Green veined leaves, candles of small white flowers with yellow and red spots and a nut in an open spiny shell on deep blue.",
+    "uk": "Зелене листя в прожилках, свічки дрібного білого цвіту з жовтими й червоними плямами та каштан у розкритій колючій коробочці на темно-синьому.",
     "sources": ["uconn"]
   },
   "technique": {
-    "en": "Large flat leaflets and petals, separated by a thin gap of the ground.",
-    "uk": "Великі пласкі листочки й пелюстки, розділені тонким просвітом тла.",
+    "en": "Built of petals, thin stems, veins and dots. The ground shows through between them as a fine line.",
+    "uk": "Складено з пелюсток, тонких стебел, прожилок і крапок. Тло просвічує між ними тонкою лінією.",
     "sources": ["uconn"]
   },
   "usage": {
@@ -89,8 +89,8 @@
     "sources": ["telegraf"]
   },
   "colors": {
-    "en": "White petals with yellow and red spots and green leaves come from the tree. The cobalt ground is our choice.",
-    "uk": "Білі пелюстки з жовтими й червоними плямами та зелене листя взяті від дерева. Кобальтове тло ми вибрали самі.",
+    "en": "White petals with yellow and red spots and green leaves come from the tree. The deep blue ground is our choice.",
+    "uk": "Білі пелюстки з жовтими й червоними плямами та зелене листя взяті від дерева. Темно-синє тло ми вибрали самі.",
     "sources": ["uconn"]
   },
   "history": [
@@ -141,7 +141,7 @@
     {
       "id": "wiki",
       "kind": "Wikipedia",
-      "title": "Гіркокаштан звичайний (Wikipedia)",
+      "title": "Гіркокаштан звичайний",
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D1%80%D0%BA%D0%BE%D0%BA%D0%B0%D1%88%D1%82%D0%B0%D0%BD_%D0%B7%D0%B2%D0%B8%D1%87%D0%B0%D0%B9%D0%BD%D0%B8%D0%B9",

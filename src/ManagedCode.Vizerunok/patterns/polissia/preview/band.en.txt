@@ -6,9 +6,9 @@ In zavolikannia, the embroiderer counts the threads of the linen and draws a red
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-Rhombuses with a white stem inside fill a band between two blue threads. A plaited zigzag runs below.
-Red double lines weave into a net of rhombuses with combs and little crosses inside. Black lines close the band.
-A large openwork rhombus with toothed edges alternates with a small cross-shaped figure ringed by four rhombuses.
+Red rhombuses with a white stem and white veins lie between two light blue threads. Below runs a chain of small open rhombuses.
+Red double lines cross in a net. Its rhombuses hold small stars and toothed rings, and a chain of tiny rhombuses runs below between black lines.
+A red rhombus with toothed edges and smaller rhombuses inside. Between such rhombuses stand little stars with four twigs and four small rhombuses around them.
 
 The style is natural, with roundness 0 and calm 0. The palette is traditional.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.

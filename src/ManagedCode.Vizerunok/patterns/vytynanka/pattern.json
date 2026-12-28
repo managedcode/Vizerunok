@@ -4,68 +4,103 @@
   "title": {
     "en": "Vytynanka paper cutting",
     "uk": "Витинанка",
-    "sources": ["esu", "s2"]
+    "sources": [
+      "esu",
+      "s2"
+    ]
   },
   "label": {
     "en": "Paper cutting",
     "uk": "Витинанка",
-    "sources": ["esu"]
+    "sources": [
+      "esu"
+    ]
   },
   "craft": {
     "en": "Paper cutting",
     "uk": "Витинання",
-    "sources": ["esu", "s2"]
+    "sources": [
+      "esu",
+      "s2"
+    ]
   },
   "region": {
     "en": "Ukraine, including Podillia",
     "uk": "Україна, зокрема Поділля",
-    "sources": ["esu", "early"]
+    "sources": [
+      "esu",
+      "early"
+    ]
   },
   "oblast": {
     "en": "Ternopil and other oblasts",
     "uk": "Тернопільська та інші області",
-    "sources": ["paper", "early"]
+    "sources": [
+      "paper",
+      "early"
+    ]
   },
   "place": {
     "en": "Across Ukraine. Podillia became a leading centre in the 1920s and 1930s.",
     "uk": "По всій Україні. У 1920–1930-х роках провідним осередком стало Поділля.",
-    "sources": ["esu", "s1"]
+    "sources": [
+      "esu",
+      "s1"
+    ]
   },
   "lat": 49.06,
   "lon": 25.39,
   "description": {
-    "en": "Paper cutouts brightened windows and stoves.",
-    "uk": "Паперовими витинанками прикрашали і вікна, і печі.",
-    "sources": ["esu", "s2"]
+    "en": "Birds, trees, vases and rosettes with fine cuts along the feathers and veins brightened windows and stoves.",
+    "uk": "Пташки, дерева, вазони й розетки з тонкими прорізами вздовж пір’я та жилок прикрашали і вікна, і печі.",
+    "sources": [
+      "esu",
+      "s2"
+    ]
   },
   "history": [
     {
       "year": null,
       "en": "Village families decorated their homes with paper cutouts in the 19th century.",
       "uk": "У ХІХ столітті сільські оселі прикрашали витинанками.",
-      "sources": ["esu", "early"]
+      "sources": [
+        "esu",
+        "early"
+      ]
     },
     {
       "year": null,
       "en": "Shukhevych exhibited cutouts in Kolomyia in 1912. The National Museum in Lviv preserves examples from the Buchach area.",
       "uk": "У 1912 році Шухевич показав витинанки в Коломиї. Національний музей у Львові зберігає зразки з Бучаччини.",
-      "sources": ["paper", "esu"]
+      "sources": [
+        "paper",
+        "esu"
+      ]
     }
   ],
   "technique": {
     "en": "Paper is folded in two, four or eight and cut with scissors or a knife, so the pattern comes out symmetrical when it is opened.",
     "uk": "Папір складають удвоє, вчетверо або ввосьмеро й вирізають ножицями чи ножем, тому після розгортання візерунок виходить симетричним.",
-    "sources": ["esu", "s2"]
+    "sources": [
+      "esu",
+      "s2"
+    ]
   },
   "usage": {
     "en": "Paper cutouts brightened walls, windows, beams and stoves.",
     "uk": "Паперовими витинанками прикрашали стіни, вікна, сволоки та печі.",
-    "sources": ["esu", "s2"]
+    "sources": [
+      "esu",
+      "s2"
+    ]
   },
   "colors": {
     "en": "Cutouts may be monochrome or combine several colours of paper.",
     "uk": "Витинанки бувають одноколірні та з паперу кількох барв.",
-    "sources": ["esu", "s2"]
+    "sources": [
+      "esu",
+      "s2"
+    ]
   },
   "pen": "cut",
   "palettes": [
@@ -98,13 +133,23 @@
       "line": "#15100f"
     }
   ],
-  "schemeSources": ["esu", "s2"],
-  "schemes": ["Axis"],
+  "schemeSources": [
+    "esu",
+    "s2"
+  ],
+  "schemes": [
+    "Axis"
+  ],
   "layout": {
-    "central": [2],
+    "central": [
+      2
+    ],
     "side": true,
     "focus": {
-      "Axis": [1, 2]
+      "Axis": [
+        1,
+        2
+      ]
     },
     "pairs": true,
     "pairFirst": true
@@ -119,7 +164,9 @@
       "year": 1887,
       "en": "Paper cutouts from western Podillia were shown in Ternopil in 1887.",
       "uk": "Західноподільські витинанки експонували в Тернополі 1887 року.",
-      "sources": ["early"]
+      "sources": [
+        "early"
+      ]
     }
   },
   "naturalPalettes": [
@@ -178,7 +225,7 @@
   "sources": [
     {
       "id": "s1",
-      "title": "Витинанка (Wikipedia)",
+      "title": "Витинанка",
       "author": null,
       "year": null,
       "kind": "Wikipedia",

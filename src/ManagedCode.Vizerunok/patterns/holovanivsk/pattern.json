@@ -5,7 +5,9 @@
   "pen": "stitch",
   "schemes": ["Bands", "Repeat"],
   "schemeSources": ["item"],
-  "layout": {},
+  "layout": {
+
+  },
   "palettes": [
     {
       "ground": "#fffaf2",
@@ -59,8 +61,8 @@
     "sources": ["item"]
   },
   "description": {
-    "en": "Long-tailed birds perch over a band of flowers.",
-    "uk": "Над смугою квітів сидять довгохвості птахи.",
+    "en": "Long-tailed birds walk over roses and leaves. Small birds, buds and berries stand between them.",
+    "uk": "Довгохвості птахи йдуть над трояндами й листям. Між ними стоять маленькі пташки, пуп’янки та ягоди.",
     "sources": ["item"]
   },
   "technique": {
@@ -90,7 +92,7 @@
     {
       "id": "wiki",
       "kind": "Wikipedia",
-      "title": "Українська вишивка (Wikipedia)",
+      "title": "Українська вишивка",
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0",

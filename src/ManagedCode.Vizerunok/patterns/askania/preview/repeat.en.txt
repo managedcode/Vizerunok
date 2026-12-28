@@ -4,17 +4,17 @@ Designed by Vizerunok in 2026.
 Inspiration — Grows from two plants of the Askania-Nova steppe: Schrenk’s tulip and feather grass.
 
 Friedrich Falz-Fein set aside a private reserve in the virgin steppe. The Red Book of Ukraine lists Schrenk’s tulip and Ukrainian feather grass. Both are protected in Askania-Nova. Vizerunok drew this ornament. It is not a historical pattern of the area.
-Large flat shapes. A thin gap of the ground separates the petals.
+Petals and leaves carry fine strokes in the colour of the ground. The grass is drawn in thin curved lines with short hairs.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a repeating grid of 4 × 4 cells with straight rows.
-Open tulip from above, six petals around a yellow and dark blue star.
+An open tulip from above, with six veined petals and a white and dark blue star, and small tulips at the corners.
 
 The style is natural, with roundness 0 and calm 0. The palette is the designer’s own.
 Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
-On #ffca1f, the main colours are #c5001f and #3a869f, with #fffaf0 for accents and #152a4a for outlines.
-Designer’s palette · Red flowers, blue-grey leaves and white grass come from the plants. The yellow ground and dark blue are our choice.
-Colour check in five views passed. Minimum contrast 3.17∶1, minimum OKLab distance 0.096.
+On #e5b857, the main colours are #a81f1c and #3c7683, with #fffaf0 for accents and #1b2a45 for outlines.
+Designer’s palette · Red flowers, blue-grey leaves and white grass come from the plants. The ochre ground and dark blue are our choice.
+Colour check in five views passed. Minimum contrast 3.52∶1, minimum OKLab distance 0.083.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school askania --scheme repeat --grid 4 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'

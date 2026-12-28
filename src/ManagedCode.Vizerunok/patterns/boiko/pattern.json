@@ -34,8 +34,8 @@
   "lat": 49.2,
   "lon": 23.0,
   "description": {
-    "en": "The embroidery leaves some of the sleeve bare.",
-    "uk": "Між узорами на рукавах залишали чисте полотно.",
+    "en": "Red, blue and black figures lie over the small pleats of the sleeve, and plain linen shows between them.",
+    "uk": "Червоні, сині й чорні узори лежать поверх дрібних складок рукава, а між ними лишається чисте полотно.",
     "sources": ["s1", "s2"]
   },
   "history": [
@@ -123,7 +123,7 @@
   "sources": [
     {
       "id": "s1",
-      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, interview with Tetiana Kutsyr)",
+      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами (ZAXID.NET, інтерв’ю з Тетяною Куцир)",
       "author": null,
       "year": null,
       "kind": "News",
@@ -172,7 +172,7 @@
     {
       "id": "object3",
       "kind": "Museum",
-      "title": "Музей Івана Гончара · Ivan Honchar Museum · КН-14819",
+      "title": "Музей Івана Гончара · КН-14819",
       "author": null,
       "year": null,
       "url": "https://honchar.org.ua/collections/detail/3297",
@@ -184,7 +184,7 @@
     {
       "id": "wiki",
       "kind": "Wikipedia",
-      "title": "Бойки (Wikipedia)",
+      "title": "Бойки",
       "author": null,
       "year": null,
       "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9%D0%BA%D0%B8",

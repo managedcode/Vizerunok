@@ -6,7 +6,7 @@ Cross-stitch with small changes of colour inside the blooms.
 
 You chose the school. The name determines the details of the design.
 The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
-Four red-hearted black leaves around a red centre, with thin leaves between them.
+Bouquets with a round red flower, three buds and curled black leaves between thin chains of loops.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #fffaf2, the main colours are #ae142f and #191621, with #ae142f for accents and #191621 for outlines.
