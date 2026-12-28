@@ -1,0 +1,231 @@
+{
+  "key": "adamivka-batsutsa",
+  "lat": 49.1122,
+  "lon": 27.064,
+  "pen": "brush",
+  "schemes": [
+    "Repeat",
+    "Bands"
+  ],
+  "schemeSources": [
+    "motyl"
+  ],
+  "palettes": [
+    {
+      "ground": "#d58d60",
+      "main": "#66322a",
+      "second": "#87473a",
+      "accent": "#66322a",
+      "line": "#66322a"
+    },
+    {
+      "ground": "#c8794c",
+      "main": "#4f231d",
+      "second": "#6f372c",
+      "accent": "#4f231d",
+      "line": "#4f231d"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "pottery",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1913,
+      "en": "In 1913 a museum in Saint Petersburg bought twenty-one pieces of clay ware by the potter Batsutsa in a Ukrainian bookshop, collection 2767. A painted pot of his in Lviv is dated to the early 20th century.",
+      "uk": "1913 року музей у Петербурзі придбав в українській книгарні двадцять один глиняний виріб гончара Бацуци, колекція 2767. Його мальований горщик у Львові датовано початком ХХ століття.",
+      "sources": [
+        "rem",
+        "motyl"
+      ]
+    }
+  },
+  "title": {
+    "en": "Painted pots of Adamivka",
+    "uk": "Мальовані горщики Адамівки",
+    "sources": [
+      "motyl",
+      "arts"
+    ]
+  },
+  "label": {
+    "en": "Adamivka",
+    "uk": "Адамівка",
+    "sources": [
+      "esu"
+    ]
+  },
+  "craft": {
+    "en": "Painted unglazed pottery",
+    "uk": "Мальований неполив’яний посуд",
+    "sources": [
+      "motyl",
+      "arts"
+    ]
+  },
+  "region": {
+    "en": "Podillia",
+    "uk": "Поділля",
+    "sources": [
+      "motyl",
+      "arts"
+    ]
+  },
+  "oblast": {
+    "en": "Khmelnytskyi",
+    "uk": "Хмельницька",
+    "sources": [
+      "esu",
+      "arts"
+    ]
+  },
+  "place": {
+    "en": "Adamivka near Zinkiv, Khmelnytskyi oblast",
+    "uk": "Адамівка біля Зінькова, Хмельницька область",
+    "sources": [
+      "esu",
+      "prusevych"
+    ]
+  },
+  "description": {
+    "en": "Brown figures cover the whole red pot. People in hats greet each other with raised hands, birds walk among big flowers, and branches with toothed leaves fill the space between them.",
+    "uk": "Брунатні малюнки вкривають увесь червоний горщик. Люди в брилях вітаються, піднявши руку, серед великих квітів ходять птахи, а все поміж ними заповнюють гілки із зубчастим листям.",
+    "sources": [
+      "motyl"
+    ]
+  },
+  "history": [
+    {
+      "year": 1900,
+      "en": "Early in the century potters of Adamivka began to paint whole scenes and flowers on plain unglazed pots. Who was the first is not known. Most writers name Yakiv Batsutsa and his family.",
+      "uk": "На початку століття гончарі Адамівки взялися малювати на простому неполив’яному посуді цілі сценки й квіти. Хто був перший, невідомо. Найчастіше називають Якова Бацуцу та його родину.",
+      "sources": [
+        "esu",
+        "motyl"
+      ]
+    },
+    {
+      "year": 1913,
+      "en": "By the survey of Oleksandr Prusevych the village had 341 potters’ households with 682 potters, Batsutsa among them. Researchers today call his paintings on pots unique.",
+      "uk": "За обстеженням Олександра Прусевича, у селі було 341 гончарське господарство й 682 гончарі, серед них Бацуца. Сучасні дослідники називають його розписи на горщиках унікальними.",
+      "sources": [
+        "prusevych"
+      ]
+    },
+    {
+      "year": 1950,
+      "en": "In the second half of the century many potters here still painted unglazed ware, but nobody made scenes with people any more.",
+      "uk": "У другій половині століття багато тутешніх гончарів ще розписували неполив’яний посуд, але сценок із людьми вже ніхто не малював.",
+      "sources": [
+        "arts"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The pot was thrown on a wheel and painted with a brush and liquid brown clay. It was fired without glaze. Batsutsa’s wife Odarka and their daughters Mariia, Kateryna, Hanna and Oleksandra painted the pots.",
+    "uk": "Горщик точили на крузі й розписували пензлем і рідкою брунатною глиною. Випалювали без поливи. Малювали дружина Бацуци Одарка та дочки Марія, Катерина, Ганна й Олександра.",
+    "sources": [
+      "arts",
+      "motyl"
+    ]
+  },
+  "usage": {
+    "en": "These were everyday pots, jugs, round flasks and bowls for grinding. They were sold at markets in Podillia, Volyn, Bessarabia and Halychyna, and as far as Romania.",
+    "uk": "Це був щоденний посуд: горщики, глечики, баньки, макітри. Його продавали на ринках Поділля, Волині, Бессарабії, Галичини й навіть Румунії.",
+    "sources": [
+      "arts",
+      "prusevych"
+    ]
+  },
+  "colors": {
+    "en": "The red clay stays bare, and all the painting is in one brown colour. The photograph we saw is black and white, so the exact shades are our choice.",
+    "uk": "Червона глина лишається голою, а весь розпис зроблено однією брунатною фарбою. Світлина, яку ми бачили, чорно-біла, тож точні відтінки дібрали ми.",
+    "sources": [
+      "motyl",
+      "esu"
+    ]
+  },
+  "sources": [
+    {
+      "id": "motyl",
+      "kind": "Article",
+      "title": "Загальнонаціональні та локальні особливості української теракоти ХІХ–ХХ століть",
+      "english": {
+        "title": "National and local features of Ukrainian terracotta of the 19th and 20th centuries",
+        "author": "Romana Motyl"
+      },
+      "author": "Романа Мотиль",
+      "year": 2014,
+      "url": "https://nz.lviv.ua/archiv/2014-5/22.pdf#page=9",
+      "supports": {
+        "en": "Photograph of Batsutsa’s pot, no. EP 47294, page 1006, and the text about Adamivka, pages 1002–1003",
+        "uk": "Світлина горщика Бацуци, № ЕП 47294, сторінка 1006, і текст про Адамівку, сторінки 1002–1003"
+      }
+    },
+    {
+      "id": "arts",
+      "kind": "Book",
+      "title": "Декоративне мистецтво України крізь віки, розділ про гончарство",
+      "english": {
+        "title": "Decorative Art of Ukraine through the Ages, chapter on pottery",
+        "author": "Olena Klymenko, Liudmyla Serzhant, Halyna Istomina"
+      },
+      "author": "Олена Клименко, Людмила Сержант, Галина Істоміна",
+      "year": 2019,
+      "url": "https://files.znu.edu.ua/files/Bibliobooks/Inshi85/0065138.pdf#page=327",
+      "supports": {
+        "en": "Pages 327–328: scenes from daily life, animals, sun and stars, the painters of the Batsutsa family",
+        "uk": "Сторінки 327–328: сценки з щоденного життя, тварини, сонце й зірки, малювальниці з родини Бацуци"
+      }
+    },
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Адамівка",
+      "english": {
+        "title": "Adamivka, Encyclopedia of Modern Ukraine",
+        "author": "T. A. Romanets"
+      },
+      "author": "Т. А. Романець",
+      "year": 2001,
+      "url": "https://esu.com.ua/article-42625",
+      "supports": {
+        "en": "Potters’ families in 1911, scenes and flowers from the early 20th century, unglazed red ware with slip painting",
+        "uk": "Родини гончарів 1911 року, сюжетні й квіткові розписи від початку ХХ століття, червоний неполив’яний посуд з опискою"
+      }
+    },
+    {
+      "id": "prusevych",
+      "kind": "Article",
+      "title": "Гончарство Поділля початку ХХ ст. у дослідженнях О. Прусевича",
+      "english": {
+        "title": "Pottery in Podillia at the beginning of the 20th century in the research of O. Prusevych",
+        "author": "Viktor Kosakivskyi, Valentyna Hrebenova, Olha Romanyshena"
+      },
+      "author": "Віктор Косаківський, Валентина Гребеньова, Ольга Романишена",
+      "year": null,
+      "url": "https://dspace.vspu.edu.ua/bitstreams/12965107-3c88-4673-a509-6be59a947b11/download",
+      "supports": {
+        "en": "Adamivka in 1913 by the survey of Oleksandr Prusevych, Batsutsa’s pots and toys, the markets",
+        "uk": "Адамівка 1913 року за обстеженням Прусевича, горщики й іграшки Бацуци, ринки"
+      }
+    },
+    {
+      "id": "rem",
+      "kind": "Book",
+      "title": "Українці. Каталог-покажчик етнографічних колекцій",
+      "english": {
+        "title": "Ukrainians. Index of ethnographic collections"
+      },
+      "author": null,
+      "year": 1983,
+      "url": "https://ethnomuseum.ru/files/PDF/Library/Ukraintsy_1983/ukraintsy_1983.pdf#page=14",
+      "supports": {
+        "en": "Collection 2767, bought in 1913: twenty-one pieces by the potter Batsutsa from Zinkiv",
+        "uk": "Колекція 2767, придбана 1913 року: двадцять один виріб гончара Бацуци із Зінькова"
+      }
+    }
+  ]
+}

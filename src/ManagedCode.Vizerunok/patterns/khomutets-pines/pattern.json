@@ -1,0 +1,243 @@
+{
+  "key": "khomutets-pines",
+  "lat": 50.0611,
+  "lon": 33.7204,
+  "pen": "brush",
+  "schemes": [
+    "Bands",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "history",
+    "motyl"
+  ],
+  "palettes": [
+    {
+      "ground": "#bb6339",
+      "main": "#fcf3dd",
+      "second": "#6a2716",
+      "accent": "#f2c34a",
+      "line": "#35170f"
+    },
+    {
+      "ground": "#a9522d",
+      "main": "#faecd0",
+      "second": "#571d10",
+      "accent": "#eab63e",
+      "line": "#2a120b"
+    }
+  ],
+  "acceptance": {
+    "status": "recorded",
+    "object": "pottery",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1953,
+      "en": "The Opishne museum dates the gourd jug with sprays, no. K-6899, to the late 1940s or early 1950s. The craft in the village is older, but we found no earlier dated vessel with this pattern.",
+      "uk": "Музей в Опішному датує тиквастий глечик із сосонками, № К-6899, кінцем 1940-х або початком 1950-х років. Саме ремесло в селі старше, але давнішої датованої посудини з цим візерунком ми не знайшли.",
+      "sources": [
+        "history"
+      ]
+    }
+  },
+  "title": {
+    "en": "Pine sprays on the pottery of Khomutets",
+    "uk": "Сосонки на посуді з Хомутця",
+    "sources": [
+      "history",
+      "arts"
+    ]
+  },
+  "label": {
+    "en": "Khomutets",
+    "uk": "Хомутець",
+    "sources": [
+      "history"
+    ]
+  },
+  "craft": {
+    "en": "Slip-painted pottery",
+    "uk": "Гончарство з розписом глиною",
+    "sources": [
+      "history",
+      "motyl"
+    ]
+  },
+  "region": {
+    "en": "Poltava region, Myrhorod area",
+    "uk": "Полтавщина, Миргородщина",
+    "sources": [
+      "arts"
+    ]
+  },
+  "oblast": {
+    "en": "Poltava",
+    "uk": "Полтавська",
+    "sources": [
+      "arts"
+    ]
+  },
+  "place": {
+    "en": "Khomutets, Myrhorod district, Poltava oblast",
+    "uk": "Хомутець, Миргородський район, Полтавська область",
+    "sources": [
+      "arts",
+      "esu"
+    ]
+  },
+  "description": {
+    "en": "White sprays called sosonky, little pines, run round the shoulder of a red clay jug, with a dot between each two. Broad upright strokes climb the neck. The rim is white with a thin yellow edge.",
+    "uk": "Плічками червоного глиняного глечика біжать білі сосонки, а між ними сидять крапки. Шийкою вгору йдуть широкі прямі мазки. Вінця білі, з тоненьким жовтим краєм.",
+    "sources": [
+      "history"
+    ]
+  },
+  "history": [
+    {
+      "year": 1887,
+      "en": "Pavlo Kalashnyk was among the best-known potters of Khomutets. His work won bronze medals at exhibitions in Moscow in 1882 and in Kharkiv in 1887.",
+      "uk": "Одним із найвідоміших гончарів Хомутця був Павло Калашник. Його вироби здобули бронзові медалі на виставках у Москві 1882 року й у Харкові 1887 року.",
+      "sources": [
+        "vessels"
+      ]
+    },
+    {
+      "year": 1910,
+      "en": "Ivan Zaretskyi collected clay vessels made by the potters of Khomutets for a museum in Saint Petersburg. The catalogue does not say how they were painted.",
+      "uk": "Іван Зарецький зібрав глиняний посуд хомутецьких гончарів для музею в Петербурзі. Як його розписано, каталог не каже.",
+      "sources": [
+        "rem"
+      ]
+    },
+    {
+      "year": 1950,
+      "en": "Until the middle of the century potters here kept the old custom of kraikuvannia, putting a coloured glaze only on the rim.",
+      "uk": "До середини століття тутешні гончарі зберігали давнє «крайкування», тобто вкривали кольоровою поливою самі вінця.",
+      "sources": [
+        "arts"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The jug was thrown on a wheel. The potter painted it with a broad brush and white liquid clay, and left the body unglazed. In Poltava region white, red and dark brown clays served as paint.",
+    "uk": "Глечик точили на крузі. Гончар розписував його широким пензлем і рідкою білою глиною, а боки лишав без поливи. На Полтавщині малювали білою, червоною й темно-брунатною глинами.",
+    "sources": [
+      "history",
+      "motyl"
+    ]
+  },
+  "usage": {
+    "en": "These were everyday jugs, pots and milk jugs. The gourd jug is a form between a dzbanok, a jug, and a tykva, a round flask with a narrow neck.",
+    "uk": "Це був щоденний посуд: глечики, горщики, молочники. Тиквастий глечик за формою стоїть між дзбанком і тиквою, круглою посудиною з вузькою шийкою.",
+    "sources": [
+      "motyl",
+      "arts"
+    ]
+  },
+  "colors": {
+    "en": "Red clay, white slip and a yellow edge are on the jug itself. The dark and red-brown strokes come from other pottery of Poltava region.",
+    "uk": "Червона глина, біла побілка й жовтий край є на самому глечику. Темні й червоно-брунатні мазки взято з іншого посуду Полтавщини.",
+    "sources": [
+      "history",
+      "motyl"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "kind": "Book",
+      "title": "Історія декоративного мистецтва України, том 4, розділ про кераміку",
+      "english": {
+        "title": "History of Ukrainian Decorative Art, volume 4, chapter on ceramics"
+      },
+      "author": null,
+      "year": 2011,
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=185",
+      "supports": {
+        "en": "Page 135: gourd jug from Khomutets, no. K-6899, sprays with dots, upright strokes on the neck, white rim with yellow glaze",
+        "uk": "Сторінка 135: тиквастий глечик із Хомутця, № К-6899, сосонки з крапками, прямі смуги на шийці, білі вінця з жовтою поливою"
+      }
+    },
+    {
+      "id": "motyl",
+      "kind": "Article",
+      "title": "Загальнонаціональні та локальні особливості української теракоти ХІХ–ХХ століть",
+      "english": {
+        "title": "National and local features of Ukrainian terracotta of the 19th and 20th centuries",
+        "author": "Romana Motyl"
+      },
+      "author": "Романа Мотиль",
+      "year": 2014,
+      "url": "https://nz.lviv.ua/archiv/2014-5/22.pdf#page=10",
+      "supports": {
+        "en": "Pages 1000 and 1007–1008: a milk jug from Khomutets with burnished lines, clays and layouts of Poltava region, the gourd jug as a form",
+        "uk": "Сторінки 1000 і 1007–1008: гладишка з Хомутця з лискованими лініями, глини й композиції Полтавщини, форма тиквастого глечика"
+      }
+    },
+    {
+      "id": "arts",
+      "kind": "Book",
+      "title": "Декоративне мистецтво України крізь віки, розділ про гончарство",
+      "english": {
+        "title": "Decorative Art of Ukraine through the Ages, chapter on pottery",
+        "author": "Olena Klymenko, Liudmyla Serzhant, Halyna Istomina"
+      },
+      "author": "Олена Клименко, Людмила Сержант, Галина Істоміна",
+      "year": 2019,
+      "url": "https://files.znu.edu.ua/files/Bibliobooks/Inshi85/0065138.pdf#page=310",
+      "supports": {
+        "en": "Page 310: wares and potters of Khomutets, coloured glaze on the rim until the middle of the century",
+        "uk": "Сторінка 310: посуд і гончарі Хомутця, кольорова полива на вінцях до середини століття"
+      }
+    },
+    {
+      "id": "vessels",
+      "kind": "Book",
+      "title": "Гончарне мистецтво України, розділ у книзі про декоративне мистецтво",
+      "english": {
+        "title": "Pottery of Ukraine, chapter in a book on decorative art",
+        "author": "Olena Klymenko"
+      },
+      "author": "Олена Клименко",
+      "year": 2019,
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2019/dekor.pdf#page=188",
+      "supports": {
+        "en": "Pages 375–376: Pavlo Kalashnyk of Khomutets and his medals of 1882 and 1887",
+        "uk": "Сторінки 375–376: Павло Калашник із Хомутця та його медалі 1882 і 1887 років"
+      }
+    },
+    {
+      "id": "rem",
+      "kind": "Book",
+      "title": "Українці. Каталог-покажчик етнографічних колекцій",
+      "english": {
+        "title": "Ukrainians. Index of ethnographic collections"
+      },
+      "author": null,
+      "year": 1983,
+      "url": "https://ethnomuseum.ru/files/PDF/Library/Ukraintsy_1983/ukraintsy_1983.pdf#page=12",
+      "supports": {
+        "en": "Collection 1843 of 1910, gathered by Ivan Zaretskyi: clay vessels by the potters of Khomutets",
+        "uk": "Колекція 1843, зібрана Іваном Зарецьким 1910 року: глиняний посуд гончарів Хомутця"
+      }
+    },
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Кераміка",
+      "english": {
+        "title": "Ceramics, Encyclopedia of Modern Ukraine",
+        "author": "P. I. Loboda, R. Ya. Motyl"
+      },
+      "author": "П. І. Лобода, Р. Я. Мотиль",
+      "year": 2012,
+      "url": "https://esu.com.ua/article-11770",
+      "supports": {
+        "en": "Khomutets among the pottery villages of Poltava region with a style of their own",
+        "uk": "Хомутець серед гончарних сіл Полтавщини з власною своєрідністю"
+      }
+    }
+  ]
+}

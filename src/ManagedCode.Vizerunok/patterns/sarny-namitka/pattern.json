@@ -1,0 +1,307 @@
+{
+  "$schema": "../pattern.schema.json",
+  "key": "sarny-namitka",
+  "lat": 51.339,
+  "lon": 26.6069,
+  "pen": "stitch",
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Medallion"
+  ],
+  "schemeSources": [
+    "k470",
+    "k476"
+  ],
+  "layout": {
+    "focus": {
+      "Bands": [
+        4,
+        5,
+        2
+      ],
+      "Repeat": [
+        1,
+        3
+      ],
+      "Medallion": [
+        0,
+        3
+      ]
+    }
+  },
+  "palettes": [
+    {
+      "ground": "#ead9ab",
+      "main": "#ab1f1c",
+      "second": "#1f3f78",
+      "accent": "#ffffff",
+      "line": "#231d1c"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "kerchiefs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "Namitka KVS1152 from the Sarny area is dated to the late 19th century. It is embroidered on both ends and on both foreheads.",
+      "uk": "Намітку КВС1152 із Сарненщини датують кінцем ХІХ століття. Вона вишита на обох кінцях і на обох чолах.",
+      "sources": [
+        "k1152"
+      ]
+    }
+  },
+  "title": {
+    "en": "Namitky of the Sarny area",
+    "uk": "Намітки Сарненщини",
+    "sources": [
+      "k470",
+      "k1152"
+    ]
+  },
+  "label": {
+    "en": "Sarny namitka",
+    "uk": "Сарненська намітка",
+    "sources": [
+      "k470"
+    ]
+  },
+  "region": {
+    "en": "Western Polissia",
+    "uk": "Західне Полісся",
+    "sources": [
+      "k470",
+      "k469"
+    ]
+  },
+  "oblast": {
+    "en": "Rivne",
+    "uk": "Рівненська",
+    "sources": [
+      "k470",
+      "k1152"
+    ]
+  },
+  "place": {
+    "en": "Sarny and the villages around it, Rivne oblast",
+    "uk": "Сарни й навколишні села, Рівненська область",
+    "sources": [
+      "k470",
+      "k469",
+      "k1152"
+    ]
+  },
+  "craft": {
+    "en": "Embroidered headcloths",
+    "uk": "Вишиті намітки",
+    "sources": [
+      "k470",
+      "k480"
+    ]
+  },
+  "description": {
+    "en": "A namitka is a linen cloth more than three metres long that a married woman wound round her head. The needle worked only where people could see it: on two foreheads, which the women called chola, and on the ends that hung down the back.",
+    "uk": "Намітка — це лляне полотнище понад три метри завдовжки, яким заміжня жінка обвивала голову. Вишивали тільки там, де було видно: два чола, що лягали над лобом, і кінці, які спадали на спину.",
+    "sources": [
+      "k470",
+      "k1152",
+      "wiki",
+      "osvita"
+    ]
+  },
+  "technique": {
+    "en": "The linen is home-woven. The pattern was made of slanting crosses, narrow chains and openwork, with red thread and a little blue and white. The ends got a home-made fringe, the mokhryky.",
+    "uk": "Полотно домоткане. Узір складали зі скісних хрестиків, вузьких ланцюжків і мережки, червоною ниткою з додатком синьої та білої. До кінців пришивали домашню бахрому, мохрики.",
+    "sources": [
+      "k470",
+      "k469",
+      "k1152"
+    ]
+  },
+  "usage": {
+    "en": "All these namitky are recorded as festive clothing. At a Ukrainian wedding a namitka or another such cloth was tied on the bride’s head, and from then on she was a married woman.",
+    "uk": "Усі ці намітки записані як святкове вбрання. На українському весіллі молодій пов’язували голову наміткою чи схожим покривалом, і відтоді вона була заміжньою жінкою.",
+    "sources": [
+      "k470",
+      "k469",
+      "k1152",
+      "vesillia",
+      "wiki"
+    ]
+  },
+  "colors": {
+    "en": "Red on natural linen, with blue and white. On the woven ends of the 1920s and 1930s black appears next to red.",
+    "uk": "Червоне на суровому полотні, поруч синє й біле. На тканих кінцях 1920–1930-х років біля червоного є чорне.",
+    "sources": [
+      "k470",
+      "k480",
+      "k476"
+    ]
+  },
+  "history": [
+    {
+      "year": 1900,
+      "en": "Namitka KVS1152 is 356 cm long and 41 cm wide. It has red embroidery with blue and white, and a red fringe with loops.",
+      "uk": "Намітка КВС1152 має 356 см завдовжки і 41 см завширшки. На ній червона вишивка із синім та білим і червона бахрома з петельками.",
+      "sources": [
+        "k1152"
+      ]
+    },
+    {
+      "year": 1917,
+      "en": "A namitka from Rivne district is embroidered mostly in white. The museum names its figures: triangles, trees, berehyni, crosses, stars, small waves and an endless line. It dates from the late 19th or early 20th century.",
+      "uk": "Намітка з Рівненського повіту вишита переважно білим. Музей називає її фігури: трикутники, дерева, берегині, хрести, зірки, хвильки й безконечники. Датують її кінцем ХІХ або початком ХХ століття.",
+      "sources": [
+        "k480"
+      ]
+    },
+    {
+      "year": 1939,
+      "en": "Namitka KVS0476 from the 1920s or 1930s has no embroidered foreheads in its record. Its ends are woven with red, white and black stripes and finished with openwork.",
+      "uk": "У намітки КВС0476 1920–1930-х років вишитих чол у записі немає. Її кінці заткані червоними, білими й чорними смугами та оздоблені мережкою.",
+      "sources": [
+        "k476"
+      ]
+    },
+    {
+      "year": 2018,
+      "en": "Collectors found several of these namitky in the villages of the Sarny area.",
+      "uk": "Кілька таких наміток збирачі знайшли в селах Сарненщини.",
+      "sources": [
+        "k470",
+        "k469"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Намітка",
+      "english": {
+        "title": "Namitka"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BC%D1%96%D1%82%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading, the headcloth of married women, its regions and the wedding rite",
+        "uk": "Для додаткового читання: головний убір заміжніх жінок, його різновиди й весільний обряд"
+      }
+    },
+    {
+      "id": "k470",
+      "kind": "Museum",
+      "title": "Жіночий головний убір «намітка» КВС0470",
+      "english": {
+        "title": "Woman’s headdress “namitka” KVS0470",
+        "author": "Open Chest Collection"
+      },
+      "author": "Колекція «Відкрита скриня»",
+      "year": 2022,
+      "url": "https://vskrynia.com.ua/collection/namkvs00470/",
+      "supports": {
+        "en": "Late 19th to early 20th century, 328 by 41 cm: two foreheads, the names of the stitches, colours",
+        "uk": "Кінець ХІХ — початок ХХ століття, 328 на 41 см: два чола, назви швів, кольори"
+      }
+    },
+    {
+      "id": "k469",
+      "kind": "Museum",
+      "title": "Жіночий головний убір КВС0469",
+      "english": {
+        "title": "Woman’s headdress KVS0469",
+        "author": "Open Chest Collection"
+      },
+      "author": "Колекція «Відкрита скриня»",
+      "year": 2022,
+      "url": "https://vskrynia.com.ua/collection/namkvs00469/",
+      "supports": {
+        "en": "Early 20th century, 320 by 35 cm: the local words cholo and mokhryky",
+        "uk": "Початок ХХ століття, 320 на 35 см: місцеві слова «чоло» й «мохрики»"
+      }
+    },
+    {
+      "id": "k476",
+      "kind": "Museum",
+      "title": "Жіночий головний убір КВС0476",
+      "english": {
+        "title": "Woman’s headdress KVS0476",
+        "author": "Open Chest Collection"
+      },
+      "author": "Колекція «Відкрита скриня»",
+      "year": 2022,
+      "url": "https://vskrynia.com.ua/collection/namkvs00476/",
+      "supports": {
+        "en": "The 1920s–1930s: red, white and black woven stripes and openwork on the ends",
+        "uk": "1920–1930-ті роки: червоні, білі й чорні ткані смуги та мережка на кінцях"
+      }
+    },
+    {
+      "id": "k1152",
+      "kind": "Museum",
+      "title": "Жіночий головний убір КВС1152",
+      "english": {
+        "title": "Woman’s headdress KVS1152",
+        "author": "Open Chest Collection"
+      },
+      "author": "Колекція «Відкрита скриня»",
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2841",
+      "supports": {
+        "en": "Late 19th century, 356 by 41 cm: embroidery on both ends and both foreheads, red fringe with loops",
+        "uk": "Кінець ХІХ століття, 356 на 41 см: вишивка на обох кінцях і обох чолах, червона бахрома з петельками"
+      }
+    },
+    {
+      "id": "k480",
+      "kind": "Museum",
+      "title": "Жіночий головний убір КВС0480",
+      "english": {
+        "title": "Woman’s headdress KVS0480",
+        "author": "Open Chest Collection"
+      },
+      "author": "Колекція «Відкрита скриня»",
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2907",
+      "supports": {
+        "en": "A namitka from Rivne district with the list of figures: triangles, trees, berehyni, crosses, stars, waves, endless line",
+        "uk": "Намітка з Рівненського повіту з переліком фігур: трикутники, дерева, берегині, хрести, зірки, хвильки, безконечники"
+      }
+    },
+    {
+      "id": "vesillia",
+      "kind": "Encyclopedia",
+      "title": "Весілля (Енциклопедія Сучасної України)",
+      "english": {
+        "title": "Wedding (Encyclopedia of Modern Ukraine)",
+        "author": "V. K. Borysenko"
+      },
+      "author": "В. К. Борисенко",
+      "year": 2005,
+      "url": "https://esu.com.ua/article-33777",
+      "supports": {
+        "en": "The namitka among the cloths tied on the bride at a Ukrainian wedding",
+        "uk": "Намітка серед покривал, якими пов’язували молоду на українському весіллі"
+      }
+    },
+    {
+      "id": "osvita",
+      "kind": "Article",
+      "title": "Традиційний одяг населення Полісся та Волині",
+      "english": {
+        "title": "Traditional clothing of the people of Polissia and Volyn"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://osvita.ua/vnz/reports/culture/11199/",
+      "supports": {
+        "en": "In Polissia the namitka lay flat on the head. In the north of Volyn its ends hung down the back",
+        "uk": "На Поліссі намітка лежала на голові плоско. На півночі Волині її кінці спадали на спину"
+      }
+    }
+  ]
+}

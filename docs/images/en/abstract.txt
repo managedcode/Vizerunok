@@ -1,27 +1,32 @@
-“Lviv” · The embroidered sleeve of Pistyn
-Historical pattern · Pistyn, Ivano-Frankivsk oblast
+“Lviv” · Lizhnyk wool weaving
+Historical pattern · Yavoriv, Kosiv raion, Ivano-Frankivsk oblast (Hutsul region)
 
-A piece of early 20th-century embroidery labelled “Pistyn” is kept in the State Historical Museum in Moscow. Bohdan Petrychuk, who recreates old clothing, says the Pistyn shirt is the hardest Hutsul shirt to sew. It takes at least two weeks.
-It is cross-stitch in black cotton and red wool.
-
-Each historical school gets a score based on its key and the name. The highest score wins.
-The two halves of the runner mirror each other between narrow side borders. The drawing is a free modern interpretation of the tradition.
-Black shoulder inset. Black crosses lie in large diamonds amid close slanting lines. A shirt with a black inset was worn in mourning.
-Cuff. Diamonds gather in a ring around a cross. The round figures stand close together.
+We made this alphabet of signs for Vizerunok. It is a modern invention.
+Each Ukrainian letter has a number in the alphabet and its own rosette.
+Start with the sign at the top left, just below the border. Read the straight rows line by line, from left to right.
+Every other row starts halfway through the name.
+L (16) · V (3) · I (12) · V (3)
+Try each letter in order until it matches the first letter of a Ukrainian design name.
+5 historical designs start with L.
+The numbers add up to 34. Counting round the list in key order gives number 4, Lizhnyk wool weaving.
+The same sum picks a border motif from those that form a row. Its catalogue number is 4.
+Consonants use #1c1614, vowels use #d9102b and the lattice uses #5f3700.
+Pushkatyi. Double white lines cross into a net of diamonds. An upright line splits each heart, and the colours change places from quarter to quarter. A narrow border closes the net.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #fbf6ea, the main colours are #a62624 and #1a1616, with #a62624 for accents and #1a1616 for outlines.
-Traditional palette · Red and black on linen, and black alone for mourning.
-Colour check in five views passed. Minimum contrast 5.76∶1, minimum OKLab distance 0.197.
+On #f6eedf, the main colours are #1c1614 and #d9102b, with #5f3700 for accents and #000702 for outlines.
+Lightness adjusted for visibility #ff9d00 → #5f3700, #1f7d4a → #000702.
+Traditional palette · Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours. The photos we drew from are black and white, so we chose the shades ourselves.
+Colour check in five views passed. Minimum contrast 3.71∶1, minimum OKLab distance 0.083.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --scheme axis --grid 3 --variety 2 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+vizerunok generate --scheme letters --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
-https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%81%D1%82%D0%B8%D0%BD%D1%8C
-https://vyshyvanky-kolomyya-kupyty.blogspot.com/2012/08/blog-post_7291.html
-https://journals.pnu.edu.ua/index.php/msuc/article/download/847/906/
-https://folkcostume.blogspot.com/2025/04/embroidery-of-hutsul-region-part-4a.html
-https://vogue.ua/article/culture/art/skarb-naciji-kolekciya-vishitih-sorochok-bogdana-petrichuka-odna-z-nayvidomishih-v-ukrajini-49526.html
-https://localhistory.org.ua/rubrics/strii/gutsulska-vishivka-pochatku-khkh-stolittia/
-https://www.ukrinform.ua/rubric-regions/2735961-sorocka-najblizca-do-tila-gucula.html
+https://nz.lviv.ua/archiv/2018-5/6.pdf
+https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA
+https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html
+https://honchar.org.ua/collections/detail/1289
+https://nz.lviv.ua/archiv/2018-5/6.pdf#page=2
+https://nz.lviv.ua/archiv/2018-5/6.pdf#page=3
+https://nz.lviv.ua/archiv/2018-5/6.pdf#page=5

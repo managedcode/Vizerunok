@@ -1,0 +1,25 @@
+“Lviv” · Painted pots of Adamivka
+Historical pattern · Adamivka near Zinkiv, Khmelnytskyi oblast
+
+Early in the century potters of Adamivka began to paint whole scenes and flowers on plain unglazed pots. Who was the first is not known. Most writers name Yakiv Batsutsa and his family. By the survey of Oleksandr Prusevych the village had 341 potters’ households with 682 potters, Batsutsa among them. Researchers today call his paintings on pots unique. In the second half of the century many potters here still painted unglazed ware, but nobody made scenes with people any more.
+The pot was thrown on a wheel and painted with a brush and liquid brown clay. It was fired without glaze. Batsutsa’s wife Odarka and their daughters Mariia, Kateryna, Hanna and Oleksandra painted the pots.
+
+You chose the school. The name determines the details of the design.
+One square motif fills the pattern from edge to edge. The drawing is a free modern interpretation of the tradition.
+Ptakhy (birds). A bird with a bent neck walks among flowers. The next one faces the other way.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #d58d60, the main colours are #66322a and #87473a, with #66322a for accents and #66322a for outlines.
+Traditional palette · The red clay stays bare, and all the painting is in one brown colour. The photograph we saw is black and white, so the exact shades are our choice.
+Colour check in five views passed. Minimum contrast 3.74∶1, minimum OKLab distance 0.235.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school adamivka-batsutsa --scheme repeat --grid 3 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nz.lviv.ua/archiv/2014-5/22.pdf#page=9
+https://files.znu.edu.ua/files/Bibliobooks/Inshi85/0065138.pdf#page=327
+https://esu.com.ua/article-42625
+https://dspace.vspu.edu.ua/bitstreams/12965107-3c88-4673-a509-6be59a947b11/download
+https://ethnomuseum.ru/files/PDF/Library/Ukraintsy_1983/ukraintsy_1983.pdf#page=14

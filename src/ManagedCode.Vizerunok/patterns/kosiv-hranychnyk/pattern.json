@@ -1,0 +1,266 @@
+{
+  "key": "kosiv-hranychnyk",
+  "title": {
+    "en": "Hutsul carpets of Kosiv",
+    "uk": "Гуцульські килими Косова",
+    "sources": [
+      "history",
+      "factory"
+    ]
+  },
+  "label": {
+    "en": "Kosiv carpets",
+    "uk": "Косівські килими",
+    "sources": [
+      "history"
+    ]
+  },
+  "craft": {
+    "en": "Carpet weaving",
+    "uk": "Килимарство",
+    "sources": [
+      "history"
+    ]
+  },
+  "region": {
+    "en": "Hutsul region",
+    "uk": "Гуцульщина",
+    "sources": [
+      "history"
+    ]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": [
+      "factory"
+    ]
+  },
+  "place": {
+    "en": "Kosiv, Ivano-Frankivsk oblast",
+    "uk": "Косів, Івано-Франківська область",
+    "sources": [
+      "history",
+      "school",
+      "wiki"
+    ]
+  },
+  "lat": 48.321,
+  "lon": 25.091,
+  "description": {
+    "en": "Three, five or seven wide stripes lie across the carpet. In each stripe there are long stepped diamonds. In the “hranychnyk” pattern their edges are cut into deep teeth like a comb, and the teeth of neighbours enter one another. In the “hutsul” pattern the middle stripe differs from the outer two.",
+    "uk": "Упоперек килима лежать три, п’ять або сім широких смуг. У кожній довгі східчасті ромби. У малюнку «граничник» їхні краї прорізані глибокими зубцями, мов гребінь, і зубці сусідів заходять одні між одні. У малюнку «гуцул» середня смуга не така, як дві крайні.",
+    "sources": [
+      "history",
+      "factory"
+    ]
+  },
+  "history": [
+    {
+      "year": 1882,
+      "en": "A weaving school opened in Kosiv. A century ago it was one of the places where people learned to make carpets.",
+      "uk": "У Косові відкрили ткацьку школу. На початку ХХ століття вона була одним із місць, де вчилися ткати килими.",
+      "sources": [
+        "history",
+        "school"
+      ]
+    },
+    {
+      "year": 1922,
+      "en": "The “Hutsul Art” company began work in Kosiv, led by Mykhailo Kurylenko. He looked for old carpets all over Galicia and had them studied. One carpet of the company is now in the Ukrainian Museum in New York. It has rows of flower pots, not diamonds.",
+      "uk": "У Косові почала працювати спілка «Гуцульське мистецтво», яку очолював Михайло Куриленко. Він шукав старі килими по всій Галичині, за ними вчилися. Один килим спілки зберігає Український музей у Нью-Йорку. На ньому рядки вазонів, а не ромби.",
+      "sources": [
+        "school",
+        "newyork"
+      ]
+    },
+    {
+      "year": 1937,
+      "en": "In Pistyn alone, near Kosiv, 950 people were weaving carpets.",
+      "uk": "У самому лише Пістині біля Косова килими ткали 950 людей.",
+      "sources": [
+        "history"
+      ]
+    },
+    {
+      "year": 1968,
+      "en": "The Kosiv workshops were joined into one enterprise, “Hutsulshchyna”. The carpet called “Hranychnyk” in the Kolomyia museum was made there in the 1960s or 1970s.",
+      "uk": "Косівські артілі об’єднали в одне підприємство «Гуцульщина». Там у 1960–1970-х роках виткали килим «Граничник», який є в коломийському музеї.",
+      "sources": [
+        "factory"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The carpets are woven on a horizontal loom from coloured wool. The pattern grows row by row over the whole width. That is why every line is straight and every slope is a staircase.",
+    "uk": "Килими тчуть на горизонтальному верстаті з кольорової вовни. Візерунок росте ряд за рядом на всю ширину. Тому лінії рівні, а кожен схил має сходинки.",
+    "sources": [
+      "factory",
+      "esu"
+    ]
+  },
+  "usage": {
+    "en": "Carpets were hung on walls and spread over benches, tables and chests. At Ukrainian weddings a carpet covered the seat of the young couple and the bench where the parents sat to give their blessing.",
+    "uk": "Килимами завішували стіни, застеляли лави, столи й скрині. На українському весіллі килим стелили на посаг молодої та на ослін, де сиділи батьки під час благословення.",
+    "sources": [
+      "esu"
+    ]
+  },
+  "colors": {
+    "en": "Carpets from Kosiv and nearby join a flesh tone, orange, yellow, red, burgundy and green. In the factory years orange and yellow were loved most, next to white and black.",
+    "uk": "Килими з Косова й околиць поєднують тілесний, оранжевий, жовтий, червоний, бордовий і зелений. У фабричні роки найбільше любили жовтогарячі барви поруч із білою та чорною.",
+    "sources": [
+      "history",
+      "factory"
+    ]
+  },
+  "pen": "weave",
+  "palettes": [
+    {
+      "ground": "#4a1621",
+      "main": "#e07c2a",
+      "second": "#f3dfb6",
+      "accent": "#4d8b54",
+      "line": "#f0bb3c"
+    },
+    {
+      "ground": "#231a17",
+      "main": "#d9712a",
+      "second": "#f1dfc0",
+      "accent": "#93272c",
+      "line": "#eeb43a"
+    }
+  ],
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Axis"
+  ],
+  "schemeSources": [
+    "history",
+    "factory"
+  ],
+  "layout": {},
+  "acceptance": {
+    "status": "documented",
+    "object": "carpets",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1925,
+      "en": "The history of Ukrainian decorative art says that at the end of the 19th and the beginning of the 20th century weavers of Hlyniany already borrowed the “hutsul” pattern from the Carpathian foothills. We found no older dated carpet. The “hranychnyk” in the museum is later, from the 1960s or 1970s.",
+      "uk": "«Історія декоративного мистецтва України» пише, що наприкінці ХІХ та на початку ХХ століття малюнок «гуцул», звичний для Прикарпаття, вже перейняли ткачі з Глинян. Старішого датованого килима ми не знайшли. Музейний «граничник» пізніший, з 1960–1970-х років.",
+      "sources": [
+        "hlyniany"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "history",
+      "kind": "Book",
+      "title": "Історія декоративного мистецтва України. Том 4. Народне мистецтво та художні промисли ХХ століття",
+      "english": {
+        "title": "History of Ukrainian Decorative Art. Volume 4. Folk art and crafts of the 20th century"
+      },
+      "author": null,
+      "year": 2011,
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=102",
+      "supports": {
+        "en": "Pages 77–78: the patterns “hranychnyk” and “hutsul”, the saws, the narrow ribbons and the colours of Kosiv",
+        "uk": "Сторінки 77–78: малюнки «граничник» і «гуцул», «пили», «баточки» та барви Косова"
+      }
+    },
+    {
+      "id": "hlyniany",
+      "kind": "Book",
+      "title": "Історія декоративного мистецтва України. Том 4. Розділ «Килимарство», про Глиняни",
+      "english": {
+        "title": "History of Ukrainian Decorative Art. Volume 4. The chapter on carpets, about Hlyniany"
+      },
+      "author": null,
+      "year": 2011,
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=99",
+      "supports": {
+        "en": "Page 75: the “hutsul” pattern of the Carpathian foothills in Hlyniany at the turn of the 20th century",
+        "uk": "Сторінка 75: прикарпатський малюнок «гуцул» у Глинянах на межі ХІХ–ХХ століть"
+      }
+    },
+    {
+      "id": "factory",
+      "kind": "Article",
+      "title": "Українське промислове килимарство як бренд в радянській системі художніх промислів",
+      "english": {
+        "title": "Ukrainian industrial carpet weaving as a brand in the Soviet system of art crafts",
+        "author": "Olha Yamborko"
+      },
+      "author": "Ольга Ямборко",
+      "year": 2020,
+      "url": "https://nz.lviv.ua/archiv/2020-1/8.pdf",
+      "supports": {
+        "en": "Pages 54–56: how the patterns are built, colours of each town, a picture of the “Hranychnyk” carpet",
+        "uk": "Сторінки 54–56: будова малюнків, барви кожного осередку, фото килима «Граничник»"
+      }
+    },
+    {
+      "id": "school",
+      "kind": "Article",
+      "title": "Роль косівського осередку мистецької освіти у збереженні традиційних ремесел Гуцульщини",
+      "english": {
+        "title": "The role of the Kosiv art school in preserving the traditional crafts of the Hutsul region",
+        "author": "Bohdana Chikh-Knysh"
+      },
+      "author": "Богдана Чіх-Книш",
+      "year": 2018,
+      "url": "https://nz.lviv.ua/archiv/2018-2/26.pdf",
+      "supports": {
+        "en": "The school of 1882, the “Hutsul Art” company of 1922–1939 and its search for old carpets",
+        "uk": "Школа 1882 року, спілка «Гуцульське мистецтво» 1922–1939 років і пошук давніх килимів"
+      }
+    },
+    {
+      "id": "newyork",
+      "kind": "Museum",
+      "title": "The Ukrainian Museum: The Folk Art Collection (Our Life, February 2021)",
+      "author": null,
+      "year": 2021,
+      "url": "https://unwla.org/pdf-publications/our-life-magazine-202-february-issue-01/page/12",
+      "supports": {
+        "en": "Page 12: the Kosiv carpet of the 1920s–1930s with a woven inscription, no. 72.61.33",
+        "uk": "Сторінка 12: косівський килим 1920–1930-х років із витканим написом, № 72.61.33"
+      }
+    },
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Килимарство (Енциклопедія Сучасної України)",
+      "english": {
+        "title": "Carpet weaving (Encyclopedia of Modern Ukraine)",
+        "author": "T. V. Kara-Vasylieva"
+      },
+      "author": "Т. В. Кара-Васильєва",
+      "year": 2013,
+      "url": "https://esu.com.ua/article-6261",
+      "supports": {
+        "en": "Kosiv carpets, the “hutsul” pattern, carpets at home and at a wedding",
+        "uk": "Косівські килими, малюнок «гуцул», килим у хаті та на весіллі"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Косів",
+      "english": {
+        "title": "Kosiv"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2",
+      "supports": {
+        "en": "The town and its location",
+        "uk": "Місто та його розташування"
+      }
+    }
+  ]
+}

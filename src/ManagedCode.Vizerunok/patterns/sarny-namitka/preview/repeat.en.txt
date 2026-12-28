@@ -1,0 +1,28 @@
+“Lviv” · Namitky of the Sarny area
+Historical pattern · Sarny and the villages around it, Rivne oblast
+
+Namitka KVS1152 is 356 cm long and 41 cm wide. It has red embroidery with blue and white, and a red fringe with loops. A namitka from Rivne district is embroidered mostly in white. The museum names its figures: triangles, trees, berehyni, crosses, stars, small waves and an endless line. It dates from the late 19th or early 20th century. Namitka KVS0476 from the 1920s or 1930s has no embroidered foreheads in its record. Its ends are woven with red, white and black stripes and finished with openwork. Collectors found several of these namitky in the villages of the Sarny area.
+The linen is home-woven. The pattern was made of slanting crosses, narrow chains and openwork, with red thread and a little blue and white. The ends got a home-made fringe, the mokhryky.
+
+You chose the school. The name determines the details of the design.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+Mokhryky (fringe). The end of a namitka: red and black stripes, a line of openwork and a fringe of small tassels.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #ead9ab, the main colours are #ab1f1c and #1f3f78, with #ffffff for accents and #231d1c for outlines.
+Traditional palette · Red on natural linen, with blue and white. On the woven ends of the 1920s and 1930s black appears next to red.
+Colour check in five views passed. Minimum contrast 4.42∶1, minimum OKLab distance 0.112.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school sarny-namitka --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BC%D1%96%D1%82%D0%BA%D0%B0
+https://vskrynia.com.ua/collection/namkvs00470/
+https://vskrynia.com.ua/collection/namkvs00469/
+https://vskrynia.com.ua/collection/namkvs00476/
+https://kyiv.ua.museum-digital.org/object/2841
+https://kyiv.ua.museum-digital.org/object/2907
+https://esu.com.ua/article-33777
+https://osvita.ua/vnz/reports/culture/11199/

@@ -50,6 +50,26 @@
    }
   }
  },
+ "bekhy-kulaky": {
+  "wedding": {
+   "uk": "Килими ткали доньці на посаг, і вони були на весіллі.",
+   "en": "The carpets were woven for a daughter’s dowry and were used at weddings.",
+   "url": "https://periodicals.karazin.ua/uahistory/article/download/29290/25655/",
+   "source": {
+    "uk": "Науковий доробок Корнія Червяка про народну культуру околичної шляхти Коростенщини",
+    "en": "Kornii Cherviak’s research on the folk culture of the small gentry of the Korosten area"
+   }
+  },
+  "rite": {
+   "uk": "На похороні килим стелили під домовину й накривали ним коней.",
+   "en": "At a funeral a carpet lay under the coffin and covered the horses.",
+   "url": "https://periodicals.karazin.ua/uahistory/article/download/29290/25655/",
+   "source": {
+    "uk": "Науковий доробок Корнія Червяка про народну культуру околичної шляхти Коростенщини",
+    "en": "Kornii Cherviak’s research on the folk culture of the small gentry of the Korosten area"
+   }
+  }
+ },
  "bereg": {
   "wedding": {
    "uk": "У посагу березької нареченої було щонайменше 24 смугасті рушники.",
@@ -202,6 +222,17 @@
    "source": {
     "uk": "Ткацькі вироби гагаузів: орнаментика та функціональне призначення",
     "en": "Gagauz woven goods: ornament and purpose"
+   }
+  }
+ },
+ "hlyniany-sontse": {
+  "wedding": {
+   "uk": "На весіллі килим стелили на посаг молодої та на ослін, з якого батьки благословляли.",
+   "en": "At a wedding a carpet covered the bride’s seat and the bench from which the parents gave their blessing.",
+   "url": "https://esu.com.ua/article-6261",
+   "source": {
+    "uk": "Килимарство (Енциклопедія Сучасної України)",
+    "en": "Carpet weaving (Encyclopedia of Modern Ukraine)"
    }
   }
  },
@@ -404,6 +435,17 @@
    }
   }
  },
+ "kosiv-hranychnyk": {
+  "wedding": {
+   "uk": "На весіллі килим стелили на посаг молодої та на ослін, з якого батьки благословляли.",
+   "en": "At a wedding a carpet covered the bride’s seat and the bench from which the parents gave their blessing.",
+   "url": "https://esu.com.ua/article-6261",
+   "source": {
+    "uk": "Килимарство (Енциклопедія Сучасної України)",
+    "en": "Carpet weaving (Encyclopedia of Modern Ukraine)"
+   }
+  }
+ },
  "kosiv-keptar": {
   "feast": {
    "uk": "Святкові кептарі оздоблювали багато, буденні майже ні.",
@@ -452,6 +494,28 @@
    "source": {
     "uk": "Розвиток коцарства на Харківщині. Харківський історичний музей",
     "en": "The kots craft in Kharkiv region. Kharkiv Historical Museum"
+   }
+  }
+ },
+ "kozyn-shpalera": {
+  "feast": {
+   "uk": "У більшості осередків України малювання поновлювали до Різдва, Великодня, Покрови, а надто до Трійці.",
+   "en": "In most centres of Ukraine the painting was renewed for Christmas, Easter, the Protection of the Mother of God and above all Trinity.",
+   "url": "https://files.znu.edu.ua/files/Bibliobooks/Inshi85/0065138.pdf#page=562",
+   "source": {
+    "uk": "Хатнє настінне малювання ХХ – початку ХХІ століття, у книзі «Декоративне мистецтво України крізь віки»",
+    "en": "House wall painting of the 20th and early 21st century, in the book Decorative Art of Ukraine through the Ages"
+   }
+  }
+ },
+ "krasnoilsk-bears": {
+  "feast": {
+   "uk": "Костюм вдягають раз на рік, на Маланку.",
+   "en": "The costume is worn once a year, for the feast of Malanka.",
+   "url": "https://www.ukrainer.net/krasnoyilska-malanka/",
+   "source": {
+    "uk": "Красноїльська Маланка. Відродження карнавалу",
+    "en": "Krasnoilsk Malanka, the return of a carnival"
    }
   }
  },
@@ -588,6 +652,37 @@
    }
   }
  },
+ "luzhany-horbatka": {
+  "feast": {
+   "uk": "З 1930-х років забирані горбатки були святковим одягом.",
+   "en": "From the 1930s these patterned skirts were festive dress.",
+   "url": "https://files.diasporiana.org.ua/books/15956/file.pdf#page=105",
+   "source": {
+    "uk": "Буковинський традиційний одяг",
+    "en": "Traditional Dress of Bukovyna"
+   }
+  },
+  "rite": {
+   "uk": "У церкві, на похороні та в жалобі краї горбатки опускали.",
+   "en": "In church, at funerals and in mourning the corners of the skirt were let down.",
+   "url": "https://files.diasporiana.org.ua/books/15956/file.pdf#page=105",
+   "source": {
+    "uk": "Буковинський традиційний одяг",
+    "en": "Traditional Dress of Bukovyna"
+   }
+  }
+ },
+ "lychkove-stove": {
+  "feast": {
+   "uk": "В Україні хату розмальовували або підновлювали перед Різдвом, Великоднем, Зеленими святами й Покровою.",
+   "en": "In Ukraine people painted or freshened up the house before Christmas, Easter, Pentecost and the Protection of the Mother of God.",
+   "url": "https://esu.com.ua/article-70767",
+   "source": {
+    "uk": "Настінний розпис",
+    "en": "Wall painting, Encyclopedia of Modern Ukraine"
+   }
+  }
+ },
  "mamaivtsi-kovyla": {
   "wedding": {
    "uk": "Наречена з дружками вдягали вінок, коли йшли запрошувати на весілля.",
@@ -629,6 +724,17 @@
    "source": {
     "uk": "Рушник вишитий КВС1085. Відкрита скриня",
     "en": "Embroidered towel KVS1085. Vidkryta Skrynia collection"
+   }
+  }
+ },
+ "nahoriany-flower": {
+  "wedding": {
+   "uk": "Килими давали дівчині в придане, а батьки благословляли молодих, сидячи на лаві під килимом.",
+   "en": "A girl received carpets as her dowry, and the parents gave their blessing from a bench covered with one.",
+   "url": "https://bukcentre.cv.ua/index.php/tradytsiina-kultura/tradytsiini-remesla/5573-tradytsii-bessarabskoho-kylymarstva-istorychne-mynule-ta-suchasnist.html",
+   "source": {
+    "uk": "Традиції бессарабського килимарства: історичне минуле та сучасність",
+    "en": "Traditions of Bessarabian carpet weaving: the past and the present"
    }
   }
  },
@@ -711,6 +817,17 @@
    "source": {
     "uk": "Традиционное крымскотатарское килимарство",
     "en": "Traditional Crimean Tatar kilim weaving"
+   }
+  }
+ },
+ "osynove-figures": {
+  "feast": {
+   "uk": "У більшості осередків України малювання поновлювали до Різдва, Великодня, Покрови, а надто до Трійці.",
+   "en": "In most centres of Ukraine the painting was renewed for Christmas, Easter, the Protection of the Mother of God and above all Trinity.",
+   "url": "https://files.znu.edu.ua/files/Bibliobooks/Inshi85/0065138.pdf#page=567",
+   "source": {
+    "uk": "Хатнє настінне малювання, у книзі «Декоративне мистецтво України крізь віки»",
+    "en": "House wall painting, in the book Decorative Art of Ukraine through the Ages"
    }
   }
  },
@@ -951,6 +1068,17 @@
    }
   }
  },
+ "radyvyliv-notebooks": {
+  "feast": {
+   "uk": "Писанки писали перед Великоднем цілою родиною.",
+   "en": "The whole family painted the eggs before Easter.",
+   "url": "https://www.prostir.ua/?news=tradytsijna-radyvylivska-pysanka-dlya-pravylnoho-majbutnoho-svitu",
+   "source": {
+    "uk": "Традиційна радивилівська писанка для правильного майбутнього світу",
+    "en": "The traditional Radyvyliv pysanka for a right future of the world"
+   }
+  }
+ },
  "richka": {
   "rite": {
    "uk": "Одне барильце зробили для церковного обряду.",
@@ -1024,6 +1152,37 @@
    }
   }
  },
+ "sarny-namitka": {
+  "feast": {
+   "uk": "Музей записав ці намітки як святкове вбрання.",
+   "en": "The museum records these headcloths as festive dress.",
+   "url": "https://vskrynia.com.ua/collection/namkvs00470/",
+   "source": {
+    "uk": "Жіночий головний убір «намітка» КВС0470",
+    "en": "Woman’s headdress “namitka” KVS0470"
+   }
+  },
+  "wedding": {
+   "uk": "На українському весіллі молодій пов’язували голову наміткою.",
+   "en": "At a Ukrainian wedding a headcloth was tied on the bride’s head.",
+   "url": "https://esu.com.ua/article-33777",
+   "source": {
+    "uk": "Весілля (Енциклопедія Сучасної України)",
+    "en": "Wedding (Encyclopedia of Modern Ukraine)"
+   }
+  }
+ },
+ "shulhivka-hood": {
+  "feast": {
+   "uk": "В Україні хату розмальовували або підновлювали перед Різдвом, Великоднем, Зеленими святами й Покровою.",
+   "en": "In Ukraine people painted or freshened up the house before Christmas, Easter, Pentecost and the Protection of the Mother of God.",
+   "url": "https://esu.com.ua/article-70767",
+   "source": {
+    "uk": "Настінний розпис",
+    "en": "Wall painting, Encyclopedia of Modern Ukraine"
+   }
+  }
+ },
  "skrynia-pereiaslav": {
   "wedding": {
    "uk": "Скриню з посагом урочисто перевозили до хати молодого.",
@@ -1043,6 +1202,17 @@
    "source": {
     "uk": "Традиційний розпис Яворівщини як джерело творчих інспірацій Наталії Дюг",
     "en": "The Traditional Painting of the Yavoriv Area as a Source of Inspiration for Nataliia Diuh"
+   }
+  }
+ },
+ "sloboda-wedding-tree": {
+  "wedding": {
+   "uk": "Музей записав ці рушники як весільні.",
+   "en": "The museum lists these towels as wedding ones.",
+   "url": "https://museum.kh.ua/academic/publications.html?n=125",
+   "source": {
+    "uk": "Рушники із колекції ХІМ. 16-ті Сумцовські читання",
+    "en": "Towels from the collection of the Kharkiv Historical Museum. 16th Sumtsov Readings"
    }
   }
  },
@@ -1097,6 +1267,26 @@
    }
   }
  },
+ "sokal-birds": {
+  "feast": {
+   "uk": "Писанки писали на Великдень і вішали над іконами до наступних свят.",
+   "en": "The eggs were painted for Easter and hung above the icons until the next feast.",
+   "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf",
+   "source": {
+    "uk": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+    "en": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration"
+   }
+  },
+  "rite": {
+   "uk": "У Шмиткові чорна писанка без червоного була знаком жалоби.",
+   "en": "In Shmytkiv a black egg without any red was a sign of mourning.",
+   "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf",
+   "source": {
+    "uk": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+    "en": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration"
+   }
+  }
+ },
  "sokal-shirt": {
   "feast": {
    "uk": "Лляні сорочки берегли на свято, а конопляні носили в будень.",
@@ -1114,6 +1304,17 @@
    "source": {
     "uk": "Особливості традиційної сорочки Сокальщини кінця ХІХ — початку ХХ ст.",
     "en": "Features of the traditional shirt of the Sokal area, late 19th to early 20th century"
+   }
+  }
+ },
+ "sosnivka-wall": {
+  "feast": {
+   "uk": "В Україні хату розмальовували або підновлювали перед Різдвом, Великоднем, Зеленими святами й Покровою.",
+   "en": "In Ukraine people painted or freshened up the house before Christmas, Easter, Pentecost and the Protection of the Mother of God.",
+   "url": "https://esu.com.ua/article-70767",
+   "source": {
+    "uk": "Настінний розпис",
+    "en": "Wall painting, Encyclopedia of Modern Ukraine"
    }
   }
  },

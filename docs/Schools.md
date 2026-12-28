@@ -8,6 +8,16 @@
 
 **Modern patterns** are new or modernised designs. Each credits the author, year, place and inspiration and explains why we may publish it. Find their keys with `vizerunok schools --group modern` and choose one with `--school KEY`. Adding them leaves name selection unchanged.
 
+## How a name becomes a pattern
+
+We designed the 33 rosettes in `Letters` for Vizerunok. Each number gives the letter’s position in the Ukrainian alphabet. Start at the top left below the border. Read the straight rows from left to right and from top to bottom. A short name repeats along a row. On a square, a longer name runs across four to seven diamonds. The staggered rows repeat whole lines starting halfway down the text. A cross inside the name marks a space or hyphen. Crosses after the name fill empty diamonds.
+
+Join two names with `+` or `&`. Start the first name on row one and the second on row two. Read every other row for each name. Both use the same line width and each takes as many lines as it needs.
+
+The [name list and sources](../src/ManagedCode.Vizerunok/names.json) link spellings to places through published records. Ukrainian spellings and their Ukrainian variants take priority. If names share a Latin spelling, the entry that lists it first in `en` wins. File order breaks ties. Repeating a spelling in one entry has no effect.
+
+The border comes from the first listed region with historical designs in the catalogue. When no such region is available, including for names listed under `everywhere`, try each letter of the name in order until one starts a Ukrainian design title. If none matches, use all historical designs. Add the sign numbers of the first name, then count that far around the eligible designs in key order. Count the same way through the border motifs. Crosses add nothing to the sum.
+
 <a id="interpretation"></a>
 
 ## Reading the evidence
@@ -64,7 +74,7 @@ Tetiana Pata taught at the decorative painting school. The heritage portal dates
 
 1. [Petrykivka decorative painting (UNESCO ICH)](<https://ich.unesco.org/en/RL/petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrainian-ornamental-folk-art-00893>) — Heritage listing
 2. [Petrykivka painting](<https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81>) — Overview and terminology
-3. [The history of Petrykivka decorative painting in the collection of the Dnipro National Historical Museum](<https://www.museum.dp.ua/uk/petrikovka/>) — The museum holds copies of wall paintings made in 1913.
+3. [The history of Petrykivka painting in the collection of the Dnipro museum](<https://www.museum.dp.ua/uk/petrikovka/>) — The museum holds copies of wall paintings made in 1913.
 4. [Petrykivka painting, Ukrainian decorative painting of the 19th–21st centuries](<https://authenticukraine.com.ua/blog/petrikivskij-rozpis>) — School opening in 1935
 5. [Petrykivka painting](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPetrykivkapainting.htm>) — School opening in 1936 and freehand brushwork
 6. [Petrykivka in 1913. Drawings by Yevheniia Evenbakh](<https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/>) — Flower from a running border
@@ -133,7 +143,7 @@ The KNUKiM library illustrates a painted stove tile dated 1840. [3](<https://lib
 1. [Tradition of Kosiv painted ceramics (UNESCO ICH)](<https://ich.unesco.org/en/RL/tradition-of-kosiv-painted-ceramics-01456>) — Heritage listing
 2. [Kosiv painted ceramics](<https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%BC%D0%B0%D0%BB%D1%8C%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0>) — Overview and terminology
 3. [Kosiv painted ceramics. Library of the Kyiv National University of Culture and Arts](<https://lib.knukim.edu.ua/proekti-biblioteki/proekt-skarbi-nacii/kosivska-malovana-keramika/>) — Local practice and terminology
-4. [Kosiv stove tiles from the Fihol collection](<https://nz.lviv.ua/archiv/2012-4/18.pdf>) — Mid-19th-century tiles
+4. [Stove tiles in the Fihol family collection](<https://nz.lviv.ua/archiv/2012-4/18.pdf>) — Mid-19th-century tiles
 5. [Ivan Honchar Museum · KN-2279](<https://honchar.org.ua/collections/detail/1938>) — Bowl, semicircle on rim
 6. [Ivan Honchar Museum · KN-2599](<https://honchar.org.ua/collections/detail/2124>) — Bowl, three-part sprig
 
@@ -202,7 +212,7 @@ The village of Trypillia in Kyiv oblast gave the culture its name. All five shap
 ### Sources
 
 1. [Trypillia culture (Internet Encyclopedia of Ukraine)](<https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTrypilliaculture.htm>) — Historical and regional context
-2. [Ya. Yakovyshyna. Painted ornament on pottery of the Zalishchyky group of Trypillia (2012)](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>) — Regional history and technique
+2. [Painted ornament on pottery of the Zalishchyky group of Trypillia](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf>) — Regional history and technique
 3. [Trypillia culture](<https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0>) — Overview and terminology
 4. [Contacts of Eneolithic cultures and their local groups](<https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4>) — Zalishchyky group chronology
 5. [Ya. Yakovyshyna · MDAPV 16 (2012) · plate 8 · II.3 · p. 133](<https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf#page=11>) — Painted vessel, plate element

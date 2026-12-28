@@ -1,0 +1,261 @@
+{
+  "$schema": "../pattern.schema.json",
+  "key": "krasnoilsk-bears",
+  "lat": 48.0147,
+  "lon": 25.5872,
+  "pen": "brush",
+  "schemes": [
+    "Repeat",
+    "Bands",
+    "Medallion"
+  ],
+  "schemeSources": [
+    "ukrainer",
+    "kurier"
+  ],
+  "layout": {
+    "focus": {
+      "Bands": [
+        1,
+        3
+      ],
+      "Repeat": [
+        2,
+        5,
+        0
+      ],
+      "Medallion": [
+        4,
+        0
+      ]
+    }
+  },
+  "palettes": [
+    {
+      "ground": "#1d1613",
+      "main": "#dfb968",
+      "second": "#bd3626",
+      "accent": "#f6ead0",
+      "line": "#a8772f"
+    }
+  ],
+  "acceptance": {
+    "status": "recorded",
+    "object": "cloth",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 2011,
+      "en": "The oldest description we found is a report from January 2011. It already names the haystack of Putna, the hearts of Sus and the long wings of Trazhany.",
+      "uk": "Найдавніший опис, який ми знайшли, — це репортаж за січень 2011 року. У ньому вже є копиця з Путни, серця із Суса й довгі крила з Тражан.",
+      "sources": [
+        "lb"
+      ]
+    }
+  },
+  "title": {
+    "en": "Straw bears of the Krasnoilsk Malanka",
+    "uk": "Солом’яні ведмеді Красноїльської Маланки",
+    "sources": [
+      "ukrainer",
+      "kurier"
+    ]
+  },
+  "label": {
+    "en": "Krasnoilsk bears",
+    "uk": "Красноїльські ведмеді",
+    "sources": [
+      "ukrainer"
+    ]
+  },
+  "region": {
+    "en": "Bukovyna",
+    "uk": "Буковина",
+    "sources": [
+      "ukrainer",
+      "center"
+    ]
+  },
+  "oblast": {
+    "en": "Chernivtsi",
+    "uk": "Чернівецька",
+    "sources": [
+      "wiki",
+      "ukrainer"
+    ]
+  },
+  "place": {
+    "en": "Krasnoilsk, Chernivtsi oblast",
+    "uk": "Красноїльськ, Чернівецька область",
+    "sources": [
+      "wiki",
+      "ukrainer"
+    ]
+  },
+  "craft": {
+    "en": "Straw costumes",
+    "uk": "Костюми із соломи",
+    "sources": [
+      "ukrainer",
+      "kurier"
+    ]
+  },
+  "description": {
+    "en": "At Malanka the young men of Krasnoilsk dress up as straw bears. Every neighbourhood has its own bear. One looks like a haystack, another wears wings in the shape of a heart, a third has wings several metres long.",
+    "uk": "На Маланку хлопці в Красноїльську вбираються в солом’яних ведмедів. У кожному куті ведмідь свій. Один схожий на копицю, в іншого крила серцем, а в третього вони завдовжки кілька метрів.",
+    "sources": [
+      "ukrainer",
+      "lb",
+      "kurier"
+    ]
+  },
+  "technique": {
+    "en": "For a winged bear people twist thick ropes of hay or straw, wind them round the person and sew them together right on the body. For a haystack they tie tufts of straw to a sheepskin coat. The finished costume weighs fifty kilograms and more.",
+    "uk": "Для крилатого ведмедя скручують товсті канати із сіна або соломи, обвивають ними людину й зшивають просто на ній. Для копиці до кожуха прив’язують жмути соломи. Готовий костюм важить пів центнера й більше.",
+    "sources": [
+      "ukrainer",
+      "kurier"
+    ]
+  },
+  "usage": {
+    "en": "The costume is worn once a year, on the feast of Malanka, the old New Year’s Eve. From the evening of 13 January until the next day the bears go from yard to yard with music. Most people in Krasnoilsk are Romanians, and this is their custom.",
+    "uk": "Костюм вдягають раз на рік, на свято Маланки, напередодні старого Нового року. З вечора 13 січня й до наступного дня ведмеді ходять з музикою від двору до двору. У Красноїльську живуть переважно румуни, і це їхній звичай.",
+    "sources": [
+      "ukrainer",
+      "kurier",
+      "wiki"
+    ]
+  },
+  "colors": {
+    "en": "The golden colour of straw comes first. The sources do not name the colours of the flowers and embroidery, so the red, the white and the dark ground are our choice.",
+    "uk": "Головний тут золотавий колір соломи. Кольорів квітів і вишивки джерела не називають, тому червоне, біле й темне тло вибрали ми.",
+    "sources": [
+      "kurier",
+      "radio"
+    ]
+  },
+  "history": [
+    {
+      "year": 2011,
+      "en": "A photo report from Krasnoilsk describes three kinds of straw bears and wings up to six metres across.",
+      "uk": "Фоторепортаж із Красноїльська описує три види солом’яних ведмедів і крила до шести метрів у розмаху.",
+      "sources": [
+        "lb"
+      ]
+    },
+    {
+      "year": 2014,
+      "en": "A newspaper wrote about a film on the Krasnoilsk Malanka and told how the straw ropes are made and sewn. It calls the custom six centuries old, but names no early record.",
+      "uk": "Газета написала про фільм «Красна Маланка» й розповіла, як плетуть і зшивають солом’яні канати. Звичай там називають шестисотлітнім, та давніх записів не наводять.",
+      "sources": [
+        "kurier"
+      ]
+    },
+    {
+      "year": 2018,
+      "en": "Ukrainer recorded that the wings used to be about three metres long and now reach six, and that haystack bears appeared later than winged ones.",
+      "uk": "Видання «Українер» записало, що колись крила мали близько трьох метрів, а тепер сягають шести, і що копиці з’явилися пізніше за крилатих.",
+      "sources": [
+        "ukrainer"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Красноїльськ",
+      "english": {
+        "title": "Krasnoilsk"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%97%D0%BB%D1%8C%D1%81%D1%8C%D0%BA",
+      "supports": {
+        "en": "Further reading, the place, its people and Malanka on 13 and 14 January",
+        "uk": "Для додаткового читання: селище, його мешканці й Маланка 13 і 14 січня"
+      }
+    },
+    {
+      "id": "ukrainer",
+      "kind": "Article",
+      "title": "Красноїльська Маланка. Відродження карнавалу",
+      "english": {
+        "title": "Krasnoilsk Malanka, the return of a carnival",
+        "author": "Ukrainer"
+      },
+      "author": "Українер",
+      "year": 2018,
+      "url": "https://www.ukrainer.net/krasnoyilska-malanka/",
+      "supports": {
+        "en": "Neighbourhoods, winged bears and haystacks, hay ropes, heart wings, embroidered chest",
+        "uk": "Кути, крилаті ведмеді й копиці, канати із сіна, крила серцем, вишивка на грудях"
+      }
+    },
+    {
+      "id": "kurier",
+      "kind": "News",
+      "title": "Найважчі крила у ведмедя",
+      "english": {
+        "title": "The bear has the heaviest wings",
+        "author": "Liudmyla Yanovska"
+      },
+      "author": "Людмила Яновська",
+      "year": 2014,
+      "url": "https://ukurier.gov.ua/uk/articles/najvazhchi-krila-u-vedmedya/",
+      "supports": {
+        "en": "Straw ropes, sewing the costume on the body, its weight, the time of the feast",
+        "uk": "Солом’яні канати, зшивання костюма на тілі, його вага, час свята"
+      }
+    },
+    {
+      "id": "lb",
+      "kind": "News",
+      "title": "Маланка у крові",
+      "english": {
+        "title": "Malanka in the blood",
+        "author": "Max Levin"
+      },
+      "author": "Макс Левін",
+      "year": 2011,
+      "url": "https://lb.ua/culture/2011/01/16/80865_malanka_u_krasnoilsku.html",
+      "supports": {
+        "en": "Report of 16 January 2011: the haystack of Putna, the wings of Trazhany, the hearts of Sus",
+        "uk": "Репортаж за 16 січня 2011 року: копиця з Путни, крила з Тражан, серця із Суса"
+      }
+    },
+    {
+      "id": "radio",
+      "kind": "News",
+      "title": "Красноїльська Маланка: український карнавал до старого Нового року",
+      "english": {
+        "title": "Krasnoilsk Malanka, a Ukrainian carnival for the old New Year",
+        "author": "Serhii Nuzhnenko, Sabina Pukhka"
+      },
+      "author": "Сергій Нужненко, Сабіна Пухка",
+      "year": 2022,
+      "url": "https://www.radiosvoboda.org/a/31048285.html",
+      "supports": {
+        "en": "Large flowered wings with small lanterns in Trazhany, haystacks in Putna",
+        "uk": "Великі квітчані крила з ліхтариками в Тражанах, копиці в Путні"
+      }
+    },
+    {
+      "id": "center",
+      "kind": "Article",
+      "title": "Ведмежі турніри у маланкарському дійстві",
+      "english": {
+        "title": "Bear tournaments in the Malanka play",
+        "author": "Ivanna Stefiuk"
+      },
+      "author": "Іванна Стеф’юк",
+      "year": 2026,
+      "url": "https://bukcentre.cv.ua/index.php/tradytsiina-kultura/zvychai-ta-obriady/7703-vedmezhi-turniry-u-malankarskomu-diystvi-syuzhety-yaki-nasharovuyutsya.html",
+      "supports": {
+        "en": "Bukovyna Centre of Culture: bears like small haystacks in Putna and wide wings in Trazhany, Sus and Dial",
+        "uk": "Буковинський центр культури: ведмеді-копиці в Путні та широкі крила в Тражанах, Сусі й Дялі"
+      }
+    }
+  ]
+}

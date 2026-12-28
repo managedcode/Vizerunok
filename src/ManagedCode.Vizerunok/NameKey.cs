@@ -84,6 +84,14 @@ internal static class NameKey
         return result.ToString();
     }
 
+    // Use the same pinned canonical decompositions in invariant WebAssembly.
+    internal static Rune WithoutAccent(Rune rune)
+    {
+        while (Parts.TryGetValue(rune.Value, out var pair) && Classes.ContainsKey(pair.Second))
+            rune = new Rune(pair.First);
+        return rune;
+    }
+
     private static void Decompose(int value, List<int> points)
     {
         if (value is >= 0xAC00 and <= 0xD7A3)

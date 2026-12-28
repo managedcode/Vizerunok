@@ -5,7 +5,7 @@ using static ManagedCode.Vizerunok.Drawing.Canvas;
 
 namespace ManagedCode.Vizerunok.Drawing;
 
-internal sealed record DrawingResult(IReadOnlyList<DrawnMotif> Motifs, string Body, LocalizedText Layout, List<LocalizedText> Notes, Palette[] Palettes, AccessibilityReport Report, bool IsSeamless);
+internal sealed record DrawingResult(IReadOnlyList<DrawnMotif> Motifs, string Body, LocalizedText Layout, List<LocalizedText> Notes, Palette[] Palettes, AccessibilityReport Report, bool IsSeamless, int LetterColumns);
 
 internal sealed class Scene(School key, string normalized, PatternOptions options)
 {
@@ -81,9 +81,17 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
         return contacts;
     }
 
-    internal DrawingResult Finish(LocalizedText layout, IReadOnlyList<School>? schools = null, DrawnMotif[]? motifs = null, bool? seamless = null)
+    internal DrawingResult Finish(LocalizedText layout, IReadOnlyList<School>? schools = null, DrawnMotif[]? motifs = null, bool? seamless = null, LetterField? field = null)
     {
-        var palette = Palette.Resolve(Paints[_paint], new Contacts(_pairs, _area, false, 0), Outlined(key));
+        if (field is not null)
+        {
+            // Reserve every distinct thread against the ground and every
+            // other thread, including pairs absent from the border stamp.
+            for (var i = 1; i < 5; i++)
+                for (var j = 0; j < i; j++) _pairs |= Contacts.Bit(i, j);
+        }
+        var palette = Palette.Resolve(Paints[_paint], new Contacts(_pairs, _area, false, 0), Outlined(key),
+            threads: field is not null, fixedGround: field is not null && options.Color is not null);
 
         // All internal references are scoped by the normalized request. Single-school
         // tiles contain no IDs. The ground is uninterrupted under all cut edges.
@@ -171,9 +179,10 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
             joins.Clear();
         }
         FlushJoins();
+        field?.Write(defs, svg, prefix, colors, Width, Height);
         var content = defs.Length == 0 ? svg.ToString() : $"<defs>{defs}</defs>{svg}";
         return new(Array.AsReadOnly(motifs ?? [new(key, Design.Main + 1)]), content, layout, Notes, [palette], new(Array.AsReadOnly(palette.Results)),
-            seamless ?? _singleOrInset);
+            seamless ?? _singleOrInset, field?.Columns ?? 0);
     }
 
     private static void PaintBody(StringBuilder output, ReadOnlySpan<char> body, string[] colors)

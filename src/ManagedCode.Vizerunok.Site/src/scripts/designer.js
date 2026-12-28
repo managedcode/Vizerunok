@@ -8,7 +8,8 @@ const rectangle = shape => shape === "card" || shape === "strip";
 
 function valid(o) {
   const repeat = o.scheme === "repeat" || (!o.scheme && (o.arrangement || (o.grid && !rectangle(o.shape))));
-  if (rectangle(o.shape) && o.scheme && !["bands", "repeat"].includes(o.scheme)) return false;
+  if (rectangle(o.shape) && o.scheme && !["letters", "bands", "repeat"].includes(o.scheme)) return false;
+  if (o.scheme === "letters") return !o.grid && !o.variety && !o.arrangement;
   if (o.variety && o.variety < o.schools.length) return false;
   if (o.arrangement && (!repeat || (o.grid % 2 === 1 && o.arrangement !== "straight"))) return false;
   return !(repeat && o.grid === 1 && o.schools.length > 1 && !rectangle(o.shape));
@@ -18,7 +19,8 @@ export function normalize(o) {
   for (const key of Object.keys(automatic)) {
     if (!allowed(key, o[key])) o[key] = automatic[key];
   }
-  if (o.scheme && rectangle(o.shape) && !["bands", "repeat"].includes(o.scheme)) Object.assign(o, automatic);
+  if (o.scheme && rectangle(o.shape) && !["letters", "bands", "repeat"].includes(o.scheme)) Object.assign(o, automatic);
+  if (o.scheme === "letters") Object.assign(o, automatic, { scheme: "letters" });
   if (o.variety < o.schools.length) o.variety = null;
   if (!valid(o)) o.arrangement = "";
   if (!valid(o)) o.grid = null;
@@ -43,7 +45,7 @@ export function designer(generate, change) {
   let drawing, version = 0;
   function selection(key, value) {
     const { options, scheme } = drawing;
-    if (key === "scheme" && !value) return { ...automatic };
+    if (key === "scheme" && (!value || value === "letters")) return { ...automatic, scheme: value };
     const delta = { [key]: key === "grid" || key === "variety" ? Number(value) || null : value };
     if (key === "grid" && value && !options.scheme && options.shape === "cover") delta.scheme = scheme;
     if (key === "scheme" && value !== "repeat" || key === "grid" && value % 2 && options.arrangement !== "straight")
@@ -56,7 +58,7 @@ export function designer(generate, change) {
     const { options } = drawing;
     const jobs = [];
     for (const key of Object.keys(automatic)) {
-      $(key).hidden = key === "arrangement" && drawing.scheme !== "repeat";
+      $(key).hidden = key === "arrangement" && drawing.scheme !== "repeat" || key !== "scheme" && drawing.scheme === "letters";
       for (const input of radios(key)) {
         const next = { ...options, ...selection(key, input.value) };
         input.checked = input.value === String(options[key] || "");

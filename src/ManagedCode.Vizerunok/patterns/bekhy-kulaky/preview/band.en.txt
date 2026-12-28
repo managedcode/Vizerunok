@@ -1,0 +1,34 @@
+“Lviv” · Korosten carpets with fists and Cossacks
+Historical pattern · Bekhy and other villages around Korosten, Zhytomyr oblast
+
+The museum in Pyrohiv keeps carpets of the Korosten area from the late 19th century, with lozenges, stars, hooked figures and toothed edges. The oldest carpet at a Zhytomyr exhibition in 2023 came from the Korosten district and was dated 1904. The ethnographer Kornii Cherviak described the carpets of the area and wrote down the names “v kulaky”, “v kozaky”, “v kruhy” and “v vazony”. Bekhy is first on the list of weaving villages. By the 1920s the Cossacks had gone out of fashion. A new flower carpet, copied from cross-stitch, cost two or three times more.
+Carpets were woven at home on a loom, with wool on a linen warp, in two strips that were then sewn together. The weavers called their two ways of work “v lavku” and “v spusk”.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Octagons. An eight-petalled star sits in every octagon. Red and green octagons take turns like squares on a chessboard.
+Edge with teeth. A broken line runs along the edge of a carpet, with stars above and below it. Rows of small teeth close the band.
+Lozenges. Lozenges in red, green and black fill the whole field. Each has two smaller ones inside.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #efdcb0, the main colours are #b5281c and #1b1a20, with #dba03a for accents and #5c8d56 for outlines.
+Lightness adjusted for visibility #3f6f3a → #5c8d56.
+Traditional palette · Red, black, green, yellow and white. Older carpets have a light or green ground, newer ones a black or dark red one.
+Colour check in five views passed. Minimum contrast 4.10∶1, minimum OKLab distance 0.088.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school bekhy-kulaky --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%91%D0%B5%D1%85%D0%B8_(%D0%9A%D0%BE%D1%80%D0%BE%D1%81%D1%82%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=9
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=8
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=7
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=6
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=5
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=14
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=4
+https://periodicals.karazin.ua/uahistory/article/download/29290/25655/
+https://www.ukrinform.ua/rubric-culture/3664905-u-zitomiri-vidkrilas-vistavka-rucnogo-kilimarstva.html
+https://kyiv.ua.museum-digital.org/object/1485

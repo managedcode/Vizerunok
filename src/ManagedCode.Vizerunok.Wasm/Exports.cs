@@ -110,7 +110,6 @@ internal static unsafe class Exports
             Figure = Enum.Parse<PatternFigure>(args[4].GetString()!, true),
             Roundness = args[5].GetDouble(),
             Calm = args[6].GetDouble(),
-            Mix = Choice<PatternMix>("mix") ?? PatternMix.One,
             Styles = Number("styles"),
             Subject = Choice<PatternSubject>("subject") ?? PatternSubject.Any,
             Invent = extended && settings.TryGetProperty("invent", out var invent) ? invent.GetBoolean() : null,
@@ -122,9 +121,11 @@ internal static unsafe class Exports
             Variety = Number("variety"),
             Arrangement = Choice<PatternArrangement>("arrangement"),
         };
+        if (Choice<PatternMix>("mix") is { } mix) options = options with { Mix = mix };
         if (args[7].GetString() is { Length: > 0 } theme)
             options = options with { Theme = Enum.Parse<PatternTheme>(theme, true) };
-        var art = Artwork.Draw(args[0].GetString()!, options, Language(args[9].GetBoolean()), shape == "badge");
+        var language = Language(args[9].GetBoolean());
+        var art = Artwork.Draw(args[0].GetString()!, options, language, shape == "badge");
         var pattern = art.Pattern;
         string[] fields = [art.Svg, pattern.School.Key, art.Text, .. pattern.Accessibility.Results.Select(result =>
             FormattableString.Invariant($"{result.Vision} {result.ShapeContrast:F2} {result.ColorDifference:F3} {result.Passes}"))];
@@ -136,6 +137,32 @@ internal static unsafe class Exports
             string.Join(' ', pattern.Motifs.Select(m => FormattableString.Invariant($"{m.School.Key}/{m.Number}") +
                 (m.Offset is { } offset ? FormattableString.Invariant($"~{offset.X},{offset.Y}") : ""))),
             pattern.IsSeamless ? "true" : "false",
+            string.Join(' ', pattern.Letters.Select(Encode)), Homeland(pattern.Homeland, language),
             .. pattern.Schools.Select(s => s.Key)];
     }
+
+    // Each base-27 digit packs three row-major cells, most significant
+    // first. Escape spaces in typed text so one sign is always one token.
+    private static string Encode(PatternLetter letter)
+    {
+        var sign = string.Create(27, letter.Sign, static (result, cells) =>
+        {
+            for (var i = 0; i < result.Length; i++)
+            {
+                var j = 3 * i;
+                var value = 9 * (cells[j] - '0') + 3 * (cells[j + 1] - '0') + cells[j + 2] - '0';
+                result[i] = "0123456789abcdefghijklmnopq"[value];
+            }
+        });
+        var kind = letter.Letter is null ? 's' : letter.IsDigit ? 'd' : letter.IsVowel ? 'v' : 'c';
+        var typed = letter.Typed.Replace(" ", "%20", StringComparison.Ordinal);
+        return FormattableString.Invariant($"{typed}:{letter.Letter}:{letter.Number}:{kind}:{sign}");
+    }
+
+    private static string Homeland(PatternHomeland? home, PatternLanguage language) => home switch
+    {
+        null => "",
+        { Oblast: { } code } => $"region|{code}|{home.Source!.OriginalString}|{home.Why!.In(language)}",
+        _ => FormattableString.Invariant($"letter|{home.Letter}|{home.Candidates}"),
+    };
 }

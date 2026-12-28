@@ -2,6 +2,7 @@ import { shareCards } from "./card.js";
 import { engine } from "./engine.js";
 import { download } from "./files.js";
 import { defaults, fragment, generate, lot, recall, remember, surprise } from "./pattern.js";
+import { letters } from "./letters.js";
 import { home } from "./place.js";
 import { latest, preview, render } from "./render.js";
 
@@ -25,14 +26,32 @@ export function studio(section) {
     ? { ...defaults, schools: [], name: field.value.trim() || names[turn][0] }
     : surprise(number, chosen("mix"), chosen("subject"));
 
+  /** A letter lights up on the cloth: the same drawing with yellow under its signs. */
+  const spell = letters($("letters"), async svg => {
+    const now = drawing;
+    const canvas = svg ? await render(svg, now.title, 1080) : now.canvas;
+    if (drawing === now) show({ canvas });
+  });
+
   /** Every ornament of the pattern leads to its page. */
-  function origins(keys) {
+  function origins(keys, homeland) {
+    $("origins").previousSibling.textContent = $("origins").dataset[homeland ? "border" : "whole"] + ": ";
     $("origins").replaceChildren(...keys.flatMap((key, i) => {
       const link = document.createElement("a"), [title, land] = places[key];
       link.href = home + "schools/" + key + "/";
       link.textContent = title;
       return [...(i ? [" + "] : []), link, ...(keys.length === 1 ? [", " + land] : [])];
     }));
+    const why = $("homeland");
+    why.hidden = !homeland;
+    if (!homeland) return;
+    why.textContent = homeland.why ?? why.dataset.letter.replace("*", homeland.letter);
+    if (homeland.url) {
+      const source = document.createElement("a");
+      source.href = homeland.url;
+      source.textContent = why.dataset.source;
+      why.append(" ", source);
+    }
   }
 
   function parts(motifs) {
@@ -49,9 +68,10 @@ export function studio(section) {
   }
 
   /** Why it is so, in plain words. The full text with the sources goes into the archive. */
-  function explain(story) {
+  function explain({ story, letters }) {
     const [, about, layout] = story.split("\n\n");
-    $("why").replaceChildren(...[about, layout].map(text => {
+    // The steps of a name go line by line.
+    $("why").replaceChildren(...(letters.length ? about.split("\n") : [about, layout]).map(text => {
       const paragraph = document.createElement("p");
       paragraph.textContent = text.replaceAll("\n", " ");
       return paragraph;
@@ -88,9 +108,10 @@ export function studio(section) {
     now.canvas = await render(now.svg, now.title + ", " + now.options.name);
     if (drawing !== now) return;
     show(now);
-    origins(now.keys);
+    spell(now);
+    origins(now.keys, now.homeland);
     parts(now.motifs);
-    explain(now.story);
+    explain(now);
     remember(now.options);
     $("customise").href = home + "create/" + fragment(now.options);
     section.dataset.ready = "";

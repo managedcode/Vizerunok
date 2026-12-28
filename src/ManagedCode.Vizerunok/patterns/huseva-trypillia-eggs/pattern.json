@@ -1,0 +1,287 @@
+{
+  "key": "huseva-trypillia-eggs",
+  "lat": 48.5079,
+  "lon": 32.2623,
+  "pen": "wax",
+  "schemes": [
+    "Radial",
+    "Repeat",
+    "Bands"
+  ],
+  "schemeSources": [
+    "egg1",
+    "egg2",
+    "egg3"
+  ],
+  "palettes": [
+    {
+      "ground": "#1d4a39",
+      "main": "#fcf5e2",
+      "second": "#8fc8e0",
+      "accent": "#123026",
+      "line": "#6fae74"
+    },
+    {
+      "ground": "#56301b",
+      "main": "#fdf4df",
+      "second": "#dcc08f",
+      "accent": "#1a120d",
+      "line": "#a9713f"
+    },
+    {
+      "ground": "#8d2519",
+      "main": "#f5c748",
+      "second": "#8fb552",
+      "accent": "#541009",
+      "line": "#f5c748"
+    }
+  ],
+  "acceptance": {
+    "status": "modern",
+    "object": "eggs",
+    "repeatable": true,
+    "author": {
+      "en": "Vizerunok",
+      "uk": "Візерунок",
+      "sources": [
+        "egg1"
+      ]
+    },
+    "year": 2026,
+    "basis": {
+      "en": "Grows from three eggs that L. H. Huseva, a teacher at the Kirovohrad pedagogical institute, wrote in 1993, and from the signs of Trypillia pottery that she chose for them.",
+      "uk": "Виростає з трьох писанок, які 1993 року написала Л. Г. Гусєва, викладачка Кіровоградського педагогічного інституту, і зі знаків трипільської кераміки, які вона для них узяла.",
+      "sources": [
+        "egg1",
+        "egg2",
+        "egg3"
+      ]
+    },
+    "rights": {
+      "en": "Huseva’s eggs are an author’s work, so none was copied. We drew new ornaments from the plain signs named in the museum records: circles, half circles, wavy and spiral lines, dots, crosses and diamonds.",
+      "uk": "Писанки Гусєвої є авторським твором, тому жодної ми не копіювали. Нові орнаменти складено з простих знаків, названих у музейних записах: кіл, півкіл, хвилястих і спіральних ліній, крапок, хрестів і ромбів."
+    }
+  },
+  "title": {
+    "en": "Kropyvnytskyi eggs with Trypillia signs",
+    "uk": "Кропивницькі писанки з трипільськими знаками",
+    "sources": [
+      "egg1",
+      "egg2",
+      "egg3"
+    ]
+  },
+  "label": {
+    "en": "Trypillia signs on eggs",
+    "uk": "Трипільські знаки на писанках",
+    "sources": [
+      "egg1"
+    ]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": [
+      "egg1"
+    ]
+  },
+  "region": {
+    "en": "Kirovohrad region",
+    "uk": "Кіровоградщина",
+    "sources": [
+      "egg1"
+    ]
+  },
+  "oblast": {
+    "en": "Kirovohrad",
+    "uk": "Кіровоградська",
+    "sources": [
+      "egg1"
+    ]
+  },
+  "place": {
+    "en": "Kropyvnytskyi, where the author of the eggs taught and where the museum keeps them",
+    "uk": "Кропивницький, де авторка писанок викладала і де їх зберігає музей",
+    "sources": [
+      "egg1",
+      "egg2",
+      "egg3"
+    ]
+  },
+  "description": {
+    "en": "Circles, half circles, waves, spirals, dots and diamonds from ancient pots, written with wax on an egg. One egg is green, white and sky blue, another is brown, black, white and beige, the third is red, yellow and green.",
+    "uk": "Кола, півкола, хвилі, спіралі, крапки й ромби з прадавніх горщиків, написані воском на яйці. Одна писанка зелена, біла й блакитна, друга коричнева, чорна, біла й бежева, третя червона, жовта й зелена.",
+    "sources": [
+      "egg1",
+      "egg2",
+      "egg3"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Trypillia potters painted circles, spirals and wavy bands on clay. The museum dates this culture to the 5th–3rd millennia BC. No eggs with writing are known from that time.",
+      "uk": "Трипільські гончарі малювали на глині кола, спіралі й хвилясті смуги. Музей датує цю культуру п’ятим – третім тисячоліттями до нашої ери. Писанок від тих часів ми не знаємо.",
+      "sources": [
+        "egg1",
+        "study",
+        "luba",
+        "wiki"
+      ]
+    },
+    {
+      "year": 1970,
+      "en": "Eggs with Trypillia designs are a young custom. They were first written in the 1970s in North America, among Ukrainians abroad, and later came to Ukraine.",
+      "uk": "Писанки з трипільськими візерунками є молодим звичаєм. Уперше їх почали писати в 1970-х роках у Північній Америці, серед українців за кордоном, а згодом вони прийшли й в Україну.",
+      "sources": [
+        "luba"
+      ]
+    },
+    {
+      "year": 1993,
+      "en": "L. H. Huseva, a teacher at the Kirovohrad pedagogical institute, wrote three such eggs. They are 5.6 to 6 cm high and are kept in the museum in Kropyvnytskyi.",
+      "uk": "Л. Г. Гусєва, викладачка Кіровоградського педагогічного інституту, написала три такі писанки. Вони заввишки від 5,6 до 6 см і зберігаються в музеї у Кропивницькому.",
+      "sources": [
+        "egg1",
+        "egg2",
+        "egg3"
+      ]
+    },
+    {
+      "year": 2026,
+      "en": "Vizerunok drew these ornaments.",
+      "uk": "Візерунок намалював ці орнаменти.",
+      "sources": [
+        "egg1"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The museum writes that the eggs were made with the old wax method. Lines are drawn with melted wax and the egg goes into dye, first a light one, then a darker one. Wax keeps the colour below it.",
+    "uk": "Музей пише, що писанки зроблено давньою восковою технікою. Лінії ведуть розтопленим воском, а яйце занурюють у фарбу, спершу світлу, потім темнішу. Віск береже колір під собою.",
+    "sources": [
+      "egg1",
+      "unesco"
+    ]
+  },
+  "usage": {
+    "en": "The three eggs came to the museum as works of folk art. The records say nothing about a rite or a feast.",
+    "uk": "Три писанки потрапили до музею як твори народної творчості. Про обряд чи свято в записах не сказано.",
+    "sources": [
+      "egg1",
+      "egg2",
+      "egg3"
+    ]
+  },
+  "colors": {
+    "en": "Green, white and sky blue on one egg. Black, brown, white and beige on another. Yellow, green and red on the third.",
+    "uk": "Зелений, білий і блакитний на одній писанці. Чорний, коричневий, білий і бежевий на другій. Жовтий, зелений і червоний на третій.",
+    "sources": [
+      "egg3",
+      "egg1",
+      "egg2"
+    ]
+  },
+  "sources": [
+    {
+      "id": "egg1",
+      "kind": "Museum",
+      "title": "Писанка · Центральноукраїнський обласний краєзнавчий музей · запис 351592",
+      "english": {
+        "title": "Pysanka, Central Ukrainian Regional Museum of Local History, record 351592"
+      },
+      "author": null,
+      "year": 1993,
+      "url": "https://museum.mincult.gov.ua/collections/351592",
+      "supports": {
+        "en": "Circles, half circles, wavy and spiral lines, dots, 1993, 6 cm, black, brown, white and beige",
+        "uk": "Кола, півкола, хвилясті й спіралеподібні лінії, крапки, 1993 рік, 6 см, чорний, коричневий, білий і бежевий"
+      }
+    },
+    {
+      "id": "egg2",
+      "kind": "Museum",
+      "title": "Писанка · Центральноукраїнський обласний краєзнавчий музей · запис 351667",
+      "english": {
+        "title": "Pysanka, Central Ukrainian Regional Museum of Local History, record 351667"
+      },
+      "author": null,
+      "year": 1993,
+      "url": "https://museum.mincult.gov.ua/collections/351667",
+      "supports": {
+        "en": "Crosses, diamonds, dots, circles and straight lines, 1993, 5.6 cm, yellow, green and red",
+        "uk": "Хрести, ромби, крапки, кола й прямі лінії, 1993 рік, 5,6 см, жовтий, зелений і червоний"
+      }
+    },
+    {
+      "id": "egg3",
+      "kind": "Museum",
+      "title": "Писанка · Центральноукраїнський обласний краєзнавчий музей · запис 351676",
+      "english": {
+        "title": "Pysanka, Central Ukrainian Regional Museum of Local History, record 351676"
+      },
+      "author": null,
+      "year": 1993,
+      "url": "https://museum.mincult.gov.ua/collections/351676",
+      "supports": {
+        "en": "Circles, half circles, dots, crosses, wavy and spiral lines, 1993, 6 cm, green, white and sky blue",
+        "uk": "Кола, півкола, крапки, хрести, хвилясті й спіралеподібні лінії, 1993 рік, 6 см, зелений, білий і блакитний"
+      }
+    },
+    {
+      "id": "luba",
+      "kind": "Website",
+      "title": "My Trypillian Pysanky",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Trypillian_Pysanky/Trypillian.html",
+      "supports": {
+        "en": "Trypillian eggs began in the 1970s in North America and are not traditional designs",
+        "uk": "Трипільські писанки почалися в 1970-х у Північній Америці й не є традиційними візерунками"
+      }
+    },
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Розписний орнамент керамічного посуду Заліщицької групи Трипілля",
+      "english": {
+        "title": "Painted ornament on pottery of the Zalishchyky group of Trypillia",
+        "author": "Ya. Yakovyshyna"
+      },
+      "author": "Я. Яковишина",
+      "year": 2012,
+      "url": "https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf",
+      "supports": {
+        "en": "Circles, ovals, running spirals, volutes and tangent circles on painted pots",
+        "uk": "Кола, овали, біжучі спіралі, волюти й кола з дотичними на мальованому посуді"
+      }
+    },
+    {
+      "id": "unesco",
+      "kind": "Register",
+      "title": "Pysanka, Ukrainian tradition and art of decorating eggs",
+      "author": "UNESCO",
+      "year": 2024,
+      "url": "https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134",
+      "supports": {
+        "en": "Wax and dyes",
+        "uk": "Віск і фарби"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Трипільська культура",
+      "english": {
+        "title": "Trypillia culture"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+      "supports": {
+        "en": "Further reading on the culture",
+        "uk": "Для додаткового читання про культуру"
+      }
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "key": "lychkove-stove",
+  "title": {
+    "en": "Painted stoves of Lychkove",
+    "uk": "Мальовані печі Личкового",
+    "sources": [
+      "history"
+    ]
+  },
+  "label": {
+    "en": "Lychkove stoves",
+    "uk": "Личківські печі",
+    "sources": [
+      "history"
+    ]
+  },
+  "craft": {
+    "en": "House painting",
+    "uk": "Хатній розпис",
+    "sources": [
+      "history"
+    ]
+  },
+  "region": {
+    "en": "Lower Dnipro",
+    "uk": "Нижня Наддніпрянщина",
+    "sources": [
+      "village"
+    ]
+  },
+  "oblast": {
+    "en": "Dnipropetrovsk",
+    "uk": "Дніпропетровська",
+    "sources": [
+      "village"
+    ]
+  },
+  "place": {
+    "en": "Lychkove, Dnipropetrovsk oblast",
+    "uk": "Личкове, Дніпропетровська область",
+    "sources": [
+      "history",
+      "village"
+    ]
+  },
+  "lat": 49.092,
+  "lon": 35.205,
+  "description": {
+    "en": "Two stoves from one village. One is covered with small flowers in even rows, like tiles, with a plant in a frame in the middle. The other has three tall plants side by side.",
+    "uk": "Дві печі з одного села. Одна вся в дрібних квітках, рівних, як кахлі, а посередині вазон у рамці. На другій три високі вазони поряд.",
+    "sources": [
+      "history"
+    ]
+  },
+  "history": [
+    {
+      "year": 1908,
+      "en": "A round paper painting was made in Lychkove, with pleated flowers and saw-edged leaves. It went to the museum of folk decorative art in Kyiv.",
+      "uk": "У Личковому намалювали на папері кругле панно з квітками-віялами й зубчастим листям. Аркуш потрапив до музею народного декоративного мистецтва в Києві.",
+      "sources": [
+        "album"
+      ]
+    },
+    {
+      "year": 1914,
+      "en": "The Kyiv museum sent the artist Mykola Valukynskyi to collect folk things in several provinces. He also painted watercolours of stoves, and two of them show Lychkove.",
+      "uk": "Київський музей відрядив художника Миколу Валукинського збирати народні речі в кількох губерніях. Він малював аквареллю й печі, дві з них личківські.",
+      "sources": [
+        "trip",
+        "history"
+      ]
+    },
+    {
+      "year": 2011,
+      "en": "The researchers Yuliia Smolii and Natalia Studenets described both stoves in the history of Ukrainian decorative art and printed one of the watercolours.",
+      "uk": "Дослідниці Юлія Смолій і Наталя Студенець описали обидві печі в історії декоративного мистецтва України й надрукували одну з акварелей.",
+      "sources": [
+        "history"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The stove was white, and only its hood, the broad front of the chimney, was painted all over. Thin coloured lines ran round the opening and the ledges. The three plants were painted on the wall itself. The flowers like tiles may have been painted on paper and pasted on.",
+    "uk": "Піч була біла, а розписували суцільно лише комин, тобто широку передню частину димаря. Отвір і виступи обводили тонкою кольоровою лінією, це звали підводкою. Три вазони намальовано просто на стінці. Квітки, схожі на кахлі, могли бути з мальованого паперу, який наклеювали.",
+    "sources": [
+      "history"
+    ]
+  },
+  "usage": {
+    "en": "A painted hood looked like a stove with painted tiles and brightened the house. In Ukraine people painted the house or freshened the painting before Christmas, Easter, Trinity and Pokrova.",
+    "uk": "Мальований комин нагадував піч із розписними кахлями й прикрашав хату. В Україні хату розписували або підновлювали перед Різдвом, Великоднем, Зеленими святами й Покровою.",
+    "sources": [
+      "history",
+      "stoves",
+      "esu"
+    ]
+  },
+  "colors": {
+    "en": "Red, green and blue on white. One of the two stoves had yellow too.",
+    "uk": "Червоне, зелене й синє на білому. На одній із двох печей було ще й жовте.",
+    "sources": [
+      "history"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#fbf5e6",
+      "main": "#b5352a",
+      "second": "#3d7a4b",
+      "accent": "#e6b03a",
+      "line": "#2b528f"
+    },
+    {
+      "ground": "#f1ede0",
+      "main": "#a23c2b",
+      "second": "#33694f",
+      "accent": "#dca63c",
+      "line": "#344c7a"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "history"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "stoves",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1914,
+      "en": "The watercolour of a Lychkove stove is dated 1914 and kept in the national museum of folk decorative art in Kyiv. A paper painting from the village is older, of 1908.",
+      "uk": "Акварель личківської печі датовано 1914 роком, вона зберігається в національному музеї народного декоративного мистецтва в Києві. Мальовка на папері з цього села ще давніша, 1908 року.",
+      "sources": [
+        "history",
+        "album"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Історія декоративного мистецтва України, том 4, розділ «Хатнє малювання»",
+      "english": {
+        "title": "History of the Decorative Art of Ukraine, volume 4, chapter on house painting",
+        "author": "Maksym Rylskyi Institute of Art Studies, Folklore and Ethnology"
+      },
+      "author": "Інститут мистецтвознавства, фольклористики та етнології імені Максима Рильського",
+      "year": 2011,
+      "kind": "Book",
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=368",
+      "supports": {
+        "en": "Two stoves of Lychkove, their panels, ribbon, contours and colours (pages 262–265), the list of pictures (page 277)",
+        "uk": "Дві печі з Личкового, дзеркала, стьожка, підводка й кольори (сторінки 262–265), список ілюстрацій (сторінка 277)"
+      }
+    },
+    {
+      "id": "album",
+      "title": "Українське народне мистецтво. Живопис",
+      "english": {
+        "title": "Ukrainian Folk Art. Painting",
+        "author": "Borys Butnyk-Siverskyi, Vasyl Nahai, Viktor Samoilovych"
+      },
+      "author": "Борис Бутник-Сіверський, Василь Нагай, Віктор Самойлович",
+      "year": 1967,
+      "kind": "Book",
+      "url": "https://www.etnolog.org.ua/pdf/e-biblioteka/mystectv/obraz/butniksiverskii_b_s_nagai_v_g_samoilovich_v_p_ukrainske_naro.pdf#page=151",
+      "supports": {
+        "en": "Sheet 109, a paper painting of 1908 from Lychkove in colour. The list is on page 46",
+        "uk": "Аркуш 109, мальовка 1908 року з Личкового в кольорі. Перелік на сторінці 46"
+      }
+    },
+    {
+      "id": "trip",
+      "title": "Українські та єврейські пам’ятки в замальовках Миколи Валукинського 1920–1921 років",
+      "english": {
+        "title": "Ukrainian and Jewish monuments in the drawings of Mykola Valukynskyi of 1920–1921",
+        "author": "Iryna Khodak"
+      },
+      "author": "Ірина Ходак",
+      "year": 2021,
+      "kind": "Article",
+      "url": "https://nte.etnolog.org.ua/uploads/2021/3/publications/34.pdf",
+      "supports": {
+        "en": "The journey of 1914, drawings of house painting in the Katerynoslav region",
+        "uk": "Поїздка 1914 року, замальовки хатніх стінописів Катеринославщини"
+      }
+    },
+    {
+      "id": "stoves",
+      "title": "Традиційна українська піч на Придніпров’ї",
+      "english": {
+        "title": "The traditional Ukrainian stove in the Dnipro region",
+        "author": "Tetiana Hloba"
+      },
+      "author": "Тетяна Глоба",
+      "year": 2024,
+      "kind": "Article",
+      "url": "https://www.dnipro.libr.dp.ua/index.php?prj_id=1420&route=information%2Fproject",
+      "supports": {
+        "en": "Painted stoves of the region, paper paintings pasted on the stove, the link with painted tiles",
+        "uk": "Мальовані печі краю, мальовки, якими обклеювали піч, зв’язок із мальованими кахлями"
+      }
+    },
+    {
+      "id": "esu",
+      "title": "Настінний розпис",
+      "english": {
+        "title": "Wall painting, Encyclopedia of Modern Ukraine",
+        "author": "Natalia Studenets"
+      },
+      "author": "Наталя Студенець",
+      "year": 2020,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-70767",
+      "supports": {
+        "en": "House painting before the great feasts, the whole of Ukraine",
+        "uk": "Розпис хати перед великими святами, вся Україна"
+      }
+    },
+    {
+      "id": "village",
+      "title": "Личкове",
+      "english": {
+        "title": "Lychkove"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9B%D0%B8%D1%87%D0%BA%D0%BE%D0%B2%D0%B5",
+      "supports": {
+        "en": "Where the village is",
+        "uk": "Де лежить село"
+      }
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+using System.Security.Cryptography;
+using System.Text;
 using ManagedCode.Vizerunok.Drawing;
 
 namespace ManagedCode.Vizerunok.Tests;
@@ -5,7 +7,7 @@ namespace ManagedCode.Vizerunok.Tests;
 public sealed class GenerationTests
 {
     [Test]
-    public async Task ANameAloneDrawsAPlainTileOfItsSchool()
+    public async Task AnAutomaticLetterBorderReplaysWithItsChosenSchool()
     {
         // The catalogue grows, so no test may depend on the school that a name happens to get.
         foreach (var name in new[] { "Lviv", "Лада", "Київ" })
@@ -13,7 +15,24 @@ public sealed class GenerationTests
             var tile = PatternGenerator.Generate(name);
             await Assert.That(tile.School.Group).IsEqualTo(PatternGroup.Historical);
             await Assert.That(tile.Motifs.Single().Invented).IsFalse();
-            await Assert.That(PatternGenerator.Generate(name, new() { School = tile.School.Key }).Svg).IsEqualTo(tile.Svg);
+            await Assert.That(PatternGenerator.Generate(name, new() { School = tile.School.Key, Scheme = PatternScheme.Letters }).Svg).IsEqualTo(tile.Svg);
+        }
+    }
+
+    [Test]
+    public async Task ExplicitSchoolTilesKeepTheirBytes()
+    {
+        foreach (var (name, school, expected) in new[]
+        {
+            ("Lviv", "yavoriv", "4a1fc9a810d7630a794f27428613c3c4014c8b256586128d65d323d7ef058bbb"),
+            ("Лада", "opishnia", "bec941a6e01385aaff3dc2252ffe869ca43ae7fa6bd6b0521e658b56505dc903"),
+            ("Київ", "hutsul", "cb792db4ee31666fa522f1b52be962f2d8756532b616066cc56f9b1831bba910"),
+        })
+        {
+            var tile = PatternGenerator.Generate(name, new() { School = school });
+            await Assert.That(tile.School.Group).IsEqualTo(PatternGroup.Historical);
+            await Assert.That(tile.Motifs.Single().Invented).IsFalse();
+            await Assert.That(Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(tile.Svg)))).IsEqualTo(expected);
         }
     }
 
@@ -24,7 +43,7 @@ public sealed class GenerationTests
         var stars = 0;
         foreach (var school in Schools.All.Where(s => s.Group == PatternGroup.Historical))
         {
-            foreach (var scheme in Enum.GetValues<PatternScheme>())
+            foreach (var scheme in Enum.GetValues<PatternScheme>().Where(s => s != PatternScheme.Letters))
             {
                 foreach (var grid in new[] { 1, 2, 3, 4, 6, 8 })
                 {
@@ -125,7 +144,7 @@ public sealed class GenerationTests
     public async Task FreeCreditsTheSourceAndRespectsAnExplicitPalette()
     {
         var free = new PatternOptions { Shape = PatternShape.Cover, Mix = PatternMix.Free, Invent = true };
-        var pattern = PatternGenerator.Generate("№ 18", free);
+        var pattern = PatternGenerator.Generate("№ 18", free with { Schools = ["askania", "vybiika", "vytynanka"] });
         await Assert.That(pattern.Motifs.Any(m => m.Offset.HasValue)).IsTrue();
         await Assert.That(pattern.Explain()).Contains("This motif is invented").And.Contains("free fantasy");
         await Assert.That(pattern.Explain().Any(c => c is >= '\u0400' and <= '\u052f')).IsFalse();

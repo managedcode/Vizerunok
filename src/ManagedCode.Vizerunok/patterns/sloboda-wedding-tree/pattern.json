@@ -1,0 +1,271 @@
+{
+  "key": "sloboda-wedding-tree",
+  "title": {
+    "en": "Sloboda wedding towels with a tree",
+    "uk": "Слобожанські весільні рушники з деревом",
+    "sources": [
+      "tk1857",
+      "tk1858",
+      "inventory"
+    ]
+  },
+  "label": {
+    "en": "Sloboda wedding towels",
+    "uk": "Слобожанські весільні рушники",
+    "sources": [
+      "inventory"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "tk1857",
+      "tk2075"
+    ]
+  },
+  "region": {
+    "en": "Sloboda Ukraine",
+    "uk": "Слобожанщина",
+    "sources": [
+      "tk1858"
+    ]
+  },
+  "oblast": {
+    "en": "Kharkiv",
+    "uk": "Харківська",
+    "sources": [
+      "tk2075",
+      "tk1858"
+    ]
+  },
+  "place": {
+    "en": "Kolontaiv and Horodnie near Krasnokutsk, Kharkiv oblast",
+    "uk": "Колонтаїв і Городнє на Краснокутщині, Харківська область",
+    "sources": [
+      "tk1858",
+      "tk2075"
+    ]
+  },
+  "lat": 50.114,
+  "lon": 35.237,
+  "description": {
+    "en": "A tree rises from a vase at each end of a long hempen towel. Flowering sprays are scattered over the crown, and a wavy branch with leaves runs all round the edge.",
+    "uk": "На обох кінцях довгого конопляного рушника з вазона росте дерево. Над кроною розкидані квіткові гілочки, а по краю біжить хвиляста гілка з листям.",
+    "sources": [
+      "tk1857",
+      "tk1858"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The Sumtsov museum in Kharkiv keeps two such towels of the late 19th century, one from Kolontaiv, the other from Cherneshchyna. Several villages in the region are called Cherneshchyna, and the museum does not say which one it was.",
+      "uk": "У харківському музеї імені Сумцова є два такі рушники кінця ХІХ століття, один із Колонтаєва, другий із Чернещини. Сіл із назвою Чернещина на Харківщині кілька, і музей не уточнює, з якої саме.",
+      "sources": [
+        "tk1857",
+        "tk1858"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Two more towels are from the early 20th century. On the one from Kolontaiv the tree has roots and a pair of birds. The one from Horodnie was embroidered by Tetiana Sychkar in white on red cloth.",
+      "uk": "Ще два рушники походять із початку ХХ століття. На колонтаївському дерево має коріння, а вгорі сидить пара птахів. Рушник із Городнього вишила Тетяна Сичкар, білим по червоному кумачу.",
+      "sources": [
+        "tk1859",
+        "tk2075"
+      ]
+    },
+    {
+      "year": 2010,
+      "en": "Olena Panteliei of the museum listed all four among its wedding towels. She wrote that roses with a bud meant a new family, and birds facing each other meant love and harmony.",
+      "uk": "Олена Пантєлєй із цього музею назвала всі чотири рушники серед весільних. Вона писала, що троянди з пуп’янком означали нову родину, а птахи, повернуті одне до одного, любов і злагоду.",
+      "sources": [
+        "inventory"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The pattern was drawn on bleached hempen cloth and sewn in chain stitch, so every line looks like a fine little chain. The Horodnie towel is worked in satin stitch.",
+    "uk": "Візерунок малювали на вибіленому конопляному полотні й вишивали тамбурним швом, тому кожна лінія схожа на тоненький ланцюжок. Рушник із Городнього вишито гладдю.",
+    "sources": [
+      "tk1857",
+      "tk1858",
+      "tk2075"
+    ]
+  },
+  "usage": {
+    "en": "These are wedding towels, nearly three metres long and more. The tree stands at both ends, and the branch follows the edge.",
+    "uk": "Це весільні рушники завдовжки майже три метри й більше. Дерево стоїть на обох кінцях, а гілка йде вздовж краю.",
+    "sources": [
+      "inventory",
+      "tk1857",
+      "tk1858",
+      "tk1859"
+    ]
+  },
+  "colors": {
+    "en": "Red with blue, red with black, red with green and rose. We left the rose thread out. On a towel from Krasnokutsk someone later added blue, green and yellow silk to the red.",
+    "uk": "Червоне із синім, червоне з чорним, червоне із зеленим і рожевим. Рожевої нитки ми не взяли. На рушнику з Краснокутська до червоного згодом додали синій, зелений і жовтий шовк.",
+    "sources": [
+      "tk1857",
+      "tk1858",
+      "tk1859",
+      "krasnokutsk"
+    ]
+  },
+  "pen": "stitch",
+  "palettes": [
+    {
+      "ground": "#f6f0e0",
+      "main": "#b3202c",
+      "second": "#27477f",
+      "accent": "#d9a13a",
+      "line": "#3f7348"
+    },
+    {
+      "ground": "#a91f2a",
+      "main": "#fbf5e8",
+      "second": "#fbf5e8",
+      "accent": "#f0cf8e",
+      "line": "#fbf5e8"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "tk1857",
+    "tk1858"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "rushnyky",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The museum dates the towels from Kolontaiv and Cherneshchyna to the late 19th century. It gives no exact year, so 1900 stands here for the end of that century.",
+      "uk": "Музей датує рушники з Колонтаєва й Чернещини кінцем ХІХ століття. Точного року він не називає, тому 1900 тут означає кінець століття.",
+      "sources": [
+        "tk1857",
+        "tk1858"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "tk1857",
+      "title": "Рушник, Тк-1857. Харківський історичний музей імені М. Ф. Сумцова",
+      "english": {
+        "title": "Towel, Tk-1857. Sumtsov Kharkiv Historical Museum"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://museum.kh.ua/kolektsiia/tk-1857/",
+      "supports": {
+        "en": "Towel from Cherneshchyna, late 19th century, tree from a vase, scatter of branches, wavy branch, chain stitch",
+        "uk": "Рушник із Чернещини, кінець ХІХ століття, дерево з вазона, розкидка гілок, хвиляста гілка, тамбурний шов"
+      }
+    },
+    {
+      "id": "tk1858",
+      "title": "Рушник, Тк-1858. Харківський історичний музей імені М. Ф. Сумцова",
+      "english": {
+        "title": "Towel, Tk-1858. Sumtsov Kharkiv Historical Museum"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://museum.kh.ua/kolektsiia/tk-1858/",
+      "supports": {
+        "en": "Towel from Kolontaiv, late 19th century, red and blue, tree in a vase, wavy branch, lozenges at the edge",
+        "uk": "Рушник із Колонтаєва, кінець ХІХ століття, червоні й сині нитки, дерево у вазоні, хвиляста гілка, ромби по краю"
+      }
+    },
+    {
+      "id": "tk1859",
+      "title": "Рушник, Тк-1859. Харківський історичний музей імені М. Ф. Сумцова",
+      "english": {
+        "title": "Towel, Tk-1859. Sumtsov Kharkiv Historical Museum"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://museum.kh.ua/kolektsiia/tk-1859/",
+      "supports": {
+        "en": "Towel of a Kolontaiv woman, early 20th century, red and black, tree with roots and a pair of birds",
+        "uk": "Рушник мешканки Колонтаєва, початок ХХ століття, червоне й чорне, дерево з корінням і пара птахів"
+      }
+    },
+    {
+      "id": "tk2075",
+      "title": "Рушник, Тк-2075. Харківський історичний музей імені М. Ф. Сумцова",
+      "english": {
+        "title": "Towel, Tk-2075. Sumtsov Kharkiv Historical Museum"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://museum.kh.ua/kolektsiia/tk-2075/",
+      "supports": {
+        "en": "Towel from Horodnie, early 20th century, white satin stitch on red cloth, made by Tetiana Sychkar",
+        "uk": "Рушник із Городнього, початок ХХ століття, біла гладь на червоному кумачі, вишила Тетяна Сичкар"
+      }
+    },
+    {
+      "id": "inventory",
+      "title": "Рушники із колекції ХІМ. 16-ті Сумцовські читання",
+      "english": {
+        "title": "Towels from the collection of the Kharkiv Historical Museum. 16th Sumtsov Readings",
+        "author": "Olena Panteliei"
+      },
+      "author": "Олена Пантєлєй",
+      "year": 2010,
+      "kind": "Article",
+      "url": "https://museum.kh.ua/academic/publications.html?n=125",
+      "supports": {
+        "en": "List of the wedding towels with their numbers, roses with a bud, lilies, paired birds",
+        "uk": "Перелік весільних рушників із номерами, троянди з пуп’янком, лілеї, парні птахи"
+      }
+    },
+    {
+      "id": "krasnokutsk",
+      "title": "Рушник КВС0627. Колекція «Відкрита скриня»",
+      "english": {
+        "title": "Towel KVS0627. Open Chest collection"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://kyiv.ua.museum-digital.org/object/2917",
+      "supports": {
+        "en": "Towel from Krasnokutsk volost, late 19th century, tree, vase, grapes and berries, marked as ritual",
+        "uk": "Рушник із Краснокутської волості, кінець ХІХ століття, дерево, вазон, виноград і ягідки, позначений як обрядовий"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Рушник",
+      "english": {
+        "title": "Rushnyk"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA",
+      "supports": {
+        "en": "Chain stitch on Sloboda towels, towels at a wedding. Further reading",
+        "uk": "Тамбурний шов на слобожанських рушниках, рушники на весіллі. Для додаткового читання"
+      }
+    }
+  ]
+}

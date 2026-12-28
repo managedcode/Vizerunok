@@ -1,0 +1,27 @@
+“Lviv” · Flower carpets of Nahoriany
+Historical pattern · Nahoriany, Chernivtsi oblast
+
+The Bukovyna culture centre writes that both flowers were already loved at the beginning of the 19th century. It does not show a dated carpet from that time. In the 1930s carpets with roses on a common black ground spread in Bukovyna. By the 1950s and 1960s they had pushed out the older geometric ones. A carpet workshop opened in Ataky near Khotyn. In 1960 it became a factory in Khotyn. Alona Bezhenar of the Bukovyna centre travelled round the villages and wrote down names of patterns and stories of weavers. In Nahoriany Viktoriia Kytaihorodska, born in 1935, had turned her house into a carpet museum.
+The carpets are woven on a wide horizontal loom, wool over hemp threads. Each patch of colour is laid in by hand, so round petals turn into little steps. From the end of the 19th century the wool was dyed with bought dyes as well.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Two flowers. Two large roses, a red one and a light one, change places from row to row. Crosses of four buds stand between them.
+Nahoriany flower. One large red rose with four leaves on black. A light border runs round it, with small flowers and green diamonds by turns.
+With grapes. A vine runs in a wave. Red and light bunches hang from it, and carved leaves and buds rise above. A narrow strip of small diamonds lies between the rows.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #33201a, the main colours are #db513e and #f2e3bd, with #f2ba55 for accents and #8fac65 for outlines.
+Lightness adjusted for visibility #c9402f → #db513e, #e8b04a → #f2ba55, #86a35c → #8fac65.
+Traditional palette · Red and rose-coloured flowers on black. Later weavers also took white, yellow, green and brown grounds. We left out the rose colour and put orange and cream in its place.
+Colour check in five views passed. Minimum contrast 3.03∶1, minimum OKLab distance 0.081.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school nahoriany-flower --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://bukcentre.cv.ua/index.php/tradytsiina-kultura/tradytsiini-remesla/5573-tradytsii-bessarabskoho-kylymarstva-istorychne-mynule-ta-suchasnist.html
+https://bukcentre.cv.ua/index.php/nasha-robota/7345-yuvileyna-shana-viktoriyi-kytayhorodskiy.html
+https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=102
+https://khotynska-fortecya.cv.ua/84-0/686/

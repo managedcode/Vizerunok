@@ -18,7 +18,7 @@ public static class PatternGenerator
         options ??= new();
         Validate(options);
         var normalized = NameKey.Normalize(name);
-        var schools = Schools.Requested(options) ?? Schools.Select(normalized, options);
+        var schools = Schools.Requested(options);
         return Draw(name, normalized, schools, options, grouped: false);
     }
 
@@ -52,8 +52,28 @@ public static class PatternGenerator
         return requests.Select(r => Draw(r.Name, r.Key, schools[r.Key], r.Options, grouped: true));
     }
 
-    internal static Pattern Draw(string name, string normalized, IReadOnlyList<School> schools, PatternOptions options, bool grouped)
+    internal static Pattern Draw(string name, string normalized, IReadOnlyList<School>? schools, PatternOptions options, bool grouped)
     {
+        Lettering? lettering = null;
+        PatternHomeland? homeland = null;
+        // A numbered surprise must keep its original layout when replayed by name.
+        var numbered = normalized.StartsWith("№ ", StringComparison.Ordinal) && normalized.Length > 2 &&
+            normalized.AsSpan(2).IndexOfAnyExceptInRange('0', '9') < 0;
+        if (options.Scheme == PatternScheme.Letters || schools is null && !numbered &&
+            options is { Scheme: null, SelectedMix: null, Invent: null, Styles: null, Grid: null, Variety: null, Arrangement: null })
+        {
+            if (options.Arrangement.HasValue) throw new ArgumentException("Arrangement requires a repeat.", nameof(options));
+            lettering = Lettering.Read(name);
+            normalized = lettering.Key;
+            if (schools is null)
+            {
+                var choice = NameRegions.Choose(lettering);
+                schools = [choice.School];
+                homeland = choice.Homeland;
+            }
+            options = options with { Scheme = PatternScheme.Letters, Grid = null, Variety = null };
+        }
+        schools ??= Schools.Select(normalized, options);
         var school = schools[0];
         if (grouped || options.Roundness is null || options.Schools is not null || schools.Count > 1)
         {
@@ -66,7 +86,7 @@ public static class PatternGenerator
             };
         }
         if (options.PaletteSchool is not null) options = options with { PaletteSchool = null };
-        if (options.Mix == PatternMix.Free)
+        if (lettering is null && options.Mix == PatternMix.Free)
         {
             var seed = new Seed(school.Key + "/fantasy/" + normalized);
             var invent = seed.Next(2) == 0;
@@ -78,10 +98,10 @@ public static class PatternGenerator
                 if (choice == 2) options = options with { PaletteSchool = schools[1 + seed.Next(schools.Count - 1)] };
             }
         }
-        options = Composition.Resolve(schools, normalized, options);
+        if (lettering is null) options = Composition.Resolve(schools, normalized, options);
         var drawing = options.Style switch
         {
-            _ when options.Scheme.HasValue => Composition.Draw(schools, normalized, options),
+            _ when options.Scheme.HasValue => Composition.Draw(schools, normalized, options, lettering),
             _ when schools.Count > 1 => Mix.Draw(schools, normalized, options),
             PatternStyle.Abstract => Abstract.Draw(school, normalized, options),
             _ => Painted.Draw(school, normalized, options),
@@ -94,7 +114,7 @@ public static class PatternGenerator
             _ => "24 24",
         };
         var svg = $"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 {box}\"{Class(options)}>{drawing.Body}</svg>";
-        return new(name.Trim(), schools, options, svg, drawing, grouped);
+        return new(name.Trim(), schools, options, svg, drawing, grouped) { Lettering = lettering, Homeland = homeland };
     }
 
     private static readonly System.Buffers.SearchValues<char> HexDigits = System.Buffers.SearchValues.Create("0123456789abcdefABCDEF");

@@ -2,6 +2,7 @@
 import { edition, json } from "../lib/site.js";
 import Bench from "./Bench.astro";
 import Chances from "./Chances.astro";
+import Letters from "./Letters.astro";
 import Save from "./Save.astro";
 import ShareCard from "./ShareCard.astro";
 const { lang } = Astro.props;
@@ -36,7 +37,7 @@ const spot = (angle: number) => ({ cx: 17 + 13 * Math.sin(angle * Math.PI / 180)
 const moods = [["light", t("Major", "Мажор")], ["dark", t("Minor", "Мінор")], ["primary", t("Loud", "Гучно")]];
 const usual = ["", t("As it is", "Як є")];
 const designs = [
-  ["scheme", t("How to build it", "Як його скласти"), [["repeat", t("Same motif in a grid", "Однакові в сітці")], ["bands", t("In bands, like a towel", "Смугами, як на рушнику")],
+  ["scheme", t("How to build it", "Як його скласти"), [["letters", t("Letters of the name", "Літерами імені")], ["repeat", t("Same motif in a grid", "Однакові в сітці")], ["bands", t("In bands, like a towel", "Смугами, як на рушнику")],
     ["medallion", t("One large in the middle", "Один великий посередині")], ["radial", t("Rays from the middle", "Променями від середини")], ["axis", t("Like a tree, in two halves", "Деревом, на дві половини")]]],
   ["grid", t("How many in a row", "Скільки в ряд"), ["1", "2", "3", "4", "6", "8"].map(n => [n, n])],
   ["variety", t("How many different motifs", "Скільки різних мотивів"), [["1", t("one", "один")], ["2", t("two", "два")], ["3", t("three", "три")], ["4", t("four", "чотири")]]],
@@ -62,6 +63,7 @@ const designs = [
         <label><input type="radio" name="way" value="hand"><span>{t("Customise", "Кастомізувати")}</span></label>
       </div>
       <p class="by-name">{t("The name itself picks the ornament and its layout. The same name always gives the same pattern:", "Ім’я саме добирає орнамент і його побудову. Те саме ім’я завжди дає той самий візерунок:")} <b id="by-name"></b></p>
+      <Letters {lang} />
       <div class="steps by-hand">{steps.map(([id, label, value, panel]) => (
         <button type="button" id={id} class="step" aria-expanded="false" aria-controls={panel}>
           {id === "choose" && <span id="chosen" class="face"></span>}

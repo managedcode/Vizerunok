@@ -42,14 +42,14 @@ for await (const line of lines) {
   for (const [i, value] of expected.entries()) {
     if (!Buffer.from(value).equals(Buffer.from(actual[i]))) {
       const field = i < 8 ? (["SVG", "school", "TXT"][i] ?? "color check")
-        : (["scheme", "grid", "variety", "arrangement", "motifs", "seamless"][i - 8] ?? "school keys");
+        : (["scheme", "grid", "variety", "arrangement", "motifs", "seamless", "letters", "homeland"][i - 8] ?? "school keys");
       assert.fail(`${field} differs from CoreCLR in case ${count}: ${JSON.stringify(request)}`);
     }
   }
   count++;
 }
 assert.ok(count >= 300);
-assert.equal(count, (catalog.length / 3 + 3) * 5 * 2 * 2 * 2 + 3 * 5 * 2);
+assert.equal(count, (catalog.length / 3 + 3) * 5 * 2 * 2 * 2 + 3 * 5 * 2 + 11 * 2);
 
 // An invalid request must leave the instance usable.
 self.onmessage({ data: { id: count, method: "Generate", args: [] } });

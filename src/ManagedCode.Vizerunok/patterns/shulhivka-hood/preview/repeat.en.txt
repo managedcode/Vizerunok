@@ -1,0 +1,29 @@
+“Lviv” · Painted stove hoods of Shulhivka
+Historical pattern · Shulhivka, Dnipropetrovsk oblast
+
+The artist Yevheniia Evenbakh travelled through villages of the Novomoskovsk district, Shulhivka among them, and copied their house painting for the historian Dmytro Yavornytskyi. The same year the copies were shown in Petersburg. An album of folk painting printed two Shulhivka hoods. They were drawn again from tracings kept in the Dnipro museum. The researcher Yuliia Smolii wrote that no village painting of the 1910s from this region has survived. Only the copies are left.
+Paint was laid by hand on the white plaster of the stove. One hood is all broad strokes and dabs, another is drawn with a thin line. In copies it is hard to tell whether a flower was painted on the plaster or on paper and pasted on.
+
+You chose the school. The name determines the details of the design.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Obvodka (painted border). Red and yellow flowers take turns on a wavy stem between coloured strips.
+Kvitka z promeniamy (flower with rays). A round shaggy flower sends out eight sprays with flowers, leaves and berries.
+Haluzky (sprigs). Rows of tiny flowers and forks with three berries.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f2eadb, the main colours are #a22f29 and #dea234, with #e0692c for accents and #41377a for outlines.
+Lightness adjusted for visibility #463d80 → #41377a.
+Traditional palette · The ground is nearly white. Researchers write about deep red, yellow, orange, yellow-green and red-brown. One sheet of the album has violet flowers as well. The other has only a red line and olive leaves. That red leans towards crimson, and we took a calmer one.
+Colour check in five views passed. Minimum contrast 5.19∶1, minimum OKLab distance 0.087.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school shulhivka-hood --scheme repeat --grid 3 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.etnolog.org.ua/pdf/e-biblioteka/mystectv/obraz/butniksiverskii_b_s_nagai_v_g_samoilovich_v_p_ukrainske_naro.pdf#page=115
+https://www.etnolog.org.ua/doc/news/25.05.17/tezy.pdf#page=119
+https://www.museum.dp.ua/uk/petrikovka/
+https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=369
+https://esu.com.ua/article-70767
+https://uk.wikipedia.org/wiki/%D0%A8%D1%83%D0%BB%D1%8C%D0%B3%D1%96%D0%B2%D0%BA%D0%B0_%28%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%B5%D0%BB%D0%B8%D1%89%D0%BD%D0%B0_%D0%B3%D1%80%D0%BE%D0%BC%D0%B0%D0%B4%D0%B0%29

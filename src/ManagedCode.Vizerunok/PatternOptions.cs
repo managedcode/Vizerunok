@@ -77,7 +77,7 @@ public enum PatternTheme
     /// <summary>The violet, magenta, blue, and yellow of Managed Code and .NET.</summary>
     ManagedCode,
 
-    /// <summary>The same hues on light grounds, with fewer colors in one square.</summary>
+    /// <summary>.NET violet with lilac, sky blue, and a little yellow, for pages with many patterns.</summary>
     ManagedCodeSoft,
 
     /// <summary>The fires, flowers, and dark water of the Kupala night.</summary>
@@ -159,8 +159,10 @@ public sealed record PatternOptions
     /// <summary>What to depict. A subject takes priority over a figure.</summary>
     public PatternSubject Subject { get; init; }
 
-    /// <summary>Choose schools automatically. Free also opens layouts and colours for explicit schools.</summary>
-    public PatternMix Mix { get; init; }
+    /// <summary>Choose schools automatically. Explicit One retains the single-school tile layouts.
+    /// Omit this setting to stitch a name by default.</summary>
+    public PatternMix Mix { get => SelectedMix ?? PatternMix.One; init => SelectedMix = value; }
+    internal PatternMix? SelectedMix { get; private init; }
 
     /// <summary>Fix the number of schools in a blend at two or three.</summary>
     public int? Styles { get; init; }
@@ -168,8 +170,8 @@ public sealed record PatternOptions
     /// <summary>Try mirrored fragments alongside whole motifs. By default only Free sometimes does this.</summary>
     public bool? Invent { get; init; }
 
-    /// <summary>The structure of a square. Cards and strips default to bands and also accept a repeat.
-    /// Omit all designer settings to keep a single tile or let the lead school compose a cover.</summary>
+    /// <summary>The layout. A name alone selects Letters. With a chosen school, omit the designer settings
+    /// for a single tile, an automatic cover or bands on a card or strip.</summary>
     public PatternScheme? Scheme { get; init; }
 
     /// <summary>Main tiles across a repeat or centre (1, 2, 3, 4, 6 or 8).

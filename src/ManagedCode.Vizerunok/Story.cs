@@ -3,7 +3,7 @@ using System.Text;
 
 namespace ManagedCode.Vizerunok;
 
-internal static class Story
+internal static partial class Story
 {
     internal static string Write(Pattern pattern, PatternLanguage language, (PatternShape Shape, string? Value)? badge = null)
     {
@@ -37,110 +37,13 @@ internal static class Story
             Line((uk ? "Основа — " : "Inspiration — ") + evidence.Basis!.In(language));
         }
         Line();
-        Line(school.Story.In(language));
-        Line(school.Technique.In(language));
-        Line();
-        var selection = uk
-            ? "За іменем і ключем кожної історичної школи програма обчислює число. Виграє школа з найбільшим числом."
-            : "Each historical school gets a score based on its key and the name. The highest score wins.";
-        if (options.Mix == PatternMix.Free)
+        if (pattern.Lettering is { } lettering) Letters(pattern, lettering, language, Line);
+        else
         {
-            selection = uk
-                ? "Це вільна фантазія, а не традиційний візерунок. Програма може поєднувати історичні й сучасні орнаменти та вільно обирати композицію."
-                : "This is a free fantasy, not a traditional pattern. The program can combine historical and modern ornaments in any layout.";
-        }
-        else if (pattern.Schools.Count > 1)
-        {
-            var partners = Join(pattern.Schools.Skip(1).Select(s => s.Title.In(language)).ToList(), uk);
-            var traditional = options.Color is null && options.Theme == PatternTheme.Traditional;
-            var pair = pattern.Schools.Count == 2;
-            selection = uk
-                ? $"На твоє прохання тут поєднано кілька шкіл. Провідна школа — {school.Title.Ukrainian}. "
-                    + (traditional ? "Вона визначає композицію, ритм і палітру. " : "Вона визначає композицію й ритм. ")
-                    + (pair ? "Школа-партнерка" : "Школи-партнерки") + $" — {partners}."
-                : $"You asked for a mix of schools. The lead school is {school.Title.English}. "
-                    + (traditional ? "It sets the composition, rhythm and colours. " : "It sets the composition and rhythm. ")
-                    + (pair ? "Partner" : "Partners") + $" — {partners}.";
-        }
-        else if (pattern.Grouped)
-        {
-            selection = uk ? "Школу обрано для цієї групи." : "This school was chosen for this group.";
-        }
-        else if (options.School is not null || options.Schools is not null)
-        {
-            selection = uk ? "Школу обрано вручну. Від імені залежать деталі композиції."
-                           : "You chose the school. The name determines the details of the design.";
-        }
-        else if (options.Subject != PatternSubject.Any)
-        {
-            selection = uk ? "Програма обрала за іменем історичну школу з потрібним мотивом."
-                           : "The name selected a historical school with the requested subject.";
-        }
-        else if (options.Figure != PatternFigure.Any)
-        {
-            selection = uk ? "Спершу програма добирає історичні школи, які мають хоча б два мотиви потрібної форми. З них обирає ту, що отримала за іменем найбільше число."
-                           : "Only historical schools with at least two motifs of the requested shape take part. The school with the highest score for this name wins.";
-        }
-        Line(selection);
-        if (options.Subject != PatternSubject.Any)
-        {
-            var subject = options.Subject switch
-            {
-                PatternSubject.Plants => uk ? "рослини" : "plants",
-                PatternSubject.Animals => uk ? "тварини" : "animals",
-                PatternSubject.Things => uk ? "предмети" : "objects",
-                _ => uk ? "геометричні фігури" : "geometric shapes",
-            };
-            Line(uk ? $"Тема головного мотиву за запитом — {subject}." : $"You asked for a main motif showing {subject}.");
-            foreach (var entry in pattern.Schools.Where(s => s.Motifs.All(m => m.Subject != options.Subject)))
-                Line(uk ? $"«{entry.Title.Ukrainian}». У цієї школи таких немає, тож використано її власні мотиви."
-                        : $"{entry.Title.English}. This school has none, so the pattern keeps the school's own motifs.");
-        }
-        if (options.Figure != PatternFigure.Any && options.Subject != PatternSubject.Any)
-            Line(uk ? "Якщо форма й тема не збігаються, перевагу має тема."
-                    : "When no motif matches both the shape and the subject, the subject comes first.");
-        else if (options.Figure != PatternFigure.Any)
-        {
-            var figure = options.Figure switch
-            {
-                PatternFigure.Round => uk ? "круглі" : "round",
-                PatternFigure.Square => uk ? "квадратні й ромбічні" : "square and diamond",
-                _ => uk ? "трикутні" : "triangular",
-            };
-            var matches = school.Art.Count(options.Figure) > 0;
-            if (pattern.Schools.Count > 1)
-            {
-                Line(uk
-                    ? $"За твоїм вибором кожна школа, яка має {figure} мотиви, додає такий мотив до візерунка."
-                    : $"You asked for {figure} motifs. Each school contributes one where it can.");
-            }
-            else
-            {
-                Line(uk
-                    ? $"Запитано {figure} мотиви. " + (matches ? "Їхня форма визначає вибір основного мотиву." : "У цієї школи таких немає, тож використано її власні мотиви.")
-                    : $"You asked for {figure} motifs. " + (matches ? "This guides the choice of the main motif." : "This school has none, so the pattern keeps the school's own motifs."));
-            }
-        }
-        var composition = options.Scheme.HasValue ? drawing.Layout.In(language)
-            : uk ? $"Композиція — {drawing.Layout.Ukrainian}." : $"The design takes the form of {drawing.Layout.English}.";
-        if (options.Mix != PatternMix.Free && pattern.Schools.All(s => s.Group == PatternGroup.Historical))
-            composition += uk ? " Це вільна сучасна інтерпретація традиції." : " The drawing is a free modern interpretation of the tradition.";
-        Line(composition);
-
-        if (options.Invent == true || options.Mix != PatternMix.One)
-        {
-            foreach (var motif in pattern.Motifs)
-            {
-                var title = motif.School.Title.In(language);
-                var number = motif.Number.ToString(CultureInfo.InvariantCulture);
-                var label = motif.Motif.Name?.In(language);
-                var source = label is null ? $"{title} № {number}" : $"{title} № {number} ({label})";
-                if (motif.Invented)
-                    Line(uk ? $"Цей мотив вигаданий: програма взяла шматок мотиву «{source}» і віддзеркалила його. У джерелах такого немає."
-                            : $"This motif is invented: the program took a piece of {source} and mirrored it. You will not find it in the sources.");
-                else
-                    Line(uk ? $"Мотив «{source}» використано цілком." : $"The pattern uses the whole motif from {source}.");
-            }
+            Line(school.Story.In(language));
+            Line(school.Technique.In(language));
+            Line();
+            Describe(pattern, language, Line);
         }
 
         var details = new List<string>();
@@ -202,14 +105,15 @@ internal static class Story
         var css = options.CssClass is null ? "" : " --css-class " + Quote(options.CssClass);
         var selected = options.School is null && options.Schools is null
             ? "" : " --school " + string.Join('+', pattern.Schools.Select(s => s.Key));
-        if (options.Mix != PatternMix.One) selected += " --mix " + Key(options.Mix);
+        if (options.SelectedMix is { } mix) selected += " --mix " + Key(mix);
         if (options.Styles is { } styles) selected += FormattableString.Invariant($" --styles {styles}");
         if (options.Subject != PatternSubject.Any) selected += " --subject " + Key(options.Subject);
         if (options.Invent is { } invent) selected += invent ? " --invent true" : " --invent false";
         if (options.Figure != PatternFigure.Any) selected += " --figure " + options.Figure.ToString().ToLowerInvariant();
         if (options.Scheme is { } scheme)
         {
-            selected += FormattableString.Invariant($" --scheme {scheme.ToString().ToLowerInvariant()} --grid {options.Grid} --variety {options.Variety}");
+            selected += " --scheme " + scheme.ToString().ToLowerInvariant();
+            if (options.Grid is { } grid) selected += FormattableString.Invariant($" --grid {grid} --variety {options.Variety}");
             if (options.Arrangement is { } arrangement) selected += " --arrangement " + arrangement.ToString().ToLowerInvariant();
         }
         var command = badge is null ? "generate" : "badge";
@@ -223,8 +127,121 @@ internal static class Story
         return story.ToString();
     }
 
+    private static void Describe(Pattern pattern, PatternLanguage language, Action<string> line)
+    {
+        var uk = language == PatternLanguage.Ukrainian;
+        var school = pattern.School;
+        var options = pattern.Options;
+        var drawing = pattern.Drawing;
+        var selection = uk
+            ? "За іменем і ключем кожної історичної школи програма обчислює число. Виграє школа з найбільшим числом."
+            : "Each historical school gets a score based on its key and the name. The highest score wins.";
+        if (options.Mix == PatternMix.Free)
+        {
+            selection = uk
+                ? "Це вільна фантазія, а не традиційний візерунок. Програма може поєднувати історичні й сучасні орнаменти та вільно обирати композицію."
+                : "This is a free fantasy, not a traditional pattern. The program can combine historical and modern ornaments in any layout.";
+        }
+        else if (pattern.Schools.Count > 1)
+        {
+            var partners = Join(pattern.Schools.Skip(1).Select(s => s.Title.In(language)).ToList(), uk);
+            var traditional = options.Color is null && options.Theme == PatternTheme.Traditional;
+            var pair = pattern.Schools.Count == 2;
+            selection = uk
+                ? $"На твоє прохання тут поєднано кілька шкіл. Провідна школа — {school.Title.Ukrainian}. "
+                    + (traditional ? "Вона визначає композицію, ритм і палітру. " : "Вона визначає композицію й ритм. ")
+                    + (pair ? "Школа-партнерка" : "Школи-партнерки") + $" — {partners}."
+                : $"You asked for a mix of schools. The lead school is {school.Title.English}. "
+                    + (traditional ? "It sets the composition, rhythm and colours. " : "It sets the composition and rhythm. ")
+                    + (pair ? "Partner" : "Partners") + $" — {partners}.";
+        }
+        else if (pattern.Grouped)
+        {
+            selection = uk ? "Школу обрано для цієї групи." : "This school was chosen for this group.";
+        }
+        else if (options.School is not null || options.Schools is not null)
+        {
+            selection = uk ? "Школу обрано вручну. Від імені залежать деталі композиції."
+                           : "You chose the school. The name determines the details of the design.";
+        }
+        else if (options.Subject != PatternSubject.Any)
+        {
+            selection = uk ? "Програма обрала за іменем історичну школу з потрібним мотивом."
+                           : "The name selected a historical school with the requested subject.";
+        }
+        else if (options.Figure != PatternFigure.Any)
+        {
+            selection = uk ? "Спершу програма добирає історичні школи, які мають хоча б два мотиви потрібної форми. З них обирає ту, що отримала за іменем найбільше число."
+                           : "Only historical schools with at least two motifs of the requested shape take part. The school with the highest score for this name wins.";
+        }
+        line(selection);
+        if (options.Subject != PatternSubject.Any)
+        {
+            var subject = options.Subject switch
+            {
+                PatternSubject.Plants => uk ? "рослини" : "plants",
+                PatternSubject.Animals => uk ? "тварини" : "animals",
+                PatternSubject.Things => uk ? "предмети" : "objects",
+                _ => uk ? "геометричні фігури" : "geometric shapes",
+            };
+            line(uk ? $"Тема головного мотиву за запитом — {subject}." : $"You asked for a main motif showing {subject}.");
+            foreach (var entry in pattern.Schools.Where(s => s.Motifs.All(m => m.Subject != options.Subject)))
+                line(uk ? $"«{entry.Title.Ukrainian}». У цієї школи таких немає, тож використано її власні мотиви."
+                        : $"{entry.Title.English}. This school has none, so the pattern keeps the school's own motifs.");
+        }
+        if (options.Figure != PatternFigure.Any && options.Subject != PatternSubject.Any)
+            line(uk ? "Якщо форма й тема не збігаються, перевагу має тема."
+                    : "When no motif matches both the shape and the subject, the subject comes first.");
+        else if (options.Figure != PatternFigure.Any)
+        {
+            var figure = options.Figure switch
+            {
+                PatternFigure.Round => uk ? "круглі" : "round",
+                PatternFigure.Square => uk ? "квадратні й ромбічні" : "square and diamond",
+                _ => uk ? "трикутні" : "triangular",
+            };
+            var matches = school.Art.Count(options.Figure) > 0;
+            if (pattern.Schools.Count > 1)
+            {
+                line(uk
+                    ? $"За твоїм вибором кожна школа, яка має {figure} мотиви, додає такий мотив до візерунка."
+                    : $"You asked for {figure} motifs. Each school contributes one where it can.");
+            }
+            else
+            {
+                line(uk
+                    ? $"Запитано {figure} мотиви. " + (matches ? "Їхня форма визначає вибір основного мотиву." : "У цієї школи таких немає, тож використано її власні мотиви.")
+                    : $"You asked for {figure} motifs. " + (matches ? "This guides the choice of the main motif." : "This school has none, so the pattern keeps the school's own motifs."));
+            }
+        }
+        var composition = options.Scheme.HasValue ? drawing.Layout.In(language)
+            : uk ? $"Композиція — {drawing.Layout.Ukrainian}." : $"The design takes the form of {drawing.Layout.English}.";
+        if (options.Mix != PatternMix.Free && pattern.Schools.All(s => s.Group == PatternGroup.Historical))
+            composition += uk ? " Це вільна сучасна інтерпретація традиції." : " The drawing is a free modern interpretation of the tradition.";
+        line(composition);
+
+        if (options.Invent == true || options.Mix != PatternMix.One)
+        {
+            foreach (var motif in pattern.Motifs)
+            {
+                var title = motif.School.Title.In(language);
+                var number = motif.Number.ToString(CultureInfo.InvariantCulture);
+                var label = motif.Motif.Name?.In(language);
+                var source = label is null ? $"{title} № {number}" : $"{title} № {number} ({label})";
+                if (motif.Invented)
+                    line(uk ? $"Цей мотив вигаданий: програма взяла шматок мотиву «{source}» і віддзеркалила його. У джерелах такого немає."
+                            : $"This motif is invented: the program took a piece of {source} and mirrored it. You will not find it in the sources.");
+                else
+                    line(uk ? $"Мотив «{source}» використано цілком." : $"The pattern uses the whole motif from {source}.");
+            }
+        }
+    }
+
     internal static LocalizedText Layout(PatternOptions options, int count) => options.Scheme switch
     {
+        PatternScheme.Letters => new(
+            "Start with the sign at the top left, just below the border. Read the straight rows line by line, from left to right.",
+            "Почни зі знака вгорі ліворуч, одразу під облямівкою. Читай прямі ряди зліва направо, рядок за рядком."),
         PatternScheme.Bands when count == 1 => new(
             "The same motif repeats in bands across the cloth.",
             "Той самий мотив повторюється смугами впоперек полотна."),

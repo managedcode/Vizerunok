@@ -13,6 +13,8 @@ public enum PatternScheme
     Radial,
     /// <summary>Mirrored columns between two side borders.</summary>
     Axis,
+    /// <summary>Stitched letter signs in diamonds between two rows of whole border motifs.</summary>
+    Letters,
 }
 
 /// <summary>How neighbouring cells form a repeat.</summary>

@@ -15,14 +15,17 @@ public sealed class GoldenTests
             "Київ", "Їжак", "Петро", "Тетяна", "X & Y", "Лада", "Софія", "O'Brien", "Καλημέρα", "Кропива",
             "Ірина", "Ганна", "Дніпро", "Полтава", "Café", "dotnet"];
         // Preserve the original fixture order and settings as the catalogue grows.
-        var keys = Schools.All;
+        string[] keys = ["petrykivka", "krolevets", "kosiv", "hutsul", "trypillia", "podillia", "ornek", "boiko",
+            "yavoriv", "volyn", "sorokoklyn", "borshchiv", "opishnia", "polissia", "vytynanka", "chernihiv",
+            "ruzha", "poltava", "bubnivka", "kylym", "lemko", "horodok", "lizhnyk", "tavriia"];
         var count = names.Length;
         for (var i = 0; i < count * 2 + 12; i++)
         {
             var index = i % count;
             yield return (names[index], new PatternOptions
             {
-                School = i < count * 2 ? keys[index].Key : null,
+                School = keys[index],
+                Scheme = i < count * 2 ? null : PatternScheme.Letters,
                 Style = i >= count && (i < count * 2 || i >= count * 2 + 6) ? PatternStyle.Natural : PatternStyle.Abstract,
                 Theme = (PatternTheme)(i % 8),
                 Shape = (PatternShape)((index + i / count) % 4),
@@ -32,7 +35,10 @@ public sealed class GoldenTests
             });
         }
 
-        foreach (var school in keys.Skip(count))
+        foreach (var name in new[] { "Анастасія + Ія", "Соломія Крушельницька" })
+            yield return (name, new() { School = "volyn", Scheme = PatternScheme.Letters, Shape = PatternShape.Cover });
+
+        foreach (var school in Schools.All.Where(s => !keys.Contains(s.Key, StringComparer.Ordinal)))
         {
             foreach (var style in Enum.GetValues<PatternStyle>())
                 yield return ("Соломія", new PatternOptions { School = school.Key, Style = style, Shape = PatternShape.Cover });

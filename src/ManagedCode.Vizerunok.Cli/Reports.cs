@@ -87,7 +87,7 @@ internal static class Reports
             PatternGenerator.Generate(name, options).Accessibility,
             PatternGenerator.Generate(name, calm).Accessibility,
         }).Concat(Enum.GetValues<PatternScheme>().Select((scheme, i) =>
-            PatternGenerator.Generate(names[i], options with
+            PatternGenerator.Generate(names[i % names.Length], options with
             {
                 Shape = PatternShape.Cover,
                 Scheme = scheme,

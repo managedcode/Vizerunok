@@ -32,7 +32,8 @@ internal sealed partial class Composition
         var lead = schools[0];
         var seed = new Seed(lead.Key + "/structure/" + name);
         var square = options.Shape is PatternShape.Tile or PatternShape.Cover;
-        var schemes = options.Mix == PatternMix.Free ? Enum.GetValues<PatternScheme>() : lead.Schemes;
+        var schemes = options.Mix == PatternMix.Free
+            ? [Repeat, Bands, Medallion, Radial, Axis] : lead.Schemes;
         var scheme = options.Scheme ?? (options.Arrangement.HasValue ? Repeat :
             !square ? Bands : options.Grid.HasValue || !compose && options.Shape == PatternShape.Tile ? Repeat :
             schemes[seed.Next(schemes.Count)]);

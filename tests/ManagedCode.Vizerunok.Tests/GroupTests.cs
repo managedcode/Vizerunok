@@ -27,7 +27,7 @@ public sealed class GroupTests
     [Test]
     public async Task LongGroupsAvoidTwelvePreviousNamesAndKeepTheFirstAppearance()
     {
-        var names = Enumerable.Range(0, 200).Select(i => FormattableString.Invariant($"n{i}")).ToArray();
+        var names = Enumerable.Range(0, Schools.All.Count + 90).Select(i => FormattableString.Invariant($"n{i}")).ToArray();
         var patterns = Group(names);
         var withDuplicates = Group([.. names.Take(18), " N0 ", "N1", .. names.Skip(18)]);
         await Assert.That(withDuplicates[18].School).IsEqualTo(patterns[0].School);
@@ -38,6 +38,7 @@ public sealed class GroupTests
             var previous = patterns.Take(i).TakeLast(12).Select(p => p.School);
             await Assert.That(previous.Contains(patterns[i].School)).IsFalse();
         }
+        await Assert.That(patterns.All(p => p.School.Group == PatternGroup.Historical)).IsTrue();
     }
 
     [Test]

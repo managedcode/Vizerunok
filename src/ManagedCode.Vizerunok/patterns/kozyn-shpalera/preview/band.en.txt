@@ -1,0 +1,28 @@
+“Lviv” · Painted wallpaper of Kozyn
+Historical pattern · Kozyn near Myronivka, Obukhiv district, Kyiv oblast
+
+Odarka Bilous of Kozyn made a paper wallpaper with a stencil. Rows of blue leaves take turns with red rings and red and green sprigs. It went to the museum of folk art in Kyiv. In the same year the art historian Tetiana Mishkivska came to Kozyn and studied the paintings in its houses. Her article about the wall paintings of Kozyn was printed. People told her that a house can be painted with stars as in church and with flowers from the field, the garden or the forest.
+On the paper of 1926 aniline paint was laid through a stencil. In other houses people painted with brushes of their own making, brooms and rags, or printed with a cut beet, a potato and leaves.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Riasnyi shpaler (dense wallpaper). Large stars of twelve rays, red ones and blue ones, with flowers and leaves close around them.
+Shpaler v palky (wallpaper with sticks). Upright sticks of short strokes divide the wall. A little snake line with flowers climbs between them.
+Vazon (potted plant). A plant with a star on top grows from a small pot. Flowers and rings sit on its side stems.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #edd3a6, the main colours are #29396f and #a5341f, with #fdf4df for accents and #3f7f7f for outlines.
+Lightness adjusted for visibility #2f7070 → #3f7f7f.
+Traditional palette · Dark blue, dark red and grey-green on cream paper, as in the printed picture of the 1926 wallpaper.
+Colour check in five views passed. Minimum contrast 6.89∶1, minimum OKLab distance 0.090.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kozyn-shpalera --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.etnolog.org.ua/pdf/e-biblioteka/mystectv/obraz/butniksiverskii_b_s_nagai_v_g_samoilovich_v_p_ukrainske_naro.pdf#page=47
+https://files.znu.edu.ua/files/Bibliobooks/Inshi85/0065138.pdf#page=562
+https://esu.com.ua/article-70767
+https://nz.lviv.ua/archiv/2014-5/10.pdf
+https://buhgalter911.com/uk/spravochniki/katottg/12459/

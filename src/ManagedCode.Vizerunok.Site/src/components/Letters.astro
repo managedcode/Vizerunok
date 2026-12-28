@@ -1,0 +1,10 @@
+---
+// The name, letter by letter: every letter has its own stitched sign. Empty for other layouts.
+import { edition } from "../lib/site.js";
+const { lang } = Astro.props;
+const { t } = edition(lang);
+---
+<section id="letters" class="letters" hidden aria-label={t("Letters of the name", "Літери імені")}>
+  <p><b>{t("Every letter has its own sign", "Кожна літера має свій знак")}</b> <span>{t("Tap a letter to find it on the cloth.", "Торкнись літери й знайди її на полотні.")}</span></p>
+  <ol data-vowel={t("vowel", "голосна")} data-consonant={t("consonant", "приголосна")} data-digit={t("digit", "цифра")}></ol>
+</section>

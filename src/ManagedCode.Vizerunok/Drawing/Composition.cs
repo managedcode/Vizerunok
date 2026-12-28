@@ -10,6 +10,7 @@ internal sealed partial class Composition
     private readonly PatternOptions _options;
     private readonly IReadOnlyList<School> _schools;
     private readonly int _paint;
+    private readonly LetterField? _field;
     private readonly List<DrawnMotif> _motifs = [];
     private readonly Canvas _rails = new();
     private School Lead => _schools[0];
@@ -19,11 +20,20 @@ internal sealed partial class Composition
     private int Unit => _scene.Height / 24;
     private string Ink => Scene.Outlined(Lead) ? "@4" : "@1";
 
-    private Composition(IReadOnlyList<School> schools, string name, PatternOptions options)
+    private Composition(IReadOnlyList<School> schools, string name, PatternOptions options, Lettering? lettering)
     {
         _schools = schools;
         _options = options;
         _scene = new Scene(Lead, name, options);
+        if (lettering is not null)
+        {
+            _field = new(lettering, Width / 24, options.Shape == PatternShape.Tile);
+            var motifs = Enumerable.Range(1, Lead.Motifs.Count).Select(i => new DrawnMotif(Lead, i)).ToArray();
+            var across = motifs.Where(RunsAcross).ToArray();
+            if (across.Length == 0) across = motifs;
+            _motifs.Add(across[lettering.Index(across.Length)]);
+            return;
+        }
         var seed = new Seed(Lead.Key + "/" + name, separator: options.Style == PatternStyle.Natural ? ':' : '#');
         if (options.Style == PatternStyle.Abstract) seed.Skip(3);
         _paint = seed.Next(_scene.Paints.Length);
@@ -83,11 +93,12 @@ internal sealed partial class Composition
         }
     }
 
-    internal static DrawingResult Draw(IReadOnlyList<School> schools, string name, PatternOptions options)
+    internal static DrawingResult Draw(IReadOnlyList<School> schools, string name, PatternOptions options, Lettering? lettering)
     {
-        var piece = new Composition(schools, name, options);
+        var piece = new Composition(schools, name, options, lettering);
         switch (options.Scheme)
         {
+            case Letters: piece.Borders(); break;
             case Repeat: piece.Field(); break;
             case Bands: piece.Rows(); break;
             case Medallion: piece.Frame(4); break;
@@ -96,6 +107,20 @@ internal sealed partial class Composition
             default: throw new ArgumentOutOfRangeException(nameof(options));
         }
         return piece.Finish(name);
+    }
+
+    private void Borders()
+    {
+        const double Size = LetterField.Border;
+        for (var column = 0; column < Width * 5 / 24; column++)
+        {
+            var x = (column + 0.5) * Size;
+            Place(0, x, Size / 2, Size);
+            Place(0, x, 24 - Size / 2, Size);
+        }
+        // The field owns the two rails along its inside edges.
+        _lines.Add(new(false, Steps(Size), 0, Steps(Width)));
+        _lines.Add(new(false, Steps(24 - Size), 0, Steps(Width)));
     }
 
     private DrawingResult Finish(string name)
@@ -125,7 +150,7 @@ internal sealed partial class Composition
                 cell.Mirror, cell.Turn, clip: true, window: Kaleidoscope.UsesWindow(motif) ? motif.Offset : null);
             forms[key] = contacts;
         }
-        var seamless = forms.Values.All(f => f.Seamless) && CheckJoints(forms, repair: true);
+        var seamless = (_field?.Closes ?? true) && forms.Values.All(f => f.Seamless) && CheckJoints(forms, repair: true);
         if (!seamless) throw new InvalidOperationException("The repeat has an open joint.");
         var rails = _rails.Body();
         if (rails.Length > 0) _scene.Add(rails, _paint, 12 * Unit, 12 * Unit, Unit, trim: true);
@@ -140,7 +165,7 @@ internal sealed partial class Composition
             if (_schools.Count == 1) _scene.Notes.AddRange(notes);
             else _scene.Notes.Add(Labels.Credit(school, notes));
         }
-        return _scene.Finish(Story.Layout(_options, used.Length), _schools, used, seamless);
+        return _scene.Finish(Story.Layout(_options, used.Length), _schools, used, seamless, _field);
     }
 
     private string Body(int role, double size)

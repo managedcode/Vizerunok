@@ -1,0 +1,221 @@
+{
+  "key": "sokal-birds",
+  "title": {
+    "en": "Birds, fish and flowers on Sokal pysanky",
+    "uk": "Птахи, риби та квіти на сокальських писанках",
+    "sources": [
+      "study",
+      "osadca"
+    ]
+  },
+  "label": {
+    "en": "Sokal pysanky",
+    "uk": "Сокальські писанки",
+    "sources": [
+      "study"
+    ]
+  },
+  "craft": {
+    "en": "Pysanka",
+    "uk": "Писанкарство",
+    "sources": [
+      "study"
+    ]
+  },
+  "region": {
+    "en": "Sokal area",
+    "uk": "Сокальщина",
+    "sources": [
+      "study"
+    ]
+  },
+  "oblast": {
+    "en": "Lviv",
+    "uk": "Львівська",
+    "sources": [
+      "village"
+    ]
+  },
+  "place": {
+    "en": "Sebechiv and the Sokal area, Lviv oblast",
+    "uk": "Себечів і Сокальщина, Львівська область",
+    "sources": [
+      "study",
+      "village"
+    ]
+  },
+  "lat": 50.4431,
+  "lon": 24.1236,
+  "description": {
+    "en": "On a black egg four birds sit and fly, or one big yellow fish takes a whole side. Round them grow large red flowers with a white outline and a toothed yellow edge. The leaves are often half yellow and half red.",
+    "uk": "На чорному яйці сидять і летять четверо птахів або одна велика жовта риба займає цілий бік. Довкола ростуть великі червоні квіти з білим обводом і зубчастим жовтим краєм. Листки часто наполовину жовті, наполовину червоні.",
+    "sources": [
+      "study",
+      "osadca"
+    ]
+  },
+  "history": [
+    {
+      "year": 1899,
+      "en": "Myron Korduba’s study of pysanky from this land came out. It has mostly geometric patterns; the big flowers came to Sokal eggs later.",
+      "uk": "Вийшла праця Мирона Кордуби про писанки цього краю. У ній переважно геометричні узори, а великі квіти на сокальських яйцях з’явилися пізніше.",
+      "sources": [
+        "korduba"
+      ]
+    },
+    {
+      "year": 1913,
+      "en": "An egg with four birds, two of them flying, is dated to this year. It comes from Sokal county and is kept in the ethnography museum in Lviv, no. EP 51225.",
+      "uk": "Цим роком датовано яйце з чотирма птахами, двоє з яких летять. Воно походить із Сокальського повіту, зберігається в етнографічному музеї у Львові, № ЕП 51225.",
+      "sources": [
+        "study"
+      ]
+    },
+    {
+      "year": 1929,
+      "en": "In Sebechiv pysanky were made with soft lines, flowers and berries that look almost alive.",
+      "uk": "У Себечеві писали писанки м’якими лініями, з квітами та ягодами, майже як живими.",
+      "sources": [
+        "study"
+      ]
+    },
+    {
+      "year": 1939,
+      "en": "The 1930s were the best time of the flower pysanky. Iryna Bilianska from Horodylovychi was the most famous for them, and other girls learned from her.",
+      "uk": "1930-ті роки були найкращою порою квіткових писанок. Найбільше славилася ними Ірина Білянська з Городиловичів, у неї вчилися інші дівчата.",
+      "sources": [
+        "osadca"
+      ]
+    },
+    {
+      "year": null,
+      "en": "After the war people were moved out of these villages, and the tradition broke off.",
+      "uk": "Після війни людей із цих сіл виселили, і традиція обірвалася.",
+      "sources": [
+        "osadca"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The lines are drawn with hot wax, and the egg is dipped into dyes from light to dark. In the Sokal area an egg with white, yellow and red was called written “in three waxes”. The fish has the whole egg to itself: there is no belt that divides the shell.",
+    "uk": "Лінії пишуть гарячим воском, а яйце занурюють у фарби від світлої до темної. На Сокальщині про писанку з білим, жовтим і червоним казали «в три воски». Риба має все яйце для себе: пояска, що ділить шкаралупу, тут немає.",
+    "sources": [
+      "study",
+      "osadca"
+    ]
+  },
+  "usage": {
+    "en": "Pysanky were made for Easter. In Kulychkiv and Variazh people hung them over the icons and kept them there until the next feast. In Shmytkiv black eggs without red were a sign of mourning; ours have red.",
+    "uk": "Писанки писали на Великдень. У Куличкові та Варяжі їх вішали над іконами й тримали до наступних свят. У Шмиткові чорні писанки без червоного були знаком жалоби, а в наших червоне є.",
+    "sources": [
+      "study"
+    ]
+  },
+  "colors": {
+    "en": "White, yellow and red on black. Some eggs also had softer colours, so we added a light green for stems.",
+    "uk": "Біле, жовте й червоне на чорному. Бували на писанках і лагідніші барви, тож для стебел ми додали світло-зелену.",
+    "sources": [
+      "study",
+      "osadca"
+    ]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#1b1613",
+      "main": "#fbf0d3",
+      "second": "#f1b62e",
+      "accent": "#cc3a23",
+      "line": "#93b065"
+    },
+    {
+      "ground": "#3c2015",
+      "main": "#fdf2d8",
+      "second": "#f0b93c",
+      "accent": "#d2452a",
+      "line": "#a5bd76"
+    }
+  ],
+  "schemes": [
+    "Repeat",
+    "Bands",
+    "Axis"
+  ],
+  "schemeSources": [
+    "study",
+    "osadca"
+  ],
+  "layout": {},
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1913,
+      "en": "The Lviv museum dates the egg with four birds to 1913. The fish egg, no. EP 51243, is from the first third of the 20th century. Both are recorded only as coming from Sokal county, without a village. Some eggs from Sebechiv carry a prayer; we did not use it as an ornament.",
+      "uk": "Львівський музей датує яйце з чотирма птахами 1913 роком. Яйце з рибою, № ЕП 51243, походить із першої третини ХХ століття. Про обидва відомо лише, що вони із Сокальського повіту, села не вказано. На одній писанці із Себечева написано молитву, її ми візерунком не робили.",
+      "sources": [
+        "study"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+      "english": {
+        "title": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration",
+        "author": "Halyna Ivashkiv"
+      },
+      "author": "Галина Івашків",
+      "year": 2024,
+      "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf",
+      "supports": {
+        "en": "Page 1285: the birds and the fish with a photo; also flowers and berries of Sebechiv, waxes, colours and customs of the Sokal area",
+        "uk": "Сторінка 1285: птахи й риба з фото; також квіти та ягоди Себечева, «воски», кольори й звичаї Сокальщини"
+      }
+    },
+    {
+      "id": "osadca",
+      "kind": "Article",
+      "title": "Sokal pysanky (Our Life, April 1999)",
+      "author": "Tanya Osadca",
+      "year": 1999,
+      "url": "https://pysanky.info/Sokal/Osadca.html",
+      "supports": {
+        "en": "Flower pysanky, their colours, Iryna Bilianska, the end of the tradition",
+        "uk": "Квіткові писанки, їхні барви, Ірина Білянська, кінець традиції"
+      }
+    },
+    {
+      "id": "korduba",
+      "kind": "Website",
+      "title": "Pysanky of Galician Volyn (Korduba)",
+      "author": "pysanky.info",
+      "year": null,
+      "url": "https://pysanky.info/Sokal/Korduba.html",
+      "supports": {
+        "en": "The study of 1899 and a note that the flower eggs came later",
+        "uk": "Праця 1899 року й примітка, що квіткові писанки з’явилися пізніше"
+      }
+    },
+    {
+      "id": "village",
+      "kind": "Wikipedia",
+      "title": "Себечів",
+      "english": {
+        "title": "Sebechiv"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B1%D0%B5%D1%87%D1%96%D0%B2",
+      "supports": {
+        "en": "The village and its location",
+        "uk": "Село та його розташування"
+      }
+    }
+  ]
+}

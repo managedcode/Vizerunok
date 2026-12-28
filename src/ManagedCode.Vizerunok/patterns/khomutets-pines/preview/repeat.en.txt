@@ -1,0 +1,27 @@
+“Lviv” · Pine sprays on the pottery of Khomutets
+Historical pattern · Khomutets, Myrhorod district, Poltava oblast
+The tradition was written down in 1953.
+
+Pavlo Kalashnyk was among the best-known potters of Khomutets. His work won bronze medals at exhibitions in Moscow in 1882 and in Kharkiv in 1887. Ivan Zaretskyi collected clay vessels made by the potters of Khomutets for a museum in Saint Petersburg. The catalogue does not say how they were painted. Until the middle of the century potters here kept the old custom of kraikuvannia, putting a coloured glaze only on the rim.
+The jug was thrown on a wheel. The potter painted it with a broad brush and white liquid clay, and left the body unglazed. In Poltava region white, red and dark brown clays served as paint.
+
+You chose the school. The name determines the details of the design.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+Sprays meet foot to foot and make a net of diamonds. A flower of brush dabs sits in every opening.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #bb6339, the main colours are #fcf3dd and #6a2716, with #f2c34a for accents and #35170f for outlines.
+Traditional palette · Red clay, white slip and a yellow edge are on the jug itself. The dark and red-brown strokes come from other pottery of Poltava region.
+Colour check in five views passed. Minimum contrast 3.50∶1, minimum OKLab distance 0.130.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school khomutets-pines --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=185
+https://nz.lviv.ua/archiv/2014-5/22.pdf#page=10
+https://files.znu.edu.ua/files/Bibliobooks/Inshi85/0065138.pdf#page=310
+https://www.etnolog.org.ua/pdf/stories/monografiji/2019/dekor.pdf#page=188
+https://ethnomuseum.ru/files/PDF/Library/Ukraintsy_1983/ukraintsy_1983.pdf#page=12
+https://esu.com.ua/article-11770

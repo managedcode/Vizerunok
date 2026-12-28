@@ -1,115 +1,129 @@
-“Lviv” · The embroidered sleeve of Pistyn
-Historical pattern · Pistyn, Ivano-Frankivsk oblast
+“Lviv” · Lizhnyk wool weaving
+Historical pattern · Yavoriv, Kosiv raion, Ivano-Frankivsk oblast (Hutsul region)
 
-A piece of early 20th-century embroidery labelled “Pistyn” is kept in the State Historical Museum in Moscow. Bohdan Petrychuk, who recreates old clothing, says the Pistyn shirt is the hardest Hutsul shirt to sew. It takes at least two weeks.
-It is cross-stitch in black cotton and red wool.
-
-Each historical school gets a score based on its key and the name. The highest score wins.
-The two halves of the runner mirror each other between narrow side borders. The drawing is a free modern interpretation of the tradition.
-Black shoulder inset. Black crosses lie in large diamonds amid close slanting lines. A shirt with a black inset was worn in mourning.
-Cuff. Diamonds gather in a ring around a cross. The round figures stand close together.
-
-The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #fbf6ea, the main colours are #a62624 and #1a1616, with #a62624 for accents and #1a1616 for outlines.
-Traditional palette · Red and black on linen, and black alone for mourning.
-Colour check in five views passed. Minimum contrast 5.76∶1, minimum OKLab distance 0.197.
-
-To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --scheme axis --grid 3 --variety 2 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
-
-Sources
-https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%81%D1%82%D0%B8%D0%BD%D1%8C
-https://vyshyvanky-kolomyya-kupyty.blogspot.com/2012/08/blog-post_7291.html
-https://journals.pnu.edu.ua/index.php/msuc/article/download/847/906/
-https://folkcostume.blogspot.com/2025/04/embroidery-of-hutsul-region-part-4a.html
-https://vogue.ua/article/culture/art/skarb-naciji-kolekciya-vishitih-sorochok-bogdana-petrichuka-odna-z-nayvidomishih-v-ukrajini-49526.html
-https://localhistory.org.ua/rubrics/strii/gutsulska-vishivka-pochatku-khkh-stolittia/
-https://www.ukrinform.ua/rubric-regions/2735961-sorocka-najblizca-do-tila-gucula.html
-
-“Kyiv” · Hutsul wood carving
-Historical pattern · Hutsul region. Yavoriv in Kosiv district was home to the Shkribliak family of carvers.
-
-To lay out a ruzha, a carver draws a circle with a compass and divides it into five, six or eight parts.
-Carvers cut triangular notches and fill the spaces between them with close parallel strokes.
-
-Each historical school gets a score based on its key and the name. The highest score wins.
-Twelve square tiles form a ring around the centre. The drawing is a free modern interpretation of the tradition.
-Zubtsi (teeth). Two rings of thin teeth, each with a round head.
-Kruzhechky (little circles). Small inlaid circles sit in a chain of arcs.
-Ruzha (rosette). Petals drawn with a compass form a net of small rosettes inside two circles.
+We made this alphabet of signs for Vizerunok. It is a modern invention.
+Each Ukrainian letter has a number in the alphabet and its own rosette.
+Start with the sign at the top left, just below the border. Read the straight rows line by line, from left to right.
+Every other row starts halfway through the name.
+L (16) · V (3) · I (12) · V (3)
+Try each letter in order until it matches the first letter of a Ukrainian design name.
+5 historical designs start with L.
+The numbers add up to 34. Counting round the list in key order gives number 4, Lizhnyk wool weaving.
+The same sum picks a border motif from those that form a row. Its catalogue number is 4.
+Consonants use #1c1614, vowels use #d9102b and the lattice uses #5f3700.
+Pushkatyi. Double white lines cross into a net of diamonds. An upright line splits each heart, and the colours change places from quarter to quarter. A narrow border closes the net.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #3a1a0e, the main colours are #efcf9b and #120703, with #d98f3a for accents and #120703 for outlines.
-Traditional palette · The red-brown wood and dark cuts follow a chest in the Ivan Honchar Museum. Inlay contrasts woods of different colours. The yellow is our choice.
-Colour check in five views passed. Minimum contrast 10.49∶1, minimum OKLab distance 0.103.
+On #f6eedf, the main colours are #1c1614 and #d9102b, with #5f3700 for accents and #000702 for outlines.
+Lightness adjusted for visibility #ff9d00 → #5f3700, #1f7d4a → #000702.
+Traditional palette · Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours. The photos we drew from are black and white, so we chose the shades ourselves.
+Colour check in five views passed. Minimum contrast 3.71∶1, minimum OKLab distance 0.083.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --scheme radial --grid 2 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kyiv'
+vizerunok generate --scheme letters --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
-https://nz.lviv.ua/archiv/2012-1/13.pdf
-https://honchar.org.ua/collections/detail/2334
-https://www.kmu.gov.ua/news/vidteper-tradytsiia-hutsulskoho-khudozhnoho-derevorizblennia-sered-natsionalnoho-pereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny-ukrainy
-https://nz.lviv.ua/archiv/2018-5/13.pdf
-https://kolomyya.org/museum/wood.htm
-https://uk.wikipedia.org/wiki/%D0%A8%D0%BA%D1%80%D1%96%D0%B1%D0%BB%D1%8F%D0%BA%D0%B8
+https://nz.lviv.ua/archiv/2018-5/6.pdf
+https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA
+https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html
+https://honchar.org.ua/collections/detail/1289
+https://nz.lviv.ua/archiv/2018-5/6.pdf#page=2
+https://nz.lviv.ua/archiv/2018-5/6.pdf#page=3
+https://nz.lviv.ua/archiv/2018-5/6.pdf#page=5
 
-“Odesa” · Carpets of the Ternivka Bulgarians
-Historical pattern · Ternivka, now a part of the city of Mykolaiv
-The tradition was written down in 1987.
+“Kyiv” · Korosten carpets with fists and Cossacks
+Historical pattern · Bekhy and other villages around Korosten, Zhytomyr oblast
 
-Bulgarians settled in Ternivka near Mykolaiv. The 114 families of the colony had 52 looms. There were 173 looms for 173 houses, one for each. Valerii Malyna published a study of the folk art of the Bulgarians of southern Ukraine. Volodymyr Hamza from Mykolaiv described the weaving and embroidery of the Ternivka Bulgarians.
-Women wove and dyed cloth and carpets on home looms. Wool goods were the main kind of weaving here, because the settlers kept sheep.
-
-Each historical school gets a score based on its key and the name. The highest score wins.
-Horizontal bands run across the cloth. The bands above and below the middle mirror each other. The drawing is a free modern interpretation of the tradition.
-Round medallions with eight petals inside and pointed teeth along the edge. Smaller circles lie between them.
-A stepped cross in every square. Black squares take turns with bluish green ones.
-Large diamonds with stepped edges. Several smaller ones of other colours sit inside.
+We made this alphabet of signs for Vizerunok. It is a modern invention.
+Each Ukrainian letter has a number in the alphabet and its own rosette.
+Start with the sign at the top left, just below the border. Read the straight rows line by line, from left to right.
+Every other row starts halfway through the name.
+K (15) · Yi (13) · V (3)
+Try each letter in order until it matches the first letter of a Ukrainian design name.
+15 historical designs start with K.
+The numbers add up to 31. Counting round the list in key order gives number 1, Korosten carpets with fists and Cossacks.
+The same sum picks a border motif from those that form a row. Its catalogue number is 1.
+Consonants use #b5281c, vowels use #1b1a20 and the lattice uses #4e3300.
+V kulaky (fists). One large lozenge is made of four small ones, the “fists”. Black fists stand above and below, green ones on the sides.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #96291b, the main colours are #f0dfb8 and #1d1715, with #96291b for accents and #f0dfb8 for outlines.
-Traditional palette · The embroidery of Ternivka is red and black, gold also appears in the costume. Old carpets from Chiprovtsi in Bulgaria are red, blue and green. We chose dark red, black, gold, cream and a bluish green.
-Colour check in five views passed. Minimum contrast 5.40∶1, minimum OKLab distance 0.177.
+On #efdcb0, the main colours are #b5281c and #1b1a20, with #4e3300 for accents and #000c00 for outlines.
+Lightness adjusted for visibility #dba03a → #4e3300, #3f6f3a → #000c00.
+Traditional palette · Red, black, green, yellow and white. Older carpets have a light or green ground, newer ones a black or dark red one.
+Colour check in five views passed. Minimum contrast 4.10∶1, minimum OKLab distance 0.083.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --scheme bands --grid 6 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Odesa'
+vizerunok generate --scheme letters --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kyiv'
 
 Sources
-https://nnpi.nuos.edu.ua/wp-content/uploads/2015/03/72.pdf
-https://file.lib.in.ua/pdf/kraieznavstvo-2005-n1-4.pdf
-https://www.up.mk.ua/mainpage/show_item/61889
-https://www.abcdar.com/magazine/XXXIV/Dzl_2026_br34_07_Olga_Kolot_Leksika_i_simvolika_na_narodnia_kostum_na_ternivskite_bulgari.pdf
-https://resource.history.org.ua/cgi-bin/eiu/history.exe?I21DBN=EIU&P21DBN=EIU&S21STN=1&S21REF=10&S21FMT=eiu_all&C21COM=S&S21CNR=20&S21P01=0&S21P02=0&S21P03=TRN%3D&S21COLORTERMS=0&S21STR=1.14.+1
-https://fnoi.uni-sofia.bg/wp-content/uploads/2021/11/13.-%D0%9C%D0%B0%D1%80%D0%B8%D0%B5%D1%82%D0%B0-%D0%A1%D0%B0%D0%B2%D1%87%D0%B5%D0%B2%D0%B0.pdf
-https://dspace.chmnu.edu.ua/jspui/bitstream/123456789/957/1/%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F.%20%D0%95%D1%82%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F.%20%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0%2C%202019.pdf
-https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BD%D1%96%D0%B2%D0%BA%D0%B0_(%D0%9C%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D1%97%D0%B2)
+https://uk.wikipedia.org/wiki/%D0%91%D0%B5%D1%85%D0%B8_(%D0%9A%D0%BE%D1%80%D0%BE%D1%81%D1%82%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=9
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=8
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=7
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=6
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=5
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=14
+https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=4
+https://periodicals.karazin.ua/uahistory/article/download/29290/25655/
+https://www.ukrinform.ua/rubric-culture/3664905-u-zitomiri-vidkrilas-vistavka-rucnogo-kilimarstva.html
+https://kyiv.ua.museum-digital.org/object/1485
 
-“Kharkiv” · Painted clock dials of Rosenthal
-Historical pattern · Verkhnia Khortytsia, Zaporizhzhia
+“Odesa” · Ritual breads of the Azov Greeks
+Historical pattern · Mariupol and the Greek villages around it, Donetsk oblast
 
-Three Kroeger brothers, all clockmakers, came from Prussia. One of them, Johann, settled in Rosenthal. This date is scratched on the pendulum of a clock now in the Zaporizhzhia museum. It has one hand and flowers in the arch. The Poppy clock was made, probably by David Kroeger. His initials and the year are on the pendulum.
-A tin plate with a round top was covered with a plain colour. Flowers were then painted on it with a brush. The boys of the family made small parts, and the girls helped to paint the dials.
-
-Each historical school gets a score based on its key and the name. The highest score wins.
-Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
-Painted arch. A big red poppy with two roses under a round top edged with a garland. One arch stands over another.
-Branch of roses and poppies. A bending branch carries a rose, then a poppy. Yellow trefoils and blue flowers go along both edges.
+We made this alphabet of signs for Vizerunok. It is a modern invention.
+Each Ukrainian letter has a number in the alphabet and its own rosette.
+Start with the sign at the top left, just below the border. Read the straight rows line by line, from left to right.
+Every other row starts halfway through the name.
+O (19) · D (6) · E (7) · S (22) · A (1)
+Try each letter in order until it matches the first letter of a Ukrainian design name.
+9 historical designs start with O.
+The numbers add up to 55. Counting round the list in key order gives number 1, Ritual breads of the Azov Greeks.
+The same sum picks a border motif from those that form a row. Its catalogue number is 1.
+Consonants use #dfa556, vowels use #ec654b and the lattice uses #fbeccb.
+Psatyr. An Easter ring. Four horned crescents and four rounded cuts sit on the outside, two half circles meet back to back inside, and a dyed egg stands in each opening.
 
 The style is abstract, with roundness 0 and calm 0. The palette is traditional.
-On #f1e0b4, the main colours are #a3261b and #5d8c4b, with #eaa41f for accents and #223f70 for outlines.
-Traditional palette · Light yellow ground, red, green, yellow and blue, then a dark set after the painted borders. The third set follows the muted brown and blue of the clock of 1836. Its dark rose tone we left out.
-Colour check in five views passed. Minimum contrast 4.94∶1, minimum OKLab distance 0.082.
+On #2f3530, the main colours are #dfa556 and #ec654b, with #fbeccb for accents and #ffc29b for outlines.
+Lightness adjusted for visibility #c9442c → #ec654b, #7a4218 → #ffc29b.
+Traditional palette · The old photographs are black and white. We chose the gold of a baked crust, light dough and a dark cloth like the one under the breads. The red comes from Easter eggs.
+Colour check in five views passed. Minimum contrast 3.03∶1, minimum OKLab distance 0.085.
 
 To draw this again, use Vizerunok 0.8.0.
-vizerunok generate --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kharkiv'
+vizerunok generate --scheme letters --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Odesa'
 
 Sources
-https://files.znu.edu.ua/files/Bibliobooks/Inshi67/0049197.pdf#page=8
-https://www.kroegerclocks.com/mc0259
-https://www.kroegerclocks.com/mc0008
-https://www.kroegerclocks.com/mc0100
-https://www.kroegerclocks.com/mc0037
-http://newsinteractives.cbc.ca/longform/manitoba-mennonite-kroeger-clocks/
-https://kroegerclocks.com/2018-exhibition
-https://zaporizhzhia.city/places/menonitska-kolonia-rozental
+https://skhodoznavstvo.org.ua/index.php/journal/article/download/336/334
+https://www.ukrinform.ua/rubric-culture/4009037-psatir-ak-simvol-duhovnoi-spadsini-nadazovskih-grekiv.html
+https://www.radiosvoboda.org/a/873645.html
+https://uk.wikipedia.org/wiki/%D0%9F%D1%81%D0%B0%D1%82%D0%B8%D1%80
+
+“Kharkiv” · House paintings of Osynove
+Historical pattern · Osynove near Novopskov, Luhansk oblast
+
+We made this alphabet of signs for Vizerunok. It is a modern invention.
+Each Ukrainian letter has a number in the alphabet and its own rosette.
+Start with the sign at the top left, just below the border. Read the straight rows line by line, from left to right.
+Every other row starts halfway through the name.
+Kh (26) · A (1) · R (21) · K (15) · I (12) · V (3)
+Try each letter in order until it matches the first letter of a Ukrainian design name.
+3 historical designs start with Kh.
+The numbers add up to 78. Counting round the list in key order gives number 3, House paintings of Osynove.
+The same sum picks a border motif from those that form a row. Its catalogue number is 3.
+Consonants use #2a2521, vowels use #2c4d86 and the lattice uses #b07c00.
+Tall straight stems climb the stove. Flowers sit on both sides, and buds hang between them. Dark strips with dots divide the stems.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #f5f0e2, the main colours are #2a2521 and #2c4d86, with #b07c00 for accents and #ad442c for outlines.
+Lightness adjusted for visibility #dba441 → #b07c00, #a63e26 → #ad442c.
+Traditional palette · The photographs are black and white. The diary names only yellow and black, on painted window frames. Red and blue come from descriptions of the same county of 1898.
+Colour check in five views passed. Minimum contrast 3.04∶1, minimum OKLab distance 0.086.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --scheme letters --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Kharkiv'
+
+Sources
+https://sm.etnolog.org.ua/zmist/2015/4/109.pdf
+https://files.znu.edu.ua/files/Bibliobooks/Inshi85/0065138.pdf#page=567
+https://esu.com.ua/article-70767
+https://sm.etnolog.org.ua/zmist/2015/4/109.pdf#page=9

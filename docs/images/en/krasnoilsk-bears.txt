@@ -1,0 +1,27 @@
+“Lviv” · Straw bears of the Krasnoilsk Malanka
+Historical pattern · Krasnoilsk, Chernivtsi oblast
+The tradition was written down in 2011.
+
+A photo report from Krasnoilsk describes three kinds of straw bears and wings up to six metres across. A newspaper wrote about a film on the Krasnoilsk Malanka and told how the straw ropes are made and sewn. It calls the custom six centuries old, but names no early record. Ukrainer recorded that the wings used to be about three metres long and now reach six, and that haystack bears appeared later than winged ones.
+For a winged bear people twist thick ropes of hay or straw, wind them round the person and sew them together right on the body. For a haystack they tie tufts of straw to a sheepskin coat. The finished costume weighs fifty kilograms and more.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Kopytsia (haystack). Layer upon layer of straw, bound with red bands, makes a round haystack. Most of the bears in Putna look like this.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #1d1613, the main colours are #dfb968 and #b62f1f, with #f6ead0 for accents and #a8772f for outlines.
+Lightness adjusted for visibility #bd3626 → #b62f1f.
+Traditional palette · The golden colour of straw comes first. The sources do not name the colours of the flowers and embroidery, so the red, the white and the dark ground are our choice.
+Colour check in five views passed. Minimum contrast 9.05∶1, minimum OKLab distance 0.085.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school krasnoilsk-bears --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%97%D0%BB%D1%8C%D1%81%D1%8C%D0%BA
+https://www.ukrainer.net/krasnoyilska-malanka/
+https://ukurier.gov.ua/uk/articles/najvazhchi-krila-u-vedmedya/
+https://lb.ua/culture/2011/01/16/80865_malanka_u_krasnoilsku.html
+https://www.radiosvoboda.org/a/31048285.html
+https://bukcentre.cv.ua/index.php/tradytsiina-kultura/zvychai-ta-obriady/7703-vedmezhi-turniry-u-malankarskomu-diystvi-syuzhety-yaki-nasharovuyutsya.html

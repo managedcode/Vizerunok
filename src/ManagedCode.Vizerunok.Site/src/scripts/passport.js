@@ -13,8 +13,10 @@ function link(url, label) {
 export function passport(drawing, schools, uk) {
   const { options, story, keys, results } = drawing;
   const sections = story.split("\n\n");
-  const composition = sections[2].split("\n").slice(1);
-  const style = sections[3].split("\n");
+  // A name in letters explains itself in one part, an ornament in two.
+  const spelt = drawing.letters.length > 0;
+  const composition = spelt ? sections[1].split("\n") : sections[2].split("\n").slice(1);
+  const style = sections[spelt ? 2 : 3].split("\n");
   $("traditions").replaceChildren(...keys.map(k => link(home + "schools/" + k + "/", schools[k].title)));
   $("reason").textContent = options.schools.length
     ? uk ? "Орнамент обрано вручну, а ім’я «" + options.name + "» розставляє його мотиви." : "You picked the ornament, and the name “" + options.name + "” arranges its motifs."

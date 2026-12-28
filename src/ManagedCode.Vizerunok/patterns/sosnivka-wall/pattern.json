@@ -1,0 +1,202 @@
+{
+  "key": "sosnivka-wall",
+  "title": {
+    "en": "Painted houses of Sosnivka",
+    "uk": "Мальовані хати Соснівки",
+    "sources": [
+      "album",
+      "levytska"
+    ]
+  },
+  "label": {
+    "en": "Sosnivka walls",
+    "uk": "Соснівські стіни",
+    "sources": [
+      "album"
+    ]
+  },
+  "craft": {
+    "en": "House painting",
+    "uk": "Хатній розпис",
+    "sources": [
+      "esu"
+    ]
+  },
+  "region": {
+    "en": "Middle Dnipro",
+    "uk": "Середня Наддніпрянщина",
+    "sources": [
+      "esu"
+    ]
+  },
+  "oblast": {
+    "en": "Kirovohrad",
+    "uk": "Кіровоградська",
+    "sources": [
+      "esu",
+      "levytska"
+    ]
+  },
+  "place": {
+    "en": "Sosnivka, Kirovohrad oblast",
+    "uk": "Соснівка, Кіровоградська область",
+    "sources": [
+      "esu",
+      "levytska"
+    ]
+  },
+  "lat": 48.918,
+  "lon": 32.357,
+  "description": {
+    "en": "Silvery flowers with brown spots on a wall that is almost black. Stems are thin and bent, buds are thorny, berries are scattered like beads.",
+    "uk": "Сріблясті квітки з брунатними цятками на майже чорній стіні. Стебла тонкі й гнучкі, пуп’янки колючі, а ягоди розсипані, як намистини.",
+    "sources": [
+      "album"
+    ]
+  },
+  "history": [
+    {
+      "year": 1924,
+      "en": "Lyzaveta Levytska, a student from Kyiv, went to Sosnivka with the seminar of Danylo Shcherbakivskyi and copied the wall paintings. One of her sheets shows a plant in a spotted pot.",
+      "uk": "Київська студентка Лизавета Левитська поїхала до Соснівки із семінаром Данила Щербаківського й перемальовувала розписи хат. На одному з її аркушів вазон у горщику в цятку.",
+      "sources": [
+        "levytska"
+      ]
+    },
+    {
+      "year": 1925,
+      "en": "An album and separate drawings from Sosnivka entered the Kyiv museum, 59 numbers in all. Today they are in the national museum of folk decorative art.",
+      "uk": "Альбом та окремі замальовки із Соснівки записали до київського музею, разом 59 номерів. Тепер вони в національному музеї народного декоративного мистецтва.",
+      "sources": [
+        "levytska"
+      ]
+    },
+    {
+      "year": 1967,
+      "en": "An album of folk painting printed a Sosnivka wall of the 1930s in colour. Its list still says Kyiv oblast, because the borders were different then.",
+      "uk": "Альбом народного живопису надрукував у кольорі соснівський розпис 1930-х років. У переліку ще стоїть Київська область, бо межі тоді були інші.",
+      "sources": [
+        "album",
+        "esu"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "On both sheets the stems are thin lines that swell and fade, and the flowers are solid, with spots laid on top. The sheet of the 1930s is watercolour and ink on paper. Which paints were used on the walls we do not know.",
+    "uk": "На обох аркушах стебла тонкі, місцями грубші, а квітки суцільні, з цятками поверх фарби. Аркуш 1930-х років зроблено аквареллю й тушшю на папері. Якими фарбами писали на стінах, ми не знаємо.",
+    "sources": [
+      "album",
+      "levytska"
+    ]
+  },
+  "usage": {
+    "en": "Walls inside the house were painted with single plants, with strips and with whole carpets. In Ukraine people painted the house or freshened the painting before Christmas, Easter, Trinity and Pokrova.",
+    "uk": "У хаті малювали окремі вазони, смуги й цілі килими на стіні. В Україні хату розписували або підновлювали перед Різдвом, Великоднем, Зеленими святами й Покровою.",
+    "sources": [
+      "album",
+      "esu"
+    ]
+  },
+  "colors": {
+    "en": "Almost black ground, silvery white, grey and brown. That is one sheet of the 1930s. The sketch of 1924 is printed without colour, and other walls of the village may have been different.",
+    "uk": "Майже чорне тло, сріблясто-біле, сіре й брунатне. Такий один аркуш 1930-х років. Замальовку 1924 року надруковано без кольору, тож інші стіни в селі могли бути іншими.",
+    "sources": [
+      "album",
+      "levytska"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#2d2a28",
+      "main": "#efe8da",
+      "second": "#b3a999",
+      "accent": "#b3733c",
+      "line": "#d8cbb2"
+    },
+    {
+      "ground": "#3b2a22",
+      "main": "#f2e8d5",
+      "second": "#bfa98f",
+      "accent": "#c17f42",
+      "line": "#dccaa8"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "esu"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "walls",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1924,
+      "en": "Levytska's sketch of a Sosnivka wall is dated 1924 and kept in the national museum of folk decorative art in Kyiv.",
+      "uk": "Замальовку соснівського розпису роботи Левитської датовано 1924 роком. Вона зберігається в національному музеї народного декоративного мистецтва в Києві.",
+      "sources": [
+        "levytska"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "album",
+      "title": "Українське народне мистецтво. Живопис",
+      "english": {
+        "title": "Ukrainian Folk Art. Painting",
+        "author": "Borys Butnyk-Siverskyi, Vasyl Nahai, Viktor Samoilovych"
+      },
+      "author": "Борис Бутник-Сіверський, Василь Нагай, Віктор Самойлович",
+      "year": 1967,
+      "kind": "Book",
+      "url": "https://www.etnolog.org.ua/pdf/e-biblioteka/mystectv/obraz/butniksiverskii_b_s_nagai_v_g_samoilovich_v_p_ukrainske_naro.pdf#page=131",
+      "supports": {
+        "en": "Sheet 88, a Sosnivka wall of the 1930s in colour. The list is on page 46",
+        "uk": "Аркуш 88, соснівський розпис 1930-х років у кольорі. Перелік на сторінці 46"
+      }
+    },
+    {
+      "id": "levytska",
+      "title": "Лизавета Левитська (з історії українського мистецтвознавства 1920-х — початку 1930-х років)",
+      "english": {
+        "title": "Lyzaveta Levytska, from the history of Ukrainian art studies of the 1920s and early 1930s",
+        "author": "Iryna Khodak"
+      },
+      "author": "Ірина Ходак",
+      "year": 2014,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2014-5/10.pdf#page=5",
+      "supports": {
+        "en": "The journey to Sosnivka, the sketch of 1924, the museum numbers (page 871)",
+        "uk": "Поїздка до Соснівки, замальовка 1924 року, музейні номери (сторінка 871)"
+      }
+    },
+    {
+      "id": "esu",
+      "title": "Настінний розпис",
+      "english": {
+        "title": "Wall painting, Encyclopedia of Modern Ukraine",
+        "author": "Natalia Studenets"
+      },
+      "author": "Наталя Студенець",
+      "year": 2020,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-70767",
+      "supports": {
+        "en": "Usual motifs of Sosnivka, strips and carpets, painting before the great feasts",
+        "uk": "Звичні мотиви Соснівки, стрічкові й килимові композиції, розпис перед великими святами"
+      }
+    }
+  ]
+}

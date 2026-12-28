@@ -1,0 +1,24 @@
+“Lviv” · House paintings of Osynove
+Historical pattern · Osynove near Novopskov, Luhansk oblast
+
+Teachers of the Starobilsk county described its houses. The painting was on the stove and in the icon corner, mostly flowers, fir twigs, birds, stars and little teeth. In the autumn Stefan Taranushenko travelled round the Starobilsk land for ten days. He photographed the houses of Koval and of the Kolesnykov sisters in Osynove. From outside the houses there usually gave no sign of the painting within. Beside the old potted plants he also saw new Soviet emblems on a wall. We do not repeat them here.
+The drawing was made straight on the whitewashed wall and stove with a broad outline and small details. In this county people used washing blue, red lead, bought red dye and yellow and red clay.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Postati (figures). Women and men stand in pairs, one row over another. One woman wears a white apron, the next a long high-waisted dress with ribbons.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #ebe3cd, the main colours are #231f1c and #223e74, with #d3982f for accents and #98341f for outlines.
+Lightness adjusted for visibility #27447a → #223e74.
+Traditional palette · The photographs are black and white. The diary names only yellow and black, on painted window frames. Red and blue come from descriptions of the same county of 1898.
+Colour check in five views passed. Minimum contrast 12.67∶1, minimum OKLab distance 0.082.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school osynove-figures --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://sm.etnolog.org.ua/zmist/2015/4/109.pdf
+https://files.znu.edu.ua/files/Bibliobooks/Inshi85/0065138.pdf#page=567
+https://esu.com.ua/article-70767
+https://sm.etnolog.org.ua/zmist/2015/4/109.pdf#page=9

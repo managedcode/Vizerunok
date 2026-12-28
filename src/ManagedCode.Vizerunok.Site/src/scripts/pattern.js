@@ -7,13 +7,27 @@ export const choices = { mix: ["one", "blend", "free"], subject: ["any", "geomet
 /** Asks the module for a pattern and gives its answer names. */
 export async function generate(call, uk, options) {
   const { name, schools = [], shape, style, figure, roundness, calm, theme, color, invent, ...rest } = { ...defaults, ...options };
-  const { scheme, grid, variety, arrangement, harmony, ground, mix, subject } = rest;
+  const { scheme, grid, variety, arrangement, harmony, ground, subject } = rest;
+  // Unless somebody asks for a mix, a name alone is sewn letter by letter.
+  const mix = rest.mix === defaults.mix && !name.startsWith("№ ") ? "" : rest.mix;
   const settings = { scheme, grid, variety, arrangement, harmony, ground, mix, subject, ...(invent === null ? {} : { invent }) };
   const fields = await call("Generate", name, schools, shape, style, figure, roundness, calm, theme, color, uk, settings);
   const [svg, key, story] = fields;
-  const [built, across, different, laid, motifs, seamless, ...keys] = fields.slice(8);
+  const [built, across, different, laid, motifs, seamless, letters, homeland, ...keys] = fields.slice(8);
   return { svg, key, story, results: fields.slice(3, 8), scheme: built, grid: across, variety: different, arrangement: laid,
-    motifs: motifs.split(" "), seamless: seamless === "true", keys };
+    motifs: motifs.split(" "), seamless: seamless === "true", keys, letters: alphabet(letters), homeland: birthplace(homeland) };
+}
+
+/** The signs of the name: "typed:letter:number:kind:sign", where kind is a vowel, a consonant, a digit or a space. */
+const alphabet = text => text ? text.split(" ").map(token => {
+  const [, typed, letter, number, kind, sign] = token.match(/^(.*):(.?):(\d+):([vcds]):(.+)$/su);
+  return { typed: typed.replaceAll("%20", " "), letter, number: Number(number), kind, sign };
+}) : [];
+
+/** Why the border comes from this ornament: people with the name live there, or its title begins with the letter. */
+function birthplace(text) {
+  const [kind, value, url, ...why] = text.split("|");
+  return kind === "region" ? { code: value, url, why: why.join("|") } : kind === "letter" ? { letter: value } : null;
 }
 
 /** The last pattern of this visit goes from page to page. A reload starts with a new name. */

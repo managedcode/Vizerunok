@@ -1,0 +1,31 @@
+“Lviv” · Kropyvnytskyi eggs with Trypillia signs
+Modern pattern · Kropyvnytskyi, where the author of the eggs taught and where the museum keeps them
+Designed by Vizerunok in 2026.
+Inspiration — Grows from three eggs that L. H. Huseva, a teacher at the Kirovohrad pedagogical institute, wrote in 1993, and from the signs of Trypillia pottery that she chose for them.
+
+Trypillia potters painted circles, spirals and wavy bands on clay. The museum dates this culture to the 5th–3rd millennia BC. No eggs with writing are known from that time. Eggs with Trypillia designs are a young custom. They were first written in the 1970s in North America, among Ukrainians abroad, and later came to Ukraine. L. H. Huseva, a teacher at the Kirovohrad pedagogical institute, wrote three such eggs. They are 5.6 to 6 cm high and are kept in the museum in Kropyvnytskyi. Vizerunok drew these ornaments.
+The museum writes that the eggs were made with the old wax method. Lines are drawn with melted wax and the egg goes into dye, first a light one, then a darker one. Wax keeps the colour below it.
+
+You chose the school. The name determines the details of the design.
+Each row repeats one motif. A fine line separates rows with different motifs.
+Circles. Circles lie one inside another, with dots, a wave and small half circles between them. Smaller circles stand in the corners.
+Wavy lines. Bundles of waves run slantwise over the egg. A circle with dots sits in every bend.
+Belts. Circles in a row are joined by slanting lines, as on painted pots. Below run half circles with dots and a chain of diamonds.
+
+The style is natural, with roundness 0 and calm 0. The palette is the designer’s own.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #1d4a39, the main colours are #fcf5e2 and #8fc8e0, with #123026 for accents and #6fae74 for outlines.
+Designer’s palette · Green, white and sky blue on one egg. Black, brown, white and beige on another. Yellow, green and red on the third.
+Colour check in five views passed. Minimum contrast 8.74∶1, minimum OKLab distance 0.090.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school huseva-trypillia-eggs --scheme repeat --grid 3 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://museum.mincult.gov.ua/collections/351592
+https://museum.mincult.gov.ua/collections/351667
+https://museum.mincult.gov.ua/collections/351676
+https://pysanky.info/Trypillian_Pysanky/Trypillian.html
+https://www.inst-ukr.lviv.ua/files/25/014Yakovyshyna.pdf
+https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134
+https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0

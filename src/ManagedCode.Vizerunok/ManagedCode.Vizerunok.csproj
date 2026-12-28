@@ -13,6 +13,7 @@
     <InternalsVisibleTo Include="ManagedCode.Vizerunok.Cli" />
     <InternalsVisibleTo Include="ManagedCode.Vizerunok.Tests" />
     <EmbeddedResource Include="Data/Unicode.bin" />
+    <EmbeddedResource Include="names.json" />
     <EmbeddedResource Include="patterns/*/pattern.json;patterns/*/motifs/*.json" Exclude="patterns/_template/**">
       <LogicalName>%(Identity)</LogicalName>
       <WithCulture>false</WithCulture>

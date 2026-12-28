@@ -1,0 +1,280 @@
+{
+  "$schema": "../pattern.schema.json",
+  "key": "luzhany-horbatka",
+  "lat": 48.3592,
+  "lon": 25.7829,
+  "pen": "weave",
+  "schemes": [
+    "Bands",
+    "Axis",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "book",
+    "kvs1345"
+  ],
+  "layout": {
+    "focus": {
+      "Bands": [
+        1,
+        2
+      ],
+      "Repeat": [
+        3,
+        5
+      ],
+      "Axis": [
+        0,
+        4
+      ],
+      "Medallion": [
+        5
+      ],
+      "Radial": [
+        5
+      ]
+    }
+  },
+  "palettes": [
+    {
+      "ground": "#15110f",
+      "main": "#ba3526",
+      "second": "#5c9a5c",
+      "accent": "#dfb04c",
+      "line": "#4f82b6"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "cloth",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1915,
+      "en": "A black wrap from Luzhany in the Ivan Honchar Museum was worn from 1915 to 1970. The museum dates its making only to the first half of the 20th century.",
+      "uk": "Чорну обгортку з Лужан, яка зберігається в Музеї Івана Гончара, носили з 1915 до 1970 року. Час виготовлення музей подає ширше: перша половина ХХ століття.",
+      "sources": [
+        "honchar"
+      ]
+    }
+  },
+  "title": {
+    "en": "The Bukovynian horbatka",
+    "uk": "Буковинська горбатка",
+    "sources": [
+      "honchar",
+      "book"
+    ]
+  },
+  "label": {
+    "en": "Horbatka",
+    "uk": "Горбатка",
+    "sources": [
+      "honchar"
+    ]
+  },
+  "region": {
+    "en": "Bukovyna",
+    "uk": "Буковина",
+    "sources": [
+      "honchar",
+      "book"
+    ]
+  },
+  "oblast": {
+    "en": "Chernivtsi",
+    "uk": "Чернівецька",
+    "sources": [
+      "honchar"
+    ]
+  },
+  "place": {
+    "en": "Luzhany, Chernivtsi oblast",
+    "uk": "Лужани, Чернівецька область",
+    "sources": [
+      "honchar"
+    ]
+  },
+  "craft": {
+    "en": "Weaving",
+    "uk": "Ткацтво",
+    "sources": [
+      "honchar"
+    ]
+  },
+  "description": {
+    "en": "A horbatka is a black woollen cloth that a woman wrapped around herself instead of a skirt. The part behind stayed plain, and the two front panels were covered with bright upright stripes. Broad coloured bands ran along the top and the bottom.",
+    "uk": "Горбатка — це чорне вовняне полотнище, яким жінка обгорталася замість спідниці. Ззаду воно лишалося гладким, а дві передні частини вкривали яскраві поздовжні смуги. Угорі та внизу йшли широкі кольорові смуги.",
+    "sources": [
+      "book",
+      "kvs1345",
+      "wiki"
+    ]
+  },
+  "technique": {
+    "en": "The cloth was woven at home from sheep’s wool. On the finest wraps the pattern was picked by hand, thread by thread. The Luzhany one is also embroidered in satin stitch.",
+    "uk": "Полотнище ткали вдома з овечої вовни. На найкращих горбатках візерунок забирали руками, лічачи нитки. Лужанську ще й вишили гладдю.",
+    "sources": [
+      "book",
+      "honchar"
+    ]
+  },
+  "usage": {
+    "en": "Ukrainian and Moldovan women of Bukovyna wore the wrap over a long shirt, with a corner tucked under the belt. In church, at a funeral and in mourning the corners were let down. From the 1930s hand-picked wraps were festive dress.",
+    "uk": "Обгортку носили українки й молдаванки Буковини поверх довгої сорочки, а ріжок затикали за пояс. У церкві, на похороні та в жалобі краї опускали. З 1930-х років забирані горбатки були святковим одягом.",
+    "sources": [
+      "book"
+    ]
+  },
+  "colors": {
+    "en": "The cloth is black, sometimes rusty brown. The bands are cherry, red, blue, yellow or green. Girls wore the brightest wraps, old women quiet dark ones. We took a warm red instead of cherry.",
+    "uk": "Тло чорне, часом руде. Смуги вишневі, червоні, сині, жовті чи зелені. Дівчата носили найяскравіші горбатки, а літні жінки спокійні й темні. Замість вишневого ми взяли теплий червоний.",
+    "sources": [
+      "book",
+      "kvs1345"
+    ]
+  },
+  "history": [
+    {
+      "year": 1900,
+      "en": "In the second half of the 19th century the stripes were narrow, of one colour and far apart. One thin band marked off the edge. This is told in a book of 1994.",
+      "uk": "У другій половині ХІХ століття смуги були вузькі, однобарвні й стояли далеко одна від одної. Край відділяла одна тонка смужка. Про це розповідає книжка 1994 року.",
+      "sources": [
+        "book"
+      ]
+    },
+    {
+      "year": 1920,
+      "en": "From the 1920s the edge bands became bright, of one, two or three colours. The upper and the lower one often differed, so a woman could turn the cloth over and have a second wrap.",
+      "uk": "З 1920-х років крайні смуги стали яскравими, з одного, двох чи трьох кольорів. Верхня й нижня часто були різні: перевернула полотнище — і маєш наче другу горбатку.",
+      "sources": [
+        "book"
+      ]
+    },
+    {
+      "year": 1939,
+      "en": "A festive wrap of the 1920s and 1930s was found in the Zastavna area. It has red and green upright stripes and orange, red and blue bands along the edges.",
+      "uk": "На Заставнівщині знайшли святкову горбатку 1920–1930-х років. На ній червоні й зелені поздовжні смужки, а по краях помаранчеві, червоні та сині.",
+      "sources": [
+        "kvs1345"
+      ]
+    },
+    {
+      "year": 2001,
+      "en": "Petro Honchar gave the Luzhany wrap to the museum in Kyiv. It had been found in the village in 1970.",
+      "uk": "Петро Гончар подарував лужанську обгортку київському музею. У самих Лужанах її знайшли 1970 року.",
+      "sources": [
+        "honchar"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Emigrants took such wraps to Canada. Two of them, with upright flower patterns, are kept in the Ukrainian folklore archives in Edmonton.",
+      "uk": "Такі обгортки потрапили й до Канади. Дві з них, із поздовжнім квітковим узором, зберігає український фольклорний архів в Едмонтоні.",
+      "sources": [
+        "canada1",
+        "canada2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Обгортка (одяг)",
+      "english": {
+        "title": "Wrap skirt (clothing)"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D0%B3%D0%BE%D1%80%D1%82%D0%BA%D0%B0_(%D0%BE%D0%B4%D1%8F%D0%B3)",
+      "supports": {
+        "en": "Further reading, the wrap and its other names",
+        "uk": "Для додаткового читання: обгортка та інші її назви"
+      }
+    },
+    {
+      "id": "honchar",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · Обгортка ткана чорна, КН-1310",
+      "english": {
+        "title": "Ivan Honchar Museum · Black woven wrap, KN-1310"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2804",
+      "supports": {
+        "en": "Black wrap from Luzhany: home-woven twill, hand-picked weaving, satin stitch, geometric and plant ornament, worn 1915–1970",
+        "uk": "Чорна обгортка з Лужан: домашнє саржеве й перебірне ткання, гладь, геометричний і рослинний орнамент, носили 1915–1970"
+      }
+    },
+    {
+      "id": "book",
+      "kind": "Book",
+      "title": "Буковинський традиційний одяг",
+      "english": {
+        "title": "Traditional Dress of Bukovyna",
+        "author": "Yaroslava Kozholianko"
+      },
+      "author": "Ярослава Кожолянко",
+      "year": 1994,
+      "url": "https://files.diasporiana.org.ua/books/15956/file.pdf#page=105",
+      "supports": {
+        "en": "Pages 102–106 (105–109 of the file): names of the parts, colours, changes over time, how the wrap was worn. The text is in Ukrainian and English",
+        "uk": "Сторінки 102–106 (у файлі 105–109): назви частин, кольори, зміни з часом, як носили. Текст українською та англійською"
+      }
+    },
+    {
+      "id": "kvs1345",
+      "kind": "Museum",
+      "title": "Відкрита скриня · Поясний одяг жіночий КВС1345",
+      "english": {
+        "title": "Open Chest · Woman’s waist garment KVS1345"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/1796",
+      "supports": {
+        "en": "Festive wrap of the 1920s–1930s from the Zastavna area, with a photograph and a description of the stripes",
+        "uk": "Святкова горбатка 1920–1930-х років із Заставнівщини, світлина й опис смуг"
+      }
+    },
+    {
+      "id": "canada1",
+      "kind": "Museum",
+      "title": "Woven wrap skirt (horbotka), UF2015.015.a022",
+      "author": null,
+      "year": null,
+      "url": "https://collections.ukrfolk.ca/items/show/5389",
+      "supports": {
+        "en": "Wrap typical of Bukovyna with an upright flower pattern in satin stitch and a plain centre",
+        "uk": "Обгортка, типова для Буковини: поздовжній квітковий узор гладдю, середина гладка"
+      }
+    },
+    {
+      "id": "canada2",
+      "kind": "Museum",
+      "title": "Woven wrap skirt (horbotka), UF2020.029.a007",
+      "author": null,
+      "year": null,
+      "url": "https://collections.ukrfolk.ca/items/show/5498",
+      "supports": {
+        "en": "A second wrap with an upright flower pattern, from Bukovyna",
+        "uk": "Друга обгортка з поздовжнім квітковим узором, з Буковини"
+      }
+    },
+    {
+      "id": "blog",
+      "kind": "Website",
+      "title": "Costume and Embroidery of Bukovyna",
+      "author": null,
+      "year": 2014,
+      "url": "https://folkcostume.blogspot.com/2014/02/costume-and-embroidery-of-bukovyna-part.html",
+      "supports": {
+        "en": "Stripes were first plain, then woven with geometric designs, later with flowers",
+        "uk": "Смуги спершу були прості, далі з геометричним узором, а пізніше з квітами"
+      }
+    }
+  ]
+}

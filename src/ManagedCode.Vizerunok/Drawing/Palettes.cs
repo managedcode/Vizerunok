@@ -73,10 +73,8 @@ internal static class Palettes
         ];
 
     private static readonly Paint[] ManagedCodeSoft = [
-            new("#e6deff", "#512bd4", "#a48bfb", "#c5a5ff", "#512bd4"),
-            new("#ffd0eb", "#c8107f", "#ff8acf", "#c5a5ff", "#c8107f"),
-            new("#ffe583", "#512bd4", "#ff97d6", "#c5a5ff", "#512bd4"),
-            new("#c2e5ff", "#512bd4", "#56b1f2", "#c5a5ff", "#512bd4"),
-            new("#512bd4", "#ffffff", "#a48bfb", "#ffd93b", "#ffffff"),
+            new("#ebe6ff", "#512bd4", "#8a6cf0", "#58b4ff", "#2a1085"),
+            new("#512bd4", "#ffffff", "#b9a2ff", "#ffd93b", "#ffffff"),
+            new("#d3eaff", "#4322b8", "#2f86e4", "#8fc6fb", "#1d0a5c"),
         ];
 }

@@ -1,0 +1,25 @@
+“Lviv” · Birds, fish and flowers on Sokal pysanky
+Historical pattern · Sebechiv and the Sokal area, Lviv oblast
+
+Myron Korduba’s study of pysanky from this land came out. It has mostly geometric patterns; the big flowers came to Sokal eggs later. An egg with four birds, two of them flying, is dated to this year. It comes from Sokal county and is kept in the ethnography museum in Lviv, no. EP 51225. In Sebechiv pysanky were made with soft lines, flowers and berries that look almost alive. The 1930s were the best time of the flower pysanky. Iryna Bilianska from Horodylovychi was the most famous for them, and other girls learned from her. After the war people were moved out of these villages, and the tradition broke off.
+The lines are drawn with hot wax, and the egg is dipped into dyes from light to dark. In the Sokal area an egg with white, yellow and red was called written “in three waxes”. The fish has the whole egg to itself: there is no belt that divides the shell.
+
+You chose the school. The name determines the details of the design.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+A large red flower with a white outline and a toothed yellow edge. Leaves in two colours grow from it in pairs, and small flowers stand on short stems.
+Sprigs with berries like strawberries, and red flowers between them. Such berries were painted in Sebechiv.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #1b1613, the main colours are #fbf0d3 and #f1b62e, with #cc3a23 for accents and #93b065 for outlines.
+Traditional palette · White, yellow and red on black. Some eggs also had softer colours, so we added a light green for stems.
+Colour check in five views passed. Minimum contrast 15.62∶1, minimum OKLab distance 0.080.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school sokal-birds --scheme repeat --grid 3 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nz.lviv.ua/archiv/2024-5/24.pdf
+https://pysanky.info/Sokal/Osadca.html
+https://pysanky.info/Sokal/Korduba.html
+https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B1%D0%B5%D1%87%D1%96%D0%B2

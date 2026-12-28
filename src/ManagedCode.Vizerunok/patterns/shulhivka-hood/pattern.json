@@ -1,0 +1,250 @@
+{
+  "key": "shulhivka-hood",
+  "title": {
+    "en": "Painted stove hoods of Shulhivka",
+    "uk": "Мальовані комини Шульгівки",
+    "sources": [
+      "album",
+      "museum"
+    ]
+  },
+  "label": {
+    "en": "Shulhivka stove hoods",
+    "uk": "Шульгівські комини",
+    "sources": [
+      "album"
+    ]
+  },
+  "craft": {
+    "en": "House painting",
+    "uk": "Хатній розпис",
+    "sources": [
+      "album"
+    ]
+  },
+  "region": {
+    "en": "Lower Dnipro",
+    "uk": "Нижня Наддніпрянщина",
+    "sources": [
+      "village"
+    ]
+  },
+  "oblast": {
+    "en": "Dnipropetrovsk",
+    "uk": "Дніпропетровська",
+    "sources": [
+      "village"
+    ]
+  },
+  "place": {
+    "en": "Shulhivka, Dnipropetrovsk oblast",
+    "uk": "Шульгівка, Дніпропетровська область",
+    "sources": [
+      "album",
+      "village"
+    ]
+  },
+  "lat": 48.745,
+  "lon": 34.389,
+  "description": {
+    "en": "Yellow trees with shaggy red flowers, curly blossoms and garlands. That is how people painted the hood, the broad front of the chimney above the stove, in Shulhivka, a village of the same old district as Petrykivka.",
+    "uk": "Жовті дерева з кошлатими червоними квітками, кучеряві квіти й ґірлянди. Так розписували комин, тобто широку передню частину димаря над піччю, у Шульгівці. Це село того самого давнього повіту, що й Петриківка.",
+    "sources": [
+      "album",
+      "history",
+      "abstracts"
+    ]
+  },
+  "history": [
+    {
+      "year": 1913,
+      "en": "The artist Yevheniia Evenbakh travelled through villages of the Novomoskovsk district, Shulhivka among them, and copied their house painting for the historian Dmytro Yavornytskyi. The same year the copies were shown in Petersburg.",
+      "uk": "Художниця Євгенія Евенбах об’їхала села Новомосковського повіту, серед них і Шульгівку. Вона копіювала хатні розписи для історика Дмитра Яворницького. Того ж року копії показали в Петербурзі.",
+      "sources": [
+        "abstracts",
+        "museum"
+      ]
+    },
+    {
+      "year": 1967,
+      "en": "An album of folk painting printed two Shulhivka hoods. They were drawn again from tracings kept in the Dnipro museum.",
+      "uk": "Альбом народного живопису надрукував два шульгівські комини. Їх перемалювали з кальок, що зберігалися в дніпровському музеї.",
+      "sources": [
+        "album"
+      ]
+    },
+    {
+      "year": 2017,
+      "en": "The researcher Yuliia Smolii wrote that no village painting of the 1910s from this region has survived. Only the copies are left.",
+      "uk": "Дослідниця Юлія Смолій написала, що самі селянські розписи 1910-х років із цього краю не збереглися. Лишилися тільки копії.",
+      "sources": [
+        "abstracts"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Paint was laid by hand on the white plaster of the stove. One hood is all broad strokes and dabs, another is drawn with a thin line. In copies it is hard to tell whether a flower was painted on the plaster or on paper and pasted on.",
+    "uk": "Фарбу клали рукою на побілену піч. Один комин мальовано широкими мазками й крапками, інший тонкою лінією. З копій важко зрозуміти, чи квітку намалювали просто на печі, чи на папері й наклеїли.",
+    "sources": [
+      "album",
+      "history"
+    ]
+  },
+  "usage": {
+    "en": "The hood was the main place for painting inside a house. All over Ukraine people painted the house or freshened the painting before the great feasts, Christmas, Easter, Trinity and Pokrova.",
+    "uk": "Усередині хати найперше розписували саме комин. По всій Україні хату квітчали або підновлювали перед великими святами. Це Різдво, Великдень, Зелені свята й Покрова.",
+    "sources": [
+      "album",
+      "esu"
+    ]
+  },
+  "colors": {
+    "en": "The ground is nearly white. Researchers write about deep red, yellow, orange, yellow-green and red-brown. One sheet of the album has violet flowers as well. The other has only a red line and olive leaves. That red leans towards crimson, and we took a calmer one.",
+    "uk": "Тло майже біле. Дослідники пишуть про глибокий червоний, жовтий, оранжевий, жовто-зелений і червоно-брунатний. На одному аркуші альбому є ще й фіолетові квітки. На другому лише червона лінія та оливкове листя. Той червоний ближчий до малинового, ми взяли спокійніший.",
+    "sources": [
+      "album",
+      "history"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#f2eadb",
+      "main": "#a22f29",
+      "second": "#dea234",
+      "accent": "#e0692c",
+      "line": "#463d80"
+    },
+    {
+      "ground": "#ebecdc",
+      "main": "#ad3735",
+      "second": "#8f9548",
+      "accent": "#dd7a37",
+      "line": "#63322a"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "album"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "stoves",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1913,
+      "en": "Two tracings of Shulhivka stove hoods are dated 1913 in the album of 1967, with the numbers of the Dnipro museum.",
+      "uk": "Дві кальки шульгівських коминів датовано 1913 роком в альбомі 1967 року, там є й номери дніпровського музею.",
+      "sources": [
+        "album"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "album",
+      "title": "Українське народне мистецтво. Живопис",
+      "english": {
+        "title": "Ukrainian Folk Art. Painting",
+        "author": "Borys Butnyk-Siverskyi, Vasyl Nahai, Viktor Samoilovych"
+      },
+      "author": "Борис Бутник-Сіверський, Василь Нагай, Віктор Самойлович",
+      "year": 1967,
+      "kind": "Book",
+      "url": "https://www.etnolog.org.ua/pdf/e-biblioteka/mystectv/obraz/butniksiverskii_b_s_nagai_v_g_samoilovich_v_p_ukrainske_naro.pdf#page=115",
+      "supports": {
+        "en": "Sheets 66 and 67, two stove hoods from Shulhivka in colour. The list is on page 45",
+        "uk": "Аркуші 66 і 67, два комини із Шульгівки в кольорі. Перелік на сторінці 45"
+      }
+    },
+    {
+      "id": "abstracts",
+      "title": "Євгенія Евенбах: життя, творчість, дослідження (український аспект)",
+      "english": {
+        "title": "Yevheniia Evenbakh, her life, art and research, the Ukrainian side",
+        "author": "Yuliia Smolii"
+      },
+      "author": "Юлія Смолій",
+      "year": 2017,
+      "kind": "Article",
+      "url": "https://www.etnolog.org.ua/doc/news/25.05.17/tezy.pdf#page=119",
+      "supports": {
+        "en": "The journeys of 1911 and 1913, the villages, the exhibition, what has survived (pages 118–119)",
+        "uk": "Поїздки 1911 і 1913 років, села, виставка, що збереглося (сторінки 118–119)"
+      }
+    },
+    {
+      "id": "museum",
+      "title": "Історія петриківського декоративного розпису в колекції ДНІМ",
+      "english": {
+        "title": "The history of Petrykivka painting in the collection of the Dnipro museum",
+        "author": "Dmytro Yavornytskyi National Historical Museum of Dnipro"
+      },
+      "author": "Дніпровський національний історичний музей імені Дмитра Яворницького",
+      "year": 2012,
+      "kind": "Museum",
+      "url": "https://www.museum.dp.ua/uk/petrikovka/",
+      "supports": {
+        "en": "Copies of stove hoods from Petrykivka and Shulhivka, the exhibition in Petersburg",
+        "uk": "Копії коминів із Петриківки й Шульгівки, виставка в Петербурзі"
+      }
+    },
+    {
+      "id": "history",
+      "title": "Історія декоративного мистецтва України, том 4, розділ «Хатнє малювання»",
+      "english": {
+        "title": "History of the Decorative Art of Ukraine, volume 4, chapter on house painting",
+        "author": "Maksym Rylskyi Institute of Art Studies, Folklore and Ethnology"
+      },
+      "author": "Інститут мистецтвознавства, фольклористики та етнології імені Максима Рильського",
+      "year": 2011,
+      "kind": "Book",
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=369",
+      "supports": {
+        "en": "Shulhivka hoods, garlands like arches between the pilasters, obvodky, colours (pages 264–265)",
+        "uk": "Шульгівські комини, ґірлянди-арки між пілястрами, обводки, кольори (сторінки 264–265)"
+      }
+    },
+    {
+      "id": "esu",
+      "title": "Настінний розпис",
+      "english": {
+        "title": "Wall painting, Encyclopedia of Modern Ukraine",
+        "author": "Natalia Studenets"
+      },
+      "author": "Наталя Студенець",
+      "year": 2020,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-70767",
+      "supports": {
+        "en": "House painting before the great feasts, the whole of Ukraine",
+        "uk": "Розпис хати перед великими святами, вся Україна"
+      }
+    },
+    {
+      "id": "village",
+      "title": "Шульгівка (Петриківська селищна громада)",
+      "english": {
+        "title": "Shulhivka, Petrykivka community"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A8%D1%83%D0%BB%D1%8C%D0%B3%D1%96%D0%B2%D0%BA%D0%B0_%28%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%B5%D0%BB%D0%B8%D1%89%D0%BD%D0%B0_%D0%B3%D1%80%D0%BE%D0%BC%D0%B0%D0%B4%D0%B0%29",
+      "supports": {
+        "en": "Where the village is",
+        "uk": "Де лежить село"
+      }
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "$schema": "../pattern.schema.json",
+  "key": "bekhy-kulaky",
+  "lat": 51.0197,
+  "lon": 28.6933,
+  "pen": "weave",
+  "schemes": [
+    "Repeat",
+    "Bands",
+    "Medallion"
+  ],
+  "schemeSources": [
+    "names",
+    "pic7"
+  ],
+  "layout": {
+    "focus": {
+      "Bands": [
+        4,
+        1
+      ],
+      "Repeat": [
+        5,
+        2,
+        3
+      ],
+      "Medallion": [
+        0,
+        2
+      ]
+    }
+  },
+  "palettes": [
+    {
+      "ground": "#efdcb0",
+      "main": "#b5281c",
+      "second": "#1b1a20",
+      "accent": "#dba03a",
+      "line": "#3f6f3a"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "carpets",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The oldest carpets of the Korosten area in the museum in Pyrohiv are dated to the late 19th century. The names of the patterns were printed in 1929.",
+      "uk": "Найдавніші килими Коростенщини в музеї в Пирогові датують кінцем ХІХ століття. Назви узорів надрукували 1929 року.",
+      "sources": [
+        "pic7",
+        "cherviak"
+      ]
+    }
+  },
+  "title": {
+    "en": "Korosten carpets with fists and Cossacks",
+    "uk": "Килими Коростенщини «в кулаки» і «в козаки»",
+    "sources": [
+      "names",
+      "cherviak"
+    ]
+  },
+  "label": {
+    "en": "Korosten carpet",
+    "uk": "Коростенський килим",
+    "sources": [
+      "names"
+    ]
+  },
+  "region": {
+    "en": "Zhytomyr Polissia",
+    "uk": "Житомирське Полісся",
+    "sources": [
+      "villages",
+      "news"
+    ]
+  },
+  "oblast": {
+    "en": "Zhytomyr",
+    "uk": "Житомирська",
+    "sources": [
+      "villages",
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Bekhy and other villages around Korosten, Zhytomyr oblast",
+    "uk": "Бехи та інші села довкола Коростеня, Житомирська область",
+    "sources": [
+      "villages",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Woven carpets",
+    "uk": "Ткані килими",
+    "sources": [
+      "names",
+      "cherviak"
+    ]
+  },
+  "description": {
+    "en": "The middle of the carpet, which the weavers called the bottom, is filled with lozenges, crosses, stars or little people. A wide edge of several bands runs around it, with a row of teeth between the two.",
+    "uk": "Середину килима ткалі називали дном. Її заповнюють ромби, хрести, зірки або чоловічки. Довкола йде широкий берег із кількох смуг, а від дна його відділяє рядок зубів.",
+    "sources": [
+      "names",
+      "cherviak"
+    ]
+  },
+  "technique": {
+    "en": "Carpets were woven at home on a loom, with wool on a linen warp, in two strips that were then sewn together. The weavers called their two ways of work “v lavku” and “v spusk”.",
+    "uk": "Килими ткали вдома на кроснах, вовною по лляній основі. Виходило два полотнища, які потім зшивали. Два способи ткання називали «в лавку» і «в спуск».",
+    "sources": [
+      "loom",
+      "cherviak"
+    ]
+  },
+  "usage": {
+    "en": "Carpets were woven mostly in the villages of the small gentry, for their own homes and for a daughter’s dowry. They were used at weddings, and at funerals they lay under the coffin and covered the horses.",
+    "uk": "Килими ткали здебільшого в селах дрібної шляхти, для своєї хати й доньці на посаг. Вони були на весіллі, а на похороні їх стелили під домовину й накривали ними коней.",
+    "sources": [
+      "cherviak",
+      "loom",
+      "dowry"
+    ]
+  },
+  "colors": {
+    "en": "Red, black, green, yellow and white. Older carpets have a light or green ground, newer ones a black or dark red one.",
+    "uk": "Червоний, чорний, зелений, жовтий і білий. У давніших килимів тло світле або зелене, у новіших чорне чи темно-червоне.",
+    "sources": [
+      "names8",
+      "cherviak"
+    ]
+  },
+  "history": [
+    {
+      "year": 1900,
+      "en": "The museum in Pyrohiv keeps carpets of the Korosten area from the late 19th century, with lozenges, stars, hooked figures and toothed edges.",
+      "uk": "Музей у Пирогові зберігає килими Коростенщини кінця ХІХ століття з ромбами, зірками, гачкуватими фігурами й зубчастими краями.",
+      "sources": [
+        "pic7",
+        "pic6"
+      ]
+    },
+    {
+      "year": 1904,
+      "en": "The oldest carpet at a Zhytomyr exhibition in 2023 came from the Korosten district and was dated 1904.",
+      "uk": "Найстаріший килим на виставці в Житомирі 2023 року був із Коростенського району, його датували 1904 роком.",
+      "sources": [
+        "news"
+      ]
+    },
+    {
+      "year": 1929,
+      "en": "The ethnographer Kornii Cherviak described the carpets of the area and wrote down the names “v kulaky”, “v kozaky”, “v kruhy” and “v vazony”. Bekhy is first on the list of weaving villages.",
+      "uk": "Етнограф Корній Черв’як описав тутешні килими й записав назви «в кулаки», «в козаки», «в круги» та «в вазони». Бехи стоять першими в його переліку ткацьких сіл.",
+      "sources": [
+        "cherviak",
+        "villages"
+      ]
+    },
+    {
+      "year": 1929,
+      "en": "By the 1920s the Cossacks had gone out of fashion. A new flower carpet, copied from cross-stitch, cost two or three times more.",
+      "uk": "У 1920-х роках «козаки» вже вийшли з моди. Новий килим із квітами, взятими з вишивки хрестиком, коштував удвічі-втричі дорожче.",
+      "sources": [
+        "names",
+        "cherviak"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Бехи (Коростенський район)",
+      "english": {
+        "title": "Bekhy (Korosten district)"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B5%D1%85%D0%B8_(%D0%9A%D0%BE%D1%80%D0%BE%D1%81%D1%82%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+      "supports": {
+        "en": "Further reading, the village of Bekhy, its place on the map and its small gentry",
+        "uk": "Для додаткового читання: село Бехи, його місце на мапі та околична шляхта"
+      }
+    },
+    {
+      "id": "names",
+      "kind": "Article",
+      "title": "Килим в інтер’єрі індивідуального сільського житла",
+      "english": {
+        "title": "The carpet in a village home",
+        "author": "Tamara Vasylenko"
+      },
+      "author": "Тамара Василенко",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=9",
+      "supports": {
+        "en": "Page 9, the names of the patterns, the four fists, the figure with raised arms, the middle and the edge of the carpet",
+        "uk": "Сторінка 9: назви узорів, чотири «кулаки», фігура з піднятими руками, поле і береги килима"
+      }
+    },
+    {
+      "id": "names8",
+      "kind": "Article",
+      "title": "Килим в інтер’єрі індивідуального сільського житла",
+      "english": {
+        "title": "The carpet in a village home",
+        "author": "Tamara Vasylenko"
+      },
+      "author": "Тамара Василенко",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=8",
+      "supports": {
+        "en": "Page 8, carpets “u vazony”, colours of the ground and dyes, a photograph of a carpet with octagons",
+        "uk": "Сторінка 8: килими «у вазони», кольори тла й барвники, світлина килима з восьмикутниками"
+      }
+    },
+    {
+      "id": "pic7",
+      "kind": "Article",
+      "title": "Килим в інтер’єрі індивідуального сільського житла",
+      "english": {
+        "title": "The carpet in a village home",
+        "author": "Tamara Vasylenko"
+      },
+      "author": "Тамара Василенко",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=7",
+      "supports": {
+        "en": "Page 7, photographs of Korosten carpets with lozenges, late 19th and early 20th century",
+        "uk": "Сторінка 7: світлини килимів Коростенщини з ромбами, кінець ХІХ і початок ХХ століття"
+      }
+    },
+    {
+      "id": "pic6",
+      "kind": "Article",
+      "title": "Килим в інтер’єрі індивідуального сільського житла",
+      "english": {
+        "title": "The carpet in a village home",
+        "author": "Tamara Vasylenko"
+      },
+      "author": "Тамара Василенко",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=6",
+      "supports": {
+        "en": "Page 6, photographs of two late 19th-century Korosten carpets with hooked figures",
+        "uk": "Сторінка 6: світлини двох килимів Коростенщини кінця ХІХ століття з гачкуватими фігурами"
+      }
+    },
+    {
+      "id": "loom",
+      "kind": "Article",
+      "title": "Килим в інтер’єрі індивідуального сільського житла",
+      "english": {
+        "title": "The carpet in a village home",
+        "author": "Tamara Vasylenko"
+      },
+      "author": "Тамара Василенко",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=5",
+      "supports": {
+        "en": "Page 5, looms, linen warp and wool, two sewn strips, octagons and stars on the oldest carpets",
+        "uk": "Сторінка 5: верстати, лляна основа й вовна, два зшиті полотнища, восьмикутники й зірки на найдавніших килимах"
+      }
+    },
+    {
+      "id": "dowry",
+      "kind": "Article",
+      "title": "Килим в інтер’єрі індивідуального сільського житла",
+      "english": {
+        "title": "The carpet in a village home",
+        "author": "Tamara Vasylenko"
+      },
+      "author": "Тамара Василенко",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=14",
+      "supports": {
+        "en": "Page 14, five to seven carpets in a dowry, told by a weaver’s daughter from Mykhailivka",
+        "uk": "Сторінка 14: п’ять-сім килимів на посаг, розповідь доньки ткалі з Михайлівки"
+      }
+    },
+    {
+      "id": "villages",
+      "kind": "Article",
+      "title": "Килим в інтер’єрі індивідуального сільського житла",
+      "english": {
+        "title": "The carpet in a village home",
+        "author": "Tamara Vasylenko"
+      },
+      "author": "Тамара Василенко",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1719964800/file_6685048cdbcd1.pdf#page=4",
+      "supports": {
+        "en": "Page 4, the 1929 study by K. Cherviak and the list of weaving villages with Bekhy",
+        "uk": "Сторінка 4: праця К. Черв’яка 1929 року й перелік ткацьких сіл, серед них Бехи"
+      }
+    },
+    {
+      "id": "cherviak",
+      "kind": "Article",
+      "title": "Науковий доробок Корнія Червяка про народну культуру околичної шляхти Коростенщини",
+      "english": {
+        "title": "Kornii Cherviak’s research on the folk culture of the small gentry of the Korosten area",
+        "author": "O. O. Vasianovych"
+      },
+      "author": "О. О. Васянович",
+      "year": 2026,
+      "url": "https://periodicals.karazin.ua/uahistory/article/download/29290/25655/",
+      "supports": {
+        "en": "Retells the 1929 study: names of the patterns, colours, teeth, ways of weaving, weddings and funerals",
+        "uk": "Переказ праці 1929 року: назви узорів, кольори, зуби, способи ткання, весілля й похорон"
+      }
+    },
+    {
+      "id": "news",
+      "kind": "News",
+      "title": "У Житомирі відкрилась виставка ручного килимарства",
+      "english": {
+        "title": "An exhibition of hand-woven carpets opened in Zhytomyr",
+        "author": "Ukrinform"
+      },
+      "author": "Укрінформ",
+      "year": 2023,
+      "url": "https://www.ukrinform.ua/rubric-culture/3664905-u-zitomiri-vidkrilas-vistavka-rucnogo-kilimarstva.html",
+      "supports": {
+        "en": "An exhibition of almost 40 carpets, the Cossack pattern of Polissia and a carpet dated 1904",
+        "uk": "Виставка майже 40 килимів, поліський узор «в козаки» і килим 1904 року"
+      }
+    },
+    {
+      "id": "kvs",
+      "kind": "Museum",
+      "title": "Килим тканий КВС1511",
+      "english": {
+        "title": "Woven carpet KVS1511",
+        "author": "Open Chest Collection"
+      },
+      "author": "Колекція «Відкрита скриня»",
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/1485",
+      "supports": {
+        "en": "Early 20th century, Ovruch district, next to Korosten: a carpet of two strips with lozenges",
+        "uk": "Початок ХХ століття, Овруцький повіт, поруч із Коростенщиною: килим із двох полотнищ, ромби"
+      }
+    }
+  ]
+}

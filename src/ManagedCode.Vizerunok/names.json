@@ -1,0 +1,744 @@
+{
+  "sources": {
+    "lviv-justice": {
+      "title": {
+        "uk": "Львівське міжрегіональне управління Міністерства юстиції. Імена новонароджених у другому півріччі 2025 року",
+        "en": "Lviv Interregional Department of Justice. Baby names in the second half of 2025"
+      },
+      "url": "https://www.lvivjust.gov.ua/ne-tilki-sofiiki-ta-matviyi-iak-nazivali-novonarodzhenikh-u-2025-rotsi-na-lvivshchini-rivnenshchini-ta-volini/",
+      "year": 2026,
+      "about": "Common and rare registered baby names in Lviv, Rivne and Volyn oblasts."
+    },
+    "minjust2024": {
+      "title": {
+        "uk": "Імена новонароджених за областями, 2024 рік (дані Мін’юсту, LB.ua)",
+        "en": "Names of newborns by oblast, 2024 (Ministry of Justice data, LB.ua)"
+      },
+      "url": "https://lb.ua/society/2025/03/21/666837_zhadan_sirius_femida_i_assol.html",
+      "year": 2024,
+      "about": "Newborns only: eight “most common” and eight “rare” names per oblast, without counts or ranks. Donetsk is incomplete; Luhansk, Crimea and Sevastopol are missing."
+    },
+    "minjust2025": {
+      "title": {
+        "uk": "Найпопулярніші імена новонароджених, перше півріччя 2025 року (дані Мін’юсту, Інтерфакс-Україна)",
+        "en": "Most popular names of newborns, first half of 2025 (Ministry of Justice data, Interfax-Ukraine)"
+      },
+      "url": "https://interfax.com.ua/news/general/1090411.html",
+      "year": 2025,
+      "about": "Newborns only: a country-wide list without counts."
+    },
+    "minjust2026": {
+      "title": {
+        "uk": "Найпопулярніші імена новонароджених, перше півріччя 2026 року (дані Мін’юсту, LB.ua)",
+        "en": "Most popular names of newborns, first half of 2026 (Ministry of Justice data, LB.ua)"
+      },
+      "url": "https://lb.ua/society/2026/07/19/753050_adelaida-loredana_eliot-teo.html",
+      "year": 2026,
+      "about": "Newborns only: a country-wide list of names said to be common in most oblasts, without counts."
+    },
+    "ct_study": {
+      "title": {
+        "uk": "О. Худайбердиєва. Деякі особливості сучасної кримськотатарської антропонімії",
+        "en": "O. Khudaiberdyieva. Some features of modern Crimean Tatar personal names"
+      },
+      "url": "https://dspace.onu.edu.ua/bitstreams/d292fe20-a47e-4847-a6ee-cfce86d95ac5/download",
+      "year": null,
+      "about": "Lists of the most used names from household registers and field interviews with Crimean Tatars of the mountain part of Crimea; no counts per name."
+    },
+    "uzh_study": {
+      "title": {
+        "uk": "І. Шоля. Динаміка іменника жителів м. Ужгорода у XX столітті (автореферат)",
+        "en": "I. Sholia. Dynamics of the given names of Uzhhorod residents in the 20th century (thesis abstract)"
+      },
+      "url": "https://ra.vnu.edu.ua/wp-content/uploads/2018/11/SHolya-I.S.-avtoreferat.pdf",
+      "year": 2018,
+      "about": "Names in church registers and civil records of births in the city of Uzhhorod, sampled years 1900–2000; one city, not the whole oblast."
+    }
+  },
+  "names": [
+    {
+      "uk": "Аделіна",
+      "en": [
+        "Adelina"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-35"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "Мін’юст назвав це ім’я серед найпоширеніших для новонароджених 2024 року у Кіровоградській області.",
+        "en": "The Ministry of Justice listed it among the most common names for babies born in 2024 in Kirovohrad oblast."
+      },
+      "source": "minjust2024"
+    },
+    {
+      "uk": "Азізе",
+      "en": [
+        "Azize"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-43"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен кримських татар називає його серед поширених у Криму.",
+        "en": "A study of Crimean Tatar names lists it among the names common in Crimea."
+      },
+      "source": "ct_study"
+    },
+    {
+      "uk": "Аладар",
+      "en": [
+        "Aladar",
+        "Aladár"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-21"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен Ужгорода XX століття називає його серед уживаних у місті.",
+        "en": "A study of 20th-century names in Uzhhorod lists it among the names used in the city."
+      },
+      "source": "uzh_study"
+    },
+    {
+      "uk": "Аріана",
+      "en": [
+        "Ariana"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-77"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "Мін’юст назвав це ім’я серед найпоширеніших для новонароджених 2024 року у Чернівецькій області.",
+        "en": "The Ministry of Justice listed it among the most common names for babies born in 2024 in Chernivtsi oblast."
+      },
+      "source": "minjust2024"
+    },
+    {
+      "uk": "Аріна",
+      "en": [
+        "Arina"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-59",
+        "UA-26"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "Мін’юст назвав це ім’я серед найпоширеніших для новонароджених 2024 року у Сумській та Івано-Франківській областях.",
+        "en": "The Ministry of Justice listed it among the most common names for babies born in 2024 in Sumy and Ivano-Frankivsk oblasts."
+      },
+      "source": "minjust2024"
+    },
+    {
+      "uk": "Ахмет",
+      "en": [
+        "Akhmet",
+        "Ahmet"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-43"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен кримських татар називає його серед поширених у Криму.",
+        "en": "A study of Crimean Tatar names lists it among the names common in Crimea."
+      },
+      "source": "ct_study"
+    },
+    {
+      "uk": "Беата",
+      "en": [
+        "Beata"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-21"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен Ужгорода XX століття називає його серед уживаних у місті.",
+        "en": "A study of 20th-century names in Uzhhorod lists it among the names used in the city."
+      },
+      "source": "uzh_study"
+    },
+    {
+      "uk": "Богдан",
+      "en": [
+        "Bohdan"
+      ],
+      "variants": [
+        "Bogdan"
+      ],
+      "oblasts": [
+        "UA-56",
+        "UA-07"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "У другій половині 2025 року на Рівненщині й Волині хлопчиків часто називали Богданами.",
+        "en": "Bohdan was a popular name for baby boys in Rivne and Volyn oblasts in the second half of 2025."
+      },
+      "source": "lviv-justice"
+    },
+    {
+      "uk": "Васфіє",
+      "en": [
+        "Vasfiie",
+        "Vasfiye"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-43"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен кримських татар називає його серед поширених у Криму.",
+        "en": "A study of Crimean Tatar names lists it among the names common in Crimea."
+      },
+      "source": "ct_study"
+    },
+    {
+      "uk": "Велі",
+      "en": [
+        "Veli"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-43"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен кримських татар називає його серед поширених у Криму.",
+        "en": "A study of Crimean Tatar names lists it among the names common in Crimea."
+      },
+      "source": "ct_study"
+    },
+    {
+      "uk": "Габріелла",
+      "en": [
+        "Habriella",
+        "Gabriella"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-21"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен Ужгорода XX століття називає його серед уживаних у місті.",
+        "en": "A study of 20th-century names in Uzhhorod lists it among the names used in the city."
+      },
+      "source": "uzh_study"
+    },
+    {
+      "uk": "Габріель",
+      "en": [
+        "Habriel",
+        "Gabriel"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-21"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен Ужгорода XX століття називає його серед уживаних у місті.",
+        "en": "A study of 20th-century names in Uzhhorod lists it among the names used in the city."
+      },
+      "source": "uzh_study"
+    },
+    {
+      "uk": "Дезидерій",
+      "en": [
+        "Dezyderii",
+        "Desiderius"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-21"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен Ужгорода XX століття називає його серед уживаних у місті.",
+        "en": "A study of 20th-century names in Uzhhorod lists it among the names used in the city."
+      },
+      "source": "uzh_study"
+    },
+    {
+      "uk": "Емерих",
+      "en": [
+        "Emerykh",
+        "Emerich"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-21"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен Ужгорода XX століття називає його серед уживаних у місті.",
+        "en": "A study of 20th-century names in Uzhhorod lists it among the names used in the city."
+      },
+      "source": "uzh_study"
+    },
+    {
+      "uk": "Злата",
+      "en": [
+        "Zlata"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-56",
+        "UA-07",
+        "UA-53"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "Мін’юст назвав це ім’я серед найпоширеніших для новонароджених 2024 року у Рівненській, Волинській та Полтавській областях.",
+        "en": "The Ministry of Justice listed it among the most common names for babies born in 2024 in Rivne, Volyn and Poltava oblasts."
+      },
+      "source": "minjust2024"
+    },
+    {
+      "uk": "Калман",
+      "en": [
+        "Kalman",
+        "Kálmán"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-21"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен Ужгорода XX століття називає його серед уживаних у місті.",
+        "en": "A study of 20th-century names in Uzhhorod lists it among the names used in the city."
+      },
+      "source": "uzh_study"
+    },
+    {
+      "uk": "Марко",
+      "en": [
+        "Marko"
+      ],
+      "variants": [
+        "Marco"
+      ],
+      "oblasts": [
+        "UA-46"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "У другій половині 2025 року на Львівщині хлопчиків часто називали Марками.",
+        "en": "Marko was a popular name for baby boys in Lviv oblast in the second half of 2025."
+      },
+      "source": "lviv-justice"
+    },
+    {
+      "uk": "Марлен",
+      "en": [
+        "Marlen"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-43"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен кримських татар називає його серед поширених у Криму.",
+        "en": "A study of Crimean Tatar names lists it among the names common in Crimea."
+      },
+      "source": "ct_study"
+    },
+    {
+      "uk": "Марія",
+      "en": [
+        "Mariia",
+        "Mariya"
+      ],
+      "variants": [
+        "Maria"
+      ],
+      "oblasts": [
+        "UA-07"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "У другій половині 2025 року на Волині дівчаток часто називали Маріями.",
+        "en": "Mariia was a popular name for baby girls in Volyn oblast in the second half of 2025."
+      },
+      "source": "lviv-justice"
+    },
+    {
+      "uk": "Мурад",
+      "en": [
+        "Murad"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-43"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен кримських татар називає його серед поширених у Криму.",
+        "en": "A study of Crimean Tatar names lists it among the names common in Crimea."
+      },
+      "source": "ct_study"
+    },
+    {
+      "uk": "Мія",
+      "en": [
+        "Miia",
+        "Mia"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-32"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "Мін’юст назвав це ім’я серед найпоширеніших для новонароджених 2024 року у Київській області.",
+        "en": "The Ministry of Justice listed it among the most common names for babies born in 2024 in Kyiv oblast."
+      },
+      "source": "minjust2024"
+    },
+    {
+      "uk": "Найлє",
+      "en": [
+        "Nailie",
+        "Naile"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-43"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен кримських татар називає його серед поширених у Криму.",
+        "en": "A study of Crimean Tatar names lists it among the names common in Crimea."
+      },
+      "source": "ct_study"
+    },
+    {
+      "uk": "Ніколетта",
+      "en": [
+        "Nikoletta",
+        "Nicoletta"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-21"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен Ужгорода XX століття називає його серед уживаних у місті.",
+        "en": "A study of 20th-century names in Uzhhorod lists it among the names used in the city."
+      },
+      "source": "uzh_study"
+    },
+    {
+      "uk": "Ніколь",
+      "en": [
+        "Nikol",
+        "Nicole"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-12"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "Мін’юст назвав це ім’я серед найпоширеніших для новонароджених 2024 року у Дніпропетровській області.",
+        "en": "The Ministry of Justice listed it among the most common names for babies born in 2024 in Dnipropetrovsk oblast."
+      },
+      "source": "minjust2024"
+    },
+    {
+      "uk": "Ольвія",
+      "en": [
+        "Olviia",
+        "Olvia"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-77"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "Мін’юст назвав це ім’я серед найпоширеніших для новонароджених 2024 року у Чернівецькій області.",
+        "en": "The Ministry of Justice listed it among the most common names for babies born in 2024 in Chernivtsi oblast."
+      },
+      "source": "minjust2024"
+    },
+    {
+      "uk": "Олівія",
+      "en": [
+        "Oliviia",
+        "Olivia"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-21"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "Мін’юст назвав це ім’я серед найпоширеніших для новонароджених 2024 року у Закарпатській області.",
+        "en": "The Ministry of Justice listed it among the most common names for babies born in 2024 in Zakarpattia oblast."
+      },
+      "source": "minjust2024"
+    },
+    {
+      "uk": "Рамазан",
+      "en": [
+        "Ramazan"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-43"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен кримських татар називає його серед поширених у Криму.",
+        "en": "A study of Crimean Tatar names lists it among the names common in Crimea."
+      },
+      "source": "ct_study"
+    },
+    {
+      "uk": "Рукіє",
+      "en": [
+        "Rukiie",
+        "Rukiye"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-43"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен кримських татар називає його серед поширених у Криму.",
+        "en": "A study of Crimean Tatar names lists it among the names common in Crimea."
+      },
+      "source": "ct_study"
+    },
+    {
+      "uk": "Різа",
+      "en": [
+        "Riza",
+        "Rıza"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-43"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен кримських татар називає його серед поширених у Криму.",
+        "en": "A study of Crimean Tatar names lists it among the names common in Crimea."
+      },
+      "source": "ct_study"
+    },
+    {
+      "uk": "Соломія",
+      "en": [
+        "Solomiia",
+        "Solomiya"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-46",
+        "UA-56"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "У другій половині 2025 року ім’я Соломія було серед найпоширеніших для новонароджених дівчаток на Львівщині й Рівненщині.",
+        "en": "Solomiia was a popular name for baby girls in Lviv and Rivne oblasts in the second half of 2025."
+      },
+      "source": "lviv-justice"
+    },
+    {
+      "uk": "Томаш",
+      "en": [
+        "Tomash",
+        "Tomáš"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-21"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен Ужгорода XX століття називає його серед уживаних у місті.",
+        "en": "A study of 20th-century names in Uzhhorod lists it among the names used in the city."
+      },
+      "source": "uzh_study"
+    },
+    {
+      "uk": "Умер",
+      "en": [
+        "Umer"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-43"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен кримських татар називає його серед поширених у Криму.",
+        "en": "A study of Crimean Tatar names lists it among the names common in Crimea."
+      },
+      "source": "ct_study"
+    },
+    {
+      "uk": "Усніє",
+      "en": [
+        "Usniie",
+        "Usniye"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-43"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен кримських татар називає його серед поширених у Криму.",
+        "en": "A study of Crimean Tatar names lists it among the names common in Crimea."
+      },
+      "source": "ct_study"
+    },
+    {
+      "uk": "Устим",
+      "en": [
+        "Ustym"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-61"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "Мін’юст назвав це ім’я серед найпоширеніших для новонароджених 2024 року у Тернопільській області.",
+        "en": "The Ministry of Justice listed it among the most common names for babies born in 2024 in Ternopil oblast."
+      },
+      "source": "minjust2024"
+    },
+    {
+      "uk": "Франтішек",
+      "en": [
+        "Frantishek",
+        "František"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-21"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен Ужгорода XX століття називає його серед уживаних у місті.",
+        "en": "A study of 20th-century names in Uzhhorod lists it among the names used in the city."
+      },
+      "source": "uzh_study"
+    },
+    {
+      "uk": "Христина",
+      "en": [
+        "Khrystyna"
+      ],
+      "variants": [
+        "Christina"
+      ],
+      "oblasts": [
+        "UA-07"
+      ],
+      "strength": "statistic",
+      "why": {
+        "uk": "У другій половині 2025 року ім’я Христина було серед найпоширеніших для новонароджених дівчаток на Волині.",
+        "en": "Khrystyna was a popular name for baby girls in Volyn oblast in the second half of 2025."
+      },
+      "source": "lviv-justice"
+    },
+    {
+      "uk": "Шадіє",
+      "en": [
+        "Shadiie",
+        "Shadiye"
+      ],
+      "variants": [],
+      "oblasts": [
+        "UA-43"
+      ],
+      "strength": "study",
+      "why": {
+        "uk": "Дослідження імен кримських татар називає його серед поширених у Криму.",
+        "en": "A study of Crimean Tatar names lists it among the names common in Crimea."
+      },
+      "source": "ct_study"
+    }
+  ],
+  "everywhere": [
+    {
+      "uk": "Давид",
+      "en": [
+        "Davyd",
+        "David"
+      ],
+      "source": "minjust2026"
+    },
+    {
+      "uk": "Данило",
+      "en": [
+        "Danylo",
+        "Daniel"
+      ],
+      "source": "minjust2025"
+    },
+    {
+      "uk": "Макар",
+      "en": [
+        "Makar"
+      ],
+      "source": "minjust2025"
+    },
+    {
+      "uk": "Марк",
+      "en": [
+        "Mark"
+      ],
+      "source": "minjust2025"
+    },
+    {
+      "uk": "Матвій",
+      "en": [
+        "Matvii",
+        "Matviy",
+        "Matthew"
+      ],
+      "source": "minjust2026"
+    },
+    {
+      "uk": "Мілана",
+      "en": [
+        "Milana"
+      ],
+      "source": "minjust2026"
+    },
+    {
+      "uk": "Тимофій",
+      "en": [
+        "Tymofii",
+        "Tymofiy",
+        "Timothy"
+      ],
+      "source": "minjust2026"
+    }
+  ]
+}

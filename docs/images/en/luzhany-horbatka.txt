@@ -1,0 +1,27 @@
+“Lviv” · The Bukovynian horbatka
+Historical pattern · Luzhany, Chernivtsi oblast
+
+In the second half of the 19th century the stripes were narrow, of one colour and far apart. One thin band marked off the edge. This is told in a book of 1994. From the 1920s the edge bands became bright, of one, two or three colours. The upper and the lower one often differed, so a woman could turn the cloth over and have a second wrap. A festive wrap of the 1920s and 1930s was found in the Zastavna area. It has red and green upright stripes and orange, red and blue bands along the edges. Petro Honchar gave the Luzhany wrap to the museum in Kyiv. It had been found in the village in 1970. Emigrants took such wraps to Canada. Two of them, with upright flower patterns, are kept in the Ukrainian folklore archives in Edmonton.
+The cloth was woven at home from sheep’s wool. On the finest wraps the pattern was picked by hand, thread by thread. The Luzhany one is also embroidered in satin stitch.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Zasnivky (thin side lines). A yellow, a red and a green band go together, and thin lines guard their edges. Below hang coloured triangles and a string of diamonds.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #15110f, the main colours are #cb4636 and #5c9a5c, with #dfb04c for accents and #2c5f90 for outlines.
+Lightness adjusted for visibility #ba3526 → #cb4636, #4f82b6 → #2c5f90.
+Traditional palette · The cloth is black, sometimes rusty brown. The bands are cherry, red, blue, yellow or green. Girls wore the brightest wraps, old women quiet dark ones. We took a warm red instead of cherry.
+Colour check in five views passed. Minimum contrast 3.05∶1, minimum OKLab distance 0.082.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school luzhany-horbatka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D0%B3%D0%BE%D1%80%D1%82%D0%BA%D0%B0_(%D0%BE%D0%B4%D1%8F%D0%B3)
+https://honchar.org.ua/collections/detail/2804
+https://files.diasporiana.org.ua/books/15956/file.pdf#page=105
+https://kyiv.ua.museum-digital.org/object/1796
+https://collections.ukrfolk.ca/items/show/5389
+https://collections.ukrfolk.ca/items/show/5498
+https://folkcostume.blogspot.com/2014/02/costume-and-embroidery-of-bukovyna-part.html

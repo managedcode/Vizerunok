@@ -12,6 +12,12 @@ public sealed class PaletteTests
     {
         // New folders must not change this value. Keep it independent of layout and SVG IDs.
         string[] schools = ["petrykivka", "poltava", "hutsul", "volyn", "opishnia", "lemko"];
+        await Assert.That(PaletteHash(schools)).IsEqualTo("97134bff8b55d8c7f3f36f8bb06b989da9d6879b665715856c7a4f69a2dc5e32");
+        await Assert.That(PaletteHash(FigureTests.OriginalKeys)).IsEqualTo("8e4c0de0dc368880467e7b7f18a8b0ce318230cd1f5fcb6dee1ea35245fc8ec6");
+    }
+
+    private static string PaletteHash(IEnumerable<string> schools)
+    {
         var colors = new StringBuilder();
         foreach (var theme in Enum.GetValues<PatternTheme>().Take(8))
             foreach (var school in schools)
@@ -21,8 +27,7 @@ public sealed class PaletteTests
         for (var i = 0; i < 2000; i++)
             foreach (var paint in Palettes.For("kosiv", new() { Color = $"#{(i * 7919 + 195855):x6}" }))
                 colors.AppendJoin("", paint.Colors);
-        var hash = Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(colors.ToString())));
-        await Assert.That(hash).IsEqualTo("431f932f681c5e5e2d1a49d50b9d9524e60c9a6e9278e1d66cae723bad535974");
+        return Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(colors.ToString())));
     }
 
     [Test]

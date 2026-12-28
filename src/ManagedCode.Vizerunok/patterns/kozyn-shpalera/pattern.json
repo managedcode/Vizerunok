@@ -1,0 +1,227 @@
+{
+  "key": "kozyn-shpalera",
+  "lat": 49.6992,
+  "lon": 31.1131,
+  "pen": "print",
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "album",
+    "studenets"
+  ],
+  "palettes": [
+    {
+      "ground": "#edd3a6",
+      "main": "#29396f",
+      "second": "#a5341f",
+      "accent": "#fdf4df",
+      "line": "#2f7070"
+    },
+    {
+      "ground": "#f7ecd2",
+      "main": "#24346b",
+      "second": "#9c2f1c",
+      "accent": "#fffaf0",
+      "line": "#2c6a68"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "walls",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1926,
+      "en": "Wallpaper by Odarka Bilous, stencil and aniline paint on paper, 108 × 146 cm, Kozyn, 1926, museum no. 3725.",
+      "uk": "Шпалера Одарки Білоус, трафарет і анілінова фарба на папері, 108 × 146 см, Козин, 1926 рік, музейний № 3725.",
+      "sources": [
+        "album"
+      ]
+    }
+  },
+  "title": {
+    "en": "Painted wallpaper of Kozyn",
+    "uk": "Козинські мальовані шпалери",
+    "sources": [
+      "album",
+      "studenets"
+    ]
+  },
+  "label": {
+    "en": "Kozyn wallpaper",
+    "uk": "Козинські шпалери",
+    "sources": [
+      "studenets"
+    ]
+  },
+  "craft": {
+    "en": "Painted houses",
+    "uk": "Хатній розпис",
+    "sources": [
+      "esu",
+      "studenets"
+    ]
+  },
+  "region": {
+    "en": "Middle Dnipro region",
+    "uk": "Середня Наддніпрянщина",
+    "sources": [
+      "studenets"
+    ]
+  },
+  "oblast": {
+    "en": "Kyiv",
+    "uk": "Київська",
+    "sources": [
+      "esu"
+    ]
+  },
+  "place": {
+    "en": "Kozyn near Myronivka, Obukhiv district, Kyiv oblast",
+    "uk": "Козин біля Миронівки, Обухівський район, Київська область",
+    "sources": [
+      "esu",
+      "katottg"
+    ]
+  },
+  "description": {
+    "en": "Little leaves of slanted strokes, rings, stars and three-part sprigs repeat over the whole wall, as on shop wallpaper. Every shape is made of short cuts with gaps between them, because the paint went through a stencil.",
+    "uk": "Листочки зі скісних рисок, кружальця, зірочки й трійчасті гілочки повторюються по всій стіні, як на крамних шпалерах. Кожна фігура складається з коротких прорізів із проміжками, бо фарба йшла крізь трафарет.",
+    "sources": [
+      "album",
+      "studenets"
+    ]
+  },
+  "history": [
+    {
+      "year": 1926,
+      "en": "Odarka Bilous of Kozyn made a paper wallpaper with a stencil. Rows of blue leaves take turns with red rings and red and green sprigs. It went to the museum of folk art in Kyiv.",
+      "uk": "Одарка Білоус із Козина зробила паперову шпалеру через трафарет. Ряди синіх листків чергуються з червоними кружальцями та червоними й зеленими гілочками. Шпалера потрапила до київського музею народного мистецтва.",
+      "sources": [
+        "album"
+      ]
+    },
+    {
+      "year": 1926,
+      "en": "In the same year the art historian Tetiana Mishkivska came to Kozyn and studied the paintings in its houses.",
+      "uk": "Того самого року мистецтвознавиця Тетяна Мішківська приїхала до Козина й дослідила розписи в хатах.",
+      "sources": [
+        "khodak"
+      ]
+    },
+    {
+      "year": 1930,
+      "en": "Her article about the wall paintings of Kozyn was printed. People told her that a house can be painted with stars as in church and with flowers from the field, the garden or the forest.",
+      "uk": "Вийшла друком її стаття про настінні розписи Козина. Люди казали їй, що в хаті можна малювати зорі, як у церкві, і квіти з поля, городу чи лісу.",
+      "sources": [
+        "studenets",
+        "esu"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "On the paper of 1926 aniline paint was laid through a stencil. In other houses people painted with brushes of their own making, brooms and rags, or printed with a cut beet, a potato and leaves.",
+    "uk": "На папері 1926 року анілінову фарбу клали крізь трафарет. По інших хатах малювали саморобними пензлями, щітками й ганчірками або відбивали буряком, картоплею та листям.",
+    "sources": [
+      "album",
+      "studenets"
+    ]
+  },
+  "usage": {
+    "en": "Such painting imitated wallpaper on the walls inside the house, in this region often beside the bed. In most painting villages of Ukraine the walls were painted anew before the great holidays, Christmas, Easter, the Intercession and above all Trinity.",
+    "uk": "Такий розпис наслідував шпалери на стінах у хаті, у цьому краї часто біля ліжка. У більшості осередків України малювання поновлювали до великих свят: Різдва, Великодня, Покрови, а надто до Трійці.",
+    "sources": [
+      "studenets"
+    ]
+  },
+  "colors": {
+    "en": "Dark blue, dark red and grey-green on cream paper, as in the printed picture of the 1926 wallpaper.",
+    "uk": "Темно-синій, темно-червоний і сіро-зелений на кремовому папері, як на друкованому знімку шпалери 1926 року.",
+    "sources": [
+      "album"
+    ]
+  },
+  "sources": [
+    {
+      "id": "album",
+      "kind": "Book",
+      "title": "Українське народне мистецтво. Живопис",
+      "english": {
+        "title": "Ukrainian Folk Art. Painting",
+        "author": "B. S. Butnyk-Siverskyi, V. H. Nahai, V. P. Samoilovych"
+      },
+      "author": "Б. С. Бутник-Сіверський, В. Г. Нагай, В. П. Самойлович",
+      "year": 1967,
+      "url": "https://www.etnolog.org.ua/pdf/e-biblioteka/mystectv/obraz/butniksiverskii_b_s_nagai_v_g_samoilovich_v_p_ukrainske_naro.pdf#page=47",
+      "supports": {
+        "en": "Plate 82 and its note on p. 45, the wallpaper by Odarka Bilous, 1926",
+        "uk": "Ілюстрація 82 і підпис до неї на с. 45, шпалера Одарки Білоус, 1926 рік"
+      }
+    },
+    {
+      "id": "studenets",
+      "kind": "Book",
+      "title": "Хатнє настінне малювання ХХ – початку ХХІ століття, у книзі «Декоративне мистецтво України крізь віки»",
+      "english": {
+        "title": "House wall painting of the 20th and early 21st century, in the book Decorative Art of Ukraine through the Ages",
+        "author": "Natalia Studenets"
+      },
+      "author": "Наталя Студенець",
+      "year": 2019,
+      "url": "https://files.znu.edu.ua/files/Bibliobooks/Inshi85/0065138.pdf#page=562",
+      "supports": {
+        "en": "Kozyn, names of motifs and four kinds of wallpaper painting, pp. 562–563, holidays, p. 561, painting beside the bed, p. 564",
+        "uk": "Козин, назви мотивів і чотири види розпису під шпалери, с. 562–563, свята, с. 561, малювання біля ліжка, с. 564"
+      }
+    },
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Настінний розпис",
+      "english": {
+        "title": "Wall painting, Encyclopedia of Modern Ukraine",
+        "author": "N. V. Studenets"
+      },
+      "author": "Н. В. Студенець",
+      "year": 2020,
+      "url": "https://esu.com.ua/article-70767",
+      "supports": {
+        "en": "Kozyn, its present district and its motifs",
+        "uk": "Козин, його нинішній район і мотиви"
+      }
+    },
+    {
+      "id": "khodak",
+      "kind": "Article",
+      "title": "Лизавета Левитська",
+      "english": {
+        "title": "Lyzaveta Levytska",
+        "author": "Iryna Khodak"
+      },
+      "author": "Ірина Ходак",
+      "year": 2014,
+      "url": "https://nz.lviv.ua/archiv/2014-5/10.pdf",
+      "supports": {
+        "en": "Tetiana Mishkivska studied the paintings of Kozyn in 1926. The article names another Kozyn of the same oblast",
+        "uk": "Тетяна Мішківська дослідила розписи Козина 1926 року. У статті названо інший Козин тієї самої області"
+      }
+    },
+    {
+      "id": "katottg",
+      "kind": "Register",
+      "title": "Козин, Миронівська громада, Обухівський район",
+      "english": {
+        "title": "Kozyn, Myronivka community, Obukhiv district"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://buhgalter911.com/uk/spravochniki/katottg/12459/",
+      "supports": {
+        "en": "The village, its community and district",
+        "uk": "Село, його громада й район"
+      }
+    }
+  ]
+}

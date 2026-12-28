@@ -1,0 +1,27 @@
+“Lviv” · Painted stoves of Lychkove
+Historical pattern · Lychkove, Dnipropetrovsk oblast
+
+A round paper painting was made in Lychkove, with pleated flowers and saw-edged leaves. It went to the museum of folk decorative art in Kyiv. The Kyiv museum sent the artist Mykola Valukynskyi to collect folk things in several provinces. He also painted watercolours of stoves, and two of them show Lychkove. The researchers Yuliia Smolii and Natalia Studenets described both stoves in the history of Ukrainian decorative art and printed one of the watercolours.
+The stove was white, and only its hood, the broad front of the chimney, was painted all over. Thin coloured lines ran round the opening and the ledges. The three plants were painted on the wall itself. The flowers like tiles may have been painted on paper and pasted on.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Try vazony (three plants). Three plants of the same height. One stands in a frame, two beside it.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fbf5e6, the main colours are #b5352a and #559262, with #e6b03a for accents and #264c89 for outlines.
+Lightness adjusted for visibility #3d7a4b → #559262, #2b528f → #264c89.
+Traditional palette · Red, green and blue on white. One of the two stoves had yellow too.
+Colour check in five views passed. Minimum contrast 4.77∶1, minimum OKLab distance 0.081.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school lychkove-stove --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=368
+https://www.etnolog.org.ua/pdf/e-biblioteka/mystectv/obraz/butniksiverskii_b_s_nagai_v_g_samoilovich_v_p_ukrainske_naro.pdf#page=151
+https://nte.etnolog.org.ua/uploads/2021/3/publications/34.pdf
+https://www.dnipro.libr.dp.ua/index.php?prj_id=1420&route=information%2Fproject
+https://esu.com.ua/article-70767
+https://uk.wikipedia.org/wiki/%D0%9B%D0%B8%D1%87%D0%BA%D0%BE%D0%B2%D0%B5

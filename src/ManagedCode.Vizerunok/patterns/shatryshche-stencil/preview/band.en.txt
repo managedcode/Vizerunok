@@ -1,0 +1,27 @@
+“Lviv” · Stencilled bowls of Shatryshche
+Historical pattern · Shatryshche, Shostka district, Sumy oblast
+
+P. Maievskyi wrote about the potters of Shatryshche. According to him, almost everyone in the village made pots. In the 1920s two potters began to use stencils. Pyrohov made a dish with a flower and a branch, Upyrov-Ptushka made bowls with stars, fish, a rooster and a hen. A stencilled basin for dough was made here in the first third of the 20th century. It is kept in the open-air museum in Kyiv. Up to 300 potters once worked in the village. A pottery team of the collective farm lasted until the turn of the 1970s. Researchers from Sumy wrote down the memories of the old potter Hryhorii Nehoda. The craft in Shatryshche had already died out.
+The potter threw the bowl on a wheel, laid liquid coloured clay through a stencil and covered it with glaze. The village also made smoked grey pots with a pattern rolled on by a little wheel.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Branch in bloom. Leaning branches carry paired leaves and a flower on top. They stand side by side, one a little higher than the other.
+Rosette in a ring. Eight split petals open inside a double ring. Light dashes run round the rim, and small flowers fill the corners.
+Fish. Fish swim in rows, now to the right, now to the left. Wavy lines with dots run between the rows.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #b06f3e, the main colours are #fbf0d3 and #274a2c, with #f0bf62 for accents and #2a140a for outlines.
+Traditional palette · The sources we read do not name the colours of these bowls. We took brown fired clay, light slip, green, honey yellow and dark brown.
+Colour check in five views passed. Minimum contrast 3.35∶1, minimum OKLab distance 0.129.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school shatryshche-stencil --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A8%D0%B0%D1%82%D1%80%D0%B8%D1%89%D0%B5_(%D0%A8%D0%BE%D1%81%D1%82%D0%BA%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)
+https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=189
+https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=209
+https://cnt.sumy.ua/doslidzhennia/4/
+http://yampol.pp.net.ua/histor/shatrusha.htm

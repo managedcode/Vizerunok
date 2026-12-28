@@ -1,0 +1,27 @@
+“Lviv” · The “Sun” carpet of Hlyniany
+Historical pattern · Hlyniany, Lviv oblast
+
+A weaving society was founded in Hlyniany. In 1894 a weaving school opened, with two teachers and 33 looms. Carpets called “Sun” were already woven in Hlyniany in the 1900s. The pattern stayed in work all the time. A photo shows a “Sun” made at the Hlyniany factory in the 1950s or 1960s, when it was one of the best loved carpets. The patterned textiles of Hlyniany were added to Ukraine’s national list of intangible heritage. The National Museum in Lviv showed over 50 old and new works.
+The carpet is woven by hand on a horizontal loom from coloured wool. The passage from dark to light is made by taking the next shade a little higher in every tooth.
+
+You chose the school. The name determines the details of the design.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Sun. Diamonds with white hearts sit in the dark stripe. Serrated flames rise and fall from it, lighter and lighter. On the sand between the flames small plants stand in a row.
+Another Hlyniany carpet: a row of diamonds on a light field between wide dark borders.
+Diamond within diamond with toothed edges. In one the colour goes from the dark heart to a dark rim, in the other from the dark heart to gold.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #efe0bd, the main colours are #a34a26 and #cf8038, with #e9b545 for accents and #4d2618 for outlines.
+Traditional palette · Terracotta, ochre and gold on beige, with dark brown in the middle.
+Colour check in five views passed. Minimum contrast 4.11∶1, minimum OKLab distance 0.112.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school hlyniany-sontse --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=99
+https://nz.lviv.ua/archiv/2020-1/8.pdf
+https://esu.com.ua/article-6261
+https://www.encyclopediaofukraine.com/pages%5CK%5CI%5CKilimweaving.htm
+https://lviv.travel/en/events/vystavkyi-proiekt-hlynianskyi-kylym

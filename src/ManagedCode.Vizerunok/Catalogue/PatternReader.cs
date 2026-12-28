@@ -86,6 +86,7 @@ internal sealed partial class PatternReader
             if (schemes.Distinct().Count() != schemes.Length) throw root["schemes"].Error("duplicate scheme");
             _citations.Add("schemes", Cite(root, "schemeSources"));
             var art = Alphabet(root, motifs);
+            var oblast = Fact("oblast");
             return new School
             {
                 Key = key,
@@ -93,7 +94,8 @@ internal sealed partial class PatternReader
                 Label = Fact("label"),
                 Craft = Fact("craft"),
                 Region = Fact("region"),
-                Oblast = Fact("oblast"),
+                Oblast = oblast,
+                Oblasts = OblastCodes.From(oblast.Ukrainian),
                 Place = Fact("place"),
                 Latitude = root["lat"].Number(-90, 90),
                 Longitude = root["lon"].Number(-180, 180),

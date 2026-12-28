@@ -1,0 +1,263 @@
+{
+  "$schema": "../pattern.schema.json",
+  "key": "shatryshche-stencil",
+  "lat": 52.0242,
+  "lon": 33.6819,
+  "pen": "glaze",
+  "schemes": [
+    "Medallion",
+    "Repeat",
+    "Bands",
+    "Radial"
+  ],
+  "schemeSources": [
+    "history",
+    "plates"
+  ],
+  "layout": {
+    "focus": {
+      "Medallion": [
+        0,
+        3
+      ],
+      "Radial": [
+        0,
+        3
+      ],
+      "Bands": [
+        1,
+        2,
+        5
+      ],
+      "Repeat": [
+        1,
+        3,
+        4
+      ]
+    }
+  },
+  "palettes": [
+    {
+      "ground": "#b06f3e",
+      "main": "#fbf0d3",
+      "second": "#274a2c",
+      "accent": "#f0bf62",
+      "line": "#2a140a"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "pottery",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1929,
+      "en": "In the 1920s Mykhailo Upyrov-Ptushka and Oleksii Pyrohov began to decorate dishes with a stencil. The book names their bowls and the museum numbers.",
+      "uk": "У 1920-х роках Михайло Упирьов-Птушка й Олексій Пирогов почали прикрашати посуд за допомогою трафарету. Книжка називає їхні миски й музейні номери.",
+      "sources": [
+        "history"
+      ]
+    }
+  },
+  "title": {
+    "en": "Stencilled bowls of Shatryshche",
+    "uk": "Трафаретні миски Шатрища",
+    "sources": [
+      "history"
+    ]
+  },
+  "label": {
+    "en": "Shatryshche",
+    "uk": "Шатрище",
+    "sources": [
+      "history"
+    ]
+  },
+  "region": {
+    "en": "Northern Left Bank, the Novhorod-Siverskyi area",
+    "uk": "Північне Лівобережжя, Новгород-Сіверщина",
+    "sources": [
+      "history",
+      "plates"
+    ]
+  },
+  "oblast": {
+    "en": "Sumy",
+    "uk": "Сумська",
+    "sources": [
+      "history",
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Shatryshche, Shostka district, Sumy oblast",
+    "uk": "Шатрище, Шосткинський район, Сумська область",
+    "sources": [
+      "history",
+      "wiki",
+      "cnt"
+    ]
+  },
+  "craft": {
+    "en": "Stencilled pottery",
+    "uk": "Гончарство з трафаретом",
+    "sources": [
+      "history",
+      "plates"
+    ]
+  },
+  "description": {
+    "en": "One clear figure sits on the bottom of a bowl: a rosette, a star, a fish, a bird or a branch. It was painted through a cut-out stencil, so the same fish could swim on many bowls.",
+    "uk": "На дні миски сидить одна виразна фігура: розетка, зірка, риба, птах або гілка. Її малювали крізь вирізаний трафарет, тому та сама рибка могла плавати на багатьох мисках.",
+    "sources": [
+      "history"
+    ]
+  },
+  "technique": {
+    "en": "The potter threw the bowl on a wheel, laid liquid coloured clay through a stencil and covered it with glaze. The village also made smoked grey pots with a pattern rolled on by a little wheel.",
+    "uk": "Миску точили на гончарному крузі, крізь трафарет наносили рідку кольорову глину й укривали поливою. У селі робили й сірий димлений посуд, а візерунок на ньому прокочували коліщатком.",
+    "sources": [
+      "history",
+      "plates"
+    ]
+  },
+  "usage": {
+    "en": "The stencil decorated bowls, large dishes and the lokhania, a deep basin for leavening dough. These were everyday things.",
+    "uk": "Трафаретом прикрашали миски, полумиски й лохані, тобто глибокі миски, у яких учиняли тісто. Це був щоденний посуд.",
+    "sources": [
+      "history",
+      "plates"
+    ]
+  },
+  "colors": {
+    "en": "The sources we read do not name the colours of these bowls. We took brown fired clay, light slip, green, honey yellow and dark brown.",
+    "uk": "Прочитані джерела не називають барв цих мисок. Ми взяли коричневу випалену глину, світлий ангоб, зелений, медовий і темно-коричневий.",
+    "sources": [
+      "history"
+    ]
+  },
+  "history": [
+    {
+      "year": 1862,
+      "en": "P. Maievskyi wrote about the potters of Shatryshche. According to him, almost everyone in the village made pots.",
+      "uk": "П. Маєвський написав про гончарів Шатрища. За його словами, горщики тут робив майже кожен.",
+      "sources": [
+        "cnt"
+      ]
+    },
+    {
+      "year": 1929,
+      "en": "In the 1920s two potters began to use stencils. Pyrohov made a dish with a flower and a branch, Upyrov-Ptushka made bowls with stars, fish, a rooster and a hen.",
+      "uk": "У 1920-х роках двоє гончарів узялися за трафарет. Пирогов зробив полумисок із квіткою й гілкою, Упирьов-Птушка миски із зірками, рибою, півником і курочкою.",
+      "sources": [
+        "history"
+      ]
+    },
+    {
+      "year": 1933,
+      "en": "A stencilled basin for dough was made here in the first third of the 20th century. It is kept in the open-air museum in Kyiv.",
+      "uk": "У першій третині ХХ століття тут зробили трафаретну миску для тіста. Її зберігає київський музей просто неба.",
+      "sources": [
+        "plates",
+        "history"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Up to 300 potters once worked in the village. A pottery team of the collective farm lasted until the turn of the 1970s.",
+      "uk": "Колись у селі працювало 300 гончарів. Гончарна бригада при колгоспі протрималася до початку 1970-х років.",
+      "sources": [
+        "history",
+        "yampil"
+      ]
+    },
+    {
+      "year": 2018,
+      "en": "Researchers from Sumy wrote down the memories of the old potter Hryhorii Nehoda. The craft in Shatryshche had already died out.",
+      "uk": "Дослідники із Сум записали спогади старого гончаря Григорія Негоди. Саме ремесло в Шатрищі на той час уже згасло.",
+      "sources": [
+        "cnt"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Шатрище (Шосткинський район)",
+      "english": {
+        "title": "Shatryshche (Shostka district)"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%B0%D1%82%D1%80%D0%B8%D1%89%D0%B5_(%D0%A8%D0%BE%D1%81%D1%82%D0%BA%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+      "supports": {
+        "en": "The village, its location and clay",
+        "uk": "Село, його розташування та глина"
+      }
+    },
+    {
+      "id": "history",
+      "kind": "Book",
+      "title": "Історія декоративного мистецтва України, том 4, розділ «Кераміка»",
+      "english": {
+        "title": "History of the Decorative Art of Ukraine, volume 4, chapter on ceramics",
+        "author": "Maksym Rylskyi Institute of Art Studies, Folklore and Ethnology"
+      },
+      "author": "Інститут мистецтвознавства, фольклористики та етнології імені Максима Рильського",
+      "year": 2011,
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=189",
+      "supports": {
+        "en": "Page 139: the stencil of the 1920s, the potters, the motifs with museum numbers, 300 potters",
+        "uk": "Сторінка 139: трафарет 1920-х років, гончарі, мотиви з музейними номерами, 300 гончарів"
+      }
+    },
+    {
+      "id": "plates",
+      "kind": "Book",
+      "title": "Історія декоративного мистецтва України, том 4, підпис до іл. 35",
+      "english": {
+        "title": "History of the Decorative Art of Ukraine, volume 4, caption to figure 35",
+        "author": "Maksym Rylskyi Institute of Art Studies, Folklore and Ethnology"
+      },
+      "author": "Інститут мистецтвознавства, фольклористики та етнології імені Максима Рильського",
+      "year": 2011,
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=209",
+      "supports": {
+        "en": "Page 159: caption to figure 35, the stencilled dough basin of the first third of the 20th century",
+        "uk": "Сторінка 159: підпис до ілюстрації 35, трафаретна миска для тіста першої третини ХХ століття"
+      }
+    },
+    {
+      "id": "cnt",
+      "kind": "Website",
+      "title": "Шатрищенське гончарство",
+      "english": {
+        "title": "Pottery of Shatryshche"
+      },
+      "author": null,
+      "year": 2018,
+      "url": "https://cnt.sumy.ua/doslidzhennia/4/",
+      "supports": {
+        "en": "The note of 1862, clay, trade and the memories of the potter Hryhorii Nehoda",
+        "uk": "Згадка 1862 року, глина, торгівля та спогади гончаря Григорія Негоди"
+      }
+    },
+    {
+      "id": "yampil",
+      "kind": "Website",
+      "title": "Шатрище",
+      "english": {
+        "title": "Shatryshche"
+      },
+      "author": null,
+      "year": null,
+      "url": "http://yampol.pp.net.ua/histor/shatrusha.htm",
+      "supports": {
+        "en": "Local history: red, white and grey clay, potters’ wheels in almost every yard, fairs",
+        "uk": "Історія села: червона, біла й сіра глина, гончарні круги майже в кожному дворі, ярмарки"
+      }
+    }
+  ]
+}

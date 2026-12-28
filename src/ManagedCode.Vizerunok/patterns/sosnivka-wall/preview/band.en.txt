@@ -1,0 +1,24 @@
+“Lviv” · Painted houses of Sosnivka
+Historical pattern · Sosnivka, Kirovohrad oblast
+
+Lyzaveta Levytska, a student from Kyiv, went to Sosnivka with the seminar of Danylo Shcherbakivskyi and copied the wall paintings. One of her sheets shows a plant in a spotted pot. An album and separate drawings from Sosnivka entered the Kyiv museum, 59 numbers in all. Today they are in the national museum of folk decorative art. An album of folk painting printed a Sosnivka wall of the 1930s in colour. Its list still says Kyiv oblast, because the borders were different then.
+On both sheets the stems are thin lines that swell and fade, and the flowers are solid, with spots laid on top. The sheet of the 1930s is watercolour and ink on paper. Which paints were used on the walls we do not know.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Vynohrad (grapes). Bunches of round berries hang from a vine that runs along a strip.
+Vyshenky (cherries). Cherries in pairs under two thorny leaves. Light pairs take turns with grey ones.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #3b2a22, the main colours are #f2e8d5 and #bfa98f, with #c17f42 for accents and #dccaa8 for outlines.
+Traditional palette · Almost black ground, silvery white, grey and brown. That is one sheet of the 1930s. The sketch of 1924 is printed without colour, and other walls of the village may have been different.
+Colour check in five views passed. Minimum contrast 11.11∶1, minimum OKLab distance 0.089.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school sosnivka-wall --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.etnolog.org.ua/pdf/e-biblioteka/mystectv/obraz/butniksiverskii_b_s_nagai_v_g_samoilovich_v_p_ukrainske_naro.pdf#page=131
+https://nz.lviv.ua/archiv/2014-5/10.pdf#page=5
+https://esu.com.ua/article-70767

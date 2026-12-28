@@ -1,6 +1,7 @@
 ---
 import { edition, json } from "../lib/site.js";
 import Chances from "./Chances.astro";
+import Letters from "./Letters.astro";
 import Save from "./Save.astro";
 import ShareCard from "./ShareCard.astro";
 const { lang } = Astro.props;
@@ -34,7 +35,9 @@ const first = find(samples[0]);
   </div>
   <div class="yours"><div id="cloth"><img src={home + "cover.svg"} alt={names[0]} width="620" height="620"></div></div>
   <div class="about-it">
-    <p class="origins">{t("Ornament", "Орнамент")}: <span id="origins"><a href={`${home}schools/${first.key}/`}>{first.title}</a>, {homeOf(first.key)}</span></p>
+    <Letters {lang} />
+    <p class="origins">{t("Border and colours", "Кайма й барви")}: <span id="origins" data-whole={t("Ornament", "Орнамент")} data-border={t("Border and colours", "Кайма й барви")}><a href={`${home}schools/${first.key}/`}>{first.title}</a>, {homeOf(first.key)}</span></p>
+    <p id="homeland" class="homeland" hidden data-letter={t("Its name begins with the letter “*”, like yours.", "Його назва починається на літеру «*», як і в імені.")} data-source={t("Source", "Джерело")}></p>
     <div id="deeds" class="deeds">
       <Save {lang} />
       <button type="button" id="share-button" class="quiet">{t("Card to share", "Картка для друзів")}</button>

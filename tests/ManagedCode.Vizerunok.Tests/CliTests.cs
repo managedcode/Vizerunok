@@ -191,8 +191,8 @@ public sealed class CliTests : IDisposable
         var stem = Path.Combine(Output, "Release-strip");
         await Assert.That(File.ReadAllText(stem + ".svg")).IsEqualTo(PatternGenerator.GenerateBadge("Release", value, options));
         var story = File.ReadAllText(stem + ".txt");
-        await Assert.That(story).Contains("a single square");
-        await Assert.That(story).Contains("vizerunok badge --shape strip");
+        await Assert.That(story).Contains("Read the straight rows line by line, from left to right.");
+        await Assert.That(story).Contains("vizerunok badge --scheme letters --shape strip");
         await Assert.That(story).Contains(value is null ? "-- 'Release'\n" : "-- 'Release' 'v1 & v2'\n");
     }
 
@@ -579,7 +579,7 @@ public sealed class CliTests : IDisposable
                     Roundness = 1,
                 }).Accessibility))
                 .Concat(Enum.GetValues<PatternScheme>().Select((scheme, i) =>
-                    PatternGenerator.Generate(names[i], options with
+                    PatternGenerator.Generate(names[i % names.Length], options with
                     {
                         Shape = PatternShape.Cover,
                         Scheme = scheme,
@@ -592,7 +592,7 @@ public sealed class CliTests : IDisposable
             {
                 var values = reports.SelectMany(r => r.Results).Where(r => r.Vision == vision).ToArray();
                 var actual = row.GetProperty("contrast").GetProperty(vision.ToString());
-                if (values.Length != 2 * names.Length + 5)
+                if (values.Length != reports.Length)
                 {
                     valid = false;
                     await Assert.That(actual.ValueKind).IsEqualTo(JsonValueKind.Null);

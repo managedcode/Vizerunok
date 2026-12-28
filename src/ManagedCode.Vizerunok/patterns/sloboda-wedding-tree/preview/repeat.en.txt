@@ -1,0 +1,30 @@
+“Lviv” · Sloboda wedding towels with a tree
+Historical pattern · Kolontaiv and Horodnie near Krasnokutsk, Kharkiv oblast
+
+The Sumtsov museum in Kharkiv keeps two such towels of the late 19th century, one from Kolontaiv, the other from Cherneshchyna. Several villages in the region are called Cherneshchyna, and the museum does not say which one it was. Two more towels are from the early 20th century. On the one from Kolontaiv the tree has roots and a pair of birds. The one from Horodnie was embroidered by Tetiana Sychkar in white on red cloth. Olena Panteliei of the museum listed all four among its wedding towels. She wrote that roses with a bud meant a new family, and birds facing each other meant love and harmony.
+The pattern was drawn on bleached hempen cloth and sewn in chain stitch, so every line looks like a fine little chain. The Horodnie towel is worked in satin stitch.
+
+You chose the school. The name determines the details of the design.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Ptakhy (birds). A tree with roots. Two birds sit above the branches and look at each other across the middle flower.
+Derevo z vazona (tree from a vase). A tree with three large roses grows out of a vase. Small flowering sprays lie above its crown.
+Khvyliasta hilka (wavy branch). A wavy branch with flowers large and small. Under it run a wavy line, a row of lozenges and the hemmed edge.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f6f0e0, the main colours are #b3202c and #24447c, with #d9a13a for accents and #568b5f for outlines.
+Lightness adjusted for visibility #27477f → #24447c, #3f7348 → #568b5f.
+Traditional palette · Red with blue, red with black, red with green and rose. We left the rose thread out. On a towel from Krasnokutsk someone later added blue, green and yellow silk to the red.
+Colour check in five views passed. Minimum contrast 4.99∶1, minimum OKLab distance 0.085.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school sloboda-wedding-tree --scheme repeat --grid 3 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://museum.kh.ua/kolektsiia/tk-1857/
+https://museum.kh.ua/kolektsiia/tk-1858/
+https://museum.kh.ua/kolektsiia/tk-1859/
+https://museum.kh.ua/kolektsiia/tk-2075/
+https://museum.kh.ua/academic/publications.html?n=125
+https://kyiv.ua.museum-digital.org/object/2917
+https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA

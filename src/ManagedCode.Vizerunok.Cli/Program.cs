@@ -27,8 +27,8 @@ internal static class Program
             Description = "Mix 1–3 keys (a+b or repeat --school). First leads.",
         };
         var shape = new Option<string>("--shape").AcceptOnlyFromAmong("tile", "card", "cover", "strip");
-        var scheme = new Option<string>("--scheme") { Description = "Square structure (cards and strips use bands or repeat)." }
-            .AcceptOnlyFromAmong("repeat", "bands", "medallion", "radial", "axis");
+        var scheme = new Option<string>("--scheme") { Description = "Layout. Letters stitches a name on any shape and is the default for a name alone." }
+            .AcceptOnlyFromAmong("repeat", "bands", "medallion", "radial", "axis", "letters");
         var grid = new Option<int?>("--grid") { HelpName = "1|2|3|4|6|8", Description = "Main tiles across. A grid alone repeats a square." };
         var variety = new Option<int?>("--variety") { HelpName = "1..4", Description = "Maximum motifs, at least one per school." };
         var arrangement = new Option<string>("--arrangement") { Description = "Repeat only. Use straight on odd grids." }
@@ -203,7 +203,6 @@ internal static class Program
             Arrangement = arrangement is null ? null : Choice<PatternArrangement>(arrangement, "arrangement"),
             Figure = Choice<PatternFigure>(figure, "figure"),
             Subject = Choice<PatternSubject>(subject, "subject"),
-            Mix = Choice<PatternMix>(mix, "mix"),
             Styles = styles,
             Invent = invent,
             Harmony = harmony is null ? null : PaletteChoice<PaletteHarmony>(harmony, "harmony"),
@@ -214,6 +213,7 @@ internal static class Program
             Color = color,
             CssClass = cssClass,
         };
+        if (mix is not null) options = options with { Mix = Choice<PatternMix>(mix, "mix") };
         if (shape is not null) options = options with { Shape = Choice<PatternShape>(shape, "shape") };
         return theme is null ? options : options with { Theme = PaletteChoice<PatternTheme>(theme, "theme") };
     }

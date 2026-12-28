@@ -1,0 +1,216 @@
+{
+  "key": "osynove-figures",
+  "lat": 49.564,
+  "lon": 39.0673,
+  "pen": "brush",
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "archive",
+    "studenets"
+  ],
+  "palettes": [
+    {
+      "ground": "#f5f0e2",
+      "main": "#2a2521",
+      "second": "#2c4d86",
+      "accent": "#dba441",
+      "line": "#a63e26"
+    },
+    {
+      "ground": "#ebe3cd",
+      "main": "#231f1c",
+      "second": "#27447a",
+      "accent": "#d3982f",
+      "line": "#98341f"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "walls",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1928,
+      "en": "Two photographs of painted rooms in Osynove from the expedition of Stefan Taranushenko, autumn 1928, manuscript department of the Vernadsky library, fund 278, file 10, sheets 11 and 12.",
+      "uk": "Дві світлини розписаних хат в Осиновому з експедиції Стефана Таранушенка, осінь 1928 року, Інститут рукопису бібліотеки імені Вернадського, фонд 278, справа 10, аркуші 11 і 12.",
+      "sources": [
+        "archive"
+      ]
+    }
+  },
+  "title": {
+    "en": "House paintings of Osynove",
+    "uk": "Хатні розписи Осинового",
+    "sources": [
+      "archive",
+      "studenets"
+    ]
+  },
+  "label": {
+    "en": "Osynove",
+    "uk": "Осинове",
+    "sources": [
+      "archive"
+    ]
+  },
+  "craft": {
+    "en": "Painted houses",
+    "uk": "Хатній розпис",
+    "sources": [
+      "archive",
+      "esu"
+    ]
+  },
+  "region": {
+    "en": "South-eastern Slobozhanshchyna",
+    "uk": "Південно-східна Слобожанщина",
+    "sources": [
+      "archive",
+      "esu"
+    ]
+  },
+  "oblast": {
+    "en": "Luhansk",
+    "uk": "Луганська",
+    "sources": [
+      "archive",
+      "esu"
+    ]
+  },
+  "place": {
+    "en": "Osynove near Novopskov, Luhansk oblast",
+    "uk": "Осинове біля Новопскова, Луганська область",
+    "sources": [
+      "archive",
+      "esu"
+    ]
+  },
+  "description": {
+    "en": "Women in wide skirts and men in belted shirts stand in pairs on the white wall. Around them grow tall potted plants with flowers like wheels, and there are horsemen and roosters. The outline is broad and black.",
+    "uk": "На білій стіні парами стоять жінки в широких спідницях і чоловіки в підперезаних сорочках. Довкола ростуть високі вазони з квітами, схожими на колеса, скачуть вершники й ходять півні. Контур широкий і чорний.",
+    "sources": [
+      "archive",
+      "studenets"
+    ]
+  },
+  "history": [
+    {
+      "year": 1898,
+      "en": "Teachers of the Starobilsk county described its houses. The painting was on the stove and in the icon corner, mostly flowers, fir twigs, birds, stars and little teeth.",
+      "uk": "Учителі Старобільського повіту описали тамтешні хати. Малювали на печі й на покуті, здебільшого квітки, сосонки, пташок, зірочки й зубчики.",
+      "sources": [
+        "studenets"
+      ]
+    },
+    {
+      "year": 1928,
+      "en": "In the autumn Stefan Taranushenko travelled round the Starobilsk land for ten days. He photographed the houses of Koval and of the Kolesnykov sisters in Osynove. From outside the houses there usually gave no sign of the painting within.",
+      "uk": "Восени Стефан Таранушенко десять днів їздив Старобільщиною. В Осиновому він зняв хату Коваля й хату сестер Колесникових. Зовні тутешні хати зазвичай нічим не видавали розпису.",
+      "sources": [
+        "archive",
+        "studenets"
+      ]
+    },
+    {
+      "year": 1928,
+      "en": "Beside the old potted plants he also saw new Soviet emblems on a wall. We do not repeat them here.",
+      "uk": "Поряд зі старими вазонами він бачив на стіні й нові радянські знаки. Тут ми їх не повторюємо.",
+      "sources": [
+        "archive"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The drawing was made straight on the whitewashed wall and stove with a broad outline and small details. In this county people used washing blue, red lead, bought red dye and yellow and red clay.",
+    "uk": "Малювали просто на побіленій стіні й грубі, широким контуром і з дрібними деталями. У цьому повіті брали синьку, сурик, куплену червону фарбу, жовту й червону глину.",
+    "sources": [
+      "archive",
+      "studenets"
+    ]
+  },
+  "usage": {
+    "en": "Paintings covered the walls round the windows, the wall over the bed and the stove. A large plant could reach the ceiling. In most painting villages of Ukraine the walls were painted anew before Christmas, Easter, the Intercession and above all Trinity.",
+    "uk": "Розпис укривав стіни навколо вікон, стіну над ліжком і грубу. Великий вазон міг сягати стелі. У більшості осередків України малювання поновлювали до Різдва, Великодня, Покрови, а надто до Трійці.",
+    "sources": [
+      "archive",
+      "studenets"
+    ]
+  },
+  "colors": {
+    "en": "The photographs are black and white. The diary names only yellow and black, on painted window frames. Red and blue come from descriptions of the same county of 1898.",
+    "uk": "Світлини чорно-білі. Щоденник називає лише жовту й чорну фарбу на мальованих наличниках. Червоний і синій узято з описів того самого повіту 1898 року.",
+    "sources": [
+      "archive",
+      "studenets"
+    ]
+  },
+  "sources": [
+    {
+      "id": "archive",
+      "kind": "Article",
+      "title": "Матеріали з історії хатнього настінного розпису в архіві Стефана Таранушенка",
+      "english": {
+        "title": "Materials on the history of house wall painting in the archive of Stefan Taranushenko",
+        "author": "Natalia Studenets"
+      },
+      "author": "Наталя Студенець",
+      "year": 2015,
+      "url": "https://sm.etnolog.org.ua/zmist/2015/4/109.pdf",
+      "supports": {
+        "en": "Osynove in 1928, figures and their clothes, plants, window frames, pp. 111–112, photographs, pp. 116–117",
+        "uk": "Осинове 1928 року, постаті та їхній одяг, вазони, наличники, с. 111–112, світлини, с. 116–117"
+      }
+    },
+    {
+      "id": "studenets",
+      "kind": "Book",
+      "title": "Хатнє настінне малювання, у книзі «Декоративне мистецтво України крізь віки»",
+      "english": {
+        "title": "House wall painting, in the book Decorative Art of Ukraine through the Ages",
+        "author": "Yuliia Smolii, Natalia Studenets"
+      },
+      "author": "Юлія Смолій, Наталя Студенець",
+      "year": 2019,
+      "url": "https://files.znu.edu.ua/files/Bibliobooks/Inshi85/0065138.pdf#page=567",
+      "supports": {
+        "en": "Osynove, pp. 567–568, paints and motifs of the Starobilsk county in 1898, pp. 547–549, holidays, p. 561",
+        "uk": "Осинове, с. 567–568, фарби й мотиви Старобільського повіту 1898 року, с. 547–549, свята, с. 561"
+      }
+    },
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Настінний розпис",
+      "english": {
+        "title": "Wall painting, Encyclopedia of Modern Ukraine",
+        "author": "N. V. Studenets"
+      },
+      "author": "Н. В. Студенець",
+      "year": 2020,
+      "url": "https://esu.com.ua/article-70767",
+      "supports": {
+        "en": "Osynove among the brightest centres of the region, with a photograph of 1928",
+        "uk": "Осинове серед найвиразніших осередків краю, зі світлиною 1928 року"
+      }
+    },
+    {
+      "id": "photo",
+      "kind": "Article",
+      "title": "Мальована груба, 1928 рік, світлина на с. 117",
+      "english": {
+        "title": "Painted stove, 1928, photograph on p. 117",
+        "author": "Stefan Taranushenko"
+      },
+      "author": "Стефан Таранушенко",
+      "year": 1928,
+      "url": "https://sm.etnolog.org.ua/zmist/2015/4/109.pdf#page=9",
+      "supports": {
+        "en": "Photograph of the painted stove with figures, a plant, roosters and horsemen",
+        "uk": "Світлина мальованої груби з постатями, вазоном, півнями й вершниками"
+      }
+    }
+  ]
+}

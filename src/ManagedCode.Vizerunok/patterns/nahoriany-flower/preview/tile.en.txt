@@ -1,0 +1,25 @@
+“Lviv” · Flower carpets of Nahoriany
+Historical pattern · Nahoriany, Chernivtsi oblast
+
+The Bukovyna culture centre writes that both flowers were already loved at the beginning of the 19th century. It does not show a dated carpet from that time. In the 1930s carpets with roses on a common black ground spread in Bukovyna. By the 1950s and 1960s they had pushed out the older geometric ones. A carpet workshop opened in Ataky near Khotyn. In 1960 it became a factory in Khotyn. Alona Bezhenar of the Bukovyna centre travelled round the villages and wrote down names of patterns and stories of weavers. In Nahoriany Viktoriia Kytaihorodska, born in 1935, had turned her house into a carpet museum.
+The carpets are woven on a wide horizontal loom, wool over hemp threads. Each patch of colour is laid in by hand, so round petals turn into little steps. From the end of the 19th century the wool was dyed with bought dyes as well.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+With swans. Two swans look at each other over the water, and a rose blooms between them. A carpet with swans hung behind the young couple at a wedding as a sign of faithfulness.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #33201a, the main colours are #db513e and #f2e3bd, with #e8b04a for accents and #8fac65 for outlines.
+Lightness adjusted for visibility #c9402f → #db513e, #86a35c → #8fac65.
+Traditional palette · Red and rose-coloured flowers on black. Later weavers also took white, yellow, green and brown grounds. We left out the rose colour and put orange and cream in its place.
+Colour check in five views passed. Minimum contrast 3.03∶1, minimum OKLab distance 0.081.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school nahoriany-flower --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://bukcentre.cv.ua/index.php/tradytsiina-kultura/tradytsiini-remesla/5573-tradytsii-bessarabskoho-kylymarstva-istorychne-mynule-ta-suchasnist.html
+https://bukcentre.cv.ua/index.php/nasha-robota/7345-yuvileyna-shana-viktoriyi-kytayhorodskiy.html
+https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=102
+https://khotynska-fortecya.cv.ua/84-0/686/

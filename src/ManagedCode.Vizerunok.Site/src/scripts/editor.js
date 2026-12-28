@@ -6,6 +6,7 @@ import { palettePicker, themes } from "./palette.js";
 import { passport } from "./passport.js";
 import { shareCards } from "./card.js";
 import { choices, defaults, fragment, generate as ask, remember } from "./pattern.js";
+import { letters } from "./letters.js";
 import { home } from "./place.js";
 
 const $ = id => document.getElementById(id);
@@ -175,12 +176,19 @@ export async function start(lang, schools, syncLanguage, fail) {
     timer = setTimeout(settle, 160, drawing);
   });
 
+  /** A letter lights up on the cloth. */
+  const spell = letters($("letters"), async svg => {
+    const now = drawing, canvas = svg ? await render(svg, now.title, 1080) : now.canvas;
+    if (drawing === now) show({ ...now, canvas });
+  });
+
   /** The hand has stopped: draw the picture in full size and tell the rest of the page. */
   async function settle(now) {
     const canvas = await render(now.svg, now.title + ", " + now.options.name);
     if (drawing !== now) return;
     drawing.canvas = canvas;
     show(drawing);
+    spell(drawing);
     design(drawing);
     passport(drawing, schools, uk);
     remember(now.options);

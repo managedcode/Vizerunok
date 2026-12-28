@@ -225,7 +225,7 @@ public sealed class CompositionTests
     {
         var pictures = new HashSet<string>(StringComparer.Ordinal);
         var schemes = new HashSet<PatternScheme>();
-        var cover = new PatternOptions { Shape = PatternShape.Cover };
+        var cover = new PatternOptions { Shape = PatternShape.Cover, Invent = false };
         for (var i = 0; i < 500; i++)
         {
             var name = FormattableString.Invariant($"name-{i}");
@@ -240,13 +240,13 @@ public sealed class CompositionTests
             pictures.Add(Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(svg))));
         }
         await Assert.That(pictures.Count).IsGreaterThanOrEqualTo(400);
-        await Assert.That(schemes.SetEquals(Enum.GetValues<PatternScheme>())).IsTrue();
+        await Assert.That(schemes.SetEquals(Schools.All.SelectMany(s => s.Schemes))).IsTrue();
     }
 
     [Test]
     public async Task PlansRespectConstraintsAndExposeOnlyTheRolesThatFit()
     {
-        foreach (var scheme in Enum.GetValues<PatternScheme>())
+        foreach (var scheme in Enum.GetValues<PatternScheme>().Where(s => s != Letters))
         {
             var settings = new PatternOptions { Scheme = scheme, Calm = 0.75 };
             var calm = PatternGenerator.Generate("Ruta", settings);
@@ -259,7 +259,7 @@ public sealed class CompositionTests
         }
         foreach (var shape in new[] { PatternShape.Card, PatternShape.Strip })
         {
-            var pattern = PatternGenerator.Generate("Ruta", new() { Shape = shape });
+            var pattern = PatternGenerator.Generate("Ruta", new() { Shape = shape, School = "volyn" });
             await Assert.That(pattern.Options.Grid).IsEqualTo(2);
             await Assert.That(pattern.Options.Scheme).IsEqualTo(Bands);
         }

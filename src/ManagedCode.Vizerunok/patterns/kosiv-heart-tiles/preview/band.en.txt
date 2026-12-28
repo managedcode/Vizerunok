@@ -1,0 +1,28 @@
+“Lviv” · Heart borders on Kosiv stove tiles
+Historical pattern · Kosiv, Ivano-Frankivsk oblast
+
+This year is painted on a stove tile by Oleksa Bakhmatiuk, now in the Kolomyia museum. The same row of split drops frames it. Count Volodymyr Didushytsky showed Kosiv pottery, Bakhmatiuk’s among it, at the World’s Fair in Vienna. Bakhmatiuk and his daughters made a stove that is now kept in Lviv. On one of its tiles his daughter Rozaliia wrote that she had painted it. Bakhmatiuk died. In his lifetime he had painted about 150 stoves. The art historian Halyna Ivashkiv said that about 400 painted stoves had been found in the 1950s and 1960s, and only about ten remained whole.
+The potter covered the tile with white clay, scratched the drawing with an awl and filled it with liquid coloured clay. Then came the first firing, green and yellow glazes, and the second firing.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+A frame of hearts laid one after another, and inside it a big flower with a zigzag rim. Bakhmatiuk liked such flowers best. In the corners there are leaves.
+Two spotted birds stand on either side of a flower. In the next row the colours change places. Small hearts lie under the birds.
+Only hearts, green and brown by turns, with a yellow one inside. Two leaves grow under each. On the tiles the hearts are small and stay at the edge; here we let them fill everything.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f4ead0, the main colours are #7a2f1d and #2f7d52, with #e3b03a for accents and #2b1811 for outlines.
+Traditional palette · Green, yellow and brown on white. Green glaze often ran down in the kiln.
+Colour check in five views passed. Minimum contrast 7.16∶1, minimum OKLab distance 0.117.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kosiv-heart-tiles --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://museum.mincult.gov.ua/collections/kahlya-79565
+https://museum.mincult.gov.ua/collections/kahlya-79555
+https://museum.mincult.gov.ua/collections/kakhlya-108992
+https://visnyk.nmiu.org/index.php/nv/article/download/461/421/788
+https://nz.lviv.ua/archiv/2012-4/18.pdf
+https://zaxid.net/dekor_gutsulskoyi_narodnoyi_keramiki_n1416253

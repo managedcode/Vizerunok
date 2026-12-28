@@ -56,7 +56,7 @@ foreach (var (style, selection, shape) in cases)
             arrangement = resolved.Arrangement?.ToString(),
         };
         request = [.. request, settings];
-        Extended(request, expected, pattern);
+        Extended(request, expected, pattern, language);
     }
 }
 
@@ -88,18 +88,53 @@ foreach (var mix in Enum.GetValues<PatternMix>())
             object[] request = [Name, "", "cover", "abstract", "any", 0, 0, "", "", uk, settings];
             string[] fields = [art.Svg, art.Pattern.School.Key, art.Text, .. art.Pattern.Accessibility.Results.Select(result =>
                 FormattableString.Invariant($"{result.Vision} {result.ShapeContrast:F2} {result.ColorDifference:F3} {result.Passes}"))];
-            Extended(request, fields, art.Pattern);
+            Extended(request, fields, art.Pattern, language);
         }
     }
 }
 
-static void Extended(object[] request, string[] fields, Pattern pattern)
+foreach (var name in new[] { "КС", "ks", "Bóhdan", "Оксана + Тарас", "Анастасія + Ія", "Соломія Крушельницька", "Ю & Ж", "Shch zgh-7", "👩🏽‍💻", "東京", "مريم" })
+{
+    foreach (var language in Enum.GetValues<PatternLanguage>())
+    {
+        var uk = language == PatternLanguage.Ukrainian;
+        var schools = name == "Ю & Ж" ? keys[..2] : Array.Empty<string>();
+        var options = new PatternOptions
+        {
+            Schools = schools.Length == 0 ? null : schools,
+            Shape = PatternShape.Cover,
+            Scheme = PatternScheme.Letters,
+        };
+        var art = Artwork.Draw(name, options, language);
+        object[] request = [name, schools, "cover", "abstract", "any", 0, 0, "", "", uk, new { scheme = "letters" }];
+        string[] fields = [art.Svg, art.Pattern.School.Key, art.Text, .. art.Pattern.Accessibility.Results.Select(result =>
+            FormattableString.Invariant($"{result.Vision} {result.ShapeContrast:F2} {result.ColorDifference:F3} {result.Passes}"))];
+        Extended(request, fields, art.Pattern, language);
+    }
+}
+
+static void Extended(object[] request, string[] fields, Pattern pattern, PatternLanguage language)
 {
     var resolved = pattern.Options;
+    var letters = string.Join(' ', pattern.Letters.Select(sign =>
+    {
+        // Three ternary cells per base-27 digit, 27 digits per 9 by 9 sign.
+        var code = string.Concat(sign.Sign.Chunk(3).Select(cells =>
+            "0123456789abcdefghijklmnopq"[cells.Aggregate(0, (n, cell) => n * 3 + cell - '0')]));
+        var kind = sign.Number == 0 ? 's' : sign.IsDigit ? 'd' : sign.IsVowel ? 'v' : 'c';
+        var typed = sign.Typed.Replace(" ", "%20", StringComparison.Ordinal);
+        return FormattableString.Invariant($"{typed}:{sign.Letter}:{sign.Number}:{kind}:{code}");
+    }));
+    var homeland = pattern.Homeland switch
+    {
+        null => "",
+        { Source: { } url } h => $"region|{h.Oblast}|{url.OriginalString}|{h.Why!.In(language)}",
+        { } h => FormattableString.Invariant($"letter|{h.Letter}|{h.Candidates}"),
+    };
     string[] expected = [.. fields, resolved.Scheme?.ToString().ToLowerInvariant() ?? "", FormattableString.Invariant($"{resolved.Grid}"),
         FormattableString.Invariant($"{resolved.Variety}"), resolved.Arrangement?.ToString().ToLowerInvariant() ?? "",
         string.Join(' ', pattern.Motifs.Select(m => FormattableString.Invariant($"{m.School.Key}/{m.Number}") +
             (m.Offset is { } offset ? FormattableString.Invariant($"~{offset.X},{offset.Y}") : ""))),
-        pattern.IsSeamless ? "true" : "false", .. pattern.Schools.Select(s => s.Key)];
+        pattern.IsSeamless ? "true" : "false", letters, homeland, .. pattern.Schools.Select(s => s.Key)];
     Console.WriteLine(JsonSerializer.Serialize(new { request, expected }));
 }

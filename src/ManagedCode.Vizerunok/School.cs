@@ -26,6 +26,9 @@ public sealed record School
     /// <summary>Administrative area or areas.</summary>
     public LocalizedText Oblast { get; init; } = null!;
 
+    /// <summary>ISO 3166-2:UA codes in the order of the Ukrainian administrative areas. Empty for places abroad.</summary>
+    public IReadOnlyList<string> Oblasts { get; init; } = [];
+
     /// <summary>Where and how the ornament is applied.</summary>
     public LocalizedText Usage { get; init; } = null!;
 

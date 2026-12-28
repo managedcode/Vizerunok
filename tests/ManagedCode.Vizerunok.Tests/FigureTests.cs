@@ -65,6 +65,8 @@ public sealed class FigureTests
         ["zolotonosha"] = "-RS-S",
     };
 
+    internal static IEnumerable<string> OriginalKeys => Figures.Keys;
+
     [Test]
     public async Task CatalogueOrderMatchesTheFigureIndex() =>
         await Assert.That(Schools.All.Select(s => s.Key).Where(Figures.ContainsKey).SequenceEqual(Figures.Keys)).IsTrue();
@@ -121,7 +123,7 @@ public sealed class FigureTests
         for (var i = 0; i < 80; i++)
         {
             var name = FormattableString.Invariant($"name-{i}");
-            var options = new PatternOptions { Figure = figure, Calm = i % 2, Shape = PatternShape.Card };
+            var options = new PatternOptions { Figure = figure, Calm = i % 2, Shape = PatternShape.Card, Scheme = PatternScheme.Bands };
             var pattern = PatternGenerator.Generate(name, options);
             await Assert.That(pattern.School).IsEqualTo(Schools.Choose(name, eligible));
             await Assert.That(pattern.Options.Roundness).IsEqualTo(rounding);

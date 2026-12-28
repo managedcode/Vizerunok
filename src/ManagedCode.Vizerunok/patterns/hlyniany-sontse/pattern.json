@@ -1,0 +1,230 @@
+{
+  "key": "hlyniany-sontse",
+  "title": {
+    "en": "The “Sun” carpet of Hlyniany",
+    "uk": "Глинянський килим «Сонце»",
+    "sources": [
+      "history",
+      "factory"
+    ]
+  },
+  "label": {
+    "en": "Hlyniany sun",
+    "uk": "Глинянське сонце",
+    "sources": [
+      "history"
+    ]
+  },
+  "craft": {
+    "en": "Carpet weaving",
+    "uk": "Килимарство",
+    "sources": [
+      "history"
+    ]
+  },
+  "region": {
+    "en": "Galicia",
+    "uk": "Галичина",
+    "sources": [
+      "encyclopedia"
+    ]
+  },
+  "oblast": {
+    "en": "Lviv",
+    "uk": "Львівська",
+    "sources": [
+      "factory"
+    ]
+  },
+  "place": {
+    "en": "Hlyniany, Lviv oblast",
+    "uk": "Глиняни, Львівська область",
+    "sources": [
+      "factory"
+    ]
+  },
+  "lat": 49.8239,
+  "lon": 24.5139,
+  "description": {
+    "en": "There is no round sun here, only its light. A dark stripe with a row of small diamonds lies across the middle. Up and down from it the colour grows lighter: terracotta, ochre, gold and at last sand. The colours pass into one another with sharp teeth, like tongues of flame.",
+    "uk": "Круглого сонця тут немає, є його світло. Посередині лежить темна смуга з рядком маленьких ромбів. Угору й униз від неї барва світлішає: теракотова, вохриста, золота й нарешті пісочна. Кольори заходять один в один гострими зубцями, мов язики полум’я.",
+    "sources": [
+      "history",
+      "factory"
+    ]
+  },
+  "history": [
+    {
+      "year": 1886,
+      "en": "A weaving society was founded in Hlyniany. In 1894 a weaving school opened, with two teachers and 33 looms.",
+      "uk": "У Глинянах заснували ткацьке товариство. 1894 року відкрили ткацьку школу, у ній було двоє вчителів і 33 верстати.",
+      "sources": [
+        "history"
+      ]
+    },
+    {
+      "year": 1909,
+      "en": "Carpets called “Sun” were already woven in Hlyniany in the 1900s.",
+      "uk": "У 1900-х роках у Глинянах уже ткали килими, які називали «Сонце».",
+      "sources": [
+        "history"
+      ]
+    },
+    {
+      "year": 1969,
+      "en": "The pattern stayed in work all the time. A photo shows a “Sun” made at the Hlyniany factory in the 1950s or 1960s, when it was one of the best loved carpets.",
+      "uk": "Малюнок не полишали весь цей час. На фото є «Сонце», виткане на глинянській фабриці в 1950–1960-х роках. Тоді воно було серед найулюбленіших килимів.",
+      "sources": [
+        "factory",
+        "esu"
+      ]
+    },
+    {
+      "year": 2023,
+      "en": "The patterned textiles of Hlyniany were added to Ukraine’s national list of intangible heritage. The National Museum in Lviv showed over 50 old and new works.",
+      "uk": "Глинянський візерунковий текстиль внесли до Національного переліку нематеріальної спадщини. Національний музей у Львові показав понад 50 давніх і нових робіт.",
+      "sources": [
+        "exhibition"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The carpet is woven by hand on a horizontal loom from coloured wool. The passage from dark to light is made by taking the next shade a little higher in every tooth.",
+    "uk": "Килим тчуть руками на горизонтальному верстаті з кольорової вовни. Перехід від темного до світлого роблять зубцями: у кожному наступний відтінок починається трохи вище.",
+    "sources": [
+      "factory",
+      "esu"
+    ]
+  },
+  "usage": {
+    "en": "Carpets were hung on walls and spread over benches, tables and chests. At Ukrainian weddings a carpet covered the seat of the young couple and the bench where the parents gave their blessing.",
+    "uk": "Килими вішали на стіни, стелили на лави, столи та скрині. На українському весіллі килимом застеляли посаг молодої та ослін, з якого благословляли батьки.",
+    "sources": [
+      "esu"
+    ]
+  },
+  "colors": {
+    "en": "Terracotta, ochre and gold on beige, with dark brown in the middle.",
+    "uk": "Теракота, вохра й золото на бежевому, а посередині темно-коричневий.",
+    "sources": [
+      "history",
+      "factory"
+    ]
+  },
+  "pen": "weave",
+  "palettes": [
+    {
+      "ground": "#efe0bd",
+      "main": "#a34a26",
+      "second": "#cf8038",
+      "accent": "#e9b545",
+      "line": "#4d2618"
+    },
+    {
+      "ground": "#e6d3a8",
+      "main": "#8c3d22",
+      "second": "#c2702c",
+      "accent": "#dfa632",
+      "line": "#3a2018"
+    }
+  ],
+  "schemes": [
+    "Repeat",
+    "Bands",
+    "Axis"
+  ],
+  "schemeSources": [
+    "history",
+    "factory"
+  ],
+  "layout": {},
+  "acceptance": {
+    "status": "documented",
+    "object": "carpets",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1909,
+      "en": "The history of Ukrainian decorative art, following the carpet scholar Zhuk, says that carpets with the “Sun” pattern are known in Hlyniany from the 1900s. The carpet we could see in a photo is later, from the 1950s or 1960s.",
+      "uk": "«Історія декоративного мистецтва України» з посиланням на дослідника килимів Жука пише, що килими з малюнком «Сонце» відомі в Глинянах від 1900-х років. Килим, який ми бачили на фото, пізніший, з 1950–1960-х.",
+      "sources": [
+        "history",
+        "factory"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "history",
+      "kind": "Book",
+      "title": "Історія декоративного мистецтва України. Том 4. Розділ «Килимарство», про Глиняни",
+      "english": {
+        "title": "History of Ukrainian Decorative Art. Volume 4. The chapter on carpets, about Hlyniany"
+      },
+      "author": null,
+      "year": 2011,
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=99",
+      "supports": {
+        "en": "Page 75: the society, the school, the “Sun” pattern, its diamonds, borders and passing colours",
+        "uk": "Сторінка 75: товариство, школа, малюнок «Сонце», його ромби, облямівки й переходи кольорів"
+      }
+    },
+    {
+      "id": "factory",
+      "kind": "Article",
+      "title": "Українське промислове килимарство як бренд в радянській системі художніх промислів",
+      "english": {
+        "title": "Ukrainian industrial carpet weaving as a brand in the Soviet system of art crafts",
+        "author": "Olha Yamborko"
+      },
+      "author": "Ольга Ямборко",
+      "year": 2020,
+      "url": "https://nz.lviv.ua/archiv/2020-1/8.pdf",
+      "supports": {
+        "en": "Pages 52–55: how the “Sun” is built and a photo of the carpet of the 1950s–1960s",
+        "uk": "Сторінки 52–55: будова «Сонця» та фото килима 1950–1960-х років"
+      }
+    },
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Килимарство (Енциклопедія Сучасної України)",
+      "english": {
+        "title": "Carpet weaving (Encyclopedia of Modern Ukraine)",
+        "author": "T. V. Kara-Vasylieva"
+      },
+      "author": "Т. В. Кара-Васильєва",
+      "year": 2013,
+      "url": "https://esu.com.ua/article-6261",
+      "supports": {
+        "en": "The Hlyniany school, the “Sun” among the best loved carpets, carpets at home and at a wedding",
+        "uk": "Глинянська школа, «Сонце» серед найулюбленіших килимів, килим у хаті та на весіллі"
+      }
+    },
+    {
+      "id": "encyclopedia",
+      "kind": "Encyclopedia",
+      "title": "Kilim weaving (Encyclopedia of Ukraine)",
+      "author": "Bohdan Medwidsky",
+      "year": 1988,
+      "url": "https://www.encyclopediaofukraine.com/pages%5CK%5CI%5CKilimweaving.htm",
+      "supports": {
+        "en": "Geometric carpets of Galicia, Hlyniany among the main centres",
+        "uk": "Геометричні килими Галичини, Глиняни серед головних осередків"
+      }
+    },
+    {
+      "id": "exhibition",
+      "kind": "Website",
+      "title": "Exhibition project “Hlynianskyi Kylym”",
+      "author": "Lviv.travel",
+      "year": 2023,
+      "url": "https://lviv.travel/en/events/vystavkyi-proiekt-hlynianskyi-kylym",
+      "supports": {
+        "en": "The exhibition of 2023 and the national heritage list",
+        "uk": "Виставка 2023 року та національний перелік спадщини"
+      }
+    }
+  ]
+}

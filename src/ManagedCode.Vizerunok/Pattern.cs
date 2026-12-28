@@ -33,6 +33,14 @@ public sealed class Pattern
         Accessibility = drawing.Report;
     }
 
+    internal Lettering? Lettering { get; init; }
+
+    /// <summary>Stitched signs in name order, first name followed by second. Empty for other layouts.</summary>
+    public IReadOnlyList<PatternLetter> Letters => Lettering?.Signs ?? [];
+
+    /// <summary>How the name chose a historical border. Null for assigned schools and other layouts.</summary>
+    public PatternHomeland? Homeland { get; internal init; }
+
     internal bool Grouped { get; }
 
     internal Drawing.DrawingResult Drawing { get; }

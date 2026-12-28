@@ -1,0 +1,218 @@
+{
+  "key": "nahoriany-flower",
+  "title": {
+    "en": "Flower carpets of Nahoriany",
+    "uk": "Квіткові килими Нагорян",
+    "sources": [
+      "survey"
+    ]
+  },
+  "label": {
+    "en": "Nahoriany flower",
+    "uk": "Нагорянська квітка",
+    "sources": [
+      "survey"
+    ]
+  },
+  "craft": {
+    "en": "Carpet weaving",
+    "uk": "Килимарство",
+    "sources": [
+      "survey"
+    ]
+  },
+  "region": {
+    "en": "Northern Bessarabia",
+    "uk": "Північна Бессарабія",
+    "sources": [
+      "survey",
+      "fortress"
+    ]
+  },
+  "oblast": {
+    "en": "Chernivtsi",
+    "uk": "Чернівецька",
+    "sources": [
+      "survey"
+    ]
+  },
+  "place": {
+    "en": "Nahoriany, Chernivtsi oblast",
+    "uk": "Нагоряни, Чернівецька область",
+    "sources": [
+      "survey",
+      "jubilee"
+    ]
+  },
+  "lat": 48.5434,
+  "lon": 26.7994,
+  "description": {
+    "en": "Roses with stepped edges lie on black, alone, in bunches or in baskets. The border has the opposite colour, and smaller flowers sit in it. The simple rose is called the Nahoriany flower, and its sister is the Lenkivtsi flower, named after another village. We could not find out how the two differ.",
+    "uk": "На чорному лежать ружі зі східчастими краями: поодинці, букетами або в кошику. Облямівка має протилежний колір, а в ній сидять менші квіти. Просту ружу звуть «Нагорянською квіткою», а її сестру «Ленківською», за назвою іншого села. Чим вони різняться, ми не дізналися.",
+    "sources": [
+      "survey"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The Bukovyna culture centre writes that both flowers were already loved at the beginning of the 19th century. It does not show a dated carpet from that time.",
+      "uk": "Буковинський центр культури пише, що обидві квітки любили вже на початку ХІХ століття. Датованого килима з тих часів він не показує.",
+      "sources": [
+        "survey"
+      ]
+    },
+    {
+      "year": 1939,
+      "en": "In the 1930s carpets with roses on a common black ground spread in Bukovyna. By the 1950s and 1960s they had pushed out the older geometric ones.",
+      "uk": "У 1930-х роках на Буковині поширилися килими з ружами на суцільному чорному тлі. До 1950–1960-х вони витіснили давніші, геометричні.",
+      "sources": [
+        "history"
+      ]
+    },
+    {
+      "year": 1945,
+      "en": "A carpet workshop opened in Ataky near Khotyn. In 1960 it became a factory in Khotyn.",
+      "uk": "В Атаках біля Хотина відкрили килимову артіль. У 1960 році вона стала фабрикою в Хотині.",
+      "sources": [
+        "fortress"
+      ]
+    },
+    {
+      "year": 2021,
+      "en": "Alona Bezhenar of the Bukovyna centre travelled round the villages and wrote down names of patterns and stories of weavers. In Nahoriany Viktoriia Kytaihorodska, born in 1935, had turned her house into a carpet museum.",
+      "uk": "Альона Беженар із Буковинського центру об’їхала села й записала назви візерунків і розповіді ткаль. У Нагорянах Вікторія Китайгородська, 1935 року народження, зробила зі своєї хати музей килимів.",
+      "sources": [
+        "survey",
+        "jubilee"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The carpets are woven on a wide horizontal loom, wool over hemp threads. Each patch of colour is laid in by hand, so round petals turn into little steps. From the end of the 19th century the wool was dyed with bought dyes as well.",
+    "uk": "Килими тчуть на широкому горизонтальному верстаті, вовною по конопляних нитках. Кожну кольорову латку закладають руками, тому круглі пелюстки стають сходинками. З кінця ХІХ століття вовну фарбували й купованими барвниками.",
+    "sources": [
+      "survey"
+    ]
+  },
+  "usage": {
+    "en": "Carpets were part of a bride’s dowry. A carpet with two or three flowers on the wall told guests that two or three daughters were ready to marry. At the wedding a carpet with swans hung behind the young couple, and the parents sat on a carpet-covered bench to bless them.",
+    "uk": "Килими давали дівчині в придане. Килим «На дві квітки» чи «На три квітки» в хаті казав гостям, що тут дві або три доньки на виданні. На весіллі за спинами молодих вішали килим із лебедями, а батьки благословляли їх, сидячи на застеленій килимом лаві.",
+    "sources": [
+      "survey"
+    ]
+  },
+  "colors": {
+    "en": "Red and rose-coloured flowers on black. Later weavers also took white, yellow, green and brown grounds. We left out the rose colour and put orange and cream in its place.",
+    "uk": "Червоні та рожеві квіти на чорному. Пізніше брали й біле, жовте, зелене та коричневе тло. Рожевого в нас немає: замість нього ми взяли оранжевий і кремовий.",
+    "sources": [
+      "survey"
+    ]
+  },
+  "pen": "weave",
+  "palettes": [
+    {
+      "ground": "#1c1817",
+      "main": "#c0392d",
+      "second": "#f0e2c0",
+      "accent": "#e39a3f",
+      "line": "#6f9454"
+    },
+    {
+      "ground": "#33201a",
+      "main": "#c9402f",
+      "second": "#f2e3bd",
+      "accent": "#e8b04a",
+      "line": "#86a35c"
+    }
+  ],
+  "schemes": [
+    "Repeat",
+    "Bands",
+    "Axis"
+  ],
+  "schemeSources": [
+    "survey"
+  ],
+  "layout": {},
+  "acceptance": {
+    "status": "documented",
+    "object": "carpets",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1939,
+      "en": "The history of Ukrainian decorative art dates the spread of rose carpets on black in Bukovyna to the 1930s. The culture centre speaks of the beginning of the 19th century, but we found no dated carpet to support that. The name “Nahoriany flower” was written down in 2021.",
+      "uk": "«Історія декоративного мистецтва України» відносить поширення килимів із ружами на чорному тлі на Буковині до 1930-х років. Центр культури говорить про початок ХІХ століття, але датованого килима на підтвердження ми не знайшли. Назву «Нагорянська квітка» записано 2021 року.",
+      "sources": [
+        "history",
+        "survey"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "survey",
+      "kind": "Website",
+      "title": "Традиції бессарабського килимарства: історичне минуле та сучасність",
+      "english": {
+        "title": "Traditions of Bessarabian carpet weaving: the past and the present",
+        "author": "Bukovyna Centre of Culture and Art"
+      },
+      "author": "Буковинський центр культури і мистецтва",
+      "year": 2021,
+      "url": "https://bukcentre.cv.ua/index.php/tradytsiina-kultura/tradytsiini-remesla/5573-tradytsii-bessarabskoho-kylymarstva-istorychne-mynule-ta-suchasnist.html",
+      "supports": {
+        "en": "Names of patterns, colours, borders, loom, dowry and wedding customs, weavers of Nahoriany and nearby villages",
+        "uk": "Назви візерунків, кольори, облямівка, верстат, придане й весільні звичаї, ткалі Нагорян і сусідніх сіл"
+      }
+    },
+    {
+      "id": "jubilee",
+      "kind": "Website",
+      "title": "Ювілейна шана Вікторії Китайгородській",
+      "english": {
+        "title": "An anniversary tribute to Viktoriia Kytaihorodska",
+        "author": "Bukovyna Centre of Culture and Art"
+      },
+      "author": "Буковинський центр культури і мистецтва",
+      "year": 2025,
+      "url": "https://bukcentre.cv.ua/index.php/nasha-robota/7345-yuvileyna-shana-viktoriyi-kytayhorodskiy.html",
+      "supports": {
+        "en": "The weaver of Nahoriany and her museum",
+        "uk": "Нагорянська ткаля та її музей"
+      }
+    },
+    {
+      "id": "history",
+      "kind": "Book",
+      "title": "Історія декоративного мистецтва України. Том 4. Розділ «Килимарство», про Буковину",
+      "english": {
+        "title": "History of Ukrainian Decorative Art. Volume 4. The chapter on carpets, about Bukovyna"
+      },
+      "author": null,
+      "year": 2011,
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2011/ist.dek.myst.pdf#page=102",
+      "supports": {
+        "en": "Pages 78–79: roses on a common black ground from the 1930s",
+        "uk": "Сторінки 78–79: ружі на суцільному чорному тлі від 1930-х років"
+      }
+    },
+    {
+      "id": "fortress",
+      "kind": "Website",
+      "title": "Буковинський килим. Державний історико-архітектурний заповідник «Хотинська фортеця»",
+      "english": {
+        "title": "The Bukovyna carpet. Khotyn Fortress reserve"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://khotynska-fortecya.cv.ua/84-0/686/",
+      "supports": {
+        "en": "Flower carpets of the Khotyn and Kelmentsi districts, weaving villages, the Ataky workshop",
+        "uk": "Квіткові килими Хотинського й Кельменецького районів, села ткаль, артіль в Атаках"
+      }
+    }
+  ]
+}

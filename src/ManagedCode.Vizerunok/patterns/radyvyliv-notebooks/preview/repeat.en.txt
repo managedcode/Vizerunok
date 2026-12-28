@@ -1,0 +1,26 @@
+“Lviv” · Radyvyliv pysanky from Nadiia Melnyk’s notebooks
+Historical pattern · Khotyn and other villages of the former Radyvyliv district, Rivne oblast
+The tradition was written down in 1993.
+
+In the early 1990s Nadiia Melnyk, a local historian from Khotyn, asked old residents how they used to paint eggs. She drew the patterns in school notebooks with a ballpoint pen. How old each pattern is, the notebooks do not tell. In Khotyn eggs were sometimes signed. A girl wrote her own name and the name of the boy who would get the egg. The article calls this a later custom. Melnyk gave her notes to Alla Ukrainets of the Rivne museum. Viktoriia Stepaniuk painted about three hundred eggs from them. They were shown in Rivne before Easter, and a book followed the same year.
+The pattern is drawn on the egg in wax, then the egg goes into dye. Wax keeps the colour under it. This is repeated for each colour.
+
+You chose the school. The name determines the details of the design.
+One square motif fills the pattern from edge to edge. The drawing is a free modern interpretation of the tradition.
+Paporot (fern). A fern with long feathery fronds and two young shoots still rolled up. A plait runs beside it.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #632c12, the main colours are #fcf0d4 and #ecae2c, with #180f0a for accents and #abbd59 for outlines.
+Traditional palette · The pen drawings show no colours, and the artist of 2023 chose hers herself. Ours are a guess too, a brown like onion skin with white, yellow, green and a little black.
+Colour check in five views passed. Minimum contrast 9.22∶1, minimum OKLab distance 0.173.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school radyvyliv-notebooks --scheme repeat --grid 3 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.prostir.ua/?news=tradytsijna-radyvylivska-pysanka-dlya-pravylnoho-majbutnoho-svitu
+https://ror.gov.ua/novyny/pisanki-ozdobleni-davnimi-vizerunkami-prezentuvali-v-rivnomu-1680931036
+https://suspilne.media/rivne/735723-a-koznogo-velikodna-zagladau-v-kosiki-etnografina-rozpovila-pro-pisankarstvo-ta-posuki-nosiiv-tradicii-na-rivnensini/
+https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134
+https://uk.wikipedia.org/wiki/%D0%A5%D0%BE%D1%82%D0%B8%D0%BD_(%D0%94%D1%83%D0%B1%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)
