@@ -1,0 +1,255 @@
+{
+  "key": "vasylkiv",
+  "title": {
+    "en": "Vasylkiv majolica",
+    "uk": "Васильківська майоліка",
+    "sources": [
+      "esu",
+      "tatarchuk"
+    ]
+  },
+  "label": {
+    "en": "Vasylkiv majolica",
+    "uk": "Васильків",
+    "sources": [
+      "esu"
+    ]
+  },
+  "craft": {
+    "en": "Painted and glazed pottery",
+    "uk": "Мальований полив’яний посуд",
+    "sources": [
+      "esu",
+      "h2715"
+    ]
+  },
+  "region": {
+    "en": "Middle Dnipro region",
+    "uk": "Середня Наддніпрянщина",
+    "sources": [
+      "h2715"
+    ]
+  },
+  "oblast": {
+    "en": "Kyiv",
+    "uk": "Київська",
+    "sources": [
+      "esu"
+    ]
+  },
+  "place": {
+    "en": "Vasylkiv, Kyiv oblast",
+    "uk": "Васильків, Київська область",
+    "sources": [
+      "esu",
+      "h2715"
+    ]
+  },
+  "lat": 50.178,
+  "lon": 30.322,
+  "description": {
+    "en": "Large feathered leaves with veins, wavy lines, rows of dots and little combs whose teeth always point up. The local sign is a V inside a V, painted in two or three colours.",
+    "uk": "Великі пірчасті листки з жилками, кривульки, рядочки крапок і гребінці, що завжди дивляться зубцями вгору. Місцева прикмета: галочка в галочці, намальовані двома чи трьома барвами.",
+    "sources": [
+      "tatarchuk"
+    ]
+  },
+  "history": [
+    {
+      "year": 1900,
+      "en": "At the turn of the 20th century there were up to 150 potters around the town, as the master Serhii Denysenko told. Bowls were painted the most.",
+      "uk": "На зламі ХІХ і ХХ століть на околицях міста було до 150 гончарів, розповідав майстер Сергій Денисенко. Найбільше розписували миски.",
+      "sources": [
+        "tatarchuk"
+      ]
+    },
+    {
+      "year": 1934,
+      "en": "A factory grew out of the potters’ workshop “Keramik”, which had opened in 1928. Its majolica was sold in more than thirty countries.",
+      "uk": "З гончарної артілі «Керамік», яку створили 1928 року, виріс завод. Його майоліку продавали у понад тридцять країн.",
+      "sources": [
+        "esu"
+      ]
+    },
+    {
+      "year": 2004,
+      "en": "The factory had closed in 2000. Four years later work began again.",
+      "uk": "Завод закрили 2000 року. Через чотири роки робота відновилася.",
+      "sources": [
+        "esu"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The master trails the outline with coloured clay from a small horn and then fills it in. The piece is covered with a clear glaze and fired again. Wet stripes are also pulled into a marbled pattern.",
+    "uk": "Майстер виводить контур кольоровою глиною з ріжка, а тоді заповнює його барвами. Виріб укривають прозорою поливою і випалюють удруге. Ще вологі смужки також розтягують, це називають фляндрівкою.",
+    "sources": [
+      "tatarchuk",
+      "esu"
+    ]
+  },
+  "usage": {
+    "en": "First of all bowls, and also jugs, plates and vases. On a simple bowl a band with a wavy line ran around the lower walls, and rows of motifs stood above it.",
+    "uk": "Насамперед миски, а ще глечики, тарелі й вази. На простій мисці низом стінок ішла смужка з кривулькою, а над нею рядами стояли інші мотиви.",
+    "sources": [
+      "tatarchuk",
+      "esu",
+      "h2715"
+    ]
+  },
+  "colors": {
+    "en": "Brown, green and yellow glazes, white and brick red clay. Here the ground is dark green. Older bowls were red or white, and we have such variants too. We chose the shades for the screen.",
+    "uk": "Брунатна, зелена й жовта поливи, біла та цегляно-червона глина. Тут тло темно-зелене. Давніші миски були червоні або білі, такі варіанти теж є. Відтінки для екрана добрали ми.",
+    "sources": [
+      "esu",
+      "tatarchuk"
+    ]
+  },
+  "pen": "glaze",
+  "palettes": [
+    {
+      "ground": "#28503c",
+      "main": "#fbf0d6",
+      "second": "#ecb84c",
+      "accent": "#e58a4a",
+      "line": "#2a150c"
+    },
+    {
+      "ground": "#a3552b",
+      "main": "#fbf0d6",
+      "second": "#f3c962",
+      "accent": "#c6d596",
+      "line": "#1f0d06"
+    },
+    {
+      "ground": "#fbf3df",
+      "main": "#5d3218",
+      "second": "#c8811f",
+      "accent": "#2f6e48",
+      "line": "#fbf3df"
+    }
+  ],
+  "schemes": [
+    "Medallion",
+    "Bands",
+    "Repeat",
+    "Axis"
+  ],
+  "schemeSources": [
+    "tatarchuk"
+  ],
+  "layout": {
+    "focus": {
+      "Medallion": [
+        0,
+        1
+      ],
+      "Bands": [
+        2,
+        5
+      ],
+      "Repeat": [
+        3
+      ],
+      "Axis": [
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "pottery",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1920,
+      "en": "The Honchar Museum dates two painted bowls from Vasylkiv to the late 19th and early 20th centuries. We give a cautious upper year.",
+      "uk": "Музей Івана Гончара датує дві мальовані миски з Васильківа кінцем ХІХ і початком ХХ століття. Ми подаємо обережну верхню межу.",
+      "sources": [
+        "h2715",
+        "h2670"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "esu",
+      "title": "Васильківська майоліка",
+      "english": {
+        "title": "Vasylkiv majolica",
+        "author": "O. O. Klymenko"
+      },
+      "author": "О. О. Клименко",
+      "year": 2005,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-32383",
+      "supports": {
+        "en": "The workshop, the factory, glazes, ornament and exports",
+        "uk": "Артіль, завод, поливи, орнамент і продаж за кордон"
+      }
+    },
+    {
+      "id": "tatarchuk",
+      "title": "Васильківська кераміка та твори мистецької династії Денисенків у фондовій колекції НМНАПУ",
+      "english": {
+        "title": "Vasylkiv ceramics and works of the Denysenko family of artists in the collection of the museum in Pyrohiv",
+        "author": "Myroslava Tatarchuk"
+      },
+      "author": "Мирослава Татарчук",
+      "year": null,
+      "kind": "Article",
+      "url": "https://www.pyrohiv.com/upload/product/1719964800/file_6684f938d5140.pdf",
+      "supports": {
+        "en": "The local motifs: feathered leaves, V in V, combs, wavy lines, star rosettes and birds with a necklace. How bowls were painted",
+        "uk": "Місцеві мотиви: пірчасті листки, галочка в галочці, гребінці, кривульки, зірчасті розетки й птахи з намистом. Як розписували миски"
+      }
+    },
+    {
+      "id": "h2715",
+      "title": "Музей Івана Гончара · КН-2715",
+      "english": {
+        "title": "Ivan Honchar Museum · KN-2715"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://honchar.org.ua/en/collections/detail/2304",
+      "supports": {
+        "en": "Bowl from Vasylkiv, late 19th or early 20th century, with geometric and floral ornament",
+        "uk": "Миска з Васильківа, кінець ХІХ або початок ХХ століття, з геометричним і рослинним орнаментом"
+      }
+    },
+    {
+      "id": "h2670",
+      "title": "Музей Івана Гончара · КН-2670",
+      "english": {
+        "title": "Ivan Honchar Museum · KN-2670"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://honchar.org.ua/en/collections/detail/1866",
+      "supports": {
+        "en": "Bowl from Vasylkiv, early 20th century, with geometric ornament",
+        "uk": "Миска з Васильківа, початок ХХ століття, з геометричним орнаментом"
+      }
+    },
+    {
+      "id": "shkolna",
+      "title": "Клейма Васильківського майолікового заводу 1930-х–2000-х років",
+      "english": {
+        "title": "Marks of the Vasylkiv majolica factory from the 1930s to the 2000s",
+        "author": "Olha Shkolna, Oleksandr Horbach"
+      },
+      "author": "Ольга Школьна, Олександр Горбач",
+      "year": 2025,
+      "kind": "Article",
+      "url": "https://aphn-journal.in.ua/archive/86_2025/part_3/27.pdf",
+      "supports": {
+        "en": "A vase made before 1934 with a flower like a dandelion and dots",
+        "uk": "Ваза, зроблена до 1934 року, з квіткою, схожою на кульбабу, і крапками"
+      }
+    }
+  ]
+}

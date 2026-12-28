@@ -1,0 +1,228 @@
+{
+  "key": "krupove",
+  "lat": 51.56417,
+  "lon": 26.48278,
+  "pen": "weave",
+  "schemes": [
+    "Bands"
+  ],
+  "schemeSources": [
+    "vasylenko",
+    "nykorak"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#f8f5ec",
+      "main": "#b3211f",
+      "second": "#2b2426",
+      "accent": "#dfca93",
+      "line": "#2b2426"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "cloth",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1939,
+      "en": "Women’s clothes of serpanok made in Krupove in the 1920s and 1930s are kept in the museums of Sarny and Rivne. We took the last year of that range.",
+      "uk": "У музеях Сарн і Рівного є жіноче вбрання із серпанку, виткане в Круповому в 1920–1930-х роках. Ми взяли останній рік цього проміжку.",
+      "sources": [
+        "nykorak"
+      ]
+    }
+  },
+  "title": {
+    "en": "Serpanok of Krupove",
+    "uk": "Крупівський серпанок",
+    "sources": [
+      "vasylenko",
+      "nykorak"
+    ]
+  },
+  "label": {
+    "en": "Krupove",
+    "uk": "Крупове",
+    "sources": [
+      "vasylenko"
+    ]
+  },
+  "region": {
+    "en": "Rivne Polissia",
+    "uk": "Рівненське Полісся",
+    "sources": [
+      "nykorak"
+    ]
+  },
+  "oblast": {
+    "en": "Rivne",
+    "uk": "Рівненська",
+    "sources": [
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Krupove, Sarny district, Rivne oblast",
+    "uk": "Крупове, Сарненський район, Рівненська область",
+    "sources": [
+      "wiki",
+      "vasylenko"
+    ]
+  },
+  "craft": {
+    "en": "Weaving",
+    "uk": "Ткацтво",
+    "sources": [
+      "vasylenko"
+    ]
+  },
+  "description": {
+    "en": "Serpanok is linen so thin that light shines through it. Narrow red stripes with diamonds, triangles, stars and waves cross the white cloth.",
+    "uk": "Серпанок — це таке тонке лляне полотно, що крізь нього видно світло. Білу тканину перетинають вузькі червоні смуги з ромбами, трикутниками, зірками та хвильками.",
+    "sources": [
+      "vasylenko",
+      "nykorak"
+    ]
+  },
+  "technique": {
+    "en": "The weaver did not beat the threads down hard, so the cloth stayed airy. Every four metres she wove a red patterned stripe called zatykane. The finished linen was smoothed with a glass ball or a stone.",
+    "uk": "Ткаля не прибивала нитки щільно, тому полотно лишалося легким. Через кожні чотири метри вона ткала червону узорну смугу — затиканє. Готове полотно розгладжували скляною кулею або каменем.",
+    "sources": [
+      "vasylenko"
+    ]
+  },
+  "usage": {
+    "en": "Serpanok was made into shirts, skirts, aprons and long head wraps called namitka. At a wedding the bride’s head was covered with a namitka. A newborn child was received on serpanok, and it was used at the christening.",
+    "uk": "Із серпанку шили сорочки, спідниці, фартухи й намітки — довгі головні убори. На весіллі наміткою покривали голову молодої. На серпанок приймали новонароджене немовля, він був і на хрестинах.",
+    "sources": [
+      "vasylenko",
+      "nykorak",
+      "lokshuk"
+    ]
+  },
+  "colors": {
+    "en": "The cloth is white or the colour of raw linen. Red leads in the pattern, with a little black.",
+    "uk": "Полотно біле або кольору небіленого льону. У візерунку головний червоний, до нього додають трохи чорного.",
+    "sources": [
+      "nykorak"
+    ]
+  },
+  "history": [
+    {
+      "year": 1939,
+      "en": "In the 1920s and 1930s women in Krupove wove whole festive outfits of serpanok. Museums in Sarny and Rivne keep them.",
+      "uk": "У 1920–1930-х роках у Круповому ткали ціле святкове вбрання із серпанку. Його зберігають музеї Сарн і Рівного.",
+      "sources": [
+        "nykorak"
+      ]
+    },
+    {
+      "year": 1991,
+      "en": "Nina Demianets from Krupove began to weave serpanok clothes with blue patterns.",
+      "uk": "Ніна Дем’янець із Крупового почала ткати серпанкове вбрання із синіми візерунками.",
+      "sources": [
+        "nykorak",
+        "lokshuk"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Weavers in Krupove have kept the craft alive to this day.",
+      "uk": "Майстрині з Крупового зберегли це ремесло до наших днів.",
+      "sources": [
+        "vasylenko"
+      ]
+    },
+    {
+      "year": 2026,
+      "en": "Serpanok weaving was added to the National List of Intangible Cultural Heritage of Ukraine.",
+      "uk": "Серпанкове ткацтво внесли до Національного переліку нематеріальної культурної спадщини України.",
+      "sources": [
+        "ministry"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nykorak",
+      "kind": "Article",
+      "title": "Радивилівський осередок ткацтва: відновлення традицій",
+      "english": {
+        "title": "Radyvyliv weaving centre: reviving traditions",
+        "author": "Olena Nykorak"
+      },
+      "author": "Олена Никорак",
+      "year": 2020,
+      "url": "https://nz.lviv.ua/archiv/2020-4/5.pdf",
+      "supports": {
+        "en": "Clothes from Krupove of the 1920s and 1930s, names of the shapes, red, black and blue",
+        "uk": "Вбрання з Крупового 1920–1930-х років, назви фігур, червоний, чорний і синій кольори"
+      }
+    },
+    {
+      "id": "vasylenko",
+      "kind": "Article",
+      "title": "Український серпанок",
+      "english": {
+        "title": "Ukrainian serpanok",
+        "author": "Tamara Vasylenko"
+      },
+      "author": "Тамара Василенко",
+      "year": null,
+      "url": "https://pyrohiv.com/upload/product/1753833600/file_6889c22711a71.pdf",
+      "supports": {
+        "en": "How serpanok was woven in Krupove, the red stripe with its shapes, the wedding and the christening",
+        "uk": "Як ткали серпанок у Круповому, червона смуга та її фігури, весілля і хрестини"
+      }
+    },
+    {
+      "id": "lokshuk",
+      "kind": "Article",
+      "title": "Художні серпанкові тканини у спеціальній літературі як предмет наукового пошуку",
+      "english": {
+        "title": "Artistic serpanok fabrics in specialist literature as a subject of research",
+        "author": "Iryna Lokshuk"
+      },
+      "author": "Ірина Локшук",
+      "year": 2024,
+      "url": "https://www.aphn-journal.in.ua/archive/77_2024/part_2/22.pdf",
+      "supports": {
+        "en": "Diamonds, rosettes, waves and the slanting cross; the namitka at a wedding",
+        "uk": "Ромби, розети, хвилясті лінії та косий хрест; намітка на весіллі"
+      }
+    },
+    {
+      "id": "ministry",
+      "kind": "Article",
+      "title": "Традиція серпанкового ткацтва відтепер у Національному переліку елементів нематеріальної культурної спадщини України",
+      "english": {
+        "title": "The serpanok weaving tradition is now on the National List of Intangible Cultural Heritage of Ukraine"
+      },
+      "author": null,
+      "year": 2026,
+      "url": "https://mincult.gov.ua/news/tradycziya-serpankovogo-tkacztva-vidteper-u-naczionalnomu-pereliku-elementiv-nematerialnoyi-kulturnoyi-spadshhyny-ukrayiny/",
+      "supports": {
+        "en": "The tradition on the National List",
+        "uk": "Традиція в Національному переліку"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Крупове",
+      "english": {
+        "title": "Krupove"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D1%83%D0%BF%D0%BE%D0%B2%D0%B5",
+      "supports": {
+        "en": "The village and its location",
+        "uk": "Село та його розташування"
+      }
+    }
+  ]
+}

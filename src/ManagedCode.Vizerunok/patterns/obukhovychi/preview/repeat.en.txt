@@ -1,0 +1,26 @@
+“Lviv” · Blankets of Obukhovychi
+Historical pattern · Obukhovychi, Vyshhorod district, Kyiv oblast
+The tradition was written down in 1936.
+
+Mariia Posobchuk was born in Obukhovychi. She learned to weave from her parents at the age of twelve. After the diploma in Kyiv her weaving won another one at the World Exhibition in Paris. Hanna Veres and her mother Mariia Posobchuk opened a weaving workshop in the village. Fourteen to sixteen women worked there. A museum of weaving opened in Obukhovychi. Obukhovychi weaving was added to the National List of Intangible Cultural Heritage of Ukraine.
+The weaver passes small balls of coloured thread through the warp by hand. That is how one stripe can hold several colours.
+
+You chose the school. The name determines the details of the design.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+Shyby (window panes). Windows with four panes each. Red and black frames take turns.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f3e9d2, the main colours are #b0261f and #231f20, with #d59524 for accents and #2d5c86 for outlines.
+Traditional palette · Red leads, with black and white beside it. Yellow, blue and green appear now and then. We chose red, black, yellow and blue on a linen ground.
+Colour check in five views passed. Minimum contrast 4.77∶1, minimum OKLab distance 0.174.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school obukhovychi --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://mincult.gov.ua/news/obukhovytske-tkatstvo-novyy-element-natsionalnoho-pereliku-nematerialnoi-kulturnoi-spadshchyny-ukrainy/
+https://lib.kherson.ua/tkatstvo-ta-kilimarstvo.htm
+https://bigkyiv.com.ua/narodne-remeslo-z-kyyivshhyny-popovnylo-naczionalnyj-perelik-nematerialnoyi-kulturnoyi-spadshhyny-ukrayiny/
+https://esu.com.ua/article-885651
+https://esu.com.ua/article-75133

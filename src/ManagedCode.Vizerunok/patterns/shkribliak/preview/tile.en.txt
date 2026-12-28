@@ -1,0 +1,27 @@
+“Lviv” · Shkribliak family carving
+Historical pattern · Yavoriv, Kosiv district, Ivano-Frankivsk oblast
+
+Yurii Shkribliak carved a bottle from maple wood. It is dated 1870 and kept in the National Museum in Lviv. Yurii’s carving was shown at the world exhibition in Vienna. Yurii decorated a box with carving, metal wire and studs. It is now in a museum in Kyiv. His sons Vasyl and Mykola received gold medals at an exhibition in Lviv. On Mykola’s plate of 1909, wood, beads and metal join the carving. Marko Mehedyniuk from the village of Richka was the first Hutsul carver to make patterns of beads. So wrote Volodymyr Shukhevych.
+The pattern is cut shallowly into smooth wood. Horn, wire and beads are set into the cuts. Mykola cut the ground deeper and pricked it closely with a nail, and this ground was called “tsokanka”.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Kucheri (curls). Metal wire is rolled into curls. A braided band with nails runs above and below them.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #b9803f, the main colours are #fff8e6 and #f6c44c, with #a6d6e8 for accents and #34160a for outlines.
+Lightness adjusted for visibility #fff4da → #fff8e6.
+Traditional palette · The natural colour of the wood. Pear runs from golden to dark brown, plum is brown and maple is white. The beads are white and light blue.
+Colour check in five views passed. Minimum contrast 3.01∶1, minimum OKLab distance 0.138.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school shkribliak --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nz.lviv.ua/archiv/2018-5/12.pdf
+https://lib-repo.pnu.edu.ua/bitstream/123456789/25212/1/korpaniuk_dysert_09_03_26-pravka_compressed-1.pdf
+https://nz.lviv.ua/archiv/2020-1/12.pdf
+http://www.mdmu.com.ua/en/portfolio-item/artistic-tree/
+https://www.encyclopediaofukraine.com/pages%5CS%5CH%5CShkribliak.htm
+https://spadok.org.ua/gutsulschyna/rizbyarstvo-gutsulschyny

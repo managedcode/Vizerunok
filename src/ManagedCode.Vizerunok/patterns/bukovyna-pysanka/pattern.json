@@ -1,0 +1,299 @@
+{
+  "key": "bukovyna-pysanka",
+  "order": 37,
+  "title": {
+    "en": "Bukovyna pysanky",
+    "uk": "Буковинські писанки",
+    "sources": [
+      "study",
+      "centre"
+    ]
+  },
+  "label": {
+    "en": "Bukovyna pysanky",
+    "uk": "Буковинські писанки",
+    "sources": [
+      "study",
+      "centre"
+    ]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": [
+      "study",
+      "centre"
+    ]
+  },
+  "region": {
+    "en": "Bukovyna",
+    "uk": "Буковина",
+    "sources": [
+      "study",
+      "centre"
+    ]
+  },
+  "oblast": {
+    "en": "Chernivtsi",
+    "uk": "Чернівецька",
+    "sources": [
+      "study",
+      "centre"
+    ]
+  },
+  "place": {
+    "en": "Foothill villages near Vyzhnytsia, among them Chornohuzy, Myhove and Vyzhenka",
+    "uk": "Підгірські села біля Вижниці, серед них Чорногузи, Мигове й Виженка",
+    "sources": [
+      "study"
+    ]
+  },
+  "lat": 48.27,
+  "lon": 25.23,
+  "description": {
+    "en": "White and orange lines run over a dark burgundy egg. There are curling waves, little churches, rakes, hare’s ears and pots with flowers.",
+    "uk": "По темно-бордовому яйцю біжать білі й помаранчеві лінії. Тут є хвилясті завитки, церковці, грабельки, заячі вушка й вазони з квітами.",
+    "sources": [
+      "centre",
+      "study"
+    ]
+  },
+  "history": [
+    {
+      "year": 1913,
+      "en": "The museum in Lviv keeps an egg from Bukovyna with a running wave. The wave is called “bezkonechnyk”, the endless one.",
+      "uk": "У львівському музеї є буковинська писанка з хвилею, що біжить по колу. Таку хвилю називають безконечником.",
+      "sources": [
+        "study"
+      ]
+    },
+    {
+      "year": 1913,
+      "en": "Another egg of the same year comes from Myhove near Vyzhnytsia. It has large and small rhombs filled with a net.",
+      "uk": "Ще одна писанка того самого року походить із Мигового біля Вижниці. На ній великі й малі ромби з сіткою.",
+      "sources": [
+        "study"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Old eggs from Barbivtsi and other villages show a pot with flowers and winding branches. The picture opens slowly as the egg turns.",
+      "uk": "На давніх писанках із Барбівців та інших сіл є вазон із квітами й звивистими гілками. Малюнок розкривається поступово, коли яйце обертаєш.",
+      "sources": [
+        "study"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Many patterns have homely names, such as little rakes, ladders, combs, hare’s ears, little churches and bells.",
+      "uk": "Багато візерунків мають домашні назви. Це грабельки, драбинки, гребінці, заячі вушка, церковці й дзвінички.",
+      "sources": [
+        "centre"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Lines are drawn on the egg with melted wax, then the egg goes into dye. Wax keeps the colour below it, so the work goes from light dyes to dark ones.",
+    "uk": "Розтопленим воском пишуть лінії на яйці, потім занурюють його у фарбу. Віск береже колір під собою, тому йдуть від світлих фарб до темних.",
+    "sources": [
+      "unesco",
+      "wiki"
+    ]
+  },
+  "usage": {
+    "en": "They are Easter eggs. Bands often divide the egg into fields, and each field gets its own sign.",
+    "uk": "Це великодні писанки. Пояски часто ділять яйце на поля, і в кожному полі свій знак.",
+    "sources": [
+      "unesco",
+      "centre",
+      "islands"
+    ]
+  },
+  "colors": {
+    "en": "The ground is mostly burgundy, brown, black or red. The lines are white, yellow, orange and green, with a little blue.",
+    "uk": "Тло переважно бордове, брунатне, чорне або червоне. Лінії білі, жовті, помаранчеві й зелені, зрідка трохи синього.",
+    "sources": [
+      "centre",
+      "museum"
+    ]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#54161d",
+      "main": "#f8ebcb",
+      "second": "#e58a2c",
+      "accent": "#7a9a45",
+      "line": "#5e93ad"
+    },
+    {
+      "ground": "#1b1412",
+      "main": "#f8ebcb",
+      "second": "#e2a033",
+      "accent": "#6f9440",
+      "line": "#b8432a"
+    }
+  ],
+  "schemeSources": [
+    "study",
+    "islands"
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      5,
+      2,
+      4
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        5,
+        2
+      ],
+      "Bands": [
+        0,
+        1
+      ],
+      "Repeat": [
+        3,
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1913,
+      "en": "The museum in Lviv dates the Bukovyna egg with the endless wave, no. EP 54659, to 1913.",
+      "uk": "Львівський музей датує буковинську писанку «безконечник» за номером ЕП 54659 1913 роком.",
+      "sources": [
+        "study"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+      "english": {
+        "title": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration",
+        "author": "Halyna Ivashkiv"
+      },
+      "author": "Галина Івашків",
+      "year": 2024,
+      "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf#page=22",
+      "supports": {
+        "en": "The Bukovyna egg of 1913 (fig. 27) and the rakes from Vyzhenka on p. 22 of the file, the Myhove egg on p. 20, pots with flowers on p. 26",
+        "uk": "Буковинська писанка 1913 року (іл. 27) і граблі з Виженки на сторінці 22 файлу, писанка з Мигового на сторінці 20, вазони на сторінці 26"
+      }
+    },
+    {
+      "id": "centre",
+      "kind": "Article",
+      "title": "Регіональні особливості знаків-символів буковинських писанок",
+      "english": {
+        "title": "Regional features of the signs on Bukovyna pysanky",
+        "author": "Bukovynian Centre of Culture and Art"
+      },
+      "author": "Буковинський центр культури і мистецтва",
+      "year": 2021,
+      "url": "https://bukcentre.cv.ua/index.php/myttsi-bukovyny/5228-regional-ni-osoblivosti-znakiv-simvoliv-bukovins-kikh-pisanok-tvorcha-manera-voskovogo-rozpisu-vasilya-bezhenarya.html",
+      "supports": {
+        "en": "Names of the patterns and the colours",
+        "uk": "Назви візерунків і кольори"
+      }
+    },
+    {
+      "id": "museum",
+      "kind": "Museum",
+      "title": "Писанка, Буковина, НДФ-4390. Музей Івана Гончара",
+      "english": {
+        "title": "Pysanka, Bukovyna, NDF-4390. Ivan Honchar Museum"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/3019",
+      "supports": {
+        "en": "White, orange and green lines on burgundy, eight-pointed stars at the ends",
+        "uk": "Білі, помаранчеві й зелені лінії на бордовому, восьмикутні зірки на кінцях"
+      }
+    },
+    {
+      "id": "islands",
+      "kind": "Website",
+      "title": "Bukovynian Pysanky",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Bukovyna/Pysanky.html",
+      "supports": {
+        "en": "Crosslets of small squares, slanting bands, dark red grounds",
+        "uk": "Хрещики з малих квадратиків, скісні пояски, темно-червоне тло"
+      }
+    },
+    {
+      "id": "churches",
+      "kind": "Website",
+      "title": "Roztoky Churches",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Bukovyna/Roztoky/Pages/Churches.html",
+      "supports": {
+        "en": "Kinds of churches and bell towers on Bukovyna eggs",
+        "uk": "Які церковці та дзвіниці пишуть на буковинських писанках"
+      }
+    },
+    {
+      "id": "news",
+      "kind": "Article",
+      "title": "«Не я вибрала писанку, а вона мене»: буковинські писанкарки про великодній символ",
+      "english": {
+        "title": "“I did not choose the pysanka, it chose me”: Bukovyna egg painters on the Easter symbol",
+        "author": "Kateryna Kovalova"
+      },
+      "author": "Катерина Ковальова",
+      "year": 2026,
+      "url": "https://molbuk.ua/chernivtsi_news/355247-ne-ia-vybrala-pysanku-a-vona-mene-bukovynski-pysankarky-pro-velykodnii-symvol.html",
+      "supports": {
+        "en": "The circle with curls called “kozhushok”, waves and rakes",
+        "uk": "Кружальце із завитками, яке звуть кожушком, безконечник і грабельки"
+      }
+    },
+    {
+      "id": "unesco",
+      "kind": "Register",
+      "title": "Pysanka, Ukrainian tradition and art of decorating eggs",
+      "author": "UNESCO",
+      "year": 2024,
+      "url": "https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134",
+      "supports": {
+        "en": "Wax and dye technique, heritage listing of 2024",
+        "uk": "Віск і фарби, внесення до переліку спадщини 2024 року"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Писанка",
+      "english": {
+        "title": "Pysanka"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading, how a pysanka is made",
+        "uk": "Для додаткового читання, як пишуть писанку"
+      }
+    }
+  ]
+}

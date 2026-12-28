@@ -1,0 +1,29 @@
+“Lviv” · Topelik
+Historical pattern · Bakhchysarai, Crimea
+
+Jewellers have worked in Bakhchysarai and Karasubazar, now Bilohirsk, since the Middle Ages. Bakhchysarai masters made especially rich topeliks. The topeliks in the Kyiv museum were made between 1875 and 1920.
+Thin silver wire was twisted, bent into petals and curls and soldered together. This is filigree. Tiny silver balls were added for sparkle, and some parts were gilded. Several openwork layers make the flowers stand out.
+
+You chose the school. The name determines the details of the design.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Temple plates. Drop-shaped plates with a flower in the middle and a row of little rings along the edge. Small leaves stand between them.
+Rose. Open roses in silver and gilt take turns. Crosses of four leaves stand between them.
+Poplar leaves. Two silver stems climb side by side, with poplar leaves, small flowers and curls.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #5a1b1b, the main colours are #efe9da and #dba53b, with #d7cca9 for accents and #af8f53 for outlines.
+Lightness adjusted for visibility #fff3cf → #d7cca9, #b8985c → #af8f53.
+Traditional palette · Silver, gilded silver and the dark red velvet of the fez.
+Colour check in five views passed. Minimum contrast 10.10∶1, minimum OKLab distance 0.086.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school topelik --scheme repeat --grid 3 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://kyiv.ua.museum-digital.org/object/12863
+https://nmiu.org/exhibits/treasury/decorativ-ugitkove/564
+https://kyiv.ua.museum-digital.org/object/12841
+https://kyiv.ua.museum-digital.org/object/12852
+https://goldenukr.com.ua/ffiles/conferentsii/2014_zbirnyk-miku/15_starchenko_2014.pdf
+https://nz.lviv.ua/archiv/2014-5/13.pdf

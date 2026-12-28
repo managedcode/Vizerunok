@@ -1,0 +1,271 @@
+{
+  "key": "skrynia-pereiaslav",
+  "title": {
+    "en": "Pereiaslav painted chest",
+    "uk": "Переяславська мальована скриня",
+    "sources": [
+      "reserve"
+    ]
+  },
+  "label": {
+    "en": "Pereiaslav chest",
+    "uk": "Переяславська скриня",
+    "sources": [
+      "reserve"
+    ]
+  },
+  "craft": {
+    "en": "Painting",
+    "uk": "Розпис",
+    "sources": [
+      "reserve"
+    ]
+  },
+  "region": {
+    "en": "Middle Dnipro region",
+    "uk": "Середня Наддніпрянщина",
+    "sources": [
+      "honchar"
+    ]
+  },
+  "oblast": {
+    "en": "Kyiv",
+    "uk": "Київська",
+    "sources": [
+      "reserve",
+      "honchar"
+    ]
+  },
+  "place": {
+    "en": "Pereiaslav, Voronkiv, Divychky and Mazinky, Kyiv oblast",
+    "uk": "Переяслав, Вороньків, Дівички й Мазінки, Київська область",
+    "sources": [
+      "reserve",
+      "orel",
+      "box",
+      "honchar"
+    ]
+  },
+  "lat": 50.07,
+  "lon": 31.45,
+  "description": {
+    "en": "Paired bouquets in jugs stand on a dark green ground. Orange and red flowers look like roses and dog roses, touched with white.",
+    "uk": "На темно-зеленому тлі стоять парні букети в глечиках. Помаранчеві й червоні квіти схожі на ружі та шипшину, на них лежать білі мазки.",
+    "sources": [
+      "reserve"
+    ]
+  },
+  "history": [
+    {
+      "year": 1850,
+      "en": "The two oldest chests in the Pereiaslav museum are dated to the first half of the 19th century. One has a wreath with dog roses, the other a tree of life with a large dark red flower.",
+      "uk": "Дві найдавніші скрині переяславського музею датують першою половиною ХІХ століття. На одній вінок із шипшиною, на другій дерево життя з великою темно-червоною квіткою.",
+      "sources": [
+        "reserve"
+      ]
+    },
+    {
+      "year": 1900,
+      "en": "A small 19th-century chest from Voronkiv has a dark blue ground. A vase with a ribbon and two animals are painted on it.",
+      "uk": "Скринька ХІХ століття з Воронькова має темно-синє тло. На ній намальовано вазу зі стрічкою і двох звірів.",
+      "sources": [
+        "orel"
+      ]
+    },
+    {
+      "year": 1900,
+      "en": "A chest of the late 19th century, painted with plants, was found in Mazinky.",
+      "uk": "У Мазінках знайшли скриню кінця ХІХ століття, розмальовану рослинним орнаментом.",
+      "sources": [
+        "honchar"
+      ]
+    },
+    {
+      "year": 1915,
+      "en": "A chest from Divychky is dated to about 1901–1915. It is green, with flowers in oil paint and iron along its edges.",
+      "uk": "Скриню з Дівичок датують приблизно 1901–1915 роками. Вона зелена, квіти намальовано олійною фарбою, а краї оббито залізом.",
+      "sources": [
+        "box"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The museum in Pereiaslav has 61 chests. Local makers built more than half of them.",
+      "uk": "У музеї Переяслава 61 скриня. Понад половину з них зробили місцеві майстри.",
+      "sources": [
+        "reserve"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Ukrainian chest painters began with the brightest flowers and made no preliminary drawing. They filled the empty places with smaller flowers. On the green chest from Divychky the flowers are in oil paint.",
+    "uk": "Українські малярі починали з найяскравіших квітів і не робили попереднього рисунка. Порожні місця заповнювали меншими квітами. На зелену скриню з Дівичок квіти клали олійною фарбою.",
+    "sources": [
+      "study",
+      "box"
+    ]
+  },
+  "usage": {
+    "en": "The chest held a girl’s dowry. At the wedding it was carried in state to the groom’s house. Flowers covered its front.",
+    "uk": "У скрині лежав посаг дівчини. На весіллі її урочисто перевозили до хати молодого. Квітами вкривали передню стінку.",
+    "sources": [
+      "orel",
+      "study",
+      "box"
+    ]
+  },
+  "colors": {
+    "en": "Mostly a dark green ground with orange and red flowers touched with white. Some chests have a brown or blue ground.",
+    "uk": "Переважно темно-зелене тло, помаранчеві й червоні квіти з білими мазками. Є також скрині з коричневим і синім тлом.",
+    "sources": [
+      "reserve",
+      "orel"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#17302a",
+      "main": "#f4e6c4",
+      "second": "#df8a2e",
+      "accent": "#b5301f",
+      "line": "#6f8f4a"
+    },
+    {
+      "ground": "#1c2f4c",
+      "main": "#f4e6c4",
+      "second": "#df8a2e",
+      "accent": "#c23a22",
+      "line": "#7d9c54"
+    }
+  ],
+  "schemeSources": [
+    "reserve",
+    "box"
+  ],
+  "schemes": [
+    "Axis",
+    "Medallion",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0,
+      1,
+      2
+    ],
+    "side": true,
+    "focus": {
+      "Medallion": [
+        0,
+        2
+      ],
+      "Axis": [
+        2,
+        1
+      ],
+      "Bands": [
+        3,
+        1
+      ],
+      "Repeat": [
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "wood",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1850,
+      "en": "Chests SE-1870 and 4705 in the Pereiaslav museum are dated to the first half of the 19th century.",
+      "uk": "Скрині СЕ-1870 і 4705 з музею в Переяславі датують першою половиною ХІХ століття.",
+      "sources": [
+        "reserve"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "reserve",
+      "kind": "Article",
+      "title": "Колекція скринь Переяслав-Хмельницького державного історико-культурного заповідника",
+      "english": {
+        "title": "The Chest Collection of the Pereiaslav-Khmelnytskyi State Historical and Cultural Reserve"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://perejaslav.org.ua/biblioteka/kolekciya-skrin-pereyaslav-hmelnickogo-zapovidnika.html",
+      "supports": {
+        "en": "A survey of the museum’s 61 chests. Chests SE-1870 and 4705, their colours, flowers and date",
+        "uk": "Огляд 61 скрині музею. Скрині СЕ-1870 і 4705, їхні кольори, квіти й дата"
+      }
+    },
+    {
+      "id": "orel",
+      "kind": "Book",
+      "title": "Мальоване дерево в Україні",
+      "english": {
+        "title": "Painted Wood in Ukraine",
+        "author": "Lidiia Orel"
+      },
+      "author": "Лідія Орел",
+      "year": 2003,
+      "url": "https://etnoua.info/novyny/malovane-derevo-v-ukrajini-lidija-orel-2003/",
+      "supports": {
+        "en": "The small chest from Voronkiv, illustration 43. The dowry and the carrying of the chest at a wedding",
+        "uk": "Скринька з Воронькова, ілюстрація 43. Посаг і перевезення скрині на весіллі"
+      }
+    },
+    {
+      "id": "honchar",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · КН-19050",
+      "english": {
+        "title": "Ivan Honchar Museum, KN-19050"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2323",
+      "supports": {
+        "en": "A painted chest of the late 19th century from Mazinky",
+        "uk": "Мальована скриня кінця ХІХ століття з Мазінок"
+      }
+    },
+    {
+      "id": "box",
+      "kind": "Museum",
+      "title": "Скриня мальована КВС2011",
+      "english": {
+        "title": "Painted Chest KVS2011"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/1547",
+      "supports": {
+        "en": "A chest from Divychky, about 1901–1915",
+        "uk": "Скриня з Дівичок, приблизно 1901–1915 роки"
+      }
+    },
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Українські скрині",
+      "english": {
+        "title": "Ukrainian Chests",
+        "author": "Yakiv Ryzhenko"
+      },
+      "author": "Яків Риженко",
+      "year": 2016,
+      "url": "https://nte.etnolog.org.ua/uploads/2016/5/publications/73.pdf",
+      "supports": {
+        "en": "How chests were painted without a preliminary drawing. The chest at a wedding",
+        "uk": "Як малювали скрині без попереднього рисунка. Скриня на весіллі"
+      }
+    }
+  ]
+}

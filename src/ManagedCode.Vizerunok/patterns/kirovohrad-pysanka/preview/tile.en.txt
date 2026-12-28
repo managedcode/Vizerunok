@@ -1,0 +1,25 @@
+“Lviv” · Pysanky from around Kropyvnytskyi
+Historical pattern · Villages of Inhulo-Kamianka, Makarykha, Hubivka and Vilshanka
+
+Volodymyr Yastrebov taught at the real school in Yelysavethrad, now Kropyvnytskyi. That year he and his pupils began to gather village eggs. The school had 435 eggs, and 195 of them came from Yelysavethrad county. Kulzhynskyi’s printed catalogue described 58 eggs from what is now Kirovohrad oblast. It gave village names and drew 17 of the eggs. One egg from Yastrebov’s collection is still kept in the Poltava museum. It comes from Vilshanka, where Bulgarian settlers lived.
+Lines are drawn with hot wax, then the egg goes into dye. The wax keeps the colour below it, so the work goes from light dyes to dark ones.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Unfinished rose. A star with eight points, and only half of every ray is filled. The old name means that the flower is not complete. The egg comes from Inhulo-Kamianka.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #1b1613, the main colours are #f3d88f and #c5341f, with #e58f22 for accents and #7f9c45 for outlines.
+Traditional palette · The ground is mostly black, sometimes red. The figures are red, yellow and green.
+Colour check in five views passed. Minimum contrast 12.34∶1, minimum OKLab distance 0.166.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kirovohrad-pysanka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://dspace.kntu.kr.ua/server/api/core/bitstreams/d84a4c26-24ef-46d7-bb40-b55f2a81a66f/content
+https://kokm.kr.ua/2023/12/14/%D0%B2%D1%96%D0%B4-%D0%BA%D0%BE%D0%BB%D0%B5%D0%BA%D1%86%D1%96%D1%97-%D0%B7-%D1%80%D0%B5%D0%B0%D0%BB%D0%BA%D0%B8-%D0%B4%D0%BE-%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%BE%D1%97-%D1%96%D0%BD%D1%81/
+https://pysanky.info/Ukr_Books/Kulzhynsky.html
+https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0

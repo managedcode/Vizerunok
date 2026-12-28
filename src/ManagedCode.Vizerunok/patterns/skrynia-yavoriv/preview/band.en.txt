@@ -1,0 +1,27 @@
+“Lviv” · Yavoriv painted chest
+Historical pattern · Yavoriv and villages around it, including Staryi Yar, Lviv oblast
+
+People in and around Yavoriv have painted wood since the end of the 18th century. Chests were among the earliest painted things. Vases of flowers prevailed in the second half of the 19th century. The flowers grew from a pot or from a half circle. The museum in Lubaczów keeps a Yavoriv chest from the turn of the 20th century. It has two square fields with flowers in pots. A chest from Staryi Yar is dated to about 1901–1915. It has circles, squares, roses, branches, paisley shapes and wreaths. A younger chest in Lubaczów dates from the 1920s or 1930s. A wreath has taken the place of the vase. About thirty families made chests in Yavoriv itself.
+Chests were built from pine and linden boards. The side walls were scratched with a wooden comb, which left waves in the paint. The finished painting was coated with thin glue and, later, with varnish.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Kachechky (little ducks). Drops with a bent tip hang from a wavy branch. Slanting strokes fill them and white dots surround them.
+Fliandruvannia (combing). Waves left by a comb run side by side in wide stripes. Ruzhas and stars stand between them.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #1f4e36, the main colours are #f8efd9 and #e6b63e, with #c7412d for accents and #4f170f for outlines.
+Lightness adjusted for visibility #c03a27 → #c7412d, #5b2219 → #4f170f.
+Traditional palette · Dark green windows outlined in white, cherry-brown edges, yellow and red flowers, white dots.
+Colour check in five views passed. Minimum contrast 7.86∶1, minimum OKLab distance 0.085.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school skrynia-yavoriv --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nz.lviv.ua/archiv/2018-2/29.pdf
+https://etnoua.info/novyny/malovane-derevo-v-ukrajini-lidija-orel-2003/
+https://muzeumkresow.eu/dwie-skrzynie-dwa-pokolenia-jaworowskie-skrzynie-wianne-z-kolekcji-muzeum-kresow-w-lubaczowie/
+https://kyiv.ua.museum-digital.org/object/2446
+https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727

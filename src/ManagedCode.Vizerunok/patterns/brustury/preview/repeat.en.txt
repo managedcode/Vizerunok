@@ -1,0 +1,26 @@
+“Lviv” · Brustury brass
+Historical pattern · Brustury, Kosiv district, Ivano-Frankivsk oblast
+
+Sticks and small axes dated 1834 and 1840 are attributed to Lukyn Dutchak of Brustury, the first brass master known by name. Lukyn’s son Nykora and grandson Dmytro carried the craft on. Dmytro added plants to the geometric patterns. At the turn of the twentieth century more than fifteen masters worked in Brustury, and each had pupils.
+A master pressed a wooden model into clay, poured in melted metal, then polished the piece. The pattern was chased and engraved, and small rings were drilled with a special tool.
+
+You chose the school. The name determines the details of the design.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Flowering branch. A thin stem winds upward with a flower in every bend. Teeth and small rings line both sides.
+Ilchete pysmo (lattice). Diamonds cut into a fine lattice alternate with plain ones. The plain ones hold kolachyky, small double rings.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #d9b352, the main colours are #2b1b12 and #93691f, with #fff4c9 for accents and #5c3517 for outlines.
+Traditional palette · Yellow brass and copper, from the later nineteenth century also silvery nickel silver.
+Colour check in five views passed. Minimum contrast 7.92∶1, minimum OKLab distance 0.184.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school brustury --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nz.lviv.ua/archiv/2018-5/13.pdf#page=5
+https://gig.kosiv.biz/10272/
+https://esu.com.ua/article-69400
+https://www.encyclopediaofukraine.com/pages%5CD%5CU%5CDudchak.htm
+https://esu.com.ua/article-36361

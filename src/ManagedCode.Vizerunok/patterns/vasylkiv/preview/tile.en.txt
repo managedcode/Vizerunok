@@ -1,0 +1,25 @@
+“Lviv” · Vasylkiv majolica
+Historical pattern · Vasylkiv, Kyiv oblast
+
+At the turn of the 20th century there were up to 150 potters around the town, as the master Serhii Denysenko told. Bowls were painted the most. A factory grew out of the potters’ workshop “Keramik”, which had opened in 1928. Its majolica was sold in more than thirty countries. The factory had closed in 2000. Four years later work began again.
+The master trails the outline with coloured clay from a small horn and then fills it in. The piece is covered with a clear glaze and fired again. Wet stripes are also pulled into a marbled pattern.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Five leafy twigs turn from the centre of the bowl like a whirl. A white band with a wavy line runs around the edge.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #28503c, the main colours are #fbf0d6 and #ecb84c, with #e58a4a for accents and #2a150c for outlines.
+Traditional palette · Brown, green and yellow glazes, white and brick red clay. Here the ground is dark green. Older bowls were red or white, and we have such variants too. We chose the shades for the screen.
+Colour check in five views passed. Minimum contrast 7.60∶1, minimum OKLab distance 0.093.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school vasylkiv --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://esu.com.ua/article-32383
+https://www.pyrohiv.com/upload/product/1719964800/file_6684f938d5140.pdf
+https://honchar.org.ua/en/collections/detail/2304
+https://honchar.org.ua/en/collections/detail/1866
+https://aphn-journal.in.ua/archive/86_2025/part_3/27.pdf

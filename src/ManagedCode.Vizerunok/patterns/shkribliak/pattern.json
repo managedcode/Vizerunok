@@ -1,0 +1,289 @@
+{
+  "key": "shkribliak",
+  "title": {
+    "en": "Shkribliak family carving",
+    "uk": "Різьба родини Шкрібляків",
+    "sources": [
+      "molyn",
+      "thesis"
+    ]
+  },
+  "label": {
+    "en": "Shkribliaks",
+    "uk": "Шкрібляки",
+    "sources": [
+      "molyn"
+    ]
+  },
+  "craft": {
+    "en": "Carving",
+    "uk": "Різьблення",
+    "sources": [
+      "molyn"
+    ]
+  },
+  "region": {
+    "en": "Hutsul region",
+    "uk": "Гуцульщина",
+    "sources": [
+      "molyn"
+    ]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": [
+      "plate"
+    ]
+  },
+  "place": {
+    "en": "Yavoriv, Kosiv district, Ivano-Frankivsk oblast",
+    "uk": "Яворів, Косівський район, Івано-Франківська область",
+    "sources": [
+      "molyn",
+      "plate"
+    ]
+  },
+  "lat": 48.22,
+  "lon": 25.02,
+  "description": {
+    "en": "Rows of teeth, ears of grain and zigzags surround a round rosette. Metal nails, discs of horn, and white and light blue beads shine between them.",
+    "uk": "Зубці, колоски й кривульки рядами оточують круглу розету. Між ними блищать металеві цвяшки, кружальця рогу, білі та блакитні намистинки.",
+    "sources": [
+      "molyn",
+      "thesis"
+    ]
+  },
+  "history": [
+    {
+      "year": 1870,
+      "en": "Yurii Shkribliak carved a bottle from maple wood. It is dated 1870 and kept in the National Museum in Lviv.",
+      "uk": "Юрій Шкрібляк вирізьбив із явора пляшку. Її датовано 1870 роком, вона зберігається в Національному музеї у Львові.",
+      "sources": [
+        "thesis"
+      ]
+    },
+    {
+      "year": 1873,
+      "en": "Yurii’s carving was shown at the world exhibition in Vienna.",
+      "uk": "Різьбу Юрія показали на всесвітній виставці у Відні.",
+      "sources": [
+        "molyn"
+      ]
+    },
+    {
+      "year": 1880,
+      "en": "Yurii decorated a box with carving, metal wire and studs. It is now in a museum in Kyiv.",
+      "uk": "Юрій оздобив скриньку різьбою, металевим дротом і цятками. Тепер вона в київському музеї.",
+      "sources": [
+        "molyn"
+      ]
+    },
+    {
+      "year": 1905,
+      "en": "His sons Vasyl and Mykola received gold medals at an exhibition in Lviv.",
+      "uk": "Його сини Василь і Микола отримали золоті медалі на виставці у Львові.",
+      "sources": [
+        "molyn"
+      ]
+    },
+    {
+      "year": 1909,
+      "en": "On Mykola’s plate of 1909, wood, beads and metal join the carving.",
+      "uk": "На тарілці Миколи 1909 року різьбу доповнюють дерево, бісер і метал.",
+      "sources": [
+        "thesis"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Marko Mehedyniuk from the village of Richka was the first Hutsul carver to make patterns of beads. So wrote Volodymyr Shukhevych.",
+      "uk": "Візерунки з бісеру на Гуцульщині першим почав робити Марко Мегединюк із села Річка. Так писав Володимир Шухевич.",
+      "sources": [
+        "inlay"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The pattern is cut shallowly into smooth wood. Horn, wire and beads are set into the cuts. Mykola cut the ground deeper and pricked it closely with a nail, and this ground was called “tsokanka”.",
+    "uk": "Узор неглибоко вирізують на гладкому дереві. У вирізи вставляють ріг, дріт і намистинки. Микола вибирав тло глибше й густо наколював його цвяшком, таке тло звали «цьоканкою».",
+    "sources": [
+      "molyn",
+      "thesis",
+      "inlay"
+    ]
+  },
+  "usage": {
+    "en": "Carving covered plates, small barrels, boxes, bottles and cups. On plates the pattern runs in rings from the centre to the rim.",
+    "uk": "Різьбою вкривали тарілки, барильця, скриньки, пляшки й чарки. На тарілках узор іде колами від середини до краю.",
+    "sources": [
+      "molyn",
+      "thesis"
+    ]
+  },
+  "colors": {
+    "en": "The natural colour of the wood. Pear runs from golden to dark brown, plum is brown and maple is white. The beads are white and light blue.",
+    "uk": "Природний колір дерева. Груша буває від золотистої до темно-коричневої, слива коричнева, явір білий. Намистинки білі й блакитні.",
+    "sources": [
+      "wood",
+      "thesis"
+    ]
+  },
+  "pen": "carve",
+  "palettes": [
+    {
+      "ground": "#83491f",
+      "main": "#f3e2ba",
+      "second": "#e0aa3e",
+      "accent": "#8ec6d6",
+      "line": "#2d150a"
+    },
+    {
+      "ground": "#b9803f",
+      "main": "#fff4da",
+      "second": "#f6c44c",
+      "accent": "#a6d6e8",
+      "line": "#34160a"
+    }
+  ],
+  "schemeSources": [
+    "molyn",
+    "thesis"
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat",
+    "Medallion"
+  ],
+  "layout": {
+    "central": [
+      0,
+      4
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0,
+        4
+      ],
+      "Medallion": [
+        4,
+        0
+      ],
+      "Bands": [
+        1,
+        5,
+        3
+      ],
+      "Repeat": [
+        2
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "wood",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1870,
+      "en": "A maple-wood bottle by Yurii Shkribliak in the National Museum in Lviv is dated 1870.",
+      "uk": "Пляшка Юрія Шкрібляка з явора, Національний музей у Львові, датована 1870 роком.",
+      "sources": [
+        "thesis"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "molyn",
+      "kind": "Article",
+      "title": "Мистецькі твори різьбярів династії Шкрібляків на виставках Галичини",
+      "english": {
+        "title": "Works by the Shkribliak Dynasty of Carvers at the Exhibitions of Galicia",
+        "author": "Valentyna Molyn"
+      },
+      "author": "Валентина Молинь",
+      "year": 2018,
+      "url": "https://nz.lviv.ua/archiv/2018-5/12.pdf",
+      "supports": {
+        "en": "Names of motifs, exhibitions of 1873–1905, the box of 1880, plates, small barrels and bottles",
+        "uk": "Назви мотивів, виставки 1873–1905 років, скринька 1880 року, тарілки, барильця та пляшки"
+      }
+    },
+    {
+      "id": "thesis",
+      "kind": "Article",
+      "title": "Культурна діяльність родини Шкрібляків–Корпанюків у контексті мистецького життя Західної України другої половини ХІХ–початку ХХІ століття",
+      "english": {
+        "title": "Cultural Activity of the Shkribliak and Korpaniuk Family in the Artistic Life of Western Ukraine, Late 19th to Early 21st Century",
+        "author": "Yurii Korpaniuk"
+      },
+      "author": "Юрій Корпанюк",
+      "year": 2026,
+      "url": "https://lib-repo.pnu.edu.ua/bitstream/123456789/25212/1/korpaniuk_dysert_09_03_26-pravka_compressed-1.pdf",
+      "supports": {
+        "en": "Pages 88–104: motifs, the punched ground and beads. Pages 205–207: a plate, a sugar bowl of 1880 and a bottle of 1870",
+        "uk": "Сторінки 88–104: мотиви, цьоканка й бісер. Сторінки 205–207: тарілка, цукорниця 1880 року та пляшка 1870 року"
+      }
+    },
+    {
+      "id": "inlay",
+      "kind": "Article",
+      "title": "Річківські майстри інкрустації дерев’яних виробів. Продовження традиції і формалізм народного мистецтва",
+      "english": {
+        "title": "The Richka Masters of Inlay on Wood: Continued Tradition and Formalism in Folk Art",
+        "author": "Bohdana Chikh-Knysh"
+      },
+      "author": "Богдана Чіх-Книш",
+      "year": 2020,
+      "url": "https://nz.lviv.ua/archiv/2020-1/12.pdf",
+      "supports": {
+        "en": "Inlay with horn, wire and beads. Vasyl and Mykola Shkribliak and Marko Mehedyniuk",
+        "uk": "Інкрустація рогом, дротом і бісером. Василь і Микола Шкрібляки та Марко Мегединюк"
+      }
+    },
+    {
+      "id": "plate",
+      "kind": "Museum",
+      "title": "Artistic tree",
+      "author": "National Museum of Decorative Arts of Ukraine",
+      "year": null,
+      "url": "http://www.mdmu.com.ua/en/portfolio-item/artistic-tree/",
+      "supports": {
+        "en": "A plate by Vasyl Shkribliak from Yavoriv, late 19th to early 20th century, wood, metal, beads and horn",
+        "uk": "Тарілка Василя Шкрібляка з Яворова, кінець ХІХ – початок ХХ століття, дерево, метал, бісер і ріг"
+      }
+    },
+    {
+      "id": "ency",
+      "kind": "Encyclopedia",
+      "title": "Shkribliak",
+      "author": "Encyclopedia of Ukraine",
+      "year": null,
+      "url": "https://www.encyclopediaofukraine.com/pages%5CS%5CH%5CShkribliak.htm",
+      "supports": {
+        "en": "The family of carvers, copper wire, ram’s horn and the pitted ground",
+        "uk": "Родина різьбярів, мідний дріт, баранячий ріг і наколоте тло"
+      }
+    },
+    {
+      "id": "wood",
+      "kind": "Website",
+      "title": "Різьбярство Гуцульщини",
+      "english": {
+        "title": "Hutsul Carving",
+        "author": "Dmytro Skilskyi"
+      },
+      "author": "Дмитро Скільський",
+      "year": 2014,
+      "url": "https://spadok.org.ua/gutsulschyna/rizbyarstvo-gutsulschyny",
+      "supports": {
+        "en": "The colours of pear, plum and maple wood",
+        "uk": "Колір груші, сливи та явора"
+      }
+    }
+  ]
+}

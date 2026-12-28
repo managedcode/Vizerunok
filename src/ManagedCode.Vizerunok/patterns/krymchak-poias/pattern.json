@@ -1,0 +1,252 @@
+{
+  "key": "krymchak-poias",
+  "title": {
+    "en": "Krymchak belt",
+    "uk": "Кримчацький пояс",
+    "sources": [
+      "simf",
+      "rem"
+    ]
+  },
+  "label": {
+    "en": "Krymchak belt",
+    "uk": "Кримчацький пояс",
+    "sources": [
+      "simf",
+      "rem"
+    ]
+  },
+  "craft": {
+    "en": "Jewellery",
+    "uk": "Ювелірство",
+    "sources": [
+      "simf",
+      "peisakh"
+    ]
+  },
+  "region": {
+    "en": "Crimea",
+    "uk": "Крим",
+    "sources": [
+      "simf",
+      "rem"
+    ]
+  },
+  "oblast": {
+    "en": "Autonomous Republic of Crimea",
+    "uk": "Автономна Республіка Крим",
+    "sources": [
+      "rem",
+      "simf"
+    ]
+  },
+  "place": {
+    "en": "Feodosiia, Crimea",
+    "uk": "Феодосія, Крим",
+    "sources": [
+      "rem"
+    ]
+  },
+  "lat": 45.03,
+  "lon": 35.38,
+  "description": {
+    "en": "A woman’s silver belt of the Krymchaks, a small Jewish people of Crimea. Its links look like bows with a flower in the middle. They are made of fine wire curls and tiny silver grains.",
+    "uk": "Срібний жіночий пояс кримчаків, нечисленного єврейського народу Криму. Його ланки схожі на бантики з квіткою посередині. Вони зроблені із завитків тонкого дроту та дрібних срібних зерняток.",
+    "sources": [
+      "simf",
+      "wiki"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The belt that gave us most of the shapes was made in the 19th century.",
+      "uk": "Пояс, із якого ми взяли більшість форм, зробили у 19 столітті.",
+      "sources": [
+        "simf"
+      ]
+    },
+    {
+      "year": 1913,
+      "en": "Krymchaks had jewellers of their own. The 1913 census of Karasubazar, now Bilohirsk, records the surname Kuiumdzhi, which means “jeweller”.",
+      "uk": "Кримчаки мали власних ювелірів. У переписі Карасубазара, теперішнього Білогірська, за 1913 рік є прізвище Куюмджі, що означає «ювелір».",
+      "sources": [
+        "simf"
+      ]
+    },
+    {
+      "year": 1993,
+      "en": "Ihor Achkinazi gave his family’s belt to the museum in Simferopol.",
+      "uk": "Ігор Ачкіназі подарував родинний пояс музею в Сімферополі.",
+      "sources": [
+        "simf"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Silver wire was rolled into curls and soldered into openwork links. Tiny silver balls were set between the curls. Wire rings join the links, and the buckle comes apart. Other belts were made of braid with a silver buckle and plaques.",
+    "uk": "Срібний дріт скручували завитками та спаювали в ажурні ланки. Між завитками ставили дрібні срібні кульки. Ланки з’єднували дротяними кільцями, а пряжка розстібалася. Інші пояси робили з тасьми зі срібною пряжкою та бляшками.",
+    "sources": [
+      "simf",
+      "peisakh"
+    ]
+  },
+  "usage": {
+    "en": "This was a wedding belt. Parents gave it to their daughter when she married, and the bride’s father fastened it on her at the wedding. The belt was kept in the family and passed on to a daughter for her own wedding. Women also wore silver on holidays and family feasts.",
+    "uk": "Це весільний пояс. Батьки давали його доньці, коли вона виходила заміж, а на весіллі батько сам підперізував ним наречену. Пояс берегли в родині, щоб згодом передати доньці на її весілля. Срібло жінки вдягали також на свята й родинні гостини.",
+    "sources": [
+      "rem",
+      "peisakh",
+      "simf"
+    ]
+  },
+  "colors": {
+    "en": "Silver, darkened silver and a little gilding. The background colours are our choice, so that the fine wire can be seen.",
+    "uk": "Срібло, потемніле срібло й трохи позолоти. Колір тла обрали ми, щоб було видно тонкий дріт.",
+    "sources": [
+      "simf",
+      "peisakh"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#1b2836",
+      "main": "#dfe3e6",
+      "second": "#93a0ad",
+      "accent": "#f7f3e3",
+      "line": "#c79a45"
+    },
+    {
+      "ground": "#ece5d6",
+      "main": "#353c46",
+      "second": "#7d8791",
+      "accent": "#1f242b",
+      "line": "#a5732a"
+    }
+  ],
+  "schemeSources": [
+    "simf",
+    "rem"
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "belts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The museum in Simferopol dates its belt to the 19th century. A belt from Feodosiia is dated to the late 19th or early 20th century.",
+      "uk": "Музей у Сімферополі датує свій пояс 19 століттям. Пояс із Феодосії датують кінцем 19 або початком 20 століття.",
+      "sources": [
+        "simf",
+        "rem"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "simf",
+      "title": "Пояс женский крымчакский",
+      "english": {
+        "title": "Krymchak Woman’s Belt",
+        "author": "Mariia Lomakina"
+      },
+      "author": "Мария Ломакина",
+      "year": 2024,
+      "kind": "Museum",
+      "url": "https://ethnocrimea.ru/ru/stati-i-materialy/17042024-g-pojas-zhenskij-krymchakskij-.html",
+      "supports": {
+        "en": "The Achkinazi family belt: buckle, bow-shaped links with rosettes, rings, grains, date, dowry",
+        "uk": "Пояс родини Ачкіназі: пряжка, ланки-бантики з розетками, кільця, зернятка, дата, придане"
+      }
+    },
+    {
+      "id": "rem",
+      "title": "Пояс женский. Российский этнографический музей, РЭМ 7488-19",
+      "english": {
+        "title": "Woman’s belt. Russian Museum of Ethnography, REM 7488-19"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://collection.ethnomuseum.ru/entity/OBJECT/180372",
+      "supports": {
+        "en": "A belt of fabric and silver from Feodosiia, its date and its place in the wedding",
+        "uk": "Пояс із тканини та срібла з Феодосії, його дата й роль на весіллі"
+      }
+    },
+    {
+      "id": "peisakh",
+      "title": "Национальная одежда крымчаков",
+      "english": {
+        "title": "National Dress of the Krymchaks",
+        "author": "E. I. Peisakh"
+      },
+      "author": "Е. И. Пейсах",
+      "year": 2002,
+      "kind": "Article",
+      "url": "https://krymchaks.info/all-cat/%D1%8D%D1%82%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F/315-%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BE%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0-%D0%BA%D1%80%D1%8B%D0%BC%D1%87%D0%B0%D0%BA%D0%BE%D0%B2",
+      "supports": {
+        "en": "Kinds of silver belts, S-shaped keepers, filigree with grains, the daughter’s dowry, holiday wear",
+        "uk": "Види срібних поясів, вигнуті шпеники, філігрань із зерню, придане доньки, святкове вбрання"
+      }
+    },
+    {
+      "id": "costume",
+      "title": "Костюм крымчаков. Российский этнографический музей",
+      "english": {
+        "title": "Krymchak costume. Russian Museum of Ethnography"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://catalog.ethnomuseum.ru/entity/OBJECT/750006",
+      "supports": {
+        "en": "The silver belt as a required part of the dress and dowry",
+        "uk": "Срібний пояс як обов’язкова частина вбрання та приданого"
+      }
+    },
+    {
+      "id": "dremova",
+      "title": "Разбитая лепешка и 40 кос. Старинные свадебные обычаи крымчаков",
+      "english": {
+        "title": "A Broken Flatbread and 40 Braids. Old Wedding Customs of the Krymchaks",
+        "author": "Natalia Dremova"
+      },
+      "author": "Наталья Дремова",
+      "year": null,
+      "kind": "News",
+      "url": "https://krym.aif.ru/society/razbitaya-lepeshka-i-40-kos-starinnye-svadebnye-obychai-krymchakov",
+      "supports": {
+        "en": "The father fastens the wedding belt",
+        "uk": "Батько підперізує наречену весільним поясом"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Кримчаки",
+      "english": {
+        "title": "Krymchaks"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D0%BC%D1%87%D0%B0%D0%BA%D0%B8",
+      "supports": {
+        "en": "Who the Krymchaks are and where they lived",
+        "uk": "Хто такі кримчаки і де вони жили"
+      }
+    }
+  ]
+}

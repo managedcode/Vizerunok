@@ -1,0 +1,28 @@
+“Lviv” · Petrykivka pictures on paper
+Historical pattern · Petrykivka, Dnipropetrovsk oblast
+
+Paper pictures appeared at the end of the 19th century, when bright factory dyes came to the village. A picture could be painted ahead of time, carried anywhere and replaced with a new one. The artist Yevheniia Evenbakh copied Petrykivka house painting onto tracing paper. Ten of her sheets can be seen online. They show the village flowers that the paper pictures repeated. The history museum in Dnipro keeps 60 works by Tetiana Pata, made in the 1920s and the 1950s. It also has several old paper pictures that came from Kseniia Hololobova, the museum librarian in the 1920s. A school of painting opened in Petrykivka. Paper pictures slowly turned from house decoration into works that are framed and shown.
+Painted straight away, without a pencil sketch, with egg tempera and a brush of cat hair. A flower is built from a few kinds of strokes. The comb starts thick and ends thin, the grain does the opposite.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Paper rug. A framed square. Four red flowers and four blue bells grow from the yellow flower in the middle.
+Bouquet. Rolled red and blue flowers and open blue bells on bending stems, with feathery leaves and a fan of red strokes at the foot.
+Flower in an oval. A large red flower of many strokes in an oval wreath of green leaves, with red buds above and below and small blue flowers at the sides.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fbf4e2, the main colours are #b4281d and #254487, with #e39a2d for accents and #7f8733 for outlines.
+Traditional palette · The copies of 1913 show red, blue, yellow-orange and olive green on light paper. Some also have a raspberry colour, which we left out. We took a calm brick red.
+Colour check in five views passed. Minimum contrast 5.03∶1, minimum OKLab distance 0.085.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school petrykivka-papir --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.museum.dp.ua/uk/petrikovka_2/
+https://journals.ltn.lodz.pl/Art-Inquiry/article/view/3244
+https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/
+https://authenticukraine.com.ua/blog/petrikivskij-rozpis
+https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPetrykivkapainting.htm
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81

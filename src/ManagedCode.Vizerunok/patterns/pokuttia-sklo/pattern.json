@@ -1,0 +1,240 @@
+{
+  "key": "pokuttia-sklo",
+  "title": {
+    "en": "Flowers on the glass paintings of Pokuttia",
+    "uk": "Квіти на покутському малярстві на склі",
+    "sources": [
+      "shpak",
+      "triska11"
+    ]
+  },
+  "label": {
+    "en": "Pokuttia glass",
+    "uk": "Покутське скло",
+    "sources": [
+      "shpak",
+      "triska11"
+    ]
+  },
+  "craft": {
+    "en": "Painting on glass",
+    "uk": "Малярство на склі",
+    "sources": [
+      "shpak",
+      "esu"
+    ]
+  },
+  "region": {
+    "en": "Pokuttia",
+    "uk": "Покуття",
+    "sources": [
+      "shpak",
+      "triska11"
+    ]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": [
+      "shpak",
+      "esu"
+    ]
+  },
+  "place": {
+    "en": "Sniatyn, Bohorodchany and villages around them, Ivano-Frankivsk oblast",
+    "uk": "Снятин, Богородчани й довколишні села, Івано-Франківська область",
+    "sources": [
+      "esu",
+      "shpak",
+      "triska11"
+    ]
+  },
+  "lat": 48.45,
+  "lon": 25.56,
+  "description": {
+    "en": "Roses, lilies, tulips, bell flowers and little stars that fill the edges and free places of folk paintings on glass. We took only this ornament, without the holy figures.",
+    "uk": "Троянди, лілії, тюльпани, дзвоники й зірочки, якими заповнювали краї та вільні місця народних образів на склі. Ми взяли тільки цей орнамент, без святих постатей.",
+    "sources": [
+      "esu",
+      "triska11",
+      "triska12"
+    ]
+  },
+  "history": [
+    {
+      "year": 1867,
+      "en": "The Lviv museum of ethnography keeps a painting on glass from Pokuttia and the Hutsul region with the year 1867 on it. Its number is EP 42671. Another one is dated 1875.",
+      "uk": "Львівський музей етнографії зберігає образ на склі з Покуття й Гуцульщини, на якому стоїть 1867 рік. Його номер ЕП 42671. Ще один датований 1875 роком.",
+      "sources": [
+        "shpak",
+        "esu"
+      ]
+    },
+    {
+      "year": null,
+      "en": "In the second half of the 19th century the Nimchyk family painted on glass in Bohorodchany. The son remembered how the father filled the free places with lilies, roses and leaves.",
+      "uk": "У другій половині ХІХ століття в Богородчанах на склі малювала родина Німчиків. Син згадував, як батько заповнював вільні місця ліліями, трояндами й листям.",
+      "sources": [
+        "triska11",
+        "esu"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Paintings from Zavallia, Stetseva and Krasnostavtsi near Sniatyn are now in the same Lviv museum. In all it has 34 works from Pokuttia and the Hutsul region.",
+      "uk": "Образи із Завалля, Стецевої та Красноставців біля Снятина тепер у тому самому львівському музеї. Усього там 34 роботи з Покуття й Гуцульщини.",
+      "sources": [
+        "shpak"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The picture is painted on the back of the glass, so the fine lines come first and the large colour fields last. Dark strokes run round the heart of a flower and in short lines along the petals.",
+    "uk": "Малюють зі зворотного боку скла, тому спершу наносять тонкі лінії, а вже потім великі кольорові плями. Темні штрихи йдуть по колу в серединці квітки та короткими рисками на пелюстках.",
+    "sources": [
+      "shpak",
+      "esu",
+      "triska11"
+    ]
+  },
+  "usage": {
+    "en": "These were holy pictures for village houses and roadside chapels. The Nimchyk family sold them at fairs in nearby towns and at great church feasts, once a year in Krylos near Halych.",
+    "uk": "Це були святі образи для сільських хат і придорожніх капличок. Німчики продавали їх на ярмарках у сусідніх містечках і на великих відпустах, раз на рік у Крилосі біля Галича.",
+    "sources": [
+      "esu",
+      "triska11"
+    ]
+  },
+  "colors": {
+    "en": "A few plain colours: red-orange, light blue, green and yellow with gilding, and white and black strokes. We took a deep blue ground, and yellow stands in for gold. The second set has a white ground, which some works have too.",
+    "uk": "Кілька чистих барв: червоно-оранжева, блакитна, зелена, жовта з позолотою, а ще білі й чорні штрихи. Ми взяли глибоке синє тло, а золото замінили жовтим. У другому наборі тло біле, такі образи теж є.",
+    "sources": [
+      "shpak",
+      "triska24",
+      "triska11"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#1a4775",
+      "main": "#fbf3dd",
+      "second": "#d2431f",
+      "accent": "#f2b840",
+      "line": "#84a84a"
+    },
+    {
+      "ground": "#fbf5e4",
+      "main": "#1f5490",
+      "second": "#c23a1b",
+      "accent": "#e8aa38",
+      "line": "#749a45"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "triska11",
+    "triska12"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "walls",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1867,
+      "en": "A painting on glass from Pokuttia and the Hutsul region in the Lviv museum of ethnography, EP 42671, bears the year 1867.",
+      "uk": "Образ на склі з Покуття й Гуцульщини у львівському музеї етнографії, ЕП 42671, має напис із 1867 роком.",
+      "sources": [
+        "shpak"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "shpak",
+      "title": "Українські ікони на склі у збірці Музею етнографії та художнього промислу Інституту народознавства НАН України",
+      "english": {
+        "title": "Ukrainian icons on glass in the Museum of Ethnography and Crafts of the Ethnology Institute",
+        "author": "Oksana Shpak"
+      },
+      "author": "Оксана Шпак",
+      "year": 2017,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2017-5/7.pdf",
+      "supports": {
+        "en": "34 works from Pokuttia and the Hutsul region, the dated paintings of 1867 and 1875, villages near Sniatyn, colours",
+        "uk": "34 роботи з Покуття й Гуцульщини, датовані образи 1867 і 1875 років, села біля Снятина, кольори"
+      }
+    },
+    {
+      "id": "triska11",
+      "title": "Богородчанський осередок народного малярства на склі",
+      "english": {
+        "title": "The Bohorodchany centre of folk painting on glass",
+        "author": "Oksana Triska"
+      },
+      "author": "Оксана Тріска",
+      "year": 2011,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2011-4/22.pdf",
+      "supports": {
+        "en": "The Nimchyk family, lilies, roses, six-petal flowers and tulips, wavy lines, sale at fairs and church feasts",
+        "uk": "Родина Німчиків, лілії, троянди, шестипелюсткові квітки й тюльпани, хвилясті лінії, продаж на ярмарках і відпустах"
+      }
+    },
+    {
+      "id": "triska12",
+      "title": "Композиційні особливості народного іконопису на склі Центральної та Східної Європи",
+      "english": {
+        "title": "Composition of folk icon painting on glass in Central and Eastern Europe",
+        "author": "Oksana Triska"
+      },
+      "author": "Оксана Тріска",
+      "year": 2012,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2012-4/13.pdf",
+      "supports": {
+        "en": "Bell-shaped flowers and little stars typical of Pokuttia",
+        "uk": "Дзвоникоподібні квіти й зірочки, типові для Покуття"
+      }
+    },
+    {
+      "id": "triska24",
+      "title": "The Hutsul-Pokuttia folk icons on glass as a source of inspiration for contemporary Ukrainian painting and iconography",
+      "author": "Oksana Triska",
+      "year": 2024,
+      "kind": "Article",
+      "url": "https://journals.ur.edu.pl/setde/article/download/9520/8675/18490",
+      "supports": {
+        "en": "Colour photograph of a Pokuttia painting, rich flower ornament, the number of colours and gilding",
+        "uk": "Кольорова світлина покутського образу, багатий квітковий орнамент, кількість барв і позолота"
+      }
+    },
+    {
+      "id": "esu",
+      "title": "Ікона на склі",
+      "english": {
+        "title": "Icon on glass",
+        "author": "V. P. Otkovych"
+      },
+      "author": "В. П. Откович",
+      "year": 2011,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-13027",
+      "supports": {
+        "en": "Sniatyn and Bohorodchany as main centres, roses, lilies, bell flowers and tulips, pictures for houses and roadside chapels",
+        "uk": "Снятин і Богородчани як головні осередки, троянди, лілії, дзвоники й тюльпани, образи для хат і придорожніх капличок"
+      }
+    }
+  ]
+}

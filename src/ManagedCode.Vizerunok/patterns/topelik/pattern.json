@@ -1,0 +1,245 @@
+{
+  "key": "topelik",
+  "title": {
+    "en": "Topelik",
+    "uk": "Топелік",
+    "sources": [
+      "fez",
+      "star"
+    ]
+  },
+  "label": {
+    "en": "Topelik",
+    "uk": "Топелік",
+    "sources": [
+      "fez",
+      "star"
+    ]
+  },
+  "craft": {
+    "en": "Filigree",
+    "uk": "Філігрань",
+    "sources": [
+      "star",
+      "pasichnyk"
+    ]
+  },
+  "region": {
+    "en": "Crimea",
+    "uk": "Крим",
+    "sources": [
+      "star",
+      "starchenko"
+    ]
+  },
+  "oblast": {
+    "en": "Autonomous Republic of Crimea",
+    "uk": "Автономна Республіка Крим",
+    "sources": [
+      "star",
+      "starchenko"
+    ]
+  },
+  "place": {
+    "en": "Bakhchysarai, Crimea",
+    "uk": "Бахчисарай, Крим",
+    "sources": [
+      "star",
+      "starchenko"
+    ]
+  },
+  "lat": 44.755,
+  "lon": 33.86,
+  "description": {
+    "en": "A lace of silver wire on the crown of a Crimean Tatar woman’s fez. Around the middle flower stand smaller ones, with curved oak and poplar leaves and tiny silver grains.",
+    "uk": "Срібне мереживо на верхівці фески кримської татарки. Довкола середньої квітки стоять менші, між ними вигнуті листки дуба й тополі та дрібні срібні зернятка.",
+    "sources": [
+      "star",
+      "fez"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Jewellers have worked in Bakhchysarai and Karasubazar, now Bilohirsk, since the Middle Ages. Bakhchysarai masters made especially rich topeliks.",
+      "uk": "Ювеліри працювали в Бахчисараї та Карасубазарі, теперішньому Білогірську, ще із середньовіччя. Особливо пишні топеліки робили бахчисарайські майстри.",
+      "sources": [
+        "pasichnyk",
+        "star"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The topeliks in the Kyiv museum were made between 1875 and 1920.",
+      "uk": "Топеліки з київського музею зробили між 1875 і 1920 роками.",
+      "sources": [
+        "star",
+        "fez"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Thin silver wire was twisted, bent into petals and curls and soldered together. This is filigree. Tiny silver balls were added for sparkle, and some parts were gilded. Several openwork layers make the flowers stand out.",
+    "uk": "Тонкий срібний дріт скручували, вигинали з нього пелюстки й завитки та спаювали. Це філігрань. Для блиску додавали дрібні срібні кульки, а деякі частини золотили. Квіти складали з кількох ажурних шарів, тому вони опуклі.",
+    "sources": [
+      "star",
+      "temple"
+    ]
+  },
+  "usage": {
+    "en": "The topelik was sewn to the flat top of a velvet fez. Young women wore richly decorated fezzes, older women wore plain ones. Married women also wore silver plates at the temples. Filigree jewellery was part of the bride’s dowry.",
+    "uk": "Топелік пришивали до верху оксамитової фески. Молоді жінки носили пишно оздоблені фески, старші — без прикрас. Заміжні носили ще й срібні пластини біля скронь. Філігранні прикраси давали нареченій у придане.",
+    "sources": [
+      "fez",
+      "temple",
+      "starchenko"
+    ]
+  },
+  "colors": {
+    "en": "Silver, gilded silver and the dark red velvet of the fez.",
+    "uk": "Срібло, позолочене срібло й темно-червоний оксамит фески.",
+    "sources": [
+      "star",
+      "fez"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#4b1519",
+      "main": "#e4dfd0",
+      "second": "#d6a23c",
+      "accent": "#fdf3cd",
+      "line": "#a8792f"
+    },
+    {
+      "ground": "#5a1b1b",
+      "main": "#efe9da",
+      "second": "#dba53b",
+      "accent": "#fff3cf",
+      "line": "#b8985c"
+    }
+  ],
+  "schemeSources": [
+    "star",
+    "fez"
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "metal",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1920,
+      "en": "The museum in Kyiv dates its topelik DM-7627/1 to the years 1875–1920.",
+      "uk": "Київський музей датує топелік ДМ-7627/1 роками 1875–1920.",
+      "sources": [
+        "star"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "star",
+      "title": "Прикраса топелік. Національний музей історії України, ДМ-7627/1",
+      "english": {
+        "title": "Topelik ornament. National Museum of the History of Ukraine, DM-7627/1"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://kyiv.ua.museum-digital.org/object/12863",
+      "supports": {
+        "en": "The six-pointed topelik: rosette, flowers, rose, oak and poplar leaves, date, technique",
+        "uk": "Шестипроменевий топелік: розетка, квіти, троянда, листки дуба й тополі, дата, техніка"
+      }
+    },
+    {
+      "id": "nmiu",
+      "title": "Топелік. Національний музей історії України",
+      "english": {
+        "title": "Topelik. National Museum of the History of Ukraine"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://nmiu.org/exhibits/treasury/decorativ-ugitkove/564",
+      "supports": {
+        "en": "A topelik of the late 19th or early 20th century and its motifs",
+        "uk": "Топелік кінця 19 або початку 20 століття та його мотиви"
+      }
+    },
+    {
+      "id": "fez",
+      "title": "Феска. Національний музей історії України, ДМ-7549",
+      "english": {
+        "title": "Fez. National Museum of the History of Ukraine, DM-7549"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://kyiv.ua.museum-digital.org/object/12841",
+      "supports": {
+        "en": "A burgundy velvet fez with a topelik, who wore rich and plain fezzes",
+        "uk": "Бордова оксамитова феска з топеліком, хто носив пишні й прості фески"
+      }
+    },
+    {
+      "id": "temple",
+      "title": "Зіліф-аскиси. Національний музей історії України, ДМ-7626/1",
+      "english": {
+        "title": "Zilif-askysy, temple ornaments. National Museum of the History of Ukraine, DM-7626/1"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://kyiv.ua.museum-digital.org/object/12852",
+      "supports": {
+        "en": "Temple plates with a rosette, twisted wire edge and small rings, worn by married women",
+        "uk": "Скроневі пластини з розеткою, краєм із крученого дроту й кільцями, їх носили заміжні жінки"
+      }
+    },
+    {
+      "id": "starchenko",
+      "title": "Мастер из квартала «Къуюмджы»",
+      "english": {
+        "title": "The Master from the Kuiumdzhy Quarter",
+        "author": "E. V. Starchenko"
+      },
+      "author": "Е. В. Старченко",
+      "year": 2014,
+      "kind": "Article",
+      "url": "https://goldenukr.com.ua/ffiles/conferentsii/2014_zbirnyk-miku/15_starchenko_2014.pdf",
+      "supports": {
+        "en": "A Bakhchysarai topelik, filigree and granulation, shared folk motifs, the dowry, pp. 318–324",
+        "uk": "Бахчисарайський топелік, філігрань і зернь, спільні народні мотиви, придане, с. 318–324"
+      }
+    },
+    {
+      "id": "pasichnyk",
+      "title": "Кримськотатарське ювелірне мистецтво: традиції та сучасний стан",
+      "english": {
+        "title": "Crimean Tatar Jewellery: Traditions and Present State",
+        "author": "Liliia Pasichnyk"
+      },
+      "author": "Лілія Пасічник",
+      "year": 2014,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2014-5/13.pdf",
+      "supports": {
+        "en": "Jewellery centres of Crimea, filigree, the topelik, plant motifs",
+        "uk": "Ювелірні осередки Криму, філігрань, топелік, рослинні мотиви"
+      }
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "key": "kholm-pysanka",
+  "title": {
+    "en": "Kholm pysanky",
+    "uk": "Холмські писанки",
+    "sources": [
+      "study",
+      "kholm"
+    ]
+  },
+  "label": {
+    "en": "Kholm eggs",
+    "uk": "Писанки Холмщини",
+    "sources": [
+      "study",
+      "kholm"
+    ]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": [
+      "study",
+      "lublin"
+    ]
+  },
+  "region": {
+    "en": "Kholm land",
+    "uk": "Холмщина",
+    "sources": [
+      "study",
+      "kholm"
+    ]
+  },
+  "oblast": {
+    "en": "Historical Kholm land, now Poland",
+    "uk": "Історична Холмщина, нині Польща",
+    "sources": [
+      "kholm",
+      "study"
+    ]
+  },
+  "place": {
+    "en": "Rakolupy near Kholm, Dobromyrychi and other villages around Hrubeshiv, now Poland",
+    "uk": "Раколупи біля Холма, Добромиричі та інші села довкола Грубешова, нині Польща",
+    "sources": [
+      "study",
+      "lublin"
+    ]
+  },
+  "lat": 50.97,
+  "lon": 23.45,
+  "description": {
+    "en": "Yellow wax lines on a brown or dark red egg. A big star, suns among spirals, forget-me-nots and a flowerpot.",
+    "uk": "Жовті воскові лінії на брунатному або темно-червоному яйці. Велика зірка, сонця між спіралями, незабудки й вазон.",
+    "sources": [
+      "kholm",
+      "study",
+      "interview"
+    ]
+  },
+  "history": [
+    {
+      "year": 1920,
+      "en": "The National Museum in Lublin has an egg from Hrubeshiv county, made between 1901 and 1920.",
+      "uk": "Національний музей у Любліні має писанку з Грубешівського повіту, зроблену між 1901 і 1920 роками.",
+      "sources": [
+        "lublin"
+      ]
+    },
+    {
+      "year": 1928,
+      "en": "Eggs written this year in Vereshchytsia near Hrubeshiv took up to six or seven dyes, one after another.",
+      "uk": "Для писанок цього року з Верещиці на Грубешівщині брали до шести чи семи фарб, одну по одній.",
+      "sources": [
+        "study"
+      ]
+    },
+    {
+      "year": null,
+      "en": "After the Second World War the Ukrainians of the Kholm land were moved away. Their eggs stayed in museums and books.",
+      "uk": "Після Другої світової війни українців із Холмщини виселили. Їхні писанки лишилися в музеях і книжках.",
+      "sources": [
+        "kholm",
+        "study"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The museum in Lviv keeps eggs from Rakolupy, Dobromyrychi and other Kholm villages.",
+      "uk": "Львівський музей береже писанки з Раколуп, Добромиричів та інших холмських сіл.",
+      "sources": [
+        "study"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Hot wax is laid on the egg with a small metal funnel, then the egg goes into plant dye. Wax keeps the colour below it.",
+    "uk": "Гарячий віск наносять на яйце маленькою металевою лійкою, потім яйце кладуть у рослинну фарбу. Віск береже колір під собою.",
+    "sources": [
+      "lublin",
+      "study"
+    ]
+  },
+  "usage": {
+    "en": "The eggs were made for Easter. One star or one flowerpot fills each side. On an egg cut into eight parts, rosettes sit where the lines cross.",
+    "uk": "Писали їх до Великодня. Одна зірка або один вазон займає цілий бік. На яйці, поділеному на вісім частин, розетки сидять там, де сходяться лінії.",
+    "sources": [
+      "study",
+      "interview"
+    ]
+  },
+  "colors": {
+    "en": "Yellow lines on red, dark red or red-brown are most common, white is rarer. Around Hrubeshiv there were also black and onion-brown eggs.",
+    "uk": "Найчастіше жовті лінії на червоному, темно-червоному або червоно-брунатному, білі рідше. Довкола Грубешова були ще чорні й цибулясті писанки.",
+    "sources": [
+      "kholm",
+      "lublin"
+    ]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#4c1c11",
+      "main": "#f4c64c",
+      "second": "#fdf1d3",
+      "accent": "#c8371f",
+      "line": "#e98a2b"
+    },
+    {
+      "ground": "#8b2115",
+      "main": "#f6cb55",
+      "second": "#fdf1d3",
+      "accent": "#2a120d",
+      "line": "#f0a03a"
+    }
+  ],
+  "schemeSources": [
+    "study",
+    "kholm"
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0,
+      1,
+      5
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0,
+        1
+      ],
+      "Bands": [
+        2
+      ],
+      "Repeat": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1920,
+      "en": "An egg from Hrubeshiv county in the National Museum in Lublin is dated 1901–1920, no. E/1329/ML.",
+      "uk": "Писанку з Грубешівського повіту в Національному музеї в Любліні датовано 1901–1920 роками.",
+      "sources": [
+        "lublin"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+      "english": {
+        "title": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration",
+        "author": "Halyna Ivashkiv"
+      },
+      "author": "Галина Івашків",
+      "year": 2024,
+      "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf",
+      "supports": {
+        "en": "Kholm eggs in the Lviv museum: many dyes, p. 1269, the star from Rakolupy, pp. 1272–1273, wolf teeth, pp. 1279–1280, the flowerpot, pp. 1281–1283",
+        "uk": "Холмські писанки львівського музею: багато фарб, с. 1269, зірка з Раколуп, с. 1272–1273, вовчі зуби, с. 1279–1280, вазон, с. 1281–1283"
+      }
+    },
+    {
+      "id": "lublin",
+      "kind": "Museum",
+      "title": "Easter egg, E/1329/ML",
+      "author": "National Museum in Lublin",
+      "year": null,
+      "url": "https://wmuzeach.pl/all-objects/BovWrsTqYRPkOxCLkzQS_easter-egg-",
+      "supports": {
+        "en": "A dated egg from Hrubeshiv county, colours, volutes and the star called beech rose",
+        "uk": "Датована писанка з Грубешівського повіту, кольори, завитки й зірка, яку звуть буковою рожею"
+      }
+    },
+    {
+      "id": "kholm",
+      "kind": "Website",
+      "title": "Kholm Pysanky",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://www.pysanky.info/Patterns/Kholm.html",
+      "supports": {
+        "en": "Side star, spirals with suns, yellow lines on red and brown, the fate of the people",
+        "uk": "Бокова рожа, спіралі із сонцями, жовті лінії на червоному й брунатному, доля людей"
+      }
+    },
+    {
+      "id": "interview",
+      "kind": "News",
+      "title": "Interview with Katarzyna Smyk about Easter eggs of the Lublin land",
+      "author": "dzieje.pl",
+      "year": 2022,
+      "url": "https://dzieje.pl/node/137886",
+      "supports": {
+        "en": "Star, twigs and forget-me-nots on Hrubeshiv eggs",
+        "uk": "Зірка, гілочки й незабудки на грубешівських писанках"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Холмщина",
+      "english": {
+        "title": "Kholm land"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A5%D0%BE%D0%BB%D0%BC%D1%89%D0%B8%D0%BD%D0%B0",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    }
+  ]
+}

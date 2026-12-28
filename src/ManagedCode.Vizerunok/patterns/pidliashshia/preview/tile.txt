@@ -1,0 +1,28 @@
+«Lviv» · Підляські перебори
+Історичний візерунок · Історичне Підляшшя. Найдавніший датований рушник, який ми знайшли, походить із села Русіли в сучасній Польщі.
+
+Анна Волос із Русілів виткала рушник із ромбами, темно-синьою пунктирною лінією та маленькими серцями. Ним прикрашали домашній вівтар. Між 1900 і 1920 роками в Межиріччі Підляському пошили святкову жіночу сорочку з переборами. Коли сорочка зношувалася, узорні смуги спорювали й пришивали до нової. Ткання надбужанських переборів внесли до національного списку спадщини Польщі.
+Ткаля руками перебирає нитки основи й прокладає між ними кольорову. На рушнику з Русілів візерунок однаковий з обох боків.
+
+Школу обрано вручну. Від імені залежать деталі композиції.
+Композиція — один квадрат. Це вільна сучасна інтерпретація традиції.
+Ромби один в одному на червоній смузі. Їх перетинає темно-синя пунктирна лінія, а між ними маленькі серця.
+
+Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
+Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
+Тло #f6f0e1, основні барви #a8201c і #1d2d5c, акцент #de8a1f, контур #1b1819.
+Традиційні барви · Найперше червоний на білому льоні, далі чорний і темно-синій. Помаранчевий або жовтий буває в тонких лініях.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,50∶1, найменша відстань в OKLab — 0,148.
+
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+vizerunok generate --school pidliashshia --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
+
+Джерела
+https://wmuzeach.pl/all-objects/CbPlPWVunONnQ1Yr3CL4_towel-with-pereboras-rucznik-
+https://wmuzeach.pl/all-objects/BDJOZ36zslHc4lgaGaIW_womens-shirt-
+https://spadok.org.ua/pidlyashshya/scho-my-zna-mo-pro-pidlyashshya
+https://pismofolkowe.pl/artykul/nadbuzanskie-tradycje-tkackie-5581
+https://nikidw.edu.pl/perebory-skarby-sztuki-tkackiej/
+https://kulturaenter.pl/article/etnografia-perebory-i-wzory-nadbuzanskie/
+https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/5443/1/BB_8_2016_I.Matus_Trendy_dekoracyjne_podlaskich_strojow_i_tkanin_uzytkowych.pdf
+https://en.wikipedia.org/wiki/Rusi%C5%82y

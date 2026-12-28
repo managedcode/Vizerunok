@@ -1,0 +1,25 @@
+“Lviv” · Kholm pysanky
+Historical pattern · Rakolupy near Kholm, Dobromyrychi and other villages around Hrubeshiv, now Poland
+
+The National Museum in Lublin has an egg from Hrubeshiv county, made between 1901 and 1920. Eggs written this year in Vereshchytsia near Hrubeshiv took up to six or seven dyes, one after another. After the Second World War the Ukrainians of the Kholm land were moved away. Their eggs stayed in museums and books. The museum in Lviv keeps eggs from Rakolupy, Dobromyrychi and other Kholm villages.
+Hot wax is laid on the egg with a small metal funnel, then the egg goes into plant dye. Wax keeps the colour below it.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Flowerpot. A pot with two handles, three stems and white flowers. On Hrubeshiv eggs the pot was large and filled one side.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #4c1c11, the main colours are #f4c64c and #fdf1d3, with #c8371f for accents and #e98a2b for outlines.
+Traditional palette · Yellow lines on red, dark red or red-brown are most common, white is rarer. Around Hrubeshiv there were also black and onion-brown eggs.
+Colour check in five views passed. Minimum contrast 8.47∶1, minimum OKLab distance 0.116.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kholm-pysanka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nz.lviv.ua/archiv/2024-5/24.pdf
+https://wmuzeach.pl/all-objects/BovWrsTqYRPkOxCLkzQS_easter-egg-
+https://www.pysanky.info/Patterns/Kholm.html
+https://dzieje.pl/node/137886
+https://uk.wikipedia.org/wiki/%D0%A5%D0%BE%D0%BB%D0%BC%D1%89%D0%B8%D0%BD%D0%B0

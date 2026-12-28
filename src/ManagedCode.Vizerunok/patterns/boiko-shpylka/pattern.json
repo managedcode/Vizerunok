@@ -1,0 +1,267 @@
+{
+  "key": "boiko-shpylka",
+  "title": {
+    "en": "Boiko eggs drawn with a pin",
+    "uk": "Бойківські писанки шпилькою",
+    "sources": [
+      "study",
+      "dyvys"
+    ]
+  },
+  "label": {
+    "en": "Pin-drawn eggs",
+    "uk": "Шпильчасті писанки",
+    "sources": [
+      "study",
+      "dyvys"
+    ]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": [
+      "study",
+      "dyvys"
+    ]
+  },
+  "region": {
+    "en": "Boiko region",
+    "uk": "Бойківщина",
+    "sources": [
+      "study",
+      "register"
+    ]
+  },
+  "oblast": {
+    "en": "Lviv",
+    "uk": "Львівська",
+    "sources": [
+      "dyvys",
+      "register"
+    ]
+  },
+  "place": {
+    "en": "Sambir, Turka and Drohobych with the villages around them",
+    "uk": "Самбір, Турка й Дрогобич із довколишніми селами",
+    "sources": [
+      "study",
+      "dyvys"
+    ]
+  },
+  "lat": 49.52,
+  "lon": 23.2,
+  "description": {
+    "en": "The whole pattern is made of wax drops with thin tails, like little comets. They gather into stars, half stars, wings and hen’s feet.",
+    "uk": "Увесь узір складено з воскових крапель із тонкими хвостиками, схожих на маленькі комети. З них виходять звізди, півзвізди, крильця й курячі лапки.",
+    "sources": [
+      "study",
+      "dyvys",
+      "drops"
+    ]
+  },
+  "history": [
+    {
+      "year": 1913,
+      "en": "The Lviv museum has pin-drawn eggs of this year from the Boiko region. One from Sambir county has upright rows of bird signs.",
+      "uk": "Львівський музей має шпильчасті писанки цього року з Бойківщини. На одній, із Самбірського повіту, пташині знаки стоять рядами згори вниз.",
+      "sources": [
+        "study"
+      ]
+    },
+    {
+      "year": 1934,
+      "en": "Mykhailo Skoryk wrote that such an egg seems to turn and move.",
+      "uk": "Михайло Скорик написав, що така писанка наче кружляє й рухається.",
+      "sources": [
+        "skoryk",
+        "study"
+      ]
+    },
+    {
+      "year": 2024,
+      "en": "The Boiko pysanka tradition, pin included, was put on the national heritage list.",
+      "uk": "Традицію бойківської писанки, зокрема й шпилькою, внесли до національного переліку спадщини.",
+      "sources": [
+        "register",
+        "dyvys"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The round head of a pin is dipped in hot wax and touched to the egg. Then it is pulled aside, and the drop gets a tail. After that the egg goes into dye.",
+    "uk": "Круглу голівку шпильки вмочують у гарячий віск і торкаються яйця. Потім ведуть убік, і крапля дістає хвостик. Тоді яйце кладуть у фарбу.",
+    "sources": [
+      "study",
+      "drops",
+      "dyvys"
+    ]
+  },
+  "usage": {
+    "en": "Stars often sit on the two ends of the egg, and half stars fill out the pattern. Pysanky were given at Easter to family, to the priest and to children.",
+    "uk": "Звізди часто сидять на обох кінцях яйця, а півзвізди доповнюють узір. Писанки дарували на Великдень рідним, священникові й дітям.",
+    "sources": [
+      "study",
+      "dyvys"
+    ]
+  },
+  "colors": {
+    "en": "Most eggs have one colour of drops on onion brown. There are also red, violet and mustard ones. An egg from Drohobych county has white and red drops on violet.",
+    "uk": "Найчастіше краплі одного кольору на цибулястому тлі. Є ще червоні, фіолетові й гірчичні писанки. На одній із Дрогобицького повіту білі й червоні краплі лежать на фіолетовому.",
+    "sources": [
+      "study"
+    ]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#33224f",
+      "main": "#fbf0d6",
+      "second": "#e4502f",
+      "accent": "#e4502f",
+      "line": "#fbf0d6"
+    },
+    {
+      "ground": "#98291a",
+      "main": "#fdf3da",
+      "second": "#f3b93f",
+      "accent": "#f3b93f",
+      "line": "#fdf3da"
+    }
+  ],
+  "schemeSources": [
+    "study"
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0,
+      2
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0,
+        2
+      ],
+      "Bands": [
+        1,
+        5
+      ],
+      "Repeat": [
+        3,
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1913,
+      "en": "A pin-drawn egg from Sambir county is dated 1913 in the study of the Lviv museum collection, p. 1268.",
+      "uk": "Шпильчасту писанку із Самбірського повіту датовано 1913 роком у дослідженні львівської музейної збірки, с. 1268.",
+      "sources": [
+        "study"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+      "english": {
+        "title": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration",
+        "author": "Halyna Ivashkiv"
+      },
+      "author": "Галина Івашків",
+      "year": 2024,
+      "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf",
+      "supports": {
+        "en": "Pin-drawn eggs, their motifs, colours and dates, pp. 1267–1268",
+        "uk": "Шпильчасті писанки, їхні мотиви, кольори й дати, с. 1267–1268"
+      }
+    },
+    {
+      "id": "dyvys",
+      "kind": "News",
+      "title": "Писанкарство на Бойківщині",
+      "english": {
+        "title": "Pysanka making in the Boiko region",
+        "author": "Olha Bomko"
+      },
+      "author": "Ольга Бомко",
+      "year": 2025,
+      "url": "https://dyvys.info/2025/04/18/pysankarstvo-na-bojkivshhyni/",
+      "supports": {
+        "en": "Pin and wax, names of the motifs, Easter gifts",
+        "uk": "Шпилька й віск, назви мотивів, великодні подарунки"
+      }
+    },
+    {
+      "id": "drops",
+      "kind": "Website",
+      "title": "Drop-Pull Pysanky",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Drop-Pull/Drop-Pull.html",
+      "supports": {
+        "en": "How the drop gets its tail, and figures made of drops",
+        "uk": "Як крапля дістає хвостик і які фігури складають із крапель"
+      }
+    },
+    {
+      "id": "skoryk",
+      "kind": "Article",
+      "title": "Бойківські писанки (Літопис Бойківщини, ч. 4)",
+      "english": {
+        "title": "Boiko Pysanky (Chronicle of Boikivshchyna, no. 4)",
+        "author": "Mykhailo Skoryk"
+      },
+      "author": "Михайло Скорик",
+      "year": 1934,
+      "url": "https://pysanky.info/Boiko/Skoryk.html",
+      "supports": {
+        "en": "Boikos worked both with a stylus and with a pin",
+        "uk": "Бойки писали і писачком, і шпилькою"
+      }
+    },
+    {
+      "id": "register",
+      "kind": "News",
+      "title": "МКІП внесло традицію створення бойківської писанки до Нацпереліку елементів нематеріальної культурної спадщини",
+      "english": {
+        "title": "The Ministry of Culture added the Boiko pysanka tradition to the national list of intangible heritage"
+      },
+      "author": null,
+      "year": 2024,
+      "url": "https://www.kmu.gov.ua/news/mkip-vneslo-tradytsiiu-stvorennia-boikivskoi-pysanky-do-natspereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny",
+      "supports": {
+        "en": "The heritage listing of 2024 and the pin as a tool",
+        "uk": "Внесення до переліку 2024 року та шпилька як знаряддя"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Бойківщина",
+      "english": {
+        "title": "Boiko region"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    }
+  ]
+}

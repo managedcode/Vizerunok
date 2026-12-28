@@ -1,0 +1,276 @@
+{
+  "key": "pistyn-keramika",
+  "title": {
+    "en": "Painted pottery of Pistyn",
+    "uk": "Пістинська мальована кераміка",
+    "sources": [
+      "esu",
+      "ivashkiv"
+    ]
+  },
+  "label": {
+    "en": "Pistyn pottery",
+    "uk": "Пістинь",
+    "sources": [
+      "esu"
+    ]
+  },
+  "craft": {
+    "en": "Painted and scratched pottery",
+    "uk": "Ритований і мальований посуд",
+    "sources": [
+      "esu",
+      "h2599"
+    ]
+  },
+  "region": {
+    "en": "Hutsul region",
+    "uk": "Гуцульщина",
+    "sources": [
+      "esu",
+      "ivashkiv"
+    ]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": [
+      "esu",
+      "h2599"
+    ]
+  },
+  "place": {
+    "en": "Pistyn, Kosiv district, Ivano-Frankivsk oblast",
+    "uk": "Пістинь, Косівський район, Івано-Франківська область",
+    "sources": [
+      "esu",
+      "wiki"
+    ]
+  },
+  "lat": 48.362,
+  "lon": 25.024,
+  "description": {
+    "en": "A thin scratched line, golden yellow and green on white. Rhombuses filled with a net, small horseshoes, teeth, stars and flowers with a scalloped edge. Later potters added brown and blue.",
+    "uk": "Тонка ритована лінія, золотаво-жовта й зелена барви на білому. Ромби із сіткою, копитця, зубці, зірочки та квіти з хвилястим краєм. Пізніше додали коричневе й синє.",
+    "sources": [
+      "esu",
+      "ivashkiv"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "From the end of the 18th century Pistyn made its widest range of dishes, and its painting was at its finest. Families of potters worked here: the Voloshchuks, the Zondiuks, the Koshaks and the Tymchuks.",
+      "uk": "Від кінця вісімнадцятого століття в Пістині робили найрізноманітніший посуд і найвишуканіше його розписували. Тут працювали гончарські родини Волощуків, Зондюків, Кошаків і Тимчуків.",
+      "sources": [
+        "esu"
+      ]
+    },
+    {
+      "year": 1894,
+      "en": "Petro Koshak’s stove and dishes were shown at the big exhibition in Lviv, and he received a silver medal. Volodymyr Dzieduszycki bought some of them for his museum. They are still kept in Lviv.",
+      "uk": "Піч і посуд Петра Кошака показали на великій виставці у Львові, і він отримав срібну медаль. Частину виробів Володимир Дідушицький купив для свого музею. Вони й досі зберігаються у Львові.",
+      "sources": [
+        "ivashkiv"
+      ]
+    },
+    {
+      "year": 1950,
+      "en": "At the end of the 1940s factory dishes and high taxes pushed the potters out. In the early 1950s pottery in Pistyn came to an end.",
+      "uk": "Наприкінці 1940-х років гончарів витіснили фабричний посуд і високі податки. На початку 1950-х років гончарство в Пістині припинилося.",
+      "sources": [
+        "esu"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The pot is thrown on a wheel and covered with white clay. The potter scratches the outline, fills it with paint, glazes the piece and fires it a second time. Colour was also trailed from a small horn, and on the rim wet stripes were pulled into a marbled edge.",
+    "uk": "Посудину точать на крузі й укривають білою глиною. Гончар продряпує контур, заповнює його фарбою, укриває поливою й випалює вдруге. Малювали й ріжком, а по краю розтягували ще вологі смужки, це називають фляндрівкою.",
+    "sources": [
+      "esu",
+      "h2599",
+      "zaxid"
+    ]
+  },
+  "usage": {
+    "en": "Bowls, plates, jugs, flasks, candlesticks and stove tiles. In the middle of a bowl there is a rider or a pot of flowers, with a wreath of ornament around. Some Hutsul ring-shaped flasks, called kalachi, were used for holy water at Christmas and Epiphany.",
+    "uk": "Миски, тарілки, дзбанки, плесканки, свічники й кахлі. Посередині миски вершник або вазон, а довкола віночок з орнаменту. Деякі гуцульські калачі, тобто посудини у формі кільця, брали для свяченої води на Різдво та Водохреще.",
+    "sources": [
+      "esu",
+      "ivashkiv",
+      "h2599",
+      "h2608"
+    ]
+  },
+  "colors": {
+    "en": "White ground, golden yellow, green and a brown line. Newcomers, Petro Koshak among them, brought in more brown and blue at the end of the 19th century. We chose the shades for the screen.",
+    "uk": "Біле тло, золотаво-жовта, зелена й коричнева лінія. Наприкінці ХІХ століття приїжджі майстри, серед них Петро Кошак, додали більше коричневого та синє. Відтінки для екрана добрали ми.",
+    "sources": [
+      "esu",
+      "ivashkiv"
+    ]
+  },
+  "pen": "glaze",
+  "palettes": [
+    {
+      "ground": "#fcf4e0",
+      "main": "#4f8a45",
+      "second": "#e2a42a",
+      "accent": "#3a6795",
+      "line": "#4b2812"
+    },
+    {
+      "ground": "#f7ecd2",
+      "main": "#3f7a4a",
+      "second": "#d99a24",
+      "accent": "#a4521f",
+      "line": "#3f2110"
+    },
+    {
+      "ground": "#fffaf0",
+      "main": "#5b8f3c",
+      "second": "#eab035",
+      "accent": "#96491f",
+      "line": "#472410"
+    }
+  ],
+  "schemes": [
+    "Medallion",
+    "Bands",
+    "Repeat",
+    "Axis"
+  ],
+  "schemeSources": [
+    "esu",
+    "ivashkiv"
+  ],
+  "layout": {
+    "focus": {
+      "Medallion": [
+        0,
+        4
+      ],
+      "Bands": [
+        1,
+        5
+      ],
+      "Repeat": [
+        2
+      ],
+      "Axis": [
+        3
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "pottery",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The Honchar Museum dates a bowl from Pistyn, scratched and painted, to the second half of the 19th century. Other pieces in Lviv carry the date 1894.",
+      "uk": "Музей Івана Гончара датує ритовану й мальовану миску з Пістиня другою половиною ХІХ століття. На інших виробах, у Львові, стоїть рік 1894.",
+      "sources": [
+        "h2599",
+        "ivashkiv"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "esu",
+      "title": "Пістинь",
+      "english": {
+        "title": "Pistyn",
+        "author": "O. O. Slobodian"
+      },
+      "author": "О. О. Слободян",
+      "year": 2023,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-881539",
+      "supports": {
+        "en": "History, potters, motifs, colours and techniques of Pistyn",
+        "uk": "Історія, гончарі, мотиви, барви й техніки Пістиня"
+      }
+    },
+    {
+      "id": "ivashkiv",
+      "title": "Збірка гуцульської кераміки ХІХ ст. у Музеї імені Дідушицьких: формування, осередки, майстри, форма та декор",
+      "english": {
+        "title": "The collection of Hutsul earthenware of the 19th century in the Dzieduszycki Museum: formation, centres, potters, form and decoration",
+        "author": "Halyna Ivashkiv"
+      },
+      "author": "Галина Івашків",
+      "year": 2025,
+      "kind": "Article",
+      "url": "https://nz.lviv.ua/archiv/2025-4/5.pdf",
+      "supports": {
+        "en": "The exhibition of 1894, p. 804. Motifs of Pistyn jugs, flasks and bowls, pp. 812–816, with pictures of dated pieces",
+        "uk": "Виставка 1894 року, с. 804. Мотиви пістинських дзбанків, плесканок і мисок, с. 812–816, зі світлинами датованих виробів"
+      }
+    },
+    {
+      "id": "h2599",
+      "title": "Музей Івана Гончара · КН-2599",
+      "english": {
+        "title": "Ivan Honchar Museum · KN-2599"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://honchar.org.ua/en/collections/detail/2124",
+      "supports": {
+        "en": "Bowl from Pistyn, second half of the 19th century, scratched and painted, with geometric, floral and narrative ornament",
+        "uk": "Миска з Пістиня, друга половина ХІХ століття, ритована й мальована, з геометричним, рослинним і сюжетним орнаментом"
+      }
+    },
+    {
+      "id": "h2608",
+      "title": "Музей Івана Гончара · КН-2608",
+      "english": {
+        "title": "Ivan Honchar Museum · KN-2608"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://honchar.org.ua/en/collections/detail/2276",
+      "supports": {
+        "en": "Bowl from Pistyn, late 19th or early 20th century",
+        "uk": "Миска з Пістиня, кінець ХІХ або початок ХХ століття"
+      }
+    },
+    {
+      "id": "zaxid",
+      "title": "Декор гуцульської народної кераміки",
+      "english": {
+        "title": "The decoration of Hutsul folk pottery",
+        "author": "Yuliia Korytska-Holub"
+      },
+      "author": "Юлія Корицька-Голуб",
+      "year": 2017,
+      "kind": "News",
+      "url": "https://zaxid.net/dekor_gutsulskoyi_narodnoyi_keramiki_n1416253",
+      "supports": {
+        "en": "Pistyn as one of the two main Hutsul centres, two firings, what was painted on tiles and bowls",
+        "uk": "Пістинь як один із двох головних гуцульських осередків, два випали, що малювали на кахлях і мисках"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Пістинь",
+      "english": {
+        "title": "Pistyn"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%81%D1%82%D0%B8%D0%BD%D1%8C",
+      "supports": {
+        "en": "Location of the village",
+        "uk": "Розташування села"
+      }
+    }
+  ]
+}

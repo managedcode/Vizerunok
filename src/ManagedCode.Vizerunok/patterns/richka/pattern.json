@@ -1,0 +1,206 @@
+{
+  "key": "richka",
+  "title": {
+    "en": "Richka bead inlay",
+    "uk": "Річківська інкрустація",
+    "sources": [
+      "nz",
+      "osvita"
+    ]
+  },
+  "label": {
+    "en": "Richka",
+    "uk": "Річка",
+    "sources": [
+      "nz"
+    ]
+  },
+  "craft": {
+    "en": "Inlay in wood",
+    "uk": "Інкрустація в дереві",
+    "sources": [
+      "nz"
+    ]
+  },
+  "region": {
+    "en": "Hutsul region",
+    "uk": "Гуцульщина",
+    "sources": [
+      "nz"
+    ]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": [
+      "nz"
+    ]
+  },
+  "place": {
+    "en": "Richka, Kosiv district, Ivano-Frankivsk oblast",
+    "uk": "Річка, Косівський район, Івано-Франківська область",
+    "sources": [
+      "nz"
+    ]
+  },
+  "lat": 48.28,
+  "lon": 24.93,
+  "description": {
+    "en": "Tiny beads are set one by one into dark wood. They build crosses, ruzha rosettes, little spruces and ladders, and fine metal wire shines between them.",
+    "uk": "Дрібні пацьорки одну за одною втиснуто в темне дерево. З них складено хрести, ружі, смерічки й драбинки, а поміж ними блищить тонкий дріт.",
+    "sources": [
+      "nz",
+      "osvita"
+    ]
+  },
+  "history": [
+    {
+      "year": 1887,
+      "en": "Works by Marko Mehedyniuk of Richka were shown at an exhibition in Kraków. Lviv and Kosiv saw them later.",
+      "uk": "Вироби Марка Мегединюка з Річки показали на виставці в Кракові. Згодом їх бачили у Львові та Косові.",
+      "sources": [
+        "nz"
+      ]
+    },
+    {
+      "year": 1898,
+      "en": "A cross of plum wood inlaid with beads is dated to this year. Such a cross was given to Emperor Franz Joseph.",
+      "uk": "Цим роком датовано хрест зі сливового дерева, викладений пацьорками. Його подарували цісареві Францу Йосифу.",
+      "sources": [
+        "nz"
+      ]
+    },
+    {
+      "year": 1948,
+      "en": "A cooperative of carvers opened in Richka. At first 60 people worked there, later about a hundred.",
+      "uk": "У Річці створили артіль різьбярів. Спершу в ній працювало 60 людей, пізніше близько сотні.",
+      "sources": [
+        "nz"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The master drills a small hole for every bead, picks the bead up on a pin dipped in resin and presses it in with a little iron pestle. Twisted metal wire is laid between the beads.",
+    "uk": "Майстер висвердлює ямку для кожної пацьорки, бере пацьорку на насмолену шпильку й втискає залізним макогончиком. Поміж пацьорками вкладає кручений металевий дріт.",
+    "sources": [
+      "osvita",
+      "nz"
+    ]
+  },
+  "usage": {
+    "en": "Boxes, plates, little barrels and crosses were decorated this way. One small barrel was made for a church rite that needed only a little wine.",
+    "uk": "Так оздоблювали скриньки, тарілки, барильця й хрести. Одне мале барильце зробили для церковного обряду, де потрібна була лише дрібка вина.",
+    "sources": [
+      "osvita",
+      "nz"
+    ]
+  },
+  "colors": {
+    "en": "White, dark red and blue beads, less often green, on dark plum, pear or yew wood.",
+    "uk": "Білі, темно-червоні й сині пацьорки, рідше зелені, на темній сливі, груші або тисі.",
+    "sources": [
+      "osvita"
+    ]
+  },
+  "pen": "carve",
+  "palettes": [
+    {
+      "ground": "#3a2016",
+      "main": "#f6ecd6",
+      "second": "#6ea65c",
+      "accent": "#c23a26",
+      "line": "#d9a04a"
+    },
+    {
+      "ground": "#4a2414",
+      "main": "#f8f0dd",
+      "second": "#5f9fd2",
+      "accent": "#cb3420",
+      "line": "#dda745"
+    }
+  ],
+  "schemeSources": [
+    "nz",
+    "osvita"
+  ],
+  "schemes": [
+    "Radial",
+    "Medallion",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0,
+      1,
+      5
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        1,
+        5
+      ],
+      "Medallion": [
+        0,
+        5
+      ],
+      "Bands": [
+        2,
+        3
+      ],
+      "Repeat": [
+        4,
+        0
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "wood",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1898,
+      "en": "A plum-wood cross from Richka inlaid with beads is dated 1898. Volodymyr Shukhevych published it in his book on the Hutsuls.",
+      "uk": "Хрест зі сливового дерева з Річки, викладений пацьорками, датовано 1898 роком. Його надрукував Володимир Шухевич у книжці про гуцулів.",
+      "sources": [
+        "nz"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "nz",
+      "kind": "Article",
+      "title": "Річківські майстри інкрустації дерев’яних виробів. Продовження традиції і формалізм народного мистецтва (Народознавчі зошити, № 1, 2020)",
+      "english": {
+        "title": "Richka Masters of Inlay on Wood. Following Traditions and Formalism of Folk Art (The Ethnology Notebooks, no. 1, 2020)",
+        "author": "Bohdana Chikh-Knysh"
+      },
+      "author": "Богдана Чіх-Книш",
+      "year": 2020,
+      "url": "https://nz.lviv.ua/archiv/2020-1/12.pdf#page=4",
+      "supports": {
+        "en": "The Richka masters, the dated cross and box, the names of the patterns",
+        "uk": "Річківські майстри, датовані хрест і скринька, назви узорів"
+      }
+    },
+    {
+      "id": "osvita",
+      "kind": "Website",
+      "title": "Зародження та розвиток різьблення та інкрустації на Гуцульщині",
+      "english": {
+        "title": "The Beginnings and Growth of Carving and Inlay in the Hutsul Region"
+      },
+      "author": null,
+      "year": 2010,
+      "url": "https://osvita.ua/vnz/reports/culture/11515/",
+      "supports": {
+        "en": "How beads are set, their colours, the patterns on a box and a barrel",
+        "uk": "Як вкладають пацьорки, їхні кольори, узори на скриньці й барильці"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+“Lviv” · Perebory of Pidliashshia
+Historical pattern · Historical Pidliashshia. The oldest dated towel we found comes from the village of Rusiły in present-day Poland.
+
+Anna Wołos from Rusiły wove a towel with diamonds, a dotted navy line and small hearts. It adorned a home altar. A festive woman’s shirt with perebory was made in Międzyrzec Podlaski between 1900 and 1920. When a shirt wore out, the patterned stripes were taken off and sewn onto a new one. Weaving of perebory by the river Bug was added to the national heritage list of Poland.
+The weaver picks up the warp threads by hand and lays a coloured thread between them. On the towel from Rusiły the pattern looks the same on both sides.
+
+You chose the school. The name determines the details of the design.
+Each row repeats one motif. A fine line separates rows with different motifs. The drawing is a free modern interpretation of the tradition.
+Small flowers seen from the side grow on both edges of a red stripe.
+Diamonds one inside another on a red stripe. A dotted navy line crosses them, small hearts sit between.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f6f0e1, the main colours are #a8201c and #1d2d5c, with #de8a1f for accents and #1b1819 for outlines.
+Traditional palette · Red on white linen comes first, then black and navy. Orange or yellow appears in thin lines.
+Colour check in five views passed. Minimum contrast 5.50∶1, minimum OKLab distance 0.148.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school pidliashshia --scheme repeat --grid 3 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://wmuzeach.pl/all-objects/CbPlPWVunONnQ1Yr3CL4_towel-with-pereboras-rucznik-
+https://wmuzeach.pl/all-objects/BDJOZ36zslHc4lgaGaIW_womens-shirt-
+https://spadok.org.ua/pidlyashshya/scho-my-zna-mo-pro-pidlyashshya
+https://pismofolkowe.pl/artykul/nadbuzanskie-tradycje-tkackie-5581
+https://nikidw.edu.pl/perebory-skarby-sztuki-tkackiej/
+https://kulturaenter.pl/article/etnografia-perebory-i-wzory-nadbuzanskie/
+https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/5443/1/BB_8_2016_I.Matus_Trendy_dekoracyjne_podlaskich_strojow_i_tkanin_uzytkowych.pdf
+https://en.wikipedia.org/wiki/Rusi%C5%82y

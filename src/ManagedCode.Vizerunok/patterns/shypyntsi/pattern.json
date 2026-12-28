@@ -1,0 +1,269 @@
+{
+  "key": "shypyntsi",
+  "title": {
+    "en": "Shypyntsi A painted pottery",
+    "uk": "Мальований посуд Шипинців А",
+    "sources": [
+      "yak",
+      "page"
+    ]
+  },
+  "label": {
+    "en": "Shypyntsi",
+    "uk": "Шипинці",
+    "sources": [
+      "yak"
+    ]
+  },
+  "craft": {
+    "en": "Painted Trypillia pottery",
+    "uk": "Мальований трипільський посуд",
+    "sources": [
+      "yak"
+    ]
+  },
+  "region": {
+    "en": "Bukovyna",
+    "uk": "Буковина",
+    "sources": [
+      "yak2011"
+    ]
+  },
+  "oblast": {
+    "en": "Chernivtsi",
+    "uk": "Чернівецька",
+    "sources": [
+      "yak"
+    ]
+  },
+  "place": {
+    "en": "Shypyntsi, Chernivtsi district, Chernivtsi oblast",
+    "uk": "Шипинці, Чернівецький район, Чернівецька область",
+    "sources": [
+      "yak",
+      "wiki"
+    ]
+  },
+  "lat": 48.378,
+  "lon": 25.753,
+  "description": {
+    "en": "Black, red and white lines run close together. They curl into volutes, turn back in a meander and break into triangles. Hardly any place on the vessel stays empty.",
+    "uk": "Чорні, червоні й білі лінії йдуть щільно одна біля одної. Вони скручуються у волюти, повертають меандром і ламаються на трикутники. Порожнього місця на посудині майже немає.",
+    "sources": [
+      "yak"
+    ]
+  },
+  "history": [
+    {
+      "year": 1893,
+      "en": "A local teacher, Vasyl Ariichuk, noticed the ancient settlement on the edge of the village. In 1893 Josef Szombathy led an expedition here from Vienna.",
+      "uk": "Давнє поселення на околиці села помітив місцевий учитель Василь Арійчук. У 1893 році сюди приїхала з Відня експедиція Йозефа Шомбаті.",
+      "sources": [
+        "yak"
+      ]
+    },
+    {
+      "year": 1937,
+      "en": "Oleh Kandyba, also known as the poet Oleh Olzhych, published a book about the finds with 574 pictures.",
+      "uk": "Олег Кандиба, відомий також як поет Олег Ольжич, видав про ці знахідки книжку із 574 малюнками.",
+      "sources": [
+        "hawkes",
+        "wiki"
+      ]
+    },
+    {
+      "year": 2020,
+      "en": "Yana Yakovyshyna described 35 pieces of the oldest layer, called Shypyntsi A. Some of them are kept in the Lviv Historical Museum. The later layers of the same place look different.",
+      "uk": "Яна Яковишина описала 35 уламків з найдавнішого шару, який називають Шипинці А. Частина з них зберігається у Львівському історичному музеї. Пізніші шари цього самого місця мають інший вигляд.",
+      "sources": [
+        "yak"
+      ]
+    },
+    {
+      "year": null,
+      "en": "“Volute”, “meander” and “horseshoe” are the words of today’s researchers. What the potters called these figures and what they meant is unknown.",
+      "uk": "«Волюта», «меандр» і «підкова» це слова сучасних дослідників. Як називали ці фігури самі гончарі й що вони означали, невідомо.",
+      "sources": [
+        "yak"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Most often the vessel was covered with red. Broad black bands were painted on it, and thin white lines filled the red between them. Some vessels were painted red on white, and one has white on black.",
+    "uk": "Найчастіше посудину вкривали червоним. По ньому малювали широкі чорні смуги, а червоне між ними заповнювали тонкими білими лініями. Деякі посудини розписали червоним по білому, а одну білим по чорному.",
+    "sources": [
+      "yak"
+    ]
+  },
+  "usage": {
+    "en": "This is tableware: cups, lids, bowls, pear-shaped pots and ladles. On the cups the pattern covers almost the whole outside, and some bowls and lids are painted inside too.",
+    "uk": "Це столовий посуд: кубки, покришки, миски, грушоподібні посудини й черпаки. На кубках візерунок укриває майже весь зовнішній бік, а деякі миски й покришки мальовані ще й усередині.",
+    "sources": [
+      "yak"
+    ]
+  },
+  "colors": {
+    "en": "Brick red, black and white, the three paints of these sherds. We chose the shades for the screen.",
+    "uk": "Цеглясто-червона, чорна й біла, саме такі три фарби на цих уламках. Відтінки для екрана добрали ми.",
+    "sources": [
+      "yak"
+    ]
+  },
+  "pen": "glaze",
+  "palettes": [
+    {
+      "ground": "#c65c30",
+      "main": "#1c1210",
+      "second": "#f8ecd6",
+      "accent": "#f3d9ae",
+      "line": "#1c1210"
+    },
+    {
+      "ground": "#cd6f38",
+      "main": "#241613",
+      "second": "#fdf3e1",
+      "accent": "#f6dcb4",
+      "line": "#241613"
+    },
+    {
+      "ground": "#b9562c",
+      "main": "#140c0b",
+      "second": "#f1e0c2",
+      "accent": "#ecca98",
+      "line": "#140c0b"
+    }
+  ],
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Radial"
+  ],
+  "schemeSources": [
+    "yak"
+  ],
+  "layout": {
+    "focus": {
+      "Bands": [
+        0,
+        1
+      ],
+      "Repeat": [
+        2,
+        3,
+        4
+      ],
+      "Radial": [
+        5
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "pottery",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": -4300,
+      "en": "Shypyntsi A belongs to the end of the stage that archaeologists call BI. Taras Tkachuk dates the painted pottery of this stage near the Carpathians to about 4400–4300 BCE. This is the date of the stage, not of one vessel.",
+      "uk": "Шипинці А належать до кінця етапу, який археологи називають ВІ. Тарас Ткачук датує мальований посуд цього етапу на Прикарпатті приблизно 4400–4300 роками до нашої ери. Це дата етапу, а не однієї посудини.",
+      "sources": [
+        "yak",
+        "tkachuk"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "yak",
+      "title": "Керамічна збірка трипільського поселення Шипинці А в контексті видозміни розписного посуду на межі етапів ВІ та ВІ–ВІІ",
+      "english": {
+        "title": "Collection of ceramic from Trypillian settlement of Shypyntsi A in the context of changes of painted tableware on the turn of stages BI and BI–BII",
+        "author": "Yana Yakovyshyna"
+      },
+      "author": "Яна Яковишина",
+      "year": 2020,
+      "kind": "Article",
+      "url": "https://www.inst-ukr.lviv.ua/download.php?portfolioitemid=420",
+      "supports": {
+        "en": "History of the finds, pp. 299–300. Styles, colours and motifs, pp. 302–305. Drawings of the sherds, figures 1–4",
+        "uk": "Історія знахідок, с. 299–300. Стилі, барви й мотиви, с. 302–305. Прорисовки уламків, рис. 1–4"
+      }
+    },
+    {
+      "id": "page",
+      "title": "Матеріали і дослідження з археології Прикарпаття і Волині. Вип. 24",
+      "english": {
+        "title": "Materials and studies on archaeology of Sub-Carpathian and Volhynian area. Issue 24",
+        "author": "Krypiakevych Institute of Ukrainian Studies"
+      },
+      "author": "Інститут українознавства ім. І. Крип’якевича НАН України",
+      "year": 2020,
+      "kind": "Article",
+      "url": "https://inst-ukr.lviv.ua/uk/publications/materials/arch/33-024-materialy-i-doslidzhennya-z-arkheolohiyi-vyp-24/?id=420",
+      "supports": {
+        "en": "Abstract of the article on Shypyntsi A with the list of motifs",
+        "uk": "Анотація статті про Шипинці А з переліком мотивів"
+      }
+    },
+    {
+      "id": "tkachuk",
+      "title": "Контакти енеолітичних культур та їх локальних груп",
+      "english": {
+        "title": "Contacts of Eneolithic cultures and their local groups",
+        "author": "Taras Tkachuk"
+      },
+      "author": "Тарас Ткачук",
+      "year": 2017,
+      "kind": "Article",
+      "url": "https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4",
+      "supports": {
+        "en": "Date of the painted pottery of stage BI near the Carpathians, about 4400–4300 BCE",
+        "uk": "Дата мальованого посуду етапу ВІ на Прикарпатті, близько 4400–4300 років до нашої ери"
+      }
+    },
+    {
+      "id": "hawkes",
+      "title": "Schipenitz: Kunst und Geräte eines Neolithischen Dorfes. By Oleh Kandyba",
+      "author": "Christopher Hawkes",
+      "year": 1938,
+      "kind": "Article",
+      "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/schipenitz-kunst-und-gerate-eines-neolithischen-dorfes-by-oleh-kandyba-vienna-anton-schroll-leipzig-h-keller-1937-pp-156-with-574-figs-24-marks/0C21FBC30797536BC6BD544E03CFD14A",
+      "supports": {
+        "en": "Review of Kandyba’s book of 1937, 156 pages and 574 figures",
+        "uk": "Рецензія на книжку Кандиби 1937 року, 156 сторінок і 574 малюнки"
+      }
+    },
+    {
+      "id": "yak2011",
+      "title": "Розписний орнамент керамічного посуду трипільського поселення Заліщики",
+      "english": {
+        "title": "Painted ornament of the pottery of the Trypillia settlement of Zalishchyky",
+        "author": "Yana Yakovyshyna"
+      },
+      "author": "Яна Яковишина",
+      "year": 2011,
+      "kind": "Article",
+      "url": "https://www.inst-ukr.lviv.ua/files/24/027Yakovyshyna.pdf",
+      "supports": {
+        "en": "Shypyntsi in Bukovyna as the older neighbour of the Zalishchyky pottery, p. 354",
+        "uk": "Шипинці на Буковині як старший сусід заліщицького посуду, с. 354"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Шипинці",
+      "english": {
+        "title": "Shypyntsi"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%B8%D0%BF%D0%B8%D0%BD%D1%86%D1%96",
+      "supports": {
+        "en": "Location of the village and the names of the diggers",
+        "uk": "Розташування села та імена дослідників"
+      }
+    }
+  ]
+}

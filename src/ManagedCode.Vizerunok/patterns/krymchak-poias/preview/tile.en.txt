@@ -1,0 +1,27 @@
+“Lviv” · Krymchak belt
+Historical pattern · Feodosiia, Crimea
+
+The belt that gave us most of the shapes was made in the 19th century. Krymchaks had jewellers of their own. The 1913 census of Karasubazar, now Bilohirsk, records the surname Kuiumdzhi, which means “jeweller”. Ihor Achkinazi gave his family’s belt to the museum in Simferopol.
+Silver wire was rolled into curls and soldered into openwork links. Tiny silver balls were set between the curls. Wire rings join the links, and the buckle comes apart. Other belts were made of braid with a silver buckle and plaques.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Curved plates on braid. Curved silver plates with small flowers sit on a woven braid. Rings and grains run between the rows.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #1b2836, the main colours are #dfe3e6 and #7b8894, with #f7f3e3 for accents and #c79a45 for outlines.
+Lightness adjusted for visibility #93a0ad → #7b8894.
+Traditional palette · Silver, darkened silver and a little gilding. The background colours are our choice, so that the fine wire can be seen.
+Colour check in five views passed. Minimum contrast 11.40∶1, minimum OKLab distance 0.088.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school krymchak-poias --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://ethnocrimea.ru/ru/stati-i-materialy/17042024-g-pojas-zhenskij-krymchakskij-.html
+https://collection.ethnomuseum.ru/entity/OBJECT/180372
+https://krymchaks.info/all-cat/%D1%8D%D1%82%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F/315-%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BE%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0-%D0%BA%D1%80%D1%8B%D0%BC%D1%87%D0%B0%D0%BA%D0%BE%D0%B2
+https://catalog.ethnomuseum.ru/entity/OBJECT/750006
+https://krym.aif.ru/society/razbitaya-lepeshka-i-40-kos-starinnye-svadebnye-obychai-krymchakov
+https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D0%BC%D1%87%D0%B0%D0%BA%D0%B8

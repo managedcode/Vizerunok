@@ -1,0 +1,229 @@
+{
+  "key": "mizrah",
+  "title": {
+    "en": "Mizrah, a Jewish papercut of Galicia",
+    "uk": "Мізрах, єврейська витинанка Галичини",
+    "sources": [
+      "museum",
+      "kosytska"
+    ]
+  },
+  "label": {
+    "en": "Mizrah",
+    "uk": "Мізрах",
+    "sources": [
+      "museum",
+      "kosytska"
+    ]
+  },
+  "craft": {
+    "en": "Papercutting and painting",
+    "uk": "Вирізування з паперу й розфарбовування",
+    "sources": [
+      "museum",
+      "kosytska"
+    ]
+  },
+  "region": {
+    "en": "Galicia",
+    "uk": "Галичина",
+    "sources": [
+      "kosytska"
+    ]
+  },
+  "oblast": {
+    "en": "Lviv",
+    "uk": "Львівська",
+    "sources": [
+      "kosytska",
+      "pidkamin"
+    ]
+  },
+  "place": {
+    "en": "Pidkamin, Lviv oblast",
+    "uk": "Підкамінь, Львівська область",
+    "sources": [
+      "museum",
+      "pidkamin"
+    ]
+  },
+  "lat": 49.945,
+  "lon": 25.326,
+  "description": {
+    "en": "Deer, birds, vines, crowns and twisted ribbons cut from one folded sheet of paper and coloured by hand. We took only the ornament, without prayers and holy names.",
+    "uk": "Олені, птахи, лоза, корони й переплетені стрічки, вирізані з одного складеного аркуша й розфарбовані вручну. Ми взяли тільки орнамент, без молитов і святих імен.",
+    "sources": [
+      "museum",
+      "kosytska"
+    ]
+  },
+  "history": [
+    {
+      "year": 1858,
+      "en": "A papercut from Litin in Podillia bears this date. It hung on the eastern wall of a sukkah, the hut for the feast of Sukkot. Two deer are cut in the middle of it.",
+      "uk": "Цей рік стоїть на витинанці з Літина на Поділлі. Вона висіла на східній стіні сукки, куреня на свято Суккот. Посередині вирізано двох оленів.",
+      "sources": [
+        "litin"
+      ]
+    },
+    {
+      "year": 1877,
+      "en": "Israel Dov Rosenbaum of Podkamen cut and painted a large mizrah, now in the Jewish Museum in New York. The clock on it may recall that Rosenbaum was a clockmaker. Two places in Galicia are called Pidkamin. We show the larger one, near Brody.",
+      "uk": "Ізраель Дов Розенбаум із Підкаменя вирізав і розмалював великий мізрах, який тепер у Єврейському музеї в Нью-Йорку. Годинник на ньому, можливо, нагадує, що Розенбаум був годинникарем. У Галичині є два Підкамені. Ми показуємо більший, біля Бродів.",
+      "sources": [
+        "museum",
+        "pidkamin"
+      ]
+    },
+    {
+      "year": 1880,
+      "en": "Pidkamin near Brody had 3,199 residents, and 1,545 of them were Jews.",
+      "uk": "У Підкамені біля Бродів жило 3199 людей, із них 1545 євреїв.",
+      "sources": [
+        "pidkamin"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The museum of ethnography in Lviv keeps Jewish papercuts from the early 20th century, among them rosettes, pairs of birds and roosters. They were shown at exhibitions at that time.",
+      "uk": "Музей етнографії у Львові зберігає єврейські витинанки початку ХХ століття, серед них розети, пари птахів і півнів. Тоді ж такі роботи показували на виставках.",
+      "sources": [
+        "kosytska"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The Holocaust destroyed most of the people who made these papercuts, and few old works remain. In recent decades artists have taken up the craft again.",
+      "uk": "Голокост знищив більшість людей, які робили ці витинанки, і давніх робіт лишилося мало. В останні десятиліття митці знову взялися за це ремесло.",
+      "sources": [
+        "kosytska"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The sheet is folded in half and cut, so both sides mirror each other. All parts stay joined. The open paper is laid on dark or coloured paper and painted.",
+    "uk": "Аркуш складають навпіл і вирізають, тож обидві половини дзеркальні. Усі частини лишаються з’єднаними. Розгорнуту витинанку кладуть на темний чи кольоровий папір і розфарбовують.",
+    "sources": [
+      "museum",
+      "kosytska"
+    ]
+  },
+  "usage": {
+    "en": "A mizrah hangs on the eastern wall of a home or synagogue and shows where to turn in prayer. Papercuts were also made for the feasts of Sukkot, Shavuot and Simchat Torah.",
+    "uk": "Мізрах висить на східній стіні дому чи синагоги й показує, куди звертатися під час молитви. Витинанки робили й до свят Суккот, Шавуот і Сімхат Тора.",
+    "sources": [
+      "museum",
+      "kosytska"
+    ]
+  },
+  "colors": {
+    "en": "The papercut from Pidkamin is cream paper on black, painted blue-green, red, yellow and orange. Our second set follows a Galician work of 1875, light paper on bright red and black, in calmer shades.",
+    "uk": "Витинанка з Підкаменя кремова на чорному, з синьо-зеленим, червоним, жовтим і оранжевим. Другий набір узято з галицької роботи 1875 року, світлий папір на червоному з чорним, але спокійніший.",
+    "sources": [
+      "museum",
+      "kosytska"
+    ]
+  },
+  "pen": "cut",
+  "palettes": [
+    {
+      "ground": "#1b1714",
+      "main": "#efe0ba",
+      "second": "#629aa9",
+      "accent": "#cb4a2a",
+      "line": "#e2bd45"
+    },
+    {
+      "ground": "#8f2a20",
+      "main": "#f5e9cb",
+      "second": "#1d1a17",
+      "accent": "#6d9a86",
+      "line": "#e3b63f"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "kosytska",
+    "museum"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "paper",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1877,
+      "en": "The mizrah by Israel Dov Rosenbaum, number 1987-136 in the Jewish Museum in New York, has the date 1877 in its inscription. The museum names the place as Podkamen, Ukraine.",
+      "uk": "Мізрах Ізраеля Дова Розенбаума, номер 1987-136 у Єврейському музеї в Нью-Йорку, має в написі дату 1877. Місцем музей називає Підкамінь в Україні.",
+      "sources": [
+        "museum"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "museum",
+      "title": "Mizrah",
+      "author": "The Jewish Museum, New York",
+      "year": null,
+      "kind": "Museum",
+      "url": "https://collections.thejewishmuseum.org/collection/2460-mizrah",
+      "supports": {
+        "en": "The papercut of 1877 from Podkamen, its use, technique, animals and the maker’s work as a clockmaker",
+        "uk": "Витинанка 1877 року з Підкаменя, її призначення, техніка, тварини та ремесло годинникаря"
+      }
+    },
+    {
+      "id": "kosytska",
+      "title": "Вирізки з паперу єврейських та кримськотатарських майстрів України",
+      "english": {
+        "title": "Paper cuttings by Jewish and Crimean Tatar masters of Ukraine",
+        "author": "Zinaida Kosytska"
+      },
+      "author": "Зінаїда Косицька",
+      "year": 2020,
+      "kind": "Article",
+      "url": "https://www.aphn-journal.in.ua/archive/32_2020/part_1/32-1_2020.pdf",
+      "supports": {
+        "en": "Mizrahs and rosettes, common motifs, joined parts, feasts, the Galician work of 1875 and the collection in Lviv",
+        "uk": "Мізрахи й рейзеле, поширені мотиви, з’єднані частини, свята, галицька робота 1875 року та збірка у Львові"
+      }
+    },
+    {
+      "id": "litin",
+      "title": "“Mizrah” Papercut for a Succah, Litin, Ukraine, 1858",
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://kehilalinks.jewishgen.org/Litin/papercut.html",
+      "supports": {
+        "en": "A dated papercut with two deer that hung on the eastern wall of a sukkah",
+        "uk": "Датована витинанка з двома оленями, яка висіла на східній стіні сукки"
+      }
+    },
+    {
+      "id": "pidkamin",
+      "title": "Підкамінь (селище)",
+      "english": {
+        "title": "Pidkamin"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D0%B4%D0%BA%D0%B0%D0%BC%D1%96%D0%BD%D1%8C_(%D1%81%D0%B5%D0%BB%D0%B8%D1%89%D0%B5)",
+      "supports": {
+        "en": "Where Pidkamin is and how many people lived there in 1880",
+        "uk": "Де розташований Підкамінь і скільки людей там жило 1880 року"
+      }
+    }
+  ]
+}

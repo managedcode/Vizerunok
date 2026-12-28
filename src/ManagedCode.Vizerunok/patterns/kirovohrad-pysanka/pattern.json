@@ -1,0 +1,247 @@
+{
+  "key": "kirovohrad-pysanka",
+  "title": {
+    "en": "Pysanky from around Kropyvnytskyi",
+    "uk": "Писанки з-під Кропивницького",
+    "sources": [
+      "rybalko",
+      "museum"
+    ]
+  },
+  "label": {
+    "en": "Kropyvnytskyi eggs",
+    "uk": "Писанки Кропивниччини",
+    "sources": [
+      "rybalko",
+      "museum"
+    ]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": [
+      "rybalko",
+      "museum"
+    ]
+  },
+  "region": {
+    "en": "Central Ukraine",
+    "uk": "Центральна Україна",
+    "sources": [
+      "rybalko",
+      "museum"
+    ]
+  },
+  "oblast": {
+    "en": "Kirovohrad",
+    "uk": "Кіровоградська",
+    "sources": [
+      "rybalko"
+    ]
+  },
+  "place": {
+    "en": "Villages of Inhulo-Kamianka, Makarykha, Hubivka and Vilshanka",
+    "uk": "Села Інгуло-Кам’янка, Макариха й Губівка та селище Вільшанка",
+    "sources": [
+      "rybalko"
+    ]
+  },
+  "lat": 48.52,
+  "lon": 32.25,
+  "description": {
+    "en": "Wedges, hen’s feet, red carnations and toothed suns on a black egg. Red, yellow and green shine between straw-yellow lines.",
+    "uk": "Клинці, курячі лапки, червоні гвоздики й зубчасті сонця на чорному яйці. Червоне, жовте й зелене світиться між солом’яними лініями.",
+    "sources": [
+      "rybalko"
+    ]
+  },
+  "history": [
+    {
+      "year": 1889,
+      "en": "Volodymyr Yastrebov taught at the real school in Yelysavethrad, now Kropyvnytskyi. That year he and his pupils began to gather village eggs.",
+      "uk": "Володимир Ястребов учителював у реальному училищі в Єлисаветграді, теперішньому Кропивницькому. Того року він з учнями почав збирати сільські писанки.",
+      "sources": [
+        "museum",
+        "rybalko"
+      ]
+    },
+    {
+      "year": 1895,
+      "en": "The school had 435 eggs, and 195 of them came from Yelysavethrad county.",
+      "uk": "В училищі було вже 435 писанок, із них 195 з Єлисаветградського повіту.",
+      "sources": [
+        "rybalko",
+        "museum"
+      ]
+    },
+    {
+      "year": 1899,
+      "en": "Kulzhynskyi’s printed catalogue described 58 eggs from what is now Kirovohrad oblast. It gave village names and drew 17 of the eggs.",
+      "uk": "Друкований каталог Кульжинського описав 58 писанок із теперішньої Кіровоградщини. У ньому є назви сіл, а 17 писанок ще й намальовано.",
+      "sources": [
+        "rybalko",
+        "book"
+      ]
+    },
+    {
+      "year": null,
+      "en": "One egg from Yastrebov’s collection is still kept in the Poltava museum. It comes from Vilshanka, where Bulgarian settlers lived.",
+      "uk": "Одна писанка зі збірки Ястребова й досі лежить у полтавському музеї. Вона з Вільшанки, де жили болгари-переселенці.",
+      "sources": [
+        "rybalko",
+        "museum"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Lines are drawn with hot wax, then the egg goes into dye. The wax keeps the colour below it, so the work goes from light dyes to dark ones.",
+    "uk": "Лінії пишуть гарячим воском, потім яйце занурюють у фарбу. Віск береже колір під собою, тому йдуть від світлих фарб до темних.",
+    "sources": [
+      "unesco",
+      "wiki"
+    ]
+  },
+  "usage": {
+    "en": "Lines divide the egg into four or eight parts, with one figure in each. Girls gave eggs like “Half an Apple” to their betrothed.",
+    "uk": "Лінії ділять яйце на чотири або вісім частин, і в кожній є своя фігура. Писанки на зразок «Половини яблука» дівчата дарували нареченим.",
+    "sources": [
+      "rybalko"
+    ]
+  },
+  "colors": {
+    "en": "The ground is mostly black, sometimes red. The figures are red, yellow and green.",
+    "uk": "Тло здебільшого чорне, іноді червоне. Фігури червоні, жовті й зелені.",
+    "sources": [
+      "rybalko"
+    ]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#1b1613",
+      "main": "#f3d88f",
+      "second": "#c5341f",
+      "accent": "#e58f22",
+      "line": "#7f9c45"
+    }
+  ],
+  "schemeSources": [
+    "rybalko"
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      2,
+      3,
+      0
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        2,
+        3
+      ],
+      "Bands": [
+        1
+      ],
+      "Repeat": [
+        0,
+        4,
+        5
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1899,
+      "en": "The eggs were described with their villages and names in Kulzhynskyi’s printed catalogue of 1899.",
+      "uk": "Ці писанки із селами й назвами описано в друкованому каталозі Кульжинського 1899 року.",
+      "sources": [
+        "rybalko",
+        "book"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "rybalko",
+      "kind": "Article",
+      "title": "Писанки із зібрання В. Ястребова в каталозі «Опис колекції народних писанок», упорядкованому С. К. Кулжинським (1899 р.)",
+      "english": {
+        "title": "Pysanky from V. Yastrebov’s collection in S. K. Kulzhynskyi’s catalogue of 1899",
+        "author": "P. P. Rybalko"
+      },
+      "author": "П. П. Рибалко",
+      "year": 2012,
+      "url": "https://dspace.kntu.kr.ua/server/api/core/bitstreams/d84a4c26-24ef-46d7-bb40-b55f2a81a66f/content",
+      "supports": {
+        "en": "Villages, names, colours and layout of the eggs, pp. 378–394",
+        "uk": "Села, назви, кольори та поділ писанок, с. 378–394"
+      }
+    },
+    {
+      "id": "museum",
+      "kind": "Museum",
+      "title": "Від колекції з реалки до провідної інституції в області",
+      "english": {
+        "title": "From a school collection to the leading museum of the region",
+        "author": "Central Ukrainian Regional Museum of Local History"
+      },
+      "author": "Центральноукраїнський обласний краєзнавчий музей",
+      "year": 2023,
+      "url": "https://kokm.kr.ua/2023/12/14/%D0%B2%D1%96%D0%B4-%D0%BA%D0%BE%D0%BB%D0%B5%D0%BA%D1%86%D1%96%D1%97-%D0%B7-%D1%80%D0%B5%D0%B0%D0%BB%D0%BA%D0%B8-%D0%B4%D0%BE-%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%BE%D1%97-%D1%96%D0%BD%D1%81/",
+      "supports": {
+        "en": "Yastrebov and his pupils, 435 eggs in 1895, the Bulgarian egg in Poltava",
+        "uk": "Ястребов з учнями, 435 писанок у 1895 році, болгарська писанка в Полтаві"
+      }
+    },
+    {
+      "id": "book",
+      "kind": "Website",
+      "title": "Kulzhynskyi’s catalogue of 1899",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Ukr_Books/Kulzhynsky.html",
+      "supports": {
+        "en": "The printed catalogue of the Lubny museum and its regions",
+        "uk": "Друкований каталог лубенського музею та його регіони"
+      }
+    },
+    {
+      "id": "unesco",
+      "kind": "Register",
+      "title": "Pysanka, Ukrainian tradition and art of decorating eggs",
+      "author": "UNESCO",
+      "year": 2024,
+      "url": "https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134",
+      "supports": {
+        "en": "Wax and dye technique",
+        "uk": "Віск і фарби"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Писанка",
+      "english": {
+        "title": "Pysanka"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading, how a pysanka is made",
+        "uk": "Для додаткового читання, як пишуть писанку"
+      }
+    }
+  ]
+}

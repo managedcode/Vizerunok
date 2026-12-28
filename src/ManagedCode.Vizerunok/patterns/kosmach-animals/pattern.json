@@ -1,0 +1,321 @@
+{
+  "key": "kosmach-animals",
+  "order": 36,
+  "title": {
+    "en": "Animals on Kosmach pysanky",
+    "uk": "Звірі на космацьких писанках",
+    "sources": [
+      "study",
+      "library",
+      "horses"
+    ]
+  },
+  "label": {
+    "en": "Kosmach animals",
+    "uk": "Космацькі звірі",
+    "sources": [
+      "study",
+      "library"
+    ]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": [
+      "study",
+      "library"
+    ]
+  },
+  "region": {
+    "en": "Hutsul region",
+    "uk": "Гуцульщина",
+    "sources": [
+      "study",
+      "library"
+    ]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": [
+      "study",
+      "kosmach"
+    ]
+  },
+  "place": {
+    "en": "Kosmach, a mountain village near Kosiv",
+    "uk": "Космач, гірське село біля Косова",
+    "sources": [
+      "study",
+      "library",
+      "kosmach"
+    ]
+  },
+  "lat": 48.33,
+  "lon": 24.82,
+  "description": {
+    "en": "Deer, horses, goats, fish and birds stand among nets, dots and little fir twigs. Kosmach eggs are bright yellow and orange on black.",
+    "uk": "Олені, коники, козлики, рибки й пташки стоять серед сітки, крапок і ялинкових гілочок. Космацькі писанки яскраві, жовті й помаранчеві на чорному.",
+    "sources": [
+      "study",
+      "library",
+      "horses"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The museum in Lviv keeps an egg with horses from Kosmach. It is dated to the first third of the twentieth century.",
+      "uk": "Львівський музей зберігає писанку «коники» з Космача. Її датують першою третиною двадцятого століття.",
+      "sources": [
+        "study"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Two deer face each other with an ornament between them. This drawing has its own name, “Yasla”.",
+      "uk": "Два олені стоять один проти одного, а між ними візерунок. Такий малюнок має свою назву, «Ясла».",
+      "sources": [
+        "study"
+      ]
+    },
+    {
+      "year": 1968,
+      "en": "The Honchar Museum has a Kosmach egg with a bird on one side and a tree on the other. The tree has a flower with three petals and oak leaves.",
+      "uk": "У Музеї Гончара є писанка з Космача, де з одного боку пташка, а з другого дерево. На дереві квітка з трьома пелюстками й дубове листя.",
+      "sources": [
+        "birdtree"
+      ]
+    },
+    {
+      "year": null,
+      "en": "A library exhibition in Kyiv listed horses, goats, lambs, butterflies, hens, cows, fawns, roosters and fish on Kosmach eggs.",
+      "uk": "На виставці в київській бібліотеці назвали звірів із космацьких писанок. Це коники, козлики, баранчики, метелики, курочки, корівки, оленятка, півники й рибки.",
+      "sources": [
+        "library"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Lines are drawn on the egg with melted wax, then the egg goes into dye. Wax keeps the colour below it, so the work goes from light dyes to dark ones.",
+    "uk": "Розтопленим воском пишуть лінії на яйці, потім занурюють його у фарбу. Віск береже колір під собою, тому йдуть від світлих фарб до темних.",
+    "sources": [
+      "unesco",
+      "wiki"
+    ]
+  },
+  "usage": {
+    "en": "They are Easter eggs. An egg with two deer was also given to a couple at a wedding, with a wish for a long life in harmony, health and plenty.",
+    "uk": "Це великодні писанки. А писанку з двома оленями дарували ще й нареченим на весілля. Так бажали довгого життя в злагоді, здоров’ї та достатку.",
+    "sources": [
+      "study",
+      "unesco"
+    ]
+  },
+  "colors": {
+    "en": "Yellow and orange with white lines and a little green on black. Older eggs also have a brown ground.",
+    "uk": "Жовтий і помаранчевий із білими лініями та дрібкою зеленого на чорному. На старіших писанках тло буває й брунатне.",
+    "sources": [
+      "library",
+      "horses",
+      "colours"
+    ]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#1d130e",
+      "main": "#fdf3da",
+      "second": "#f4b92c",
+      "accent": "#cf4a1f",
+      "line": "#5f8c34"
+    },
+    {
+      "ground": "#4a2415",
+      "main": "#fdf3da",
+      "second": "#f0b030",
+      "accent": "#d9641f",
+      "line": "#7f9c3c"
+    }
+  ],
+  "schemeSources": [
+    "study",
+    "horses"
+  ],
+  "schemes": [
+    "Medallion",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      4,
+      0,
+      2
+    ],
+    "side": true,
+    "focus": {
+      "Medallion": [
+        4,
+        0
+      ],
+      "Bands": [
+        5,
+        0
+      ],
+      "Repeat": [
+        3,
+        2
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1933,
+      "en": "The museum in Lviv dates its Kosmach egg with horses, no. EP 57744, to the first third of the twentieth century. So 1933 is the latest possible year.",
+      "uk": "Львівський музей датує писанку «коники» з Космача за номером ЕП 57744 першою третиною двадцятого століття. Тож 1933 рік тут найпізніший можливий.",
+      "sources": [
+        "study"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+      "english": {
+        "title": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration",
+        "author": "Halyna Ivashkiv"
+      },
+      "author": "Галина Івашків",
+      "year": 2024,
+      "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf#page=27",
+      "supports": {
+        "en": "The Kosmach egg with horses (fig. 36), deer, “Yasla” and the wedding gift on p. 27 of the file, fish on p. 28",
+        "uk": "Писанка «коники» з Космача (іл. 36), олені, «Ясла» й весільний дарунок на сторінці 27 файлу, риби на сторінці 28"
+      }
+    },
+    {
+      "id": "library",
+      "kind": "Website",
+      "title": "Традиція гуцульської писанки. Випуск 12",
+      "english": {
+        "title": "The tradition of the Hutsul pysanka. Issue 12",
+        "author": "National Historical Library of Ukraine"
+      },
+      "author": "Національна історична бібліотека України",
+      "year": 2023,
+      "url": "https://nibu.kyiv.ua/exhibitions/688/",
+      "supports": {
+        "en": "Animals, colours and layout of Kosmach eggs",
+        "uk": "Звірі, кольори й поділ космацьких писанок"
+      }
+    },
+    {
+      "id": "horses",
+      "kind": "Museum",
+      "title": "Писанка «Коники». Музей Івана Гончара",
+      "english": {
+        "title": "Pysanka “Horses”. Ivan Honchar Museum"
+      },
+      "author": null,
+      "year": 1950,
+      "url": "https://honchar.org.ua/collections/detail/1253",
+      "supports": {
+        "en": "Two oval fields with pairs of horses, belts with rhombs, net and dots",
+        "uk": "Два овальні поля з парами коників, пояски з ромбами, сітка й крапки"
+      }
+    },
+    {
+      "id": "birdtree",
+      "kind": "Museum",
+      "title": "Писанка з пташкою та деревом, НДФ-4494. Музей Івана Гончара",
+      "english": {
+        "title": "Pysanka with a bird and a tree, NDF-4494. Ivan Honchar Museum"
+      },
+      "author": null,
+      "year": 1968,
+      "url": "https://honchar.org.ua/collections/detail/1695",
+      "supports": {
+        "en": "Kosmach egg with a bird, a tree, oak leaves, net and ox eyes",
+        "uk": "Космацька писанка з пташкою, деревом, дубовим листям, решіткою й воловими очками"
+      }
+    },
+    {
+      "id": "colours",
+      "kind": "Website",
+      "title": "Kosmach Pysanky",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Hutsul/Kosmach_Pysanky.html",
+      "supports": {
+        "en": "Older and newer colours, the net",
+        "uk": "Старіші й новіші кольори, сітка"
+      }
+    },
+    {
+      "id": "regions",
+      "kind": "Article",
+      "title": "Географія української писанки",
+      "english": {
+        "title": "The geography of the Ukrainian pysanka",
+        "author": "Halyna Danyliuk"
+      },
+      "author": "Галина Данилюк",
+      "year": 2023,
+      "url": "https://dovkola.media/heohrafiia-ukrainskoi-pysanky/",
+      "supports": {
+        "en": "Fish, hens, horses, ears of wheat and butterflies on Kosmach eggs",
+        "uk": "Рибки, курочки, коники, колоски й метелики на космацьких писанках"
+      }
+    },
+    {
+      "id": "kosmach",
+      "kind": "Wikipedia",
+      "title": "Космач (Косівський район)",
+      "english": {
+        "title": "Kosmach (Kosiv district)"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D0%BC%D0%B0%D1%87_(%D0%9A%D0%BE%D1%81%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+      "supports": {
+        "en": "Where the village is",
+        "uk": "Де лежить село"
+      }
+    },
+    {
+      "id": "unesco",
+      "kind": "Register",
+      "title": "Pysanka, Ukrainian tradition and art of decorating eggs",
+      "author": "UNESCO",
+      "year": 2024,
+      "url": "https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134",
+      "supports": {
+        "en": "Wax and dye technique, heritage listing of 2024",
+        "uk": "Віск і фарби, внесення до переліку спадщини 2024 року"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Писанка",
+      "english": {
+        "title": "Pysanka"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading, how a pysanka is made",
+        "uk": "Для додаткового читання, як пишуть писанку"
+      }
+    }
+  ]
+}

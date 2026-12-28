@@ -1,0 +1,27 @@
+“Lviv” · Painted pottery of Pistyn
+Historical pattern · Pistyn, Kosiv district, Ivano-Frankivsk oblast
+
+From the end of the 18th century Pistyn made its widest range of dishes, and its painting was at its finest. Families of potters worked here: the Voloshchuks, the Zondiuks, the Koshaks and the Tymchuks. Petro Koshak’s stove and dishes were shown at the big exhibition in Lviv, and he received a silver medal. Volodymyr Dzieduszycki bought some of them for his museum. They are still kept in Lviv. At the end of the 1940s factory dishes and high taxes pushed the potters out. In the early 1950s pottery in Pistyn came to an end.
+The pot is thrown on a wheel and covered with white clay. The potter scratches the outline, fills it with paint, glazes the piece and fires it a second time. Colour was also trailed from a small horn, and on the rim wet stripes were pulled into a marbled edge.
+
+You chose the school. The name determines the details of the design.
+Each pair of columns shows a motif and its mirror image. The drawing is a free modern interpretation of the tradition.
+Zirka (star). A star with six rays inside a frame of points and round lobes. A garland of flowers and beaded twigs runs around it.
+Vazon (pot of flowers). A pot with a net pattern. Tulips, bell flowers, round flowers and toothed leaves grow from it.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fcf4e0, the main colours are #4f8a45 and #e2a42a, with #3a6795 for accents and #4b2812 for outlines.
+Traditional palette · White ground, golden yellow, green and a brown line. Newcomers, Petro Koshak among them, brought in more brown and blue at the end of the 19th century. We chose the shades for the screen.
+Colour check in five views passed. Minimum contrast 3.58∶1, minimum OKLab distance 0.082.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school pistyn-keramika --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://esu.com.ua/article-881539
+https://nz.lviv.ua/archiv/2025-4/5.pdf
+https://honchar.org.ua/en/collections/detail/2124
+https://honchar.org.ua/en/collections/detail/2276
+https://zaxid.net/dekor_gutsulskoyi_narodnoyi_keramiki_n1416253
+https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%81%D1%82%D0%B8%D0%BD%D1%8C

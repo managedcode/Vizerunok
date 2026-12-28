@@ -1,0 +1,27 @@
+“Lviv” · Pereiaslav painted chest
+Historical pattern · Pereiaslav, Voronkiv, Divychky and Mazinky, Kyiv oblast
+
+The two oldest chests in the Pereiaslav museum are dated to the first half of the 19th century. One has a wreath with dog roses, the other a tree of life with a large dark red flower. A small 19th-century chest from Voronkiv has a dark blue ground. A vase with a ribbon and two animals are painted on it. A chest of the late 19th century, painted with plants, was found in Mazinky. A chest from Divychky is dated to about 1901–1915. It is green, with flowers in oil paint and iron along its edges. The museum in Pereiaslav has 61 chests. Local makers built more than half of them.
+Ukrainian chest painters began with the brightest flowers and made no preliminary drawing. They filled the empty places with smaller flowers. On the green chest from Divychky the flowers are in oil paint.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Two bouquets stand side by side in jugs with handles. An iron strap with nails runs below them.
+Shypshyna (dog rose). Orange and red dog roses are woven with leaves into a wreath. One large flower lies in the middle.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #17302a, the main colours are #f4e6c4 and #ed973e, with #b5301f for accents and #6f8f4a for outlines.
+Lightness adjusted for visibility #df8a2e → #ed973e.
+Traditional palette · Mostly a dark green ground with orange and red flowers touched with white. Some chests have a brown or blue ground.
+Colour check in five views passed. Minimum contrast 10.84∶1, minimum OKLab distance 0.087.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school skrynia-pereiaslav --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://perejaslav.org.ua/biblioteka/kolekciya-skrin-pereyaslav-hmelnickogo-zapovidnika.html
+https://etnoua.info/novyny/malovane-derevo-v-ukrajini-lidija-orel-2003/
+https://honchar.org.ua/collections/detail/2323
+https://kyiv.ua.museum-digital.org/object/1547
+https://nte.etnolog.org.ua/uploads/2016/5/publications/73.pdf

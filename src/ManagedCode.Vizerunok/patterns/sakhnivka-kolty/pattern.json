@@ -1,0 +1,281 @@
+{
+  "key": "sakhnivka-kolty",
+  "title": {
+    "en": "Sakhnivka kolty",
+    "uk": "Сахнівські колти",
+    "sources": [
+      "kolty",
+      "diadem"
+    ]
+  },
+  "label": {
+    "en": "Sakhnivka",
+    "uk": "Сахнівка",
+    "sources": [
+      "kolty",
+      "diadem"
+    ]
+  },
+  "craft": {
+    "en": "Jewellery",
+    "uk": "Ювелірство",
+    "sources": [
+      "kolty",
+      "esu"
+    ]
+  },
+  "region": {
+    "en": "Middle Dnipro",
+    "uk": "Середня Наддніпрянщина",
+    "sources": [
+      "diadem",
+      "esu"
+    ]
+  },
+  "oblast": {
+    "en": "Cherkasy",
+    "uk": "Черкаська",
+    "sources": [
+      "kolty",
+      "diadem"
+    ]
+  },
+  "place": {
+    "en": "Sakhnivka, Cherkasy oblast",
+    "uk": "Сахнівка, Черкаська область",
+    "sources": [
+      "kolty",
+      "diadem"
+    ]
+  },
+  "lat": 49.521,
+  "lon": 31.44,
+  "description": {
+    "en": "Gold with bright enamel: lilies, rosettes, small crosses, birds with a human face. These are the kolty and the diadem of the Sakhnivka hoard. Kolty are hollow gold pendants that women wore at both sides of the headdress.",
+    "uk": "Золото з яскравою емаллю: лілії, розетки, дрібні хрестики, птахи з людським обличчям. Так оздоблені колти й діадема із Сахнівського скарбу. Колти — порожнисті золоті підвіски, які жінки носили обабіч голови, на головному уборі.",
+    "sources": [
+      "kolty",
+      "diadem"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The jewellery was made in the 12th century. Scholars link the diadem with a workshop in Kyiv where local and Greek masters worked together.",
+      "uk": "Прикраси зробили у 12 столітті. Діадему дослідники пов’язують із київською майстернею, де разом працювали місцеві й грецькі майстри.",
+      "sources": [
+        "kolty",
+        "esu"
+      ]
+    },
+    {
+      "year": 1900,
+      "en": "The hoard was found by chance near Sakhnivka, on the Divych-Hora hillfort. Bohdan and Varvara Khanenko bought most of it and gave the diadem to the museum in Kyiv.",
+      "uk": "Скарб випадково знайшли біля Сахнівки, на городищі Дівич-гора. Більшу частину купили Богдан і Варвара Ханенки, а діадему передали київському музею.",
+      "sources": [
+        "diadem",
+        "story"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Thin gold strips were soldered on a gold plate to make tiny cells. The cells were filled with coloured glass powder, fired and polished. This work is called cloisonné enamel. Silver jewellery of the same time was often darkened with niello, a black metal paste.",
+    "uk": "На золоту пластину напаювали тоненькі золоті смужки, виходили дрібні комірки. Їх заповнювали кольоровим скляним порошком, випалювали й полірували. Це перегородчаста емаль. Срібні прикраси того часу часто оздоблювали черню, темним металевим сплавом.",
+    "sources": [
+      "story",
+      "ihnatieva"
+    ]
+  },
+  "usage": {
+    "en": "Kolty hung in pairs at the temples. They are hollow, so something fragrant may have been kept inside. The diadem was the main part of a princely crown, most likely a woman’s.",
+    "uk": "Колти висіли парою біля скронь. Вони порожнисті, тож усередині могли тримати пахощі. Діадема була головною частиною княжого вінця, найімовірніше жіночого.",
+    "sources": [
+      "kolty",
+      "esu"
+    ]
+  },
+  "colors": {
+    "en": "Gold, blue, red, white and turquoise, with a little green, yellow and black. We also show silver with black niello.",
+    "uk": "Золото, синій, червоний, білий і бірюзовий, трохи зеленого, жовтого й чорного. Окремо показуємо й срібло з темною черню.",
+    "sources": [
+      "kolty",
+      "esu",
+      "ihnatieva"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#d9a441",
+      "main": "#1f3f86",
+      "second": "#a32a22",
+      "accent": "#fbf2dc",
+      "line": "#2f9a8c"
+    },
+    {
+      "ground": "#e3b552",
+      "main": "#173a7a",
+      "second": "#94231f",
+      "accent": "#fdf6e4",
+      "line": "#1f7f78"
+    },
+    {
+      "ground": "#cfd3d2",
+      "main": "#1d2126",
+      "second": "#5c646c",
+      "accent": "#f6f3e8",
+      "line": "#9a7427"
+    }
+  ],
+  "schemeSources": [
+    "diadem",
+    "kolty"
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "metal",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1200,
+      "en": "The museum dates the gold kolty from the hoard to the 12th century. The diadem was probably made in the second half of the same century.",
+      "uk": "Музей датує золоті колти зі скарбу 12 століттям. Діадему, ймовірно, зробили у другій половині того самого століття.",
+      "sources": [
+        "kolty",
+        "esu"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "kolty",
+      "title": "Колти парні. Національний музей історії України",
+      "english": {
+        "title": "Pair of kolty. National Museum of the History of Ukraine"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://nmiu.org/exhibits/treasury/arch/517",
+      "supports": {
+        "en": "The gold kolty: two birds with human faces, rosette with two horns, colours, date, how they were worn",
+        "uk": "Золоті колти: два сирини, розетка з двома рогами, кольори, дата, як їх носили"
+      }
+    },
+    {
+      "id": "diadem",
+      "title": "Діадема. Національний музей історії України, ДМ-1783",
+      "english": {
+        "title": "Diadem. National Museum of the History of Ukraine, DM-1783"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://kyiv.ua.museum-digital.org/object/12993",
+      "supports": {
+        "en": "The diadem: rosettes in hearts, lilies, crosses on white enamel, place of the find, the Khanenko gift",
+        "uk": "Діадема: розетки в сердечках, лілії, хрестики на білій емалі, місце знахідки, дар Ханенків"
+      }
+    },
+    {
+      "id": "esu",
+      "title": "Сахнівська діадема. Енциклопедія Сучасної України",
+      "english": {
+        "title": "Sakhnivka diadem. Encyclopedia of Modern Ukraine",
+        "author": "R. S. Orlov"
+      },
+      "author": "Р. С. Орлов",
+      "year": 2025,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-889952",
+      "supports": {
+        "en": "Date, workshop, enamel colours, a crown that was probably a woman’s",
+        "uk": "Дата, майстерня, кольори емалі, вінець, імовірно жіночий"
+      }
+    },
+    {
+      "id": "story",
+      "title": "Sakhnivka’s Treasure. National Museum of the History of Ukraine",
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://artsandculture.google.com/story/UQWh1KmSWYa0MA",
+      "supports": {
+        "en": "How the hoard was found, the four-lobed chain, silver kolty, how cloisonné enamel was made",
+        "uk": "Як знайшли скарб, ланцюг із чотирипелюсткових бляшок, срібні колти, як робили перегородчасту емаль"
+      }
+    },
+    {
+      "id": "lytvyn",
+      "title": "Язичницька символіка орнаменту на жіночих прикрасах часів Київської Русі",
+      "english": {
+        "title": "Pagan Symbolism of the Ornament on Women’s Jewellery of Kyivan Rus",
+        "author": "Serhii Lytvyn"
+      },
+      "author": "Сергій Литвин",
+      "year": 2025,
+      "kind": "Article",
+      "url": "https://www.aphn-journal.in.ua/archive/84_2025/part_2/17.pdf",
+      "supports": {
+        "en": "Birds on both sides of a lily or a tree, plaited ornament on kolty, p. 103",
+        "uk": "Птахи обабіч лілії чи дерева, плетінка на колтах, с. 103"
+      }
+    },
+    {
+      "id": "kniazha",
+      "title": "Колт. Національний музей історії України, ДМ-1838",
+      "english": {
+        "title": "Kolt. National Museum of the History of Ukraine, DM-1838"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://kyiv.ua.museum-digital.org/object/12996",
+      "supports": {
+        "en": "A kolt from Kniazha Hora with a bird in profile and a lily in a circle",
+        "uk": "Колт із Княжої Гори: птах у профіль і лілія в колі"
+      }
+    },
+    {
+      "id": "ihnatieva",
+      "title": "Ювелірне мистецтво в Київській Русі",
+      "english": {
+        "title": "Jewellery in Kyivan Rus",
+        "author": "Diana Ihnatieva"
+      },
+      "author": "Діана Ігнатьєва",
+      "year": 2024,
+      "kind": "Website",
+      "url": "https://lvivhistoricalclub.com/2024/11/25/yuvelirne_mystetstvo_v_kyiivskii_rusi/",
+      "supports": {
+        "en": "Niello, enamel and granulation in the workshops of Kyiv and Chernihiv",
+        "uk": "Чернь, емаль і зернь у майстернях Києва та Чернігова"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Сахнівський скарб",
+      "english": {
+        "title": "Sakhnivka hoard"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D1%85%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D0%BA%D0%B0%D1%80%D0%B1",
+      "supports": {
+        "en": "Overview of the hoard",
+        "uk": "Огляд скарбу"
+      }
+    }
+  ]
+}

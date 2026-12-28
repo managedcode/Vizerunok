@@ -1,0 +1,31 @@
+“Lviv” · Carpets of the Ternivka Bulgarians
+Historical pattern · Ternivka, now a part of the city of Mykolaiv
+The tradition was written down in 1987.
+
+Bulgarians settled in Ternivka near Mykolaiv. The 114 families of the colony had 52 looms. There were 173 looms for 173 houses, one for each. Valerii Malyna published a study of the folk art of the Bulgarians of southern Ukraine. Volodymyr Hamza from Mykolaiv described the weaving and embroidery of the Ternivka Bulgarians.
+Women wove and dyed cloth and carpets on home looms. Wool goods were the main kind of weaving here, because the settlers kept sheep.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Stepped triangles touch with their tips and bases and cover the whole carpet.
+Round medallions with eight petals inside and pointed teeth along the edge. Smaller circles lie between them.
+Cherga (striped cover). Stripes of different width follow one another. Diamonds, a zigzag and little columns run inside them.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #96291b, the main colours are #f0dfb8 and #1d1715, with #d9982c for accents and #3f7a84 for outlines.
+Traditional palette · The embroidery of Ternivka is red and black, gold also appears in the costume. Old carpets from Chiprovtsi in Bulgaria are red, blue and green. We chose dark red, black, gold, cream and a bluish green.
+Colour check in five views passed. Minimum contrast 5.40∶1, minimum OKLab distance 0.117.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school ternivka --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nnpi.nuos.edu.ua/wp-content/uploads/2015/03/72.pdf
+https://file.lib.in.ua/pdf/kraieznavstvo-2005-n1-4.pdf
+https://www.up.mk.ua/mainpage/show_item/61889
+https://www.abcdar.com/magazine/XXXIV/Dzl_2026_br34_07_Olga_Kolot_Leksika_i_simvolika_na_narodnia_kostum_na_ternivskite_bulgari.pdf
+https://resource.history.org.ua/cgi-bin/eiu/history.exe?I21DBN=EIU&P21DBN=EIU&S21STN=1&S21REF=10&S21FMT=eiu_all&C21COM=S&S21CNR=20&S21P01=0&S21P02=0&S21P03=TRN%3D&S21COLORTERMS=0&S21STR=1.14.+1
+https://fnoi.uni-sofia.bg/wp-content/uploads/2021/11/13.-%D0%9C%D0%B0%D1%80%D0%B8%D0%B5%D1%82%D0%B0-%D0%A1%D0%B0%D0%B2%D1%87%D0%B5%D0%B2%D0%B0.pdf
+https://dspace.chmnu.edu.ua/jspui/bitstream/123456789/957/1/%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F.%20%D0%95%D1%82%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%96%D1%8F.%20%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0%2C%202019.pdf
+https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BD%D1%96%D0%B2%D0%BA%D0%B0_(%D0%9C%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D1%97%D0%B2)

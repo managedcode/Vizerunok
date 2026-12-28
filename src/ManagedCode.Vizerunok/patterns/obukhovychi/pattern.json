@@ -1,0 +1,235 @@
+{
+  "key": "obukhovychi",
+  "lat": 50.99,
+  "lon": 29.77,
+  "pen": "weave",
+  "schemes": [
+    "Bands",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "ministry",
+    "bigkyiv"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#f3e9d2",
+      "main": "#b0261f",
+      "second": "#231f20",
+      "accent": "#d59524",
+      "line": "#2d5c86"
+    }
+  ],
+  "acceptance": {
+    "status": "recorded",
+    "object": "blankets",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1936,
+      "en": "In 1936 the hand-picked weaving of Mariia Posobchuk from Obukhovychi won a first-degree diploma at a folk art exhibition in Kyiv. The names of the patterns were written down much later.",
+      "uk": "1936 року перебірне ткання Марії Пособчук з Обуховичів отримало диплом першого ступеня на виставці народного мистецтва в Києві. Назви візерунків записали значно пізніше.",
+      "sources": [
+        "posobchuk",
+        "ministry"
+      ]
+    }
+  },
+  "title": {
+    "en": "Blankets of Obukhovychi",
+    "uk": "Обуховицькі рядна й радюжки",
+    "sources": [
+      "ministry"
+    ]
+  },
+  "label": {
+    "en": "Obukhovychi",
+    "uk": "Обуховичі",
+    "sources": [
+      "ministry"
+    ]
+  },
+  "region": {
+    "en": "Kyiv Polissia",
+    "uk": "Київське Полісся",
+    "sources": [
+      "ministry"
+    ]
+  },
+  "oblast": {
+    "en": "Kyiv",
+    "uk": "Київська",
+    "sources": [
+      "esu"
+    ]
+  },
+  "place": {
+    "en": "Obukhovychi, Vyshhorod district, Kyiv oblast",
+    "uk": "Обуховичі, Вишгородський район, Київська область",
+    "sources": [
+      "esu",
+      "ministry"
+    ]
+  },
+  "craft": {
+    "en": "Weaving",
+    "uk": "Ткацтво",
+    "sources": [
+      "ministry"
+    ]
+  },
+  "description": {
+    "en": "Stripes run across the cloth, and inside them stand columns, diamonds, small scales, window panes, periwinkles and clouds. The weavers of Obukhovychi gave these patterns their own names.",
+    "uk": "Полотном упоперек ідуть смуги, а в них стоять стовпчики, ромби, дрібна луска, шибки, барвінок і хмари. Обуховицькі ткалі дали цим візерункам власні назви.",
+    "sources": [
+      "ministry",
+      "kherson"
+    ]
+  },
+  "technique": {
+    "en": "The weaver passes small balls of coloured thread through the warp by hand. That is how one stripe can hold several colours.",
+    "uk": "Ткаля руками проводить між нитками основи маленькі клубочки кольорової пряжі. Тому в одній смузі може бути кілька кольорів.",
+    "sources": [
+      "ministry",
+      "kherson"
+    ]
+  },
+  "usage": {
+    "en": "Blankets called riadna and radiuzhky covered beds and sofas. The same looms made towels and runners for the table.",
+    "uk": "Ряднами й радюжками застеляли ліжка та дивани. На тих самих верстатах ткали рушники й настільники.",
+    "sources": [
+      "ministry",
+      "kherson"
+    ]
+  },
+  "colors": {
+    "en": "Red leads, with black and white beside it. Yellow, blue and green appear now and then. We chose red, black, yellow and blue on a linen ground.",
+    "uk": "Головний колір червоний, поруч чорний і білий. Часом трапляються жовтий, синій та зелений. Ми взяли червоний, чорний, жовтий і синій на лляному тлі.",
+    "sources": [
+      "bigkyiv"
+    ]
+  },
+  "history": [
+    {
+      "year": 1890,
+      "en": "Mariia Posobchuk was born in Obukhovychi. She learned to weave from her parents at the age of twelve.",
+      "uk": "В Обуховичах народилася Марія Пособчук. Ткати вона навчилася від батьків у дванадцять років.",
+      "sources": [
+        "posobchuk"
+      ]
+    },
+    {
+      "year": 1937,
+      "en": "After the diploma in Kyiv her weaving won another one at the World Exhibition in Paris.",
+      "uk": "Після диплома в Києві її тканини отримали ще один, на Всесвітній виставці в Парижі.",
+      "sources": [
+        "posobchuk"
+      ]
+    },
+    {
+      "year": 1958,
+      "en": "Hanna Veres and her mother Mariia Posobchuk opened a weaving workshop in the village. Fourteen to sixteen women worked there.",
+      "uk": "Ганна Верес і її мати Марія Пособчук відкрили в селі ткацьку майстерню. Там працювало 14–16 жінок.",
+      "sources": [
+        "ministry",
+        "kherson"
+      ]
+    },
+    {
+      "year": 1984,
+      "en": "A museum of weaving opened in Obukhovychi.",
+      "uk": "В Обуховичах відкрили музей ткацтва.",
+      "sources": [
+        "esu"
+      ]
+    },
+    {
+      "year": 2023,
+      "en": "Obukhovychi weaving was added to the National List of Intangible Cultural Heritage of Ukraine.",
+      "uk": "Обуховицьке ткацтво внесли до Національного переліку нематеріальної культурної спадщини України.",
+      "sources": [
+        "ministry"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ministry",
+      "kind": "Article",
+      "title": "Обуховицьке ткацтво — новий елемент Національного переліку нематеріальної культурної спадщини України",
+      "english": {
+        "title": "Obukhovychi weaving, a new element of the National List of Intangible Cultural Heritage of Ukraine"
+      },
+      "author": null,
+      "year": 2023,
+      "url": "https://mincult.gov.ua/news/obukhovytske-tkatstvo-novyy-element-natsionalnoho-pereliku-nematerialnoi-kulturnoi-spadshchyny-ukrainy/",
+      "supports": {
+        "en": "Names of the patterns, how they are woven, what they covered and the workshop of 1958",
+        "uk": "Назви візерунків, спосіб ткання, призначення речей і майстерня 1958 року"
+      }
+    },
+    {
+      "id": "kherson",
+      "kind": "Website",
+      "title": "Ткацтво та килимарство",
+      "english": {
+        "title": "Weaving and carpet making"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://lib.kherson.ua/tkatstvo-ta-kilimarstvo.htm",
+      "supports": {
+        "en": "The same names of patterns on the page of the Kherson library",
+        "uk": "Ті самі назви візерунків на сторінці херсонської бібліотеки"
+      }
+    },
+    {
+      "id": "bigkyiv",
+      "kind": "News",
+      "title": "Народне ремесло з Київщини поповнило Національний перелік нематеріальної культурної спадщини України",
+      "english": {
+        "title": "A folk craft of Kyiv oblast joined the National List of Intangible Cultural Heritage of Ukraine"
+      },
+      "author": null,
+      "year": 2023,
+      "url": "https://bigkyiv.com.ua/narodne-remeslo-z-kyyivshhyny-popovnylo-naczionalnyj-perelik-nematerialnoyi-kulturnoyi-spadshhyny-ukrayiny/",
+      "supports": {
+        "en": "Simple shapes, stripes and colours",
+        "uk": "Прості фігури, смуги та кольори"
+      }
+    },
+    {
+      "id": "posobchuk",
+      "kind": "Encyclopedia",
+      "title": "Пособчук Марія · Енциклопедія Сучасної України",
+      "english": {
+        "title": "Mariia Posobchuk · Encyclopedia of Modern Ukraine",
+        "author": "T. P. Honcharenko"
+      },
+      "author": "Т. П. Гончаренко",
+      "year": 2024,
+      "url": "https://esu.com.ua/article-885651",
+      "supports": {
+        "en": "The life of the weaver and the diplomas of 1936 and 1937",
+        "uk": "Життя ткалі та дипломи 1936 і 1937 років"
+      }
+    },
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Обуховичі · Енциклопедія Сучасної України",
+      "english": {
+        "title": "Obukhovychi · Encyclopedia of Modern Ukraine"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://esu.com.ua/article-75133",
+      "supports": {
+        "en": "The village, its weaving and the museum",
+        "uk": "Село, його ткацтво та музей"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+“Lviv” · Shypyntsi A painted pottery
+Historical pattern · Shypyntsi, Chernivtsi district, Chernivtsi oblast
+
+A local teacher, Vasyl Ariichuk, noticed the ancient settlement on the edge of the village. In 1893 Josef Szombathy led an expedition here from Vienna. Oleh Kandyba, also known as the poet Oleh Olzhych, published a book about the finds with 574 pictures. Yana Yakovyshyna described 35 pieces of the oldest layer, called Shypyntsi A. Some of them are kept in the Lviv Historical Museum. The later layers of the same place look different. “Volute”, “meander” and “horseshoe” are the words of today’s researchers. What the potters called these figures and what they meant is unknown.
+Most often the vessel was covered with red. Broad black bands were painted on it, and thin white lines filled the red between them. Some vessels were painted red on white, and one has white on black.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Lamana liniia (broken line). Nested angles and slanting strokes build rows of triangles.
+Meander. A black line turns back at sharp angles and leans to the side. Thin white lines follow it.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #c65c30, the main colours are #1c1210 and #f8ecd6, with #f3d9ae for accents and #1c1210 for outlines.
+Traditional palette · Brick red, black and white, the three paints of these sherds. We chose the shades for the screen.
+Colour check in five views passed. Minimum contrast 3.55∶1, minimum OKLab distance 0.347.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school shypyntsi --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.inst-ukr.lviv.ua/download.php?portfolioitemid=420
+https://inst-ukr.lviv.ua/uk/publications/materials/arch/33-024-materialy-i-doslidzhennya-z-arkheolohiyi-vyp-24/?id=420
+https://www.inst-ukr.lviv.ua/uk/publications/materials/arch/022/?id=4
+https://www.cambridge.org/core/journals/antiquity/article/abs/schipenitz-kunst-und-gerate-eines-neolithischen-dorfes-by-oleh-kandyba-vienna-anton-schroll-leipzig-h-keller-1937-pp-156-with-574-figs-24-marks/0C21FBC30797536BC6BD544E03CFD14A
+https://www.inst-ukr.lviv.ua/files/24/027Yakovyshyna.pdf
+https://uk.wikipedia.org/wiki/%D0%A8%D0%B8%D0%BF%D0%B8%D0%BD%D1%86%D1%96

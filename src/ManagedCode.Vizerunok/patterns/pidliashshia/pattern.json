@@ -1,0 +1,255 @@
+{
+  "key": "pidliashshia",
+  "lat": 51.7,
+  "lon": 23.217,
+  "pen": "weave",
+  "schemes": [
+    "Bands",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "towel",
+    "pawlina"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#f6f0e1",
+      "main": "#a8201c",
+      "second": "#1d2d5c",
+      "accent": "#de8a1f",
+      "line": "#1b1819"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "cloth",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1915,
+      "en": "A towel with perebory was woven in 1915 in the village of Rusiły. The National Museum in Lublin keeps it.",
+      "uk": "Рушник із переборами виткали 1915 року в селі Русіли. Його зберігає Національний музей у Любліні.",
+      "sources": [
+        "towel"
+      ]
+    }
+  },
+  "title": {
+    "en": "Perebory of Pidliashshia",
+    "uk": "Підляські перебори",
+    "sources": [
+      "ihnatiuk",
+      "towel"
+    ]
+  },
+  "label": {
+    "en": "Pidliashshia",
+    "uk": "Підляшшя",
+    "sources": [
+      "ihnatiuk"
+    ]
+  },
+  "region": {
+    "en": "Pidliashshia",
+    "uk": "Підляшшя",
+    "sources": [
+      "ihnatiuk"
+    ]
+  },
+  "oblast": {
+    "en": "Historical Pidliashshia, now Poland",
+    "uk": "Історичне Підляшшя, нині Польща",
+    "sources": [
+      "ihnatiuk",
+      "towel"
+    ]
+  },
+  "place": {
+    "en": "Historical Pidliashshia. The oldest dated towel we found comes from the village of Rusiły in present-day Poland.",
+    "uk": "Історичне Підляшшя. Найдавніший датований рушник, який ми знайшли, походить із села Русіли в сучасній Польщі.",
+    "sources": [
+      "towel",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Weaving",
+    "uk": "Ткацтво",
+    "sources": [
+      "towel",
+      "ihnatiuk"
+    ]
+  },
+  "description": {
+    "en": "Red patterned stripes called perebory run across white linen. They hold diamonds inside diamonds, stars, butterflies, zigzags and small flowers.",
+    "uk": "Білим лляним полотном ідуть червоні узорні смуги — перебори. У них ромби в ромбах, зірки, метелики, ламані лінії та маленькі квітки.",
+    "sources": [
+      "pawlina",
+      "trypuz",
+      "ihnatiuk"
+    ]
+  },
+  "technique": {
+    "en": "The weaver picks up the warp threads by hand and lays a coloured thread between them. On the towel from Rusiły the pattern looks the same on both sides.",
+    "uk": "Ткаля руками перебирає нитки основи й прокладає між ними кольорову. На рушнику з Русілів візерунок однаковий з обох боків.",
+    "sources": [
+      "towel",
+      "nikidw"
+    ]
+  },
+  "usage": {
+    "en": "Perebory adorned shirts, aprons, towels and tablecloths. On feast days girls covered their heads with patterned towels. In villages by the river Narew red towels were hung on icons at Easter, at Christmas and when there was a wedding in the family.",
+    "uk": "Переборами оздоблювали сорочки, запаски, рушники й настільники. У свято дівчата вкривали голову узорними рушниками. У селах над Нарвою червоні рушники вішали на ікони на Великдень, на Різдво та коли в родині було весілля.",
+    "sources": [
+      "ihnatiuk",
+      "matus"
+    ]
+  },
+  "colors": {
+    "en": "Red on white linen comes first, then black and navy. Orange or yellow appears in thin lines.",
+    "uk": "Найперше червоний на білому льоні, далі чорний і темно-синій. Помаранчевий або жовтий буває в тонких лініях.",
+    "sources": [
+      "towel",
+      "shirt",
+      "ihnatiuk"
+    ]
+  },
+  "history": [
+    {
+      "year": 1915,
+      "en": "Anna Wołos from Rusiły wove a towel with diamonds, a dotted navy line and small hearts. It adorned a home altar.",
+      "uk": "Анна Волос із Русілів виткала рушник із ромбами, темно-синьою пунктирною лінією та маленькими серцями. Ним прикрашали домашній вівтар.",
+      "sources": [
+        "towel"
+      ]
+    },
+    {
+      "year": 1920,
+      "en": "A festive woman’s shirt with perebory was made in Międzyrzec Podlaski between 1900 and 1920.",
+      "uk": "Між 1900 і 1920 роками в Межиріччі Підляському пошили святкову жіночу сорочку з переборами.",
+      "sources": [
+        "shirt"
+      ]
+    },
+    {
+      "year": null,
+      "en": "When a shirt wore out, the patterned stripes were taken off and sewn onto a new one.",
+      "uk": "Коли сорочка зношувалася, узорні смуги спорювали й пришивали до нової.",
+      "sources": [
+        "nikidw"
+      ]
+    },
+    {
+      "year": 2016,
+      "en": "Weaving of perebory by the river Bug was added to the national heritage list of Poland.",
+      "uk": "Ткання надбужанських переборів внесли до національного списку спадщини Польщі.",
+      "sources": [
+        "pawlina"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "towel",
+      "kind": "Museum",
+      "title": "Towel with pereboras (rucznik), E/4943/ML · National Museum in Lublin",
+      "author": "Anna Wołos",
+      "year": 1915,
+      "url": "https://wmuzeach.pl/all-objects/CbPlPWVunONnQ1Yr3CL4_towel-with-pereboras-rucznik-",
+      "supports": {
+        "en": "The towel of 1915, its pattern, colours and use",
+        "uk": "Рушник 1915 року, його візерунок, кольори та призначення"
+      }
+    },
+    {
+      "id": "shirt",
+      "kind": "Museum",
+      "title": "Woman’s shirt, E/3287/ML · National Museum in Lublin",
+      "author": null,
+      "year": null,
+      "url": "https://wmuzeach.pl/all-objects/BDJOZ36zslHc4lgaGaIW_womens-shirt-",
+      "supports": {
+        "en": "A festive shirt of 1900–1920 with perebory",
+        "uk": "Святкова сорочка 1900–1920 років із переборами"
+      }
+    },
+    {
+      "id": "ihnatiuk",
+      "kind": "Article",
+      "title": "Що ми знаємо про Підляшшя?",
+      "english": {
+        "title": "What do we know about Pidliashshia?",
+        "author": "Ivan Ihnatiuk"
+      },
+      "author": "Іван Ігнатюк",
+      "year": 2014,
+      "url": "https://spadok.org.ua/pidlyashshya/scho-my-zna-mo-pro-pidlyashshya",
+      "supports": {
+        "en": "Perebory on clothes, towels and tablecloths, their colours and feast days",
+        "uk": "Перебори на одязі, рушниках і настільниках, їхні кольори та свята"
+      }
+    },
+    {
+      "id": "pawlina",
+      "kind": "Article",
+      "title": "Nadbużańskie tradycje tkackie",
+      "author": "Bożenna Pawlina-Maksymiuk",
+      "year": 2020,
+      "url": "https://pismofolkowe.pl/artykul/nadbuzanskie-tradycje-tkackie-5581",
+      "supports": {
+        "en": "Names of the shapes, the colours and the heritage list",
+        "uk": "Назви фігур, кольори та список спадщини"
+      }
+    },
+    {
+      "id": "nikidw",
+      "kind": "Article",
+      "title": "Perebory – skarby sztuki tkackiej",
+      "author": "J. Radziewicz",
+      "year": 2024,
+      "url": "https://nikidw.edu.pl/perebory-skarby-sztuki-tkackiej/",
+      "supports": {
+        "en": "Stars of triangles and diamonds, side-view flowers, stripes moved to new shirts",
+        "uk": "Зірки з трикутників і ромбів, квіти збоку, смуги, перешиті на нові сорочки"
+      }
+    },
+    {
+      "id": "trypuz",
+      "kind": "Article",
+      "title": "Etnografia: Perebory i wzory nadbużańskie",
+      "author": "Monika Trypuz",
+      "year": 2023,
+      "url": "https://kulturaenter.pl/article/etnografia-perebory-i-wzory-nadbuzanskie/",
+      "supports": {
+        "en": "Butterflies, zigzags and the toothed or mushroom-shaped edge",
+        "uk": "Метелики, ламані лінії та край із зубцями або грибками"
+      }
+    },
+    {
+      "id": "matus",
+      "kind": "Article",
+      "title": "Trendy dekoracyjne podlaskich strojów i tkanin użytkowych w pierwszej połowie XX wieku",
+      "author": "Irena Matus",
+      "year": 2016,
+      "url": "https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/5443/1/BB_8_2016_I.Matus_Trendy_dekoracyjne_podlaskich_strojow_i_tkanin_uzytkowych.pdf",
+      "supports": {
+        "en": "Page 412: red towels on icons at Easter, Christmas and weddings",
+        "uk": "Сторінка 412: червоні рушники на іконах на Великдень, Різдво та весілля"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Rusiły",
+      "author": null,
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Rusi%C5%82y",
+      "supports": {
+        "en": "The village and its location",
+        "uk": "Село та його розташування"
+      }
+    }
+  ]
+}

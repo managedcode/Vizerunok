@@ -1,0 +1,23 @@
+“Lviv” · Richka bead inlay
+Historical pattern · Richka, Kosiv district, Ivano-Frankivsk oblast
+
+Works by Marko Mehedyniuk of Richka were shown at an exhibition in Kraków. Lviv and Kosiv saw them later. A cross of plum wood inlaid with beads is dated to this year. Such a cross was given to Emperor Franz Joseph. A cooperative of carvers opened in Richka. At first 60 people worked there, later about a hundred.
+The master drills a small hole for every bead, picks the bead up on a pin dipped in resin and presses it in with a little iron pestle. Twisted metal wire is laid between the beads.
+
+You chose the school. The name determines the details of the design.
+A broad band runs across the middle of the cloth. Smaller motifs line the top and bottom edges. The drawing is a free modern interpretation of the tradition.
+Khrest (cross). An equal-armed cross of beads with three small flowers on every arm. Loops of wire hold a bead flower between the arms.
+Ruzha (rosette). A rosette of eight pointed petals, white and red in turn, filled with small beads. Drops of wire shine between the petals.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #4a2414, the main colours are #f8f0dd and #5f9fd2, with #cb3420 for accents and #dda745 for outlines.
+Traditional palette · White, dark red and blue beads, less often green, on dark plum, pear or yew wood.
+Colour check in five views passed. Minimum contrast 11.48∶1, minimum OKLab distance 0.149.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school richka --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://nz.lviv.ua/archiv/2020-1/12.pdf#page=4
+https://osvita.ua/vnz/reports/culture/11515/

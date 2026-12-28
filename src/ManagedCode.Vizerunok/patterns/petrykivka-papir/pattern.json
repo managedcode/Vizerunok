@@ -1,0 +1,251 @@
+{
+  "key": "petrykivka-papir",
+  "title": {
+    "en": "Petrykivka pictures on paper",
+    "uk": "Петриківські мальовки на папері",
+    "sources": [
+      "museum",
+      "inquiry"
+    ]
+  },
+  "label": {
+    "en": "Maliovky",
+    "uk": "Мальовки",
+    "sources": [
+      "museum",
+      "inquiry"
+    ]
+  },
+  "craft": {
+    "en": "Painting on paper",
+    "uk": "Розпис на папері",
+    "sources": [
+      "museum",
+      "encyclopedia"
+    ]
+  },
+  "region": {
+    "en": "Middle Dnipro region",
+    "uk": "Середня Наддніпрянщина",
+    "sources": [
+      "inquiry"
+    ]
+  },
+  "oblast": {
+    "en": "Dnipropetrovsk",
+    "uk": "Дніпропетровська",
+    "sources": [
+      "museum",
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Petrykivka, Dnipropetrovsk oblast",
+    "uk": "Петриківка, Дніпропетровська область",
+    "sources": [
+      "museum",
+      "authentic"
+    ]
+  },
+  "lat": 48.72,
+  "lon": 34.62,
+  "description": {
+    "en": "Flowers, curling leaves, berries and birds painted on thin paper. Such pictures were glued to the white walls of a house in place of wall painting.",
+    "uk": "Квіти, кучеряве листя, ягоди й птахи, намальовані на тонкому папері. Такі мальовки клеїли на білі стіни хати замість настінного розпису.",
+    "sources": [
+      "inquiry",
+      "authentic",
+      "encyclopedia"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "Paper pictures appeared at the end of the 19th century, when bright factory dyes came to the village. A picture could be painted ahead of time, carried anywhere and replaced with a new one.",
+      "uk": "Мальовки з’явилися наприкінці ХІХ століття, коли до села дійшли яскраві фабричні барвники. Їх можна було намалювати заздалегідь, повезти куди завгодно й замінити новими.",
+      "sources": [
+        "inquiry"
+      ]
+    },
+    {
+      "year": 1913,
+      "en": "The artist Yevheniia Evenbakh copied Petrykivka house painting onto tracing paper. Ten of her sheets can be seen online. They show the village flowers that the paper pictures repeated.",
+      "uk": "Художниця Євгенія Евенбах перемалювала на кальку розписи петриківських хат. Десять її аркушів можна побачити в мережі. На них ті сільські квіти, які повторювали й на мальовках.",
+      "sources": [
+        "evenbakh"
+      ]
+    },
+    {
+      "year": 1929,
+      "en": "The history museum in Dnipro keeps 60 works by Tetiana Pata, made in the 1920s and the 1950s. It also has several old paper pictures that came from Kseniia Hololobova, the museum librarian in the 1920s.",
+      "uk": "Історичний музей у Дніпрі зберігає 60 робіт Тетяни Пати 1920-х і 1950-х років. Є там і кілька старовинних мальовок від Ксенії Гололобової, яка у 1920-х була бібліотекаркою музею.",
+      "sources": [
+        "museum"
+      ]
+    },
+    {
+      "year": 1936,
+      "en": "A school of painting opened in Petrykivka. Paper pictures slowly turned from house decoration into works that are framed and shown.",
+      "uk": "У Петриківці відкрили школу розпису. Мальовки поступово перетворилися з хатньої оздоби на картини, які беруть у рамку й показують на виставках.",
+      "sources": [
+        "museum",
+        "inquiry"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Painted straight away, without a pencil sketch, with egg tempera and a brush of cat hair. A flower is built from a few kinds of strokes. The comb starts thick and ends thin, the grain does the opposite.",
+    "uk": "Малюють одразу, без олівця, яєчною темперою та пензликом із котячої шерсті. Квітка складається з кількох видів мазків. Гребінчик починається товсто й закінчується тонко, а зернятко навпаки.",
+    "sources": [
+      "encyclopedia",
+      "inquiry"
+    ]
+  },
+  "usage": {
+    "en": "The sheets were glued above windows, on the chimney of the stove and on the walls. People bought them at bazaars and fairs. Before great feasts the walls were whitewashed and decorated anew.",
+    "uk": "Аркуші клеїли над вікнами, на комині й на стінах. Їх купували на базарах і ярмарках. Перед великими святами стіни білили й прикрашали заново.",
+    "sources": [
+      "inquiry",
+      "authentic"
+    ]
+  },
+  "colors": {
+    "en": "The copies of 1913 show red, blue, yellow-orange and olive green on light paper. Some also have a raspberry colour, which we left out. We took a calm brick red.",
+    "uk": "На копіях 1913 року бачимо червоне, синє, жовтогаряче й оливково-зелене на світлому папері. Подекуди є й малинове, його ми не взяли. Червоне в нас спокійне, цегляне.",
+    "sources": [
+      "evenbakh"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#fbf4e2",
+      "main": "#b4281d",
+      "second": "#254487",
+      "accent": "#e39a2d",
+      "line": "#7f8733"
+    },
+    {
+      "ground": "#fdfaf1",
+      "main": "#a3231b",
+      "second": "#1a3c77",
+      "accent": "#dd9430",
+      "line": "#6c7d35"
+    }
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "schemeSources": [
+    "inquiry",
+    "encyclopedia"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "paper",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1929,
+      "en": "The Dnipro museum dates the older part of its works by Tetiana Pata to the 1920s and shows her paper pictures. It gives no exact year, so 1929 stands here for the end of that decade.",
+      "uk": "Музей у Дніпрі датує старшу частину робіт Тетяни Пати 1920-ми роками й показує її мальовки. Точного року він не називає, тому 1929 тут означає кінець того десятиліття.",
+      "sources": [
+        "museum"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "museum",
+      "title": "Інформація про колекцію петриківського декоративного розпису із зібрання ДНІМ",
+      "english": {
+        "title": "The collection of Petrykivka decorative painting of the Dnipro National Historical Museum"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Museum",
+      "url": "https://www.museum.dp.ua/uk/petrikovka_2/",
+      "supports": {
+        "en": "About 1,150 works in the collection, paintings by Tetiana Pata from the 1920s and 1950s, old paper pictures, the school of 1936",
+        "uk": "Близько 1150 творів у колекції, роботи Тетяни Пати 1920-х і 1950-х років, старовинні мальовки, школа 1936 року"
+      }
+    },
+    {
+      "id": "inquiry",
+      "title": "Appeal to Folk Traditions of Ornamentation in Petrykivka Painting of the 20th Century",
+      "author": "Oleksandr Kashchenko, Valerii Tovbych",
+      "year": 2025,
+      "kind": "Article",
+      "url": "https://journals.ltn.lodz.pl/Art-Inquiry/article/view/3244",
+      "supports": {
+        "en": "Paper pictures from the end of the 19th century, their forms, where they were glued, sale at fairs, tempera and strokes",
+        "uk": "Мальовки з кінця ХІХ століття, їхні форми, де їх клеїли, продаж на ярмарках, темпера й мазки"
+      }
+    },
+    {
+      "id": "evenbakh",
+      "title": "Петриківка 1913 року. Замальовки Євгенії Евенбах",
+      "english": {
+        "title": "Petrykivka in 1913. Drawings by Yevheniia Evenbakh"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Website",
+      "url": "https://petrykivka.org/exhibitions/evenbakh-petrykivka-1913/",
+      "supports": {
+        "en": "Ten copies of house painting made in Petrykivka in 1913 on tracing paper with tempera",
+        "uk": "Десять копій хатнього розпису, зроблених у Петриківці 1913 року темперою на кальці"
+      }
+    },
+    {
+      "id": "authentic",
+      "title": "Петриківський розпис – українське декоративно-орнаментальне малярство XIX – XXI ст.",
+      "english": {
+        "title": "Petrykivka painting, Ukrainian decorative painting of the 19th–21st centuries",
+        "author": "Olena Soboleva"
+      },
+      "author": "Олена Соболева",
+      "year": null,
+      "kind": "Article",
+      "url": "https://authenticukraine.com.ua/blog/petrikivskij-rozpis",
+      "supports": {
+        "en": "Paper pictures glued to walls, sale at bazaars and fairs, renewal before great feasts, flowers, fruits and birds",
+        "uk": "Мальовки на стінах, продаж на базарах і ярмарках, оновлення перед великими святами, квіти, плоди й птахи"
+      }
+    },
+    {
+      "id": "encyclopedia",
+      "title": "Petrykivka painting",
+      "author": "Daria Zelska-Darewych",
+      "year": 1993,
+      "kind": "Encyclopedia",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPetrykivkapainting.htm",
+      "supports": {
+        "en": "Pictures on thin paper sold at village markets, bouquets and runners, the strokes, the cat-hair brush",
+        "uk": "Малюнки на тонкому папері, які продавали на сільських базарах, букети й бігунці, мазки, пензлик із котячої шерсті"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Петриківський розпис",
+      "english": {
+        "title": "Petrykivka painting"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    }
+  ]
+}

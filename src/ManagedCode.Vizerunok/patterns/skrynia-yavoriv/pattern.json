@@ -1,0 +1,276 @@
+{
+  "key": "skrynia-yavoriv",
+  "title": {
+    "en": "Yavoriv painted chest",
+    "uk": "Яворівська мальована скриня",
+    "sources": [
+      "shpak",
+      "orel"
+    ]
+  },
+  "label": {
+    "en": "Yavoriv chest",
+    "uk": "Яворівська скриня",
+    "sources": [
+      "shpak"
+    ]
+  },
+  "craft": {
+    "en": "Painting",
+    "uk": "Розпис",
+    "sources": [
+      "shpak"
+    ]
+  },
+  "region": {
+    "en": "Yavoriv area of Galicia",
+    "uk": "Яворівщина, Галичина",
+    "sources": [
+      "shpak"
+    ]
+  },
+  "oblast": {
+    "en": "Lviv",
+    "uk": "Львівська",
+    "sources": [
+      "shpak"
+    ]
+  },
+  "place": {
+    "en": "Yavoriv and villages around it, including Staryi Yar, Lviv oblast",
+    "uk": "Яворів і довколишні села, зокрема Старий Яр, Львівська область",
+    "sources": [
+      "shpak",
+      "box"
+    ]
+  },
+  "lat": 49.94,
+  "lon": 23.39,
+  "description": {
+    "en": "A vase of flowers or a wreath blooms in the dark green “windows” of the chest. Small leaves, round ruzha flowers, paisley shapes and white dots surround it.",
+    "uk": "На темно-зелених «вікнах» скрині цвіте вазон або віночок. Довкола них дрібне листя, ружі, качечки й білі крапки.",
+    "sources": [
+      "shpak"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "People in and around Yavoriv have painted wood since the end of the 18th century. Chests were among the earliest painted things.",
+      "uk": "Розписувати дерево в Яворові й довкола почали з кінця вісімнадцятого століття. Скрині були серед найдавніших таких виробів.",
+      "sources": [
+        "shpak"
+      ]
+    },
+    {
+      "year": 1900,
+      "en": "Vases of flowers prevailed in the second half of the 19th century. The flowers grew from a pot or from a half circle.",
+      "uk": "У другій половині ХІХ століття на скринях переважали вазони. Квіти росли з посудини або з півкола.",
+      "sources": [
+        "shpak"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The museum in Lubaczów keeps a Yavoriv chest from the turn of the 20th century. It has two square fields with flowers in pots.",
+      "uk": "Музей у Любачеві має яворівську скриню зі зламу ХІХ і ХХ століть. На ній два квадратні поля з квітами в горщиках.",
+      "sources": [
+        "kresy"
+      ]
+    },
+    {
+      "year": 1915,
+      "en": "A chest from Staryi Yar is dated to about 1901–1915. It has circles, squares, roses, branches, paisley shapes and wreaths.",
+      "uk": "Скриню зі Старого Яру датують приблизно 1901–1915 роками. На ній є кола, квадрати, ружі, гілочки, качечки й вінки.",
+      "sources": [
+        "box"
+      ]
+    },
+    {
+      "year": 1939,
+      "en": "A younger chest in Lubaczów dates from the 1920s or 1930s. A wreath has taken the place of the vase.",
+      "uk": "Молодша скриня в Любачеві походить із 1920-х або 1930-х років. Замість вазона на ній уже вінок.",
+      "sources": [
+        "kresy"
+      ]
+    },
+    {
+      "year": null,
+      "en": "About thirty families made chests in Yavoriv itself.",
+      "uk": "У самому Яворові скрині робили близько тридцяти родин.",
+      "sources": [
+        "orel"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Chests were built from pine and linden boards. The side walls were scratched with a wooden comb, which left waves in the paint. The finished painting was coated with thin glue and, later, with varnish.",
+    "uk": "Скрині збивали із соснових і липових дощок. Бічні стінки дряпали дерев’яним гребінцем, і на фарбі лишалися хвилі. Готовий розпис укривали розведеним клеєм, пізніше лаком.",
+    "sources": [
+      "zaxid",
+      "orel"
+    ]
+  },
+  "usage": {
+    "en": "The chest was a required part of a bride’s wedding dowry. Wreaths of roses and leaves stood for maidenhood and the wedding.",
+    "uk": "Скриня була обов’язковою частиною весільного посагу молодої. Вінки з руж і листочків нагадували про дівоцтво й весілля.",
+    "sources": [
+      "shpak",
+      "orel"
+    ]
+  },
+  "colors": {
+    "en": "Dark green windows outlined in white, cherry-brown edges, yellow and red flowers, white dots.",
+    "uk": "Темно-зелені вікна з білою обвідкою, вишнево-коричневі краї, жовті й червоні квіти, білі крапки.",
+    "sources": [
+      "shpak",
+      "orel"
+    ]
+  },
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#1f4e36",
+      "main": "#f8efd9",
+      "second": "#e6b63e",
+      "accent": "#c03a27",
+      "line": "#5b2219"
+    },
+    {
+      "ground": "#4a1b14",
+      "main": "#f8efd9",
+      "second": "#e6b63e",
+      "accent": "#cf4a2c",
+      "line": "#1f4e36"
+    }
+  ],
+  "schemeSources": [
+    "shpak",
+    "box"
+  ],
+  "schemes": [
+    "Medallion",
+    "Axis",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0,
+      1,
+      5
+    ],
+    "side": true,
+    "focus": {
+      "Medallion": [
+        1,
+        0,
+        5
+      ],
+      "Axis": [
+        0,
+        5
+      ],
+      "Bands": [
+        2,
+        3
+      ],
+      "Repeat": [
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "wood",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "Shpak describes vases, ruzhas and paisley shapes on Yavoriv chests of the second half of the 19th century. A chest from the turn of the 20th century survives in the Lubaczów museum.",
+      "uk": "Шпак описує вазони, ружі й качечки на яворівських скринях другої половини ХІХ століття. Скриня зі зламу ХІХ і ХХ століть збереглася в музеї в Любачеві.",
+      "sources": [
+        "shpak",
+        "kresy"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "shpak",
+      "kind": "Article",
+      "title": "Традиційний розпис Яворівщини як джерело творчих інспірацій Наталії Дюг",
+      "english": {
+        "title": "The Traditional Painting of the Yavoriv Area as a Source of Inspiration for Nataliia Diuh",
+        "author": "Oksana Shpak"
+      },
+      "author": "Оксана Шпак",
+      "year": 2018,
+      "url": "https://nz.lviv.ua/archiv/2018-2/29.pdf",
+      "supports": {
+        "en": "Pages 494–496: windows, vases, wreaths, kachechky, verbivky, colours and a chest of the early 20th century",
+        "uk": "Сторінки 494–496: вікна, вазони, віночки, качечки, вербівки, кольори й скриня початку ХХ століття"
+      }
+    },
+    {
+      "id": "orel",
+      "kind": "Book",
+      "title": "Мальоване дерево в Україні",
+      "english": {
+        "title": "Painted Wood in Ukraine",
+        "author": "Lidiia Orel"
+      },
+      "author": "Лідія Орел",
+      "year": 2003,
+      "url": "https://etnoua.info/novyny/malovane-derevo-v-ukrajini-lidija-orel-2003/",
+      "supports": {
+        "en": "Families of Yavoriv chest makers, vases, wreaths, white window outlines, combing and varnish. The dowry and the carrying of the chest",
+        "uk": "Яворівські родини скринників, вазони, вінки, біла обвідка вікон, фляндрування й лак. Посаг і перевезення скрині"
+      }
+    },
+    {
+      "id": "kresy",
+      "kind": "Museum",
+      "title": "Dwie skrzynie, dwa pokolenia. Jaworowskie skrzynie wianne z kolekcji Muzeum Kresów w Lubaczowie",
+      "author": "Janusz Mazur",
+      "year": 2023,
+      "url": "https://muzeumkresow.eu/dwie-skrzynie-dwa-pokolenia-jaworowskie-skrzynie-wianne-z-kolekcji-muzeum-kresow-w-lubaczowie/",
+      "supports": {
+        "en": "Chests ML/E/3990 (turn of the 20th century) and ML/E/3991 (1920s to 1930s)",
+        "uk": "Скриня зі зламу ХІХ і ХХ століть (інвентарний номер 3990) та скриня 1920–1930-х років (номер 3991)"
+      }
+    },
+    {
+      "id": "box",
+      "kind": "Museum",
+      "title": "Скриня мальована КВС2012",
+      "english": {
+        "title": "Painted Chest KVS2012"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2446",
+      "supports": {
+        "en": "A chest from Staryi Yar, about 1901–1915",
+        "uk": "Скриня зі Старого Яру, приблизно 1901–1915 роки"
+      }
+    },
+    {
+      "id": "zaxid",
+      "kind": "News",
+      "title": "Яворівська спадщина: забавка, вишивка, пиріг (ZAXID.NET)",
+      "english": {
+        "title": "The Heritage of Yavoriv: Toy, Embroidery, Pie (ZAXID.NET)",
+        "author": "Iryna Kovalenko"
+      },
+      "author": "Ірина Коваленко",
+      "year": 2024,
+      "url": "https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727",
+      "supports": {
+        "en": "The green front, five flowers or stars in a vase, the comb for the side walls, pine and linden",
+        "uk": "Зелений перед скрині, п’ять квіток або зірочок у вазоні, гребінець для бічних стінок, сосна й липа"
+      }
+    }
+  ]
+}

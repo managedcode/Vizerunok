@@ -1,0 +1,253 @@
+{
+  "key": "kosiv-keptar",
+  "title": {
+    "en": "Kosiv keptar",
+    "uk": "Косівський кептар",
+    "sources": [
+      "vpu",
+      "carp"
+    ]
+  },
+  "label": {
+    "en": "Keptar",
+    "uk": "Кептар",
+    "sources": [
+      "vpu"
+    ]
+  },
+  "craft": {
+    "en": "Leather appliqué",
+    "uk": "Аплікація шкірою",
+    "sources": [
+      "vpu"
+    ]
+  },
+  "region": {
+    "en": "Hutsul region",
+    "uk": "Гуцульщина",
+    "sources": [
+      "vpu",
+      "carp"
+    ]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": [
+      "vpu",
+      "carp"
+    ]
+  },
+  "place": {
+    "en": "Kosiv and villages nearby, including Yavoriv and Verbovets, Ivano-Frankivsk oblast",
+    "uk": "Косів і довколишні села, зокрема Яворів і Вербовець, Івано-Франківська область",
+    "sources": [
+      "vpu",
+      "carp"
+    ]
+  },
+  "lat": 48.32,
+  "lon": 25.09,
+  "description": {
+    "en": "Shapes cut from thin leather lie on a sheepskin vest. There are curls, teeth and “crayfish”, edged with wool thread and held by metal eyelets.",
+    "uk": "На кожушок без рукавів нашито візерунки, вирізані з тонкої шкіри. Це кучері, зубчики й «рачки», обведені вовняною ниткою та закріплені металевими капелями.",
+    "sources": [
+      "vpu",
+      "carp"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "In the nineteenth century the leather strips across the back were beet-red. In the twentieth they became black.",
+      "uk": "У дев’ятнадцятому столітті шкіряна смуга на спині була бурачкова. У двадцятому вона стала чорною.",
+      "sources": [
+        "vpu"
+      ]
+    },
+    {
+      "year": null,
+      "en": "From the 1920s to the 1940s some vests gained coloured wool plaits called kosychky and a pattern called koverets at the hem.",
+      "uk": "У двадцятих–сорокових роках двадцятого століття на деякі кептарі додавали кольорові косички, а внизу нашивали узор «коверець».",
+      "sources": [
+        "vpu"
+      ]
+    },
+    {
+      "year": null,
+      "en": "M. Ferkuniak from Moskalivka was a well-known Kosiv furrier. People from Verbovets and Sokolivka ordered vests there too.",
+      "uk": "Відомим кушнірем у Косові був М. Феркуняк із Москалівки. Кептарі там замовляли й люди з Вербовця та Соколівки.",
+      "sources": [
+        "vpu"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The furrier sews cut leather onto sheepskin, edges it with wool thread and fixes it with metal eyelets and tassels. Black strips woven through white ones make a chequered band called sylianka.",
+    "uk": "Кушнір нашиває вирізану шкіру на овчину, обводить вовняною ниткою, закріплює капелями й китицями. Чорні смужки, переплетені з білими, дають картату «силянку».",
+    "sources": [
+      "vpu",
+      "carp",
+      "folk"
+    ]
+  },
+  "usage": {
+    "en": "A keptar is a sleeveless sheepskin vest. Everyday ones had almost no decoration, festive ones were richly adorned.",
+    "uk": "Кептар — це хутряна безрукавка. Буденні майже не прикрашали, святкові оздоблювали багато.",
+    "sources": [
+      "local",
+      "folk"
+    ]
+  },
+  "colors": {
+    "en": "Beet-red, brown and black leather on pale sheepskin, with green and orange wool, shiny eyelets and curly lambskin at the edge.",
+    "uk": "Бурачкова, брунатна й чорна шкіра на світлій овчині, зелена та жовтогаряча вовна, блискучі капелі й кучерявий смушок по краю.",
+    "sources": [
+      "vpu",
+      "carp",
+      "folk",
+      "cloth"
+    ]
+  },
+  "pen": "cut",
+  "palettes": [
+    {
+      "ground": "#f0e4ca",
+      "main": "#84211b",
+      "second": "#3c7a48",
+      "accent": "#e08a2c",
+      "line": "#2a1913"
+    },
+    {
+      "ground": "#e6d3ac",
+      "main": "#5b2c1a",
+      "second": "#2f6b52",
+      "accent": "#d8662b",
+      "line": "#1d1717"
+    }
+  ],
+  "schemeSources": [
+    "vpu",
+    "carp"
+  ],
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Radial",
+    "Axis"
+  ],
+  "layout": {
+    "central": [
+      5
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        5
+      ],
+      "Bands": [
+        2,
+        3
+      ],
+      "Repeat": [
+        1,
+        4
+      ],
+      "Axis": [
+        0
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "cloth",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "A keptar of the Kosiv type from the village of Yavoriv dates from the end of the nineteenth century. Photographs show its front and back.",
+      "uk": "Кептар косівського типу із села Яворова походить із кінця дев’ятнадцятого століття. На світлинах видно його перед і спинку.",
+      "sources": [
+        "carp",
+        "vpu"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "vpu",
+      "kind": "Article",
+      "title": "Локальні художні особливості гуцульських кептарів (Вісник Прикарпатського університету. Мистецтвознавство, вип. V, 2003)",
+      "english": {
+        "title": "Local Artistic Features of Hutsul Keptars (Bulletin of Prykarpattia University. Art Studies, issue V, 2003)",
+        "author": "Bohdana Chikh-Knysh"
+      },
+      "author": "Богдана Чіх-Книш",
+      "year": 2003,
+      "url": "https://kc.cnu.edu.ua/wp-content/uploads/sites/9/2018/02/%D0%92%D0%9F%D0%A3-%D0%9C%D0%B8%D1%81%D1%82%D0%B5%D1%86%D1%82%D0%B2%D0%BE%D0%B7%D0%BD%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D0%BE.-%D0%92%D0%B8%D0%BF.-5.-2003-%D1%80..pdf#page=85",
+      "supports": {
+        "en": "The Kosiv type, its ornaments, colours and furriers",
+        "uk": "Косівський тип, його узори, кольори й кушніри"
+      }
+    },
+    {
+      "id": "carp",
+      "kind": "Website",
+      "title": "Кептарі",
+      "english": {
+        "title": "Keptars"
+      },
+      "author": null,
+      "year": 2008,
+      "url": "http://carpathians.eu/?id=396",
+      "supports": {
+        "en": "Photographs from Yavoriv and Verbovets, the parts of the Kosiv keptar",
+        "uk": "Світлини з Яворова й Вербовця, частини косівського кептаря"
+      }
+    },
+    {
+      "id": "local",
+      "kind": "Article",
+      "title": "Гуцульські кептарі на фотографіях і малюнках Зої Сагайдачної (Локальна історія)",
+      "english": {
+        "title": "Hutsul Keptars in Photographs and Drawings by Zoia Sahaidachna (Local History)",
+        "author": "Oksana Kosmina"
+      },
+      "author": "Оксана Косміна",
+      "year": 2023,
+      "url": "https://localhistory.org.ua/rubrics/strii/gutsulski-keptari-na-fotografiiakh-i-maliunkakh-zoyi-sagaidachnoyi/",
+      "supports": {
+        "en": "Everyday and festive keptars, the names of the ornaments",
+        "uk": "Буденні та святкові кептарі, назви узорів"
+      }
+    },
+    {
+      "id": "cloth",
+      "kind": "Website",
+      "title": "Верхній одяг",
+      "english": {
+        "title": "Outer Clothing"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://clothingtraditionsofhutsulshchyna.webnode.com.ua/verkhnij-odyag/",
+      "supports": {
+        "en": "Curls, tassels with thimbles and lambskin edges of the Kosiv keptar",
+        "uk": "Кучері, китиці з наперстками й смушок на косівському кептарі"
+      }
+    },
+    {
+      "id": "folk",
+      "kind": "Website",
+      "title": "Kyptar, Hutsul sheepskin vest",
+      "author": null,
+      "year": 2011,
+      "url": "https://folkcostume.blogspot.com/2011/03/kyptar-hutsul-sheepskin-vest.html",
+      "supports": {
+        "en": "Woven leather strips, teeth and wool cord",
+        "uk": "Переплетені шкіряні смужки, зубчики та вовняний шнур"
+      }
+    }
+  ]
+}

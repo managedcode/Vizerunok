@@ -1,0 +1,251 @@
+{
+  "key": "brustury",
+  "title": {
+    "en": "Brustury brass",
+    "uk": "Брустурівський мосяж",
+    "sources": [
+      "nz",
+      "esu"
+    ]
+  },
+  "label": {
+    "en": "Brustury",
+    "uk": "Брустури",
+    "sources": [
+      "nz",
+      "esu"
+    ]
+  },
+  "craft": {
+    "en": "Brasswork",
+    "uk": "Мосяжництво",
+    "sources": [
+      "esu"
+    ]
+  },
+  "region": {
+    "en": "Hutsul region",
+    "uk": "Гуцульщина",
+    "sources": [
+      "nz",
+      "village"
+    ]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": [
+      "nz",
+      "village"
+    ]
+  },
+  "place": {
+    "en": "Brustury, Kosiv district, Ivano-Frankivsk oblast",
+    "uk": "Брустури, Косівський район, Івано-Франківська область",
+    "sources": [
+      "nz",
+      "esu",
+      "village"
+    ]
+  },
+  "lat": 48.3,
+  "lon": 24.88,
+  "description": {
+    "en": "The bright metal is covered with cut and punched signs. There are rosettes, lattices, rows of teeth and small double rings with a dot inside.",
+    "uk": "Блискучий метал укрито врізаними й карбованими знаками. Тут ружі, ґратки, ряди зубчиків і маленькі подвійні кільця з крапкою.",
+    "sources": [
+      "nz",
+      "gig"
+    ]
+  },
+  "history": [
+    {
+      "year": 1834,
+      "en": "Sticks and small axes dated 1834 and 1840 are attributed to Lukyn Dutchak of Brustury, the first brass master known by name.",
+      "uk": "Палиці й топірці з датами 1834 і 1840 приписують Лукинові Дутчаку з Брустурів. Це перший мосяжник, відомий на ім’я.",
+      "sources": [
+        "nz"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Lukyn’s son Nykora and grandson Dmytro carried the craft on. Dmytro added plants to the geometric patterns.",
+      "uk": "Ремесло продовжили син Лукина Никора та внук Дмитро. Дмитро додав до геометричних узорів рослинні.",
+      "sources": [
+        "nz",
+        "eu"
+      ]
+    },
+    {
+      "year": null,
+      "en": "At the turn of the twentieth century more than fifteen masters worked in Brustury, and each had pupils.",
+      "uk": "На зламі дев’ятнадцятого й двадцятого століть у Брустурах працювало понад п’ятнадцять майстрів, і кожен мав учнів.",
+      "sources": [
+        "esu"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "A master pressed a wooden model into clay, poured in melted metal, then polished the piece. The pattern was chased and engraved, and small rings were drilled with a special tool.",
+    "uk": "Майстер відтискав у глині дерев’яну модель, заливав форму розтопленим металом і шліфував виріб. Узор карбували й гравірували, а кільця висвердлювали окремим інструментом.",
+    "sources": [
+      "nz",
+      "esu",
+      "gig"
+    ]
+  },
+  "usage": {
+    "en": "Axes, sticks, pipes and fire steels were decorated this way. Belts, bags and sticks with brass were part of festive dress.",
+    "uk": "Так оздоблювали топірці, палиці, люльки й кресала. Череси, табівки й палиці з мосяжем були частиною святкового одягу.",
+    "sources": [
+      "esu",
+      "eu",
+      "gig"
+    ]
+  },
+  "colors": {
+    "en": "Yellow brass and copper, from the later nineteenth century also silvery nickel silver.",
+    "uk": "Жовта латунь і мідь, з другої половини дев’ятнадцятого століття також сріблястий нейзильбер.",
+    "sources": [
+      "esu"
+    ]
+  },
+  "pen": "carve",
+  "palettes": [
+    {
+      "ground": "#bdbab0",
+      "main": "#23252b",
+      "second": "#77756c",
+      "accent": "#f8f5ea",
+      "line": "#5c3517"
+    },
+    {
+      "ground": "#d9b352",
+      "main": "#2b1b12",
+      "second": "#93691f",
+      "accent": "#fff4c9",
+      "line": "#5c3517"
+    }
+  ],
+  "schemeSources": [
+    "nz",
+    "gig"
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0
+      ],
+      "Bands": [
+        2,
+        3,
+        4
+      ],
+      "Repeat": [
+        1,
+        0
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "metal",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1834,
+      "en": "Sticks and small axes attributed to Lukyn Dutchak of Brustury are dated 1834 and 1840. Museums in Lviv and Kolomyia keep them.",
+      "uk": "Палиці й топірці, які приписують Лукинові Дутчаку з Брустурів, датовано 1834 і 1840 роками. Їх бережуть музеї Львова та Коломиї.",
+      "sources": [
+        "nz"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "nz",
+      "kind": "Article",
+      "title": "Різьблення та металірство на Гуцульщині у першій половині ХІХ століття (Народознавчі зошити, № 5, 2018)",
+      "english": {
+        "title": "Carving and Metalwork in the Hutsul Region in the First Half of the 19th Century (The Ethnology Notebooks, no. 5, 2018)",
+        "author": "Yurii Yusypchuk"
+      },
+      "author": "Юрій Юсипчук",
+      "year": 2018,
+      "url": "https://nz.lviv.ua/archiv/2018-5/13.pdf#page=5",
+      "supports": {
+        "en": "The dated works of Lukyn Dutchak, the names of the motifs, casting",
+        "uk": "Датовані вироби Лукина Дутчака, назви мотивів, лиття"
+      }
+    },
+    {
+      "id": "gig",
+      "kind": "Article",
+      "title": "Ковальські мотиви Гуцульщини (Гуцули і Гуцульщина, № 14, 2022)",
+      "english": {
+        "title": "Smiths’ Motifs of the Hutsul Region (Hutsuls and the Hutsul Region, no. 14, 2022)",
+        "author": "Vitalii Horodetskyi"
+      },
+      "author": "Віталій Городецький",
+      "year": 2022,
+      "url": "https://gig.kosiv.biz/10272/",
+      "supports": {
+        "en": "The fire steel in the shape of a horse, small rings and other motifs",
+        "uk": "Кресало у вигляді коника, «колачики» та інші мотиви"
+      }
+    },
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Мосяжництво. Енциклопедія Сучасної України",
+      "english": {
+        "title": "Brasswork. Encyclopedia of Modern Ukraine",
+        "author": "Svitlana Bonkovska"
+      },
+      "author": "Світлана Боньковська",
+      "year": 2019,
+      "url": "https://esu.com.ua/article-69400",
+      "supports": {
+        "en": "The number of masters, metals, festive dress",
+        "uk": "Кількість майстрів, метали, святковий одяг"
+      }
+    },
+    {
+      "id": "eu",
+      "kind": "Encyclopedia",
+      "title": "Dudchak. Encyclopedia of Ukraine",
+      "author": null,
+      "year": 1984,
+      "url": "https://www.encyclopediaofukraine.com/pages%5CD%5CU%5CDudchak.htm",
+      "supports": {
+        "en": "Three generations of the family, pipes, plant motifs of Dmytro",
+        "uk": "Три покоління родини, люльки, рослинні мотиви Дмитра"
+      }
+    },
+    {
+      "id": "village",
+      "kind": "Encyclopedia",
+      "title": "Брустури. Енциклопедія Сучасної України",
+      "english": {
+        "title": "Brustury. Encyclopedia of Modern Ukraine"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://esu.com.ua/article-36361",
+      "supports": {
+        "en": "The village and its crafts",
+        "uk": "Село та його ремесла"
+      }
+    }
+  ]
+}
