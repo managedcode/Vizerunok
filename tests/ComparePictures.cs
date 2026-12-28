@@ -28,7 +28,7 @@ var differences = 0;
 var pictures = 0;
 for (var i = 0; i < 2000; i++)
 {
-    var name = FormattableString.Invariant($"{(i % 2 == 0 ? "Ірина" : "Lesia")} {i}");
+    var name = FormattableString.Invariant($"{(i % 2 == 0 ? "Ірина" : "Solomiia")} {i}");
     for (var j = 0; j < grids.Length; j++)
     {
         var mix = i % 11 == 0 && j != 1;

@@ -80,8 +80,8 @@ jobs:
           # Both runtimes are installed. Exercise the newer one as well.
           DOTNET_ROLL_FORWARD=LatestMajor "$temp/tools/vizerunok" generate Vizerunok --output "$temp/newer"
           diff -rq "$temp/pictures" "$temp/newer"
-          echo '[{"name":"Леся"}]' | "$temp/tools/vizerunok" batch - --json > "$temp/batch.json"
-          jq -e '.[0].name == "Леся" and .[0].accessibility.passes' "$temp/batch.json"
+          echo '[{"name":"Соломія"}]' | "$temp/tools/vizerunok" batch - --json > "$temp/batch.json"
+          jq -e '.[0].name == "Соломія" and .[0].accessibility.passes' "$temp/batch.json"
       - uses: actions/upload-artifact@v7.0.1
         with:
           name: packages-portable
@@ -153,14 +153,14 @@ jobs:
             out="output-${tool%/*}"
             mkdir "$out"
             "$tool" check --json > "$out/check.json"
-            "$tool" generate Леся --shape cover --output "$out"
+            "$tool" generate Соломія --shape cover --output "$out"
             "$tool" badge Україна Київ --output "$out"
             "$tool" batch names.json --json > "$out/batch.json"
             "$tool" batch names.json --output "$out"
-            test -s "$out/Леся-cover.svg"
-            test -s "$out/Леся-cover.txt"
+            test -s "$out/Соломія-cover.svg"
+            test -s "$out/Соломія-cover.txt"
             code=0
-            "$tool" generate Леся --theme invalid 2> "$out/error.txt" || code=$?
+            "$tool" generate Соломія --theme invalid 2> "$out/error.txt" || code=$?
             test "$code" = 2
           done
           diff -rq output-any output-native

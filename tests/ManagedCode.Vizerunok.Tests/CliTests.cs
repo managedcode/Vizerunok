@@ -264,25 +264,25 @@ public sealed class CliTests : IDisposable
     [Test]
     public async Task GenerateSelectsLanguageForEachNameAndBadgeHonorsOverrides()
     {
-        var result = await RunAsync(["generate", "Леся", "Lesia", "--output", Output]);
+        var result = await RunAsync(["generate", "Соломія", "Solomiia", "--output", Output]);
         await Assert.That(result.Code).IsEqualTo(0);
-        foreach (var name in new[] { "Леся", "Lesia" })
+        foreach (var name in new[] { "Соломія", "Solomiia" })
         {
             var text = File.ReadAllText(Path.Combine(Output, name + ".txt"));
             await Assert.That(text).IsEqualTo(PatternGenerator.Generate(name).Explain());
         }
 
-        result = await RunAsync(["badge", "Леся", "--language", "english", "--output", Output]);
+        result = await RunAsync(["badge", "Соломія", "--language", "english", "--output", Output]);
         await Assert.That(result.Code).IsEqualTo(0);
-        await Assert.That(File.ReadAllText(Path.Combine(Output, "Леся.txt"))).Contains("--language english");
-        await Assert.That(File.ReadAllText(Path.Combine(Output, "Леся.svg"))).IsEqualTo(PatternGenerator.GenerateBadge("Леся"));
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Соломія.txt"))).Contains("--language english");
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Соломія.svg"))).IsEqualTo(PatternGenerator.GenerateBadge("Соломія"));
     }
 
     [Test]
     public async Task BatchItemLanguageOverridesTheCommandAndMatchesTheSelectedJsonStory()
     {
         const string input = """
-            [{"name":"Lesia","language":"english","group":"a"},{"name":"Roman","group":"a"},{"name":"Олена","language":"english"}]
+            [{"name":"Solomiia","language":"english","group":"a"},{"name":"Roman","group":"a"},{"name":"Олена","language":"english"}]
             """;
         string[] args = ["batch", "-", "--language", "ukrainian"];
         var files = await RunAsync([.. args, "--output", Output], input);
@@ -376,10 +376,10 @@ public sealed class CliTests : IDisposable
     public async Task FigureWorksForGenerateAndBadge(string value, PatternFigure figure)
     {
         var options = new PatternOptions { Figure = figure };
-        var result = await RunAsync(["generate", "Леся", "--figure", value, "--output", Output]);
+        var result = await RunAsync(["generate", "Соломія", "--figure", value, "--output", Output]);
         await Assert.That(result.Code).IsEqualTo(0);
-        await Assert.That(File.ReadAllText(Path.Combine(Output, "Леся.svg"))).IsEqualTo(PatternGenerator.Generate("Леся", options).Svg);
-        await Assert.That(File.ReadAllText(Path.Combine(Output, "Леся.txt"))).Contains("--figure " + value);
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Соломія.svg"))).IsEqualTo(PatternGenerator.Generate("Соломія", options).Svg);
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Соломія.txt"))).Contains("--figure " + value);
         result = await RunAsync(["badge", "Release", "--figure", value, "--output", Output]);
         await Assert.That(result.Code).IsEqualTo(0);
         await Assert.That(File.ReadAllText(Path.Combine(Output, "Release.svg"))).IsEqualTo(PatternGenerator.GenerateBadge("Release", options: options));
@@ -601,7 +601,7 @@ public sealed class CliTests : IDisposable
     [Arguments("mono", PatternTheme.Mono)]
     public async Task DrawingOptionsMatchBetweenCliBatchAndLibrary(string theme, PatternTheme color)
     {
-        var expected = PatternGenerator.Generate("Леся", new PatternOptions
+        var expected = PatternGenerator.Generate("Соломія", new PatternOptions
         {
             Style = PatternStyle.Natural,
             Theme = color,
@@ -609,14 +609,14 @@ public sealed class CliTests : IDisposable
             Calm = 0.61,
             Shape = PatternShape.Card,
         });
-        var result = await RunAsync(["generate", "Леся", "--shape", "card", "--style", "natural", "--roundness", "0.37",
+        var result = await RunAsync(["generate", "Соломія", "--shape", "card", "--style", "natural", "--roundness", "0.37",
             "--calm", "0.61", "--theme", theme, "--output", Output]);
         await Assert.That(result.Code).IsEqualTo(0);
-        await Assert.That(File.ReadAllText(Path.Combine(Output, "Леся-card.svg"))).IsEqualTo(expected.Svg);
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Соломія-card.svg"))).IsEqualTo(expected.Svg);
 
         var compact = theme.Replace("-", "", StringComparison.Ordinal);
         result = await RunAsync(["batch", "-", "--json"], $$"""
-            [{"name":"Леся","shape":"card","theme":"{{compact}}","style":"natural","roundness":0.37,"calm":0.61}]
+            [{"name":"Соломія","shape":"card","theme":"{{compact}}","style":"natural","roundness":0.37,"calm":0.61}]
             """);
         await Assert.That(result.Code).IsEqualTo(0);
         using var batch = JsonDocument.Parse(result.Output);
@@ -649,7 +649,7 @@ public sealed class CliTests : IDisposable
     [Arguments("--calm", "2")]
     public async Task InvalidDrawingSettingsDoNotCreateFiles(string option, string value)
     {
-        var result = await RunAsync(["generate", "Леся", option, value, "--output", Output]);
+        var result = await RunAsync(["generate", "Соломія", option, value, "--output", Output]);
         await Assert.That(result.Code).IsEqualTo(2);
         await Assert.That(_directory.GetFiles()).IsEmpty();
     }

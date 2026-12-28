@@ -5,12 +5,12 @@ namespace ManagedCode.Vizerunok.Tests;
 public sealed partial class LanguageTests
 {
     [Test]
-    [Arguments("Леся", PatternLanguage.Ukrainian)]
+    [Arguments("Соломія", PatternLanguage.Ukrainian)]
     [Arguments("Project-ї", PatternLanguage.Ukrainian)]
     [Arguments("AԀ", PatternLanguage.Ukrainian)]
     [Arguments("A\U0001E030", PatternLanguage.Ukrainian)]
     [Arguments("A҂", PatternLanguage.English)]
-    [Arguments("Lesia", PatternLanguage.English)]
+    [Arguments("Solomiia", PatternLanguage.English)]
     [Arguments("Αθήνα", PatternLanguage.English)]
     [Arguments("東京", PatternLanguage.English)]
     public async Task OnlyACyrillicLetterSelectsUkrainian(string name, PatternLanguage expected)
@@ -24,7 +24,7 @@ public sealed partial class LanguageTests
     [Test]
     public async Task MotifsUseLocalNamesAndEnglishMeanings()
     {
-        var pattern = PatternGenerator.Generate("Леся", new() { School = "volyn", Shape = PatternShape.Cover });
+        var pattern = PatternGenerator.Generate("Соломія", new() { School = "volyn", Shape = PatternShape.Cover });
         await Assert.That(pattern.Explain(PatternLanguage.English)).Contains("Volynska zvizda (Volyn star)");
         await Assert.That(pattern.Explain()).Contains("«Волинська звізда»");
         foreach (var school in Schools.All)

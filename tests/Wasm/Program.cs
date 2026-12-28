@@ -1,7 +1,7 @@
 using System.Text.Json;
 using ManagedCode.Vizerunok;
 
-string[] names = ["Леся Українка", "І\u0308вга", "O'Neil & <Петро>", " 👩🏽‍💻 ", "é", "e\u0301", "한글", "張偉", "مريم", "İıΣς", "А\0Б", "A\nB", new('ї', 513)];
+string[] names = ["Соломія Крушельницька", "І\u0308вга", "O'Neil & <Петро>", " 👩🏽‍💻 ", "é", "e\u0301", "한글", "張偉", "مريم", "İıΣς", "А\0Б", "A\nB", new('ї', 513)];
 var keys = Schools.All.Select(s => s.Key).ToArray();
 var selections = keys.Append("").Concat([string.Join('+', keys[..2]), string.Join('+', keys[^3..])]);
 var themes = Enum.GetValues<PatternTheme>();

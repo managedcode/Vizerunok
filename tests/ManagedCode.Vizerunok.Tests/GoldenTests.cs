@@ -11,7 +11,7 @@ public sealed class GoldenTests
 
     private static IEnumerable<(string Name, PatternOptions Options)> Pictures()
     {
-        string[] names = ["Леся", "Богдан", "Львів", "Соловеї", "Мрія", "Vizerunok", "Мар’яна", "ManagedCode.Core",
+        string[] names = ["Соломія", "Богдан", "Львів", "Соловеї", "Мрія", "Vizerunok", "Мар’яна", "ManagedCode.Core",
             "Київ", "Їжак", "Петро", "Тетяна", "X & Y", "Лада", "Софія", "O'Brien", "Καλημέρα", "Кропива",
             "Ірина", "Ганна", "Дніпро", "Полтава", "Café", "dotnet"];
         // Preserve the original fixture order and settings as the catalogue grows.
@@ -35,7 +35,7 @@ public sealed class GoldenTests
         foreach (var school in keys.Skip(count))
         {
             foreach (var style in Enum.GetValues<PatternStyle>())
-                yield return ("Леся", new PatternOptions { School = school.Key, Style = style, Shape = PatternShape.Cover });
+                yield return ("Соломія", new PatternOptions { School = school.Key, Style = style, Shape = PatternShape.Cover });
         }
 
         foreach (var arrangement in Enum.GetValues<PatternArrangement>())
@@ -49,10 +49,10 @@ public sealed class GoldenTests
                 Variety = (int)arrangement + 1,
             });
         yield return ("Лада", new() { Schools = ["kryvulka", "vybiika"], Grid = 8, Scheme = PatternScheme.Bands });
-        yield return ("Lesia", new() { Schools = ["kryvulka", "rizba"] });
-        yield return ("Леся", new() { Schools = ["krolevets", "vytynanka"], Shape = PatternShape.Card, Theme = PatternTheme.Mono });
-        yield return ("Lesia", new() { Schools = ["petrykivka", "volyn", "rizba"], Shape = PatternShape.Cover, Style = PatternStyle.Natural });
-        yield return ("Леся", new() { Schools = ["kosiv", "hutsul", "ikanycha"], Shape = PatternShape.Strip, Style = PatternStyle.Natural, Theme = PatternTheme.KupalaNight, Calm = 0.6 });
+        yield return ("Solomiia", new() { Schools = ["kryvulka", "rizba"] });
+        yield return ("Соломія", new() { Schools = ["krolevets", "vytynanka"], Shape = PatternShape.Card, Theme = PatternTheme.Mono });
+        yield return ("Solomiia", new() { Schools = ["petrykivka", "volyn", "rizba"], Shape = PatternShape.Cover, Style = PatternStyle.Natural });
+        yield return ("Соломія", new() { Schools = ["kosiv", "hutsul", "ikanycha"], Shape = PatternShape.Strip, Style = PatternStyle.Natural, Theme = PatternTheme.KupalaNight, Calm = 0.6 });
     }
 
     [Test]
