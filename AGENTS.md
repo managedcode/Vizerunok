@@ -48,6 +48,7 @@ Use `.codex/skills` for the work in hand. Use `modern-csharp` for C#, `tunit` fo
 
 ## Design Rules
 
+- The map always shows Ukraine in its internationally recognized borders, with Crimea.
 - One name gets one pattern forever. Changing an existing name’s output requires new golden files and a major version after 1.0.
 - Every picture has a matching TXT. Keep the SVG and its story together.
 - Always run the color check. Every palette must pass for every kind of color vision.

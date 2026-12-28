@@ -122,11 +122,54 @@ dd { margin-top: .25em }
 #visions img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; margin-bottom: .9em }
 #visions figure { overflow-wrap: anywhere }
 #visions strong { color: var(--accent) }
-#map { position: relative; margin-top: 2.6rem; --size: min(5.5vw, 106px); height: calc(var(--rows) * (var(--size) + 3.75rem)) }
-#map button { position: absolute; left: var(--x); top: var(--y); transform: translate(-50%,-50%); width: calc(99% / var(--columns)); line-height: 1.12; font-size: max(16px,.92rem); font-weight: 550 }
-#map img { width: var(--size); margin: 0 auto .5em; display: block; aspect-ratio: 1; transition: transform .2s }
-#map button[aria-pressed=true] img { outline: 2px solid var(--ink); outline-offset: 4px }
-#map button:hover img { transform: scale(1.09) }
+#schools h2 { font-size: clamp(46px, 4.445vw, 86px); font-weight: 740; letter-spacing: -.03em; line-height: 1.3 }
+#schools p { width: fit-content; margin-top: .53em; font-weight: 400 }
+#map { --accent: #d8102a; --frame: 3px; position: relative; container-type: inline-size; margin-top: max(24px, 1.45rem) }
+#map svg { display: block; width: 100%; pointer-events: none }
+.places path { fill: none; stroke: var(--ink); stroke-width: 1.2 }
+.places use { fill: var(--ink) }
+.places :is(.selected, .hovered, .focused) { stroke: var(--accent); stroke-width: 2 }
+.places :is(.selected, .hovered, .focused) ~ use { fill: var(--accent) }
+.places .selected ~ use { transform: scale(1.55) }
+#map button { --offset: var(--frame); display: flex; flex-direction: column; align-items: center; font-weight: 700; line-height: 1.25; letter-spacing: normal }
+#map img { display: block; aspect-ratio: 1; outline: var(--offset) solid white; background: white }
+#map [aria-pressed=true] img { outline: var(--frame) solid var(--accent); outline-offset: var(--offset); box-shadow: 0 0 0 var(--offset) white }
+#map span, #map small { background: white }
+#map span { margin-top: .47em; padding: .07em .4em }
+#map small { font-size: max(12px, .83em); font-weight: 400; text-wrap: balance }
+#map button:focus-visible { outline: none }
+#map button:focus-visible span { outline: 2px solid var(--accent); color: var(--accent) }
+@media (min-width: 1024px) {
+  #schools p { font-size: max(15px, .9rem); line-height: 1.3 }
+  #map button {
+    --unit: calc(100cqi / 1296);
+    --frame: calc(3 * var(--unit));
+    position: absolute; left: calc(var(--x) * var(--unit)); top: calc(var(--y) * var(--unit));
+    transform: translate(-50%, calc(-42 * var(--unit))); width: max-content;
+    font-size: max(13px, 15 * var(--unit));
+  }
+  #map img { width: calc(84 * var(--unit)) }
+  /* The Krolevets diamond sits just beyond Trypillia's top right corner. */
+  #map button[value=trypillia] { --offset: var(--unit) }
+  #map .above { flex-direction: column-reverse; transform: translate(-50%, calc(42 * var(--unit) - 100%)) }
+  #map .above span { margin: 0 0 .47em }
+}
+@media (width < 1024px) {
+  #map { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.6rem .5rem; align-items: start }
+  #map svg { grid-column: 1/-1 }
+  /* Fill the frame with the country once the surrounding tiles move below it. */
+  .ukraine { transform: translate(-183px, -107px) scale(1.22) }
+  .places path { display: none }
+  .places use { transform: scale(1.4) }
+  .places .selected ~ use { transform: scale(3) }
+  /* Leave room between the closest places, even when one is selected. */
+  .places :is(#to-hutsul, #to-kosiv, #to-lizhnyk) ~ use { transform: none }
+  .places :is(#to-hutsul, #to-kosiv, #to-lizhnyk).selected ~ use { transform: scale(2) }
+  .places :is(#to-podillia, #to-vytynanka).selected ~ use { transform: scale(2.7) }
+  #map button { width: 100%; font-size: clamp(13px, 3.7vw, 16px); overflow-wrap: anywhere }
+  #map img { width: 80% }
+  #map span { margin-top: .65em; padding-inline: 0 }
+}
 #project { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem }
 #project h2 { grid-column: 1/-1 }
 pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 500 .97rem/1.6 ui-monospace, monospace; letter-spacing: -.03em }
@@ -138,16 +181,12 @@ footer a:first-child { margin-right: auto }
   .editor { grid-template-columns: minmax(0, 46fr) minmax(0, 54fr) }
   h1 { font-size: 6.28vw }
   :lang(uk) h1 { font-size: 5.47vw }
-  #map { --size: 5.85vw }
   .pair { gap: .65rem }
 }
 @media (max-width: 940px) {
   nav { display: none }
   .styles span { padding-inline: .62rem }
   .sliders { gap: 1.2em }
-  #map { display: grid; grid-template-columns: repeat(6,1fr); gap: 1.6rem .5rem; height: auto }
-  #map button { position: static; transform: none; width: 100%; overflow-wrap: anywhere }
-  #map img { width: 80% }
   #visions { grid-template-columns: repeat(3, 1fr) }
   .pair { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) }
   .copies, .downloads { font-size: .94rem }
@@ -185,17 +224,8 @@ footer a:first-child { margin-right: auto }
   footer { justify-content: start }
   footer a:first-child, footer a:last-child { width: 100% }
 }
-@media (prefers-reduced-motion: reduce) {
-  #map img { transition: none }
-  #map button:hover img { transform: none }
-}
-#map button { overflow-wrap: anywhere }
 .filters { position: absolute }
 #reason, #sources, #place { overflow-wrap: anywhere }
-#map span { display: block }
-@media (min-width: 941px) {
-  #map span { min-height: 2.24em }
-}
 #custom::placeholder { opacity: 1; color: #55514e }
 #custom:invalid { text-decoration: wavy underline }
 .text-file { margin-top: 2rem }

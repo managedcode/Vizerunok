@@ -179,7 +179,17 @@
     <section id="schools">
       <h2 data-en="24 schools">24 школи</h2>
       <p data-en="Choose a tile to see your name in that tradition.">Вибери плитку, щоб побачити своє ім’я в цій традиції.</p>
-      <div id="map"></div>
+      <div id="map">
+        <svg viewBox="0 0 1296 850" aria-hidden="true" focusable="false">
+          <defs>
+            <path id="diamond" d="M0-4.5L4.5 0 0 4.5-4.5 0Z"/>
+          </defs>
+          <g class="ukraine">
+            {{stitches}}
+            <g class="places">{{places}}</g>
+          </g>
+        </svg>
+      </div>
     </section>
     <section id="project">
       <h2 data-en="For your project">Для твого проєкту</h2>

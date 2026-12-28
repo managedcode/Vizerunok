@@ -10,9 +10,8 @@ var url = new Uri(args[1]).AbsoluteUri.TrimEnd('/') + "/";
 var cover = PatternGenerator.Generate(name, new PatternOptions { Shape = PatternShape.Cover });
 var tiles = Directory.CreateDirectory(Path.Combine(output, "schools"));
 using var labels = JsonDocument.Parse(File.ReadAllText("Prerender/schools.json"));
-var schools = Layout.Arrange().Select(point =>
+var schools = Schools.All.Select(school =>
 {
-    var school = point.School;
     var tile = PatternGenerator.Generate(name, new PatternOptions { School = school.Key });
     var file = Path.Combine(tiles.FullName, school.Key);
     File.WriteAllText(file + ".svg", tile.Svg);
@@ -23,8 +22,7 @@ var schools = Layout.Arrange().Select(point =>
         title = new { uk = school.Title.Ukrainian, en = school.Title.English },
         label = labels.RootElement.GetProperty(school.Key).GetProperty("label"),
         motifs = labels.RootElement.GetProperty(school.Key).GetProperty("motifs"),
-        x = Math.Round(point.X, 3),
-        y = Math.Round(point.Y, 3),
+        layout = Layout.For(school.Key),
     };
 }).ToArray();
 
@@ -35,6 +33,7 @@ var palettes = Enum.GetValues<PatternTheme>().ToDictionary(
 var catalog = JsonSerializer.Serialize(new { schools, palettes }, new JsonSerializerOptions
 {
     Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+    PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
 }).Replace("<", "\\u003c", StringComparison.Ordinal);
 
 var html = File.ReadAllText("index.html")
@@ -45,6 +44,8 @@ var html = File.ReadAllText("index.html")
     .Replace("{{key}}", cover.School.Key, StringComparison.Ordinal)
     .Replace("{{inks}}", string.Concat(palettes["traditional"].Select(hex => $"<i style=\"--color:{hex}\"></i>")), StringComparison.Ordinal)
     .Replace("{{catalog}}", catalog, StringComparison.Ordinal)
+    .Replace("{{stitches}}", Ukraine.Stitches(), StringComparison.Ordinal)
+    .Replace("{{places}}", Layout.Places(), StringComparison.Ordinal)
     .Replace("{{school}}", cover.School.Title.Ukrainian, StringComparison.Ordinal)
     .Replace("{{cover}}", cover.Svg, StringComparison.Ordinal);
 File.WriteAllText(Path.Combine(output, "index.html"), html);

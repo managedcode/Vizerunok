@@ -77,32 +77,44 @@ function start() {
     return ink;
   });
   const schoolsByKey = new Map(schools.map(s => [s.key, s]));
-  const axis = key => {
-    const values = schools.map(s => s[key]);
-    const min = Math.min(...values), span = Math.max(...values) - min + 1;
-    $("map").style.setProperty(key === "x" ? "--columns" : "--rows", span);
-    return point => (point[key] - min + 0.5) * 100 / span + "%";
-  };
-  const x = axis("x"), y = axis("y");
+  const map = $("map");
   for (const school of schools) {
     const button = element("button");
-    button.style.setProperty("--x", x(school));
-    button.style.setProperty("--y", y(school));
+    const { x, y, above } = school.layout;
+    button.style.setProperty("--x", x);
+    button.style.setProperty("--y", y);
+    if (above) button.classList.add("above");
     button.value = school.key;
     const image = element("img");
     image.alt = "";
     image.loading = "lazy";
     image.src = "schools/" + school.key + ".svg";
     button.append(image, element("span"));
+    const line = $("to-" + school.key);
+    if (line) {
+      button.onpointerenter = event => {
+        if (event.pointerType !== "touch") line.classList.add("hovered");
+      };
+      button.onpointerleave = () => line.classList.remove("hovered");
+      button.onfocus = () => line.classList.add("focused");
+      button.onblur = () => line.classList.remove("focused");
+    } else {
+      const note = element("small", "майже вся Україна");
+      note.id = "nationwide";
+      note.dataset.en = "almost all of Ukraine";
+      button.setAttribute("aria-describedby", note.id);
+      button.append(note);
+    }
     button.onclick = () => {
       $("school").value = school.key;
       update();
       name.focus({ preventScroll: true });
       $("editor").scrollIntoView();
     };
-    $("map").append(button);
+    map.append(button);
     $("school").add(new Option(title(school), school.key));
   }
+  const tiles = map.querySelectorAll("button");
   for (const [key, colors] of Object.entries(palettes)) {
     const button = element("button");
     button.value = key;
@@ -152,11 +164,11 @@ function start() {
     for (const option of $("school").options) {
       if (option.value) option.textContent = title(schoolsByKey.get(option.value));
     }
-    for (const button of $("map").children) {
+    for (const button of tiles) {
       const school = schoolsByKey.get(button.value);
       button.title = title(school);
       const label = school.label[document.documentElement.lang];
-      button.lastChild.textContent = label;
+      button.querySelector("span").textContent = label;
       button.setAttribute("aria-label", label === button.title ? label : label + " · " + button.title);
     }
     for (const button of $("choices").children) button.lastChild.textContent = t(...themes[button.value]);
@@ -256,7 +268,9 @@ function start() {
       $("art").replaceChildren(image);
       $("caption").textContent = title(school);
       $("actions").disabled = !name.value.trim();
-      for (const button of $("map").children) button.setAttribute("aria-pressed", button.value === result.key);
+      for (const button of tiles) button.setAttribute("aria-pressed", button.value === result.key);
+      map.querySelector(".selected")?.classList.remove("selected");
+      $("to-" + result.key)?.classList.add("selected");
       timer = setTimeout(() => {
         if (revision !== version) return;
         history.replaceState(null, "", sharedLink(o));
