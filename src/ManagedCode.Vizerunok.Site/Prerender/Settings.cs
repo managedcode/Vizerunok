@@ -1,3 +1,5 @@
+using ManagedCode.Vizerunok;
+
 namespace Prerender;
 
 internal sealed partial class Edition
@@ -12,18 +14,8 @@ internal sealed partial class Edition
         _ => throw new ArgumentOutOfRangeException(nameof(key)),
     };
 
-    private string ThemeName(string key) => key switch
-    {
-        "traditional" => T("Traditional", "Традиційна"),
-        "managedcode" => "Managed Code",
-        "managedcodesoft" => T("Soft tones", "Пастельна"),
-        "kupalanight" => T("Kupala night", "Купальська ніч"),
-        "steppeandsky" => T("Steppe and sky", "Степ і небо"),
-        "poppies" => T("Poppies", "Маки"),
-        "carpathianforest" => T("Carpathian forest", "Карпатський ліс"),
-        "mono" => T("Black and white", "Чорно-біла"),
-        _ => throw new ArgumentOutOfRangeException(nameof(key)),
-    };
+    private string ThemeName(string key) =>
+        PatternThemes.Name(Enum.Parse<PatternTheme>(key, true)).In(language);
 
     private static string Radio(string group, string key, string label, string? path = null)
     {

@@ -176,11 +176,9 @@ footer a:first-child { margin-right: auto }
 }
 .sliders input::-webkit-slider-thumb { appearance: none; background: var(--ink); width: 20px; height: 20px; border-radius: 50% }
 .sliders input::-moz-range-thumb { background: var(--ink); width: 20px; height: 20px; border-radius: 50%; border: 0 }
-/* The gutters between swatches are part of the hit areas. Only the palette
-   scrolls when the available width is less than nine 44px targets. */
+/* The gutters between swatches are part of the hit areas. Twenty-four palettes wrap into rows. */
 #colors-row {
-  display: grid; grid-template-columns: repeat(9, minmax(44px,1fr)); margin: .35rem -4px 0;
-  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(44px,1fr)); margin: .35rem -4px 0;
 }
 #colors-row > * { display: grid; grid-auto-rows: 1fr; height: 58px; padding: 5px 4px; scroll-snap-align: start }
 #colors-row button i { border-inline: 1px solid #17120f24 }

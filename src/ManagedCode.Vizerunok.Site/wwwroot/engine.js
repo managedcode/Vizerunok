@@ -30,7 +30,9 @@ export function command(o, lang) {
   if (o.school) args.push("--school", o.school);
   args.push("--figure", o.figure, "--style", o.style, "--roundness", o.roundness, "--calm", o.calm);
   const themes = { managedcode: "managed-code", managedcodesoft: "managed-code-soft",
-    kupalanight: "kupala-night", steppeandsky: "steppe-and-sky", carpathianforest: "carpathian-forest" };
+    kupalanight: "kupala-night", steppeandsky: "steppe-and-sky", carpathianforest: "carpathian-forest",
+    cherryorchard: "cherry-orchard", blacksea: "black-sea", dniproreeds: "dnipro-reeds", firedclay: "fired-clay",
+    kyivneon: "kyiv-neon", odesadawn: "odesa-dawn", autumnvines: "autumn-vines", saltlakes: "salt-lakes" };
   args.push("--theme", themes[o.theme] || o.theme);
   if (o.color) args.push("--color", "'" + o.color + "'");
   args.push("--language", lang === "uk" ? "ukrainian" : "english", "--", "'" + o.name.replaceAll("'", "'\\''") + "'");
