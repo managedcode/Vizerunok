@@ -1,9 +1,13 @@
 namespace ManagedCode.Vizerunok.Drawing;
 
+internal readonly record struct MotifEntry(PatternMotif Info, LocalizedText Label);
+
 internal sealed class Alphabet
 {
     internal int Order { get; init; }
-    internal required Motif[] Draw { get; init; }
+    internal required MotifEntry[] Entries { get; init; }
+    internal required Lazy<Motif[]> Drawings { get; init; }
+    internal Motif[] Draw => Drawings.Value;
     internal required LocalizedText[] Notes { get; init; }
     internal required int[] Calm { get; init; }
     internal required int[] Central { get; init; }
@@ -18,7 +22,7 @@ internal sealed class Alphabet
     internal bool Whole => Draw.All(m => m.Choices.Count == 0);
     internal bool Outlined { get; init; }
 
-    internal int Count(PatternFigure figure) => figure == PatternFigure.Any ? 0 : Draw.Count(m => m.Info.Figure == figure);
+    internal int Count(PatternFigure figure) => figure == PatternFigure.Any ? 0 : Entries.Count(m => m.Info.Figure == figure);
 
     // A named school may have no match. Its own geometric motifs then make
     // the quietest companions. Keep a requested subject even outside the calm set.
@@ -32,7 +36,7 @@ internal sealed class Alphabet
     internal int[] Allowed(PatternFigure figure, bool isCalm)
     {
         if (figure == PatternFigure.Any || Count(figure) == 0) return isCalm ? Calm : Sharp;
-        var set = isCalm ? Calm : Enumerable.Range(0, Draw.Length);
-        return set.Where(i => Draw[i].Info.Figure == figure).ToArray();
+        var set = isCalm ? Calm : Enumerable.Range(0, Entries.Length);
+        return set.Where(i => Entries[i].Info.Figure == figure).ToArray();
     }
 }

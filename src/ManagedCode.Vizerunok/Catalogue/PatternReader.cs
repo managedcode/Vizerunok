@@ -1,4 +1,5 @@
 using System.Collections.ObjectModel;
+using System.IO.Compression;
 using System.Text;
 using System.Text.Json;
 using ManagedCode.Vizerunok.Drawing;
@@ -11,15 +12,43 @@ internal sealed partial class PatternReader
     private readonly Dictionary<string, IReadOnlyList<string>> _citations = new(StringComparer.Ordinal);
     private readonly SortedDictionary<int, (LocalizedText Name, LocalizedText Label)> _terms = [];
 
+    private static Stream OpenPack() =>
+        typeof(PatternReader).Assembly.GetManifestResourceStream("ManagedCode.Vizerunok.Patterns.bin")!;
+
     internal static ReadOnlyCollection<School> Embedded()
     {
-        var assembly = typeof(PatternReader).Assembly;
-        var files = assembly.GetManifestResourceNames().ToDictionary(n => n.Replace('\\', '/'), StringComparer.Ordinal);
-        var schools = files.Keys.Where(n => n.StartsWith("patterns/", StringComparison.Ordinal))
-            .GroupBy(n => n.Split('/')[1], StringComparer.Ordinal)
-            .Select(g => new PatternReader().Read(g.Key, g, file => assembly.GetManifestResourceStream(files[file])!))
-            .OrderBy(s => s.Art.Order).ThenBy(s => s.Key, StringComparer.Ordinal).ToList();
-        return schools.AsReadOnly();
+        using var pack = OpenPack();
+        using var reader = new BinaryReader(pack);
+        pack.Position = reader.ReadInt32();
+        using var compressed = new DeflateStream(pack, CompressionMode.Decompress);
+        using var catalogue = JsonDocument.Parse(compressed);
+        return catalogue.RootElement.EnumerateArray().Select(entry =>
+        {
+            var folder = entry.GetProperty("folder").GetString()!;
+            var root = new Field(entry.GetProperty("pattern"), $"patterns/{folder}/pattern.json");
+            var files = entry.GetProperty("motifs").EnumerateObject()
+                .Select(m => new Field(m.Value, $"patterns/{folder}/motifs/{m.Name}.json"));
+            return new PatternReader().Read(folder, root, files, entry.GetProperty("offset").GetInt32());
+        }).OrderBy(s => s.Art.Order).ThenBy(s => s.Key, StringComparer.Ordinal).ToList().AsReadOnly();
+    }
+
+    // Keep the factory separate from Read so it captures only typed data, never the reader or JSON.
+    private static Lazy<Motif[]> DeferredDrawings(string folder, int offset, MotifEntry[] entries) =>
+        new(() => Drawings(folder, offset, entries));
+
+    // Independent streams let different schools load in parallel without a shared seek position.
+    private static Motif[] Drawings(string folder, int offset, MotifEntry[] entries)
+    {
+        using var pack = OpenPack();
+        pack.Position = offset;
+        using var compressed = new DeflateStream(pack, CompressionMode.Decompress);
+        using var document = JsonDocument.Parse(compressed);
+        return document.RootElement.EnumerateArray().Select((drawing, i) =>
+        {
+            var (info, label) = entries[i];
+            var field = new Field(drawing, $"patterns/{folder}/motifs/{info.Id}.json");
+            return GeometryReader.Read(field, info, label);
+        }).ToArray();
     }
 
     internal static School Folder(string folder, bool validateConstruction = true)
@@ -29,21 +58,30 @@ internal sealed partial class PatternReader
         var motifs = Path.Combine(dir.FullName, "motifs");
         if (!File.Exists(path)) throw new InvalidDataException($"{path}: missing pattern.json");
         if (!Directory.Exists(motifs)) throw new InvalidDataException($"{motifs}: missing motifs directory");
-        var school = new PatternReader().Read(dir.Name, Directory.EnumerateFiles(motifs, "*.json").Prepend(path), File.OpenRead);
+        using var pattern = Parse(path);
+        var school = new PatternReader().Read(dir.Name, new Field(pattern.RootElement, path), MotifFiles(motifs));
         if (validateConstruction) GeometryReader.ValidateConstruction(motifs, school.Art.Draw);
         return school;
     }
 
-    private static T Parse<T>(string file, Func<string, Stream> open, Func<Field, T> read)
+    private static IEnumerable<Field> MotifFiles(string directory)
+    {
+        foreach (var file in Directory.EnumerateFiles(directory, "*.json").Order(StringComparer.Ordinal))
+        {
+            using var document = Parse(file);
+            yield return new Field(document.RootElement, file);
+        }
+    }
+
+    private static JsonDocument Parse(string file)
     {
         try
         {
-            using var stream = open(file);
-            using var doc = JsonDocument.Parse(stream, new JsonDocumentOptions
+            using var stream = File.OpenRead(file);
+            return JsonDocument.Parse(stream, new JsonDocumentOptions
             {
                 AllowDuplicateProperties = false,
             });
-            return read(new Field(doc.RootElement, file));
         }
         catch (JsonException ex)
         {
@@ -51,71 +89,74 @@ internal sealed partial class PatternReader
         }
     }
 
-    private School Read(string folder, IEnumerable<string> files, Func<string, Stream> open)
+    private School Read(string folder, Field root, IEnumerable<Field> files, int? offset = null)
     {
-        var names = files.ToArray();
-        var pattern = names.SingleOrDefault(f => Path.GetFileName(f) == "pattern.json" && Path.GetFileName(Path.GetDirectoryName(f)) == folder)
-            ?? throw new InvalidDataException($"{folder}/pattern.json: missing pattern.json");
-        return Parse(pattern, open, root =>
+        root.Only("$schema", "_comment", "key", "order", "title", "label", "craft", "region", "oblast", "place",
+            "lat", "lon", "description", "history", "technique", "usage", "colors", "pen", "palettes", "naturalPalettes",
+            "managedPalettes", "layout", "schemes", "schemeSources", "terms", "acceptance", "sources");
+        var key = root["key"].Key();
+        if (key == "volyn-example" && folder != "_template") throw root["key"].Error("replace the template key");
+        if (key != folder && folder != "_template") throw root["key"].Error($"must match folder '{folder}'");
+        LocalizedText Fact(string name) => CitedText(root, name);
+
+        var evidence = Evidence(root["acceptance"], root["sources"]);
+        var history = root["history"].Items(1).Select(Dated).ToArray();
+        LocalizedText Story() => new(string.Join(' ', history.Select(f => f.Text.English)), string.Join(' ', history.Select(f => f.Text.Ukrainian)));
+        if (root.Optional("terms") is { } terms)
         {
-            root.Only("$schema", "_comment", "key", "order", "title", "label", "craft", "region", "oblast", "place",
-                "lat", "lon", "description", "history", "technique", "usage", "colors", "pen", "palettes", "naturalPalettes",
-                "managedPalettes", "layout", "schemes", "schemeSources", "terms", "acceptance", "sources");
-            var key = root["key"].Key();
-            if (key == "volyn-example" && folder != "_template") throw root["key"].Error("replace the template key");
-            if (key != folder && folder != "_template") throw root["key"].Error($"must match folder '{folder}'");
-            LocalizedText Fact(string name) => CitedText(root, name);
-
-            var evidence = Evidence(root["acceptance"], root["sources"]);
-            var history = root["history"].Items(1).Select(Dated).ToArray();
-            LocalizedText Story() => new(string.Join(' ', history.Select(f => f.Text.English)), string.Join(' ', history.Select(f => f.Text.Ukrainian)));
-            if (root.Optional("terms") is { } terms)
+            foreach (var term in terms.Items())
             {
-                foreach (var term in terms.Items())
-                {
-                    term.Only("term", "sources", "name", "description");
-                    Cite(term);
-                    AddTerm(term, term["name"].Bilingual(), term["description"].Bilingual());
-                }
+                term.Only("term", "sources", "name", "description");
+                Cite(term);
+                AddTerm(term, term["name"].Bilingual(), term["description"].Bilingual());
             }
+        }
 
-            var motifs = names.Where(n => n != pattern).Order(StringComparer.Ordinal)
-                .Select(file => Parse(file, open, node => ReadMotif(node, Path.GetFileNameWithoutExtension(file), evidence))).ToArray();
-            if (motifs.Length < 5) throw root.Error($"motifs/ needs at least 5 motifs, found {motifs.Length}");
-            var schemes = root["schemes"].Items(1).Select(s => s.EnumValue<PatternScheme>()).ToArray();
-            if (schemes.Distinct().Count() != schemes.Length) throw root["schemes"].Error("duplicate scheme");
-            _citations.Add("schemes", Cite(root, "schemeSources"));
-            var art = Alphabet(root, motifs);
-            var oblast = Fact("oblast");
-            return new School
-            {
-                Key = key,
-                Title = Fact("title"),
-                Label = Fact("label"),
-                Craft = Fact("craft"),
-                Region = Fact("region"),
-                Oblast = oblast,
-                Oblasts = OblastCodes.From(oblast.Ukrainian),
-                Place = Fact("place"),
-                Latitude = root["lat"].Number(-90, 90),
-                Longitude = root["lon"].Number(-180, 180),
-                Description = Fact("description"),
-                Technique = Fact("technique"),
-                Usage = Fact("usage"),
-                Colors = Fact("colors"),
-                Pen = art.Pen,
-                Story = Story(),
-                History = Array.AsReadOnly(history),
-                Evidence = evidence,
-                Citations = _citations.AsReadOnly(),
-                Schemes = Array.AsReadOnly(schemes),
-                Art = art,
-                Motifs = Array.AsReadOnly(Array.ConvertAll(motifs, m => m.Info)),
-                MotifNames = Array.AsReadOnly(_terms.Values.Select(t => t.Name).ToArray()),
-                Bibliography = Array.AsReadOnly(_sources.Values.ToArray()),
-                Sources = Array.AsReadOnly(_sources.Values.Select(s => s.Url).ToArray()),
-            };
-        });
+        // A folder is always read in full, even for validation without rendering.
+        var fromDisk = offset.HasValue ? null : new List<Motif>();
+        var motifs = files.Select(file =>
+        {
+            var entry = ReadMotif(file, Path.GetFileNameWithoutExtension(file.Path), evidence);
+            fromDisk?.Add(GeometryReader.Read(file, entry.Info, entry.Label));
+            return entry;
+        }).ToArray();
+        var drawings = offset is { } position
+            ? DeferredDrawings(folder, position, motifs)
+            : new Lazy<Motif[]>(fromDisk!.ToArray());
+        if (motifs.Length < 5) throw root.Error($"motifs/ needs at least 5 motifs, found {motifs.Length}");
+        var schemes = root["schemes"].Items(1).Select(s => s.EnumValue<PatternScheme>()).ToArray();
+        if (schemes.Distinct().Count() != schemes.Length) throw root["schemes"].Error("duplicate scheme");
+        _citations.Add("schemes", Cite(root, "schemeSources"));
+        var art = Alphabet(root, motifs, drawings);
+        var oblast = Fact("oblast");
+        return new School
+        {
+            Key = key,
+            Title = Fact("title"),
+            Label = Fact("label"),
+            Craft = Fact("craft"),
+            Region = Fact("region"),
+            Oblast = oblast,
+            Oblasts = OblastCodes.From(oblast.Ukrainian),
+            Place = Fact("place"),
+            Latitude = root["lat"].Number(-90, 90),
+            Longitude = root["lon"].Number(-180, 180),
+            Description = Fact("description"),
+            Technique = Fact("technique"),
+            Usage = Fact("usage"),
+            Colors = Fact("colors"),
+            Pen = art.Pen,
+            Story = Story(),
+            History = Array.AsReadOnly(history),
+            Evidence = evidence,
+            Citations = _citations.AsReadOnly(),
+            Schemes = Array.AsReadOnly(schemes),
+            Art = art,
+            Motifs = Array.AsReadOnly(Array.ConvertAll(motifs, m => m.Info)),
+            MotifNames = Array.AsReadOnly(_terms.Values.Select(t => t.Name).ToArray()),
+            Bibliography = Array.AsReadOnly(_sources.Values.ToArray()),
+            Sources = Array.AsReadOnly(_sources.Values.Select(s => s.Url).ToArray()),
+        };
     }
 
     private void AddSource(Field source)
@@ -241,7 +282,7 @@ internal sealed partial class PatternReader
         return label;
     }
 
-    private Motif ReadMotif(Field f, string id, PatternEvidence evidence)
+    private MotifEntry ReadMotif(Field f, string id, PatternEvidence evidence)
     {
         f.Only("$schema", "_comment", "term", "name", "unnamed", "description", "meaning", "figure", "subject", "sources",
             "provenance", "drawing", "versions", "variants", "choices", "cutout", "flatSmall");
@@ -266,6 +307,6 @@ internal sealed partial class PatternReader
         var figure = f["figure"].EnumValue<PatternFigure>();
         var subject = Enum.Parse<PatternSubject>(f["subject"].OneOf("Geometric", "Plants", "Animals", "Things"));
         var label = name is null ? description : AddTerm(f, name, description);
-        return GeometryReader.Read(f, new(id, name, description, meaning, figure, subject, provenance, refs), label);
+        return new(new(id, name, description, meaning, figure, subject, provenance, refs), label);
     }
 }
