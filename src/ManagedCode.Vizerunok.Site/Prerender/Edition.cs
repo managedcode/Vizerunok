@@ -32,6 +32,10 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
 
     private string T(string en, string uk) => language == PatternLanguage.English ? en : uk;
     private static string H(string text) => WebUtility.HtmlEncode(text);
+
+    // The ornament for a name whose own one is not in the atlas. The same sum is in editor.js.
+    private string Shown(string name) =>
+        schools[(int)(name.EnumerateRunes().Aggregate(7u, (sum, letter) => unchecked(sum * 31 + (uint)letter.Value)) % (uint)schools.Count)].Key;
     private static string Json<TValue>(TValue value) =>
         JsonSerializer.Serialize(value, JsonOptions).Replace("<", "\\u003c", StringComparison.Ordinal);
 
@@ -46,6 +50,8 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
         PatternTheme theme = PatternTheme.Traditional)
     {
         var art = Artwork.Draw(name, new() { School = school, Shape = shape, Theme = theme }, language, badge);
+        if (school is null && schools.All(s => s.Key != art.Pattern.School.Key))
+            art = Artwork.Draw(name, new() { School = Shown(name), Shape = shape, Theme = theme }, language, badge);
         Write(path + ".svg", art.Svg);
         Write(path + ".txt", art.Text);
         return art;
@@ -55,10 +61,10 @@ internal sealed partial class Edition(string root, string url, PatternLanguage l
     {
         using var samples = JsonDocument.Parse(File.ReadAllText("Prerender/names.json"));
         names = samples.RootElement.GetProperty(Lang).EnumerateArray().Select(n => n.GetString()!).ToArray();
+        ReadSchools();
         for (var i = 0; i < names.Length; i++)
             Picture(i == 0 ? "cover" : $"names/{i}", names[i], PatternShape.Cover);
 
-        ReadSchools();
         foreach (var theme in Enum.GetValues<PatternTheme>())
         {
             var sample = PatternGenerator.Generate("Stryi", new PatternOptions { School = "volyn", Shape = PatternShape.Cover, Theme = theme });
