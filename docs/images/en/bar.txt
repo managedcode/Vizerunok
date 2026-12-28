@@ -1,0 +1,26 @@
+“Lviv” · Painted pottery of Bar
+Historical pattern · Bar, Zhmerynka district, Vinnytsia oblast
+
+The Poltava Local History Museum dates a bowl from Bar with a cuckoo among flowers to 1870. Two more bowls from Bar in the same museum are dated 1880. One has a cuckoo on an apple branch, the other has two birds that look in different directions. In the 1910s and 1920s Bar potters also made bowls with a terracotta ground and a white wavy rim. A potters’ guild worked in Bar from the 16th century. In 2020 archaeologists found pieces of Bar pottery in a 17th-century layer beside the walls of the fortress.
+The potter covered the clay with white slip, drew the outline in brown with a brush or a cow’s horn and filled it with colour. Then the dish was glazed and fired.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Little wreath. An eight-petalled flower lies in the middle. A wreath of green flowers joined by ochre leaves goes round it.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #f8eed6, the main colours are #c25a2b and #68a664, with #dfa63c for accents and #3a2013 for outlines.
+Lightness adjusted for visibility #4d8a4a → #68a664.
+Traditional palette · White ground, brown outline, large spots of green and ochre, more rarely yellow.
+Colour check in five views passed. Minimum contrast 3.41∶1, minimum OKLab distance 0.081.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school bar --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://www.pyrohiv.com/upload/product/1719964800/file_668504f8f0248.pdf
+https://global.museum-digital.org/object/3664677
+https://global.museum-digital.org/object/3664674
+https://global.museum-digital.org/object/3664676
+https://www.etnolog.org.ua/pdf/stories/monografiji/2019/dekor.pdf
+https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0

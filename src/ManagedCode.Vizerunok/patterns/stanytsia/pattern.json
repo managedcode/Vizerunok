@@ -1,0 +1,199 @@
+{
+  "$schema": "../pattern.schema.json",
+  "key": "stanytsia",
+  "lat": 48.65,
+  "lon": 39.47,
+  "pen": "stitch",
+  "schemes": [
+    "Axis",
+    "Bands"
+  ],
+  "schemeSources": [
+    "study"
+  ],
+  "palettes": [
+    {
+      "ground": "#f4ecda",
+      "main": "#a2121c",
+      "second": "#2b5730",
+      "accent": "#a2121c",
+      "line": "#1d191c"
+    }
+  ],
+  "title": {
+    "en": "Embroidered rushnyky of Stanytsia Luhanska",
+    "uk": "Вишиті рушники Станиці Луганської",
+    "sources": [
+      "study"
+    ]
+  },
+  "label": {
+    "en": "Stanytsia Luhanska",
+    "uk": "Станиця Луганська",
+    "sources": [
+      "study"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "study"
+    ]
+  },
+  "region": {
+    "en": "Luhansk region, on the Siverskyi Donets",
+    "uk": "Луганщина, над Сіверським Дінцем",
+    "sources": [
+      "study"
+    ]
+  },
+  "oblast": {
+    "en": "Luhansk",
+    "uk": "Луганська",
+    "sources": [
+      "study"
+    ]
+  },
+  "place": {
+    "en": "Stanytsia Luhanska and the villages of its former district",
+    "uk": "Станиця Луганська та села її колишнього району",
+    "sources": [
+      "study"
+    ]
+  },
+  "description": {
+    "en": "A flowering vine goes round the whole towel like a frame. Inside stands a tree in a pot, with two side branches and a large flower on top. Grapes, hops, oak leaves and roses are also embroidered here.",
+    "uk": "Увесь рушник, мов рамка, обвиває квітуча ліана. Усередині стоїть дерево в горщику з двома гілками й великою квіткою вгорі. Вишивають тут і виноград, хміль, дубове листя, троянди.",
+    "sources": [
+      "study"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "A towel of the 19th century with a tree is known from Sloviianoserbsk district, also in Luhansk oblast. A woman from that district gave it to the Luhansk museum in 1971.",
+      "uk": "З іншого району Луганщини, Слов’яносербського, відомий рушник ХІХ століття з деревом. Мешканка того району передала його Луганському музею 1971 року.",
+      "sources": [
+        "museum"
+      ]
+    },
+    {
+      "year": null,
+      "en": "In the 1960s people of the Stanytsia Luhanska villages also gave household things to the Luhansk museum.",
+      "uk": "У 1960-х мешканці сіл Станично-Луганського району теж передавали Луганському музею речі зі своїх домівок.",
+      "sources": [
+        "museum"
+      ]
+    },
+    {
+      "year": 2021,
+      "en": "A school study described the embroidery of the district in the 20th century. Its author looked at the towels in the Stanytsia Luhanska museum and spoke with people in the villages.",
+      "uk": "Шкільна краєзнавча робота описала вишивку району у ХХ столітті. Її авторка оглянула збірку музею в Станиці Луганській і розпитала мешканців сіл.",
+      "sources": [
+        "study"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The frame was embroidered first, then the right half of the towel and the left one. The study does not name the stitch. Our drawings use cross-stitch.",
+    "uk": "Спершу вишивали рамку, потім праву половину рушника, а тоді ліву. Шов у дослідженні не названо. Наші малюнки зроблено хрестиком.",
+    "sources": [
+      "study"
+    ]
+  },
+  "usage": {
+    "en": "Towels were brought to a mother with a newborn child, used to welcome guests and at weddings, and taken on the last journey. They also hung over icons and covered bread on the table.",
+    "uk": "З рушником приходили до породіллі, зустрічали гостей, справляли весілля й проводжали в останню путь. Ним прикрашали образи та накривали хліб на столі.",
+    "sources": [
+      "study"
+    ]
+  },
+  "colors": {
+    "en": "The tree is red, green and black on pale cloth.",
+    "uk": "Дерево вишивали червоним, зеленим і чорним на світлому полотні.",
+    "sources": [
+      "study"
+    ]
+  },
+  "acceptance": {
+    "status": "recorded",
+    "object": "rushnyky",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 2000,
+      "en": "The study speaks of towels and other embroidery of the 20th century in the local museum. It gives no exact years, and it was written down only in 2021.",
+      "uk": "Дослідження говорить про рушники й іншу вишивку ХХ століття в місцевому музеї. Точних років у ньому немає, а записано його аж 2021 року.",
+      "sources": [
+        "study"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Народна вишивка у Станично-Луганському районі Луганської області",
+      "english": {
+        "title": "Folk Embroidery in Stanytsia Luhanska District, Luhansk Oblast",
+        "author": "Alina Okhina, supervised by Kateryna Levchenko"
+      },
+      "author": "Аліна Охіна, керівниця Катерина Левченко",
+      "year": 2021,
+      "url": "https://st.kharkov.ua/wp-content/uploads/2022/01/Zbirnyk-ask-rjya.pdf#page=239",
+      "supports": {
+        "en": "Pages 238–239: vine frame, tree in a pot, colours, grapes, hops, oak leaves, roses, customs",
+        "uk": "С. 238–239: рамка-ліана, дерево в горщику, кольори, виноград, хміль, дубове листя, троянди, звичаї"
+      }
+    },
+    {
+      "id": "museum",
+      "kind": "Article",
+      "title": "Формування етнографічної колекції Луганського обласного краєзнавчого музею (1950–2012 роки)",
+      "english": {
+        "title": "The Making of the Ethnographic Collection of the Luhansk Regional Museum, 1950–2012",
+        "author": "H. A. Matvieieva"
+      },
+      "author": "Г. А. Матвєєва",
+      "year": 2015,
+      "url": "https://www.museum.dp.ua/uk/article_2015_16/",
+      "supports": {
+        "en": "The 19th-century towel with a tree and gifts from the Stanytsia Luhanska villages",
+        "uk": "Рушник ХІХ століття з деревом і дари із сіл Станично-Луганського району"
+      }
+    },
+    {
+      "id": "press",
+      "kind": "News",
+      "title": "Синє — повітря, червоне — вогонь. Як виглядають вишиванки Луганщини",
+      "english": {
+        "title": "Blue Is Air, Red Is Fire: What the Embroidered Shirts of the Luhansk Region Look Like",
+        "author": "Olena Fietisova"
+      },
+      "author": "Олена Фєтісова",
+      "year": 2025,
+      "url": "https://realgazeta.com.ua/synie-povitria-chervone-vohon-yak-vyhliadaiut-vyshyvanky-luhanshchyny/",
+      "supports": {
+        "en": "Red and black, grapes and roses in the embroidery of the Luhansk region",
+        "uk": "Червоне з чорним, виноград і рожі у вишивці Луганщини"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Рушник",
+      "english": {
+        "title": "Rushnyk"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA",
+      "supports": {
+        "en": "Further reading on Ukrainian towels",
+        "uk": "Про українські рушники для додаткового читання"
+      }
+    }
+  ]
+}

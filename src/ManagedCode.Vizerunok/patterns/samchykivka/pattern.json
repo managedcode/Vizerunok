@@ -1,16 +1,145 @@
 {
   "key": "samchykivka",
+  "title": {
+    "en": "Samchykivka painting",
+    "uk": "Самчиківський розпис",
+    "sources": [
+      "samborska",
+      "list"
+    ]
+  },
+  "label": {
+    "en": "Samchyky",
+    "uk": "Самчики",
+    "sources": [
+      "samborska",
+      "list"
+    ]
+  },
+  "craft": {
+    "en": "Painting",
+    "uk": "Розпис",
+    "sources": [
+      "samborska",
+      "list"
+    ]
+  },
+  "region": {
+    "en": "Volyn and Podillia borderland",
+    "uk": "Пограниччя Волині й Поділля",
+    "sources": [
+      "samborska"
+    ]
+  },
+  "oblast": {
+    "en": "Khmelnytskyi",
+    "uk": "Хмельницька",
+    "sources": [
+      "ukrainer",
+      "list"
+    ]
+  },
+  "place": {
+    "en": "Samchyky, Khmelnytskyi oblast",
+    "uk": "Самчики, Хмельницька область",
+    "sources": [
+      "ukrainer",
+      "ukrinform"
+    ]
+  },
   "lat": 49.759,
   "lon": 27.387,
-  "pen": "print",
-  "schemes": ["Repeat"],
-  "schemeSources": ["pravda", "ukrinform"],
-  "layout": {
-    "close": true,
-    "edgeToEdge": true,
-    "arrangement": "Straight",
-    "repeatVariety": 1
+  "description": {
+    "en": "Lush flowers in layers, a bush in a pot, an endless wave, guelder rose and rows of pointed petals, all in bright flat colour on white. The village once painted its houses this way and paints them again today.",
+    "uk": "Пишні квіти в кілька шарів, кущ у вазоні, безкінечник, калина й ряди гострих пелюсток. Усе це пласкою яскравою фарбою на білому. Колись так розмальовували хати, і тепер у селі роблять це знову.",
+    "sources": [
+      "ukrainer",
+      "nibu",
+      "pravda"
+    ]
   },
+  "history": [
+    {
+      "year": null,
+      "en": "The painting is thought to have taken shape in the late 19th or early 20th century. We have not found a dated house or drawing from that time.",
+      "uk": "Вважають, що розпис склався наприкінці ХІХ або на початку ХХ століття. Датованої хати чи замальовки того часу ми не знайшли.",
+      "sources": [
+        "ukrainer",
+        "authentic"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Painted houses could still be seen in Samchyky in the 1950s. Then the custom almost died out.",
+      "uk": "Розмальовані хати в Самчиках можна було побачити ще в 1950-х. Потім звичай майже зник.",
+      "sources": [
+        "nibu",
+        "wiki"
+      ]
+    },
+    {
+      "year": null,
+      "en": "In the 1960s Oleksandr Pazhymskyi and other enthusiasts found a few painted houses in Severyny and Samchyky and a painted chest. They rebuilt the painting from these examples.",
+      "uk": "У 1960-х Олександр Пажимський та інші ентузіасти знайшли кілька розписаних хат у Северинах і Самчиках та мальовану скриню. За цими зразками вони відродили розпис.",
+      "sources": [
+        "samborska",
+        "rukotvory"
+      ]
+    },
+    {
+      "year": 1990,
+      "en": "A children’s art school opened in Samchyky, where the painting is taught.",
+      "uk": "У Самчиках відкрили дитячу художню школу, де навчають цього розпису.",
+      "sources": [
+        "ukrainer",
+        "rakovskyi"
+      ]
+    },
+    {
+      "year": 2018,
+      "en": "Ten houses, the school and the bus stops of the village were painted.",
+      "uk": "У селі розписали десять хат, школу й автобусні зупинки.",
+      "sources": [
+        "wiki",
+        "ukrinform"
+      ]
+    },
+    {
+      "year": 2019,
+      "en": "Samchykivka painting was added to the national list of intangible cultural heritage as number 13.",
+      "uk": "Самчиківський розпис внесли до Національного переліку нематеріальної культурної спадщини під номером 13.",
+      "sources": [
+        "list"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Large toothed shapes that look a little like tapestry. The paint is laid flat, without soft changes of colour inside a stroke. Petals lie in layers, with fine lines, veins and dots on top.",
+    "uk": "Великі зубчасті форми, трохи схожі на гобелен. Фарбу кладуть пласко, без плавних переходів кольору в мазку. Пелюстки лежать шарами, поверх них тонкі риски, прожилки й крапки.",
+    "sources": [
+      "samborska",
+      "ukrainer"
+    ]
+  },
+  "usage": {
+    "en": "House walls were painted, with borders round doors and windows. Women painted to order too. Today the painting is also made on plates, paper and wood.",
+    "uk": "Розмальовували стіни хат, а довкола дверей і вікон робили облямівку. Жінки малювали й на замовлення. Тепер розпис роблять також на тарілках, папері та дереві.",
+    "sources": [
+      "nibu",
+      "ukrainer",
+      "samborska"
+    ]
+  },
+  "colors": {
+    "en": "Yellow, green, blue and red are the main colours. Violet, brown and black are added sparingly. The ground is mostly white. We took slightly calmer shades.",
+    "uk": "Основні кольори жовтий, зелений, синій і червоний. Фіолетовий, коричневий і чорний лише додають. Тло здебільшого біле. Ми взяли трохи спокійніші відтінки.",
+    "sources": [
+      "rukotvory",
+      "knutd",
+      "kostiuk"
+    ]
+  },
+  "pen": "brush",
   "palettes": [
     {
       "ground": "#fdf8ec",
@@ -20,160 +149,276 @@
       "line": "#4c9560"
     }
   ],
+  "schemeSources": [
+    "ukrainer",
+    "nibu"
+  ],
+  "schemes": [
+    "Repeat"
+  ],
+  "layout": {
+    "close": true,
+    "edgeToEdge": true,
+    "arrangement": "Straight",
+    "repeatVariety": 1
+  },
   "acceptance": {
-    "status": "modern",
+    "status": "recorded",
     "object": "walls",
     "repeatable": true,
-    "author": {
-      "en": "Vizerunok",
-      "uk": "Візерунок",
-      "sources": ["pravda"]
-    },
-    "year": 2026,
-    "basis": {
-      "en": "Grows from Samchykivka, the wall painting of Samchyky village. Oleksandr Pazhymskyi began collecting its motifs in the 1960s and later taught them at an art school.",
-      "uk": "Виростає із самчиківки, настінного розпису села Самчики. Олександр Пажимський почав збирати її мотиви у 1960-х, а згодом навчав розпису в художній школі.",
-      "sources": ["pravda", "samborska"]
-    },
-    "rights": {
-      "en": "Our own drawing. We used shared elements of the painting and copied no work by a named master.",
-      "uk": "Наш власний малюнок. Ми взяли спільні елементи розпису й не копіювали робіт жодного майстра."
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1969,
+      "en": "In the 1960s enthusiasts found several painted houses in Severyny and Samchyky and a painted chest. The finds were described later, and the age of the paintings is not known.",
+      "uk": "У 1960-х ентузіасти знайшли кілька розписаних хат у Северинах і Самчиках та мальовану скриню. Про знахідки написали пізніше, а вік самих розписів невідомий.",
+      "sources": [
+        "samborska",
+        "rukotvory",
+        "nibu"
+      ]
     }
   },
-  "title": {
-    "en": "Samchykivka, new drawing",
-    "uk": "Самчиківка, новий малюнок",
-    "sources": ["pravda", "wiki"]
-  },
-  "label": {
-    "en": "Samchykivka",
-    "uk": "Самчиківка",
-    "sources": ["pravda"]
-  },
-  "region": {
-    "en": "Southern Volyn",
-    "uk": "Південна Волинь",
-    "sources": ["village"]
-  },
-  "oblast": {
-    "en": "Khmelnytskyi",
-    "uk": "Хмельницька",
-    "sources": ["wiki"]
-  },
-  "place": {
-    "en": "Samchyky village, Khmelnytskyi oblast",
-    "uk": "Село Самчики, Хмельницька область",
-    "sources": ["ukrinform"]
-  },
-  "craft": {
-    "en": "Modern ornament after wall painting",
-    "uk": "Сучасний орнамент за настінним розписом",
-    "sources": ["pravda"]
-  },
-  "description": {
-    "en": "Layered flowers with yellow tongues of flame, a bush in a pot, a wave with berries, rowan and rows of pointed petals on warm white.",
-    "uk": "Квіти в кілька шарів із жовтими язиками, кущ у вазоні, хвиля з ягодами, горобина й ряди гострих пелюсток на теплому білому.",
-    "sources": ["plate", "pravda"]
-  },
-  "technique": {
-    "en": "Flat colour without dark outlines. Petals lie in layers, with fine strokes, veins and dots on top.",
-    "uk": "Пласкі плями без темного контуру. Пелюстки лежать шарами, поверх них тонкі риски, прожилки й крапки.",
-    "sources": ["samborska"]
-  },
-  "usage": {
-    "en": "In Samchyky the painting covers house walls, fences and bus stops. This version is drawn as a repeat for walls, cloth and paper.",
-    "uk": "У Самчиках розпис прикрашає стіни хат, паркани й зупинки. Цей варіант намальовано як рапорт для стін, тканини й паперу.",
-    "sources": ["ukrinform"]
-  },
-  "colors": {
-    "en": "Red, blue, yellow and green on white are the main colours of the painting. We made them calmer and the white warmer.",
-    "uk": "Червоний, синій, жовтий і зелений на білому є основними кольорами розпису. Ми взяли спокійніші відтінки й тепліший білий.",
-    "sources": ["pravda", "samborska"]
-  },
-  "history": [
+  "terms": [
     {
-      "year": null,
-      "en": "In the 1960s Oleksandr Pazhymskyi searched the villages of his district for painted stoves, chests and walls. The old painted house in Samchyky was already whitewashed.",
-      "uk": "У 1960-х Олександр Пажимський шукав у селах свого району розписані печі, скрині й стіни. Стару мальовану хату в Самчиках на той час уже забілили.",
-      "sources": ["pravda"]
+      "term": 1,
+      "name": {
+        "en": "Stars",
+        "uk": "Зірки"
+      },
+      "description": {
+        "en": "Small stars between the larger figures.",
+        "uk": "Невеликі зірки між більшими фігурами."
+      },
+      "sources": [
+        "knutd",
+        "nibu"
+      ]
     },
     {
-      "year": null,
-      "en": "The age of the older painting is not established. Researchers describe today’s Samchykivka as a young school.",
-      "uk": "Вік давнішого розпису не встановлено. Дослідники називають нинішню самчиківку молодою школою.",
-      "sources": ["pravda", "samborska"]
+      "term": 2,
+      "name": {
+        "en": "Dots",
+        "uk": "Крапки"
+      },
+      "description": {
+        "en": "Rows or groups of dots that fill and frame the shapes.",
+        "uk": "Ряди або групи крапок, що заповнюють і обрамляють форми."
+      },
+      "sources": [
+        "knutd"
+      ]
     },
     {
-      "year": 2019,
-      "en": "Samchykivka painting entered Ukraine’s national list of intangible heritage.",
-      "uk": "Самчиківський розпис внесли до національного переліку нематеріальної спадщини України.",
-      "sources": ["wiki"]
+      "term": 3,
+      "name": {
+        "en": "Birds",
+        "uk": "Птахи"
+      },
+      "description": {
+        "en": "Birds are often painted as a sign of love and harmony.",
+        "uk": "Птахів часто малюють як знак любові й злагоди."
+      },
+      "sources": [
+        "ukrainer",
+        "knutd"
+      ]
     },
     {
-      "year": 2026,
-      "en": "Vizerunok drew these five motifs.",
-      "uk": "Візерунок намалював ці п’ять мотивів.",
-      "sources": ["pravda"]
+      "term": 4,
+      "name": {
+        "en": "Human figure",
+        "uk": "Постать людини"
+      },
+      "description": {
+        "en": "People appear among plants and animals.",
+        "uk": "Поміж рослин і тварин трапляються й люди."
+      },
+      "sources": [
+        "knutd"
+      ]
     }
   ],
   "sources": [
     {
-      "id": "pravda",
+      "id": "samborska",
+      "title": "Особливості використання мотивів самчиківського розпису для виготовлення вишитих виробів",
+      "english": {
+        "title": "Using the Motifs of Samchykivka Painting for Embroidered Goods",
+        "author": "O. V. Samborska"
+      },
+      "author": "О. В. Самборська",
+      "year": null,
       "kind": "Article",
-      "title": "Українська правда. Життя · Самчиківський розпис",
-      "english": {"title": "Ukrainska Pravda. Life · Samchykivka painting", "author": "Viktoriia Eismunt"},
-      "author": "Вікторія Ейсмунт",
-      "year": 2017,
-      "url": "https://life.pravda.com.ua/culture/2017/07/27/225543/",
+      "url": "https://dspace.vspu.edu.ua/bitstreams/abffad20-c3cc-4c1b-a764-e0625f1a571c/download",
       "supports": {
-        "en": "Talk with Pazhymskyi, names of elements, colours",
-        "uk": "Розмова з Пажимським, назви елементів, кольори"
+        "en": "Finds in Severyny and Samchyky, toothed shapes, motifs, colours, place between Volyn and Podillia",
+        "uk": "Знахідки в Северинах і Самчиках, зубчасті форми, мотиви, кольори, межа Волині й Поділля"
       }
     },
     {
-      "id": "samborska",
+      "id": "rukotvory",
+      "title": "Самчиківський розпис – традиція, яку треба зберегти",
+      "english": {
+        "title": "Samchykivka Painting: a Tradition to Be Saved",
+        "author": "Kateryna Kachur"
+      },
+      "author": "Катерина Качур",
+      "year": 2017,
       "kind": "Article",
-      "title": "Особливості використання мотивів самчиківського розпису для виготовлення вишитих виробів",
-      "english": {"title": "Using motifs of Samchykivka painting in embroidered goods", "author": "O. V. Samborska"},
-      "author": "О. В. Самборська",
-      "year": null,
-      "url": "https://dspace.vspu.edu.ua/bitstreams/abffad20-c3cc-4c1b-a764-e0625f1a571c/download",
+      "url": "https://rukotvory.art/info/samchykivskyj-rozpys-tradycija-jaku-treba-zberehty/",
       "supports": {
-        "en": "Motifs, colours, history of the school",
-        "uk": "Мотиви, кольори, історія школи"
+        "en": "Houses and a chest found in the 1960s, main and extra colours",
+        "uk": "Хати й скриня, знайдені в 1960-х, основні й додаткові кольори"
+      }
+    },
+    {
+      "id": "ukrainer",
+      "title": "Самчиківський розпис",
+      "english": {
+        "title": "Samchykivka Painting",
+        "author": "Valeriia Didenko"
+      },
+      "author": "Валерія Діденко",
+      "year": 2019,
+      "kind": "Article",
+      "url": "https://www.ukrainer.net/samchykivskyy-rozpys/",
+      "supports": {
+        "en": "Age by estimate, revival, flowerpot, birds, flat paint, school of 1990",
+        "uk": "Орієнтовний вік, відродження, вазон, птахи, пласка фарба, школа 1990 року"
+      }
+    },
+    {
+      "id": "kostiuk",
+      "title": "Походження самчиківського розпису, його сучасний стан та символіка",
+      "english": {
+        "title": "The Origin of Samchykivka Painting, Its Present State and Symbolism",
+        "author": "Yana Kostiuk"
+      },
+      "author": "Яна Костюк",
+      "year": 2014,
+      "kind": "Article",
+      "url": "https://naub.oa.edu.ua/2014/pohodzhennya-samchykivskoho-rozpysu-joho-suchasnyj-stan-ta-symvolika/",
+      "supports": {
+        "en": "Field notes of 2013 and 2014, local chests and embroidery, colours, white ground",
+        "uk": "Польові записи 2013 і 2014 років, місцеві скрині й вишивка, кольори, біле тло"
+      }
+    },
+    {
+      "id": "nibu",
+      "title": "Традиція декоративного розпису села Самчики",
+      "english": {
+        "title": "The Tradition of Decorative Painting of Samchyky Village",
+        "author": "National Historical Library of Ukraine"
+      },
+      "author": "Національна історична бібліотека України",
+      "year": null,
+      "kind": "Website",
+      "url": "https://nibu.kyiv.ua/exhibitions/709/",
+      "supports": {
+        "en": "Painted houses seen in the 1950s, borders round doors and windows, names of motifs, guelder rose",
+        "uk": "Розмальовані хати 1950-х, облямівка дверей і вікон, назви мотивів, калина"
+      }
+    },
+    {
+      "id": "authentic",
+      "title": "Tradition of decorative painting of Samchyky village · Authentic Ukraine",
+      "author": "Olena Sosnina, Taisiya Stan",
+      "year": null,
+      "kind": "Website",
+      "url": "https://authenticukraine.com.ua/en/blog/tradicia-dekorativnogo-rozpisu-sela-samciki",
+      "supports": {
+        "en": "Late 19th or early 20th century as the estimated age",
+        "uk": "Орієнтовний вік, кінець ХІХ або початок ХХ століття"
+      }
+    },
+    {
+      "id": "knutd",
+      "title": "Особливості самчиківського розпису в оздобленні декоративних подушок вишивкою",
+      "english": {
+        "title": "Samchykivka Painting in the Embroidered Decoration of Cushions",
+        "author": "Pashukova, Pshinka"
+      },
+      "author": "Пашукова, Пшінка",
+      "year": 2018,
+      "kind": "Article",
+      "url": "https://er.knutd.edu.ua/bitstream/123456789/11200/1/NRMSE2018_V1_P107-108.pdf",
+      "supports": {
+        "en": "Stars, dots, people and animals, colours, pp. 107–108",
+        "uk": "Зірки, крапки, люди й тварини, кольори, с. 107–108"
+      }
+    },
+    {
+      "id": "list",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+      "english": {
+        "title": "National List of Elements of the Intangible Cultural Heritage of Ukraine",
+        "author": "Ministry of Culture of Ukraine"
+      },
+      "author": "Міністерство культури України",
+      "year": 2025,
+      "kind": "Register",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=5",
+      "supports": {
+        "en": "Entry 13, order of 4 July 2019, p. 5",
+        "uk": "Позиція 13, наказ від 4 липня 2019 року, с. 5"
+      }
+    },
+    {
+      "id": "rakovskyi",
+      "title": "Раковський Геннадій Францович · Енциклопедія Сучасної України",
+      "english": {
+        "title": "Hennadii Rakovskyi · Encyclopedia of Modern Ukraine",
+        "author": "N. V. Studenets"
+      },
+      "author": "Н. В. Студенець",
+      "year": 2024,
+      "kind": "Encyclopedia",
+      "url": "https://esu.com.ua/article-883986",
+      "supports": {
+        "en": "Studio of 1964 and the art school of 1990",
+        "uk": "Студія 1964 року й художня школа 1990 року"
+      }
+    },
+    {
+      "id": "pravda",
+      "title": "Українська правда. Життя · Самчиківський розпис",
+      "english": {
+        "title": "Ukrainska Pravda. Life · Samchykivka Painting",
+        "author": "Viktoriia Eismunt"
+      },
+      "author": "Вікторія Ейсмунт",
+      "year": 2017,
+      "kind": "Article",
+      "url": "https://life.pravda.com.ua/culture/2017/07/27/225543/",
+      "supports": {
+        "en": "Talk with Pazhymskyi, endless wave and prickles",
+        "uk": "Розмова з Пажимським, безкінечник і колючки"
       }
     },
     {
       "id": "ukrinform",
-      "kind": "News",
-      "title": "Укрінформ · Леви і квіти Самчиків",
-      "english": {"title": "Ukrinform · Lions and flowers of Samchyky"},
-      "author": null,
+      "title": "Леви і квіти Самчиків",
+      "english": {
+        "title": "Lions and Flowers of Samchyky",
+        "author": "Olha Opanasenko"
+      },
+      "author": "Ольга Опанасенко",
       "year": 2018,
+      "kind": "News",
       "url": "https://www.ukrinform.ua/rubric-tourism/2599174-levi-i-kviti-samcikiv.html",
       "supports": {
-        "en": "Painted houses, rowan and flower motifs",
-        "uk": "Розписані хати, мотиви горобини й квітів"
-      }
-    },
-    {
-      "id": "village",
-      "kind": "Wikipedia",
-      "title": "Самчики",
-      "english": {"title": "Samchyky"},
-      "author": null,
-      "year": null,
-      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D0%B8",
-      "supports": {
-        "en": "Village and historical region",
-        "uk": "Село й історичний край"
+        "en": "Painted houses and bus stops, guelder rose berries",
+        "uk": "Розписані хати й зупинки, ягоди калини"
       }
     },
     {
       "id": "plate",
       "kind": "Website",
       "title": "Wikimedia Commons · Самчиківський розпис",
-      "english": {"title": "Wikimedia Commons · Samchykivka painting"},
+      "english": {
+        "title": "Wikimedia Commons · Samchykivka painting"
+      },
       "author": null,
       "year": null,
       "url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81.jpg",
@@ -184,15 +429,17 @@
     },
     {
       "id": "wiki",
-      "kind": "Wikipedia",
       "title": "Самчиківський розпис",
-      "english": {"title": "Samchykivka painting"},
+      "english": {
+        "title": "Samchykivka painting"
+      },
       "author": null,
       "year": null,
+      "kind": "Wikipedia",
       "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81",
       "supports": {
-        "en": "Place and heritage list",
-        "uk": "Місце й перелік спадщини"
+        "en": "Overview, houses painted in 2018",
+        "uk": "Огляд, розписані 2018 року хати"
       }
     }
   ]

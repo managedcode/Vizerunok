@@ -1,0 +1,259 @@
+{
+  "key": "podil-zalavnyk",
+  "lat": 48.196,
+  "lon": 29.496,
+  "pen": "weave",
+  "schemes": [
+    "Bands",
+    "Axis",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "t233",
+    "t231"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#e3c88d",
+      "main": "#a8322b",
+      "second": "#231f29",
+      "accent": "#7f7d44",
+      "line": "#4d7f7d"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "carpets",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1850,
+      "en": "The museum dates carpet T-233 from Olhopil to 1840–1850.",
+      "uk": "Музей датує килим Т-233 з Ольгополя 1840–1850 роками.",
+      "sources": [
+        "t233"
+      ]
+    }
+  },
+  "title": {
+    "en": "Bench carpets of Eastern Podillia",
+    "uk": "Килими-залавники Східного Поділля",
+    "sources": [
+      "esu",
+      "t233"
+    ]
+  },
+  "label": {
+    "en": "Podillia carpets",
+    "uk": "Подільські килими",
+    "sources": [
+      "esu"
+    ]
+  },
+  "region": {
+    "en": "Eastern Podillia",
+    "uk": "Східне Поділля",
+    "sources": [
+      "esu"
+    ]
+  },
+  "oblast": {
+    "en": "Vinnytsia",
+    "uk": "Вінницька",
+    "sources": [
+      "t233",
+      "chechelnyk"
+    ]
+  },
+  "place": {
+    "en": "Olhopil and Chechelnyk, Vinnytsia oblast",
+    "uk": "Ольгопіль і Чечельник, Вінницька область",
+    "sources": [
+      "t233",
+      "t231",
+      "chechelnyk",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Carpet weaving",
+    "uk": "Килимарство",
+    "sources": [
+      "esu"
+    ]
+  },
+  "description": {
+    "en": "Long carpets show a row of flowers in pots. Small riders, soldiers and birds find room between the big flowers. Other parts hold toothed diamonds and round rosettes. Everything is built from tiny steps.",
+    "uk": "На довгих килимах рядком стоять вазони з квітами. Між великими квітами знайшлося місце маленьким вершникам, воякам і птахам. Поруч є зубчасті ромби й круглі розетки. Усе складено з дрібних сходинок.",
+    "sources": [
+      "t233",
+      "t231",
+      "exhibition"
+    ]
+  },
+  "technique": {
+    "en": "These are flat carpets without pile. They were woven row by row on a horizontal loom, from homemade woollen thread, some with hemp. Wide ones were sewn from two or three strips.",
+    "uk": "Це гладкі килими без ворсу. Їх ткали рядок за рядком на горизонтальному верстаті з домашньої вовняної нитки, часом із коноплею. Широкі зшивали з двох або трьох смуг.",
+    "sources": [
+      "t231",
+      "chechelnyk"
+    ]
+  },
+  "usage": {
+    "en": "Such carpets hung on the wall above a bed or a bench. A long narrow one was called a zalavnyk. In Chechelnyk women wove carpets for their own homes, most often as a dowry for their daughters.",
+    "uk": "Такі килими вішали на стіну над ліжком або над лавою. Довгий вузький килим називали залавником. У Чечельнику килими ткали для себе, найчастіше у придане дочкам.",
+    "sources": [
+      "t231",
+      "esu",
+      "chechelnyk"
+    ]
+  },
+  "colors": {
+    "en": "The background is sandy or almost black. On it are red, olive, grey-blue and dark blue. The old carpets also have a faded lilac and a rosy tone, which we left out.",
+    "uk": "Тло піскове або майже чорне. На ньому червоний, оливковий, сіро-блакитний і темно-синій. На старих килимах є ще вицвілий бузковий і рожевуватий, їх ми не брали.",
+    "sources": [
+      "t233",
+      "t231",
+      "chechelnyk"
+    ]
+  },
+  "history": [
+    {
+      "year": 1850,
+      "en": "Carpet T-233 is 440 cm long. At the top a woman treats soldiers to food, and the flowers around them are far bigger than the people.",
+      "uk": "Килим Т-233 має 440 см завдовжки. Угорі жінка частує вояків, а квіти довкола значно більші за людей.",
+      "sources": [
+        "t233"
+      ]
+    },
+    {
+      "year": 1870,
+      "en": "Carpet T-231 was woven in 1860–1870. Its strips go in pairs from the middle: peacocks on flowering stems, diamonds, pots. The weaver kept changing colours and shapes.",
+      "uk": "Килим Т-231 виткали в 1860–1870 роках. Смуги на ньому йдуть парами від середини: пави на квітучих стеблах, ромби, вазони. Майстриня весь час міняла кольори й форми.",
+      "sources": [
+        "t231"
+      ]
+    },
+    {
+      "year": 1879,
+      "en": "This year is on the oldest dated carpet that Viktor Kosakivskyi found in Chechelnyk.",
+      "uk": "Цей рік має найдавніший датований килим, який Віктор Косаківський знайшов у Чечельнику.",
+      "sources": [
+        "chechelnyk"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Danylo Shcherbakivskyi found both museum carpets in Olhopil between 1910 and 1927.",
+      "uk": "Обидва музейні килими знайшов в Ольгополі Данило Щербаківський між 1910 і 1927 роками.",
+      "sources": [
+        "t233",
+        "t231"
+      ]
+    },
+    {
+      "year": null,
+      "en": "In the middle of the 20th century Solomiia Zhmurko of Chechelnyk wove a bench carpet 677 cm long and 56 cm wide, with twigs of roses on black.",
+      "uk": "У середині ХХ століття Соломія Жмурко з Чечельника виткала залавник завдовжки 677 см і завширшки 56 см: гілки троянд на чорному тлі.",
+      "sources": [
+        "chechelnyk"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Ольгопіль (Вінницька область)",
+      "english": {
+        "title": "Olhopil (Vinnytsia oblast)"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BB%D1%8C%D0%B3%D0%BE%D0%BF%D1%96%D0%BB%D1%8C_(%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%B0_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C)",
+      "supports": {
+        "en": "The village and its location",
+        "uk": "Село та його розташування"
+      }
+    },
+    {
+      "id": "t233",
+      "kind": "Museum",
+      "title": "Національний музей історії України · Килим Т-233",
+      "english": {
+        "title": "National Museum of the History of Ukraine · Carpet T-233"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/12846",
+      "supports": {
+        "en": "Carpet of 1840–1850 from Olhopil: potted flowers, riders, soldiers and birds, with pictures",
+        "uk": "Килим 1840–1850 років з Ольгополя: вазони, вершники, вояки й птахи, є фото"
+      }
+    },
+    {
+      "id": "t231",
+      "kind": "Museum",
+      "title": "Національний музей історії України · Килим Т-231",
+      "english": {
+        "title": "National Museum of the History of Ukraine · Carpet T-231"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/12845",
+      "supports": {
+        "en": "Carpet of 1860–1870 from Olhopil: peacocks, diamonds, rosettes and riders, with pictures",
+        "uk": "Килим 1860–1870 років з Ольгополя: пави, ромби, розетки й вершники, є фото"
+      }
+    },
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Килимарство (Енциклопедія Сучасної України)",
+      "english": {
+        "title": "Carpet weaving (Encyclopedia of Modern Ukraine)",
+        "author": "T. V. Kara-Vasylieva"
+      },
+      "author": "Т. В. Кара-Васильєва",
+      "year": 2013,
+      "url": "https://esu.com.ua/article-6261",
+      "supports": {
+        "en": "Bench carpets as a separate group of Eastern Podillia",
+        "uk": "Залавники як окрема група килимів Східного Поділля"
+      }
+    },
+    {
+      "id": "chechelnyk",
+      "kind": "Article",
+      "title": "Розвиток ткацтва та килимарства у містечку Чечельник на Південно-Східному Поділлі",
+      "english": {
+        "title": "The development of weaving and carpet making in the town of Chechelnyk in south-eastern Podillia",
+        "author": "V. A. Kosakivskyi"
+      },
+      "author": "В. А. Косаківський",
+      "year": 2015,
+      "url": "https://dspace.vspu.edu.ua/items/cdb3b5ba-6878-4021-aa97-d1698d0793ab",
+      "supports": {
+        "en": "Local names, dowry carpets, the dated carpet of 1879 and the wavy border, pages 71–73",
+        "uk": "Місцеві назви, килими у придане, датований килим 1879 року та хвиляста кайма, сторінки 71–73"
+      }
+    },
+    {
+      "id": "exhibition",
+      "kind": "Museum",
+      "title": "З глибин українських традицій: килими і гобелени Вінниччини",
+      "english": {
+        "title": "From the depths of Ukrainian traditions: carpets and tapestries of Vinnytsia oblast"
+      },
+      "author": null,
+      "year": 2016,
+      "url": "https://museum.vinnytsia.ua/exhibitions/2016/vinnytsia-carpets",
+      "supports": {
+        "en": "Three to six potted plants in a row, riders, hunters and musicians between them; the villages",
+        "uk": "Від трьох до шести вазонів у ряд, між ними вершники, мисливці й музиканти; села"
+      }
+    }
+  ]
+}

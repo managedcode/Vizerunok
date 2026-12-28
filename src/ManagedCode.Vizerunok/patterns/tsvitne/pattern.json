@@ -1,0 +1,268 @@
+{
+  "key": "tsvitne",
+  "lat": 48.95889,
+  "lon": 32.5,
+  "pen": "stitch",
+  "schemes": [
+    "Bands",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "lab2024",
+    "skrynia"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#f8f2e4",
+      "main": "#a3140d",
+      "second": "#1f1b20",
+      "accent": "#a0721c",
+      "line": "#1f1b20"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1915,
+      "en": "A shirt from the old Chyhyryn district, to which Tsvitne belonged, is dated to about 1901–1915 in its collection record. The press reports that the hem of the shirt from Tsvitne itself is from the end of the 19th century. The berries have no date.",
+      "uk": "Сорочку з давнього Чигиринського повіту, до якого належало Цвітне, в описі колекції датовано приблизно 1901–1915 роками. Про поділ сорочки із самого Цвітного в пресі пишуть, що він із кінця ХІХ століття. Дати ягід немає.",
+      "sources": [
+        "digital",
+        "lab2023"
+      ]
+    }
+  },
+  "title": {
+    "en": "Shirts from Tsvitne",
+    "uk": "Сорочки з Цвітного",
+    "sources": [
+      "lab2024"
+    ]
+  },
+  "label": {
+    "en": "Tsvitne",
+    "uk": "Цвітне",
+    "sources": [
+      "lab2024"
+    ]
+  },
+  "region": {
+    "en": "Kropyvnytskyi region",
+    "uk": "Кропивниччина",
+    "sources": [
+      "album"
+    ]
+  },
+  "oblast": {
+    "en": "Kirovohrad",
+    "uk": "Кіровоградська",
+    "sources": [
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Tsvitne, Oleksandrivka community, Kirovohrad oblast",
+    "uk": "Цвітне, Олександрівська громада, Кіровоградська область",
+    "sources": [
+      "album",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "lab2024"
+    ]
+  },
+  "description": {
+    "en": "Berries are embroidered on the upper part of the shirt. Below is an older hem with small openwork windows.",
+    "uk": "На верхній частині сорочки вишито ягоди. Знизу — давніший поділ з ажурними віконцями.",
+    "sources": [
+      "lab2024",
+      "persha"
+    ]
+  },
+  "technique": {
+    "en": "Small cross-stitch, gathers and little stitched teeth. The hem is cutwork.",
+    "uk": "Дрібний хрестик, рясування та зубцювання. Поділ оздоблено вирізуванням.",
+    "sources": [
+      "persha",
+      "lab2024"
+    ]
+  },
+  "usage": {
+    "en": "A shirt was worn under a skirt and a sleeveless jacket. Olena Svoroba from Tsvitne put hers on only for church.",
+    "uk": "Сорочку носили під спідницею та керсеткою. Олена Свороба з Цвітного одягала свою лише до церкви.",
+    "sources": [
+      "lab2024",
+      "persha"
+    ]
+  },
+  "colors": {
+    "en": "Shirts of the region most often join red with black or grey with black. The thread on the Tsvitne shirt was probably soaked in linseed oil and baked in a loaf to turn it yellow. The sources do not name the colour of the berries, so the red is our choice.",
+    "uk": "На сорочках Кіровоградщини найчастіше поєднували червоне з чорним або сіре з чорним. Нитки на цвітнянській сорочці, ймовірно, замочували в лляній олії й запікали в хлібі, щоб вони пожовтіли. Якого кольору ягоди, джерела не кажуть, тож червоний вибрали ми.",
+    "sources": [
+      "lab2023",
+      "lab2024"
+    ]
+  },
+  "history": [
+    {
+      "year": 1900,
+      "en": "The oldest shirt of the Baba Yelka ethnolab comes from Tsvitne. It belonged to a woman born in 1880, and its hem is dated to the end of the 19th century.",
+      "uk": "Найстаріша сорочка етнолабораторії «Баба Єлька» походить із Цвітного. Вона належала жінці 1880 року народження, а її поділ датують кінцем ХІХ століття.",
+      "sources": [
+        "lab2023"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The shirt is made of two parts, an old hem and a cotton top with berries. When the berries were embroidered is unknown.",
+      "uk": "Сорочка складена з двох частин: старого подолу й бавовняного верху з ягодами. Коли вишили ягоди, невідомо.",
+      "sources": [
+        "lab2024"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Olena Svoroba, born in 1880, sewed and embroidered a shirt in Tsvitne. She altered it several times but never touched the old hem. Her granddaughter Raisa Kosenko kept it.",
+      "uk": "Олена Свороба 1880 року народження пошила й вишила сорочку в Цвітному. Вона кілька разів її перешивала, але давній поділ не чіпала. Зберегла сорочку внучка Раїса Косенко.",
+      "sources": [
+        "album",
+        "persha"
+      ]
+    },
+    {
+      "year": 1915,
+      "en": "Tsvitne used to belong to the Chyhyryn district. A shirt from that district, made around 1901–1915, has red and black embroidery above and a wide white band on the hem.",
+      "uk": "Колись Цвітне належало до Чигиринського повіту. На сорочці з цього повіту, пошитій приблизно в 1901–1915 роках, угорі червоно-чорна вишивка, а на подолі широка біла смуга.",
+      "sources": [
+        "digital",
+        "wiki"
+      ]
+    },
+    {
+      "year": 2023,
+      "en": "Designer Daria Halko drew a pattern of the Tsvitne shirt so that people could embroider it again.",
+      "uk": "Дизайнерка Дар’я Галько створила схему цвітнянської сорочки, щоб її могли вишивати знову.",
+      "sources": [
+        "persha"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Цвітне",
+      "english": {
+        "title": "Tsvitne"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A6%D0%B2%D1%96%D1%82%D0%BD%D0%B5",
+      "supports": {
+        "en": "The village, its location and its former district",
+        "uk": "Село, його розташування та колишній повіт"
+      }
+    },
+    {
+      "id": "lab2024",
+      "kind": "News",
+      "title": "Традиційні вишиті сорочки Кіровоградщини: історія та елементи",
+      "english": {
+        "title": "Traditional embroidered shirts of the Kirovohrad region: history and elements",
+        "author": "Oleksandra Ilchenko"
+      },
+      "author": "Олександра Ільченко",
+      "year": 2024,
+      "url": "https://dostyp.com.ua/novini/tradicijni-vishiti-sorochki-kirovogradshini-istoriya-ta-elementi/",
+      "supports": {
+        "en": "The Tsvitne shirt with berries and cutwork, the baked thread, the grapes from Rozumivka",
+        "uk": "Сорочка з Цвітного з ягодами й вирізуванням, запечені нитки, виноград із Розумівки"
+      }
+    },
+    {
+      "id": "lab2023",
+      "kind": "News",
+      "title": "Рясування, зубцювання та вишивка по брижах: у Кропивницькому презентували традиційні сорочки",
+      "english": {
+        "title": "Gathers, stitched teeth and embroidery over pleats: traditional shirts shown in Kropyvnytskyi",
+        "author": "Liliia Kocherha"
+      },
+      "author": "Лілія Кочерга",
+      "year": 2023,
+      "url": "https://dostyp.com.ua/novini/ryasuvannya-zubcyuvannya-ta-vishivka-po-brizhah-u-kropivnickomu-prezentuvali-tradicijni-sorochki-foto/",
+      "supports": {
+        "en": "Date of the hem, colours, black embroidery on hems",
+        "uk": "Дата подолу, кольори, чорна вишивка на подолах"
+      }
+    },
+    {
+      "id": "persha",
+      "kind": "News",
+      "title": "«Баба Єлька» презентувала схему вишивки стародавньої сорочки з Кіровоградщини",
+      "english": {
+        "title": "Baba Yelka presents the pattern of an old shirt from the Kirovohrad region"
+      },
+      "author": null,
+      "year": 2023,
+      "url": "https://persha.kr.ua/zhittya/showbiz/235308-baba-yelka-prezentuvala-shemu-vyshyvky-starodavnoyi-sorochky-z-kirovogradshhyny/",
+      "supports": {
+        "en": "Stitches, the granddaughter’s memories, the pattern",
+        "uk": "Шви, спогади внучки, схема"
+      }
+    },
+    {
+      "id": "album",
+      "kind": "News",
+      "title": "Команда «Баби Єльки» видала збірку зі схемами вишитих сорочок Кіровоградщини",
+      "english": {
+        "title": "The Baba Yelka team publishes patterns of embroidered shirts from the Kirovohrad region"
+      },
+      "author": null,
+      "year": 2025,
+      "url": "https://www.kypur.net/komanda-baby-yeliky-vydala-zbirku-zi-shemamy-vyshytyh-sorochok-kirovogradshhyny/",
+      "supports": {
+        "en": "The maker and the keeper of the shirt from Tsvitne",
+        "uk": "Хто вишив і хто зберіг сорочку з Цвітного"
+      }
+    },
+    {
+      "id": "skrynia",
+      "kind": "Museum",
+      "title": "Відкрита скриня · КВС0295",
+      "english": {
+        "title": "Open Chest collection · KVS0295"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://vskrynia.com.ua/collection/sorkvs00295/",
+      "supports": {
+        "en": "Shirt from the Chyhyryn district, cutwork with windows, geometric and plant ornament",
+        "uk": "Сорочка з Чигиринського повіту, вирізування з віконцем, геометричний і рослинний орнамент"
+      }
+    },
+    {
+      "id": "digital",
+      "kind": "Museum",
+      "title": "Сорочка жіноча КВС0295 · museum-digital:Київ",
+      "english": {
+        "title": "Women’s shirt KVS0295 · museum-digital:Kyiv"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/3092",
+      "supports": {
+        "en": "The same shirt with its date and size",
+        "uk": "Та сама сорочка, дата й розміри"
+      }
+    }
+  ]
+}

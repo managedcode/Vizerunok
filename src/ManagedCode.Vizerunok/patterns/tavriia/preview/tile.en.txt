@@ -1,0 +1,29 @@
+“Lviv” · Tavrian painting
+Historical pattern · Kutsurub, Mykolaiv oblast
+The tradition was written down in 1959.
+
+In the 1950s the journalist Yevheniia Bondarenko travelled along the coast and became interested in the work of the women who whitewashed and painted houses. It was she who later called the painting Tavrian. Her account was printed in the magazine “Folk Art” in 2004. We have not found a dated photograph or drawing of the old walls, so the age of the painting is not known. In Kutsurub the teacher Liubov Paraniuk brought the painting back to life and teaches it at the art school. Tavrian painting was added to the national list of intangible cultural heritage as number 83.
+Thick paint mixed with lime was laid in short strokes with small wisps. The strokes have names: wave, little boat, little cloud, drop, hook. The ornament stays airy, with the light wall showing between the strokes.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Runner of waves. A row of rolling waves between two lines. Above and below run little boats, drops and small flowers.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fcfaf3, the main colours are #23479c and #6db3e0, with #dfa433 for accents and #b5452b for outlines.
+Traditional palette · White, misty blue and many blues up to a very dark one. Yellow and red from clay appear only as small touches. The blue came from laundry blue or from the blue stone used in vineyards.
+Colour check in five views passed. Minimum contrast 7.36∶1, minimum OKLab distance 0.232.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school tavriia --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://repository.moippo.mk.ua/upload/18-05-22_20096986.pdf
+https://september.moippo.mk.ua/index.php/sept/article/download/262/215/1432
+https://ukurier.gov.ua/uk/articles/tavrijskij-rozpis-povernennya-iz-zabuttya/
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=26
+https://tsn.ua/exclusive/u-mikolayivskiy-oblasti-vidrodzhuyut-tavriyskiy-ornament-chim-unikalniy-rospis-1901950.html
+https://uk.wikipedia.org/wiki/%D0%A2%D0%B0%D0%B2%D1%80%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81
+https://ocnt.com.ua/tavrijskij-rozpis-divo-prichornomorya/
+https://suspilne.media/mykolaiv/156581-osoblivosti-tehniki-tavrijskogo-rozpisu-na-mikolaivsini-rozpovidae-majstrina/

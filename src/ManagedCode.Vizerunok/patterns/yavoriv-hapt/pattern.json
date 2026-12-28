@@ -1,0 +1,244 @@
+{
+  "key": "yavoriv-hapt",
+  "lat": 49.94,
+  "lon": 23.39,
+  "pen": "stitch",
+  "schemes": [
+    "Bands",
+    "Axis",
+    "Medallion"
+  ],
+  "schemeSources": [
+    "zaxid",
+    "item"
+  ],
+  "layout": {
+    "central": [
+      0,
+      3
+    ]
+  },
+  "palettes": [
+    {
+      "ground": "#f8f3e6",
+      "main": "#c02a26",
+      "second": "#3f7a3a",
+      "accent": "#eaa42a",
+      "line": "#27508f"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1915,
+      "en": "The Open Chest collection dates an embroidered shirt from Yavoriv, KVS0745, to about 1901–1915.",
+      "uk": "Колекція «Відкрита скриня» датує вишиту сорочку з Яворова, КВС0745, приблизно 1901–1915 роками.",
+      "sources": [
+        "item"
+      ]
+    }
+  },
+  "title": {
+    "en": "Yavoriv embroidery",
+    "uk": "Яворівська вишивка",
+    "sources": [
+      "zaxid"
+    ]
+  },
+  "label": {
+    "en": "Yavoriv embroidery",
+    "uk": "Яворівська вишивка",
+    "sources": [
+      "zaxid"
+    ]
+  },
+  "region": {
+    "en": "Nadsiannia",
+    "uk": "Надсяння",
+    "sources": [
+      "item"
+    ]
+  },
+  "oblast": {
+    "en": "Lviv",
+    "uk": "Львівська",
+    "sources": [
+      "item"
+    ]
+  },
+  "place": {
+    "en": "Yavoriv, Lviv oblast",
+    "uk": "Яворів, Львівська область",
+    "sources": [
+      "item"
+    ]
+  },
+  "craft": {
+    "en": "Satin stitch and counted embroidery",
+    "uk": "Вишивка гладдю та лічильними швами",
+    "sources": [
+      "item",
+      "zaxid"
+    ]
+  },
+  "description": {
+    "en": "Large open roses, buds and leaves in bright thread. The older counted rows are finer, with teeth, small hearts, rhombuses and little pines.",
+    "uk": "Великі розкриті ружі, пуп’янки й листя яскравою ниткою. Старші лічильні ряди дрібніші, у них зубці, сердечка, ромби та сосонки.",
+    "sources": [
+      "zaxid",
+      "horodok",
+      "item"
+    ]
+  },
+  "technique": {
+    "en": "Satin stitch, locally hapt, fills the flowers, and stem stitch draws the twigs. Older patterns were worked in back stitch, cross-stitch and nyzynka.",
+    "uk": "Квіти заповнюють гладдю, яку тут звуть гаптом, а гілочки ведуть стебловим швом. Старші візерунки шили стебнівкою, хрестиком і низинкою.",
+    "sources": [
+      "zaxid",
+      "horodok",
+      "item"
+    ]
+  },
+  "usage": {
+    "en": "Mostly festive clothes. People embroidered shirts, linen jackets called kabat, wrap aprons and kerchiefs. On Yavoriv shirts the shoulder inset is turned up.",
+    "uk": "Здебільшого святковий одяг. Вишивали сорочки, полотняні кабати, запаски й хустки. На яворівських сорочках уставка загнута догори.",
+    "sources": [
+      "zaxid",
+      "item",
+      "kabat"
+    ]
+  },
+  "colors": {
+    "en": "Red often leads, with yellow, green and blue beside it. The shirt of about 1901–1915 is mostly black with small bright accents.",
+    "uk": "Часто головний колір червоний, поруч жовтий, зелений і синій. Сорочка приблизно 1901–1915 років здебільшого чорна з дрібними яскравими вкрапленнями.",
+    "sources": [
+      "regions",
+      "item"
+    ]
+  },
+  "history": [
+    {
+      "year": 1900,
+      "en": "In the late 19th century Yavoriv hapt was called the “glorious yavorivka”.",
+      "uk": "Наприкінці ХІХ століття яворівський гапт називали «славною яворівкою».",
+      "sources": [
+        "zaxid"
+      ]
+    },
+    {
+      "year": 1915,
+      "en": "The collection names Yeva Hlei of Yavoriv as the maker of a shirt dated to about 1901–1915. It has rhombuses, crosses, teeth and small hearts.",
+      "uk": "Сорочку приблизно 1901–1915 років, за записом колекції, вишила Єва Глей з Яворова. На ній ромби, хрести, зубчики й сердечка.",
+      "sources": [
+        "item"
+      ]
+    },
+    {
+      "year": 1939,
+      "en": "A linen kabat from the Yavoriv area dates from the 1920s and 1930s. It is embroidered in red, blue and black.",
+      "uk": "Полотняний кабат із Яворівщини походить із 1920–1930-х років. Його вишито червоною, синьою та чорною нитками.",
+      "sources": [
+        "kabat"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Яворівська вишивка",
+      "english": {
+        "title": "Yavoriv embroidery"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "item",
+      "kind": "Museum",
+      "title": "Сорочка жіноча КВС0745 · «Відкрита скриня»",
+      "english": {
+        "title": "Woman’s shirt KVS0745 · Open Chest collection"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2946",
+      "supports": {
+        "en": "Festive shirt from Yavoriv, about 1901–1915: rhombuses, crosses, teeth, small hearts, turned-up shoulder inset",
+        "uk": "Святкова сорочка з Яворова, приблизно 1901–1915 роки: ромби, хрести, зубчики, сердечка, загнута уставка"
+      }
+    },
+    {
+      "id": "kabat",
+      "kind": "Museum",
+      "title": "Жакет жіночий КВС1539 · «Відкрита скриня»",
+      "english": {
+        "title": "Woman’s jacket KVS1539 · Open Chest collection"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2602",
+      "supports": {
+        "en": "Linen kabat from Yavoriv district, 1920s–1930s: red, blue and black embroidery",
+        "uk": "Полотняний кабат із Яворівського району, 1920–1930-ті роки: червона, синя й чорна вишивка"
+      }
+    },
+    {
+      "id": "horodok",
+      "kind": "Article",
+      "title": "Городоцький осередок народної вишивки: історія, сучасний стан, перспективи розвитку",
+      "english": {
+        "title": "Horodok as the center of folk embroidery: history, current state, development prospects",
+        "author": "Tetiana Kutsyr"
+      },
+      "author": "Тетяна Куцир",
+      "year": 2020,
+      "url": "https://nz.lviv.ua/archiv/2020-4/6.pdf",
+      "supports": {
+        "en": "Comparison with Yavoriv: roses and smaller flowers on women’s shirts, contour satin stitch and stem stitch, pages 802–803",
+        "uk": "Порівняння з Яворовом: ружі й дрібніші квіти на жіночих сорочках, контурна гладь і стебловий шов, сторінки 802–803"
+      }
+    },
+    {
+      "id": "zaxid",
+      "kind": "News",
+      "title": "Яворівська спадщина: народний розпис, забавка, вишивка, пиріг",
+      "english": {
+        "title": "Yavoriv heritage: folk painting, toy, embroidery, pie",
+        "author": "Iryna Kovalenko"
+      },
+      "author": "Ірина Коваленко",
+      "year": 2024,
+      "url": "https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727",
+      "supports": {
+        "en": "Names of the small motifs, hapt, colours, festive clothes, kerchiefs divided into squares with flowers and berries",
+        "uk": "Назви дрібних узорів, гапт, кольори, святковий одяг, хустки в квадратах із квітами та ягодами"
+      }
+    },
+    {
+      "id": "regions",
+      "kind": "News",
+      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами",
+      "english": {
+        "title": "Ukrainian embroidered shirts: ornaments, symbols and regional features",
+        "author": "Orysia Shyian"
+      },
+      "author": "Орися Шиян",
+      "year": 2023,
+      "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641",
+      "supports": {
+        "en": "Art historian Tetiana Kutsyr on Yavoriv: free roses outlined in satin stitch, red with yellow, green and blue",
+        "uk": "Мистецтвознавиця Тетяна Куцир про Яворів: вільні троянди, обведені гладдю, червоний із жовтим, зеленим і синім"
+      }
+    }
+  ]
+}

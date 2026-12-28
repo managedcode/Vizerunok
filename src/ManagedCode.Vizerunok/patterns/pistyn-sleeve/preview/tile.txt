@@ -1,0 +1,27 @@
+«Lviv» · Писаний рукав із Пістиня
+Історичний візерунок · Пістинь, Івано-Франківська область
+
+Зразок вишивки з підписом «Пістинь», початок ХХ століття, зберігає Історичний музей у Москві. За словами майстра давнього одягу Богдана Петричука, серед гуцульських сорочок пістинську шити найважче. На неї йде щонайменше два тижні.
+Шили хрестиком: чорною бавовняною ниткою та червоною вовняною.
+
+Школу обрано вручну. Від імені залежать деталі композиції.
+Композиція — один квадрат. Це вільна сучасна інтерпретація традиції.
+«Грушечки». Дрібні шестикутники стоять один на одному рівними рядками. Червоні чергуються з чорними.
+
+Стиль природний. Округлість — 0, спокій — 0. Палітра традиційна.
+Округлість пом’якшує кути й кінчики мазків. Спокій спрощує бічні мотиви та облямівку.
+Тло #fbf6ea, основні барви #a62624 і #1a1616, акцент #a62624, контур #1a1616.
+Традиційні барви · Червоне й чорне на полотні, а в жалобу — лише чорне.
+Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,76∶1, найменша відстань в OKLab — 0,197.
+
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+vizerunok generate --school pistyn-sleeve --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
+
+Джерела
+https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%81%D1%82%D0%B8%D0%BD%D1%8C
+https://vyshyvanky-kolomyya-kupyty.blogspot.com/2012/08/blog-post_7291.html
+https://journals.pnu.edu.ua/index.php/msuc/article/download/847/906/
+https://folkcostume.blogspot.com/2025/04/embroidery-of-hutsul-region-part-4a.html
+https://vogue.ua/article/culture/art/skarb-naciji-kolekciya-vishitih-sorochok-bogdana-petrichuka-odna-z-nayvidomishih-v-ukrajini-49526.html
+https://localhistory.org.ua/rubrics/strii/gutsulska-vishivka-pochatku-khkh-stolittia/
+https://www.ukrinform.ua/rubric-regions/2735961-sorocka-najblizca-do-tila-gucula.html

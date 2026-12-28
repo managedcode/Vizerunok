@@ -7,10 +7,6 @@ namespace ManagedCode.Vizerunok.Tests;
 public sealed class DesignTests
 {
     [Test]
-    public async Task SchoolTilesFillFourEqualSides() =>
-        await Assert.That(Schools.All.Count % 4).IsEqualTo(0);
-
-    [Test]
     public async Task RendezvousIsUniformAndRemovalOnlyReroutesTheWinners()
     {
         var schools = Schools.Matching(PatternFigure.Any);

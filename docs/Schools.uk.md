@@ -4,7 +4,7 @@
 
 ## Дві групи
 
-**Історичні візерунки** мають свідчення побутування в цій місцевості до 1950 року. За іменем програма добирає візерунок лише з цієї групи. До неї належать усі 40 записів нижче.
+**Історичні візерунки** належать до місцевих традицій. За іменем програма добирає візерунок лише з цієї групи. Позначка «До 1950 року» означає, що джерела засвідчують місцеве побутування до цього часу. «Записано пізніше» означає, що маємо пізніше свідчення чи розповідь. Сама традиція може бути давнішою за запис.
 
 **Сучасні візерунки** — нові або осучаснені орнаменти. Для кожного вказуємо авторство, рік, місце, джерело натхнення й підставу для публікації. Перелік ключів покаже `vizerunok schools --group modern --language ukrainian`. Оберіть візерунок за допомогою `--school KEY`. Нові записи цієї групи не змінюють вибору за іменем.
 
@@ -23,7 +23,7 @@
 Вилучено сім ключів. Датування й місце походження допомогли відрізнити місцеві традиції від окремих узорів.
 
 - Опис [`tavriia`](<https://ocnt.com.ua/tavrijskij-rozpis-divo-prichornomorya/>) спирається на пізніші спогади. У матеріалах про [`samchykivka`](<https://www.ukrainer.net/samchykivskyy-rozpys/>) не вдалося встановити, яку саме хату, річ чи замальовку датовано часом до 1950 року.
-- [`panianky`](<https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/>) — це оздоблена різдвяна випічка. До цього каталогу не входять харчові вироби.
+- [`panianky`](<https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/>) — це оздоблена різдвяна випічка. На той час до каталогу не включали харчові вироби. Тепер до нього можна додавати й оздоблені пряники.
 - У праці про [`gagauz`](<https://dspace.onu.edu.ua/server/api/core/bitstreams/378621ba-8a80-471f-abd7-b8a786dba36d/content#page=4>) описано зміни моди на килими. В описі [збірки у Виноградівці](<https://thegard.city/articles/486370/hto-taki-gagauzi-z-odeschini>) немає датованого зразка, який засвідчив би місцевий узор на Одещині до 1950 року.
 - [Обласний центр](<https://bukcentre.cv.ua/index.php/tradytsiina-kultura/tradytsiini-remesla/5559-bessarabs-ke-goncharstvo-ta-samobutnya-tvorchist-ivana-gonchara.html>) описує коболчинське гончарство. Серед наведених зразків для `kobolchyn` чорна лощена миска й посудина, обплетена дротом, не мають датування.
 - [`ruzha`](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=148>) і [`sorokoklyn`](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=149>) — назви окремих узорів. На [таблиці 18](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208>) каталогу Кульжинського під № 1221 подано писанку з околиць Немирова на Поділлі. [Писанки Косівщини](#hutsul-pysanka) мають власні музейні описи.

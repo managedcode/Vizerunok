@@ -68,7 +68,7 @@ public sealed class FigureTests
 
     [Test]
     public async Task CatalogueOrderMatchesTheFigureIndex() =>
-        await Assert.That(Schools.All.Take(Figures.Count).Select(s => s.Key).SequenceEqual(Figures.Keys)).IsTrue();
+        await Assert.That(Schools.All.Select(s => s.Key).Where(Figures.ContainsKey).SequenceEqual(Figures.Keys)).IsTrue();
 
     [Test]
     public async Task CompleteMotifsHaveMatchingNotesAndPassEveryTheme()
@@ -78,8 +78,9 @@ public sealed class FigureTests
             var key = school.Key;
             var count = school.Art.Draw.Length;
             await Assert.That(count).IsGreaterThanOrEqualTo(5);
-            await Assert.That(school.MotifNames.Count).IsEqualTo(school.Motifs.Select(m => m.Name).OfType<LocalizedText>().Distinct().Count());
-            await Assert.That(school.Sources.Distinct().Count()).IsGreaterThanOrEqualTo(2);
+            // A folder may also name motifs of the tradition that it does not draw.
+            await Assert.That(school.Motifs.Select(m => m.Name).OfType<LocalizedText>().All(school.MotifNames.Contains)).IsTrue();
+            await Assert.That(school.Sources.Distinct().Count()).IsGreaterThanOrEqualTo(school.Evidence.RecordedLater ? 1 : 2);
             foreach (var calm in new[] { 0, 1 })
             {
                 var samples = Enumerable.Range(0, 160).Select(i => FormattableString.Invariant($"sample-{i}"))

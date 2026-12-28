@@ -152,17 +152,19 @@ internal static partial class Contributions
                 table.Append(uk ? "Поки що немає записів.\n\n" : "No entries yet.\n\n");
                 continue;
             }
-            table.Append(uk ? "| Візерунок | Школа | Регіон | Застосування |" : "| Pattern | School | Region | Use |")
-                .Append("\n| --- | --- | --- | --- |\n");
+            table.Append(uk ? "| Візерунок | Школа | Регіон | Свідчення | Застосування |" : "| Pattern | School | Region | Evidence | Use |")
+                .Append("\n| --- | --- | --- | --- | --- |\n");
             foreach (var school in entries)
             {
                 var path = $"src/ManagedCode.Vizerunok/patterns/{school.Key}";
                 var tile = $"https://raw.githubusercontent.com/managedcode/Vizerunok/main/{path}/preview/tile";
                 var link = $"https://github.com/managedcode/Vizerunok/blob/main/{path}/pattern.json";
                 var title = Cell(school.Title);
-                var credit = school.Evidence.Author is { } author ? $" · {Cell(author)}, {school.Evidence.Created}" : "";
+                var evidence = school.Evidence.Author is { } author ? $"{Cell(author)}, {school.Evidence.Created}"
+                    : school.Evidence.RecordedLater ? (uk ? "Записано пізніше" : "Recorded later")
+                    : (uk ? "До 1950 року" : "Before 1950");
                 table.Append($"| [<img width=\"80\" alt=\"{title}\" src=\"{tile}.svg\">]({tile}{(uk ? "" : ".en")}.txt) | ")
-                    .Append($"[{title}]({link}){credit} | {Cell(school.Region)} | {Cell(school.Usage)} |\n");
+                    .Append($"[{title}]({link}) | {Cell(school.Region)} | {evidence} | {Cell(school.Usage)} |\n");
             }
             table.Append('\n');
         }

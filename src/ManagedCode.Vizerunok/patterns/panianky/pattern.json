@@ -1,0 +1,311 @@
+{
+  "key": "panianky",
+  "order": 31,
+  "title": {
+    "en": "Painted Christmas gingerbread",
+    "uk": "Розписані різдвяні пряники",
+    "sources": [
+      "mincult",
+      "np"
+    ]
+  },
+  "label": {
+    "en": "Panianky",
+    "uk": "Панянки",
+    "sources": [
+      "mincult",
+      "np"
+    ]
+  },
+  "craft": {
+    "en": "Icing on gingerbread",
+    "uk": "Розпис глазур’ю по прянику",
+    "sources": [
+      "mincult",
+      "np"
+    ]
+  },
+  "region": {
+    "en": "Sloboda Ukraine and Poltava region",
+    "uk": "Слобожанщина й Полтавщина",
+    "sources": [
+      "mincult",
+      "np"
+    ]
+  },
+  "oblast": {
+    "en": "Poltava",
+    "uk": "Полтавська",
+    "sources": [
+      "mincult",
+      "register"
+    ]
+  },
+  "place": {
+    "en": "Kotelva, Poltava oblast",
+    "uk": "Котельва, Полтавська область",
+    "sources": [
+      "mincult",
+      "register"
+    ]
+  },
+  "lat": 50.067,
+  "lon": 34.761,
+  "description": {
+    "en": "Ladies, horses, roosters and stars cut from dough. White, yellow and green icing draws curls, waves and flowers on them.",
+    "uk": "Панянки, коники, півники й зірки, вирізані з тіста. Білою, жовтою та зеленою глазур’ю на них виводять завитки, хвильки й квіти.",
+    "sources": [
+      "mincult",
+      "np"
+    ]
+  },
+  "technique": {
+    "en": "The dough is cut with handmade tin shapes and coloured with beet juice. After baking, a thin stream of icing is squeezed from a paper cone.",
+    "uk": "Тісто вирізають жерстяними формами ручної роботи й фарбують буряковим соком. Після випікання візерунок виводять тоненькою цівкою глазурі з паперового ріжечка.",
+    "sources": [
+      "mincult",
+      "bit"
+    ]
+  },
+  "usage": {
+    "en": "The gingerbread is baked once a year, before Christmas, and given to children. Girls get a lady, boys get a horse, and the biggest ones go to godchildren.",
+    "uk": "Пряники печуть раз на рік, перед Різдвом, і дарують дітям. Дівчаткам дістаються панянки, хлопчикам коники, а найбільші пряники дарують похресникам.",
+    "sources": [
+      "mincult",
+      "bit"
+    ]
+  },
+  "colors": {
+    "en": "Beet juice colours the dough from pink to red, and the icing is white, yellow or green. We chose a dark beet red on the honey brown of baked dough.",
+    "uk": "Від бурякового соку тісто стає рожевим або червоним, а глазур буває біла, жовта чи зелена. Ми взяли темний буряковий колір на медово-коричневому тлі печеного тіста.",
+    "sources": [
+      "mincult",
+      "np",
+      "shcherban"
+    ]
+  },
+  "history": [
+    {
+      "year": 1927,
+      "en": "Painted gingerbread was once baked in almost every part of Ukraine. Collectors gathered pieces on journeys in 1902–1919 and 1922–1927. A book shows one from the Chernihiv region dated 1924 and one from the Kyiv region dated 1927.",
+      "uk": "Колись розписані пряники пекли майже по всій Україні. Їх збирали в експедиціях 1902–1919 та 1922–1927 років. У книжці показано пряник із Чернігівщини 1924 року та пряник із Київщини 1927 року.",
+      "sources": [
+        "charnovskyi"
+      ]
+    },
+    {
+      "year": 1953,
+      "en": "On 1 January 1953 Shura Dryzhyruk of Kotelva wrote in her diary how they baked horses, ladies, roosters and moons. Shura coloured them, and a woman called Hrudchykha drew the patterns.",
+      "uk": "1 січня 1953 року Шура Дрижирук із Котельви записала в щоденнику, як пекли коників, панянок, півників і місяці. Шура фарбувала, а Грудчиха малювала візерунки.",
+      "sources": [
+        "bit"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Kotelva and Nova Vodolaha women born in 1925 and 1936 remembered getting such gingerbread as children. Some articles trace the custom to the 18th century, but they name no document.",
+      "uk": "Про такі пряники згадували жінки 1925 і 1936 років народження з Котельви та Нової Водолаги. Дехто пише, що звичай тягнеться з вісімнадцятого століття, але документа не називає.",
+      "sources": [
+        "bit",
+        "wiki"
+      ]
+    },
+    {
+      "year": 2025,
+      "en": "The custom of baking and giving this gingerbread was added to the national list of intangible cultural heritage as number 114.",
+      "uk": "Звичай пекти й дарувати ці пряники внесли до Національного переліку нематеріальної культурної спадщини під номером 114.",
+      "sources": [
+        "register",
+        "mincult"
+      ]
+    }
+  ],
+  "pen": "brush",
+  "palettes": [
+    {
+      "ground": "#b46f30",
+      "main": "#fff5e2",
+      "second": "#8a0f2c",
+      "accent": "#f6c948",
+      "line": "#2c5a2f"
+    },
+    {
+      "ground": "#a65e28",
+      "main": "#fffaf0",
+      "second": "#730d26",
+      "accent": "#fbd25a",
+      "line": "#234a27"
+    }
+  ],
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Medallion"
+  ],
+  "schemeSources": [
+    "mincult",
+    "np",
+    "bit"
+  ],
+  "layout": {
+    "focus": {
+      "Bands": [
+        0,
+        1,
+        3
+      ],
+      "Repeat": [
+        4,
+        5
+      ],
+      "Medallion": [
+        2,
+        5
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "recorded",
+    "object": "gingerbread",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1953,
+      "en": "A Kotelva diary of 1 January 1953 describes the baking and painting of horses, ladies and roosters. We found no earlier dated record from this area. Painted gingerbread from other parts of Ukraine was collected as early as 1902–1927.",
+      "uk": "Щоденник із Котельви від 1 січня 1953 року описує, як пекли й розписували коників, панянок і півників. Давнішого датованого запису з цих місць ми не знайшли. Розписані пряники з інших країв України збирали ще у 1902–1927 роках.",
+      "sources": [
+        "bit",
+        "charnovskyi"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "mincult",
+      "title": "Традицію випікання різдвяних пряників на Слобожанщині внесли до Національного переліку нематеріальної спадщини України",
+      "english": {
+        "title": "The tradition of baking Christmas gingerbread in Sloboda Ukraine added to the National List of the Intangible Heritage of Ukraine",
+        "author": "Ministry of Culture of Ukraine"
+      },
+      "author": "Міністерство культури України",
+      "year": 2025,
+      "kind": "News",
+      "url": "https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/",
+      "supports": {
+        "en": "Shapes, places, tin cutters, beet juice, icing colours and curls",
+        "uk": "Форми, місця, жерстяні формочки, буряковий сік, кольори глазурі та завитки"
+      }
+    },
+    {
+      "id": "np",
+      "title": "Полтавські «панянки» — у Національному переліку нематеріальної культурної спадщини",
+      "english": {
+        "title": "Poltava “panianky” on the National List of the Intangible Cultural Heritage"
+      },
+      "author": null,
+      "year": 2025,
+      "kind": "News",
+      "url": "https://np.pl.ua/2025/07/21/poltavski-panianky-u-natsionalnomu-pereliku-nematerialnoi-kulturnoi-spadshchyny/",
+      "supports": {
+        "en": "Outlines, spirals, small waves and flowers in the icing",
+        "uk": "Контури, спіралі, хвильки й квіти в розписі"
+      }
+    },
+    {
+      "id": "bit",
+      "title": "Замість американського імбирного печива: що таке український традиційний пряник «панянка»",
+      "english": {
+        "title": "Instead of American gingerbread: what the traditional Ukrainian “panianka” gingerbread is",
+        "author": "Serhii Lebid"
+      },
+      "author": "Сергій Лебідь",
+      "year": 2021,
+      "kind": "News",
+      "url": "https://bit.ua/2021/12/ukrayinskyj-tradytsijnyj-pryanyk-panyanka/",
+      "supports": {
+        "en": "The Kotelva diary of 1953, memories of older women, the paper cone",
+        "uk": "Щоденник із Котельви 1953 року, спогади старших жінок, паперовий ріжечок"
+      }
+    },
+    {
+      "id": "charnovskyi",
+      "title": "Пряники як різновид народної скульптури, у книзі «Українська народна скульптура»",
+      "english": {
+        "title": "Gingerbread as a kind of folk sculpture, in the book “Ukrainian Folk Sculpture”",
+        "author": "Oleh Charnovskyi"
+      },
+      "author": "Олег Чарновський",
+      "year": 1976,
+      "kind": "Book",
+      "url": "https://uartlib.org/pryanyky-yak-riznovyd-narodnoyi-skulptury/",
+      "supports": {
+        "en": "Collecting journeys of 1902–1927, riders and ladies, starch icing curls, pictures dated 1924 and 1927",
+        "uk": "Експедиції 1902–1927 років, вершники й жінки, завитки з крохмалю, світлини пряників 1924 і 1927 років"
+      }
+    },
+    {
+      "id": "shcherban",
+      "title": "На Полтавщині збереглась традиція випікати обрядове різдвяне печиво",
+      "english": {
+        "title": "The tradition of baking ritual Christmas biscuits lives on in the Poltava region",
+        "author": "Dmytro Kravchenko"
+      },
+      "author": "Дмитро Кравченко",
+      "year": 2019,
+      "kind": "News",
+      "url": "https://np.pl.ua/2019/12/na-poltavshchyni-zberehlas-tradytsiia-vypikaty-obriadove-rizdviane-pechyvo/",
+      "supports": {
+        "en": "Olena Shcherban on red dough and the necklace and harness drawn in icing",
+        "uk": "Олена Щербань про червоне тісто, намисто й збрую з глазурі"
+      }
+    },
+    {
+      "id": "kuzemyn",
+      "title": "Куземинські панянки",
+      "english": {
+        "title": "Panianky of Kuzemyn",
+        "author": "Maryna Moroz"
+      },
+      "author": "Марина Мороз",
+      "year": 2018,
+      "kind": "News",
+      "url": "https://www.okhtyrka.net/content/view/7572/236/",
+      "supports": {
+        "en": "Ladies, horses, deer and roosters baked in Kuzemyn, Sumy oblast",
+        "uk": "Панянки, коники, олені й півники з Куземина на Сумщині"
+      }
+    },
+    {
+      "id": "register",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+      "english": {
+        "title": "National List of Elements of the Intangible Cultural Heritage of Ukraine",
+        "author": "Ministry of Culture of Ukraine"
+      },
+      "author": "Міністерство культури України",
+      "year": 2026,
+      "kind": "Register",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf",
+      "supports": {
+        "en": "Entry 114, order of 16 July 2025, with the communities",
+        "uk": "Запис 114, наказ від 16 липня 2025 року, з переліком громад"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Панянки (пряники)",
+      "english": {
+        "title": "Panianky (gingerbread)"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%8F%D0%BD%D0%BA%D0%B8_(%D0%BF%D1%80%D1%8F%D0%BD%D0%B8%D0%BA%D0%B8)",
+      "supports": {
+        "en": "Overview, names and the undocumented 18th-century date",
+        "uk": "Огляд, назви та непідтверджена дата вісімнадцятого століття"
+      }
+    }
+  ]
+}

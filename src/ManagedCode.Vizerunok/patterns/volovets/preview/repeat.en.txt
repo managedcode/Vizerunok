@@ -1,0 +1,27 @@
+“Lviv” · Embroidery of the Volovets Boikos
+Historical pattern · Nyzhni Vorota, Volovets area, Zakarpattia oblast
+
+Maria Hrytsak collected shirt samples in Nyzhni Vorota. Many of them date from the late 19th or early 20th century. In the 1920s and 1930s young women embroidered flowers, stems and trefoils with coloured cotton. Now and then doves on a flowering branch were embroidered in Nyzhni Vorota, Verkhni Vorota, Kotelnytsia, Tyshiv, Lazy and Skotarske.
+Nyz was called protyhano and cross-stitch na zyrniata. Pleats on the chest were worked with two needles at once, a thick thread to hold them and a thin one for the pattern.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Holuby (doves). Red doves sit in pairs on a flowering branch. Large flowers and small buds stand between them.
+Four-petal flowers in a wide row. In the middle of each is a square with a diagonal cross. Rows of “feathers” lie below.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f8f1e1, the main colours are #a8262c and #1f3f76, with #a8262c for accents and #1f3f76 for outlines.
+Lightness adjusted for visibility #24457c → #1f3f76.
+Traditional palette · Red and blue on white. In the 19th century black with red or red alone was also used. Many colours came later.
+Colour check in five views passed. Minimum contrast 5.43∶1, minimum OKLab distance 0.090.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school volovets --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
+https://dspace.uzhnu.edu.ua/handle/lib/28606
+https://varosh.com.ua/projects/korinnya-istorychne-vbrannya-zakarpattya-v-obrazah-suchasnyh-zhinok/
+https://visit-uzhhorod.itc.gov.ua/2022/11/23/strong-zakarpatska-vyshyvka-strong/
+https://honchar.org.ua/collections/detail/4148

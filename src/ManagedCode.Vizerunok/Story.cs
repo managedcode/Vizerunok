@@ -19,12 +19,18 @@ internal static class Story
         {
             var title = pattern.Schools.Count > 1 ? entry.Title.In(language) + " · " : "";
             var place = entry.Place.In(language);
+            var evidence = entry.Evidence;
             if (entry.Group == PatternGroup.Historical)
             {
                 Line(title + (uk ? $"Історичний візерунок · {place}" : $"Historical pattern · {place}"));
+                if (evidence.RecordedLater && evidence.Earliest?.Year is int year)
+                {
+                    var era = year < 0 ? (uk ? " до н. е" : " BCE") : "";
+                    Line(uk ? $"Традицію записано {Math.Abs(year)} року{era}."
+                            : $"The tradition was written down in {Math.Abs(year)}{era}.");
+                }
                 continue;
             }
-            var evidence = entry.Evidence;
             Line(title + (uk ? $"Сучасний візерунок · {place}" : $"Modern pattern · {place}"));
             Line(uk ? $"Авторство — {evidence.Author!.Ukrainian}, {evidence.Created} р."
                     : $"Designed by {evidence.Author!.English} in {evidence.Created}.");

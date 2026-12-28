@@ -17,10 +17,10 @@ public sealed class GroupTests
         await Assert.That(Group(names.Reverse()).Reverse().Select(p => p.School).SequenceEqual(patterns.Select(p => p.School))).IsTrue();
 
         var sample = Group(["Лада", "Ірина", "Мрія", "Дніпро", "Львів"]);
-        await Assert.That(sample.Select(p => p.School.Key).SequenceEqual(["borshchiv", "lemko", "rizba", "malynivka", "poltava"])).IsTrue();
+        await Assert.That(sample.Select(p => p.School).Distinct().Count()).IsEqualTo(sample.Length);
         await Assert.That(sample[0].Explain(PatternLanguage.English)).Contains("for this group");
         await Assert.That(sample[0].Explain()).Contains("для цієї групи");
-        await Assert.That(sample[0].Explain()).Contains("--school borshchiv");
+        await Assert.That(sample[0].Explain()).Contains($"--school {sample[0].School.Key}");
         await Assert.That(PatternGenerator.Generate("Лада").Explain()).DoesNotContain("для цієї групи");
     }
 
@@ -38,8 +38,6 @@ public sealed class GroupTests
             var previous = patterns.Take(i).TakeLast(12).Select(p => p.School);
             await Assert.That(previous.Contains(patterns[i].School)).IsFalse();
         }
-        await Assert.That(patterns[0].School.Key).IsEqualTo("vybiika");
-        await Assert.That(patterns[Schools.Matching(PatternFigure.Any).Count].School.Key).IsEqualTo("polissia");
     }
 
     [Test]

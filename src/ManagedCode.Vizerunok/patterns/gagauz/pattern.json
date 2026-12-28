@@ -1,0 +1,261 @@
+{
+  "key": "gagauz",
+  "lat": 45.9725,
+  "lon": 28.98194,
+  "pen": "weave",
+  "schemes": [
+    "Repeat",
+    "Bands",
+    "Medallion"
+  ],
+  "schemeSources": [
+    "borlak",
+    "museum"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#17120f",
+      "main": "#bf3119",
+      "second": "#ecd9a8",
+      "accent": "#c78a2c",
+      "line": "#4b8a4f"
+    }
+  ],
+  "acceptance": {
+    "status": "recorded",
+    "object": "carpets",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1970,
+      "en": "The oldest date we found for a carpet pattern in Odesa oblast is 1970, when bellflowers came into fashion. The memories were written down later.",
+      "uk": "Найдавніша дата, яку ми знайшли для килимового візерунка на Одещині, — 1970 рік, коли в моду ввійшли дзвіночки. Спогади записали пізніше.",
+      "sources": [
+        "borlak"
+      ]
+    }
+  },
+  "title": {
+    "en": "Gagauz carpets of Budzhak",
+    "uk": "Гагаузькі килими Буджаку",
+    "sources": [
+      "borlak"
+    ]
+  },
+  "label": {
+    "en": "Gagauz carpets",
+    "uk": "Гагаузькі килими",
+    "sources": [
+      "borlak"
+    ]
+  },
+  "region": {
+    "en": "Budzhak",
+    "uk": "Буджак",
+    "sources": [
+      "borlak"
+    ]
+  },
+  "oblast": {
+    "en": "Odesa",
+    "uk": "Одеська",
+    "sources": [
+      "borlak"
+    ]
+  },
+  "place": {
+    "en": "Dmytrivka and Vynohradivka, Bolhrad district, Odesa oblast",
+    "uk": "Дмитрівка та Виноградівка, Болградський район, Одеська область",
+    "sources": [
+      "borlak",
+      "hall",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Carpet weaving",
+    "uk": "Килимарство",
+    "sources": [
+      "borlak"
+    ]
+  },
+  "description": {
+    "en": "Bouquets of roses stand in a row on a black ground, most often with three or five roses in each. A wide border of flowers and leaves winds around them. The museum of nearby Ceadir-Lunga also describes carpets with stars, diamonds and horns.",
+    "uk": "На чорному тлі рядом стоять букети троянд, найчастіше по три або п’ять квіток. Довкола в’ється широка кайма з квітів і листя. Музей сусідньої Чадир-Лунги описує ще й килими із зірками, ромбами та рогами.",
+    "sources": [
+      "borlak",
+      "museum"
+    ]
+  },
+  "technique": {
+    "en": "Carpets are woven from wool. Some look the same on both sides, others have knots on the back. The wool was dyed with madder, dyer’s broom and walnut.",
+    "uk": "Килими тчуть із вовни. В одних обидва боки однакові, в інших на звороті є вузлики. Вовну фарбували мареною, дроком і горіхом.",
+    "sources": [
+      "borlak",
+      "museum"
+    ]
+  },
+  "usage": {
+    "en": "A carpet was woven to fit the wall it would hang on. The largest, four or five metres long, were made for a dowry and could bear the names of the couple.",
+    "uk": "Килим ткали за розміром стіни. Найбільші, на чотири-п’ять метрів, готували в посаг. На них могли виткати імена подружжя.",
+    "sources": [
+      "borlak"
+    ]
+  },
+  "colors": {
+    "en": "The ground is usually black, sometimes brown or light blue. We chose deep red, green, ochre and cream for the pattern.",
+    "uk": "Тло здебільшого чорне, буває коричневе або блакитне. Для візерунка ми взяли темно-червоний, зелений, вохристий і кремовий.",
+    "sources": [
+      "borlak"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The museum of Ceadir-Lunga in Moldova keeps two narrow carpets of the early 20th century. They have flowers in the middle and diamonds or zigzags along the edge. Dmytrivka lies next to that town, across the border.",
+      "uk": "У музеї Чадир-Лунги в Молдові є два вузькі килими початку ХХ століття. Посередині в них квіти, а по краю ромби або зигзаги. Дмитрівка лежить поруч із цим містом, по другий бік кордону.",
+      "sources": [
+        "museum",
+        "borlak"
+      ]
+    },
+    {
+      "year": null,
+      "en": "In the 1930s and 1940s other villages of Budzhak also wove roses with leaves inside a band of small roses.",
+      "uk": "У 1930–1940-х роках троянди з листям у рамці з дрібних троянд ткали і в інших селах Буджаку.",
+      "sources": [
+        "kushnir"
+      ]
+    },
+    {
+      "year": 1970,
+      "en": "From 1970 to 1975 bellflowers were in fashion and partly replaced the rose. After 1975 the rose came back.",
+      "uk": "Від 1970 до 1975 року в моді були дзвіночки, вони частково замінили троянду. Після 1975 року троянда повернулася.",
+      "sources": [
+        "borlak"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Researchers from Odesa wrote these memories down in Dmytrivka. They note that most of the carpet patterns were borrowed late and became a Gagauz tradition in the 20th century.",
+      "uk": "Ці спогади одеські дослідниці записали в Дмитрівці. Вони зауважують, що більшість килимових візерунків запозичено пізно, а традиційними для гагаузів вони стали у ХХ столітті.",
+      "sources": [
+        "borlak"
+      ]
+    },
+    {
+      "year": 2025,
+      "en": "Gagauz carpets from Odesa oblast were shown in Kyiv. Olha Kulaksyz from Vynohradivka said that five roses in one basket stand for the five main trades of the Gagauz.",
+      "uk": "Гагаузькі килими з Одещини показали в Києві. Ольга Кулаксиз із Виноградівки розповіла, що п’ять троянд в одному кошику означають п’ять головних занять гагаузів.",
+      "sources": [
+        "radio"
+      ]
+    },
+    {
+      "year": 2026,
+      "en": "In Vynohradivka people have given their carpets to the village’s ethnographic hall.",
+      "uk": "У Виноградівці мешканці подарували свої килими сільській етнографічній залі.",
+      "sources": [
+        "hall"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Дмитрівка (Болградський район)",
+      "english": {
+        "title": "Dmytrivka (Bolhrad district)"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%BC%D0%B8%D1%82%D1%80%D1%96%D0%B2%D0%BA%D0%B0_(%D0%91%D0%BE%D0%BB%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+      "supports": {
+        "en": "The village and its location",
+        "uk": "Село та його розташування"
+      }
+    },
+    {
+      "id": "borlak",
+      "kind": "Article",
+      "title": "Ткацькі вироби гагаузів: орнаментика та функціональне призначення",
+      "english": {
+        "title": "Gagauz woven goods: ornament and purpose",
+        "author": "I. Borlak, A. Streltsova"
+      },
+      "author": "І. Борлак, А. Стрельцова",
+      "year": null,
+      "url": "https://dspace.onu.edu.ua/server/api/core/bitstreams/378621ba-8a80-471f-abd7-b8a786dba36d/content",
+      "supports": {
+        "en": "Pages 17 and 18: ground, bouquets, borders, dowry and the fashion for bellflowers",
+        "uk": "Сторінки 17 і 18: тло, букети, кайма, посаг і мода на дзвіночки"
+      }
+    },
+    {
+      "id": "museum",
+      "kind": "Website",
+      "title": "Історико-етнографічний музей Чадир-Лунги · Kilimcilik adetleri Çadırda",
+      "english": {
+        "title": "Historical and Ethnographic Museum of Ceadir-Lunga · Carpet-making traditions in Ceadir"
+      },
+      "author": null,
+      "year": 2020,
+      "url": "https://clmuzey.blogspot.com/2020/08/blog-post.html",
+      "supports": {
+        "en": "Names of carpets, stars, horns, garlands, dyes and two carpets of the early 20th century",
+        "uk": "Назви килимів, зірки, роги, гірлянди, барвники та два килими початку ХХ століття"
+      }
+    },
+    {
+      "id": "kushnir",
+      "kind": "Article",
+      "title": "Килимарство українців південного лісостепу і степової зони Буго-Дністровського межиріччя та Буджака",
+      "english": {
+        "title": "Carpet weaving of Ukrainians in the southern forest-steppe, the steppe between the Buh and the Dnister, and Budzhak",
+        "author": "Viacheslav Kushnir"
+      },
+      "author": "В’ячеслав Кушнір",
+      "year": 2008,
+      "url": "http://ethnic.history.knu.ua/data/2008/25/articles/14.pdf",
+      "supports": {
+        "en": "Carpets with roses in other villages of Budzhak, 1930s and 1940s",
+        "uk": "Килими з трояндами в інших селах Буджаку, 1930–1940-ві роки"
+      }
+    },
+    {
+      "id": "radio",
+      "kind": "News",
+      "title": "Гагаузи – корінний народ України: культура і виклики",
+      "english": {
+        "title": "The Gagauz, an indigenous people of Ukraine: culture and challenges",
+        "author": "Ivan Kapsamun"
+      },
+      "author": "Іван Капсамун",
+      "year": 2025,
+      "url": "https://www.radiosvoboda.org/a/hahauzy-korinnyy-narod-ukrayiny/33563562.html",
+      "supports": {
+        "en": "Carpets shown in Kyiv and the story of the five roses",
+        "uk": "Килими на виставці в Києві та розповідь про п’ять троянд"
+      }
+    },
+    {
+      "id": "hall",
+      "kind": "News",
+      "title": "«Ми — християни тюркського походження»: як у Виноградівці бережуть спадщину гагаузів",
+      "english": {
+        "title": "“We are Christians of Turkic origin”: how Vynohradivka keeps the Gagauz heritage",
+        "author": "Tetiana Kostrykina, Volodymyr Haluzynskyi"
+      },
+      "author": "Тетяна Кострикіна, Володимир Галузінський",
+      "year": 2026,
+      "url": "https://thegard.city/articles/486370/hto-taki-gagauzi-z-odeschini",
+      "supports": {
+        "en": "Carpets given by residents of Vynohradivka",
+        "uk": "Килими, подаровані мешканцями Виноградівки"
+      }
+    }
+  ]
+}

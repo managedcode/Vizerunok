@@ -1,0 +1,262 @@
+{
+  "key": "dybyntsi",
+  "title": {
+    "en": "Painted bowls of Dybyntsi",
+    "uk": "Дибинецькі мальовані миски",
+    "sources": [
+      "esu",
+      "k2603"
+    ]
+  },
+  "label": {
+    "en": "Dybyntsi",
+    "uk": "Дибинці",
+    "sources": [
+      "esu"
+    ]
+  },
+  "craft": {
+    "en": "Painted dishes",
+    "uk": "Мальований посуд",
+    "sources": [
+      "esu"
+    ]
+  },
+  "region": {
+    "en": "Middle Dnipro region",
+    "uk": "Середня Наддніпрянщина",
+    "sources": [
+      "k2684"
+    ]
+  },
+  "oblast": {
+    "en": "Kyiv",
+    "uk": "Київська",
+    "sources": [
+      "esu",
+      "k2603"
+    ]
+  },
+  "place": {
+    "en": "Dybyntsi, Obukhiv district, Kyiv oblast",
+    "uk": "Дибинці, Обухівський район, Київська область",
+    "sources": [
+      "k2603",
+      "esu"
+    ]
+  },
+  "lat": 49.525,
+  "lon": 30.778,
+  "description": {
+    "en": "A bent flowering branch, grapes, tulips, a bird with a fan tail or a fish lies in the middle of the bowl. Rows of short strokes called combs hang round the rim. The brown line is thin and lively, and the ground is the colour of old ivory.",
+    "uk": "Посеред миски лежить вигнута квітуча гілка, виноград, тюльпани, птах із хвостом-віялом або риба. По вінцях висять рядки коротких рисок, їх звуть гребінцями. Коричнева лінія тонка й жвава, а тло нагадує стару слонову кістку.",
+    "sources": [
+      "esu",
+      "rudenko",
+      "malynina"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "In the late 17th century the potters of Dybyntsi and the villages around it had their own guild.",
+      "uk": "Наприкінці сімнадцятого століття гончарі Дибинців і сусідніх сіл мали свій цех.",
+      "sources": [
+        "esu"
+      ]
+    },
+    {
+      "year": 1900,
+      "en": "The Ivan Honchar Museum keeps a Dybyntsi bowl of the late 19th century. Its middle holds four petals with four spirals between them.",
+      "uk": "У Музеї Івана Гончара є дибинецька миска кінця ХІХ століття. Посередині в неї чотири пелюстки, а між ними чотири спіралі.",
+      "sources": [
+        "k2603"
+      ]
+    },
+    {
+      "year": 1908,
+      "en": "The potters of the village founded an artel on the initiative of K. Masiuk.",
+      "uk": "З ініціативи К. Масюка гончарі села заснували артіль.",
+      "sources": [
+        "esu"
+      ]
+    },
+    {
+      "year": 1960,
+      "en": "In the 1960s painted ware was revived here with the help of O. Danchenko. The craft stopped in the 1990s.",
+      "uk": "У 1960-х роках розпис відродили за допомогою О. Данченко. Промисел припинився в 1990-х.",
+      "sources": [
+        "esu"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The bowl was covered with white or red-ochre slip. The painter drew at once, without a pencil sketch, letting liquid clay run from a cow’s horn. First came the contour, then the colours, then the glaze.",
+    "uk": "Миску вкривали білим або червоно-вохристим ангобом. Малювали одразу, без олівця: рідка глина стікала з коров’ячого рогу. Спершу вели контур, потім клали барви, а тоді поливали.",
+    "sources": [
+      "malynina",
+      "esu"
+    ]
+  },
+  "usage": {
+    "en": "Bowls, large makitra bowls and jugs were painted, both for every day and for feasts.",
+    "uk": "Розписували миски, макітри й глечики, і буденні, і святкові.",
+    "sources": [
+      "rudenko",
+      "klymenko"
+    ]
+  },
+  "colors": {
+    "en": "Red ochre, green and yellow with a dark brown line on a white or red-ochre ground.",
+    "uk": "Червона вохра, зелений і жовтий із темно-коричневою лінією на білому або червоно-вохристому тлі.",
+    "sources": [
+      "esu",
+      "k2684"
+    ]
+  },
+  "pen": "glaze",
+  "palettes": [
+    {
+      "ground": "#f1e2ba",
+      "main": "#a63f22",
+      "second": "#4c6b34",
+      "accent": "#dca43c",
+      "line": "#2e1a12"
+    }
+  ],
+  "schemeSources": [
+    "k2603",
+    "k2684"
+  ],
+  "schemes": [
+    "Medallion",
+    "Radial",
+    "Bands"
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "pottery",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "A painted bowl made in Dybyntsi in the late 19th century, Ivan Honchar Museum, no. KN-2603.",
+      "uk": "Мальована миска, зроблена в Дибинцях наприкінці ХІХ століття, Музей Івана Гончара, № КН-2603.",
+      "sources": [
+        "k2603"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "k2603",
+      "kind": "Museum",
+      "title": "Миска КН-2603 · Музей Івана Гончара",
+      "english": {
+        "title": "Bowl KN-2603, Ivan Honchar Museum"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2269",
+      "supports": {
+        "en": "Bowl with four petals and four spirals, late 19th century",
+        "uk": "Миска з чотирма пелюстками й чотирма спіралями, кінець ХІХ століття"
+      }
+    },
+    {
+      "id": "k2684",
+      "kind": "Museum",
+      "title": "Миска КН-2684 · Музей Івана Гончара",
+      "english": {
+        "title": "Bowl KN-2684, Ivan Honchar Museum"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/1922",
+      "supports": {
+        "en": "Bowl with a bird and a flower above it, late 19th or early 20th century",
+        "uk": "Миска з птахом і квіткою над ним, кінець ХІХ – початок ХХ століття"
+      }
+    },
+    {
+      "id": "esu",
+      "kind": "Encyclopedia",
+      "title": "Дибинці",
+      "english": {
+        "title": "Dybyntsi, Encyclopedia of Modern Ukraine",
+        "author": "Yakym Zapasko, Olena Klymenko"
+      },
+      "author": "Яким Запаско, Олена Клименко",
+      "year": 2007,
+      "url": "https://esu.com.ua/article-24210",
+      "supports": {
+        "en": "Guild, artel, motifs, grounds and the end of the craft",
+        "uk": "Цех, артіль, мотиви, тло й кінець промислу"
+      }
+    },
+    {
+      "id": "rudenko",
+      "kind": "Article",
+      "title": "Дибинецька кераміка в художній культурі України ХІХ – ХХ століть",
+      "english": {
+        "title": "Dybyntsi pottery in the artistic culture of Ukraine of the 19th and 20th centuries",
+        "author": "Oleksandra Rudenko"
+      },
+      "author": "Олександра Руденко",
+      "year": 2019,
+      "url": "http://icr.org.ua/wp-content/uploads/2025/07/UK30.pdf",
+      "supports": {
+        "en": "Combs, grapes, fish, fan flowers, everyday and festive ware, pp. 22–27",
+        "uk": "Гребінці, виноград, риби, квіти віялом, буденний і святковий посуд, с. 22–27"
+      }
+    },
+    {
+      "id": "malynina",
+      "kind": "Article",
+      "title": "Технологія виготовлення гончарних виробів «Середньої Наддніпрянщини» (фондова колекція НМНАПУ)",
+      "english": {
+        "title": "How pottery of the Middle Dnipro region was made (collection of the National Museum of Folk Architecture and Life of Ukraine)",
+        "author": "Anna Malinina"
+      },
+      "author": "Анна Малініна",
+      "year": null,
+      "url": "https://pyrohiv.com/upload/product/1719878400/file_66844ac45ecfc.pdf",
+      "supports": {
+        "en": "Horn, contour, colours and the bent branch in the middle of the bowl",
+        "uk": "Ріжок, контур, барви й вигнута гілка посеред миски"
+      }
+    },
+    {
+      "id": "klymenko",
+      "kind": "Book",
+      "title": "Гончарне мистецтво України ІХ–ХХІ століть, у книзі «Декоративне мистецтво України ІХ–ХХІ століть»",
+      "english": {
+        "title": "Pottery of Ukraine, 9th–21st centuries, in the book Decorative Art of Ukraine, 9th–21st Centuries",
+        "author": "Olena Klymenko"
+      },
+      "author": "Олена Клименко",
+      "year": 2019,
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2019/dekor.pdf",
+      "supports": {
+        "en": "Grapes, tulips and wavy lines of Dybyntsi, pp. 362–364",
+        "uk": "Виноград, тюльпани й кривульки Дибинців, с. 362–364"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Дибинці",
+      "english": {
+        "title": "Dybyntsi"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%B8%D0%B1%D0%B8%D0%BD%D1%86%D1%96",
+      "supports": {
+        "en": "The village and its pottery",
+        "uk": "Село та його гончарство"
+      }
+    }
+  ]
+}

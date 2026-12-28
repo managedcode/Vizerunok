@@ -1,0 +1,237 @@
+{
+  "key": "yakovenkove",
+  "lat": 49.53,
+  "lon": 36.91,
+  "pen": "stitch",
+  "schemes": [
+    "Bands",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "item",
+    "item2"
+  ],
+  "layout": {
+    "central": [
+      0,
+      2
+    ]
+  },
+  "palettes": [
+    {
+      "ground": "#8894a1",
+      "main": "#ffffff",
+      "second": "#f0e0b4",
+      "accent": "#36424f",
+      "line": "#36424f"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The Kharkiv museum dates the white-on-white shirts Tk-244 and Tk-228 from Kharkiv governorate to the 19th century.",
+      "uk": "Харківський музей датує сорочки Тк-244 і Тк-228 з Харківської губернії, вишиті білим по білому, ХІХ століттям.",
+      "sources": [
+        "item2",
+        "item3"
+      ]
+    }
+  },
+  "title": {
+    "en": "White-on-white shirts of Yakovenkove",
+    "uk": "Білі сорочки з Яковенкового",
+    "sources": [
+      "item"
+    ]
+  },
+  "label": {
+    "en": "Yakovenkove",
+    "uk": "Яковенкове",
+    "sources": [
+      "item"
+    ]
+  },
+  "region": {
+    "en": "Slobozhanshchyna",
+    "uk": "Слобожанщина",
+    "sources": [
+      "item"
+    ]
+  },
+  "oblast": {
+    "en": "Kharkiv",
+    "uk": "Харківська",
+    "sources": [
+      "item"
+    ]
+  },
+  "place": {
+    "en": "Yakovenkove, former Zmiiv county, Kharkiv oblast",
+    "uk": "Яковенкове, колишній Зміївський повіт, Харківська область",
+    "sources": [
+      "item"
+    ]
+  },
+  "craft": {
+    "en": "White-on-white embroidery with cutwork",
+    "uk": "Вишивка білим по білому з вирізуванням",
+    "sources": [
+      "item"
+    ]
+  },
+  "description": {
+    "en": "A chain of rhombuses with see-through flowers crosses the shoulder. Branches with leaves climb the sleeve. The linen here is shown darker, in shadow, so the white thread stands out.",
+    "uk": "Через плече йде ланцюжок ромбів із прозорими квітами. Рукавом підіймаються гілки з листям. Полотно ми показали темнішим, у тіні, щоб було видно білу нитку.",
+    "sources": [
+      "item"
+    ]
+  },
+  "technique": {
+    "en": "The museum lists lyshtva, a straight satin stitch, kuriachyi brid and merezhka openwork. Cutwork leaves small windows in the cloth.",
+    "uk": "Музей називає лиштву, тобто пряму гладь, «курячий брід» і мережку. Вирізування лишає в полотні маленькі віконця.",
+    "sources": [
+      "item",
+      "item3"
+    ]
+  },
+  "usage": {
+    "en": "Women’s linen shirts. The densest pattern sits on the upper sleeve, branches run down it, and an openwork strip trims the hem.",
+    "uk": "Жіночі полотняні сорочки. Найгустіший узор лежить угорі рукава, нижче йдуть гілки, а поділ прикрашає смуга мережки.",
+    "sources": [
+      "item",
+      "article"
+    ]
+  },
+  "colors": {
+    "en": "White linen or unbleached hemp thread, sometimes bluish grey. The raised pattern changes with the light.",
+    "uk": "Біла лляна або небілена конопляна нитка, часом сизувата. Опуклий узор змінюється разом зі світлом.",
+    "sources": [
+      "article"
+    ]
+  },
+  "history": [
+    {
+      "year": 1900,
+      "en": "Shirts Tk-244 and Tk-228 from Kharkiv governorate date from the 19th century. Rhombuses and openwork decorate them.",
+      "uk": "Сорочки Тк-244 і Тк-228 з Харківської губернії походять із ХІХ століття. Їх прикрашають ромби й мережка.",
+      "sources": [
+        "item2",
+        "item3"
+      ]
+    },
+    {
+      "year": 1925,
+      "en": "The Yakovenkove shirt dates from the late 19th or early 20th century. It is sewn from six linen panels.",
+      "uk": "Сорочку з Яковенкового датовано кінцем ХІХ – початком ХХ століття. Її зшито із шести полотнищ.",
+      "sources": [
+        "item"
+      ]
+    },
+    {
+      "year": 1906,
+      "en": "By local account Yelyzaveta Prykhodko sewed and embroidered a similar shirt in Pryshyb, also in Zmiiv county. The museum gives the year 1906.",
+      "uk": "За переказом, схожу сорочку пошила й вишила Єлизавета Приходько з Пришиба того самого повіту. Музей указує 1906 рік.",
+      "sources": [
+        "item4"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Українська вишивка",
+      "english": {
+        "title": "Ukrainian embroidery"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "item",
+      "kind": "Museum",
+      "title": "Жіноча сорочка, Тк-4620 · Харківський історичний музей імені М. Ф. Сумцова",
+      "english": {
+        "title": "Woman’s shirt, Tk-4620 · Sumtsov Kharkiv Historical Museum"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://museum.kh.ua/kolektsiia/tk-4620/",
+      "supports": {
+        "en": "Shirt from Yakovenkove: rhombus with a four-petal flower, three-window pyramids, branches, flowers and leaves on the hem",
+        "uk": "Сорочка з Яковенкового: ромб із чотирипелюстковою квіткою, пірамідки, гілки, квіти й листя на подолі"
+      }
+    },
+    {
+      "id": "item2",
+      "kind": "Museum",
+      "title": "Жіноча сорочка, Тк-244 · Харківський історичний музей імені М. Ф. Сумцова",
+      "english": {
+        "title": "Woman’s shirt, Tk-244 · Sumtsov Kharkiv Historical Museum"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://museum.kh.ua/kolektsiia/tk-244/",
+      "supports": {
+        "en": "19th-century shirt: three-window pyramids and diamond holes set in a checkerboard on the hem",
+        "uk": "Сорочка ХІХ століття: пірамідки на три віконця й ромбічні отвори в шаховому порядку на подолі"
+      }
+    },
+    {
+      "id": "item3",
+      "kind": "Museum",
+      "title": "Жіноча сорочка, Тк-228 · Харківський історичний музей імені М. Ф. Сумцова",
+      "english": {
+        "title": "Woman’s shirt, Tk-228 · Sumtsov Kharkiv Historical Museum"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://museum.kh.ua/kolektsiia/tk-228/",
+      "supports": {
+        "en": "19th-century shirt: rhombuses filled with small rectangles, straight satin stitch",
+        "uk": "Сорочка ХІХ століття: ромби, заповнені прямокутниками, пряма гладь"
+      }
+    },
+    {
+      "id": "item4",
+      "kind": "Museum",
+      "title": "Жіноча сорочка, Тк-2605 · Харківський історичний музей імені М. Ф. Сумцова",
+      "english": {
+        "title": "Woman’s shirt, Tk-2605 · Sumtsov Kharkiv Historical Museum"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://museum.kh.ua/kolektsiia/tk-2605/",
+      "supports": {
+        "en": "Shirt from Pryshyb in Zmiiv county, 1906: rhombuses with offshoots, a winding branch on the hem",
+        "uk": "Сорочка з Пришиба Зміївського повіту, 1906 рік: ромби з відростками, звивиста гілка на подолі"
+      }
+    },
+    {
+      "id": "article",
+      "kind": "Article",
+      "title": "Орнаментальні мотиви слобожанських народних сорочок з колекції Харківського історичного музею",
+      "english": {
+        "title": "Ornamental motifs of Sloboda folk shirts from the collection of the Kharkiv Historical Museum",
+        "author": "O. D. Baranenko"
+      },
+      "author": "О. Д. Бараненко",
+      "year": 1996,
+      "url": "https://museum.kh.ua/doslidzhennia/publikatsii/799/",
+      "supports": {
+        "en": "Study of the museum’s shirts: white-on-white work, cutwork, thread colours, motifs and their place on the shirt",
+        "uk": "Дослідження сорочок музею: вишивка білим по білому, вирізування, колір ниток, мотиви та їхнє місце на сорочці"
+      }
+    }
+  ]
+}

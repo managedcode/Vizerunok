@@ -1,0 +1,207 @@
+{
+  "key": "opillia",
+  "lat": 49.41667,
+  "lon": 24.61667,
+  "pen": "stitch",
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Axis"
+  ],
+  "schemeSources": [
+    "losyk",
+    "kutsyr16"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#fffaf2",
+      "main": "#8c1427",
+      "second": "#1d181b",
+      "accent": "#efaa24",
+      "line": "#2c7040"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1925,
+      "en": "Two shirts from the Rohatyn area are dated to the early 20th century. One is in the Ivano-Frankivsk regional museum (no. 2934), the other in the National Museum in Lviv (NML-36671).",
+      "uk": "Дві сорочки з Рогатинщини датовано початком ХХ століття. Одна зберігається в Івано-Франківському краєзнавчому музеї (№ 2934), друга — в Національному музеї у Львові (НМЛ-36671).",
+      "sources": [
+        "losyk",
+        "kutsyr17"
+      ]
+    }
+  },
+  "title": {
+    "en": "The embroidered shirt of Opillia",
+    "uk": "Опільська вишита сорочка",
+    "sources": [
+      "losyk",
+      "kutsyr16"
+    ]
+  },
+  "label": {
+    "en": "Opillia",
+    "uk": "Опілля",
+    "sources": [
+      "losyk"
+    ]
+  },
+  "region": {
+    "en": "Opillia",
+    "uk": "Опілля",
+    "sources": [
+      "wiki",
+      "losyk"
+    ]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": [
+      "losyk"
+    ]
+  },
+  "place": {
+    "en": "Around Rohatyn and Halych: Rohatyn, Dubivtsi, Koniushky, Demeshkivtsi",
+    "uk": "Рогатинщина й Галицький край: Рогатин, Дубівці, Конюшки, Демешківці",
+    "sources": [
+      "losyk"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "losyk"
+    ]
+  },
+  "description": {
+    "en": "Toothed diamonds hang in a chain beside stars, squares and zigzags. Later, roses and grapes spread over the sleeves.",
+    "uk": "Зубчасті ромби з’єднані в ланцюжок, поруч рясніють зірки, квадрати й ламані лінії. Пізніше на рукавах розквітли рожі та виноград.",
+    "sources": [
+      "losyk",
+      "kutsyr16"
+    ]
+  },
+  "technique": {
+    "en": "Women worked in cross-stitch and nyzynka (a counted stitch), and also in surface and satin stitch.",
+    "uk": "Шили хрестиком і низинкою, а ще поверхницею та гладдю.",
+    "sources": [
+      "losyk"
+    ]
+  },
+  "usage": {
+    "en": "A shirt with shoulder insets was worn to church on Sundays and feast days, and to family celebrations. In the 1920s and 1930s girls hid a new shirt away until Easter. Around Rohatyn and Halych, wedding and burial shirts were cut in one piece from top to hem.",
+    "uk": "Сорочку з уставками вдягали в неділю та свята до церкви й на родинні урочистості. У 1920–30-х роках дівчата ховали нову сорочку до Великодня. У Рогатинському й Галицькому районах весільні сорочки та сорочки «на смерть» шили суцільними на всю довжину.",
+    "sources": [
+      "kutsyr16",
+      "kutsyr17"
+    ]
+  },
+  "colors": {
+    "en": "In Dubivtsi women combined black, cherry red, green and yellow.",
+    "uk": "У Дубівцях поєднували чорне, вишневе, зелене й жовте.",
+    "sources": [
+      "losyk"
+    ]
+  },
+  "history": [
+    {
+      "year": 1900,
+      "en": "Until the late 19th century Opillia shirts were embroidered white on white. Then coloured thread arrived.",
+      "uk": "До кінця ХІХ століття опільські сорочки вишивали білим по білому. Потім прийшли кольорові нитки.",
+      "sources": [
+        "kutsyr16"
+      ]
+    },
+    {
+      "year": 1925,
+      "en": "A tablecloth from Dubivtsi, a towel from Koniushky and a shirt from the Rohatyn area survive from the early 20th century.",
+      "uk": "З початку ХХ століття збереглися скатертина з Дубівців, рушник із Конюшок і сорочка з Рогатинщини.",
+      "sources": [
+        "losyk"
+      ]
+    },
+    {
+      "year": 1939,
+      "en": "In the 1920s and 1930s the embroidery grew bright and many-coloured.",
+      "uk": "У 1920–30-х роках вишивка стала яскравою й багатоколірною.",
+      "sources": [
+        "kutsyr16",
+        "kutsyr17"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Опілля",
+      "english": {
+        "title": "Opillia"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D0%BB%D0%BB%D1%8F",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "losyk",
+      "kind": "Book",
+      "title": "Народне декоративно-прикладне мистецтво Опілля і бойківського Підгір’я кінця ХІХ – ХХ століття",
+      "english": {
+        "title": "Folk decorative art of Opillia and the Boiko foothills, late 19th to 20th century",
+        "author": "Halyna Losyk"
+      },
+      "author": "Галина Лосик",
+      "year": 2016,
+      "url": "https://fpn.cnu.edu.ua/wp-content/uploads/sites/5/2017/12/2016/26.00.01/dis_Losuk.pdf",
+      "supports": {
+        "en": "Patterns, their names, villages, colours and museum pieces",
+        "uk": "Узори, їхні назви, села, кольори та предмети з музеїв"
+      }
+    },
+    {
+      "id": "kutsyr16",
+      "kind": "Article",
+      "title": "Жіночі сорочки Опілля: типологія та художні особливості",
+      "english": {
+        "title": "Women’s shirts of Opillia: types and artistic features",
+        "author": "Tetiana Kutsyr"
+      },
+      "author": "Тетяна Куцир",
+      "year": 2016,
+      "url": "https://nz.lviv.ua/archiv/2016-1/9.pdf",
+      "supports": {
+        "en": "The festive shirt, motifs and placing of the embroidery",
+        "uk": "Святкова сорочка, мотиви, розташування вишивки"
+      }
+    },
+    {
+      "id": "kutsyr17",
+      "kind": "Article",
+      "title": "Компоненти народного жіночого вбрання Опілля: матеріали, техніки, конструктивні вирішення (кінця ХІХ — першої пол. ХХ ст.)",
+      "english": {
+        "title": "Parts of women’s folk dress in Opillia: materials, techniques and cut, late 19th to first half of the 20th century",
+        "author": "Tetiana Kutsyr"
+      },
+      "author": "Тетяна Куцир",
+      "year": 2017,
+      "url": "https://nz.lviv.ua/archiv/2017-6/13.pdf",
+      "supports": {
+        "en": "Easter, wedding and burial shirts, shirt NML-36671",
+        "uk": "Великодні, весільні й поховальні сорочки, сорочка НМЛ-36671"
+      }
+    }
+  ]
+}

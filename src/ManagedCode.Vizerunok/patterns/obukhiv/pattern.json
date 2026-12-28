@@ -1,0 +1,309 @@
+{
+  "$schema": "../pattern.schema.json",
+  "key": "obukhiv",
+  "lat": 50.11,
+  "lon": 30.63,
+  "pen": "stitch",
+  "schemes": [
+    "Axis",
+    "Bands"
+  ],
+  "schemeSources": [
+    "object3",
+    "object4",
+    "ministry"
+  ],
+  "palettes": [
+    {
+      "ground": "#f3e8d0",
+      "main": "#ab1f29",
+      "second": "#b7802a",
+      "accent": "#6d141d",
+      "line": "#6d141d"
+    }
+  ],
+  "title": {
+    "en": "Obukhiv stitched rushnyky",
+    "uk": "Обухівські «шиті» рушники",
+    "sources": [
+      "ministry"
+    ]
+  },
+  "label": {
+    "en": "Obukhiv",
+    "uk": "Обухів",
+    "sources": [
+      "ministry"
+    ]
+  },
+  "craft": {
+    "en": "Relief embroidery",
+    "uk": "Рельєфна вишивка",
+    "sources": [
+      "ministry"
+    ]
+  },
+  "region": {
+    "en": "Middle Dnipro",
+    "uk": "Середня Наддніпрянщина",
+    "sources": [
+      "object3"
+    ]
+  },
+  "oblast": {
+    "en": "Kyiv",
+    "uk": "Київська",
+    "sources": [
+      "ministry"
+    ]
+  },
+  "place": {
+    "en": "Obukhiv with the villages of Tatsenky, Krasna Slobidka and Stari Bezradychi and the settlement of Kozyn",
+    "uk": "Обухів, села Таценки, Красна Слобідка, Старі Безрадичі та селище Козин",
+    "sources": [
+      "ministry",
+      "list"
+    ]
+  },
+  "description": {
+    "en": "A tree grows out of a pot at each end of the towel. An endless wave runs round the edge, and broken branches join the two trees. The stitches are raised and lie so close that the cloth looks sewn all over.",
+    "uk": "На кожному кінці рушника з вазона росте дерево. По краю біжить безконечник, а два дерева з’єднують ламані гілки. Стібки опуклі й лежать так густо, що полотно здається суцільно зашитим.",
+    "sources": [
+      "ministry",
+      "koam"
+    ]
+  },
+  "history": [
+    {
+      "year": null,
+      "en": "The Ivan Honchar Museum keeps embroidered towels made in Obukhiv. Two of them, KN-777 and KN-3091, are dated to the late 19th century.",
+      "uk": "Музей Івана Гончара зберігає вишиті рушники, створені в Обухові. Два з них, КН-777 і КН-3091, датовано кінцем ХІХ століття.",
+      "sources": [
+        "object1",
+        "object2"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Two more towels in the museum are from the early 20th century. One has a two-handled pot, birds and broken branches. The other has a large flower of ten pointed petals inside a ring of stems.",
+      "uk": "Ще два рушники в музеї походять із початку ХХ століття. На одному вишито вазу з двома ручками, птахів і ламані гілки, на другому велику квітку з десятьма гострими пелюстками в колі зі стебел.",
+      "sources": [
+        "object3",
+        "object4"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The Kyiv regional museum writes that this embroidery stopped in 1914 and that the reason is not known. Embroiderers took it up again in 2020.",
+      "uk": "Київський обласний археологічний музей пише, що так вишивати перестали 1914 року, а чому, невідомо. Відроджувати цю вишивку почали 2020 року.",
+      "sources": [
+        "koam"
+      ]
+    },
+    {
+      "year": 2023,
+      "en": "The making of the Obukhiv towel entered the national list of living heritage in December 2023.",
+      "uk": "У грудні 2023 року виготовлення обухівського рушника внесли до Національного переліку нематеріальної спадщини.",
+      "sources": [
+        "ministry",
+        "list"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Raised rolls of satin stitch, called kachalochky, alternate with flat two-sided towel stitches.",
+    "uk": "Опуклі валики гладі, які називають качалочками, чергують із пласкими двосторонніми рушниковими швами.",
+    "sources": [
+      "koam",
+      "golos"
+    ]
+  },
+  "usage": {
+    "en": "The ministry writes that newlyweds stood on such towels and matchmaking women girded themselves with them. At home they hung in the corner with the icons. The Kyiv regional museum adds a caution: there are not enough documents, photographs or eyewitness accounts to confirm the wedding use.",
+    "uk": "Міністерство культури пише, що на такі рушники ставали молодята, а свашки ними підперізувалися. Удома їх вішали на покуті. Київський обласний археологічний музей застерігає: щоб підтвердити весільний ужиток, бракує документів, світлин і розповідей очевидців.",
+    "sources": [
+      "ministry",
+      "koam"
+    ]
+  },
+  "colors": {
+    "en": "Mostly red, with ochre of different shades. Yellow, green and blue threads are rare. One museum towel is red and black.",
+    "uk": "Переважно червоний, поруч вохристий різних відтінків. Жовті, зелені й сині нитки трапляються зрідка. Один музейний рушник вишито червоним і чорним.",
+    "sources": [
+      "colours",
+      "object3"
+    ]
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "rushnyky",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The Ivan Honchar Museum dates Obukhiv towels KN-777 and KN-3091 to the late 19th century.",
+      "uk": "Музей Івана Гончара датує обухівські рушники КН-777 і КН-3091 кінцем ХІХ століття.",
+      "sources": [
+        "object1",
+        "object2"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "object1",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · КН-777",
+      "english": {
+        "title": "Ivan Honchar Museum · KN-777"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2083",
+      "supports": {
+        "en": "Embroidered towel, Obukhiv, late 19th century, plant ornament, towel stitches",
+        "uk": "Вишитий рушник, Обухів, кінець ХІХ століття, рослинний орнамент, рушникові шви"
+      }
+    },
+    {
+      "id": "object2",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · КН-3091",
+      "english": {
+        "title": "Ivan Honchar Museum · KN-3091"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2096",
+      "supports": {
+        "en": "Embroidered towel, Obukhiv, late 19th century, plant ornament",
+        "uk": "Вишитий рушник, Обухів, кінець ХІХ століття, рослинний орнамент"
+      }
+    },
+    {
+      "id": "object3",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · КН-781",
+      "english": {
+        "title": "Ivan Honchar Museum · KN-781"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/2087",
+      "supports": {
+        "en": "Towel of the early 20th century: ten-petalled flower in a ring of stems, guelder-rose leaves, dots and birds in red and black",
+        "uk": "Рушник початку ХХ століття: квітка з десятьма пелюстками в колі зі стебел, листя калини, цятки й птахи, червоне з чорним"
+      }
+    },
+    {
+      "id": "object4",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · КН-768",
+      "english": {
+        "title": "Ivan Honchar Museum · KN-768"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/1659",
+      "supports": {
+        "en": "Towel of the early 20th century: two-handled pot, birds, four large leaves with stars, broken branches with trefoil leaves",
+        "uk": "Рушник початку ХХ століття: ваза з двома ручками, птахи, чотири великі листки із зірочками, ламані гілки з трилистими листочками"
+      }
+    },
+    {
+      "id": "ministry",
+      "kind": "Website",
+      "title": "Відтепер Обухівський «шитий» рушник серед елементів нематеріальної культурної спадщини України",
+      "english": {
+        "title": "The Obukhiv Stitched Towel Joins the Intangible Cultural Heritage of Ukraine",
+        "author": "Ministry of Culture of Ukraine"
+      },
+      "author": "Міністерство культури України",
+      "year": 2023,
+      "url": "https://mincult.gov.ua/news/vidteper-obuhivskyj-shytyj-rushnyk-sered-elementiv-nematerialnoyi-kulturnoyi-spadshhyny-ukrayiny/",
+      "supports": {
+        "en": "Villages, tree, pot, endless wave, paired birds, tassels, wedding use",
+        "uk": "Села, дерево, вазон, безконечник, парні пташки, кутасики, весільний звичай"
+      }
+    },
+    {
+      "id": "koam",
+      "kind": "Museum",
+      "title": "Обухівський «шитий» рушник",
+      "english": {
+        "title": "The Obukhiv Stitched Towel",
+        "author": "Kyiv Regional Archaeological Museum"
+      },
+      "author": "Київський обласний археологічний музей",
+      "year": 2024,
+      "url": "https://koam.com.ua/obuhivskyj-shytyj-rushnyk/",
+      "supports": {
+        "en": "Raised stitches, the tsar flower, broken branches, revival and doubts about the wedding use",
+        "uk": "Опуклі шви, цар-квітка, ламані гілки, відродження й сумніви щодо весільного вжитку"
+      }
+    },
+    {
+      "id": "golos",
+      "kind": "News",
+      "title": "Рушник — наша майбутня візитівка",
+      "english": {
+        "title": "The Towel, Our Future Calling Card",
+        "author": "Olha Demydchuk"
+      },
+      "author": "Ольга Демидчук",
+      "year": 2023,
+      "url": "http://www.golos.com.ua/article/368277",
+      "supports": {
+        "en": "Names of the parts and stitches: tsar flower, endless wave, kachalochky",
+        "uk": "Назви частин і швів: цар-квітка, безкінечник, качалочки"
+      }
+    },
+    {
+      "id": "colours",
+      "kind": "Website",
+      "title": "Влада Литовченко: магія обухівського рушника",
+      "english": {
+        "title": "Vlada Lytovchenko: The Magic of the Obukhiv Towel"
+      },
+      "author": null,
+      "year": 2024,
+      "url": "https://www.httpsnewscultureua.com/2024/02/blog-post_9.html",
+      "supports": {
+        "en": "Red and ochre threads, rare green, yellow and blue, tassels",
+        "uk": "Червоні й вохристі нитки, зрідка зелені, жовті й сині, китиці"
+      }
+    },
+    {
+      "id": "list",
+      "kind": "Register",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+      "english": {
+        "title": "National List of Elements of the Intangible Cultural Heritage of Ukraine",
+        "author": "Ministry of Culture of Ukraine"
+      },
+      "author": "Міністерство культури України",
+      "year": 2026,
+      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf",
+      "supports": {
+        "en": "Entry 081: Obukhiv, Tatsenky, Krasna Slobidka, Kozyn and Stari Bezradychi",
+        "uk": "Елемент 081: Обухів, Таценки, Красна Слобідка, Козин і Старі Безрадичі"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Рушник",
+      "english": {
+        "title": "Rushnyk"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA",
+      "supports": {
+        "en": "Further reading on Ukrainian towels",
+        "uk": "Про українські рушники для додаткового читання"
+      }
+    }
+  ]
+}

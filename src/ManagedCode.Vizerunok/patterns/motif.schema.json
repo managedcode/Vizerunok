@@ -25,6 +25,7 @@
     "description": { "$ref": "pattern.schema.json#/$defs/bilingual" },
     "meaning": { "$ref": "pattern.schema.json#/$defs/bilingual" },
     "figure": { "enum": ["Round", "Square", "Triangular", "Any"] },
+    "subject": { "enum": ["Geometric", "Plants", "Animals", "Things"] },
     "sources": { "$ref": "pattern.schema.json#/$defs/ids" },
     "provenance": {
       "type": "object", "additionalProperties": false, "required": ["kind", "url"],

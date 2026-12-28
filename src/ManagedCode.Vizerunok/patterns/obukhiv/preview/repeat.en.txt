@@ -1,0 +1,31 @@
+“Lviv” · Obukhiv stitched rushnyky
+Historical pattern · Obukhiv with the villages of Tatsenky, Krasna Slobidka and Stari Bezradychi and the settlement of Kozyn
+
+The Ivan Honchar Museum keeps embroidered towels made in Obukhiv. Two of them, KN-777 and KN-3091, are dated to the late 19th century. Two more towels in the museum are from the early 20th century. One has a two-handled pot, birds and broken branches. The other has a large flower of ten pointed petals inside a ring of stems. The Kyiv regional museum writes that this embroidery stopped in 1914 and that the reason is not known. Embroiderers took it up again in 2020. The making of the Obukhiv towel entered the national list of living heritage in December 2023.
+Raised rolls of satin stitch, called kachalochky, alternate with flat two-sided towel stitches.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Lamani hilky (broken branches). Broken branches run along the cloth. Trefoil leaves and small stars stand between them.
+Kutasyky (tassels). The end of a towel: an endless wave, large leaves with stars between them and a row of tassels.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f3e8d0, the main colours are #ab1f29 and #b7802a, with #6d141d for accents and #6d141d for outlines.
+Traditional palette · Mostly red, with ochre of different shades. Yellow, green and blue threads are rare. One museum towel is red and black.
+Colour check in five views passed. Minimum contrast 5.03∶1, minimum OKLab distance 0.103.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school obukhiv --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://honchar.org.ua/collections/detail/2083
+https://honchar.org.ua/collections/detail/2096
+https://honchar.org.ua/collections/detail/2087
+https://honchar.org.ua/collections/detail/1659
+https://mincult.gov.ua/news/vidteper-obuhivskyj-shytyj-rushnyk-sered-elementiv-nematerialnoyi-kulturnoyi-spadshhyny-ukrayiny/
+https://koam.com.ua/obuhivskyj-shytyj-rushnyk/
+http://www.golos.com.ua/article/368277
+https://www.httpsnewscultureua.com/2024/02/blog-post_9.html
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf
+https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA

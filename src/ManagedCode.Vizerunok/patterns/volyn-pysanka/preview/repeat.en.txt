@@ -1,0 +1,30 @@
+“Lviv” · Volyn pysanka
+Historical pattern · Tudoriv and Shliakhetski near Rivne, Yahodyn near Liuboml, and the villages around Sokal, Brody and Zhovkva, once called Galician Volyn
+
+Olha Kosach, known as Olena Pchilka, printed 23 drawings of eggs from Novohrad-Volynskyi county in her album of folk ornament. Myron Korduba published his study of eggs from Galician Volyn. He wrote down what villagers called each figure and added colour plates. A yearbook printed in Rivne showed photographs of 117 eggs from villages all over Volyn, many with their local names.
+A line of melted wax is drawn with a “kystka”, a small tin tube on a birch twig. White lines come first, then the egg goes into yellow, red and black dye in turn.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Dubovyi lyst (oak leaf). Five oak leaves open like a fan. The stalk ends in a spiral, with rows of dots beside it.
+Metelykamy (with butterflies). Four long leaves meet at a point like butterfly wings, red ones next to open ones. Hatched wedges stand between the rows.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #17130f, the main colours are #fbf0d2 and #e9a820, with #cf2a1e for accents and #fbf0d2 for outlines.
+Traditional palette · Korduba writes that the ground is mostly black, with white, yellow and red lines. Red eggs carry only white and yellow. The photographs of 1930 are black and white, so the colours of those three motifs follow his plates.
+Colour check in five views passed. Minimum contrast 16.06∶1, minimum OKLab distance 0.188.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school volyn-pysanka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://savchook.com/wp-content/uploads/2025/12/Vybrane_korduba.pdf
+https://archive.org/details/etmol0gi
+https://pysanky.info/Volyn/Rocznik_Wolynski.html
+https://pysanky.info/Volyn/Plant_Ag_1.html
+https://pysanky.info/Volyn/Scevomorphic.html
+https://pysanky.info/Volyn/Liubomyl_1.html
+https://pysanky.info/Volyn/Pchilka.html
+https://nz.lviv.ua/archiv/2024-5/24.pdf
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0

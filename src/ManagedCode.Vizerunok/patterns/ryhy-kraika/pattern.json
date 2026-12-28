@@ -1,0 +1,229 @@
+{
+  "key": "ryhy-kraika",
+  "lat": 50.3189,
+  "lon": 33.265,
+  "pen": "weave",
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Axis"
+  ],
+  "schemeSources": [
+    "pereiaslav",
+    "skrynia542"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#2b1d18",
+      "main": "#c63f22",
+      "second": "#efe4ca",
+      "accent": "#5b7f4a",
+      "line": "#d89c3b"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "belts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "The Pereiaslav reserve dates belt T-3284 from Rudka to the late 19th century. The belt from Ryhy dates to the early 20th century.",
+      "uk": "Заповідник «Переяслав» датує крайку Т-3284 з Рудки кінцем ХІХ століття. Крайка з Ригів – початку ХХ століття.",
+      "sources": [
+        "pereiaslav"
+      ]
+    }
+  },
+  "title": {
+    "en": "Woven belts of Poltava oblast",
+    "uk": "Полтавські ткані крайки",
+    "sources": [
+      "pereiaslav",
+      "odesa"
+    ]
+  },
+  "label": {
+    "en": "Poltava belts",
+    "uk": "Полтавські крайки",
+    "sources": [
+      "pereiaslav"
+    ]
+  },
+  "region": {
+    "en": "Poltava area",
+    "uk": "Полтавщина",
+    "sources": [
+      "pereiaslav"
+    ]
+  },
+  "oblast": {
+    "en": "Poltava",
+    "uk": "Полтавська",
+    "sources": [
+      "pereiaslav",
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Ryhy near Lokhvytsia, Poltava oblast",
+    "uk": "Риги біля Лохвиці, Полтавська область",
+    "sources": [
+      "pereiaslav",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Weaving",
+    "uk": "Ткацтво",
+    "sources": [
+      "pereiaslav"
+    ]
+  },
+  "description": {
+    "en": "A kraika is a long narrow belt with a whole garden on it. The middle is calm, with cross stripes. The ends are the richest: vines, round flowers, crosses, triangles and diamonds.",
+    "uk": "Крайка – довгий вузький пояс, на якому вмістився цілий садок. Середина спокійна, у поперечних смужках. Найбагатші кінці: виноград, круглі квіти, хрести, трикутники й ромби.",
+    "sources": [
+      "pereiaslav",
+      "skrynia542"
+    ]
+  },
+  "technique": {
+    "en": "Belts were woven at home without a big loom: on small boards, on a thread or on a little reed. The bright pattern is wool. The ends were finished with fringe or tassels.",
+    "uk": "Пояси ткали вдома без великого верстата: на дощечках, на нитку або на бердечку. Яскравий візерунок вовняний. На кінцях робили торочки або китиці.",
+    "sources": [
+      "pereiaslav",
+      "skrynia542"
+    ]
+  },
+  "usage": {
+    "en": "A woman tied a kraika around her waist to hold up her skirt cloth. The ends hung down, so the pattern was there. The Open Chest collection lists such belts as part of festive dress.",
+    "uk": "Крайкою жінка підв’язувала на стані плахту або запаску. Кінці звисали, тому візерунок ткали саме там. Колекція «Відкрита скриня» записує такі крайки до святкового вбрання.",
+    "sources": [
+      "pereiaslav",
+      "skrynia542",
+      "skrynia548"
+    ]
+  },
+  "colors": {
+    "en": "The belt from Ryhy has dark brown, yellow, white, blue, red, green and orange wool. We took five of these colours and left out the pink.",
+    "uk": "На крайці з Ригів є темно-коричнева, жовта, біла, синя, червона, зелена й помаранчева вовна. Ми взяли п’ять кольорів, а рожевий пропустили.",
+    "sources": [
+      "pereiaslav"
+    ]
+  },
+  "history": [
+    {
+      "year": 1900,
+      "en": "In the late 19th century Uliana Makovska from Rudka wove a belt with eight-petal flowers at the ends and stepped triangles in the middle.",
+      "uk": "Наприкінці ХІХ століття Уляна Маковська з Рудки виткала крайку: на кінцях квіти на вісім пелюсток, посередині східчасті трикутники.",
+      "sources": [
+        "pereiaslav"
+      ]
+    },
+    {
+      "year": 1910,
+      "en": "Yevdokiia Yevdoshenko from the Pyriatyn area wove a belt with crosses between coloured stripes. Her daughter Hanna Bybyk gave it to the museum.",
+      "uk": "Євдокія Євдошенко з Пирятинщини виткала крайку з хрестами між кольоровими смужками. До музею її передала донька, Ганна Бибик.",
+      "sources": [
+        "pereiaslav"
+      ]
+    },
+    {
+      "year": null,
+      "en": "In the early 20th century the weaver M. O. Tsymbal made a belt in Ryhy. It is 356 cm long and only 4.5 cm wide. Grape leaves and berries in fours run along its ends.",
+      "uk": "На початку ХХ століття у Ригах майстриня М. О. Цимбал виткала крайку завдовжки 356 см і завширшки лише 4,5 см. На її кінцях виноградне листя та ягідки по чотири.",
+      "sources": [
+        "pereiaslav"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The Pereiaslav reserve keeps more than 400 belts from different parts of Ukraine.",
+      "uk": "Заповідник «Переяслав» береже понад 400 поясів із різних країв України.",
+      "sources": [
+        "pereiaslav"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Риги (Лохвицький район)",
+      "english": {
+        "title": "Ryhy (Lokhvytsia raion)"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B3%D0%B8_(%D0%9B%D0%BE%D1%85%D0%B2%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+      "supports": {
+        "en": "The village and its location",
+        "uk": "Село та його розташування"
+      }
+    },
+    {
+      "id": "pereiaslav",
+      "kind": "Article",
+      "title": "Жіночі пояси (крайки) Переяславщини, Полтавщини та Черкащини кінця ХІХ – початку ХХ ст. у фондовому зібранні НІЕЗ «Переяслав»",
+      "english": {
+        "title": "Women’s belts (kraikas) of the Pereiaslav, Poltava and Cherkasy areas, late 19th to early 20th century, in the collection of the Pereiaslav reserve",
+        "author": "O. I. Kalinovych, Yu. B. Kalinovych, L. M. Shkira, M. V. Shkira"
+      },
+      "author": "О. І. Калінович, Ю. Б. Калінович, Л. М. Шкіра, М. В. Шкіра",
+      "year": 2017,
+      "url": "https://torba.infoua.net/files/Perejaslavika_v12-14_2017.pdf#page=246",
+      "supports": {
+        "en": "Belts T-5616, T-627, T-3284 and T-11362: patterns, sizes, dates, villages and weavers, pages 245–248",
+        "uk": "Крайки Т-5616, Т-627, Т-3284 і Т-11362: візерунки, розміри, дати, села й майстрині, сторінки 245–248"
+      }
+    },
+    {
+      "id": "skrynia542",
+      "kind": "Museum",
+      "title": "Відкрита скриня · Крайка КВС0542",
+      "english": {
+        "title": "Open Chest · Belt KVS0542"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://vskrynia.com.ua/collection/poykvs00542/",
+      "supports": {
+        "en": "Festive woollen belt of the early 20th century with toothed diamonds in coloured squares",
+        "uk": "Святкова вовняна крайка початку ХХ століття із зубчастими ромбами в кольорових квадратах"
+      }
+    },
+    {
+      "id": "skrynia548",
+      "kind": "Museum",
+      "title": "Відкрита скриня · Крайка КВС0548",
+      "english": {
+        "title": "Open Chest · Belt KVS0548"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://vskrynia.com.ua/collection/poykvs00548/",
+      "supports": {
+        "en": "Festive belt of the early 20th century with round flowers and crossed leaves between them",
+        "uk": "Святкова крайка початку ХХ століття з круглими квітами й перехрещеним листям між ними"
+      }
+    },
+    {
+      "id": "odesa",
+      "kind": "Museum",
+      "title": "Музейний фонд України · Крайка",
+      "english": {
+        "title": "Museum Fund of Ukraine · Belt"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://museum.mincult.gov.ua/collections/krayka-55422",
+      "supports": {
+        "en": "Woollen belt from Poltava oblast, early 20th century, 230 cm long",
+        "uk": "Вовняна крайка з Полтавської області, початок ХХ століття, завдовжки 230 см"
+      }
+    }
+  ]
+}

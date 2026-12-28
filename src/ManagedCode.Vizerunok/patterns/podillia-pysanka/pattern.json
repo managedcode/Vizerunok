@@ -1,0 +1,293 @@
+{
+  "key": "podillia-pysanka",
+  "title": {
+    "en": "Pysanky of Podillia",
+    "uk": "Подільські писанки",
+    "sources": [
+      "catalogue",
+      "names"
+    ]
+  },
+  "label": {
+    "en": "Podillia eggs",
+    "uk": "Подільські писанки",
+    "sources": [
+      "catalogue",
+      "names"
+    ]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": [
+      "catalogue",
+      "names"
+    ]
+  },
+  "region": {
+    "en": "Podillia",
+    "uk": "Поділля",
+    "sources": [
+      "catalogue",
+      "names"
+    ]
+  },
+  "oblast": {
+    "en": "Vinnytsia",
+    "uk": "Вінницька",
+    "sources": [
+      "nemyriv",
+      "trostianets"
+    ]
+  },
+  "place": {
+    "en": "Trostianets and villages around Nemyriv, Vinnytsia oblast",
+    "uk": "Тростянець і села довкола Немирова, Вінницька область",
+    "sources": [
+      "nemyriv",
+      "trostianets",
+      "names"
+    ]
+  },
+  "lat": 48.51,
+  "lon": 29.21,
+  "description": {
+    "en": "A sunflower in a pot, fish, ducks’ necks, grapes and oak leaves. Many figures have rows of short teeth, like a comb or a rake.",
+    "uk": "Соняшник у вазоні, риби, качині шийки, виноград і дубове листя. Багато фігур мають ряди коротких зубчиків, як у гребінця чи грабель.",
+    "sources": [
+      "nemyriv",
+      "trostianets",
+      "old"
+    ]
+  },
+  "history": [
+    {
+      "year": 1899,
+      "en": "Kulzhynskyi’s catalogue of the Skarzhynska collection is printed. The collection has 770 pysanky from Podillia, more than from any other place, and most of them have a folk name.",
+      "uk": "Вийшов каталог Кульжинського про збірку Скаржинської. У ній 770 писанок із Поділля, найбільше з усіх країв, і більшість має народну назву.",
+      "sources": [
+        "catalogue",
+        "names"
+      ]
+    },
+    {
+      "year": 1924,
+      "en": "Arkadii Zarembskyi brought pysanky from Pishchanka and Studene. Thirteen of them have patterns typical of the place.",
+      "uk": "Аркадій Зарембський привіз писанки з Піщанки та Студеного. На тринадцятьох із них характерні місцеві візерунки.",
+      "sources": [
+        "old"
+      ]
+    },
+    {
+      "year": 1927,
+      "en": "The Vinnytsia museum had 1,745 pysanky in May of that year.",
+      "uk": "У травні того року у вінницькому музеї було 1745 писанок.",
+      "sources": [
+        "names"
+      ]
+    },
+    {
+      "year": 1993,
+      "en": "From this year on, Tetiana Pirus wrote down the names of pysanky in villages of Vinnytsia and Khmelnytskyi oblasts. Women there still knew oak leaves, grapes and little rakes.",
+      "uk": "Від цього року Тетяна Пірус записувала назви писанок у селах Вінниччини та Хмельниччини. Жінки там і далі знали дубові листочки, виноград і грабельки.",
+      "sources": [
+        "names"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Lines are drawn with melted wax and a small tool called a pysachok. Then the egg goes into dyes from light to dark. In Novyi Dashiv yellow dye was made from buckwheat chaff.",
+    "uk": "Лінії пишуть розтопленим воском, а знаряддя називають писачком. Далі яйце занурюють у фарби від світлої до темної. У Новому Дашеві жовту фарбу робили з гречаної полови.",
+    "sources": [
+      "names",
+      "study"
+    ]
+  },
+  "usage": {
+    "en": "Women and girls write pysanky before Easter. The egg is often divided like a little barrel or like saddlebags, called besahy or sakvy.",
+    "uk": "Писанки пишуть жінки й дівчата перед Великоднем. Яйце часто ділять барилочком або бесагами, їх ще звуть саквами.",
+    "sources": [
+      "names",
+      "study",
+      "nemyriv",
+      "trostianets"
+    ]
+  },
+  "colors": {
+    "en": "Dark red, black, golden yellow and white, as on the eggs from the Nemyriv area in the catalogue.",
+    "uk": "Темно-червоний, чорний, золотисто-жовтий і білий, як на писанках із Немирівщини в каталозі.",
+    "sources": [
+      "catalogue",
+      "nemyriv"
+    ]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#7d2219",
+      "main": "#fbf0d6",
+      "second": "#dfa02c",
+      "accent": "#17100e",
+      "line": "#fbf0d6"
+    },
+    {
+      "ground": "#17100e",
+      "main": "#fbf0d6",
+      "second": "#dfa02c",
+      "accent": "#8e2618",
+      "line": "#fbf0d6"
+    }
+  ],
+  "schemeSources": [
+    "nemyriv",
+    "trostianets",
+    "study"
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0
+      ],
+      "Bands": [
+        1,
+        2,
+        5
+      ],
+      "Repeat": [
+        3,
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1899,
+      "en": "Eggs from villages around Nemyriv and from Trostianets are printed in colour in Kulzhynskyi’s catalogue of 1899, plates 14 to 21.",
+      "uk": "Писанки із сіл довкола Немирова та з Тростянця надруковано в кольорі в каталозі Кульжинського 1899 року, таблиці 14–21.",
+      "sources": [
+        "catalogue",
+        "nemyriv",
+        "trostianets"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "catalogue",
+      "kind": "Book",
+      "title": "Описание коллекции народных писанок",
+      "english": {
+        "title": "Description of a Collection of Folk Easter Eggs",
+        "author": "S. K. Kulzhynskyi"
+      },
+      "author": "С. К. Кульжинський",
+      "year": 1899,
+      "url": "https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208",
+      "supports": {
+        "en": "Podillia, colour plates 14 to 21. Page 208 of the file is plate 18",
+        "uk": "Поділля, кольорові таблиці 14–21. На сторінці 208 файлу таблиця 18"
+      }
+    },
+    {
+      "id": "nemyriv",
+      "kind": "Website",
+      "title": "Kulzhynskyi, Podillia colour plates 1",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Podillia/Kulzhynskyi_1.html",
+      "supports": {
+        "en": "Names of the eggs from the Nemyriv area, plate 15 nos. 4 and 16, plate 17 no. 13, plate 18 no. 11",
+        "uk": "Назви писанок із Немирівщини, таблиця 15 зразки 4 і 16, таблиця 17 зразок 13, таблиця 18 зразок 11"
+      }
+    },
+    {
+      "id": "trostianets",
+      "kind": "Website",
+      "title": "Kulzhynskyi, Podillia colour plates 2",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Podillia/Kulzhynskyi_2.html",
+      "supports": {
+        "en": "Names of the eggs from Trostianets, plate 20 nos. 1 and 14",
+        "uk": "Назви писанок із Тростянця, таблиця 20 зразки 1 і 14"
+      }
+    },
+    {
+      "id": "names",
+      "kind": "Article",
+      "title": "Місцеві назви традиційних подільських писанок як відображення духовної і матеріальної культури українців Поділля",
+      "english": {
+        "title": "Local names of traditional Podillia pysanky as a reflection of the culture of Ukrainians in Podillia",
+        "author": "Tetiana Pirus"
+      },
+      "author": "Тетяна Пірус",
+      "year": null,
+      "url": "https://dspace.vspu.edu.ua/server/api/core/bitstreams/b5d37f80-dedd-4516-85cf-64449820714e/content",
+      "supports": {
+        "en": "Old and new local names, the 770 eggs, what the names mean to the women",
+        "uk": "Давні й нові місцеві назви, 770 писанок, як жінки пояснюють візерунки"
+      }
+    },
+    {
+      "id": "old",
+      "kind": "Article",
+      "title": "Подільські писанки понад 100 років тому. Орнаменти та їхні назви",
+      "english": {
+        "title": "Podillia pysanky more than 100 years ago. Ornaments and their names",
+        "author": "Oksana Kosmina"
+      },
+      "author": "Оксана Косміна",
+      "year": 2023,
+      "url": "https://localhistory.org.ua/texts/kolonki/podilski-pisanki-ponad-100-rokiv-tomu-ornamenti-ta-yikhni-nazvi/",
+      "supports": {
+        "en": "Sunflower pot, fish, grapes, besahy with oak leaves, the expedition of 1924",
+        "uk": "Вазон із соняшником, рибки, виноград, бесаги з дубовим листям, експедиція 1924 року"
+      }
+    },
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+      "english": {
+        "title": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration",
+        "author": "Halyna Ivashkiv"
+      },
+      "author": "Галина Івашків",
+      "year": 2024,
+      "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf",
+      "supports": {
+        "en": "Order of the dyes and buckwheat yellow, p. 8 of the file. Besahy, p. 13. Combs and rakes, p. 22",
+        "uk": "Порядок фарб і жовта з гречки, сторінка 8 файлу. Бесаги, сторінка 13. Гребінці й граблі, сторінка 22"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Писанка",
+      "english": {
+        "title": "Pysanka"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading, how a pysanka is made",
+        "uk": "Для додаткового читання, як пишуть писанку"
+      }
+    }
+  ]
+}

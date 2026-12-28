@@ -64,12 +64,9 @@ internal sealed partial class PatternReader
             var key = root["key"].Key();
             if (key == "volyn-example" && folder != "_template") throw root["key"].Error("replace the template key");
             if (key != folder && folder != "_template") throw root["key"].Error($"must match folder '{folder}'");
-            foreach (var source in root["sources"].Items(2)) AddSource(source);
-            if (_sources.Values.Where(s => s.Kind != SourceKind.Wikipedia).Select(s => s.Url).Distinct().Count() < 2)
-                throw root["sources"].Error("supply at least two distinct sources besides Wikipedia");
             LocalizedText Fact(string name) => CitedText(root, name);
 
-            var evidence = Evidence(root["acceptance"]);
+            var evidence = Evidence(root["acceptance"], root["sources"]);
             var history = root["history"].Items(1).Select(Dated).ToArray();
             LocalizedText Story() => new(string.Join(' ', history.Select(f => f.Text.English)), string.Join(' ', history.Select(f => f.Text.Ukrainian)));
             if (root.Optional("terms") is { } terms)
@@ -188,18 +185,24 @@ internal sealed partial class PatternReader
 
     private PatternFact Dated(Field field) => new(field.Bilingual("year", "sources"), field.Optional("year")?.Int(-10000, DateTime.UtcNow.Year), Cite(field));
 
-    private PatternEvidence Evidence(Field f)
+    private PatternEvidence Evidence(Field f, Field sources)
     {
         var status = f["status"].Text();
-        if (status is not ("documented" or "modern")) throw f["status"].Error("choose documented for evidence before 1950 or modern");
+        if (status is not ("documented" or "recorded" or "modern"))
+            throw f["status"].Error("choose documented for use before 1950, recorded for later evidence or modern for a new design");
+        foreach (var source in sources.Items(1)) AddSource(source);
+        var minimum = status == "recorded" ? 1 : 2;
+        if (_sources.Values.Where(s => s.Kind != SourceKind.Wikipedia).Select(s => s.Url).Distinct().Count() < minimum)
+            throw sources.Error(minimum == 1 ? "supply at least one source besides Wikipedia"
+                : "supply at least two distinct sources besides Wikipedia");
+
         var material = f["object"].Text();
-        if (status != "modern" || material != "facades")
-            f["object"].OneOf("shirts", "rushnyky", "carpets", "runners", "kerchiefs", "belts", "cloth", "blankets",
-                "collars", "pottery", "wood", "metal", "eggs", "walls", "stoves", "paper");
+        if (!PatternEvidence.ObjectNames.ContainsKey(material))
+            throw f["object"].Error($"choose {string.Join(", ", PatternEvidence.ObjectNames.Keys)}");
+        if (!f["repeatable"].Boolean()) throw f["repeatable"].Error("the ornament must be repeatable");
         if (status == "modern")
         {
             f.Only("status", "object", "repeatable", "author", "year", "basis", "rights");
-            if (!f["repeatable"].Boolean()) throw f["repeatable"].Error("a modern ornament must be repeatable");
             return new(status, material, null, null)
             {
                 Author = CitedText(f, "author"),
@@ -210,14 +213,20 @@ internal sealed partial class PatternReader
         }
 
         f.Only("status", "object", "repeatable", "singleAuthor", "recentInvention", "earliest", "revival", "continuesHistoricalObjects", "_comment");
-        if (!f["repeatable"].Boolean() || f["singleAuthor"].Boolean() || f["recentInvention"].Boolean())
-            throw f.Error("requires repeatable ornament from a community tradition, excluding single artists and recent inventions");
+        if (f["singleAuthor"].Boolean()) throw f["singleAuthor"].Error("a community tradition cannot be the work of a single artist");
+        if (f["recentInvention"].Boolean()) throw f["recentInvention"].Error("recent inventions belong in the modern group");
         var earliest = Dated(f["earliest"]);
-        if (earliest.Year is null or 0 or >= 1950 || !earliest.Sources.Any(s =>
-            _sources[s].Kind is SourceKind.Museum or SourceKind.Article or SourceKind.Book))
-            throw f["earliest"].Error("cite a regional object, scholarly article or book documenting use before 1950");
+        if (earliest.Year is null or 0) throw f["earliest"]["year"].Error("give a non-zero year for the earliest evidence");
+        if (status == "documented")
+        {
+            if (earliest.Year >= 1950) throw f["earliest"]["year"].Error("documented use must predate 1950, otherwise choose recorded");
+            if (!earliest.Sources.Any(s => _sources[s].Kind is SourceKind.Museum or SourceKind.Article or SourceKind.Book))
+                throw f["earliest"]["sources"].Error("cite a regional object, scholarly article or book documenting use before 1950");
+        }
+        else if (!earliest.Sources.Any(s => _sources[s].Kind != SourceKind.Wikipedia))
+            throw f["earliest"]["sources"].Error("cite at least one account besides Wikipedia");
         if (f.Flag("revival") && !f["continuesHistoricalObjects"].Boolean())
-            throw f.Error("a revival must continue documented objects");
+            throw f["continuesHistoricalObjects"].Error("a revival must continue documented objects");
         return new(status, material, earliest, null);
     }
 
@@ -232,7 +241,7 @@ internal sealed partial class PatternReader
 
     private Motif ReadMotif(Field f, string id, PatternEvidence evidence)
     {
-        f.Only("$schema", "_comment", "term", "name", "unnamed", "description", "meaning", "figure", "sources",
+        f.Only("$schema", "_comment", "term", "name", "unnamed", "description", "meaning", "figure", "subject", "sources",
             "provenance", "drawing", "versions", "variants", "choices", "cutout", "flatSmall");
         var refs = Cite(f);
         var source = f["provenance"];
@@ -254,6 +263,10 @@ internal sealed partial class PatternReader
         var meaning = f.Optional("meaning")?.Bilingual();
         var figure = f["figure"].EnumValue<PatternFigure>();
         var label = name is null ? description : AddTerm(f, name, description);
-        return GeometryReader.Read(f, new(id, name, description, meaning, figure, provenance, refs), label);
+        var info = new PatternMotif(id, name, description, meaning, figure, provenance, refs)
+        {
+            Subject = f.Has("subject") ? Enum.Parse<MotifSubject>(f["subject"].OneOf(Enum.GetNames<MotifSubject>())) : null,
+        };
+        return GeometryReader.Read(f, info, label);
     }
 }

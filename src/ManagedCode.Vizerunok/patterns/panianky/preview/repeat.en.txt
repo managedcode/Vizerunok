@@ -1,0 +1,30 @@
+“Lviv” · Painted Christmas gingerbread
+Historical pattern · Kotelva, Poltava oblast
+The tradition was written down in 1953.
+
+Painted gingerbread was once baked in almost every part of Ukraine. Collectors gathered pieces on journeys in 1902–1919 and 1922–1927. A book shows one from the Chernihiv region dated 1924 and one from the Kyiv region dated 1927. On 1 January 1953 Shura Dryzhyruk of Kotelva wrote in her diary how they baked horses, ladies, roosters and moons. Shura coloured them, and a woman called Hrudchykha drew the patterns. Kotelva and Nova Vodolaha women born in 1925 and 1936 remembered getting such gingerbread as children. Some articles trace the custom to the 18th century, but they name no document. The custom of baking and giving this gingerbread was added to the national list of intangible cultural heritage as number 114.
+The dough is cut with handmade tin shapes and coloured with beet juice. After baking, a thin stream of icing is squeezed from a paper cone.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Pivnyky (roosters). Roosters turn one way and the other, with big flowers between them.
+Zavytushky (curls). A long icing curl runs across, with small flowers, scallops and dots in rows below it.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #a65e28, the main colours are #fffaf0 and #730d26, with #fbd25a for accents and #234a27 for outlines.
+Traditional palette · Beet juice colours the dough from pink to red, and the icing is white, yellow or green. We chose a dark beet red on the honey brown of baked dough.
+Colour check in five views passed. Minimum contrast 4.37∶1, minimum OKLab distance 0.110.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school panianky --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/
+https://np.pl.ua/2025/07/21/poltavski-panianky-u-natsionalnomu-pereliku-nematerialnoi-kulturnoi-spadshchyny/
+https://bit.ua/2021/12/ukrayinskyj-tradytsijnyj-pryanyk-panyanka/
+https://uartlib.org/pryanyky-yak-riznovyd-narodnoyi-skulptury/
+https://np.pl.ua/2019/12/na-poltavshchyni-zberehlas-tradytsiia-vypikaty-obriadove-rizdviane-pechyvo/
+https://www.okhtyrka.net/content/view/7572/236/
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%8F%D0%BD%D0%BA%D0%B8_(%D0%BF%D1%80%D1%8F%D0%BD%D0%B8%D0%BA%D0%B8)

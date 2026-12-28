@@ -1,0 +1,29 @@
+“Lviv” · Kobolchyn smoked pottery
+Historical pattern · Kobolchyn, Dnistrovskyi district, Chernivtsi oblast
+The tradition was written down in 1965.
+
+In the first third of the 20th century Kobolchyn had about 200 potters. That is every third house. The oldest dated smoked vessels with this ornament that we found are from the middle of the 20th century. They are kept in museums in Lviv and Opishnia. Older pieces may exist, but we have not found a date for them. The potter Ivan Honchar opened a pottery museum in the village. It holds about a thousand vessels. Kobolchyn pottery was added to the national list of intangible cultural heritage as number 88.
+The potter rubs lines on the dry clay with something smooth and rolls a toothed wheel over it. During firing the chimney is closed, so the smoke turns the clay black. The rubbed lines stay shiny.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+A net of twisted wire, like the one that holds a mended pot together. Every opening shows a burnished curl.
+Long lines fan out from the top and cross into a net below. Fir twigs stand in the gaps.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #1c1d20, the main colours are #b9bcc0 and #878b90, with #e9e7e2 for accents and #74787d for outlines.
+Traditional palette · Smoked clay ranges from deep black to metallic grey. The lines on it look silver or darker than the clay, depending on the light. We chose the shades for the screen.
+Colour check in five views passed. Minimum contrast 8.83∶1, minimum OKLab distance 0.132.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kobolchyn --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://ethnology.ich.md/wp-content/uploads/3.Motili_REC.Vol_.31.2022-3.pdf
+https://hj.chnu.edu.ua/hj/article/download/213/213/324
+https://bukcentre.cv.ua/index.php/tradytsiina-kultura/tradytsiini-remesla/5559-bessarabs-ke-goncharstvo-ta-samobutnya-tvorchist-ivana-gonchara.html
+https://www.ukrinform.ua/rubric-regions/3906914-sekreti-vipalu-cornodimlenoi-keramiki.html
+https://www.emkp.org/western-moldavian-romania-ukraine-pottery/
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf
+https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B1%D0%BE%D0%BB%D1%87%D0%B8%D0%BD

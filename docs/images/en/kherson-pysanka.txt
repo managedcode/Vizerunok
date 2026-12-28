@@ -1,0 +1,25 @@
+“Lviv” · Steppe pysanky of the old Kherson province
+Historical pattern · Villages of the former Yelysavethrad, Oleksandriia, Ananiv and Odesa counties: Blahodatne, Sofiivka, Katerynivka, Illinka
+
+Volodymyr Yastrebov, a teacher in Yelysavethrad, began to collect pysanky with his pupils. The town is now Kropyvnytskyi. The collection had 435 eggs. Yastrebov gave 59 of them to the museum in Lubny, together with painted pictures of 65 more. The eggs were described in Serhii Kulzhynskyi’s printed catalogue, with village names and folk names of the patterns. Serhii Yakovenko, an art teacher from Dolynska, made many of these eggs again after the old catalogue.
+Lines are drawn on the egg with melted wax, then the egg goes into dye. Wax keeps the colour below it. Green can be put on with a small brush.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Soiashnyk (sunflower). Long petals, red and yellow by turns, spread from a round middle with seeds. Egg no. 788 with this name comes from the village of Katerynivka in the former Ananiv county.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #19171a, the main colours are #f8f0dd and #c02b22, with #ecb02f for accents and #5e9a47 for outlines.
+Traditional palette · The ground is black or red. The figures are red, yellow and green with white outlines.
+Colour check in five views passed. Minimum contrast 15.52∶1, minimum OKLab distance 0.168.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kherson-pysanka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf
+https://dspace.kntu.kr.ua/items/2eefd3df-0d55-4502-83d7-0991f1c86282
+https://pysanky.info/Patterns/Kherson.html
+https://kokm.kr.ua/2023/12/14/%D0%B2%D1%96%D0%B4-%D0%BA%D0%BE%D0%BB%D0%B5%D0%BA%D1%86%D1%96%D1%97-%D0%B7-%D1%80%D0%B5%D0%B0%D0%BB%D0%BA%D0%B8-%D0%B4%D0%BE-%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%BE%D1%97-%D1%96%D0%BD%D1%81/
+https://www.encyclopediaofukraine.com/pages%5CE%5CA%5CEasteregg.htm
+https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%B5%D0%BA%D1%86%D1%96%D1%8F_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BE%D0%BA_%D0%9A%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B8_%D0%A1%D0%BA%D0%B0%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97

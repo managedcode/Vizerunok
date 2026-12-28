@@ -1,0 +1,28 @@
+“Lviv” · White-on-white shirts of Yakovenkove
+Historical pattern · Yakovenkove, former Zmiiv county, Kharkiv oblast
+
+Shirts Tk-244 and Tk-228 from Kharkiv governorate date from the 19th century. Rhombuses and openwork decorate them. The Yakovenkove shirt dates from the late 19th or early 20th century. It is sewn from six linen panels. By local account Yelyzaveta Prykhodko sewed and embroidered a similar shirt in Pryshyb, also in Zmiiv county. The museum gives the year 1906.
+The museum lists lyshtva, a straight satin stitch, kuriachyi brid and merezhka openwork. Cutwork leaves small windows in the cloth.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+A large flower with four see-through petals and four solid leaves. Rhombuses with offshoots stand at the corners.
+Broken lines with paired offshoots, as on the cuffs. A row of small loops runs beside them.
+Pierced rhombuses alternate with rhombuses filled with short white bars. Rows of dots run between them.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #8894a1, the main colours are #ffffff and #f0e0b4, with #36424f for accents and #36424f for outlines.
+Traditional palette · White linen or unbleached hemp thread, sometimes bluish grey. The raised pattern changes with the light.
+Colour check in five views passed. Minimum contrast 3.03∶1, minimum OKLab distance 0.091.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school yakovenkove --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
+https://museum.kh.ua/kolektsiia/tk-4620/
+https://museum.kh.ua/kolektsiia/tk-244/
+https://museum.kh.ua/kolektsiia/tk-228/
+https://museum.kh.ua/kolektsiia/tk-2605/
+https://museum.kh.ua/doslidzhennia/publikatsii/799/

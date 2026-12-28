@@ -1,0 +1,28 @@
+“Lviv” · Bench carpets of Eastern Podillia
+Historical pattern · Olhopil and Chechelnyk, Vinnytsia oblast
+
+Carpet T-233 is 440 cm long. At the top a woman treats soldiers to food, and the flowers around them are far bigger than the people. Carpet T-231 was woven in 1860–1870. Its strips go in pairs from the middle: peacocks on flowering stems, diamonds, pots. The weaver kept changing colours and shapes. This year is on the oldest dated carpet that Viktor Kosakivskyi found in Chechelnyk. Danylo Shcherbakivskyi found both museum carpets in Olhopil between 1910 and 1927. In the middle of the 20th century Solomiia Zhmurko of Chechelnyk wove a bench carpet 677 cm long and 56 cm wide, with twigs of roses on black.
+These are flat carpets without pile. They were woven row by row on a horizontal loom, from homemade woollen thread, some with hemp. Wide ones were sewn from two or three strips.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Bezkonechnyk (endless line). A wavy stem runs along a dark border. Red and light flowers hang on it in turn, with toothed leaves beside them.
+Toothed diamonds stand in columns, one inside another. The neighbouring column is shifted by half a step.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #e3c88d, the main colours are #a8322b and #231f29, with #828047 for accents and #3c6d6c for outlines.
+Lightness adjusted for visibility #7f7d44 → #828047, #4d7f7d → #3c6d6c.
+Traditional palette · The background is sandy or almost black. On it are red, olive, grey-blue and dark blue. The old carpets also have a faded lilac and a rosy tone, which we left out.
+Colour check in five views passed. Minimum contrast 3.66∶1, minimum OKLab distance 0.085.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school podil-zalavnyk --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%9E%D0%BB%D1%8C%D0%B3%D0%BE%D0%BF%D1%96%D0%BB%D1%8C_(%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%B0_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C)
+https://kyiv.ua.museum-digital.org/object/12846
+https://kyiv.ua.museum-digital.org/object/12845
+https://esu.com.ua/article-6261
+https://dspace.vspu.edu.ua/items/cdb3b5ba-6878-4021-aa97-d1698d0793ab
+https://museum.vinnytsia.ua/exhibitions/2016/vinnytsia-carpets

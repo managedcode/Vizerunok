@@ -1,0 +1,26 @@
+“Lviv” · Shirts from Tsvitne
+Historical pattern · Tsvitne, Oleksandrivka community, Kirovohrad oblast
+
+The oldest shirt of the Baba Yelka ethnolab comes from Tsvitne. It belonged to a woman born in 1880, and its hem is dated to the end of the 19th century. The shirt is made of two parts, an old hem and a cotton top with berries. When the berries were embroidered is unknown. Olena Svoroba, born in 1880, sewed and embroidered a shirt in Tsvitne. She altered it several times but never touched the old hem. Her granddaughter Raisa Kosenko kept it. Tsvitne used to belong to the Chyhyryn district. A shirt from that district, made around 1901–1915, has red and black embroidery above and a wide white band on the hem. Designer Daria Halko drew a pattern of the Tsvitne shirt so that people could embroider it again.
+Small cross-stitch, gathers and little stitched teeth. The hem is cutwork.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Bunches of grapes made of red and black berries hang under a carved leaf. Thin tendrils curl between them.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #f8f2e4, the main colours are #a3140d and #1f1b20, with #a0721c for accents and #1f1b20 for outlines.
+Traditional palette · Shirts of the region most often join red with black or grey with black. The thread on the Tsvitne shirt was probably soaked in linseed oil and baked in a loaf to turn it yellow. The sources do not name the colour of the berries, so the red is our choice.
+Colour check in five views passed. Minimum contrast 6.04∶1, minimum OKLab distance 0.156.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school tsvitne --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A6%D0%B2%D1%96%D1%82%D0%BD%D0%B5
+https://dostyp.com.ua/novini/tradicijni-vishiti-sorochki-kirovogradshini-istoriya-ta-elementi/
+https://dostyp.com.ua/novini/ryasuvannya-zubcyuvannya-ta-vishivka-po-brizhah-u-kropivnickomu-prezentuvali-tradicijni-sorochki-foto/
+https://persha.kr.ua/zhittya/showbiz/235308-baba-yelka-prezentuvala-shemu-vyshyvky-starodavnoyi-sorochky-z-kirovogradshhyny/
+https://www.kypur.net/komanda-baby-yeliky-vydala-zbirku-zi-shemamy-vyshytyh-sorochok-kirovogradshhyny/
+https://vskrynia.com.ua/collection/sorkvs00295/
+https://kyiv.ua.museum-digital.org/object/3092

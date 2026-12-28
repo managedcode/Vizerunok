@@ -1,0 +1,247 @@
+{
+  "key": "sokal-shirt",
+  "lat": 50.48333,
+  "lon": 24.28333,
+  "pen": "stitch",
+  "schemes": [
+    "Bands",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "pryimak"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#fffaf2",
+      "main": "#1d1a1c",
+      "second": "#1d1a1c",
+      "accent": "#1d1a1c",
+      "line": "#1d1a1c"
+    },
+    {
+      "ground": "#fffaf2",
+      "main": "#1d1a1c",
+      "second": "#8f1322",
+      "accent": "#d99a1e",
+      "line": "#1d1a1c"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1906,
+      "en": "The National Museum in Lviv keeps a shirt from Byshiv, embroidered in 1906 by Hanna Tomashivska.",
+      "uk": "Національний музей у Львові зберігає сорочку з Бишева, вишиту 1906 року руками Ганни Томашівської.",
+      "sources": [
+        "pryimak"
+      ]
+    }
+  },
+  "title": {
+    "en": "Black embroidery on Sokal shirts",
+    "uk": "Чорна сокальська вишивка на сорочках",
+    "sources": [
+      "pryimak",
+      "zaxid"
+    ]
+  },
+  "label": {
+    "en": "Sokal shirt",
+    "uk": "Сокальська сорочка",
+    "sources": [
+      "pryimak"
+    ]
+  },
+  "region": {
+    "en": "Sokal area",
+    "uk": "Сокальщина",
+    "sources": [
+      "pryimak",
+      "wiki"
+    ]
+  },
+  "oblast": {
+    "en": "Lviv",
+    "uk": "Львівська",
+    "sources": [
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Sokal and nearby villages: Byshiv, Potorytsia, Skomorokhy",
+    "uk": "Сокаль і навколишні села: Бишів, Поториця, Скоморохи",
+    "sources": [
+      "pryimak"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "pryimak"
+    ]
+  },
+  "description": {
+    "en": "Black flowers, wheat and berries lie on white cloth, light as lace. The pattern is mirrored on both sides of the seam.",
+    "uk": "Чорні квіти, колосся й ягоди лежать на білому полотні, легкі, мов мереживо. По обидва боки від шва взір повторюється, як у дзеркалі.",
+    "sources": [
+      "pryimak"
+    ]
+  },
+  "technique": {
+    "en": "Most of it is cross-stitch, with fine lines in backstitch.",
+    "uk": "Шили переважно хрестиком, тонкі лінії — стебнівкою.",
+    "sources": [
+      "pryimak"
+    ]
+  },
+  "usage": {
+    "en": "Embroidery covered the shoulders, sleeves, collar and cuffs. Linen shirts were kept for feast days, hemp ones were for weekdays. Girls made a wedding shirt for themselves and one for the groom.",
+    "uk": "Вишивка прикрашала плечі, рукави, комір і манжети. Лляні сорочки берегли на свято, а конопляні носили в будень. Дівчата готували весільну сорочку собі й нареченому.",
+    "sources": [
+      "pryimak"
+    ]
+  },
+  "colors": {
+    "en": "Most often black alone. Some villages added red, and more colours came after the First World War.",
+    "uk": "Найчастіше шили лише чорним. У деяких селах додавали червоний, а після Першої світової війни прийшли й інші барви.",
+    "sources": [
+      "pryimak"
+    ]
+  },
+  "history": [
+    {
+      "year": 1900,
+      "en": "Flower garlands called “vinochky” appeared on shirts at the turn of the 20th century.",
+      "uk": "На межі ХІХ і ХХ століть на сорочках з’явилися квіткові «віночки».",
+      "sources": [
+        "pryimak"
+      ]
+    },
+    {
+      "year": 1915,
+      "en": "The collection of Olha Bachynska holds patterns drawn from the shirts of Galician refugees in Vienna. Sokal ones were shown there at an exhibition in 1915.",
+      "uk": "У колекції Ольги Бачинської є взори, змальовані із сорочок галицьких біженців у Відні. На віденській виставці 1915 року були й сокальські.",
+      "sources": [
+        "bachynska"
+      ]
+    },
+    {
+      "year": 1915,
+      "en": "Another shirt from Sokal district is dated to about 1901–1915. It is embroidered in black with crosses and flowers.",
+      "uk": "Приблизно 1901–1915 роками датовано ще одну сорочку із Сокальського району. Вона вишита чорним, із хрестами та квітами.",
+      "sources": [
+        "skrynia"
+      ]
+    },
+    {
+      "year": 2025,
+      "en": "The Sokal shirt joined Ukraine’s national list of intangible cultural heritage.",
+      "uk": "Сокальську сорочку внесли до національного переліку нематеріальної культурної спадщини.",
+      "sources": [
+        "vikna"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Сокаль",
+      "english": {
+        "title": "Sokal"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "pryimak",
+      "kind": "Article",
+      "title": "Особливості традиційної сорочки Сокальщини кінця ХІХ — початку ХХ ст.",
+      "english": {
+        "title": "Features of the traditional shirt of the Sokal area, late 19th to early 20th century",
+        "author": "Khrystyna Pryimak"
+      },
+      "author": "Христина Приймак",
+      "year": 2014,
+      "url": "https://nz.lviv.ua/archiv/2014-5/30.pdf",
+      "supports": {
+        "en": "The 1906 shirt, motifs by village, stitches, feast days and weekdays",
+        "uk": "Сорочка 1906 року, мотиви за селами, шви, свято й будень"
+      }
+    },
+    {
+      "id": "skrynia",
+      "kind": "Website",
+      "title": "Сорочка жіноча КВС0755",
+      "english": {
+        "title": "Woman’s shirt KVS0755"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://kyiv.ua.museum-digital.org/object/2546",
+      "supports": {
+        "en": "Record of the private collection “Vidkryta Skrynia”: black embroidery, about 1901–1915",
+        "uk": "Запис приватної колекції «Відкрита скриня»: чорна вишивка, близько 1901–1915 років"
+      }
+    },
+    {
+      "id": "zaxid",
+      "kind": "News",
+      "title": "Українські вишиванки: орнаменти, символи і особливості за регіонами",
+      "english": {
+        "title": "Ukrainian embroidered shirts: ornaments, symbols and features by region",
+        "author": "Orysia Shyian"
+      },
+      "author": "Орися Шиян",
+      "year": 2023,
+      "url": "https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641",
+      "supports": {
+        "en": "Black cross-stitch and delicate branches",
+        "uk": "Чорний хрестик і тонкі гілки"
+      }
+    },
+    {
+      "id": "bachynska",
+      "kind": "News",
+      "title": "Орнаменти вишивки Галичини XIX-XX ст: колекція Ольги Бачинської",
+      "english": {
+        "title": "Embroidery patterns of Galicia, 19th to 20th century: the collection of Olha Bachynska",
+        "author": "Iryna Kovalenko"
+      },
+      "author": "Ірина Коваленко",
+      "year": 2024,
+      "url": "https://zaxid.net/vishivka_galichini_xix_xx_st_z_kolektsiyi_olgi_bachinskoyi_foto_n1585528",
+      "supports": {
+        "en": "Patterns of refugees and the Vienna exhibition of 1915",
+        "uk": "Взори біженців і віденська виставка 1915 року"
+      }
+    },
+    {
+      "id": "vikna",
+      "kind": "News",
+      "title": "Вишита історія Львівщини: сокальська сорочка визнана культурною спадщиною України",
+      "english": {
+        "title": "The Sokal shirt recognised as cultural heritage of Ukraine",
+        "author": "Iryna Tanasiichuk"
+      },
+      "author": "Ірина Танасійчук",
+      "year": 2025,
+      "url": "https://vikna.tv/styl-zhyttya/podorozhi/sokalska-sorochka-uvijshla-v-naczionalnyj-perelik-nematerialnoyi-spadshhyny-ukrayiny/",
+      "supports": {
+        "en": "Listing as national heritage",
+        "uk": "Внесення до національного переліку"
+      }
+    }
+  ]
+}

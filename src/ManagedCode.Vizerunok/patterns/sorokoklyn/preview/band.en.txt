@@ -1,0 +1,30 @@
+“Lviv” · The “forty wedges” pysanka
+Historical pattern · Former Poltava governorate. The museum record names no village
+
+An egg from the villages around Nemyriv is called “Sorok klynciw”, forty wedges, in Kulzhynskyi’s catalogue. The name says forty, but there are usually 48 triangles. Some eggs have fewer or more. Eggs with wedges were most common in Opillia, the Boiko land, Podillia, Volyn and Sloboda Ukraine. Wedges with stripes or dots are often read as a sown field. Forty also brings to mind the days of Lent or the forty martyrs.
+White lines are drawn first with melted wax and divide the egg into wedges. Then the egg goes into dyes from light to dark, and new wax lines are added in between.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+Pointed ovals made of eight wedges with thin stripes, red at the tips and green at the sides. Small twigs stand between them.
+Klynchasta ruzha (star of wedges). The wedges gather into a star with eight points. Inside are stripes and dots, in the points a net and stripes. Green fir twigs grow between them.
+Klyntsi (wedges). Rows of wedges with a fine net, yellow in one row and white in the next. Short stripes, teeth and dots fill the gaps.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #3a1c12, the main colours are #fbf1d8 and #e6a92f, with #b23a22 for accents and #7f9c3c for outlines.
+Traditional palette · The Poltava egg has green and red striped wedges with white lines. Others are drawn in white or yellow on black, brown or dark red.
+Colour check in five views passed. Minimum contrast 13.50∶1, minimum OKLab distance 0.191.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school sorokoklyn --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://pkm.poltava.ua/uk/collection/view/1412
+https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208
+https://pysanky.info/Podillia/Kulzhynskyi_1.html
+https://nz.lviv.ua/archiv/2024-5/24.pdf#page=21
+https://pysanky.info/Sorokoklyn/40_Triangles.html
+https://dovkola.media/heohrafiia-ukrainskoi-pysanky/
+https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0

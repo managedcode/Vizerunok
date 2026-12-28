@@ -1,0 +1,27 @@
+“Lviv” · Woven belts of Poltava oblast
+Historical pattern · Ryhy near Lokhvytsia, Poltava oblast
+
+In the late 19th century Uliana Makovska from Rudka wove a belt with eight-petal flowers at the ends and stepped triangles in the middle. Yevdokiia Yevdoshenko from the Pyriatyn area wove a belt with crosses between coloured stripes. Her daughter Hanna Bybyk gave it to the museum. In the early 20th century the weaver M. O. Tsymbal made a belt in Ryhy. It is 356 cm long and only 4.5 cm wide. Grape leaves and berries in fours run along its ends. The Pereiaslav reserve keeps more than 400 belts from different parts of Ukraine.
+Belts were woven at home without a big loom: on small boards, on a thread or on a little reed. The bright pattern is wool. The ends were finished with fringe or tassels.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Viunchyk (little vine). A green vine carries grape leaves of different colours and berries in fours. Next to it is the calm middle of the belt with cross stripes.
+Khrest (cross). Stepped crosses stand one above another, with thin coloured stripes between them.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #2b1d18, the main colours are #d85033 and #efe4ca, with #375926 for accents and #d89c3b for outlines.
+Lightness adjusted for visibility #c63f22 → #d85033, #5b7f4a → #375926.
+Traditional palette · The belt from Ryhy has dark brown, yellow, white, blue, red, green and orange wool. We took five of these colours and left out the pink.
+Colour check in five views passed. Minimum contrast 3.07∶1, minimum OKLab distance 0.086.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school ryhy-kraika --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B3%D0%B8_(%D0%9B%D0%BE%D1%85%D0%B2%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)
+https://torba.infoua.net/files/Perejaslavika_v12-14_2017.pdf#page=246
+https://vskrynia.com.ua/collection/poykvs00542/
+https://vskrynia.com.ua/collection/poykvs00548/
+https://museum.mincult.gov.ua/collections/krayka-55422

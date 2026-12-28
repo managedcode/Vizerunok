@@ -1,27 +1,33 @@
-“Lviv” · Samchykivka, new drawing
-Modern pattern · Samchyky village, Khmelnytskyi oblast
-Designed by Vizerunok in 2026.
-Inspiration — Grows from Samchykivka, the wall painting of Samchyky village. Oleksandr Pazhymskyi began collecting its motifs in the 1960s and later taught them at an art school.
+“Lviv” · Samchykivka painting
+Historical pattern · Samchyky, Khmelnytskyi oblast
+The tradition was written down in 1969.
 
-In the 1960s Oleksandr Pazhymskyi searched the villages of his district for painted stoves, chests and walls. The old painted house in Samchyky was already whitewashed. The age of the older painting is not established. Researchers describe today’s Samchykivka as a young school. Samchykivka painting entered Ukraine’s national list of intangible heritage. Vizerunok drew these five motifs.
-Flat colour without dark outlines. Petals lie in layers, with fine strokes, veins and dots on top.
+The painting is thought to have taken shape in the late 19th or early 20th century. We have not found a dated house or drawing from that time. Painted houses could still be seen in Samchyky in the 1950s. Then the custom almost died out. In the 1960s Oleksandr Pazhymskyi and other enthusiasts found a few painted houses in Severyny and Samchyky and a painted chest. They rebuilt the painting from these examples. A children’s art school opened in Samchyky, where the painting is taught. Ten houses, the school and the bus stops of the village were painted. Samchykivka painting was added to the national list of intangible cultural heritage as number 13.
+Large toothed shapes that look a little like tapestry. The paint is laid flat, without soft changes of colour inside a stroke. Petals lie in layers, with fine lines, veins and dots on top.
 
 You chose the school. The name determines the details of the design.
-The design takes the form of a single square.
-Endless wave. A blue wave with a yellow core, a red flower in every bend and clusters of berries.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Endless wave. A blue wave with a yellow core, a red flower in every bend, clusters of berries and small blue flowers.
 
-The style is abstract, with roundness 0 and calm 0. The palette is the designer’s own.
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
 On #fdf8ec, the main colours are #bf2620 and #1d3f7d, with #e8ae30 for accents and #4c9560 for outlines.
-Designer’s palette · Red, blue, yellow and green on white are the main colours of the painting. We made them calmer and the white warmer.
+Traditional palette · Yellow, green, blue and red are the main colours. Violet, brown and black are added sparingly. The ground is mostly white. We took slightly calmer shades.
 Colour check in five views passed. Minimum contrast 4.78∶1, minimum OKLab distance 0.090.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --school samchykivka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources
-https://life.pravda.com.ua/culture/2017/07/27/225543/
 https://dspace.vspu.edu.ua/bitstreams/abffad20-c3cc-4c1b-a764-e0625f1a571c/download
+https://rukotvory.art/info/samchykivskyj-rozpys-tradycija-jaku-treba-zberehty/
+https://www.ukrainer.net/samchykivskyy-rozpys/
+https://naub.oa.edu.ua/2014/pohodzhennya-samchykivskoho-rozpysu-joho-suchasnyj-stan-ta-symvolika/
+https://nibu.kyiv.ua/exhibitions/709/
+https://authenticukraine.com.ua/en/blog/tradicia-dekorativnogo-rozpisu-sela-samciki
+https://er.knutd.edu.ua/bitstream/123456789/11200/1/NRMSE2018_V1_P107-108.pdf
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf#page=5
+https://esu.com.ua/article-883986
+https://life.pravda.com.ua/culture/2017/07/27/225543/
 https://www.ukrinform.ua/rubric-tourism/2599174-levi-i-kviti-samcikiv.html
-https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D0%B8
 https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81.jpg
 https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81

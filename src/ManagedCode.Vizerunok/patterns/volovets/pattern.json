@@ -1,0 +1,219 @@
+{
+  "key": "volovets",
+  "lat": 48.77,
+  "lon": 23.1,
+  "pen": "stitch",
+  "schemes": [
+    "Bands",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "article"
+  ],
+  "layout": {
+    "central": [
+      0,
+      3
+    ]
+  },
+  "palettes": [
+    {
+      "ground": "#f8f1e1",
+      "main": "#a8262c",
+      "second": "#24457c",
+      "accent": "#a8262c",
+      "line": "#24457c"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1925,
+      "en": "Many samples from Nyzhni Vorota in the Uzhhorod open-air museum date from the late 19th or early 20th century. Their red and blue pair points to that time.",
+      "uk": "Чимало взірців із Нижніх Воріт в Ужгородському музеї просто неба датовано кінцем ХІХ – початком ХХ століття. На цей час указує пара червоного й синього.",
+      "sources": [
+        "article"
+      ]
+    }
+  },
+  "title": {
+    "en": "Embroidery of the Volovets Boikos",
+    "uk": "Вишивка воловецьких бойків",
+    "sources": [
+      "article"
+    ]
+  },
+  "label": {
+    "en": "Volovets area",
+    "uk": "Воловеччина",
+    "sources": [
+      "article"
+    ]
+  },
+  "region": {
+    "en": "Boikivshchyna in Zakarpattia",
+    "uk": "Закарпатська Бойківщина",
+    "sources": [
+      "article"
+    ]
+  },
+  "oblast": {
+    "en": "Zakarpattia",
+    "uk": "Закарпатська",
+    "sources": [
+      "article"
+    ]
+  },
+  "place": {
+    "en": "Nyzhni Vorota, Volovets area, Zakarpattia oblast",
+    "uk": "Нижні Ворота, Воловеччина, Закарпатська область",
+    "sources": [
+      "article"
+    ]
+  },
+  "craft": {
+    "en": "Counted embroidery, partly over pleats",
+    "uk": "Лічильна вишивка, зокрема по збірках",
+    "sources": [
+      "article",
+      "shirt"
+    ]
+  },
+  "description": {
+    "en": "Red and blue rows on white linen with plenty of air. A wide middle strip holds rhombuses, rosettes or a broken line, and two narrow strips frame it.",
+    "uk": "Червоно-сині ряди на білому полотні, де багато вільного тла. Посередині широка смуга з ромбами, розетами чи ламаною лінією, по боках дві вузькі.",
+    "sources": [
+      "article"
+    ]
+  },
+  "technique": {
+    "en": "Nyz was called protyhano and cross-stitch na zyrniata. Pleats on the chest were worked with two needles at once, a thick thread to hold them and a thin one for the pattern.",
+    "uk": "Низину тут звали «протігано», а хрестик — «на зирнята». Збірки на грудях шили двома голками відразу: груба нитка тримала складки, тонка робила візерунок.",
+    "sources": [
+      "article"
+    ]
+  },
+  "usage": {
+    "en": "Festive shirts were always embroidered, everyday ones modestly or not at all. Girls’ and wedding shirts were the richest.",
+    "uk": "Святкові сорочки вишивали обов’язково, буденні — скромно або й зовсім ні. Найпишнішими були дівочі та весільні.",
+    "sources": [
+      "article"
+    ]
+  },
+  "colors": {
+    "en": "Red and blue on white. In the 19th century black with red or red alone was also used. Many colours came later.",
+    "uk": "Червоний і синій на білому. У ХІХ столітті шили також чорним із червоним або самим червоним. Багатобарвність прийшла згодом.",
+    "sources": [
+      "article"
+    ]
+  },
+  "history": [
+    {
+      "year": 1925,
+      "en": "Maria Hrytsak collected shirt samples in Nyzhni Vorota. Many of them date from the late 19th or early 20th century.",
+      "uk": "Марія Грицак зібрала взірці сорочок у Нижніх Воротах. Багато з них походить із кінця ХІХ – початку ХХ століття.",
+      "sources": [
+        "article"
+      ]
+    },
+    {
+      "year": 1939,
+      "en": "In the 1920s and 1930s young women embroidered flowers, stems and trefoils with coloured cotton.",
+      "uk": "У 1920–1930-х роках молоді жінки вишивали квіти, стебла й трилисники різнобарвною бавовною.",
+      "sources": [
+        "article"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Now and then doves on a flowering branch were embroidered in Nyzhni Vorota, Verkhni Vorota, Kotelnytsia, Tyshiv, Lazy and Skotarske.",
+      "uk": "Зрідка вишивали й голубів на квітучій гілці: у Нижніх і Верхніх Воротах, Котельниці, Тишові, Лазах і Скотарському.",
+      "sources": [
+        "article"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Українська вишивка",
+      "english": {
+        "title": "Ukrainian embroidery"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "article",
+      "kind": "Article",
+      "title": "Орнаментальні мотиви народної одягової вишивки Закарпаття кінця ХІХ – першої половини ХХ ст.",
+      "english": {
+        "title": "Ornamental motifs of folk clothing embroidery in Transcarpathia, late 19th to first half of the 20th century",
+        "author": "Tetiana Solohub-Kotsan"
+      },
+      "author": "Тетяна Сологуб-Коцан",
+      "year": 2019,
+      "url": "https://dspace.uzhnu.edu.ua/handle/lib/28606",
+      "supports": {
+        "en": "Study of the museum samples from Nyzhni Vorota: motifs, local names, stitches, colours, festive and wedding shirts, pages 180–181 and figures 1–3",
+        "uk": "Дослідження музейних взірців із Нижніх Воріт: мотиви, місцеві назви, шви, кольори, святкові й весільні сорочки, сторінки 180–181 та рисунки 1–3"
+      }
+    },
+    {
+      "id": "roots",
+      "kind": "Website",
+      "title": "Коріння: історичне вбрання Закарпаття в образах сучасних жінок",
+      "english": {
+        "title": "Roots: historical dress of Transcarpathia on women of today",
+        "author": "Rosana Tuzhanska"
+      },
+      "author": "Росана Тужанська",
+      "year": 2019,
+      "url": "https://varosh.com.ua/projects/korinnya-istorychne-vbrannya-zakarpattya-v-obrazah-suchasnyh-zhinok/",
+      "supports": {
+        "en": "Volovets shoulder band: four-petal flowers, a square with a diagonal cross, strips of “feathers”",
+        "uk": "Воловецький наплічник: чотирипелюсткові квіти, квадрат зі скісним хрестом, смужки «пірок»"
+      }
+    },
+    {
+      "id": "region",
+      "kind": "Website",
+      "title": "Закарпатська вишивка",
+      "english": {
+        "title": "Transcarpathian embroidery"
+      },
+      "author": null,
+      "year": 2022,
+      "url": "https://visit-uzhhorod.itc.gov.ua/2022/11/23/strong-zakarpatska-vyshyvka-strong/",
+      "supports": {
+        "en": "Volovets shirts in red and blue with wide rows of four-petal flowers",
+        "uk": "Воловецькі сорочки червоним і синім із широкими рядами чотирипелюсткових квітів"
+      }
+    },
+    {
+      "id": "shirt",
+      "kind": "Museum",
+      "title": "Музей Івана Гончара · КН-26507",
+      "english": {
+        "title": "Ivan Honchar Museum · KN-26507"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/4148",
+      "supports": {
+        "en": "Boiko shirt from Zakarpattia, first half of the 20th century: cross-stitch, nyz, embroidery over gathers",
+        "uk": "Бойківська сорочка із Закарпаття, перша половина ХХ століття: хрестик, низь, вишивка по рясах"
+      }
+    }
+  ]
+}

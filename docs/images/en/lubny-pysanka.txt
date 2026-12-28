@@ -1,0 +1,27 @@
+“Lviv” · Pysanky of the Lubny area
+Historical pattern · Villages of the former Lubny county: Berezotocha, Dukhove, Nyzhnii Bulatets, Tarandyntsi
+
+Kateryna Skarzhynska got her first 23 pysanky in Lubny. Ten years later her collection had 2,123 of them. The museum in Poltava dates an egg with magpies from Berezotocha to this year. A deacon of the village church gave it to Skarzhynska’s museum. Serhii Kulzhynskyi of the Lubny museum printed a book about these eggs. It names the villages and the folk names of the patterns. Skarzhynska gave the collection to the museum in Poltava. Some of the eggs are still kept there.
+The lines are drawn on the egg with melted wax, then the egg goes into dye. Wax keeps the colour below it. Museum records of these eggs name the same way of work.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Sosonka (horsetail). Tall twigs with thin needles stand between belts that look like ladders. One twig points up, the next one down. Eggs with this name, nos. 470 and 488, come from Nyzhnii Bulatets.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #3a2015, the main colours are #fbf0d6 and #dfa236, with #b8371f for accents and #7d9a44 for outlines.
+Traditional palette · Dark brown with red, yellow and white, as on the magpie egg. Green is also common on Poltava pysanky.
+Colour check in five views passed. Minimum contrast 13.04∶1, minimum OKLab distance 0.109.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school lubny-pysanka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf
+https://pysanky.info/Poltava/Kulzhynsky_Plates_1.html
+http://pkm.poltava.ua/ua/3867-pisanki-z-poltavshchini.html
+https://poltava.ua.museum-digital.org/object/52808
+https://poltava.ua.museum-digital.org/object/52805
+https://poltava.ua.museum-digital.org/collection/753
+https://zmist.pl.ua/publications/tradycziyi-pysankarstva-yaki-zberegly-na-poltavshhyni
+https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%B5%D0%BA%D1%86%D1%96%D1%8F_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BE%D0%BA_%D0%9A%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B8_%D0%A1%D0%BA%D0%B0%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97

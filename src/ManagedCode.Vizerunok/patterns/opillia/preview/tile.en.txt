@@ -1,0 +1,25 @@
+“Lviv” · The embroidered shirt of Opillia
+Historical pattern · Around Rohatyn and Halych: Rohatyn, Dubivtsi, Koniushky, Demeshkivtsi
+
+Until the late 19th century Opillia shirts were embroidered white on white. Then coloured thread arrived. A tablecloth from Dubivtsi, a towel from Koniushky and a shirt from the Rohatyn area survive from the early 20th century. In the 1920s and 1930s the embroidery grew bright and many-coloured.
+Women worked in cross-stitch and nyzynka (a counted stitch), and also in surface and satin stitch.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Tablytsia square. Squares in toothed frames alternate like a chequerboard, each holding a star or a flower.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fffaf2, the main colours are #8c1427 and #1d181b, with #efaa24 for accents and #327646 for outlines.
+Lightness adjusted for visibility #2c7040 → #327646.
+Traditional palette · In Dubivtsi women combined black, cherry red, green and yellow.
+Colour check in five views passed. Minimum contrast 7.89∶1, minimum OKLab distance 0.085.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school opillia --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%96%D0%BB%D0%BB%D1%8F
+https://fpn.cnu.edu.ua/wp-content/uploads/sites/5/2017/12/2016/26.00.01/dis_Losuk.pdf
+https://nz.lviv.ua/archiv/2016-1/9.pdf
+https://nz.lviv.ua/archiv/2017-6/13.pdf

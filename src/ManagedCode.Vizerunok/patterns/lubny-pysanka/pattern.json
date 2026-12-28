@@ -1,0 +1,308 @@
+{
+  "key": "lubny-pysanka",
+  "title": {
+    "en": "Pysanky of the Lubny area",
+    "uk": "Писанки Лубенщини",
+    "sources": [
+      "catalogue",
+      "magpies"
+    ]
+  },
+  "label": {
+    "en": "Lubny eggs",
+    "uk": "Лубенські писанки",
+    "sources": [
+      "catalogue",
+      "magpies"
+    ]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": [
+      "catalogue",
+      "magpies"
+    ]
+  },
+  "region": {
+    "en": "Lubny area, Poltava region",
+    "uk": "Лубенщина, Полтавщина",
+    "sources": [
+      "catalogue",
+      "plates"
+    ]
+  },
+  "oblast": {
+    "en": "Poltava",
+    "uk": "Полтавська",
+    "sources": [
+      "catalogue",
+      "plates"
+    ]
+  },
+  "place": {
+    "en": "Villages of the former Lubny county: Berezotocha, Dukhove, Nyzhnii Bulatets, Tarandyntsi",
+    "uk": "Села колишнього Лубенського повіту: Березоточа, Духове, Нижній Булатець, Тарандинці",
+    "sources": [
+      "plates",
+      "magpies",
+      "haidukova"
+    ]
+  },
+  "lat": 50.02,
+  "lon": 32.99,
+  "description": {
+    "en": "Magpies with long white tails, spiders, hops and horsetail twigs. Thin wax lines run between them and never seem to end.",
+    "uk": "Сороки з довгими білими хвостами, павучки, хміль і гілочки сосонки. Поміж ними в’ються тонкі воскові лінії, яким нема кінця.",
+    "sources": [
+      "plates",
+      "magpies",
+      "hops"
+    ]
+  },
+  "history": [
+    {
+      "year": 1888,
+      "en": "Kateryna Skarzhynska got her first 23 pysanky in Lubny. Ten years later her collection had 2,123 of them.",
+      "uk": "Катерина Скаржинська придбала в Лубнах перші 23 писанки. Через десять років у її збірці було вже 2123.",
+      "sources": [
+        "custom"
+      ]
+    },
+    {
+      "year": 1890,
+      "en": "The museum in Poltava dates an egg with magpies from Berezotocha to this year. A deacon of the village church gave it to Skarzhynska’s museum.",
+      "uk": "Цим роком полтавський музей датує писанку із сороками з Березоточі. Її передав до музею Скаржинської диякон сільської церкви.",
+      "sources": [
+        "magpies"
+      ]
+    },
+    {
+      "year": 1899,
+      "en": "Serhii Kulzhynskyi of the Lubny museum printed a book about these eggs. It names the villages and the folk names of the patterns.",
+      "uk": "Сергій Кульжинський із лубенського музею видав книгу про ці писанки. У ній записано села та народні назви візерунків.",
+      "sources": [
+        "catalogue",
+        "plates"
+      ]
+    },
+    {
+      "year": 1906,
+      "en": "Skarzhynska gave the collection to the museum in Poltava. Some of the eggs are still kept there.",
+      "uk": "Скаржинська передала збірку полтавському музеєві. Частина тих писанок зберігається там і досі.",
+      "sources": [
+        "collection",
+        "hops"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The lines are drawn on the egg with melted wax, then the egg goes into dye. Wax keeps the colour below it. Museum records of these eggs name the same way of work.",
+    "uk": "Лінії пишуть на яйці розтопленим воском, потім занурюють його у фарбу. Віск береже колір під собою. Цей самий спосіб названо і в музейних записах про лубенські писанки.",
+    "sources": [
+      "haidukova",
+      "hops",
+      "wiki"
+    ]
+  },
+  "usage": {
+    "en": "Some eggs have one large figure on each side. Others are divided into belts, and the pattern runs round the egg.",
+    "uk": "На одних писанках є по великій фігурі з кожного боку. Інші поділено на пояси, і візерунок іде довкола яйця.",
+    "sources": [
+      "haidukova",
+      "plates"
+    ]
+  },
+  "colors": {
+    "en": "Dark brown with red, yellow and white, as on the magpie egg. Green is also common on Poltava pysanky.",
+    "uk": "Темно-коричневий із червоним, жовтим і білим, як на писанці із сороками. На полтавських писанках часто є ще зелений.",
+    "sources": [
+      "magpies",
+      "custom"
+    ]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#2b1811",
+      "main": "#fbf0d6",
+      "second": "#e6a62c",
+      "accent": "#b5311f",
+      "line": "#6f8f38"
+    },
+    {
+      "ground": "#3a2015",
+      "main": "#fbf0d6",
+      "second": "#dfa236",
+      "accent": "#b8371f",
+      "line": "#7d9a44"
+    }
+  ],
+  "schemeSources": [
+    "haidukova",
+    "plates"
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0
+      ],
+      "Bands": [
+        1,
+        2,
+        5
+      ],
+      "Repeat": [
+        3,
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1890,
+      "en": "The museum in Poltava dates the egg with magpies from Berezotocha to 1890. In the printed catalogue of 1899 magpies from the same village are no. 363.",
+      "uk": "Писанку із сороками з Березоточі полтавський музей датує 1890 роком. У друкованому каталозі 1899 року сороки з того самого села мають номер 363.",
+      "sources": [
+        "magpies",
+        "catalogue",
+        "plates"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "catalogue",
+      "kind": "Book",
+      "title": "Описание коллекции народных писанок",
+      "english": {
+        "title": "Description of a Collection of Folk Easter Eggs",
+        "author": "S. K. Kulzhynskyi"
+      },
+      "author": "С. К. Кульжинський",
+      "year": 1899,
+      "url": "https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf",
+      "supports": {
+        "en": "Poltava governorate, plates 5 to 9, entries 363, 364, 384, 387, 452, 470, 488, 498 and 547",
+        "uk": "Полтавська губернія, таблиці 5–9, описи 363, 364, 384, 387, 452, 470, 488, 498 і 547"
+      }
+    },
+    {
+      "id": "plates",
+      "kind": "Website",
+      "title": "Serhiy Kulzhynskyi. Color Plates",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Poltava/Kulzhynsky_Plates_1.html",
+      "supports": {
+        "en": "Numbers, names and villages of the Lubny eggs on the colour plates",
+        "uk": "Номери, назви й села лубенських писанок на кольорових таблицях"
+      }
+    },
+    {
+      "id": "magpies",
+      "kind": "Museum",
+      "title": "Писанки з Полтавщини",
+      "english": {
+        "title": "Pysanky from the Poltava region"
+      },
+      "author": null,
+      "year": 2025,
+      "url": "http://pkm.poltava.ua/ua/3867-pisanki-z-poltavshchini.html",
+      "supports": {
+        "en": "Egg with magpies from Berezotocha, 1890, its colours and origin",
+        "uk": "Писанка із сороками з Березоточі, 1890 рік, її кольори й походження"
+      }
+    },
+    {
+      "id": "haidukova",
+      "kind": "Museum",
+      "title": "Писанка · ПКМВК 70299",
+      "english": {
+        "title": "Pysanka · PKMVK 70299"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://poltava.ua.museum-digital.org/object/52808",
+      "supports": {
+        "en": "Egg by Haidukova from Nyzhnii Bulatets, belts, crossed fields and a flower of eight petals",
+        "uk": "Писанка майстрині Гайдукової з Нижнього Булатця, пояси, перехрещені поля та квітка на вісім пелюсток"
+      }
+    },
+    {
+      "id": "hops",
+      "kind": "Museum",
+      "title": "Писанка · ПКМВК 70265",
+      "english": {
+        "title": "Pysanka · PKMVK 70265"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://poltava.ua.museum-digital.org/object/52805",
+      "supports": {
+        "en": "Red and yellow flowers and a garland of the “khmelyk” kind on an egg from the Skarzhynska collection, no village given",
+        "uk": "Червоно-жовті квіти й гірлянда типу «хмелик» на писанці зі збірки Скаржинської, село не вказано"
+      }
+    },
+    {
+      "id": "collection",
+      "kind": "Museum",
+      "title": "Писанки. Полтавський краєзнавчий музей імені Василя Кричевського",
+      "english": {
+        "title": "Pysanky. Vasyl Krychevskyi Poltava Local Lore Museum"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://poltava.ua.museum-digital.org/collection/753",
+      "supports": {
+        "en": "The Skarzhynska collection passed to the Poltava museum in 1906",
+        "uk": "Збірка Скаржинської, передана полтавському музеєві 1906 року"
+      }
+    },
+    {
+      "id": "custom",
+      "kind": "Article",
+      "title": "Традиції писанкарства, які зберегли на Полтавщині",
+      "english": {
+        "title": "Pysanka traditions kept in the Poltava region",
+        "author": "Alona Yaholnyk"
+      },
+      "author": "Альона Ягольник",
+      "year": null,
+      "url": "https://zmist.pl.ua/publications/tradycziyi-pysankarstva-yaki-zberegly-na-poltavshhyni",
+      "supports": {
+        "en": "Colours and motifs of Poltava pysanky, the first 23 eggs of 1888",
+        "uk": "Кольори й візерунки полтавських писанок, перші 23 писанки 1888 року"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Колекція писанок Катерини Скаржинської",
+      "english": {
+        "title": "Kateryna Skarzhynska’s collection of pysanky"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%B5%D0%BA%D1%86%D1%96%D1%8F_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BE%D0%BA_%D0%9A%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B8_%D0%A1%D0%BA%D0%B0%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97",
+      "supports": {
+        "en": "Further reading about the collection",
+        "uk": "Для додаткового читання про збірку"
+      }
+    }
+  ]
+}

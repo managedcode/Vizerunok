@@ -5,11 +5,20 @@
     "uk": "Квітка в кілька шарів: чотири червоні лапаті пелюстки з тонкими рисками й жовтими язиками, поверх них сині, у кутах зелене листя."
   },
   "figure": "Square",
-  "sources": ["plate", "pravda"],
+  "subject": "Plants",
+  "sources": [
+    "plate",
+    "ukrainer"
+  ],
   "provenance": {
     "kind": "interpretation",
+    "place": {
+      "en": "Samchyky, Khmelnytskyi oblast",
+      "uk": "Самчики, Хмельницька область"
+    },
     "url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D1%87%D0%B8%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81.jpg"
   },
+  "_comment": "Lobed petals and flame-like tongues follow the manner seen on a painted plate. The layers, the strokes and the four-part layout are ours.",
   "drawing": {
     "parts": [
       {"shape":"petal","role":4,"args":[45,0,9.4,3.3,1,1.84,-1.84]},
@@ -543,8 +552,23 @@
       {"shape":"dot","role":1,"args":[9.53,-9.53,0.5]},
       {"shape":"dot","role":0,"args":[9.39,-9.68,0.11]},
       {"shape":"dot","role":1,"args":[9.53,9.53,0.5]},
-      {"shape":"dot","role":0,"args":[9.39,9.38,0.11]}
+      {"shape":"dot","role":0,"args":[9.39,9.38,0.11]},
+      {"shape":"dot","role":2,"args":[10.35,7.7,0.24]},
+      {"shape":"dot","role":2,"args":[7.7,10.35,0.24]},
+      {"shape":"dot","role":3,"args":[10.75,6.75,0.17]},
+      {"shape":"dot","role":3,"args":[6.75,10.75,0.17]},
+      {"shape":"dot","role":2,"args":[-10.35,7.7,0.24]},
+      {"shape":"dot","role":2,"args":[-7.7,10.35,0.24]},
+      {"shape":"dot","role":3,"args":[-10.75,6.75,0.17]},
+      {"shape":"dot","role":3,"args":[-6.75,10.75,0.17]},
+      {"shape":"dot","role":2,"args":[10.35,-7.7,0.24]},
+      {"shape":"dot","role":2,"args":[7.7,-10.35,0.24]},
+      {"shape":"dot","role":3,"args":[10.75,-6.75,0.17]},
+      {"shape":"dot","role":3,"args":[6.75,-10.75,0.17]},
+      {"shape":"dot","role":2,"args":[-10.35,-7.7,0.24]},
+      {"shape":"dot","role":2,"args":[-7.7,-10.35,0.24]},
+      {"shape":"dot","role":3,"args":[-10.75,-6.75,0.17]},
+      {"shape":"dot","role":3,"args":[-6.75,-10.75,0.17]}
     ]
-  },
-  "_comment": "Lobed petals and flame-like tongues follow the manner seen on a painted plate. The layers, the strokes and the four-part layout are ours."
+  }
 }

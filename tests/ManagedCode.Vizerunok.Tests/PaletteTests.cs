@@ -10,18 +10,19 @@ public sealed class PaletteTests
     [Test]
     public async Task OriginalThemesAndBrandColorsMatchVersion090()
     {
-        // The 0.9 catalogue replaces schools and removes blended inks in counted work. Keep this independent of layout and SVG IDs.
+        // New folders must not change this value. Keep it independent of layout and SVG IDs.
+        string[] schools = ["petrykivka", "poltava", "hutsul", "volyn", "opishnia", "lemko"];
         var colors = new StringBuilder();
         foreach (var theme in Enum.GetValues<PatternTheme>().Take(8))
-            foreach (var school in Schools.All)
+            foreach (var school in schools)
                 foreach (var style in Enum.GetValues<PatternStyle>())
-                    foreach (var paint in Palettes.For(school.Key, new() { Theme = theme, Style = style }))
+                    foreach (var paint in Palettes.For(school, new() { Theme = theme, Style = style }))
                         colors.AppendJoin("", paint.Colors);
         for (var i = 0; i < 2000; i++)
             foreach (var paint in Palettes.For("kosiv", new() { Color = $"#{(i * 7919 + 195855):x6}" }))
                 colors.AppendJoin("", paint.Colors);
         var hash = Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(colors.ToString())));
-        await Assert.That(hash).IsEqualTo("605fb141ef607b5066f359ea2d8c7e244f84a638b27e3387a828edcb52baaf63");
+        await Assert.That(hash).IsEqualTo("431f932f681c5e5e2d1a49d50b9d9524e60c9a6e9278e1d66cae723bad535974");
     }
 
     [Test]

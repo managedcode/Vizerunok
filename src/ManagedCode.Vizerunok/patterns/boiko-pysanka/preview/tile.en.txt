@@ -1,0 +1,26 @@
+“Lviv” · Boiko pysanka
+Historical pattern · Mountain villages around Turka, Staryi Sambir and Dolyna in the Carpathians, among them Koblo Stare, Ploske, Rostoky and Yakubiv
+
+The museum in Lviv keeps an egg of this year from Bitlia near Turka. Its stars are the figure that Skoryk called suns. Mykhailo Skoryk published an essay on Boiko eggs in the Sambir journal. He studied more than 500 eggs of the Boikivshchyna museum and printed five plates with the names of villages. The making of Boiko pysanky was added to the national list of intangible heritage.
+Boikos draw with melted wax in two ways. A stylus gives an even line, a pin gives short drops. These motifs are drawn with the stylus line.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Plants stand upright on a combed belt. Round flowers with rays take turns with stalks of three open loops.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #1b1512, the main colours are #fdf3da and #f2c04a, with #fdf3da for accents and #fdf3da for outlines.
+Traditional palette · White on onion brown or on black, as on museum eggs from the Dolyna area. A second colour is rare, yellow is one of them. Skoryk’s plates are line drawings without colour.
+Colour check in five views passed. Minimum contrast 16.16∶1, minimum OKLab distance 0.136.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school boiko-pysanka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://pysanky.info/Boiko/Skoryk.html
+https://nz.lviv.ua/archiv/2024-5/24.pdf
+https://pysanky.info/Boiko/Pysanky.html
+https://pysanky.info/Boiko/Gallery/Pages/Manko.html
+https://www.kmu.gov.ua/news/mkip-vneslo-tradytsiiu-stvorennia-boikivskoi-pysanky-do-natspereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny
+https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0

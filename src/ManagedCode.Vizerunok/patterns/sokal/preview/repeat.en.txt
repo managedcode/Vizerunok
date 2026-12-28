@@ -1,0 +1,30 @@
+“Lviv” · Painted pottery of Sokal
+Historical pattern · Sokal, Sheptytskyi district, Lviv oblast
+
+The Ivan Honchar Museum keeps a flask with a plant ornament made in Sokal in 1868. Its maker was Vasyl Shostopalets, who lived from 1816 to 1879. A pair of joined pots from Sokal bears the date 1872. Green birds with yellow wings and trees with large leaves are painted on it. Pottery in Sokal is known from the 15th century. At one time about forty households in the town worked with clay. In June 2026 Sokal pottery was added to the national list of intangible heritage. Potters now make it again.
+The potter covers the vessel with white slip, scratches the outline and fires it. Then the drawing is filled with coloured glazes and the vessel is fired again.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Tall branches with large leaves, sunflowers and full buds grow beside one another. The veins are scratched through to the white ground.
+Rosette. An eight-petalled rosette fills a stove tile. A quarter of a smaller flower sits in each corner, so four tiles together make one more flower.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fffaf0, the main colours are #3f7a3a and #e3ab2e, with #7a3e1e for accents and #46281a for outlines.
+Lightness adjusted for visibility #86492a → #7a3e1e.
+Traditional palette · Green, yellow and brown on a white ground.
+Colour check in five views passed. Minimum contrast 4.72∶1, minimum OKLab distance 0.084.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school sokal --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://honchar.org.ua/collections/detail/462
+https://honchar.org.ua/collections/detail/1147
+https://honchar.org.ua/collections/detail/519
+https://mincult.gov.ua/news/sokalska-keramika-vidteper-u-naczpereliku-nematerialnoyi-kulturnoyi-spadshhyny/
+https://zaxid.net/sokalska_keramika_zanesena_do_nematerialnoyi_kulturnoyi_spadshhini_ukrayini_osoblivosti_n1640082
+https://wz.lviv.ua/life/477660-podruzhzhia-ivashkivykh-vidrodzhuie-mystetstvo-sokalskoi-keramiky
+https://krystynopol.info/sokalska-keramika-v-gostyah-u-gonchara-sergiya-ivashkiva/
+https://uk.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0

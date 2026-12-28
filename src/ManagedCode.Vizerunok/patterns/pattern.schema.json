@@ -53,9 +53,7 @@
       "oneOf": [{ "$ref": "#/$defs/historical" }, { "$ref": "#/$defs/modern" }]
     },
     "sources": {
-      "type": "array", "minItems": 2,
-      "minContains": 2,
-      "contains": { "properties": { "kind": { "not": { "const": "Wikipedia" } } } },
+      "type": "array", "minItems": 1,
       "items": {
         "type": "object", "additionalProperties": false,
         "required": ["id", "title", "author", "year", "kind", "url", "supports"],
@@ -89,19 +87,30 @@
       }
     }
   },
-  "if": { "properties": { "acceptance": { "properties": { "status": { "const": "documented" } } } } },
-  "then": {
-    "properties": {
-      "sources": { "contains": { "properties": { "kind": { "enum": ["Museum", "Article", "Book"] } } } }
+  "allOf": [
+    {
+      "if": { "properties": { "acceptance": { "properties": { "status": { "const": "recorded" } } } } },
+      "then": { "properties": { "sources": { "contains": { "$ref": "#/$defs/nonWikipedia" } } } },
+      "else": { "properties": { "sources": { "contains": { "$ref": "#/$defs/nonWikipedia" }, "minContains": 2 } } }
+    },
+    {
+      "if": { "properties": { "acceptance": { "properties": { "status": { "const": "documented" } } } } },
+      "then": {
+        "properties": {
+          "acceptance": { "properties": { "earliest": { "properties": { "year": { "maximum": 1949 } } } } },
+          "sources": { "contains": { "properties": { "kind": { "enum": ["Museum", "Article", "Book"] } } } }
+        }
+      }
     }
-  },
+  ],
   "$defs": {
+    "nonWikipedia": { "properties": { "kind": { "not": { "const": "Wikipedia" } } } },
     "historical": {
       "type": "object", "additionalProperties": false,
       "required": ["status", "object", "repeatable", "singleAuthor", "recentInvention", "earliest"],
       "properties": {
         "_comment": { "type": "string" },
-        "status": { "const": "documented" },
+        "status": { "enum": ["documented", "recorded"] },
         "object": { "$ref": "#/$defs/object" },
         "repeatable": { "const": true },
         "singleAuthor": { "const": false },
@@ -111,7 +120,12 @@
         "earliest": {
           "$ref": "#/$defs/dated",
           "required": ["year"],
-          "properties": { "year": { "type": "integer", "minimum": -10000, "maximum": 1949, "not": { "const": 0 } } }
+          "properties": {
+            "year": {
+              "description": "Use before 1950 for documented, or the year of the evidence or account up to the current year for recorded.",
+              "type": "integer", "minimum": -10000, "not": { "const": 0 }
+            }
+          }
         }
       },
       "if": { "required": ["revival"], "properties": { "revival": { "const": true } } },
@@ -122,7 +136,7 @@
       "required": ["status", "object", "repeatable", "author", "year", "basis", "rights"],
       "properties": {
         "status": { "const": "modern" },
-        "object": { "anyOf": [{ "$ref": "#/$defs/object" }, { "const": "facades" }] },
+        "object": { "$ref": "#/$defs/object" },
         "repeatable": { "const": true },
         "author": { "$ref": "#/$defs/cited" },
         "year": { "type": "integer", "minimum": 1, "description": "Year of creation, no later than the current year." },
@@ -130,7 +144,7 @@
         "rights": { "$ref": "#/$defs/bilingual" }
       }
     },
-    "object": { "enum": ["shirts", "rushnyky", "carpets", "runners", "kerchiefs", "belts", "cloth", "blankets", "collars", "pottery", "wood", "metal", "eggs", "walls", "stoves", "paper"] },
+    "object": { "enum": ["shirts", "rushnyky", "carpets", "runners", "kerchiefs", "belts", "cloth", "blankets", "collars", "pottery", "wood", "metal", "eggs", "walls", "stoves", "paper", "facades", "gingerbread"] },
     "text": { "type": "string", "pattern": "\\S" },
     "cyrillic": {
       "type": "string",

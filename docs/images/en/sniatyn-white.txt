@@ -1,0 +1,25 @@
+“Lviv” · Whitework of the Sniatyn area
+Historical pattern · Vydyniv near Sniatyn, Ivano-Frankivsk oblast
+
+The shirt from Sniatyn county is dated to about 1901–1915 and listed as festive clothing. A linen shirt from Vydyniv dates from the early 20th century. Nina Matviienko gave it to the Honchar Museum in 1995. Older women in Pokuttia called white-on-white work tsyrkovana.
+The Honchar Museum names dovbanka, nastyl and kuriachyi brid. For a dovbanka the embroiderer cuts one crossing of threads and stitches round the hole.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Rows of tiny eyelets cross and form rhombuses. A star or a small stitched rhombus sits in each one.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #7d6f5c, the main colours are #ffffff and #f6e2a4, with #433a30 for accents and #8c2f22 for outlines.
+Traditional palette · White, unbleached and pale yellow. Thread rubbed with beeswax turns yellower. Some shirts have a coloured frame round the white inset.
+Colour check in five views passed. Minimum contrast 4.80∶1, minimum OKLab distance 0.085.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school sniatyn-white --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0
+https://honchar.org.ua/collections/detail/3226
+https://kyiv.ua.museum-digital.org/object/3072
+https://hutsul.museum/museum/articles/hutsul-and-pokuttya-embroidery/
+https://folkcostume.blogspot.com/2013/01/whitework-embroidery-of-sniatyn.html
+https://www.ukrinform.ua/rubric-culture/4116079-visivanki-z-davnih-svitlin.html

@@ -1,0 +1,272 @@
+{
+  "key": "kherson-pysanka",
+  "title": {
+    "en": "Steppe pysanky of the old Kherson province",
+    "uk": "Степові писанки Херсонської губернії",
+    "sources": [
+      "catalogue",
+      "rybalko"
+    ]
+  },
+  "label": {
+    "en": "Steppe eggs",
+    "uk": "Степові писанки",
+    "sources": [
+      "catalogue",
+      "steppe"
+    ]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": [
+      "catalogue",
+      "rybalko"
+    ]
+  },
+  "region": {
+    "en": "Steppe Ukraine, the old Kherson province",
+    "uk": "Степова Україна, колишня Херсонська губернія",
+    "sources": [
+      "catalogue",
+      "steppe"
+    ]
+  },
+  "oblast": {
+    "en": "Kirovohrad, Mykolaiv and Odesa",
+    "uk": "Кіровоградська, Миколаївська й Одеська",
+    "sources": [
+      "rybalko"
+    ]
+  },
+  "place": {
+    "en": "Villages of the former Yelysavethrad, Oleksandriia, Ananiv and Odesa counties: Blahodatne, Sofiivka, Katerynivka, Illinka",
+    "uk": "Села колишніх Єлисаветградського, Олександрійського, Ананьївського та Одеського повітів: Благодатне, Софіївка, Катеринівка, Іллінка",
+    "sources": [
+      "catalogue",
+      "rybalko"
+    ]
+  },
+  "lat": 48.51,
+  "lon": 32.26,
+  "description": {
+    "en": "A sunflower, tulips, maple leaves, swallow tails and spades. On the steppe the eggs were mostly black or red, with bright red, yellow and green figures.",
+    "uk": "Сояшник, тюльпани, кленове листя, ластівчині хвостики й заступці. У степу писанки були здебільшого чорні або червоні, з яскравими червоними, жовтими й зеленими фігурами.",
+    "sources": [
+      "catalogue",
+      "rybalko"
+    ]
+  },
+  "history": [
+    {
+      "year": 1889,
+      "en": "Volodymyr Yastrebov, a teacher in Yelysavethrad, began to collect pysanky with his pupils. The town is now Kropyvnytskyi.",
+      "uk": "Учитель Володимир Ястребов з Єлисаветграда разом з учнями почав збирати писанки. Тепер це місто Кропивницький.",
+      "sources": [
+        "museum",
+        "rybalko"
+      ]
+    },
+    {
+      "year": 1895,
+      "en": "The collection had 435 eggs. Yastrebov gave 59 of them to the museum in Lubny, together with painted pictures of 65 more.",
+      "uk": "У збірці було вже 435 писанок. Ястребов передав до лубенського музею 59 з них і малюнки ще 65.",
+      "sources": [
+        "rybalko",
+        "museum"
+      ]
+    },
+    {
+      "year": 1899,
+      "en": "The eggs were described in Serhii Kulzhynskyi’s printed catalogue, with village names and folk names of the patterns.",
+      "uk": "Писанки описав Сергій Кульжинський у друкованому каталозі. Там є назви сіл і народні назви візерунків.",
+      "sources": [
+        "catalogue",
+        "rybalko"
+      ]
+    },
+    {
+      "year": 1996,
+      "en": "Serhii Yakovenko, an art teacher from Dolynska, made many of these eggs again after the old catalogue.",
+      "uk": "Учитель малювання Сергій Яковенко з Долинської відтворив багато цих писанок за старим каталогом.",
+      "sources": [
+        "rybalko"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Lines are drawn on the egg with melted wax, then the egg goes into dye. Wax keeps the colour below it. Green can be put on with a small brush.",
+    "uk": "Лінії пишуть на яйці розтопленим воском, потім занурюють його у фарбу. Віск береже колір під собою. Зелене можна нанести пензликом.",
+    "sources": [
+      "steppe",
+      "encyclopedia"
+    ]
+  },
+  "usage": {
+    "en": "White lines divide the egg into parts. A large figure sits in the middle or is repeated in every part.",
+    "uk": "Білі лінії ділять яйце на частини. Велика фігура сидить посередині або повторюється в кожній частині.",
+    "sources": [
+      "catalogue",
+      "steppe"
+    ]
+  },
+  "colors": {
+    "en": "The ground is black or red. The figures are red, yellow and green with white outlines.",
+    "uk": "Тло чорне або червоне. Фігури червоні, жовті й зелені, обведені білим.",
+    "sources": [
+      "rybalko",
+      "steppe"
+    ]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#19171a",
+      "main": "#f8f0dd",
+      "second": "#c02b22",
+      "accent": "#ecb02f",
+      "line": "#5e9a47"
+    },
+    {
+      "ground": "#9c211c",
+      "main": "#f8f0dd",
+      "second": "#1b191c",
+      "accent": "#ecb02f",
+      "line": "#86ad4c"
+    }
+  ],
+  "schemeSources": [
+    "catalogue",
+    "steppe"
+  ],
+  "schemes": [
+    "Radial",
+    "Repeat",
+    "Bands"
+  ],
+  "layout": {
+    "central": [
+      0,
+      3
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0,
+        3
+      ],
+      "Bands": [
+        1
+      ],
+      "Repeat": [
+        2,
+        4,
+        5
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1895,
+      "en": "Yastrebov sent the eggs and their painted pictures to the museum in Lubny in 1895. They are in the printed catalogue of 1899, nos. 759 to 849.",
+      "uk": "Писанки та їхні малюнки Ястребов передав до лубенського музею 1895 року. Вони є в друкованому каталозі 1899 року під номерами 759–849.",
+      "sources": [
+        "catalogue",
+        "rybalko"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "catalogue",
+      "kind": "Book",
+      "title": "Описание коллекции народных писанок",
+      "english": {
+        "title": "Description of a Collection of Folk Easter Eggs",
+        "author": "S. K. Kulzhynskyi"
+      },
+      "author": "С. К. Кульжинський",
+      "year": 1899,
+      "url": "https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf",
+      "supports": {
+        "en": "Kherson province, pages 135 to 139, colour plates 12 and 13, entries 759 to 849",
+        "uk": "Херсонська губернія, сторінки 135–139, кольорові таблиці 12 і 13, описи 759–849"
+      }
+    },
+    {
+      "id": "rybalko",
+      "kind": "Article",
+      "title": "Писанки із зібрання В. Ястребова в каталозі «Опис колекції народних писанок», упорядкованому С. К. Кулжинським (1899 р.)",
+      "english": {
+        "title": "Pysanky from the collection of V. Yastrebov in the catalogue by S. K. Kulzhynskyi (1899)",
+        "author": "P. P. Rybalko"
+      },
+      "author": "П. П. Рибалко",
+      "year": 2012,
+      "url": "https://dspace.kntu.kr.ua/items/2eefd3df-0d55-4502-83d7-0991f1c86282",
+      "supports": {
+        "en": "How the collection came together, villages, names and colours, pages 378 to 393",
+        "uk": "Історія збірки, села, назви й кольори, сторінки 378–393"
+      }
+    },
+    {
+      "id": "steppe",
+      "kind": "Website",
+      "title": "Regional Patterns. Kherson",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Patterns/Kherson.html",
+      "supports": {
+        "en": "The swallow tail egg from Blahodatne, its name, colours and division",
+        "uk": "Писанка з ластівчиними хвостиками з Благодатного, її назва, кольори й поділ"
+      }
+    },
+    {
+      "id": "museum",
+      "kind": "Museum",
+      "title": "Від колекції з реалки до провідної інституції в області",
+      "english": {
+        "title": "From a school collection to the leading museum of the region"
+      },
+      "author": null,
+      "year": 2023,
+      "url": "https://kokm.kr.ua/2023/12/14/%D0%B2%D1%96%D0%B4-%D0%BA%D0%BE%D0%BB%D0%B5%D0%BA%D1%86%D1%96%D1%97-%D0%B7-%D1%80%D0%B5%D0%B0%D0%BB%D0%BA%D0%B8-%D0%B4%D0%BE-%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%BE%D1%97-%D1%96%D0%BD%D1%81/",
+      "supports": {
+        "en": "The Kropyvnytskyi museum on Yastrebov’s collection of pysanky, begun in 1889",
+        "uk": "Кропивницький музей про збірку писанок Ястребова, розпочату 1889 року"
+      }
+    },
+    {
+      "id": "encyclopedia",
+      "kind": "Encyclopedia",
+      "title": "Easter egg. Internet Encyclopedia of Ukraine",
+      "author": null,
+      "year": null,
+      "url": "https://www.encyclopediaofukraine.com/pages%5CE%5CA%5CEasteregg.htm",
+      "supports": {
+        "en": "Wax and the order of the dyes",
+        "uk": "Віск і черга барв"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Колекція писанок Катерини Скаржинської",
+      "english": {
+        "title": "Kateryna Skarzhynska’s collection of pysanky"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%B5%D0%BA%D1%86%D1%96%D1%8F_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BE%D0%BA_%D0%9A%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B8_%D0%A1%D0%BA%D0%B0%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97",
+      "supports": {
+        "en": "Further reading about the collection",
+        "uk": "Для додаткового читання про збірку"
+      }
+    }
+  ]
+}

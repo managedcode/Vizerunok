@@ -1,0 +1,31 @@
+“Lviv” · Woven rushnyky of the Kamin-Kashyrskyi area
+Historical pattern · Kamin-Kashyrskyi and the villages of its district, among them Vorokomle, Nuino and Prokhody
+
+A towel from Vorokomle was woven around 1901–1915 from white, red and black linen and cotton. Plain and patterned stripes cross it. The Volyn museum keeps a checked linen and cotton towel from Nuino, made in the first half of the 20th century. Hanna Ponedilnyk wove a towel of white and unbleached thread with diamonds and flowers in the 1960s. Mariia Puhach wove one with herringbone and red and black flowers in the 1980s. Both are in the Kamin-Kashyrskyi museum. Weaving in 24 villages of the Kamin-Kashyrskyi community entered the national list of living heritage in December 2023.
+Linen and cotton are woven on a hand loom. The herringbone comes from the crossing of the threads. The flowers are picked by hand so that they show on both sides.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Romby (diamonds). White and grey diamonds. Some hold a flower of eight petals, others a small twig.
+Yalynka (little fir tree). Herringbone cloth crossed by red and black stripes of different widths. A pale wavy line runs along the broad one.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f4efe2, the main colours are #a52a2c and #8b7f6d, with #25211f for accents and #25211f for outlines.
+Traditional palette · White and grey linen with red and black. Many towels woven after the 1950s also have green, blue or yellow.
+Colour check in five views passed. Minimum contrast 5.37∶1, minimum OKLab distance 0.155.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kamin-rushnyk --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://kyiv.ua.museum-digital.org/object/2312?navlang=uk
+http://nz.lviv.ua/archiv/2023-3/21.pdf
+https://honchar.org.ua/collections/detail/2275
+https://museum.mincult.gov.ua/collections/rushnyk-157563
+https://museum.mincult.gov.ua/collections/rushnyk-134117
+https://museum.mincult.gov.ua/collections/rushnik-37625
+https://museum.mincult.gov.ua/collections/rushnik-40199
+https://www.gazeta1.com/statti/nematerialna-kulturna-spadshhyna-yaki-tradytsiyi-volyni-uvijshly-do-spysku/
+https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf
+https://uk.wikipedia.org/wiki/%D0%A5%D1%83%D0%B4%D0%BE%D0%B6%D0%BD%D1%94_%D1%82%D0%BA%D0%B0%D1%86%D1%82%D0%B2%D0%BE_%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%9F%D0%BE%D0%BB%D1%96%D1%81%D1%81%D1%8F

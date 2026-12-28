@@ -1,0 +1,300 @@
+{
+  "key": "sorokoklyn",
+  "order": 11,
+  "title": {
+    "en": "The “forty wedges” pysanka",
+    "uk": "Писанка «сорок клинців»",
+    "sources": [
+      "museum",
+      "study"
+    ]
+  },
+  "label": {
+    "en": "Forty wedges",
+    "uk": "Сорок клинців",
+    "sources": [
+      "museum",
+      "study"
+    ]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": [
+      "museum",
+      "study"
+    ]
+  },
+  "region": {
+    "en": "Poltava region and many other parts of Ukraine",
+    "uk": "Полтавщина й багато інших країв України",
+    "sources": [
+      "museum",
+      "study"
+    ]
+  },
+  "oblast": {
+    "en": "Poltava",
+    "uk": "Полтавська",
+    "sources": [
+      "museum"
+    ]
+  },
+  "place": {
+    "en": "Former Poltava governorate. The museum record names no village",
+    "uk": "Колишня Полтавська губернія. Села в музейному записі не названо",
+    "sources": [
+      "museum"
+    ]
+  },
+  "lat": 49.9,
+  "lon": 33.6,
+  "description": {
+    "en": "White lines divide the whole egg into triangles. The wedges are filled in turn with stripes, a net or dots.",
+    "uk": "Білі лінії ділять усе яйце на трикутники. Клинці по черзі заповнюють смужками, сіткою або цяточками.",
+    "sources": [
+      "museum",
+      "study"
+    ]
+  },
+  "history": [
+    {
+      "year": 1899,
+      "en": "An egg from the villages around Nemyriv is called “Sorok klynciw”, forty wedges, in Kulzhynskyi’s catalogue.",
+      "uk": "У каталозі Кульжинського писанку із сіл довкола Немирова названо «Сорок клинців».",
+      "sources": [
+        "catalogue",
+        "plates"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The name says forty, but there are usually 48 triangles. Some eggs have fewer or more.",
+      "uk": "У назві сорок, а трикутників зазвичай 48. Буває їх і менше, і більше.",
+      "sources": [
+        "forty"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Eggs with wedges were most common in Opillia, the Boiko land, Podillia, Volyn and Sloboda Ukraine.",
+      "uk": "Найчастіше клинці писали на Опіллі, Бойківщині, Поділлі, Волині та Слобожанщині.",
+      "sources": [
+        "study"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Wedges with stripes or dots are often read as a sown field. Forty also brings to mind the days of Lent or the forty martyrs.",
+      "uk": "Клинці зі смужками чи цяточками часто тлумачать як засіяне поле. А число сорок нагадує про дні посту або сорок святих мучеників.",
+      "sources": [
+        "study",
+        "forty"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "White lines are drawn first with melted wax and divide the egg into wedges. Then the egg goes into dyes from light to dark, and new wax lines are added in between.",
+    "uk": "Спершу розтопленим воском пишуть білі лінії, що ділять яйце на клинці. Далі яйце занурюють у фарби від світлої до темної, а між ними додають нові воскові лінії.",
+    "sources": [
+      "forty",
+      "unesco"
+    ]
+  },
+  "usage": {
+    "en": "The wedges cover the whole egg. Some eggs also have a belt that looks like a ladder.",
+    "uk": "Клинці вкривають усе яйце. На деяких писанках є ще поясок, схожий на драбинку.",
+    "sources": [
+      "study",
+      "forty"
+    ]
+  },
+  "colors": {
+    "en": "The Poltava egg has green and red striped wedges with white lines. Others are drawn in white or yellow on black, brown or dark red.",
+    "uk": "На полтавській писанці зелені й червоні клинці в смужку з білими лініями. Інші писали білим або жовтим на чорному, брунатному чи темно-червоному тлі.",
+    "sources": [
+      "museum",
+      "study",
+      "regions"
+    ]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#1c1310",
+      "main": "#fbf1d8",
+      "second": "#e6a92f",
+      "accent": "#a8341f",
+      "line": "#6d8f35"
+    },
+    {
+      "ground": "#3a1c12",
+      "main": "#fbf1d8",
+      "second": "#e6a92f",
+      "accent": "#b23a22",
+      "line": "#7f9c3c"
+    }
+  ],
+  "schemeSources": [
+    "museum",
+    "study"
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0,
+      3
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0,
+        3
+      ],
+      "Bands": [
+        2
+      ],
+      "Repeat": [
+        1,
+        4
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1899,
+      "en": "Kulzhynskyi’s catalogue of 1899 prints an egg called “Sorok klynciw” from the villages around Nemyriv. The Poltava museum dates its own “sorokoklyn” egg, no. 70561, to the late nineteenth century.",
+      "uk": "У каталозі Кульжинського 1899 року є писанка «Сорок клинців» із сіл довкола Немирова. Полтавський музей датує свою писанку «сорококлин» за номером 70561 кінцем дев’ятнадцятого століття.",
+      "sources": [
+        "catalogue",
+        "plates",
+        "museum"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "museum",
+      "kind": "Museum",
+      "title": "Писанка з геометричним орнаментом · ПКМВК 70561",
+      "english": {
+        "title": "Pysanka with geometric ornament · PKMVK 70561"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://pkm.poltava.ua/uk/collection/view/1412",
+      "supports": {
+        "en": "The “sorokoklyn” egg from Poltava governorate, green and red striped wedges",
+        "uk": "Писанка «сорококлин» із Полтавської губернії, зелені й червоні клинці в смужку"
+      }
+    },
+    {
+      "id": "catalogue",
+      "kind": "Book",
+      "title": "Описание коллекции народных писанок",
+      "english": {
+        "title": "Description of a Collection of Folk Easter Eggs",
+        "author": "S. K. Kulzhynskyi"
+      },
+      "author": "С. К. Кульжинський",
+      "year": 1899,
+      "url": "https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208",
+      "supports": {
+        "en": "Plate 18, nos. 13–15 (page 208 of the file). Entries 1221, 1203 and 1204 on page 149 of the file",
+        "uk": "Таблиця 18, зразки 13–15 (сторінка 208 файлу). Описи 1221, 1203 і 1204 на сторінці 149 файлу"
+      }
+    },
+    {
+      "id": "plates",
+      "kind": "Website",
+      "title": "Kulzhynskyi, Podillia colour plates",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Podillia/Kulzhynskyi_1.html",
+      "supports": {
+        "en": "Names and places of the eggs on plates 14 to 19",
+        "uk": "Назви й місцевості писанок на таблицях 14–19"
+      }
+    },
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+      "english": {
+        "title": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration",
+        "author": "Halyna Ivashkiv"
+      },
+      "author": "Галина Івашків",
+      "year": 2024,
+      "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf#page=21",
+      "supports": {
+        "en": "Wedges on museum eggs, their fillings and regions, pp. 20–21 of the file",
+        "uk": "Клинці на музейних писанках, чим їх заповнювали і де писали, сторінки 20–21 файлу"
+      }
+    },
+    {
+      "id": "forty",
+      "kind": "Website",
+      "title": "Sorokoklyn: 40 Triangles",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Sorokoklyn/40_Triangles.html",
+      "supports": {
+        "en": "How the egg is divided, the number of triangles",
+        "uk": "Як ділять яйце, скільки трикутників"
+      }
+    },
+    {
+      "id": "regions",
+      "kind": "Article",
+      "title": "Географія української писанки",
+      "english": {
+        "title": "The geography of the Ukrainian pysanka",
+        "author": "Halyna Danyliuk"
+      },
+      "author": "Галина Данилюк",
+      "year": 2023,
+      "url": "https://dovkola.media/heohrafiia-ukrainskoi-pysanky/",
+      "supports": {
+        "en": "Wedges and their colours in different regions",
+        "uk": "Клинці та їхні кольори в різних краях"
+      }
+    },
+    {
+      "id": "unesco",
+      "kind": "Register",
+      "title": "Pysanka, Ukrainian tradition and art of decorating eggs",
+      "author": "UNESCO",
+      "year": 2024,
+      "url": "https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134",
+      "supports": {
+        "en": "Wax and dye technique, heritage listing of 2024",
+        "uk": "Віск і фарби, внесення до переліку спадщини 2024 року"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Писанка",
+      "english": {
+        "title": "Pysanka"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading, how a pysanka is made",
+        "uk": "Для додаткового читання, як пишуть писанку"
+      }
+    }
+  ]
+}

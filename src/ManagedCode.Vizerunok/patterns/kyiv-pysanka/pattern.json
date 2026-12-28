@@ -1,0 +1,279 @@
+{
+  "key": "kyiv-pysanka",
+  "title": {
+    "en": "Pysanky of the Kyiv region",
+    "uk": "Писанки Київщини",
+    "sources": [
+      "catalogue",
+      "names"
+    ]
+  },
+  "label": {
+    "en": "Kyiv eggs",
+    "uk": "Київські писанки",
+    "sources": [
+      "catalogue",
+      "shuliavka"
+    ]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": [
+      "catalogue",
+      "encyclopedia"
+    ]
+  },
+  "region": {
+    "en": "Kyiv region, Middle Dnipro",
+    "uk": "Київщина, Середня Наддніпрянщина",
+    "sources": [
+      "catalogue",
+      "skvyra"
+    ]
+  },
+  "oblast": {
+    "en": "Kyiv, Zhytomyr and Cherkasy",
+    "uk": "Київська, Житомирська й Черкаська",
+    "sources": [
+      "catalogue",
+      "skvyra"
+    ]
+  },
+  "place": {
+    "en": "Shuliavka near Kyiv, the villages of Vyrlook and Holubiatyn, the Skvyra and Kaniv areas",
+    "uk": "Шулявка під Києвом, села Вирлоок і Голуб’ятин, околиці Сквири й Канева",
+    "sources": [
+      "catalogue",
+      "shuliavka",
+      "skvyra"
+    ]
+  },
+  "lat": 49.73,
+  "lon": 29.66,
+  "description": {
+    "en": "Asters with curved drops, a wave without an end, spiders, lilac leaves and berries on thin stalks. Every shape has a white wax outline.",
+    "uk": "Айстри з вигнутими краплями, хвиля без кінця, павуки, бузкове листя і ягідки на тонких стеблах. Кожну фігуру обведено білою восковою лінією.",
+    "sources": [
+      "catalogue",
+      "names",
+      "skvyra"
+    ]
+  },
+  "history": [
+    {
+      "year": 1894,
+      "en": "A craftswoman from Shuliavka made 34 eggs for the museum in Lubny. The order came from K. V. Bolsunovskyi, who also sent eggs from villages of the province.",
+      "uk": "Майстриня із Шулявки написала для лубенського музею 34 писанки. Замовив їх К. В. Болсуновський, він надсилав писанки і з сіл губернії.",
+      "sources": [
+        "catalogue",
+        "shuliavka"
+      ]
+    },
+    {
+      "year": 1899,
+      "en": "Serhii Kulzhynskyi printed a book about the Lubny collection. It describes 130 eggs from the Kyiv province.",
+      "uk": "Сергій Кульжинський видав книгу про лубенську збірку. У ній описано 130 писанок із Київської губернії.",
+      "sources": [
+        "catalogue",
+        "book"
+      ]
+    },
+    {
+      "year": 1906,
+      "en": "Eggs of this year from the Skvyra area are on the colour plates of Vadym Shcherbakivskyi. The plates were printed much later, in 1980.",
+      "uk": "Писанки цього року зі Сквирщини є на кольорових таблицях Вадима Щербаківського. Надрукували їх аж 1980 року.",
+      "sources": [
+        "skvyra"
+      ]
+    },
+    {
+      "year": 1925,
+      "en": "Shcherbakivskyi’s small book about pysanky came out in Prague. It gives the folk names of the patterns.",
+      "uk": "У Празі вийшла невелика книга Щербаківського про писанки. У ній є народні назви візерунків.",
+      "sources": [
+        "names",
+        "encyclopedia"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Lines are drawn on the egg with melted wax, then the egg goes into dye. The first dye is yellow, then comes red, and the darkest is last.",
+    "uk": "Лінії пишуть на яйці розтопленим воском, а потім занурюють його у фарбу. Спершу беруть жовту, далі червону, наостанок найтемнішу.",
+    "sources": [
+      "encyclopedia"
+    ]
+  },
+  "usage": {
+    "en": "White lines divide the egg into two, four or eight parts. A flower or a leaf sits in every part, and a wave can run round the middle.",
+    "uk": "Білі лінії ділять яйце на дві, чотири чи вісім частин. У кожній сидить квітка або листок, а посередині може бігти хвиля.",
+    "sources": [
+      "catalogue",
+      "skvyra"
+    ]
+  },
+  "colors": {
+    "en": "Eggs from Holubiatyn are green with red, yellow and white. In Shuliavka and Vyrlook the ground was often black, and Shuliavka red has two tones.",
+    "uk": "Писанки з Голуб’ятина зелені, з червоним, жовтим і білим. У Шулявці та Вирлооку тло часто чорне, а червоний у Шулявці має два тони.",
+    "sources": [
+      "catalogue"
+    ]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#1c4b3a",
+      "main": "#fbf2dc",
+      "second": "#c0301f",
+      "accent": "#ecb038",
+      "line": "#17150f"
+    },
+    {
+      "ground": "#18171a",
+      "main": "#fbf2dc",
+      "second": "#c42d20",
+      "accent": "#eab03a",
+      "line": "#7a1712"
+    }
+  ],
+  "schemeSources": [
+    "catalogue",
+    "skvyra"
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0,
+      2,
+      4
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0,
+        2,
+        4
+      ],
+      "Bands": [
+        1,
+        3
+      ],
+      "Repeat": [
+        2,
+        5
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1890,
+      "en": "The museum in Lubny received an egg from the Kyiv province in 1890, no. 754 in the printed catalogue of 1899. Eggs from Shuliavka, Vyrlook and Holubiatyn followed in 1894.",
+      "uk": "Писанку з Київської губернії лубенський музей отримав 1890 року, у друкованому каталозі 1899 року вона має номер 754. Писанки із Шулявки, Вирлоока та Голуб’ятина надійшли 1894 року.",
+      "sources": [
+        "catalogue"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "catalogue",
+      "kind": "Book",
+      "title": "Описание коллекции народных писанок",
+      "english": {
+        "title": "Description of a Collection of Folk Easter Eggs",
+        "author": "S. K. Kulzhynskyi"
+      },
+      "author": "С. К. Кульжинський",
+      "year": 1899,
+      "url": "https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf",
+      "supports": {
+        "en": "Kyiv province, pages 132 to 135, colour plates 9 to 11, entries 629 to 758",
+        "uk": "Київська губернія, сторінки 132–135, кольорові таблиці 9–11, описи 629–758"
+      }
+    },
+    {
+      "id": "names",
+      "kind": "Website",
+      "title": "Vadym Shcherbakivsky. Pysanky (1925)",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Kyiv/Shcherbakivsky.html",
+      "supports": {
+        "en": "Tables and folk names from the book printed in Prague in 1925",
+        "uk": "Таблиці й народні назви з книги, виданої в Празі 1925 року"
+      }
+    },
+    {
+      "id": "skvyra",
+      "kind": "Website",
+      "title": "Vadym Shcherbakivsky. Pysanky of Skvyra (1906)",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Kyiv/Shcherbakivsky_2.html",
+      "supports": {
+        "en": "Colour plates of eggs from the Skvyra area, 1906, from the book printed in 1980",
+        "uk": "Кольорові таблиці з писанками Сквирщини 1906 року з книги, виданої 1980 року"
+      }
+    },
+    {
+      "id": "shuliavka",
+      "kind": "Website",
+      "title": "Shuliavka",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Kyiv/Shuliavka.html",
+      "supports": {
+        "en": "Names and numbers of the Shuliavka eggs",
+        "uk": "Назви й номери шулявських писанок"
+      }
+    },
+    {
+      "id": "book",
+      "kind": "Website",
+      "title": "Kulzhynskyi. Description of a Collection of Folk Pysanky",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Ukr_Books/Kulzhynsky.html",
+      "supports": {
+        "en": "How many eggs from each province are in the catalogue",
+        "uk": "Скільки писанок із кожної губернії є в каталозі"
+      }
+    },
+    {
+      "id": "encyclopedia",
+      "kind": "Encyclopedia",
+      "title": "Easter egg. Internet Encyclopedia of Ukraine",
+      "author": null,
+      "year": null,
+      "url": "https://www.encyclopediaofukraine.com/pages%5CE%5CA%5CEasteregg.htm",
+      "supports": {
+        "en": "Order of the dyes, plants and the endless wave on eggs of the Kyiv and Poltava regions",
+        "uk": "Черга барв, рослини й безкінечник на писанках Київщини та Полтавщини"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Колекція писанок Катерини Скаржинської",
+      "english": {
+        "title": "Kateryna Skarzhynska’s collection of pysanky"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%B5%D0%BA%D1%86%D1%96%D1%8F_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BE%D0%BA_%D0%9A%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B8_%D0%A1%D0%BA%D0%B0%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97",
+      "supports": {
+        "en": "Further reading about the collection",
+        "uk": "Для додаткового читання про збірку"
+      }
+    }
+  ]
+}

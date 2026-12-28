@@ -1,0 +1,28 @@
+“Lviv” · Pysanky of the Kyiv region
+Historical pattern · Shuliavka near Kyiv, the villages of Vyrlook and Holubiatyn, the Skvyra and Kaniv areas
+
+A craftswoman from Shuliavka made 34 eggs for the museum in Lubny. The order came from K. V. Bolsunovskyi, who also sent eggs from villages of the province. Serhii Kulzhynskyi printed a book about the Lubny collection. It describes 130 eggs from the Kyiv province. Eggs of this year from the Skvyra area are on the colour plates of Vadym Shcherbakivskyi. The plates were printed much later, in 1980. Shcherbakivskyi’s small book about pysanky came out in Prague. It gives the folk names of the patterns.
+Lines are drawn on the egg with melted wax, then the egg goes into dye. The first dye is yellow, then comes red, and the darkest is last.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Buzkove lystia (lilac leaves). Five pointed leaves meet at a dot, with a row of white dots along each leaf. Yellow curls fill the gaps. Egg no. 657 with this name was made in Shuliavka, then a suburb of Kyiv.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #1c4b3a, the main colours are #fbf2dc and #c73726, with #ecb038 for accents and #17150f for outlines.
+Lightness adjusted for visibility #c0301f → #c73726.
+Traditional palette · Eggs from Holubiatyn are green with red, yellow and white. In Shuliavka and Vyrlook the ground was often black, and Shuliavka red has two tones.
+Colour check in five views passed. Minimum contrast 8.39∶1, minimum OKLab distance 0.084.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school kyiv-pysanka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf
+https://pysanky.info/Kyiv/Shcherbakivsky.html
+https://pysanky.info/Kyiv/Shcherbakivsky_2.html
+https://pysanky.info/Kyiv/Shuliavka.html
+https://pysanky.info/Ukr_Books/Kulzhynsky.html
+https://www.encyclopediaofukraine.com/pages%5CE%5CA%5CEasteregg.htm
+https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%B5%D0%BA%D1%86%D1%96%D1%8F_%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BE%D0%BA_%D0%9A%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B8_%D0%A1%D0%BA%D0%B0%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97

@@ -1,0 +1,26 @@
+“Lviv” · The embroidered sleeve of Pistyn
+Historical pattern · Pistyn, Ivano-Frankivsk oblast
+
+A piece of early 20th-century embroidery labelled “Pistyn” is kept in the State Historical Museum in Moscow. Bohdan Petrychuk, who recreates old clothing, says the Pistyn shirt is the hardest Hutsul shirt to sew. It takes at least two weeks.
+It is cross-stitch in black cotton and red wool.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Hrushechky hexagons. Small hexagons stand one on another in straight rows. Red ones alternate with black.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #fbf6ea, the main colours are #a62624 and #1a1616, with #a62624 for accents and #1a1616 for outlines.
+Traditional palette · Red and black on linen, and black alone for mourning.
+Colour check in five views passed. Minimum contrast 5.76∶1, minimum OKLab distance 0.197.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school pistyn-sleeve --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%81%D1%82%D0%B8%D0%BD%D1%8C
+https://vyshyvanky-kolomyya-kupyty.blogspot.com/2012/08/blog-post_7291.html
+https://journals.pnu.edu.ua/index.php/msuc/article/download/847/906/
+https://folkcostume.blogspot.com/2025/04/embroidery-of-hutsul-region-part-4a.html
+https://vogue.ua/article/culture/art/skarb-naciji-kolekciya-vishitih-sorochok-bogdana-petrichuka-odna-z-nayvidomishih-v-ukrajini-49526.html
+https://localhistory.org.ua/rubrics/strii/gutsulska-vishivka-pochatku-khkh-stolittia/
+https://www.ukrinform.ua/rubric-regions/2735961-sorocka-najblizca-do-tila-gucula.html

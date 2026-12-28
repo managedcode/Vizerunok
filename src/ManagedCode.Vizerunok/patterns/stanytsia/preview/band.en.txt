@@ -1,0 +1,28 @@
+“Lviv” · Embroidered rushnyky of Stanytsia Luhanska
+Historical pattern · Stanytsia Luhanska and the villages of its former district
+The tradition was written down in 2000.
+
+A towel of the 19th century with a tree is known from Sloviianoserbsk district, also in Luhansk oblast. A woman from that district gave it to the Luhansk museum in 1971. In the 1960s people of the Stanytsia Luhanska villages also gave household things to the Luhansk museum. A school study described the embroidery of the district in the 20th century. Its author looked at the towels in the Stanytsia Luhanska museum and spoke with people in the villages.
+The frame was embroidered first, then the right half of the towel and the left one. The study does not name the stitch. Our drawings use cross-stitch.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+Vynohrad (grapes). A vine climbs through the pattern with dark bunches, lobed leaves and red buds.
+Kvitka zhyttia (flower of life). A broad red flower of eight petals with green leaves. Small flowers fill the corners.
+Liana (vine). A winding vine with roses above and bells below, with pairs of pointed leaves.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f4ecda, the main colours are #a2121c and #4d7a51, with #a2121c for accents and #1d191c for outlines.
+Lightness adjusted for visibility #2b5730 → #4d7a51.
+Traditional palette · The tree is red, green and black on pale cloth.
+Colour check in five views passed. Minimum contrast 5.80∶1, minimum OKLab distance 0.082.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school stanytsia --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://st.kharkov.ua/wp-content/uploads/2022/01/Zbirnyk-ask-rjya.pdf#page=239
+https://www.museum.dp.ua/uk/article_2015_16/
+https://realgazeta.com.ua/synie-povitria-chervone-vohon-yak-vyhliadaiut-vyshyvanky-luhanshchyny/
+https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%88%D0%BD%D0%B8%D0%BA

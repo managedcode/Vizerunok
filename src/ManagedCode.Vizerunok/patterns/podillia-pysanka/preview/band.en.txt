@@ -1,0 +1,29 @@
+“Lviv” · Pysanky of Podillia
+Historical pattern · Trostianets and villages around Nemyriv, Vinnytsia oblast
+
+Kulzhynskyi’s catalogue of the Skarzhynska collection is printed. The collection has 770 pysanky from Podillia, more than from any other place, and most of them have a folk name. Arkadii Zarembskyi brought pysanky from Pishchanka and Studene. Thirteen of them have patterns typical of the place. The Vinnytsia museum had 1,745 pysanky in May of that year. From this year on, Tetiana Pirus wrote down the names of pysanky in villages of Vinnytsia and Khmelnytskyi oblasts. Women there still knew oak leaves, grapes and little rakes.
+Lines are drawn with melted wax and a small tool called a pysachok. Then the egg goes into dyes from light to dark. In Novyi Dashiv yellow dye was made from buckwheat chaff.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+Besahy z dubovym lystiam (saddlebags with oak leaves). A slanting belt divides the egg like saddlebags thrown over a shoulder. Each field has an oak leaf and acorns. The catalogue shows this egg from Trostianets on plate 20, no. 1, with a question mark after the word for saddlebags.
+Ryba z hrebintsiamy (fish with combs). Fish with fine scales swim in rows. Their fins look like combs, and the belts have teeth too. The catalogue shows this egg from the Nemyriv area on plate 15, no. 4.
+Kachyni shyiky z hrabelkamy (ducks’ necks with little rakes). Ducks’ necks bend out in pairs from the middle, with a little rake between them. The catalogue shows this egg from the Nemyriv area on plate 18, no. 11.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #7d2219, the main colours are #fbf0d6 and #dfa02c, with #17100e for accents and #fbf0d6 for outlines.
+Traditional palette · Dark red, black, golden yellow and white, as on the eggs from the Nemyriv area in the catalogue.
+Colour check in five views passed. Minimum contrast 7.93∶1, minimum OKLab distance 0.162.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school podillia-pysanka --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208
+https://pysanky.info/Podillia/Kulzhynskyi_1.html
+https://pysanky.info/Podillia/Kulzhynskyi_2.html
+https://dspace.vspu.edu.ua/server/api/core/bitstreams/b5d37f80-dedd-4516-85cf-64449820714e/content
+https://localhistory.org.ua/texts/kolonki/podilski-pisanki-ponad-100-rokiv-tomu-ornamenti-ta-yikhni-nazvi/
+https://nz.lviv.ua/archiv/2024-5/24.pdf
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0

@@ -1,0 +1,268 @@
+{
+  "key": "boiko-pysanka",
+  "title": {
+    "en": "Boiko pysanka",
+    "uk": "Бойківська писанка",
+    "sources": [
+      "skoryk",
+      "study"
+    ]
+  },
+  "label": {
+    "en": "Boiko pysanky",
+    "uk": "Писанки бойків",
+    "sources": [
+      "skoryk",
+      "study"
+    ]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": [
+      "skoryk",
+      "study"
+    ]
+  },
+  "region": {
+    "en": "Boiko region",
+    "uk": "Бойківщина",
+    "sources": [
+      "skoryk",
+      "study"
+    ]
+  },
+  "oblast": {
+    "en": "Lviv and Ivano-Frankivsk",
+    "uk": "Львівська та Івано-Франківська",
+    "sources": [
+      "skoryk",
+      "study"
+    ]
+  },
+  "place": {
+    "en": "Mountain villages around Turka, Staryi Sambir and Dolyna in the Carpathians, among them Koblo Stare, Ploske, Rostoky and Yakubiv",
+    "uk": "Гірські села довкола Турки, Старого Самбора й Долини в Карпатах, серед них Кобло Старе, Плоске, Ростоки та Якубів",
+    "sources": [
+      "skoryk",
+      "study"
+    ]
+  },
+  "lat": 48.97,
+  "lon": 23.9,
+  "description": {
+    "en": "White lines on a brown or black egg. Suns with rays, combed spirals, fir twigs and rows of dots, all drawn in one colour with a touch of yellow at most.",
+    "uk": "Білі лінії на брунатному або чорному яйці. Сонця з променями, завитки з гребінцями, гілки смереки й рядочки крапок, усе однією барвою, хіба де-не-де трохи жовтого.",
+    "sources": [
+      "skoryk",
+      "study",
+      "colours"
+    ]
+  },
+  "history": [
+    {
+      "year": 1913,
+      "en": "The museum in Lviv keeps an egg of this year from Bitlia near Turka. Its stars are the figure that Skoryk called suns.",
+      "uk": "Львівський музей зберігає писанку цього року з Бітлі біля Турки. Її звіздки Скорик вважав сонцями.",
+      "sources": [
+        "study"
+      ]
+    },
+    {
+      "year": 1934,
+      "en": "Mykhailo Skoryk published an essay on Boiko eggs in the Sambir journal. He studied more than 500 eggs of the Boikivshchyna museum and printed five plates with the names of villages.",
+      "uk": "Михайло Скорик надрукував нарис про бойківські писанки в самбірському часописі. Він вивчив понад 500 писанок музею «Бойківщина» й подав п’ять таблиць із назвами сіл.",
+      "sources": [
+        "skoryk",
+        "study"
+      ]
+    },
+    {
+      "year": 2024,
+      "en": "The making of Boiko pysanky was added to the national list of intangible heritage.",
+      "uk": "Традицію бойківської писанки внесли до національного переліку нематеріальної спадщини.",
+      "sources": [
+        "register"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "Boikos draw with melted wax in two ways. A stylus gives an even line, a pin gives short drops. These motifs are drawn with the stylus line.",
+    "uk": "Бойки пишуть розтопленим воском двома способами. Писачок дає рівну лінію, а шпилька короткі краплі. Ці мотиви намальовано лінією, як писачком.",
+    "sources": [
+      "study"
+    ]
+  },
+  "usage": {
+    "en": "The pattern covers the egg in fields between thin lines, in belts round the middle, or as a sun on the side with small signs about it.",
+    "uk": "Узір лягає полями між тонкими лініями, поясками посередині або сонцем на боці з дрібними знаками довкола.",
+    "sources": [
+      "skoryk",
+      "study"
+    ]
+  },
+  "colors": {
+    "en": "White on onion brown or on black, as on museum eggs from the Dolyna area. A second colour is rare, yellow is one of them. Skoryk’s plates are line drawings without colour.",
+    "uk": "Білий на цибулястому або чорному тлі, як на музейних писанках із Долинщини. Друга барва трапляється рідко, часом це жовта. Таблиці Скорика чорно-білі, лише контури.",
+    "sources": [
+      "study",
+      "colours",
+      "manko",
+      "skoryk"
+    ]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#7d3512",
+      "main": "#fdf3da",
+      "second": "#f2c04a",
+      "accent": "#fdf3da",
+      "line": "#fdf3da"
+    },
+    {
+      "ground": "#1b1512",
+      "main": "#fdf3da",
+      "second": "#f2c04a",
+      "accent": "#fdf3da",
+      "line": "#fdf3da"
+    }
+  ],
+  "schemeSources": [
+    "skoryk",
+    "study"
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0,
+      3,
+      4
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0,
+        4
+      ],
+      "Bands": [
+        1,
+        5
+      ],
+      "Repeat": [
+        2,
+        3
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1913,
+      "en": "An egg from Bitlia near Turka is dated 1913, Museum of Ethnography and Crafts in Lviv, no. EP 58707.",
+      "uk": "Писанку з Бітлі біля Турки датовано 1913 роком, Музей етнографії та художнього промислу у Львові, ЕП 58707.",
+      "sources": [
+        "study"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "skoryk",
+      "kind": "Article",
+      "title": "Бойківські писанки (Літопис Бойківщини, ч. 4)",
+      "english": {
+        "title": "Boiko Pysanky (Chronicle of Boikivshchyna, no. 4)",
+        "author": "Mykhailo Skoryk"
+      },
+      "author": "Михайло Скорик",
+      "year": 1934,
+      "url": "https://pysanky.info/Boiko/Skoryk.html",
+      "supports": {
+        "en": "The five plates with egg numbers, villages and printed names of belts",
+        "uk": "П’ять таблиць із номерами писанок, селами й підписаними назвами поясків"
+      }
+    },
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+      "english": {
+        "title": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration",
+        "author": "Halyna Ivashkiv"
+      },
+      "author": "Галина Івашків",
+      "year": 2024,
+      "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf",
+      "supports": {
+        "en": "Skoryk’s work, pp. 1261–1262, the dated egg from Bitlia, pp. 1267–1268, names from Yakubiv, pp. 1274 and 1278",
+        "uk": "Праця Скорика, с. 1261–1262, датована писанка з Бітлі, с. 1267–1268, назви з Якубова, с. 1274 і 1278"
+      }
+    },
+    {
+      "id": "colours",
+      "kind": "Website",
+      "title": "Boiko Pysanky",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Boiko/Pysanky.html",
+      "supports": {
+        "en": "White lines on a coloured ground, a second colour now and then",
+        "uk": "Білі лінії на кольоровому тлі, часом друга барва"
+      }
+    },
+    {
+      "id": "manko",
+      "kind": "Website",
+      "title": "Бойківські писанки за книгою Віри Манко",
+      "english": {
+        "title": "Boiko pysanky after the book by Vira Manko"
+      },
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Boiko/Gallery/Pages/Manko.html",
+      "supports": {
+        "en": "White lines on a coloured shell, some eggs in white, yellow and the ground colour",
+        "uk": "Білі лінії на кольоровому тлі, є писанки в білій, жовтій барвах і барві тла"
+      }
+    },
+    {
+      "id": "register",
+      "kind": "News",
+      "title": "МКІП внесло традицію створення бойківської писанки до Нацпереліку елементів нематеріальної культурної спадщини",
+      "english": {
+        "title": "The Ministry of Culture added the Boiko pysanka tradition to the national list of intangible heritage"
+      },
+      "author": null,
+      "year": 2024,
+      "url": "https://www.kmu.gov.ua/news/mkip-vneslo-tradytsiiu-stvorennia-boikivskoi-pysanky-do-natspereliku-elementiv-nematerialnoi-kulturnoi-spadshchyny",
+      "supports": {
+        "en": "The national heritage listing of 2024",
+        "uk": "Внесення до національного переліку 2024 року"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Бойківщина",
+      "english": {
+        "title": "Boiko region"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 
 ## Two groups
 
-**Historical patterns** have evidence of local use before 1950. A name alone chooses from this group. All 40 entries below are historical.
+**Historical patterns** belong to community traditions. A name alone chooses from this group. “Before 1950” marks local use documented before that year. “Recorded later” marks a later record or account. The year of the record tells us when someone wrote about the tradition, which may be older.
 
 **Modern patterns** are new or modernised designs. Each credits the author, year, place and inspiration and explains why we may publish it. Find their keys with `vizerunok schools --group modern` and choose one with `--school KEY`. Adding them leaves name selection unchanged.
 
@@ -23,7 +23,7 @@ The date gives the earliest evidence identified here. The entry may describe an 
 Seven keys were removed. The dates and drawings below explain how we distinguished a community tradition from a single design.
 
 - The account of [`tavriia`](<https://ocnt.com.ua/tavrijskij-rozpis-divo-prichornomorya/>) depends on later recollections. The material for [`samchykivka`](<https://www.ukrainer.net/samchykivskyy-rozpys/>) gives no identifiable pre-1950 house, object or survey plate.
-- [`panianky`](<https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/>) is decorated Christmas baking. Food falls outside this catalogue’s scope.
+- [`panianky`](<https://mincult.gov.ua/news/tradycziyu-vypikannya-rizdvyanyh-pryanykiv-na-slobozhanshhyni-vnesly-do-naczionalnogo-pereliku-nematerialnoyi-spadshhyny-ukrayiny/>) is decorated Christmas baking. The catalogue at the time excluded food. It now accepts decorated gingerbread.
 - [`gagauz`](<https://dspace.onu.edu.ua/server/api/core/bitstreams/378621ba-8a80-471f-abd7-b8a786dba36d/content#page=4>) describes changes in carpet fashion. The [local collection](<https://thegard.city/articles/486370/hto-taki-gagauzi-z-odeschini>) in Vynohradivka lacks a dated example establishing a pre-1950 Odesa pattern.
 - The [regional centre](<https://bukcentre.cv.ua/index.php/tradytsiina-kultura/tradytsiini-remesla/5559-bessarabs-ke-goncharstvo-ta-samobutnya-tvorchist-ivana-gonchara.html>) documents pottery in `kobolchyn`. Its burnished black bowl and wire-bound vessel are undated.
 - [`ruzha`](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=148>) and [`sorokoklyn`](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=149>) identify individual designs. Kulzhynskyi’s [plate XVIII](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208>) includes no. 1221 from around Nemyriv, Podillia. The [Kosiv examples](#hutsul-pysanka) have their own museum records.
@@ -165,7 +165,7 @@ Shukhevych’s embroidery samples entered the National Museum in Lviv in 1912–
 
 ### Sources
 
-1. [Ukrainian vyshyvanky: ornaments, symbols and regional features (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
+1. [Ukrainian embroidered shirts: ornaments, symbols and regional features](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
 2. [Nyz, a counted-thread stitch](<https://uk.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D1%8C>) — Overview and terminology
 3. [Hutsul ornament](<https://uk.wikipedia.org/wiki/%D0%93%D1%83%D1%86%D1%83%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BE%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82>) — Overview and terminology
 4. [Kosmach shirt, museum record (museum-digital Kyiv)](<https://kyiv.ua.museum-digital.org/object/3073>) — Objects and their decoration
@@ -304,7 +304,7 @@ In the Boiko villages of the Rozhniativ and Dolyna areas, geometric designs in h
 
 ### Sources
 
-1. [Ukrainian vyshyvanky: ornaments, symbols and regional features (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
+1. [Ukrainian embroidered shirts: ornaments, symbols and regional features](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
 2. [L. Semchuk. Embroidery in the folk dress of the Rozhniativ and Dolyna areas (The Ethnology Notebooks, 2009)](<https://nz.lviv.ua/archiv/2009-5-6/25.pdf>) — Regional history and technique
 3. [Ivan Honchar Museum · KN-14819](<https://honchar.org.ua/collections/detail/3297>) — Woman’s shirtfront, triangle at side band
 4. [Boikos](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9%D0%BA%D0%B8>) — Further reading
@@ -337,7 +337,7 @@ A toy-making school opened in Yavoriv in 1896. [5](<https://nz.lviv.ua/archiv/20
 
 ### Sources
 
-1. [The heritage of Yavoriv: folk painting, toys, embroidery and pie (ZAXID.NET)](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>) — Local practice and makers
+1. [Yavoriv heritage: folk painting, toy, embroidery, pie](<https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727>) — Local practice and makers
 2. [Yavoriv toy](<https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0>) — Overview and terminology
 3. [The Yavoriv toy: a tradition known around the world (Radio Svoboda)](<https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html>) — Local practice and makers
 4. [National list of elements of the intangible cultural heritage of Ukraine (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=10>) — Heritage listing, p. 10 (2024)
@@ -375,7 +375,7 @@ The eight-pointed star is called zvizda or vitriak. Nataliia Bendiuk illustrates
 ### Sources
 
 1. [N. Bendiuk. Flower symbolism in the decorative and applied art of Volyn (Ostroh Local History Collection)](<https://eprints.oa.edu.ua/id/eprint/2921/1/Bendiuk%20Nataliia.pdf>) — The star on the Hoshcha shirt and the 1912 cuff
-2. [Ukrainian vyshyvanky: ornaments, symbols and regional features (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
+2. [Ukrainian embroidered shirts: ornaments, symbols and regional features](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
 3. [Volyn folk dress](<https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%96%D0%B9>) — Overview and terminology
 4. [Ivan Honchar Museum · KN-6560](<https://honchar.org.ua/collections/detail/3215>) — Man’s shirt, red figure on the chest
 
@@ -408,7 +408,7 @@ The Borshchiv museum collection includes a late 19th-century shirt from Horoshov
 ### Sources
 
 1. [Borshchiv embroidery](<https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D1%89%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B8%D1%88%D0%B8%D0%B2%D0%BA%D0%B0>) — Overview and terminology
-2. [Ukrainian vyshyvanky: ornaments, symbols and regional features (ZAXID.NET, interview with Tetiana Kutsyr)](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
+2. [Ukrainian embroidered shirts: ornaments, symbols and regional features](<https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641>) — Local practice and makers
 3. [The Borshchiv vyshyvanka · Radio Svoboda](<https://www.radiosvoboda.org/a/festyval-borshchivska-vyshyvanka/29481976.html>) — Museum collection, Horoshova shirt
 4. [Ivan Honchar Museum · KN-10417 · p. 15](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=15>) — Man’s lower sleeve, purple figure
 5. [Ivan Honchar Museum · KN-10417 · p. 18](<https://baza.honchar.org.ua/upload/2021/12/Honchar_museum_katalog_vishivok_KN_10417.pdf#page=18>) — Blue unit on the shirtfront
@@ -684,7 +684,7 @@ The museum dates the Chornoriky examples to 1913 and the Lukavytsia example to 1
 
 1. [The Lemko pysanka: simple, quick and stylish (Ukrinform)](<https://www.ukrinform.ua/rubric-regions/2682236-lemkivska-pisanka-prosto-svidko-i-stilno.html>) — Local practice and makers
 2. [Lemko pysanky (pysanky.info)](<https://pysanky.info/Lemko/Pysanky.html>) — Local practice and terminology
-3. [H. Ivashkiv · The Ethnology Notebooks 5](<https://nz.lviv.ua/archiv/2024-5/24.pdf>) — Lemko pin work and ground colours, pp. 11 and 18 of PDF
+3. [The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration](<https://nz.lviv.ua/archiv/2024-5/24.pdf>) — Lemko pin work and ground colours, pp. 11 and 18 of PDF
 4. [Museum of Ethnography and Crafts, Lviv · Storozhi Velyki](<https://www.pysanka.org.ua/pysanka/p-021.html>) — Stylus work in 1911
 5. [Museum of Ethnography and Crafts, Lviv · EP 59145](<https://www.pysanka.org.ua/pysanka/p-001.html>) — Pysanka, cross
 6. [Museum of Ethnography and Crafts, Lviv · EP 59173](<https://www.pysanka.org.ua/pysanka/p-003.html>) — Pysanka, radiating marks
@@ -719,7 +719,7 @@ Rows of "moons" can be seen on shirts in photographs from a Ternopil exhibition 
 
 ### Sources
 
-1. [T. Kutsyr. The Horodok centre of folk embroidery: history, present state and prospects (The Ethnology Notebooks, 2020)](<https://nz.lviv.ua/archiv/2020-4/6.pdf>) — Regional history and technique
+1. [Horodok as the center of folk embroidery: history, current state, development prospects](<https://nz.lviv.ua/archiv/2020-4/6.pdf>) — Regional history and technique
 2. [Horodok stitch](<https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%88%D0%BE%D0%B2>) — Overview and terminology
 3. [National list of elements of the intangible cultural heritage of Ukraine (Ministry of Culture of Ukraine, July 2024)](<https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=33>) — Heritage listing, p. 33 (2024)
 4. [Museum of Ethnography and Crafts, Lviv · T. Kutsyr (2020) · EP 2566 · fig. 7 · p. 802](<https://nz.lviv.ua/archiv/2020-4/6.pdf#page=6>) — Woman’s shoulder inset, small flower beside the wavy stem
@@ -1120,7 +1120,7 @@ The 1911 egg is recorded only to Kosiv county. The wedge designs on plate XVIII 
 2. [Museum of Ethnography and Crafts, Lviv · EP 54762](<https://www.pysanka.org.ua/pysanka/p-238.html>) — Pysanka, crossing of bands
 3. [Museum of Ethnography and Crafts, Lviv · EP 57176](<https://www.pysanka.org.ua/pysanka/p-049.html>) — Pysanka, field between bands
 4. [Museum of Ethnography and Crafts, Lviv · EP 57849](<https://www.pysanka.org.ua/pysanka/p-060.html>) — Pysanka, eight sectors
-5. [S. Kulzhynskyi · Description of a collection of folk pysanky](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208>) — Plate 18, Podillia comparison only
+5. [Description of a Collection of Folk Easter Eggs](<https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208>) — Plate 18, Podillia comparison only
 6. [H. Ivashkiv · The Ethnology Notebooks 5](<https://nz.lviv.ua/archiv/2024-5/24.pdf#page=20>) — Pysanky from Pistyn
 
 <a id="kozatska"></a>

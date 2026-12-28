@@ -1,0 +1,289 @@
+{
+  "key": "kobolchyn",
+  "order": 35,
+  "title": {
+    "en": "Kobolchyn smoked pottery",
+    "uk": "Коболчинська димлена кераміка",
+    "sources": [
+      "motyl",
+      "register"
+    ]
+  },
+  "label": {
+    "en": "Kobolchyn",
+    "uk": "Коболчин",
+    "sources": [
+      "motyl"
+    ]
+  },
+  "craft": {
+    "en": "Smoked and burnished pottery",
+    "uk": "Димлена й лощена кераміка",
+    "sources": [
+      "motyl",
+      "bezhenar"
+    ]
+  },
+  "region": {
+    "en": "Bukovyna",
+    "uk": "Буковина",
+    "sources": [
+      "motyl",
+      "borenko"
+    ]
+  },
+  "oblast": {
+    "en": "Chernivtsi",
+    "uk": "Чернівецька",
+    "sources": [
+      "register"
+    ]
+  },
+  "place": {
+    "en": "Kobolchyn, Dnistrovskyi district, Chernivtsi oblast",
+    "uk": "Коболчин, Дністровський район, Чернівецька область",
+    "sources": [
+      "register",
+      "wiki"
+    ]
+  },
+  "lat": 48.502,
+  "lon": 27.372,
+  "description": {
+    "en": "Silver-grey lines shine on dark matt clay. There are stripes, waves, zigzags, loops and spirals, with rows of tiny marks from a toothed wheel.",
+    "uk": "На темній матовій глині блищать сріблясто-сірі лінії. Це смужки, хвилі, зигзаги, петлі та спіралі, а поміж ними дрібні сліди зубчастого коліщатка.",
+    "sources": [
+      "motyl",
+      "borenko"
+    ]
+  },
+  "technique": {
+    "en": "The potter rubs lines on the dry clay with something smooth and rolls a toothed wheel over it. During firing the chimney is closed, so the smoke turns the clay black. The rubbed lines stay shiny.",
+    "uk": "Гончар натирає лінії гладеньким знаряддям і прокочує зубчасте коліщатко. Під час випалу димар закривають, і від диму глина чорніє. Натерті лінії лишаються блискучими.",
+    "sources": [
+      "motyl",
+      "ukrinform",
+      "bezhenar"
+    ]
+  },
+  "usage": {
+    "en": "Such lines cover jugs, narrow-necked flasks and pots. The spiral runs inside the bowl for grinding poppy seed, called a makitra.",
+    "uk": "Такими лініями прикрашали глечики, баньки й горщики. Спіраль біжить усередині макітри, у якій терли мак.",
+    "sources": [
+      "motyl",
+      "borenko"
+    ]
+  },
+  "colors": {
+    "en": "Smoked clay ranges from deep black to metallic grey. The lines on it look silver or darker than the clay, depending on the light. We chose the shades for the screen.",
+    "uk": "Димлена глина буває від глибоко чорної до сірої, як метал. Лінії на ній здаються то сріблястими, то темнішими за глину, залежно від світла. Відтінки для екрана добрали ми.",
+    "sources": [
+      "motyl"
+    ]
+  },
+  "history": [
+    {
+      "year": 1933,
+      "en": "In the first third of the 20th century Kobolchyn had about 200 potters. That is every third house.",
+      "uk": "У першій третині ХХ століття в Коболчині було близько 200 гончарів. Тобто гончарювали в кожній третій хаті.",
+      "sources": [
+        "borenko",
+        "motyl"
+      ]
+    },
+    {
+      "year": 1965,
+      "en": "The oldest dated smoked vessels with this ornament that we found are from the middle of the 20th century. They are kept in museums in Lviv and Opishnia. Older pieces may exist, but we have not found a date for them.",
+      "uk": "Найдавніші датовані димлені посудини з таким візерунком, які ми знайшли, походять із середини ХХ століття. Вони зберігаються в музеях Львова й Опішного. Можливо, є й старіші, але дати для них ми не знайшли.",
+      "sources": [
+        "motyl"
+      ]
+    },
+    {
+      "year": 2008,
+      "en": "The potter Ivan Honchar opened a pottery museum in the village. It holds about a thousand vessels.",
+      "uk": "Гончар Іван Гончар відкрив у селі музей гончарства. У ньому близько тисячі виробів.",
+      "sources": [
+        "bezhenar",
+        "motyl"
+      ]
+    },
+    {
+      "year": 2023,
+      "en": "Kobolchyn pottery was added to the national list of intangible cultural heritage as number 88.",
+      "uk": "Коболчинську кераміку внесли до Національного переліку нематеріальної культурної спадщини під номером 88.",
+      "sources": [
+        "register"
+      ]
+    }
+  ],
+  "pen": "carve",
+  "palettes": [
+    {
+      "ground": "#26282c",
+      "main": "#c3c8ce",
+      "second": "#8f969e",
+      "accent": "#eef1f4",
+      "line": "#7b828a"
+    },
+    {
+      "ground": "#1c1d20",
+      "main": "#b9bcc0",
+      "second": "#878b90",
+      "accent": "#e9e7e2",
+      "line": "#74787d"
+    },
+    {
+      "ground": "#a4a8ac",
+      "main": "#2b2e32",
+      "second": "#4a4f55",
+      "accent": "#121316",
+      "line": "#565c62"
+    }
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "motyl",
+    "borenko"
+  ],
+  "layout": {
+    "focus": {
+      "Radial": [
+        0
+      ],
+      "Bands": [
+        1,
+        3,
+        4
+      ],
+      "Repeat": [
+        2,
+        5
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "recorded",
+    "object": "pottery",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1965,
+      "en": "A burnished smoked bowl and a flask from Kobolchyn in the Lviv open-air museum are dated to the middle of the 20th century. The craft is older, but its ornament was described later.",
+      "uk": "Лощені димлені макітру й баньку з Коболчина у львівському скансені датовано серединою ХХ століття. Саме ремесло старше, але візерунок описали пізніше.",
+      "sources": [
+        "motyl"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "motyl",
+      "title": "The Traditional Ceramics of Bukovyna of the XIXth–XXth Centuries: Historical, Cultural and Artistic Features",
+      "author": "Romana Motyl",
+      "year": 2022,
+      "kind": "Article",
+      "url": "https://ethnology.ich.md/wp-content/uploads/3.Motili_REC.Vol_.31.2022-3.pdf",
+      "supports": {
+        "en": "Burnished stripes, waves, zigzags and spirals of Kobolchyn, pp. 25–26. Pictures of three dated vessels, figures 1, 7 and 8, pp. 28–29",
+        "uk": "Лощені смуги, хвилі, зигзаги та спіралі Коболчина, с. 25–26. Світлини трьох датованих посудин, рис. 1, 7 і 8, с. 28–29"
+      }
+    },
+    {
+      "id": "borenko",
+      "title": "Традиційна кераміка Буковини ХІХ – ХХ ст.: історичний і культурний аспекти (на основі фондової збірки Львівського скансену)",
+      "english": {
+        "title": "Traditional ceramics of Bukovyna of the 19th and 20th centuries: historical and cultural aspects (based on the collection of the Lviv open-air museum)",
+        "author": "Nadiia Borenko"
+      },
+      "author": "Надія Боренько",
+      "year": 2018,
+      "kind": "Article",
+      "url": "https://hj.chnu.edu.ua/hj/article/download/213/213/324",
+      "supports": {
+        "en": "Toothed spirals in bowls and the jug with crossed four-row bands, p. 58",
+        "uk": "Зубчасті спіралі в макітрах і глек із перехрещеними чотирирядними смугами, с. 58"
+      }
+    },
+    {
+      "id": "bezhenar",
+      "title": "Бессарабське гончарство та самобутня творчість Івана Гончара",
+      "english": {
+        "title": "Bessarabian pottery and the distinctive work of Ivan Honchar",
+        "author": "Alona Bezhenar"
+      },
+      "author": "Альона Беженар",
+      "year": 2021,
+      "kind": "Article",
+      "url": "https://bukcentre.cv.ua/index.php/tradytsiina-kultura/tradytsiini-remesla/5559-bessarabs-ke-goncharstvo-ta-samobutnya-tvorchist-ivana-gonchara.html",
+      "supports": {
+        "en": "Smoked ware was decorated by burnishing. Pictures of a burnished bowl and a wire-bound pot, both undated",
+        "uk": "Димлені вироби прикрашали лощенням. Світлини лощеної макітри й дротованого пасківника, обидва без дати"
+      }
+    },
+    {
+      "id": "ukrinform",
+      "title": "Секрети випалу чорнодимленої кераміки",
+      "english": {
+        "title": "Secrets of firing black smoked pottery",
+        "author": "Vitalii Oliinyk"
+      },
+      "author": "Віталій Олійник",
+      "year": 2024,
+      "kind": "News",
+      "url": "https://www.ukrinform.ua/rubric-regions/3906914-sekreti-vipalu-cornodimlenoi-keramiki.html",
+      "supports": {
+        "en": "How the smoke blackens the clay, and the potters of the village",
+        "uk": "Як глина чорніє від диму та про гончарів села"
+      }
+    },
+    {
+      "id": "emkp",
+      "title": "Recording traditional Western Moldavian (north-eastern Romania and south-western Ukraine) pottery: disappearing skills, knowledge and vessels",
+      "author": "Michela Spataro, Viacheslav Kushnir, Romana Motyl, Nadiya Borenko",
+      "year": 2022,
+      "kind": "Website",
+      "url": "https://www.emkp.org/western-moldavian-romania-ukraine-pottery/",
+      "supports": {
+        "en": "Black burnished ware from Kobolchyn and the potter Ivan Honchar",
+        "uk": "Чорнолощені вироби з Коболчина та гончар Іван Гончар"
+      }
+    },
+    {
+      "id": "register",
+      "title": "Національний перелік елементів нематеріальної культурної спадщини України",
+      "english": {
+        "title": "National List of Elements of the Intangible Cultural Heritage of Ukraine",
+        "author": "Ministry of Culture of Ukraine"
+      },
+      "author": "Міністерство культури України",
+      "year": 2026,
+      "kind": "Register",
+      "url": "https://mincult.gov.ua/wp-content/uploads/2026/10/nacz%E3%80%93onalnyy%E3%80%93-perelik-elementiv-nks_compressed.pdf",
+      "supports": {
+        "en": "Entry 088, order of 26 December 2023",
+        "uk": "Запис 088, наказ від 26 грудня 2023 року"
+      }
+    },
+    {
+      "id": "wiki",
+      "title": "Коболчин",
+      "english": {
+        "title": "Kobolchyn"
+      },
+      "author": null,
+      "year": null,
+      "kind": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B1%D0%BE%D0%BB%D1%87%D0%B8%D0%BD",
+      "supports": {
+        "en": "Location of the village",
+        "uk": "Розташування села"
+      }
+    }
+  ]
+}

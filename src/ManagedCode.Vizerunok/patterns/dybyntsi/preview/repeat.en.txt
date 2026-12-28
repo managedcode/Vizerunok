@@ -1,0 +1,28 @@
+“Lviv” · Painted bowls of Dybyntsi
+Historical pattern · Dybyntsi, Obukhiv district, Kyiv oblast
+
+In the late 17th century the potters of Dybyntsi and the villages around it had their own guild. The Ivan Honchar Museum keeps a Dybyntsi bowl of the late 19th century. Its middle holds four petals with four spirals between them. The potters of the village founded an artel on the initiative of K. Masiuk. In the 1960s painted ware was revived here with the help of O. Danchenko. The craft stopped in the 1990s.
+The bowl was covered with white or red-ochre slip. The painter drew at once, without a pencil sketch, letting liquid clay run from a cow’s horn. First came the contour, then the colours, then the glaze.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Bunches of grapes and fan-shaped flowers hang on wandering stems with small leaves.
+A bent branch carries a tulip, fan flowers and a bunch of grapes. Such an uneven branch was often drawn on the bottom of a bowl.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #f1e2ba, the main colours are #a63f22 and #4c6b34, with #dca43c for accents and #2e1a12 for outlines.
+Traditional palette · Red ochre, green and yellow with a dark brown line on a white or red-ochre ground.
+Colour check in five views passed. Minimum contrast 4.36∶1, minimum OKLab distance 0.166.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school dybyntsi --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://honchar.org.ua/collections/detail/2269
+https://honchar.org.ua/collections/detail/1922
+https://esu.com.ua/article-24210
+http://icr.org.ua/wp-content/uploads/2025/07/UK30.pdf
+https://pyrohiv.com/upload/product/1719878400/file_66844ac45ecfc.pdf
+https://www.etnolog.org.ua/pdf/stories/monografiji/2019/dekor.pdf
+https://uk.wikipedia.org/wiki/%D0%94%D0%B8%D0%B1%D0%B8%D0%BD%D1%86%D1%96

@@ -1,0 +1,227 @@
+{
+  "key": "ornek-kilim",
+  "lat": 44.8875,
+  "lon": 34.9875,
+  "pen": "weave",
+  "schemes": [
+    "Bands",
+    "Repeat",
+    "Axis"
+  ],
+  "schemeSources": [
+    "study",
+    "museum"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#27221f",
+      "main": "#b9512f",
+      "second": "#efe2c4",
+      "accent": "#4d6aa3",
+      "line": "#c99a3f"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "carpets",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1925,
+      "en": "The Bakhchysarai museum keeps kilims of the early 20th century. One has toothed diamonds between combs, another has “anvils”.",
+      "uk": "У Бахчисарайському музеї є килими початку ХХ століття. На одному зубчасті ромби між гребенями, на іншому «ковадла».",
+      "sources": [
+        "study"
+      ]
+    }
+  },
+  "title": {
+    "en": "Crimean Tatar kilims",
+    "uk": "Кримськотатарські килими",
+    "sources": [
+      "study",
+      "museum"
+    ]
+  },
+  "label": {
+    "en": "Crimean kilims",
+    "uk": "Кримські килими",
+    "sources": [
+      "study"
+    ]
+  },
+  "region": {
+    "en": "Crimea, Ukraine",
+    "uk": "Крим, Україна",
+    "sources": [
+      "study",
+      "wiki"
+    ]
+  },
+  "oblast": {
+    "en": "Autonomous Republic of Crimea",
+    "uk": "Автономна Республіка Крим",
+    "sources": [
+      "study",
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Taraktash (now Dachne), Koz and Tokluk near Sudak",
+    "uk": "Таракташ (тепер Дачне), Коз і Токлук біля Судака",
+    "sources": [
+      "study",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Carpet weaving",
+    "uk": "Килимарство",
+    "sources": [
+      "study"
+    ]
+  },
+  "description": {
+    "en": "The pattern is made of straight steps: diamonds, combs, waves, “anvils” and “poplars”. Broad bands with figures alternate with thin stripes. Almost every figure has a name of its own.",
+    "uk": "Візерунок складено з прямих сходинок: ромби, гребені, хвилі, «ковадла» й «тополі». Широкі смуги з фігурами чергуються з тонкими смужками. Майже кожна фігура має свою назву.",
+    "sources": [
+      "study",
+      "museum",
+      "ornek"
+    ]
+  },
+  "technique": {
+    "en": "Women spun wool and wove smooth kilims without pile on a horizontal loom. Coloured threads turn back at the edge of each figure, so small slits remain there. Narrow strips were sewn together.",
+    "uk": "Жінки пряли вовну й на горизонтальному верстаті ткали гладкі килими без ворсу. Кольорова нитка повертає назад на краю кожної фігури, тож там лишаються маленькі щілинки. Вузькі смуги зшивали.",
+    "sources": [
+      "study",
+      "museum"
+    ]
+  },
+  "usage": {
+    "en": "Kilims covered floors and the low sofas along the walls. In Taraktash a kilim was handed down in the family, and every bride had to have one in her dowry.",
+    "uk": "Килимами вкривали підлогу й низькі дивани вздовж стін. У Таракташі килим передавали у спадок, і він мусив бути в приданому кожної нареченої.",
+    "sources": [
+      "study"
+    ]
+  },
+  "colors": {
+    "en": "Dark blue, light blue, brown, yellow, orange and white, often on black. Madder gave the red. We kept five colours and left out the rare rosy tone.",
+    "uk": "Темно-синій, блакитний, коричневий, жовтий, помаранчевий і білий, часто на чорному. Червоне фарбували мареною. Ми взяли п’ять кольорів, а рідкісний рожевуватий пропустили.",
+    "sources": [
+      "study",
+      "museum"
+    ]
+  },
+  "history": [
+    {
+      "year": 1928,
+      "en": "Usein Bodaninskyi described the old kilims of the Bakhchysarai palace. They had served in mosques and homes before they came to the museum.",
+      "uk": "Усеїн Боданінський описав старі килими Бахчисарайського палацу. До музею вони служили в мечетях і домівках.",
+      "sources": [
+        "study"
+      ]
+    },
+    {
+      "year": null,
+      "en": "The surviving kilims come mostly from Koz, Tokluk, Taraktash and Kutlakh. They were woven in the late 19th and early 20th centuries.",
+      "uk": "Збережені килими походять переважно із сіл Коз, Токлук, Таракташ і Кутлах. Їх виткали наприкінці ХІХ – на початку ХХ століття.",
+      "sources": [
+        "study"
+      ]
+    },
+    {
+      "year": 1944,
+      "en": "After the deportation women went on weaving in Uzbekistan. One of them brought her kilims home to Crimea in 1990. One is now in a Berlin museum.",
+      "uk": "Після депортації жінки ткали далі в Узбекистані. Одна з них 1990 року привезла свої килими додому, до Криму. Один тепер у берлінському музеї.",
+      "sources": [
+        "study",
+        "berlin"
+      ]
+    },
+    {
+      "year": 1994,
+      "en": "Mamut Churlu led an expedition to the Sudak area. It found kilims woven in Crimea before 1940. He also drew up a table of the main motifs, and weavers use it now.",
+      "uk": "Мамут Чурлу повіз експедицію на Судаччину. Там знайшли килими, виткані в Криму до 1940 року. Він також склав таблицю головних мотивів, і нею користуються майстрині.",
+      "sources": [
+        "study",
+        "museum"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Dachne, Sudak Municipality",
+      "author": null,
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Dachne,_Sudak_Municipality",
+      "supports": {
+        "en": "Taraktash, the present name and the location",
+        "uk": "Таракташ, теперішня назва й розташування"
+      }
+    },
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Традиционное крымскотатарское килимарство",
+      "english": {
+        "title": "Traditional Crimean Tatar kilim weaving",
+        "author": "Nuriia Akchurina-Muftiieva"
+      },
+      "author": "Нурия Акчурина-Муфтиева",
+      "year": 2018,
+      "url": "https://crimeanreview.ru/wp-content/uploads/2019/12/kio_2018_2.pdf#page=181",
+      "supports": {
+        "en": "Kinds of kilims, villages, dyes, dowry and names of motifs, pages 185–188; photographs and drawings in figures 3 and 4",
+        "uk": "Види килимів, села, барвники, придане й назви мотивів, сторінки 185–188; фото й рисунки на іл. 3 і 4"
+      }
+    },
+    {
+      "id": "museum",
+      "kind": "Article",
+      "title": "Технология производства крымскотатарского килима (по итогам выставки «Вечно молодое древнее искусство»)",
+      "english": {
+        "title": "How the Crimean Tatar kilim is made (after the exhibition “Ancient art, forever young”)",
+        "author": "L. S. Tevfikova"
+      },
+      "author": "Л. С. Тевфикова",
+      "year": 2012,
+      "url": "https://history.org.ua/liberua/978-966-174-174-3/978-966-174-174-3.pdf#page=459",
+      "supports": {
+        "en": "Three kinds of kilims, the weaver Sherfe Abdulvaapova from Otuz and fifteen named motifs, pages 456–460",
+        "uk": "Три види килимів, майстриня Шерфе Абдульваапова з Отузів і п’ятнадцять названих мотивів, сторінки 456–460"
+      }
+    },
+    {
+      "id": "berlin",
+      "kind": "Museum",
+      "title": "Museum Europäischer Kulturen · Teppich (Kelim) II C 2703",
+      "author": null,
+      "year": null,
+      "url": "https://smb.museum-digital.de/object/108496",
+      "supports": {
+        "en": "Kilim woven by a deported Crimean Tatar woman in the 1960s and later used in Sudak",
+        "uk": "Килим, який виткала депортована кримська татарка в 1960-х роках; потім ним користувалися в Судаку"
+      }
+    },
+    {
+      "id": "ornek",
+      "kind": "Website",
+      "title": "Орьнек (ornek-crimea.com)",
+      "english": {
+        "title": "Örnek (ornek-crimea.com)"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://www.ornek-crimea.com/about-ornek-crh",
+      "supports": {
+        "en": "Geometric motifs prevail in weaving; the diamond is called köbek",
+        "uk": "У ткацтві переважають геометричні мотиви; ромб називають «кобек»"
+      }
+    }
+  ]
+}

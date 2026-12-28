@@ -6,9 +6,10 @@ One folder describes one pattern, called a *school* in the tool. A motif is a re
 
 ## 1. Check the evidence and copy the example
 
-Both groups need a cited place, at least five distinct motifs and two independent pages besides Wikipedia. Use direct links. Include a relevant Wikipedia article as extra reading. Distinguish the place of manufacture from the collecting locality.
+Cite the place of manufacture and distinguish it from the place where someone collected the object. Supply at least five distinct, sourced motifs. Open each source to make sure readers can reach it. Use two independent pages besides Wikipedia for `documented` and `modern`. One page besides Wikipedia is enough for `recorded`. Include a relevant Wikipedia article as extra reading when available.
 
-- **Historical** (`documented`). A museum record, study or book must show a repeated community ornament on a local object before 1950. Keep the date of the object separate from the publication year. A register entry alone is insufficient. A revival must continue documented objects. Exclude individual artworks, personal styles and recent inventions from this group.
+- **Historical, documented before 1950** (`documented`). A museum record, study or book must show that a local community used the ornament before 1950. Keep the date of the object separate from the publication year. A register entry alone is insufficient.
+- **Historical, recorded later** (`recorded`). Use this for a folk tradition when the earliest evidence you found dates from 1950 or later, or when a later account describes earlier use. A single article or interview can suffice. A name can select either kind of historical pattern.
 - **Modern** (`modern`). Credit a new or modernised design to its author. Document where and when it was made, what inspired it and why it may be published. Choose it by key with `--school my-key`. A name alone selects a historical school.
 
 Open a terminal in the folder containing `Vizerunok.slnx`. With the .NET 10 and 11 SDKs, build the local tool once **before editing**.
@@ -52,11 +53,15 @@ Write each fact in `en` and `uk` with its own `sources` list. Keep the English f
 | `colors`, `palettes` | Describe the documented colours in words. Choose screen equivalents for each role below. |
 | `schemes`, `schemeSources` | Choose the closest layouts and cite the objects or descriptions that informed the choice. Use `Bands` for strips, `Repeat` for a field, `Medallion` for a centre, `Radial` for rays or `Axis` for a design along a stem. |
 
-**Historical.** Set `acceptance.status` to `documented`. In `acceptance`, keep `repeatable` true, `singleAuthor` and `recentInvention` false only when the evidence warrants it. Choose the object from `shirts`, `rushnyky`, `carpets`, `runners`, `kerchiefs`, `belts`, `cloth`, `blankets`, `collars`, `pottery`, `wood`, `metal`, `eggs`, `walls`, `stoves` or `paper`. For a revival add `"revival": true` and `"continuesHistoricalObjects": true` with the link explained in the history.
+**What the ornament decorates.** For every status, choose one `acceptance.object` key from `shirts`, `rushnyky`, `carpets`, `runners`, `kerchiefs`, `belts`, `cloth`, `blankets`, `collars`, `pottery`, `wood`, `metal`, `eggs`, `walls`, `stoves`, `paper`, `facades` or `gingerbread`.
 
-In `earliest` describe the oldest evidence you found. Cite the museum record, study or book. Preserve the wording of a date range in both languages and use its last possible year as the numeric bound, for example `1900` for the late nineteenth century. Use negative years for BCE. Never turn an uncertain period into an exact date in the text.
+**Historical.** Set `acceptance.status` to `documented` or `recorded`. Both require a repeatable community ornament. Set `repeatable` to `true` and both `singleAuthor` and `recentInvention` to `false`. Exclude individual artworks, personal styles and recent inventions. For a revival add `"revival": true` and `"continuesHistoricalObjects": true`. Explain the link to earlier objects in the history.
 
-**Modern.** Replace the whole `acceptance` object. Use exactly `status` (`modern`), `object` (same list plus `facades`), `repeatable` (`true`), `author`, `year`, `basis` and `rights`. Write `author` and `basis` as `{en, uk, sources}`. Identify the older ornament, plant or place behind the design. Give the creation year as an integer. In `rights` use only `en` and `uk` to explain permission to publish the drawing. Keep the cited `place` at the top level. See the [fictional example](../tests/ManagedCode.Vizerunok.Tests/Fixtures/test-modern/pattern.json).
+In `earliest`, describe the oldest evidence you found in both languages and cite it in `sources`. For `documented`, cite the museum record, study or book and give a `year` before 1950. For `recorded`, cite at least one source besides Wikipedia. Use the year of the record or account, up to and including the current year. If a 2018 interview recalls an older custom, give `2018` and explain what the speaker remembered. The recording date tells us when someone wrote about the custom. Its beginnings may be much older.
+
+Keep the wording of a date range in both languages and use its last possible year as the numeric bound, for example `1900` for the late nineteenth century. Use negative years for BCE. Year zero is invalid.
+
+**Modern.** Replace the whole `acceptance` object. Use exactly `status` (`modern`), `object`, `repeatable` (`true`), `author`, `year`, `basis` and `rights`. Write `author` and `basis` as `{en, uk, sources}`. Identify the older ornament, plant or place behind the design. Give the creation year as an integer. In `rights` use only `en` and `uk` to explain permission to publish the drawing. Keep the cited `place` at the top level. See the [fictional example](../tests/ManagedCode.Vizerunok.Tests/Fixtures/test-modern/pattern.json).
 
 ## 3. Draw one motif per file
 
@@ -64,6 +69,7 @@ Keep at least five distinct files in `motifs/`. Name them `01.json`, `02.json` a
 
 - Use the local `name` as published, with transliteration and a short translation in English. If the source gives no name, remove `name` and write `"unnamed": true`. Describe the visible shapes in `description`. Add `meaning` only with published support and qualify it as “often read as”.
 - Choose `Round`, `Square` or `Triangular` for `figure` according to the overall shape. Use `Any` for an unclassified plant or bird.
+- After `figure` you may add `subject` to say what the motif depicts. Use exactly `Geometric`, `Plants`, `Animals` or `Things`. Omit the field if the subject is unknown.
 - Put the supporting IDs in `sources` and copy one of their exact URLs into `provenance.url`. Use `interpretation` for your own rendering from a description, including the sample drawings here. Use `transcription` only after comparing the drawing directly with an object or plate. Supply `museum` and `inventory`, or `publication` and `plate`, plus bilingual `date` and `place` in `provenance`. Record any uncertain or damaged area honestly.
 - Only in a modern pattern, use `original` for a motif drawn for Vizerunok. Its cited `url` must document the subject of the drawing.
 - Set `pen` once in `pattern.json`. Counted work uses `stitch`, `weave` or `bead`. For drawn work choose `brush`, `glaze`, `carve`, `print`, `cut` or `wax`. The natural style uses this technique for the marks.
@@ -121,6 +127,6 @@ From the repository root run `./eng/regenerate.sh` to rebuild the catalogue, ref
 dotnet run --project src/ManagedCode.Vizerunok.Cli -c Release --no-build -- check --school my-key
 ```
 
-Can a reader open the sources, identify the object, date and region, and verify every name and claim in both languages? Does each transcription match the original, including empty cells and orientation? Are the repeats continuous and the small details clear? Exclude any motif resembling a swastika. A person checks the historical claims. The tool checks the fields, references, drawings and colours.
+Can a reader open the sources, identify the object, date and region, and verify every name and claim in both languages? Does each transcription match the original, including empty cells and orientation? Are the repeats continuous and the small details clear? Exclude any motif resembling a swastika. Reviewers open the links and check the claims. The tool checks fields, URL format, citations, drawings and colours offline.
 
 Open a pull request with `src/ManagedCode.Vizerunok/patterns/my-key/` including `preview/`, `README.md` and `README.uk.md`. Use the full folder path when selecting files in Git, since Git tracks the shortcut separately. Mention the strongest evidence and any uncertainties. One folder is a complete submission. Maintainers group additions for the site's four equal borders and review the reference pictures before release.

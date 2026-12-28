@@ -1,0 +1,240 @@
+{
+  "key": "pistyn-sleeve",
+  "lat": 48.36167,
+  "lon": 25.02444,
+  "pen": "stitch",
+  "schemes": [
+    "Bands",
+    "Axis",
+    "Repeat"
+  ],
+  "schemeSources": [
+    "tkachuk"
+  ],
+  "layout": {},
+  "palettes": [
+    {
+      "ground": "#fbf6ea",
+      "main": "#a62624",
+      "second": "#1a1616",
+      "accent": "#a62624",
+      "line": "#1a1616"
+    }
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "shirts",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1900,
+      "en": "A shirt from Pistyn in the Bohdan Petrychuk collection is dated to the late 19th century.",
+      "uk": "Сорочку з Пістиня в колекції Богдана Петричука датовано кінцем ХІХ століття.",
+      "sources": [
+        "vogue"
+      ]
+    }
+  },
+  "title": {
+    "en": "The embroidered sleeve of Pistyn",
+    "uk": "Писаний рукав із Пістиня",
+    "sources": [
+      "tkachuk"
+    ]
+  },
+  "label": {
+    "en": "Pistyn sleeve",
+    "uk": "Пістинський рукав",
+    "sources": [
+      "tkachuk"
+    ]
+  },
+  "region": {
+    "en": "Hutsul region",
+    "uk": "Гуцульщина",
+    "sources": [
+      "tkachuk",
+      "wiki"
+    ]
+  },
+  "oblast": {
+    "en": "Ivano-Frankivsk",
+    "uk": "Івано-Франківська",
+    "sources": [
+      "wiki"
+    ]
+  },
+  "place": {
+    "en": "Pistyn, Ivano-Frankivsk oblast",
+    "uk": "Пістинь, Івано-Франківська область",
+    "sources": [
+      "tkachuk",
+      "wiki"
+    ]
+  },
+  "craft": {
+    "en": "Embroidery",
+    "uk": "Вишивка",
+    "sources": [
+      "tkachuk"
+    ]
+  },
+  "description": {
+    "en": "Red and black hexagons and crosses cover the wide sleeve in close rows, from shoulder to hem.",
+    "uk": "Червоні й чорні шестикутники та хрести щільними рядками вкривають широкий рукав від плеча до краю.",
+    "sources": [
+      "tkachuk",
+      "klepar"
+    ]
+  },
+  "technique": {
+    "en": "It is cross-stitch in black cotton and red wool.",
+    "uk": "Шили хрестиком: чорною бавовняною ниткою та червоною вовняною.",
+    "sources": [
+      "tkachuk",
+      "folk"
+    ]
+  },
+  "usage": {
+    "en": "This was a shirt for feast days or a wedding. The sleeve, shoulder inset, front opening and wide cuffs, called “dudy”, were embroidered. A black shoulder inset was a sign of mourning.",
+    "uk": "Це святкова або весільна сорочка. Вишивали рукав, уставку на плечі, пазуху й широкі манжети — «дуди». Чорна уставка означала жалобу.",
+    "sources": [
+      "tkachuk",
+      "klepar"
+    ]
+  },
+  "colors": {
+    "en": "Red and black on linen, and black alone for mourning.",
+    "uk": "Червоне й чорне на полотні, а в жалобу — лише чорне.",
+    "sources": [
+      "tkachuk"
+    ]
+  },
+  "history": [
+    {
+      "year": 1925,
+      "en": "A piece of early 20th-century embroidery labelled “Pistyn” is kept in the State Historical Museum in Moscow.",
+      "uk": "Зразок вишивки з підписом «Пістинь», початок ХХ століття, зберігає Історичний музей у Москві.",
+      "sources": [
+        "local"
+      ]
+    },
+    {
+      "year": 2019,
+      "en": "Bohdan Petrychuk, who recreates old clothing, says the Pistyn shirt is the hardest Hutsul shirt to sew. It takes at least two weeks.",
+      "uk": "За словами майстра давнього одягу Богдана Петричука, серед гуцульських сорочок пістинську шити найважче. На неї йде щонайменше два тижні.",
+      "sources": [
+        "ukrinform"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Пістинь",
+      "english": {
+        "title": "Pistyn"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%81%D1%82%D0%B8%D0%BD%D1%8C",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    },
+    {
+      "id": "tkachuk",
+      "kind": "Article",
+      "title": "Гуцульська та покутська вишивка",
+      "english": {
+        "title": "Hutsul and Pokuttia embroidery",
+        "author": "Yaroslava Tkachuk"
+      },
+      "author": "Ярослава Ткачук",
+      "year": null,
+      "url": "https://vyshyvanky-kolomyya-kupyty.blogspot.com/2012/08/blog-post_7291.html",
+      "supports": {
+        "en": "Article by Yaroslava Tkachuk of the Kolomyia museum, reprinted on a blog: shirt types, small hexagons, crosses, the black inset",
+        "uk": "Стаття Ярослави Ткачук із Коломийського музею, передрукована в блозі: типи сорочок, «грушечки», хрести, чорна уставка"
+      }
+    },
+    {
+      "id": "klepar",
+      "kind": "Article",
+      "title": "Символіка українського національного костюма Прикарпаття як засіб формування культурної компетентності учнів гірських шкіл",
+      "english": {
+        "title": "Symbols of the Ukrainian costume of Prykarpattia in teaching pupils of mountain schools",
+        "author": "Mariia Klepar"
+      },
+      "author": "Марія Клепар",
+      "year": 2019,
+      "url": "https://journals.pnu.edu.ua/index.php/msuc/article/download/847/906/",
+      "supports": {
+        "en": "The festive or wedding shirt, embroidered down to the sleeve hem",
+        "uk": "Святкова або весільна сорочка, вишита аж до краю рукава"
+      }
+    },
+    {
+      "id": "folk",
+      "kind": "Website",
+      "title": "Embroidery of the Hutsul Region, Part 4a, Kosiv - cross stitch and nyzynka",
+      "author": null,
+      "year": 2025,
+      "url": "https://folkcostume.blogspot.com/2025/04/embroidery-of-hutsul-region-part-4a.html",
+      "supports": {
+        "en": "Red and black cross-stitch on the shoulder and sleeve",
+        "uk": "Червоно-чорний хрестик на плечі та рукаві"
+      }
+    },
+    {
+      "id": "vogue",
+      "kind": "Article",
+      "title": "Скарб нації: колекція вишитих сорочок Богдана Петричука, одна з найвідоміших в Україні",
+      "english": {
+        "title": "A national treasure: the embroidered shirts of Bohdan Petrychuk, one of the best-known collections in Ukraine"
+      },
+      "author": null,
+      "year": 2023,
+      "url": "https://vogue.ua/article/culture/art/skarb-naciji-kolekciya-vishitih-sorochok-bogdana-petrichuka-odna-z-nayvidomishih-v-ukrajini-49526.html",
+      "supports": {
+        "en": "A shirt from Pistyn, late 19th century",
+        "uk": "Сорочка з Пістиня, кінець ХІХ століття"
+      }
+    },
+    {
+      "id": "local",
+      "kind": "Article",
+      "title": "Гуцульська вишивка початку ХХ століття",
+      "english": {
+        "title": "Hutsul embroidery of the early 20th century",
+        "author": "Oksana Kosmina"
+      },
+      "author": "Оксана Косміна",
+      "year": 2023,
+      "url": "https://localhistory.org.ua/rubrics/strii/gutsulska-vishivka-pochatku-khkh-stolittia/",
+      "supports": {
+        "en": "A museum sample from Pistyn",
+        "uk": "Музейний зразок із Пістиня"
+      }
+    },
+    {
+      "id": "ukrinform",
+      "kind": "News",
+      "title": "Сорочка, найближча до тіла гуцула",
+      "english": {
+        "title": "The shirt, closest to a Hutsul’s body",
+        "author": "Iryna Druzhuk"
+      },
+      "author": "Ірина Дружук",
+      "year": 2019,
+      "url": "https://www.ukrinform.ua/rubric-regions/2735961-sorocka-najblizca-do-tila-gucula.html",
+      "supports": {
+        "en": "How long a Pistyn shirt takes to sew",
+        "uk": "Скільки часу шиють пістинську сорочку"
+      }
+    }
+  ]
+}

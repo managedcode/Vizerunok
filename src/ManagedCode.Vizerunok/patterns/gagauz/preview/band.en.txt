@@ -1,0 +1,30 @@
+“Lviv” · Gagauz carpets of Budzhak
+Historical pattern · Dmytrivka and Vynohradivka, Bolhrad district, Odesa oblast
+The tradition was written down in 1970.
+
+The museum of Ceadir-Lunga in Moldova keeps two narrow carpets of the early 20th century. They have flowers in the middle and diamonds or zigzags along the edge. Dmytrivka lies next to that town, across the border. In the 1930s and 1940s other villages of Budzhak also wove roses with leaves inside a band of small roses. From 1970 to 1975 bellflowers were in fashion and partly replaced the rose. After 1975 the rose came back. Researchers from Odesa wrote these memories down in Dmytrivka. They note that most of the carpet patterns were borrowed late and became a Gagauz tradition in the 20th century. Gagauz carpets from Odesa oblast were shown in Kyiv. Olha Kulaksyz from Vynohradivka said that five roses in one basket stand for the five main trades of the Gagauz. In Vynohradivka people have given their carpets to the village’s ethnographic hall.
+Carpets are woven from wool. Some look the same on both sides, others have knots on the back. The wool was dyed with madder, dyer’s broom and walnut.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+Yuch gullu (three roses). A bouquet of three red roses with green leaves and small light flowers. The bouquets stand in rows.
+Yildizly (with stars). Eight-pointed stars in large diamonds with four small crosses in each. Small diamonds join the large ones.
+A wreath of eight small roses and leaves around one large rose. Small flowers with leaves stand in the corners.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #17120f, the main colours are #d1432b and #ecd9a8, with #ecad54 for accents and #66a669 for outlines.
+Lightness adjusted for visibility #bf3119 → #d1432b, #c78a2c → #ecad54, #4b8a4f → #66a669.
+Traditional palette · The ground is usually black, sometimes brown or light blue. We chose deep red, green, ochre and cream for the pattern.
+Colour check in five views passed. Minimum contrast 3.01∶1, minimum OKLab distance 0.081.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school gagauz --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%94%D0%BC%D0%B8%D1%82%D1%80%D1%96%D0%B2%D0%BA%D0%B0_(%D0%91%D0%BE%D0%BB%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)
+https://dspace.onu.edu.ua/server/api/core/bitstreams/378621ba-8a80-471f-abd7-b8a786dba36d/content
+https://clmuzey.blogspot.com/2020/08/blog-post.html
+http://ethnic.history.knu.ua/data/2008/25/articles/14.pdf
+https://www.radiosvoboda.org/a/hahauzy-korinnyy-narod-ukrayiny/33563562.html
+https://thegard.city/articles/486370/hto-taki-gagauzi-z-odeschini

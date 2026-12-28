@@ -1,0 +1,296 @@
+{
+  "key": "volyn-pysanka",
+  "title": {
+    "en": "Volyn pysanka",
+    "uk": "Волинська писанка",
+    "sources": [
+      "korduba",
+      "annual"
+    ]
+  },
+  "label": {
+    "en": "Volyn pysanky",
+    "uk": "Писанки Волині",
+    "sources": [
+      "korduba",
+      "annual"
+    ]
+  },
+  "craft": {
+    "en": "Pysanky",
+    "uk": "Писанкарство",
+    "sources": [
+      "korduba",
+      "study"
+    ]
+  },
+  "region": {
+    "en": "Volyn",
+    "uk": "Волинь",
+    "sources": [
+      "korduba",
+      "annual"
+    ]
+  },
+  "oblast": {
+    "en": "Rivne, Volyn and Lviv",
+    "uk": "Рівненська, Волинська та Львівська",
+    "sources": [
+      "annual",
+      "korduba"
+    ]
+  },
+  "place": {
+    "en": "Tudoriv and Shliakhetski near Rivne, Yahodyn near Liuboml, and the villages around Sokal, Brody and Zhovkva, once called Galician Volyn",
+    "uk": "Тудорів і Шляхецькі на Рівненщині, Ягодин біля Любомля, а також села довкола Сокаля, Бродів і Жовкви, які колись звали Галицькою Волинню",
+    "sources": [
+      "leaves",
+      "tools",
+      "chain",
+      "korduba"
+    ]
+  },
+  "lat": 50.6,
+  "lon": 26.45,
+  "description": {
+    "en": "Thin white, yellow and red lines on a black egg. Twigs, combs, goose feet and little ladders sit neatly between the lines that divide the shell.",
+    "uk": "Тонкі білі, жовті й червоні лінії на чорному яйці. Гілочки, гребінці, гусячі лапки й драбинки рівненько лягають між лініями, що ділять шкаралупу.",
+    "sources": [
+      "korduba",
+      "annual"
+    ]
+  },
+  "history": [
+    {
+      "year": 1876,
+      "en": "Olha Kosach, known as Olena Pchilka, printed 23 drawings of eggs from Novohrad-Volynskyi county in her album of folk ornament.",
+      "uk": "Ольга Косач, знана як Олена Пчілка, надрукувала в альбомі народних орнаментів 23 малюнки писанок із Новоград-Волинського повіту.",
+      "sources": [
+        "study",
+        "pchilka"
+      ]
+    },
+    {
+      "year": 1899,
+      "en": "Myron Korduba published his study of eggs from Galician Volyn. He wrote down what villagers called each figure and added colour plates.",
+      "uk": "Мирон Кордуба видав розвідку про писанки Галицької Волині. Він записав, як люди в селах називали кожен узір, і додав кольорові таблиці.",
+      "sources": [
+        "korduba",
+        "volume"
+      ]
+    },
+    {
+      "year": 1930,
+      "en": "A yearbook printed in Rivne showed photographs of 117 eggs from villages all over Volyn, many with their local names.",
+      "uk": "Рівненський річник показав світлини 117 писанок із сіл усієї Волині, багато з них із місцевими назвами.",
+      "sources": [
+        "annual"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "A line of melted wax is drawn with a “kystka”, a small tin tube on a birch twig. White lines come first, then the egg goes into yellow, red and black dye in turn.",
+    "uk": "Лінію ведуть розтопленим воском, а пишуть кисткою, тобто бляшаною рурочкою на березовому прутику. Спершу білі лінії, далі яйце по черзі занурюють у жовту, червону й чорну фарбу.",
+    "sources": [
+      "korduba"
+    ]
+  },
+  "usage": {
+    "en": "Lines divide the egg into two, four or eight fields. The main figure stands where they cross or runs as a belt round the middle.",
+    "uk": "Лінії ділять яйце на два, чотири або вісім полів. Головний узір стоїть там, де вони сходяться, або йде пояском посередині.",
+    "sources": [
+      "korduba",
+      "study"
+    ]
+  },
+  "colors": {
+    "en": "Korduba writes that the ground is mostly black, with white, yellow and red lines. Red eggs carry only white and yellow. The photographs of 1930 are black and white, so the colours of those three motifs follow his plates.",
+    "uk": "Кордуба пише, що тло переважно чорне, а лінії білі, жовті й червоні. На червоних писанках лише біле й жовте. Світлини 1930 року чорно-білі, тож барви тих трьох мотивів узято з його таблиць.",
+    "sources": [
+      "korduba",
+      "volume",
+      "annual"
+    ]
+  },
+  "pen": "wax",
+  "palettes": [
+    {
+      "ground": "#17130f",
+      "main": "#fbf0d2",
+      "second": "#e9a820",
+      "accent": "#cf2a1e",
+      "line": "#fbf0d2"
+    }
+  ],
+  "schemeSources": [
+    "korduba",
+    "annual"
+  ],
+  "schemes": [
+    "Radial",
+    "Bands",
+    "Repeat"
+  ],
+  "layout": {
+    "central": [
+      0,
+      2
+    ],
+    "side": true,
+    "focus": {
+      "Radial": [
+        0,
+        2
+      ],
+      "Bands": [
+        1,
+        4
+      ],
+      "Repeat": [
+        3,
+        5
+      ]
+    }
+  },
+  "acceptance": {
+    "status": "documented",
+    "object": "eggs",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1876,
+      "en": "Olha Kosach’s album of folk ornament has a plate with 23 eggs from Novohrad-Volynskyi county.",
+      "uk": "В альбомі народних орнаментів Ольги Косач є таблиця з 23 писанками Новоград-Волинського повіту.",
+      "sources": [
+        "study",
+        "pchilka"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "korduba",
+      "kind": "Book",
+      "title": "Писанки на Галицькій Волині",
+      "english": {
+        "title": "Pysanky of Galician Volyn",
+        "author": "Myron Korduba"
+      },
+      "author": "Мирон Кордуба",
+      "year": 1899,
+      "url": "https://savchook.com/wp-content/uploads/2025/12/Vybrane_korduba.pdf",
+      "supports": {
+        "en": "Folk names with plate numbers, how eggs were written, plates 1B, 3A and 5. Pages of the reprint",
+        "uk": "Народні назви з номерами таблиць, як писали писанки, таблиці перша Б, третя А і п’ята. Сторінки перевидання"
+      }
+    },
+    {
+      "id": "volume",
+      "kind": "Book",
+      "title": "Матеріали до українсько-руської етнольоґії. Т. 1",
+      "english": {
+        "title": "Materials on Ukrainian-Ruthenian Ethnology, vol. 1",
+        "author": "Khv. Vovk (editor)"
+      },
+      "author": "Хв. Вовк (редактор)",
+      "year": 1899,
+      "url": "https://archive.org/details/etmol0gi",
+      "supports": {
+        "en": "The whole first edition, Korduba’s article on pages 169–210",
+        "uk": "Усе перше видання, стаття Кордуби на сторінках 169–210"
+      }
+    },
+    {
+      "id": "annual",
+      "kind": "Book",
+      "title": "Rocznik Wołyński, t. 1",
+      "author": "Jakub Hoffmann",
+      "year": 1930,
+      "url": "https://pysanky.info/Volyn/Rocznik_Wolynski.html",
+      "supports": {
+        "en": "What the 1930 yearbook shows and where the eggs come from",
+        "uk": "Що показано в річнику 1930 року і звідки ці писанки"
+      }
+    },
+    {
+      "id": "leaves",
+      "kind": "Website",
+      "title": "Rocznik Wołyński, nos. 18–35",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Volyn/Plant_Ag_1.html",
+      "supports": {
+        "en": "Photographs and captions of the oak leaf eggs, nos. 18–23",
+        "uk": "Світлини й підписи писанок із дубовим листом, зразки 18–23"
+      }
+    },
+    {
+      "id": "tools",
+      "kind": "Website",
+      "title": "Rocznik Wołyński, nos. 65–82",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Volyn/Scevomorphic.html",
+      "supports": {
+        "en": "Photograph and caption of the ladders egg, no. 75",
+        "uk": "Світлина й підпис писанки з драбинками, зразок 75"
+      }
+    },
+    {
+      "id": "chain",
+      "kind": "Website",
+      "title": "Rocznik Wołyński, nos. 83–94",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Volyn/Liubomyl_1.html",
+      "supports": {
+        "en": "Photographs and captions of the Yahodyn eggs, nos. 88 and 93",
+        "uk": "Світлини й підписи писанок з Ягодина, зразки 88 і 93"
+      }
+    },
+    {
+      "id": "pchilka",
+      "kind": "Website",
+      "title": "Olena Pchilka",
+      "author": "Luba Petrusha",
+      "year": null,
+      "url": "https://pysanky.info/Volyn/Pchilka.html",
+      "supports": {
+        "en": "The 1876 plate with 23 Volyn eggs",
+        "uk": "Таблиця 1876 року з 23 волинськими писанками"
+      }
+    },
+    {
+      "id": "study",
+      "kind": "Article",
+      "title": "Збірка писанок Музею етнографії та художнього промислу: особливості декору",
+      "english": {
+        "title": "The pysanka collection of the Museum of Ethnography and Crafts: features of the decoration",
+        "author": "Halyna Ivashkiv"
+      },
+      "author": "Галина Івашків",
+      "year": 2024,
+      "url": "https://nz.lviv.ua/archiv/2024-5/24.pdf",
+      "supports": {
+        "en": "The 1876 album, p. 1261, and dated Volyn eggs in the Lviv museum, p. 1263",
+        "uk": "Альбом 1876 року, с. 1261, і датовані волинські писанки Львівського музею, с. 1263"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Писанка",
+      "english": {
+        "title": "Pysanka"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0",
+      "supports": {
+        "en": "Further reading",
+        "uk": "Для додаткового читання"
+      }
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "key": "bar",
+  "title": {
+    "en": "Painted pottery of Bar",
+    "uk": "Барська мальована кераміка",
+    "sources": [
+      "pro",
+      "b1870"
+    ]
+  },
+  "label": {
+    "en": "Bar pottery",
+    "uk": "Бар",
+    "sources": [
+      "pro",
+      "b1870"
+    ]
+  },
+  "craft": {
+    "en": "Painted dishes",
+    "uk": "Мальований посуд",
+    "sources": [
+      "pro"
+    ]
+  },
+  "region": {
+    "en": "Podillia",
+    "uk": "Поділля",
+    "sources": [
+      "pro"
+    ]
+  },
+  "oblast": {
+    "en": "Vinnytsia",
+    "uk": "Вінницька",
+    "sources": [
+      "pro"
+    ]
+  },
+  "place": {
+    "en": "Bar, Zhmerynka district, Vinnytsia oblast",
+    "uk": "Бар, Жмеринський район, Вінницька область",
+    "sources": [
+      "pro"
+    ]
+  },
+  "lat": 49.078,
+  "lon": 27.683,
+  "description": {
+    "en": "A cuckoo on a flowering branch, birds with a checked body, wreaths and rows of “hare’s ears”. Everything is drawn with a bold brown line on white. Green and ochre stop a little short of the line, so the drawing looks light.",
+    "uk": "Зозуля на квітучій гілці, птахи в клітинку, віночки й ряди «заячих вушок». Усе обведено сміливою коричневою лінією на білому тлі. Зелена й вохриста барви трохи не доходять до контуру, тож малюнок здається легким.",
+    "sources": [
+      "pro",
+      "b1880"
+    ]
+  },
+  "history": [
+    {
+      "year": 1870,
+      "en": "The Poltava Local History Museum dates a bowl from Bar with a cuckoo among flowers to 1870.",
+      "uk": "Полтавський краєзнавчий музей датує 1870 роком барську миску із зозулею серед квітів.",
+      "sources": [
+        "b1870"
+      ]
+    },
+    {
+      "year": 1880,
+      "en": "Two more bowls from Bar in the same museum are dated 1880. One has a cuckoo on an apple branch, the other has two birds that look in different directions.",
+      "uk": "Ще дві барські миски цього музею датовано 1880 роком. На одній зозуля на яблуневій гілці, на другій двоє птахів дивляться в різні боки.",
+      "sources": [
+        "b1880",
+        "b1880b"
+      ]
+    },
+    {
+      "year": 1910,
+      "en": "In the 1910s and 1920s Bar potters also made bowls with a terracotta ground and a white wavy rim.",
+      "uk": "У 1910–1920-х роках барські гончарі робили й миски з теракотовим тлом і білою кривулькою на вінцях.",
+      "sources": [
+        "pro"
+      ]
+    },
+    {
+      "year": null,
+      "en": "A potters’ guild worked in Bar from the 16th century. In 2020 archaeologists found pieces of Bar pottery in a 17th-century layer beside the walls of the fortress.",
+      "uk": "Гончарний цех діяв у Барі від шістнадцятого століття. У 2020 році біля мурів фортеці археологи знайшли уламки барської кераміки в шарі сімнадцятого століття.",
+      "sources": [
+        "klymenko",
+        "pro"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The potter covered the clay with white slip, drew the outline in brown with a brush or a cow’s horn and filled it with colour. Then the dish was glazed and fired.",
+    "uk": "Гончар укривав глину білим ангобом, виводив пензлем або ріжком коричневий контур і заповнював його барвою. Потім посуд поливали й випалювали.",
+    "sources": [
+      "pro",
+      "b1880"
+    ]
+  },
+  "usage": {
+    "en": "The painting covers the inside of bowls. Unlike most potters of Podillia, those of Bar also painted jugs and narrow-necked banky. The rows of “hare’s ears” sit on the shoulders of these vessels.",
+    "uk": "Розпис укриває миски зсередини. На відміну від більшості подільських гончарів, барські розписували ще й глечики та баньки. Ряди «заячих вушок» ідуть по плечиках цього посуду.",
+    "sources": [
+      "pro"
+    ]
+  },
+  "colors": {
+    "en": "White ground, brown outline, large spots of green and ochre, more rarely yellow.",
+    "uk": "Біле тло, коричневий контур, великі плями зеленого й вохристого, рідше жовтого.",
+    "sources": [
+      "pro",
+      "klymenko"
+    ]
+  },
+  "pen": "glaze",
+  "palettes": [
+    {
+      "ground": "#f8eed6",
+      "main": "#c25a2b",
+      "second": "#4d8a4a",
+      "accent": "#dfa63c",
+      "line": "#3a2013"
+    }
+  ],
+  "schemeSources": [
+    "pro",
+    "b1880"
+  ],
+  "schemes": [
+    "Medallion",
+    "Radial",
+    "Bands"
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "pottery",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1870,
+      "en": "A bowl made in Bar with a cuckoo on a branch, dated 1870 by the Poltava Local History Museum, no. PKMVK 9999 Ks 831.",
+      "uk": "Миска із зозулею на гілці, зроблена в Барі. Полтавський краєзнавчий музей датує її 1870 роком, № ПКМВК 9999 Кс 831.",
+      "sources": [
+        "b1870"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "pro",
+      "kind": "Article",
+      "title": "Колекція барської кераміки у фондовій збірці НМНАПУ",
+      "english": {
+        "title": "The collection of Bar pottery in the holdings of the National Museum of Folk Architecture and Life of Ukraine",
+        "author": "Serhii Prokhatskyi"
+      },
+      "author": "Сергій Прохацький",
+      "year": null,
+      "url": "https://www.pyrohiv.com/upload/product/1719964800/file_668504f8f0248.pdf",
+      "supports": {
+        "en": "Thirty objects from Bar in the Pyrohiv museum: motifs, colours, dates, photographs of the bowls",
+        "uk": "Тридцять барських виробів у музеї в Пирогові: мотиви, барви, дати, світлини мисок"
+      }
+    },
+    {
+      "id": "b1870",
+      "kind": "Museum",
+      "title": "Миска із зображенням птаха на гілці · ПКМВК 9999 Кс 831 · Полтавський краєзнавчий музей",
+      "english": {
+        "title": "Bowl with a bird on a branch, PKMVK 9999 Ks 831, Poltava Local History Museum"
+      },
+      "author": null,
+      "year": 1870,
+      "url": "https://global.museum-digital.org/object/3664677",
+      "supports": {
+        "en": "Bowl from Bar with a cuckoo among flowers, 1870",
+        "uk": "Барська миска із зозулею серед квітів, 1870 рік"
+      }
+    },
+    {
+      "id": "b1880",
+      "kind": "Museum",
+      "title": "Миска із птахом на гілці · ПКМВК 9978 Кс 807 · Полтавський краєзнавчий музей",
+      "english": {
+        "title": "Bowl with a bird on a branch, PKMVK 9978 Ks 807, Poltava Local History Museum"
+      },
+      "author": null,
+      "year": 1880,
+      "url": "https://global.museum-digital.org/object/3664674",
+      "supports": {
+        "en": "Bowl from Bar with a cuckoo on an apple branch, 1880",
+        "uk": "Барська миска із зозулею на яблуневій гілці, 1880 рік"
+      }
+    },
+    {
+      "id": "b1880b",
+      "kind": "Museum",
+      "title": "Миска із двома птахами · ПКМВК 9993 Кс 822 · Полтавський краєзнавчий музей",
+      "english": {
+        "title": "Bowl with two birds, PKMVK 9993 Ks 822, Poltava Local History Museum"
+      },
+      "author": null,
+      "year": 1880,
+      "url": "https://global.museum-digital.org/object/3664676",
+      "supports": {
+        "en": "Bowl from Bar with two birds, 1880",
+        "uk": "Барська миска з двома птахами, 1880 рік"
+      }
+    },
+    {
+      "id": "klymenko",
+      "kind": "Book",
+      "title": "Гончарне мистецтво України ІХ–ХХІ століть, у книзі «Декоративне мистецтво України ІХ–ХХІ століть»",
+      "english": {
+        "title": "Pottery of Ukraine, 9th–21st centuries, in the book Decorative Art of Ukraine, 9th–21st Centuries",
+        "author": "Olena Klymenko"
+      },
+      "author": "Олена Клименко",
+      "year": 2019,
+      "url": "https://www.etnolog.org.ua/pdf/stories/monografiji/2019/dekor.pdf",
+      "supports": {
+        "en": "The guild, shapes, colours and motifs of Bar, pp. 384–385",
+        "uk": "Цех, форми, барви й мотиви Бару, с. 384–385"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Барська кераміка",
+      "english": {
+        "title": "Bar pottery"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0",
+      "supports": {
+        "en": "Overview and terminology",
+        "uk": "Огляд і термінологія"
+      }
+    }
+  ]
+}

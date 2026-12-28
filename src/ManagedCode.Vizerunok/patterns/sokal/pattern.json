@@ -1,0 +1,284 @@
+{
+  "key": "sokal",
+  "title": {
+    "en": "Painted pottery of Sokal",
+    "uk": "Сокальська мальована кераміка",
+    "sources": [
+      "mincult",
+      "v1868",
+      "v1872"
+    ]
+  },
+  "label": {
+    "en": "Sokal pottery",
+    "uk": "Сокаль",
+    "sources": [
+      "mincult",
+      "v1868"
+    ]
+  },
+  "craft": {
+    "en": "Painted dishes and tiles",
+    "uk": "Мальований посуд і кахлі",
+    "sources": [
+      "zaxid"
+    ]
+  },
+  "region": {
+    "en": "Western Buh region",
+    "uk": "Надбужанщина",
+    "sources": [
+      "krystynopol"
+    ]
+  },
+  "oblast": {
+    "en": "Lviv",
+    "uk": "Львівська",
+    "sources": [
+      "v1868",
+      "mincult"
+    ]
+  },
+  "place": {
+    "en": "Sokal, Sheptytskyi district, Lviv oblast",
+    "uk": "Сокаль, Шептицький район, Львівська область",
+    "sources": [
+      "v1868",
+      "mincult"
+    ]
+  },
+  "lat": 50.483,
+  "lon": 24.283,
+  "description": {
+    "en": "Large birds, branches, sunflowers, rosettes and even a clock face, laid with a broad brush. There are few details, so every stroke of green, yellow and brown can be seen on the white ground.",
+    "uk": "Великі птахи, гілки, соняшники, розети й навіть годинник, покладені широким пензлем. Дрібниць мало, тож на білому тлі видно кожен мазок: зелений, жовтий і коричневий.",
+    "sources": [
+      "mincult",
+      "zaxid"
+    ]
+  },
+  "history": [
+    {
+      "year": 1868,
+      "en": "The Ivan Honchar Museum keeps a flask with a plant ornament made in Sokal in 1868. Its maker was Vasyl Shostopalets, who lived from 1816 to 1879.",
+      "uk": "У Музеї Івана Гончара є тиква з рослинним орнаментом, зроблена в Сокалі 1868 року. Її автор Василь Шостопалець жив у 1816–1879 роках.",
+      "sources": [
+        "v1868"
+      ]
+    },
+    {
+      "year": 1872,
+      "en": "A pair of joined pots from Sokal bears the date 1872. Green birds with yellow wings and trees with large leaves are painted on it.",
+      "uk": "На сокальських двійнятах стоїть дата «1872». На них намальовано зелених птахів із жовтими крилами й дерева з великим листям.",
+      "sources": [
+        "v1872"
+      ]
+    },
+    {
+      "year": null,
+      "en": "Pottery in Sokal is known from the 15th century. At one time about forty households in the town worked with clay.",
+      "uk": "Гончарство в Сокалі відоме з п’ятнадцятого століття. Колись у місті з глиною працювало близько сорока дворів.",
+      "sources": [
+        "mincult",
+        "wz"
+      ]
+    },
+    {
+      "year": 2026,
+      "en": "In June 2026 Sokal pottery was added to the national list of intangible heritage. Potters now make it again.",
+      "uk": "У червні 2026 року сокальську кераміку внесли до національного переліку нематеріальної спадщини. Гончарі роблять її знову.",
+      "sources": [
+        "zaxid",
+        "mincult"
+      ]
+    }
+  ],
+  "technique": {
+    "en": "The potter covers the vessel with white slip, scratches the outline and fires it. Then the drawing is filled with coloured glazes and the vessel is fired again.",
+    "uk": "Гончар укриває посудину білим ангобом, видряпує контур і випалює. Тоді малюнок заповнюють кольоровими поливами й випалюють удруге.",
+    "sources": [
+      "zaxid",
+      "krystynopol"
+    ]
+  },
+  "usage": {
+    "en": "Sokal potters painted bowls, plates, jugs, flasks and stove tiles. The ware is used on church holidays, at family gatherings and in wedding and calendar rites. Decorated plates and tiles on show in the house spoke of prosperity and good taste.",
+    "uk": "У Сокалі розписували миски, тарелі, дзбанки, тикви й пічні кахлі. Ця кераміка буває на релігійних святах, родинних подіях, у весільних і календарних обрядах. Гарні тарелі та кахлі в хаті свідчили про добробут і смак родини.",
+    "sources": [
+      "mincult",
+      "zaxid"
+    ]
+  },
+  "colors": {
+    "en": "Green, yellow and brown on a white ground.",
+    "uk": "Зелений, жовтий і коричневий на білому тлі.",
+    "sources": [
+      "mincult",
+      "zaxid",
+      "v1277"
+    ]
+  },
+  "pen": "glaze",
+  "palettes": [
+    {
+      "ground": "#fffaf0",
+      "main": "#3f7a3a",
+      "second": "#e3ab2e",
+      "accent": "#86492a",
+      "line": "#46281a"
+    }
+  ],
+  "schemeSources": [
+    "mincult",
+    "v1277"
+  ],
+  "schemes": [
+    "Medallion",
+    "Repeat",
+    "Axis"
+  ],
+  "acceptance": {
+    "status": "documented",
+    "object": "pottery",
+    "repeatable": true,
+    "singleAuthor": false,
+    "recentInvention": false,
+    "earliest": {
+      "year": 1868,
+      "en": "A flask with a plant ornament made in Sokal in 1868, Ivan Honchar Museum, no. KN-2637.",
+      "uk": "Тиква з рослинним орнаментом, зроблена в Сокалі 1868 року, Музей Івана Гончара, № КН-2637.",
+      "sources": [
+        "v1868"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "v1868",
+      "kind": "Museum",
+      "title": "Тиква КН-2637 · Музей Івана Гончара",
+      "english": {
+        "title": "Flask KN-2637, Ivan Honchar Museum",
+        "author": "Vasyl Shostopalets"
+      },
+      "author": "Василь Шостопалець",
+      "year": 1868,
+      "url": "https://honchar.org.ua/collections/detail/462",
+      "supports": {
+        "en": "Flask with a plant ornament, Sokal, 1868",
+        "uk": "Тиква з рослинним орнаментом, Сокаль, 1868 рік"
+      }
+    },
+    {
+      "id": "v1277",
+      "kind": "Museum",
+      "title": "Тиква з вухом КН-2277 · Музей Івана Гончара",
+      "english": {
+        "title": "Flask with a handle KN-2277, Ivan Honchar Museum",
+        "author": "Vasyl Shostopalets"
+      },
+      "author": "Василь Шостопалець",
+      "year": null,
+      "url": "https://honchar.org.ua/collections/detail/1147",
+      "supports": {
+        "en": "Two yellow birds with green wings beside a flowering branch, Sokal, 1860s–1870s",
+        "uk": "Два жовті птахи із зеленими крилами обабіч квітучої гілки, Сокаль, 1860–1870-ті роки"
+      }
+    },
+    {
+      "id": "v1872",
+      "kind": "Museum",
+      "title": "Двійнята КН-8060 · Музей Івана Гончара",
+      "english": {
+        "title": "Joined pots KN-8060, Ivan Honchar Museum",
+        "author": "Vasyl Shostopalets"
+      },
+      "author": "Василь Шостопалець",
+      "year": 1872,
+      "url": "https://honchar.org.ua/collections/detail/519",
+      "supports": {
+        "en": "Joined pots with green birds and large leaves, Sokal, 1872",
+        "uk": "Двійнята із зеленими птахами й великим листям, Сокаль, 1872 рік"
+      }
+    },
+    {
+      "id": "mincult",
+      "kind": "News",
+      "title": "Сокальська кераміка відтепер у Нацпереліку нематеріальної культурної спадщини",
+      "english": {
+        "title": "Sokal pottery is now on the national list of intangible cultural heritage",
+        "author": "Ministry of Culture of Ukraine"
+      },
+      "author": "Міністерство культури України",
+      "year": 2026,
+      "url": "https://mincult.gov.ua/news/sokalska-keramika-vidteper-u-naczpereliku-nematerialnoyi-kulturnoyi-spadshhyny/",
+      "supports": {
+        "en": "Motifs, colours, use on holidays and in wedding rites",
+        "uk": "Мотиви, барви, вжиток на свята й у весільних обрядах"
+      }
+    },
+    {
+      "id": "zaxid",
+      "kind": "News",
+      "title": "Сокальську кераміку внесли до нематеріальної культурної спадщини України",
+      "english": {
+        "title": "Sokal pottery added to the intangible cultural heritage of Ukraine",
+        "author": "Orysia Shyian"
+      },
+      "author": "Орися Шиян",
+      "year": 2026,
+      "url": "https://zaxid.net/sokalska_keramika_zanesena_do_nematerialnoyi_kulturnoyi_spadshhini_ukrayini_osoblivosti_n1640082",
+      "supports": {
+        "en": "Painted objects, motifs with a clock, white slip and scratched drawing",
+        "uk": "Розписані речі, мотиви з годинником, білий ангоб і ритований малюнок"
+      }
+    },
+    {
+      "id": "wz",
+      "kind": "News",
+      "title": "Подружжя Івашківих відроджує мистецтво Сокальської кераміки",
+      "english": {
+        "title": "The Ivashkiv couple revives the art of Sokal pottery",
+        "author": "Mariia Dorotych"
+      },
+      "author": "Марія Доротич",
+      "year": 2022,
+      "url": "https://wz.lviv.ua/life/477660-podruzhzhia-ivashkivykh-vidrodzhuie-mystetstvo-sokalskoi-keramiky",
+      "supports": {
+        "en": "Forty pottery households, sunflowers and birds, the three colours",
+        "uk": "Сорок гончарних дворів, соняшники й птахи, три барви"
+      }
+    },
+    {
+      "id": "krystynopol",
+      "kind": "Website",
+      "title": "Сокальська кераміка. В гостях у гончара Сергія Івашківа",
+      "english": {
+        "title": "Sokal pottery: a visit to the potter Serhii Ivashkiv",
+        "author": "Oleksandr Hryniv"
+      },
+      "author": "Олександр Гринів",
+      "year": 2025,
+      "url": "https://krystynopol.info/sokalska-keramika-v-gostyah-u-gonchara-sergiya-ivashkiva/",
+      "supports": {
+        "en": "Flowers, birds and rosettes on old Sokal ware, scratched outlines, two firings",
+        "uk": "Квіти, птахи й розети на давніх сокальських виробах, ритований контур, два випали"
+      }
+    },
+    {
+      "id": "wiki",
+      "kind": "Wikipedia",
+      "title": "Сокальська кераміка",
+      "english": {
+        "title": "Sokal pottery"
+      },
+      "author": null,
+      "year": null,
+      "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D0%BA%D0%B0",
+      "supports": {
+        "en": "Overview and literature",
+        "uk": "Огляд і література"
+      }
+    }
+  ]
+}

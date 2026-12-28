@@ -1,29 +1,29 @@
-“Lviv” · Yavoriv toy painting
-Historical pattern · Yavoriv and its surroundings, including Ivano-Frankove and Starychi, Lviv oblast
+“Lviv” · The embroidered sleeve of Pistyn
+Historical pattern · Pistyn, Ivano-Frankivsk oblast
 
-A toy-making school opened in Yavoriv in 1896. In the Yavoriv area the painted willow sprig decorated chests before it appeared on toys.
-Makers shape soft wood and paint the toy by hand.
+A piece of early 20th-century embroidery labelled “Pistyn” is kept in the State Historical Museum in Moscow. Bohdan Petrychuk, who recreates old clothing, says the Pistyn shirt is the hardest Hutsul shirt to sew. It takes at least two weeks.
+It is cross-stitch in black cotton and red wool.
 
 Each historical school gets a score based on its key and the name. The highest score wins.
 The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
-A long sprig runs from corner to corner, dark dotted leaves on one side and red ones on the other. Flowers fill the free corners.
-Sonechko (little sun). A solid red circle inside the rings, with a white flower on it. Pointed rays with white dots spread round it.
-Kolko (ring). Rings one inside another with rows of short red and green strokes. A small flower sits in the middle, dotted petals round it.
+Hrushechky hexagons. Small hexagons stand one on another in straight rows. Red ones alternate with black.
+Slanting hexagons. The hexagons lean over and run slantwise across the whole sleeve.
+Cuff. Diamonds gather in a ring around a cross. The round figures stand close together.
 
 The style is abstract, with roundness 0 and calm 0. The palette is Carpathian Forest.
-On #1f3fd6, the main colours are #c9f26b and #ffb0cb, with #ffffff for accents and #ffffff for outlines.
-Traditional palette · Red and green on a yellow ground, with white dots and dark leaves. The green ground comes from the painted panel of an old chest.
-Colour check in five views passed. Minimum contrast 4.65∶1, minimum OKLab distance 0.084.
+On #c9f26b, the main colours are #0a5c46 and #2f58ef, with #ffffff for accents and #06382b for outlines.
+Lightness adjusted for visibility #1f3fd6 → #2f58ef.
+Traditional palette · Red and black on linen, and black alone for mourning.
+Colour check in five views passed. Minimum contrast 5.89∶1, minimum OKLab distance 0.083.
 
 To draw this again, use Vizerunok 0.8.0.
 vizerunok generate --scheme bands --grid 1 --variety 3 --shape card --style abstract --roundness 0 --calm 0 --theme carpathian-forest --language english -- 'Lviv'
 
 Sources
-https://zaxid.net/yavorivska_spadshhina_zabavka_vishivka_pirig_n1586727
-https://uk.wikipedia.org/wiki/%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0
-https://www.radiosvoboda.org/a/yavoriv-zabavka-tradytsiya-vatykan-shopka/32737184.html
-https://mincult.gov.ua/wp-content/uploads/2024/07/naczionalnyj-perelik-elementiv-nks-2.pdf#page=10
-https://nz.lviv.ua/archiv/2022-3/12.pdf
-https://nz.lviv.ua/archiv/2022-3/12.pdf#page=2
-https://nz.lviv.ua/archiv/2022-3/12.pdf#page=5
-https://www.ukrinform.ua/rubric-regions/3084735-do-avorova-po-zabavki.html
+https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%81%D1%82%D0%B8%D0%BD%D1%8C
+https://vyshyvanky-kolomyya-kupyty.blogspot.com/2012/08/blog-post_7291.html
+https://journals.pnu.edu.ua/index.php/msuc/article/download/847/906/
+https://folkcostume.blogspot.com/2025/04/embroidery-of-hutsul-region-part-4a.html
+https://vogue.ua/article/culture/art/skarb-naciji-kolekciya-vishitih-sorochok-bogdana-petrichuka-odna-z-nayvidomishih-v-ukrajini-49526.html
+https://localhistory.org.ua/rubrics/strii/gutsulska-vishivka-pochatku-khkh-stolittia/
+https://www.ukrinform.ua/rubric-regions/2735961-sorocka-najblizca-do-tila-gucula.html

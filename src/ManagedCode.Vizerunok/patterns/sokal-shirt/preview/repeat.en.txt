@@ -1,0 +1,27 @@
+“Lviv” · Black embroidery on Sokal shirts
+Historical pattern · Sokal and nearby villages: Byshiv, Potorytsia, Skomorokhy
+
+Flower garlands called “vinochky” appeared on shirts at the turn of the 20th century. The collection of Olha Bachynska holds patterns drawn from the shirts of Galician refugees in Vienna. Sokal ones were shown there at an exhibition in 1915. Another shirt from Sokal district is dated to about 1901–1915. It is embroidered in black with crosses and flowers. The Sokal shirt joined Ukraine’s national list of intangible cultural heritage.
+Most of it is cross-stitch, with fine lines in backstitch.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a repeating grid of 4 × 4 cells with neighbours reflected in pairs. The drawing is a free modern interpretation of the tradition.
+Kalyna berries. Heavy clusters of kalyna, the guelder rose, hang from a thin branch. A leaf grows opposite each one.
+Vinochok garland. Poppies and cornflowers run in a row along the seam. The same row is mirrored on the other side.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #fffaf2, the main colours are #1d1a1c and #8f1322, with #d99a1e for accents and #1d1a1c for outlines.
+Traditional palette · Most often black alone. Some villages added red, and more colours came after the First World War.
+Colour check in five views passed. Minimum contrast 16.50∶1, minimum OKLab distance 0.122.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school sokal-shirt --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://uk.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C
+https://nz.lviv.ua/archiv/2014-5/30.pdf
+https://kyiv.ua.museum-digital.org/object/2546
+https://zaxid.net/ukrayinski_vishivanki_ornamenti_davni_simvoli_za_regionami_n1563641
+https://zaxid.net/vishivka_galichini_xix_xx_st_z_kolektsiyi_olgi_bachinskoyi_foto_n1585528
+https://vikna.tv/styl-zhyttya/podorozhi/sokalska-sorochka-uvijshla-v-naczionalnyj-perelik-nematerialnoyi-spadshhyny-ukrayiny/

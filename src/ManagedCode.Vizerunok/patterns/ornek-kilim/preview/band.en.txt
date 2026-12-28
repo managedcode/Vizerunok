@@ -1,0 +1,28 @@
+“Lviv” · Crimean Tatar kilims
+Historical pattern · Taraktash (now Dachne), Koz and Tokluk near Sudak
+
+Usein Bodaninskyi described the old kilims of the Bakhchysarai palace. They had served in mosques and homes before they came to the museum. The surviving kilims come mostly from Koz, Tokluk, Taraktash and Kutlakh. They were woven in the late 19th and early 20th centuries. After the deportation women went on weaving in Uzbekistan. One of them brought her kilims home to Crimea in 1990. One is now in a Berlin museum. Mamut Churlu led an expedition to the Sudak area. It found kilims woven in Crimea before 1940. He also drew up a table of the main motifs, and weavers use it now.
+Women spun wool and wove smooth kilims without pile on a horizontal loom. Coloured threads turn back at the edge of each figure, so small slits remain there. Narrow strips were sewn together.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a horizontal band with a repeating centre between two narrow borders. The drawing is a free modern interpretation of the tradition.
+Gül (rose). A stepped rose lies in a dark cell with a white edge. Small toothed diamonds fill the blue field between the cells.
+Köbek (navel, centre). A diamond with a toothed edge glows between two orange combs. Beside it runs a dark strip of small “thin waists”.
+Selbi (poplar). Slender trees made of a trunk and even teeth stand in columns. A small diamond sits on each top.
+
+The style is natural, with roundness 0 and calm 0. The palette is traditional.
+Roundness softens corners and brush tips. Calm simplifies the side motifs and borders.
+On #27221f, the main colours are #c75d3b and #efe2c4, with #48649d for accents and #c99a3f for outlines.
+Lightness adjusted for visibility #b9512f → #c75d3b, #4d6aa3 → #48649d.
+Traditional palette · Dark blue, light blue, brown, yellow, orange and white, often on black. Madder gave the red. We kept five colours and left out the rare rosy tone.
+Colour check in five views passed. Minimum contrast 3.10∶1, minimum OKLab distance 0.082.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school ornek-kilim --scheme bands --grid 1 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://en.wikipedia.org/wiki/Dachne,_Sudak_Municipality
+https://crimeanreview.ru/wp-content/uploads/2019/12/kio_2018_2.pdf#page=181
+https://history.org.ua/liberua/978-966-174-174-3/978-966-174-174-3.pdf#page=459
+https://smb.museum-digital.de/object/108496
+https://www.ornek-crimea.com/about-ornek-crh

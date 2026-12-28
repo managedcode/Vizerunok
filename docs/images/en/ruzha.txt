@@ -1,0 +1,27 @@
+“Lviv” · The “ruzha” pysanka
+Historical pattern · Villages around Nemyriv, Vinnytsia oblast
+
+Kulzhynskyi’s catalogue shows eggs from villages around Nemyriv in colour. They are called “Prosta roza”, “Bokowa roza” and simply “Roza”. An egg called “Rozha” was bought in the Mohyliv district of Podillia. Full, side and other “rozhas” are also on the list of old Podillia names. The museum in Lviv keeps such eggs from Podillia, the Hutsul land, Bukovyna, the Kholm land, Volyn and the Kyiv region. Some have one big flower, others four or six small ones. The word “ruzha” can mean a rose or a mallow. The star is often read as a sign of the sun.
+Lines are drawn on the egg with melted wax, then the egg goes into dye. Wax keeps the colour below it, so the work goes from light dyes to dark ones.
+
+You chose the school. The name determines the details of the design.
+The design takes the form of a single square. The drawing is a free modern interpretation of the tradition.
+Poperechni ruzhi (ruzhas across). A belt of small stars on black. Ladders run along its edges, rakes stand on them, and a wavy double line follows.
+
+The style is abstract, with roundness 0 and calm 0. The palette is traditional.
+On #1a1210, the main colours are #fbf1d8 and #e8ad33, with #a5341f for accents and #dd7f2b for outlines.
+Traditional palette · Dark red and black with white and yellow lines. Museum eggs also have orange.
+Colour check in five views passed. Minimum contrast 16.28∶1, minimum OKLab distance 0.181.
+
+To draw this again, use Vizerunok 0.8.0.
+vizerunok generate --school ruzha --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
+
+Sources
+https://omeka.nibu.kyiv.ua/files/original/69473cde95461e6d55795080c0fc78fe58cbefa2.pdf#page=208
+https://pysanky.info/Podillia/Kulzhynskyi_1.html
+https://nz.lviv.ua/archiv/2024-5/24.pdf#page=15
+https://pysanky.info/Symbols_NEW/Phytomorphic/Pages/Ruzha.html
+https://localhistory.org.ua/texts/kolonki/podilski-pisanki-ponad-100-rokiv-tomu-ornamenti-ta-yikhni-nazvi/
+https://wiki.kubg.edu.ua/%D0%A0%D1%83%D0%B6%D0%B0
+https://ich.unesco.org/en/RL/pysanka-ukrainian-tradition-and-art-of-decorating-eggs-02134
+https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D0%BA%D0%B0
