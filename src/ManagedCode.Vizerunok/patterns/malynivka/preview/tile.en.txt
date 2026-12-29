@@ -14,7 +14,7 @@ On #fffaf2, the main colours are #ae142f and #191621, with #ae142f for accents a
 Traditional palette · Red and black on pale cloth.
 Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.184.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school malynivka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

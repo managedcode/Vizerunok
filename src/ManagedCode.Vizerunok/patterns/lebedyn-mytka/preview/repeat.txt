@@ -15,7 +15,7 @@
 Традиційні барви · В описах названо червоні овали на синьому, білі й червоні квіти та жовте, мов віск, дерево. Зелене взято з мальованих гілок у сусідніх місцях.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,63∶1, найменша відстань в OKLab — 0,080.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school lebedyn-mytka --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

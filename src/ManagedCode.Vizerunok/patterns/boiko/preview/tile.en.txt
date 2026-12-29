@@ -14,7 +14,7 @@ On #fffaf0, the main colours are #c8102e and #1c4fa0, with #f2b01e for accents a
 Traditional palette · Mostly red, often with blue or black. The two older photos are black and white, so there we chose the shades ourselves.
 Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.192.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school boiko --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

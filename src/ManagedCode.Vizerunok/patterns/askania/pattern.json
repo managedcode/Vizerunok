@@ -45,6 +45,10 @@
     "uk": "Тюльпан і ковила Асканії-Нової",
     "sources": ["tulip", "stipa"]
   },
+  "short": {
+    "en": "tulips and feather grass of Askania-Nova",
+    "uk": "тюльпани й ковила Асканії-Нової"
+  },
   "label": {
     "en": "Askania-Nova",
     "uk": "Асканія-Нова",

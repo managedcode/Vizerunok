@@ -6,8 +6,8 @@ namespace ManagedCode.Vizerunok;
 
 internal sealed record Lettering(IReadOnlyList<PatternLetter> Signs, string Lookup)
 {
-    internal int Sum { get; } = Signs.Where(s => s.NameIndex == 0).Sum(s => s.Number);
-    internal int Index(int count) => (Sum - 1) % count;
+    internal int Sum { get; } = Signs.Sum(s => s.Number);
+    internal int BorderIndex(int count) => (Signs.TakeWhile(s => s.NameIndex == 0).Sum(s => s.Number) - 1) % count;
     internal bool Paired => Signs[^1].NameIndex == 1;
 
     // The SVG identity must depend only on what was sewn, including the
@@ -29,7 +29,7 @@ internal sealed record Lettering(IReadOnlyList<PatternLetter> Signs, string Look
         var signs = new List<PatternLetter>();
         for (var row = 0; row < Math.Min(2, parts.Length); row++)
             ReadRow(parts[row], row, signs);
-        return new(signs.AsReadOnly(), Fold(parts[0]));
+        return new(signs.AsReadOnly(), Fold(parts[0].Split((char[]?)null, 2, StringSplitOptions.RemoveEmptyEntries)[0]));
     }
 
     // Index spellings independently of transliteration. For example, a Latin
@@ -91,7 +91,7 @@ internal sealed record Lettering(IReadOnlyList<PatternLetter> Signs, string Look
             var from = i;
             var point = Rune.GetRuneAt(folded, i);
             i += point.Utf16SequenceLength;
-            if (point.Value is '-' or ' ' or 0x2010 or 0x2011)
+            if (Rune.IsWhiteSpace(point) || point.Value is '-' or 0x2010 or 0x2011)
             {
                 signs.Add(new(name[offsets[from]..offsets[i]], null, 0, false, false, Rosettes.Cross, row));
                 continue;

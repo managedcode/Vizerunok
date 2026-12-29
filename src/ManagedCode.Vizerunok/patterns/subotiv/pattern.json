@@ -35,6 +35,10 @@
     "uk": "Вишиті рушники Суботова",
     "sources": ["item"]
   },
+  "short": {
+    "en": "embroidered towels of Subotiv",
+    "uk": "вишиті рушники Суботова"
+  },
   "label": {
     "en": "Subotiv",
     "uk": "Суботів",

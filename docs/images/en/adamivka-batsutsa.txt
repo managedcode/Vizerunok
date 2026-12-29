@@ -13,7 +13,7 @@ On #c8794c, the main colours are #4f231d and #6f372c, with #4f231d for accents a
 Traditional palette · The red clay stays bare, and all the painting is in one brown colour. The photograph we saw is black and white, so the exact shades are our choice.
 Colour check in five views passed. Minimum contrast 3.72∶1, minimum OKLab distance 0.085.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school adamivka-batsutsa --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

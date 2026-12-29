@@ -13,7 +13,7 @@ On #fbf5e6, the main colours are #0b6b6b and #c8102e, with #f2b01e for accents a
 Traditional palette · The shirt with the flower is worked in one green. The wedding shirt is blue, with red, green, orange and black curls and a yellow strip. Wikipedia names black and red among the usual colours and mentions white wedding embroidery.
 Colour check in five views passed. Minimum contrast 5.29∶1, minimum OKLab distance 0.461.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school podillia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

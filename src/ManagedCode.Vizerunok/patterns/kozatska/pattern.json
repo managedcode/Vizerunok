@@ -35,6 +35,10 @@
     "uk": "Манишка з Козацької Слободи",
     "sources": ["item", "context"]
   },
+  "short": {
+    "en": "an embroidered shirtfront from the Kherson region",
+    "uk": "вишита манишка з Херсонщини"
+  },
   "label": {
     "en": "Kozatska Sloboda",
     "uk": "Козацька Слобода",

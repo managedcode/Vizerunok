@@ -91,7 +91,7 @@ internal sealed partial class PatternReader
 
     private School Read(string folder, Field root, IEnumerable<Field> files, int? offset = null)
     {
-        root.Only("$schema", "_comment", "key", "order", "title", "label", "craft", "region", "oblast", "place",
+        root.Only("$schema", "_comment", "key", "order", "title", "short", "label", "craft", "region", "oblast", "place",
             "lat", "lon", "description", "history", "technique", "usage", "colors", "pen", "palettes", "naturalPalettes",
             "managedPalettes", "layout", "schemes", "schemeSources", "terms", "acceptance", "sources");
         var key = root["key"].Key();
@@ -133,6 +133,7 @@ internal sealed partial class PatternReader
         {
             Key = key,
             Title = Fact("title"),
+            Short = ShortPhrase(root["short"]),
             Label = Fact("label"),
             Craft = Fact("craft"),
             Region = Fact("region"),
@@ -157,6 +158,24 @@ internal sealed partial class PatternReader
             Bibliography = Array.AsReadOnly(_sources.Values.ToArray()),
             Sources = Array.AsReadOnly(_sources.Values.Select(s => s.Url).ToArray()),
         };
+    }
+
+    private static LocalizedText ShortPhrase(Field field)
+    {
+        var phrase = field.Bilingual();
+        Check(field["en"], phrase.English);
+        Check(field["uk"], phrase.Ukrainian);
+        if (phrase.English.EnumerateRunes().Any(Pattern.IsCyrillicLetter))
+            throw field["en"].Error("use English, without Cyrillic");
+        return phrase;
+
+        static void Check(Field part, string text)
+        {
+            if (text.EnumerateRunes().Count() > 60) throw part.Error("use at most 60 characters");
+            if (text.EndsWith('.')) throw part.Error("omit the final full stop");
+            if (text.Trim() != text || text.AsSpan().ContainsAny('\r', '\n'))
+                throw part.Error("use a single line without surrounding spaces");
+        }
     }
 
     private void AddSource(Field source)
@@ -226,7 +245,7 @@ internal sealed partial class PatternReader
         return field.Bilingual("sources");
     }
 
-    private PatternFact Dated(Field field) => new(field.Bilingual("year", "sources"), field.Optional("year")?.Int(-10000, DateTime.UtcNow.Year), Cite(field));
+    private PatternFact Dated(Field field) => new(field.Bilingual("year", "sources"), field.Optional("year")?.Int(-30000, DateTime.UtcNow.Year), Cite(field));
 
     private PatternEvidence Evidence(Field f, Field sources)
     {

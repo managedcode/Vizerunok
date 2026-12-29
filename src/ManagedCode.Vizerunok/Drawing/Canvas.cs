@@ -12,6 +12,9 @@ internal sealed class Canvas(double roundness = 0, double calm = 0)
     // A repeated counted tile can start halfway through its first stitch.
     internal bool SplitStitches { get; init; }
 
+    // A heavier cross keeps counted motifs visible in narrow bands.
+    internal bool HeavyThread { get; init; }
+
     internal double Roundness => roundness;
 
     internal double Calm => calm;

@@ -118,6 +118,7 @@ internal static unsafe class Exports
             Ground = Choice<PaletteGround>("ground"),
             Scheme = Choice<PatternScheme>("scheme"),
             Grid = Number("grid"),
+            Variation = Number("variation") ?? 0,
             Variety = Number("variety"),
             Arrangement = Choice<PatternArrangement>("arrangement"),
         };
@@ -132,17 +133,20 @@ internal static unsafe class Exports
         if (!extended) return fields;
 
         var resolved = pattern.Options;
+        // The installed editor reads every field from 16 onward as a key.
+        string[] summary = settings.TryGetProperty("summary", out var caption) && caption.GetBoolean()
+            ? [pattern.Summary(language)] : [];
         return [.. fields, resolved.Scheme.ToString()!.ToLowerInvariant(), FormattableString.Invariant($"{resolved.Grid}"),
             FormattableString.Invariant($"{resolved.Variety}"), resolved.Arrangement.ToString()!.ToLowerInvariant(),
             string.Join(' ', pattern.Motifs.Select(m => FormattableString.Invariant($"{m.School.Key}/{m.Number}") +
                 (m.Offset is { } offset ? FormattableString.Invariant($"~{offset.X},{offset.Y}") : ""))),
             pattern.IsSeamless ? "true" : "false",
-            string.Join(' ', pattern.Letters.Select(Encode)), Homeland(pattern.Homeland, language),
+            string.Join(' ', pattern.Letters.Select(Encode)), Homeland(pattern, language), .. summary,
             .. pattern.Schools.Select(s => s.Key)];
     }
 
     // Each base-27 digit packs three row-major cells, most significant
-    // first. Escape spaces in typed text so one sign is always one token.
+    // first. Escape whitespace in typed text so one sign is always one token.
     private static string Encode(PatternLetter letter)
     {
         var sign = string.Create(27, letter.Sign, static (result, cells) =>
@@ -155,14 +159,31 @@ internal static unsafe class Exports
             }
         });
         var kind = letter.Letter is null ? 's' : letter.IsDigit ? 'd' : letter.IsVowel ? 'v' : 'c';
-        var typed = letter.Typed.Replace(" ", "%20", StringComparison.Ordinal);
+        var typed = letter.Typed.Length > 0 && char.IsWhiteSpace(letter.Typed[0]) ? Uri.EscapeDataString(letter.Typed) : letter.Typed;
         return FormattableString.Invariant($"{typed}:{letter.Letter}:{letter.Number}:{kind}:{sign}");
     }
 
-    private static string Homeland(PatternHomeland? home, PatternLanguage language) => home switch
+    private static string Homeland(Pattern pattern, PatternLanguage language)
     {
-        null => "",
-        { Oblast: { } code } => $"region|{code}|{home.Source!.OriginalString}|{home.Why!.In(language)}",
-        _ => FormattableString.Invariant($"letter|{home.Letter}|{home.Candidates}"),
-    };
+        using var buffer = new MemoryStream();
+        using (var json = new Utf8JsonWriter(buffer))
+        {
+            json.WriteStartObject();
+            foreach (var (key, home) in pattern.Homelands)
+            {
+                json.WriteStartObject(key);
+                if (home.Oblast is { } region)
+                {
+                    json.WriteString("region", region);
+                    json.WriteString("url", home.Source!.OriginalString);
+                    json.WriteString("why", home.Why!.In(language));
+                }
+                else if (home.Letter is char letter) json.WriteString("letter", letter.ToString());
+                else json.WriteBoolean("catalogue", true);
+                json.WriteEndObject();
+            }
+            json.WriteEndObject();
+        }
+        return Encoding.UTF8.GetString(buffer.GetBuffer(), 0, (int)buffer.Length);
+    }
 }

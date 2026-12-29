@@ -48,6 +48,10 @@
     "uk": "Київський каштан",
     "sources": ["telegraf"]
   },
+  "short": {
+    "en": "Kyiv chestnuts",
+    "uk": "київські каштани"
+  },
   "label": {
     "en": "Kyiv chestnut",
     "uk": "Київський каштан",

@@ -15,7 +15,7 @@ Lightness adjusted for visibility #ecb92f → #d4a300.
 Traditional palette · Light cobalt, ultramarine, red lead, white and yellow, as the diary names them for the crib. The second set is on white, the colour of the crib’s wall.
 Colour check in five views passed. Minimum contrast 5.08∶1, minimum OKLab distance 0.087.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school tsybulivka-koshnytsia --scheme repeat --grid 3 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

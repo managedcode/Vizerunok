@@ -16,7 +16,7 @@ On #181126, the main colours are #f83b46 and #40c7cc, with #181126 for accents a
 Traditional palette · Red stands out among the multicoloured beads.
 Colour check in five views passed. Minimum contrast 3.44∶1, minimum OKLab distance 0.156.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school kryvulka+rizba --scheme bands --grid 6 --variety 3 --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

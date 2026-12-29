@@ -52,7 +52,7 @@ public enum PatternMix
 {
     /// <summary>One historical school.</summary>
     One,
-    /// <summary>Two or three historical schools, led by the first.</summary>
+    /// <summary>Two to five historical schools, led by the first.</summary>
     Blend,
     /// <summary>Any school, layout and checked palette, with optional invention.</summary>
     Free,
@@ -147,14 +147,18 @@ public enum PatternTheme
 /// <summary>Settings of one pattern. The defaults draw a tile in the traditional colors of the school that the name leads to.</summary>
 public sealed record PatternOptions
 {
-    /// <summary>One key from <see cref="Vizerunok.Schools.All"/>. Omit both school settings to select a historical school by name.</summary>
+    /// <summary>One key from <see cref="Vizerunok.Schools.All"/>. Omit both school settings to select historical ornaments by name.</summary>
     public string? School { get; init; }
 
     /// <summary>
-    /// One to three distinct school keys. The first leads and the remaining keys are interchangeable.
+    /// One to five distinct school keys. The first leads. Letters places partners in order from the centre out. Other layouts treat them as a set.
     /// Omit <see cref="School"/> unless both settings specify the same single school.
     /// </summary>
     public IReadOnlyList<string>? Schools { get; init; }
+
+    /// <summary>Drawing seed from 0 to 9999. Zero keeps the original drawing.
+    /// Changes motifs and layout choices without changing the selected schools.</summary>
+    public int Variation { get; init; }
 
     /// <summary>What to depict. A subject takes priority over a figure.</summary>
     public PatternSubject Subject { get; init; }
@@ -164,7 +168,7 @@ public sealed record PatternOptions
     public PatternMix Mix { get => SelectedMix ?? PatternMix.One; init => SelectedMix = value; }
     internal PatternMix? SelectedMix { get; private init; }
 
-    /// <summary>Fix the number of schools in a blend at two or three.</summary>
+    /// <summary>Fix the number of schools in Blend or Free at two to five.</summary>
     public int? Styles { get; init; }
 
     /// <summary>Try mirrored fragments alongside whole motifs. By default only Free sometimes does this.</summary>
@@ -178,7 +182,7 @@ public sealed record PatternOptions
     /// Specifying a grid alone selects a repeat on a square.</summary>
     public int? Grid { get; init; }
 
-    /// <summary>Use up to this many distinct motifs (1–4), at least one per selected school.
+    /// <summary>Use up to this many distinct motifs (1–5), at least one per selected school.
     /// A restricted figure or small grid may offer fewer.</summary>
     public int? Variety { get; init; }
 

@@ -17,8 +17,8 @@ public static class Schools
     internal static IReadOnlyList<School>? Requested(PatternOptions options)
     {
         if (options.Schools is not { } keys) return options.School is null ? null : [Get(options.School)];
-        if (keys.Count is < 1 or > 3)
-            throw new ArgumentException("Choose one to three schools.", nameof(options));
+        if (keys.Count is < 1 or > 5)
+            throw new ArgumentException("Choose one to five schools.", nameof(options));
 
         var schools = keys.Select(Get).ToArray();
         if (options.School is { } single && (schools.Length != 1 || schools[0] != Get(single)))
@@ -29,8 +29,7 @@ public static class Schools
                 throw new ArgumentException($"Repeated school '{schools[i].Key}'. Choose different schools.", nameof(options));
         }
 
-        if (schools.Length == 3 && string.CompareOrdinal(schools[1].Key, schools[2].Key) > 0)
-            (schools[1], schools[2]) = (schools[2], schools[1]);
+        if (options.Scheme != PatternScheme.Letters) schools.AsSpan(1).Sort(static (a, b) => string.CompareOrdinal(a.Key, b.Key));
         return Array.AsReadOnly(schools);
     }
 
@@ -69,11 +68,14 @@ public static class Schools
 
         var seed = new Seed(lead.Key + "/partners/" + name);
         var blend = options.Mix == PatternMix.Blend;
-        var count = blend ? options.Styles ?? 2 + seed.Next(2) : 1 + seed.Next(3);
-        if (options.Grid == 1 && options.Shape is PatternShape.Cover or PatternShape.Tile &&
-            options.Scheme is null or PatternScheme.Repeat && !blend) count = 1;
-        if (options.Grid == 2 && options.Arrangement is PatternArrangement.Straight or PatternArrangement.Mirror or PatternArrangement.Brick &&
-            (!blend || options.Styles is null)) count = Math.Min(2, count);
+        var count = options.Styles ?? (blend ? 2 + seed.Next(4) : 1 + seed.Next(5));
+        if (options.Styles is null && options.Grid is { } grid &&
+            (options.Scheme == PatternScheme.Repeat || options.Scheme is null &&
+                (options.Arrangement.HasValue || options.Shape is PatternShape.Cover or PatternShape.Tile)))
+        {
+            var capacity = Composition.RepeatCapacity(options.Shape, grid, options.Arrangement);
+            count = Math.Min(count, Math.Max(blend ? 2 : 1, capacity));
+        }
 
         static bool Counted(School school) => school.Art.Pen is "stitch" or "weave" or "bead";
         var partners = pool.Where(s => s != lead).ToList();

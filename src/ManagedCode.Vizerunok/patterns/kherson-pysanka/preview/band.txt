@@ -15,7 +15,7 @@
 Традиційні барви · Тло чорне або червоне. Фігури червоні, жовті й зелені, обведені білим.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 15,52∶1, найменша відстань в OKLab — 0,168.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school kherson-pysanka --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

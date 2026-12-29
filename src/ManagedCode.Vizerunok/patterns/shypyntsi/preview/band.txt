@@ -15,7 +15,7 @@
 Традиційні барви · Цеглясто-червона, чорна й біла, саме такі три фарби на цих уламках. Відтінки для екрана добрали ми.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,55∶1, найменша відстань в OKLab — 0,347.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school shypyntsi --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

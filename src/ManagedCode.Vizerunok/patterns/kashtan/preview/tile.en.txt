@@ -16,7 +16,7 @@ On #1b3557, the main colours are #7dac61 and #fbf5e6, with #ecbc4e for accents a
 Designer’s palette · White petals with yellow and red spots and green leaves come from the tree. The deep blue ground is our choice.
 Colour check in five views passed. Minimum contrast 4.51∶1, minimum OKLab distance 0.094.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school kashtan --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

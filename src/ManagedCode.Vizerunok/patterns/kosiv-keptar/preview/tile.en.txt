@@ -14,7 +14,7 @@ On #f0e4ca, the main colours are #84211b and #3c7a48, with #e08a2c for accents a
 Traditional palette · Beet-red, brown and black leather on pale sheepskin, with green and orange wool, shiny eyelets and curly lambskin at the edge.
 Colour check in five views passed. Minimum contrast 6.75∶1, minimum OKLab distance 0.109.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school kosiv-keptar --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

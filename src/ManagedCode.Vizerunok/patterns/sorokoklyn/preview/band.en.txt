@@ -15,7 +15,7 @@ On #3a1c12, the main colours are #fbf1d8 and #e6a92f, with #b23a22 for accents a
 Traditional palette · The Poltava egg has green and red striped wedges with white lines. Others are drawn in white or yellow on black, brown or dark red.
 Colour check in five views passed. Minimum contrast 13.50∶1, minimum OKLab distance 0.084.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school sorokoklyn --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -15,7 +15,7 @@ On #bb6339, the main colours are #fcf3dd and #6a2716, with #f2c34a for accents a
 Traditional palette · Red clay, white slip and a yellow edge are on the jug itself. The dark and red-brown strokes come from other pottery of Poltava region.
 Colour check in five views passed. Minimum contrast 3.50∶1, minimum OKLab distance 0.130.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school khomutets-pines --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

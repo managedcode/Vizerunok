@@ -14,6 +14,10 @@ public sealed record School
 
     internal Drawing.Alphabet Art { get; init; } = null!;
 
+    /// <summary>Nominative noun phrase for a personal summary, up to 60 characters without a final full stop.</summary>
+    [System.Diagnostics.CodeAnalysis.SuppressMessage("Naming", "CA1720", Justification = "Short names the catalogue’s short phrase, not a numeric type.")]
+    public required LocalizedText Short { get; init; }
+
     /// <summary>Short map label.</summary>
     public LocalizedText Label { get; init; } = null!;
 

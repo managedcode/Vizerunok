@@ -7,8 +7,8 @@ const { lang } = Astro.props;
 const { t, home, names, samples, schools, find, lands } = edition(lang);
 const homeOf = key => lands.find(land => land.schools.some(s => s.key === key)).title;
 const places = Object.fromEntries(schools.map(s => [s.key, [s.title, homeOf(s.key), s.land]]));
-const people = names.map((name, i) => [name, samples[i]]);
-const first = find(samples[0]);
+const people = names.map((name, i) => [name, samples[i].keys, samples[i].summary]);
+const first = samples[0];
 ---
 <section id="studio" class="studio wrap" data-way="name" data-first="0">
   <div class="studio-top">
@@ -21,7 +21,7 @@ const first = find(samples[0]);
   </div>
   <div class="ask">
     <div class="field for-name">
-      <label for="name">{t("Type a name", "Введи ім’я")}</label>
+      <label for="name">{t("A name, or a name and surname", "Ім’я або ім’я з прізвищем")}</label>
       <input id="name" type="text" dir="auto" placeholder={names[0]} autocomplete="off" autocapitalize="words" enterkeyhint="done" spellcheck="false" aria-describedby="status">
       <button type="button" id="shuffle">{t("Another name", "Інше ім’я")}</button>
     </div>
@@ -34,16 +34,17 @@ const first = find(samples[0]);
   </div>
   <div class="yours"><div id="cloth"><img src={home + "cover.svg"} alt={names[0]} width="620" height="620"></div></div>
   <div class="about-it">
-    <p class="origins">{t("Border and colours", "Кайма й барви")}: <span id="origins" data-whole={t("Ornament", "Орнамент")} data-border={t("Border and colours", "Кайма й барви")}><a href={`${home}schools/${first.key}/`}>{first.title}</a>, {homeOf(first.key)}</span></p>
-    <p id="homeland" class="homeland" hidden data-letter={t("Its name begins with the letter “*”, like yours.", "Його назва починається на літеру «*», як і в імені.")} data-source={t("Source", "Джерело")}></p>
+    <p id="summary" class="summary">{first.summary}</p>
+    <p id="origins" class="origins">{first.keys.map((key, i) => <>{i > 0 && " + "}<a href={`${home}schools/${key}/`}>{find(key).title}</a></>)}</p>
     <div id="deeds" class="deeds">
       <Save {lang} />
       <button type="button" id="share-button" class="quiet">{t("Card to share", "Картка для друзів")}</button>
       <a id="try-on" href="#model" class="quiet">{t("Try it on", "Приміряти")}</a>
     </div>
     <details>
-      <summary>{t("Read why it is so", "Прочитати пояснення")}</summary>
-      <div id="why" class="why"></div>
+      <summary>{t("What this pattern is about", "Про що цей візерунок")}</summary>
+      <div id="why" class="why" data-source={t("Source", "Джерело")}></div>
+      <p><a href={home + "faq/"}>{t("How a name becomes a pattern", "Як ім’я стає візерунком")} →</a></p>
     </details>
     <details>
       <summary>{t("What it is made of", "З чого складено")}</summary>
@@ -57,7 +58,7 @@ const first = find(samples[0]);
     // Every visit begins with another name. Its picture is ready-made, so nothing has to load.
     {
       const { names, places } = JSON.parse(document.getElementById("names").textContent);
-      const section = document.getElementById("studio"), i = Math.floor(Math.random() * names.length), [name, key] = names[i];
+      const section = document.getElementById("studio"), i = Math.floor(Math.random() * names.length), [name, keys, summary] = names[i];
       section.dataset.first = i;
       document.getElementById("name").placeholder = name;
       const picture = section.querySelector("#cloth img");
@@ -67,10 +68,13 @@ const first = find(samples[0]);
       if (kept) picture.removeAttribute("src");
       else picture.src = home + (i ? "names/" + i : "cover") + ".svg";
       picture.alt = name;
-      const link = section.querySelector("#origins a");
-      link.href = home + "schools/" + key + "/";
-      link.textContent = places[key][0];
-      link.nextSibling.textContent = ", " + places[key][1];
+      document.getElementById("summary").textContent = summary;
+      document.getElementById("origins").replaceChildren(...keys.flatMap((key, i) => {
+        const link = document.createElement("a");
+        link.href = home + "schools/" + key + "/";
+        link.textContent = places[key][0];
+        return i ? [" + ", link] : [link];
+      }));
     }
   </script>
 </section>

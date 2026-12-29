@@ -24,13 +24,14 @@ internal static class Program
         var school = new Option<string[]>("--school")
         {
             Arity = ArgumentArity.OneOrMore,
-            Description = "Mix 1–3 keys (a+b or repeat --school). First leads.",
+            Description = "Mix 1–5 keys (a+b or repeat --school). First leads.",
         };
         var shape = new Option<string>("--shape").AcceptOnlyFromAmong("tile", "card", "cover", "strip");
         var scheme = new Option<string>("--scheme") { Description = "Layout. Letters stitches a name on any shape and is the default for a name alone." }
             .AcceptOnlyFromAmong("repeat", "bands", "medallion", "radial", "axis", "letters");
+        var variation = new Option<int>("--variation") { HelpName = "0..9999", Description = "Vary the drawing within the same schools. Default 0." };
         var grid = new Option<int?>("--grid") { HelpName = "1|2|3|4|6|8", Description = "Main tiles across. A grid alone repeats a square." };
-        var variety = new Option<int?>("--variety") { HelpName = "1..4", Description = "Maximum motifs, at least one per school." };
+        var variety = new Option<int?>("--variety") { HelpName = "1..5", Description = "Maximum motifs, at least one per school." };
         var arrangement = new Option<string>("--arrangement") { Description = "Repeat only. Use straight on odd grids." }
             .AcceptOnlyFromAmong("straight", "checkerboard", "brick", "mirror");
         var figure = new Option<string>("--figure")
@@ -41,7 +42,7 @@ internal static class Program
             .AcceptOnlyFromAmong("any", "geometric", "plants", "animals", "things");
         var mix = new Option<string>("--mix") { Description = "One school, a historical blend or a free fantasy." }
             .AcceptOnlyFromAmong("one", "blend", "free");
-        var styles = new Option<int?>("--styles") { HelpName = "2|3", Description = "Schools in an automatic blend." };
+        var styles = new Option<int?>("--styles") { HelpName = "2|3|4|5", Description = "Schools in a blend or free mix." };
         var invent = new Option<bool?>("--invent") { Description = "Try mirrored pieces of motifs. Use false to keep every motif whole." };
         var theme = new Option<string>("--theme")
         {
@@ -66,12 +67,12 @@ internal static class Program
 
         const string Example = "vizerunok generate Lviv --shape cover --scheme repeat --grid 4 --variety 2 --arrangement brick";
         var generate = new Command("generate", "Draw a pattern for each name. Example: " + Example)
-            { names, school, shape, scheme, grid, variety, arrangement, figure, subject, mix, styles, invent, style, roundness, calm, theme, color, harmony, ground, css, language, output };
+            { names, school, shape, scheme, variation, grid, variety, arrangement, figure, subject, mix, styles, invent, style, roundness, calm, theme, color, harmony, ground, css, language, output };
         var surprise = new Command("surprise", "Draw a random numbered pattern. Defaults to a cover.")
-            { school, shape, scheme, grid, variety, arrangement, figure, subject, mix, styles, invent, style, roundness, calm, theme, color, harmony, ground, css, language, output };
+            { school, shape, scheme, variation, grid, variety, arrangement, figure, subject, mix, styles, invent, style, roundness, calm, theme, color, harmony, ground, css, language, output };
         var badge = new Command("badge", "Draw a badge with an optional value")
-            { label, value, school, shape, scheme, grid, variety, arrangement, figure, subject, mix, styles, invent, style, roundness, calm, theme, color, harmony, ground, css, language, output };
-        var batch = new Command("batch", "Read a JSON array from a file or stdin (-). Each item needs a name and accepts subject, mix, styles, invent, scheme, grid, variety and arrangement. Optional figure selects any, round, square or triangular motifs. Give neighbours the same group string to spread schools across names.")
+            { label, value, school, shape, scheme, variation, grid, variety, arrangement, figure, subject, mix, styles, invent, style, roundness, calm, theme, color, harmony, ground, css, language, output };
+        var batch = new Command("batch", "Read a JSON array from a file or stdin (-). Each item needs a name and accepts subject, mix, styles, invent, scheme, variation, grid, variety and arrangement. Optional figure selects any, round, square or triangular motifs. Give neighbours the same group string to spread schools across names.")
             { input, output, json, language };
         var group = new Option<PatternGroup?>("--group") { Description = "List just one pattern group." }
             .AcceptOnlyFromAmong("historical", "modern");
@@ -98,7 +99,7 @@ internal static class Program
             Number(result.GetValue(roundness), "roundness"), Number(result.GetValue(calm), "calm") ?? 0, result.GetValue(figure),
             harmony: result.GetValue(harmony), ground: result.GetValue(ground),
             scheme: result.GetValue(scheme), grid: result.GetValue(grid), variety: result.GetValue(variety), arrangement: result.GetValue(arrangement),
-            subject: result.GetValue(subject), mix: result.GetValue(mix), styles: result.GetValue(styles), invent: result.GetValue(invent));
+            subject: result.GetValue(subject), mix: result.GetValue(mix), styles: result.GetValue(styles), invent: result.GetValue(invent), variation: result.GetValue(variation));
 
         generate.SetAction(result =>
         {
@@ -180,7 +181,7 @@ internal static class Program
         string? style = null, double? roundness = null, double calm = 0, string? figure = null, string[]? schools = null,
         string? harmony = null, string? ground = null,
         string? scheme = null, int? grid = null, int? variety = null, string? arrangement = null,
-        string? subject = null, string? mix = null, int? styles = null, bool? invent = null)
+        string? subject = null, string? mix = null, int? styles = null, bool? invent = null, int variation = 0)
     {
         if (color is not null && (color.Length != 7 || color[0] != '#' || !color.Skip(1).All(char.IsAsciiHexDigit)))
         {
@@ -204,6 +205,7 @@ internal static class Program
             Figure = Choice<PatternFigure>(figure, "figure"),
             Subject = Choice<PatternSubject>(subject, "subject"),
             Styles = styles,
+            Variation = variation,
             Invent = invent,
             Harmony = harmony is null ? null : PaletteChoice<PaletteHarmony>(harmony, "harmony"),
             Ground = ground is null ? null : Choice<PaletteGround>(ground, "ground"),

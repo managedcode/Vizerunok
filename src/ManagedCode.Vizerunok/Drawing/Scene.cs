@@ -81,7 +81,7 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
         return contacts;
     }
 
-    internal DrawingResult Finish(LocalizedText layout, IReadOnlyList<School>? schools = null, DrawnMotif[]? motifs = null, bool? seamless = null, LetterField? field = null)
+    internal DrawingResult Finish(LocalizedText layout, IReadOnlyList<School>? schools = null, DrawnMotif[]? motifs = null, bool? seamless = null, LetterCloth? field = null)
     {
         if (field is not null)
         {

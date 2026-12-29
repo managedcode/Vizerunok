@@ -55,7 +55,7 @@ public static class PatternGenerator
     internal static Pattern Draw(string name, string normalized, IReadOnlyList<School>? schools, PatternOptions options, bool grouped)
     {
         Lettering? lettering = null;
-        PatternHomeland? homeland = null;
+        IReadOnlyDictionary<string, PatternHomeland>? homes = null;
         // A numbered surprise must keep its original layout when replayed by name.
         var numbered = normalized.StartsWith("№ ", StringComparison.Ordinal) && normalized.Length > 2 &&
             normalized.AsSpan(2).IndexOfAnyExceptInRange('0', '9') < 0;
@@ -67,9 +67,7 @@ public static class PatternGenerator
             normalized = lettering.Key;
             if (schools is null)
             {
-                var choice = NameRegions.Choose(lettering);
-                schools = [choice.School];
-                homeland = choice.Homeland;
+                (schools, homes) = NameRegions.Choose(lettering);
             }
             options = options with { Scheme = PatternScheme.Letters, Grid = null, Variety = null };
         }
@@ -98,6 +96,7 @@ public static class PatternGenerator
                 if (choice == 2) options = options with { PaletteSchool = schools[1 + seed.Next(schools.Count - 1)] };
             }
         }
+        if (options.Variation != 0) normalized += FormattableString.Invariant($"/variation/{options.Variation}");
         if (lettering is null) options = Composition.Resolve(schools, normalized, options);
         var drawing = options.Style switch
         {
@@ -114,7 +113,13 @@ public static class PatternGenerator
             _ => "24 24",
         };
         var svg = $"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 {box}\"{Class(options)}>{drawing.Body}</svg>";
-        return new(name.Trim(), schools, options, svg, drawing, grouped) { Lettering = lettering, Homeland = homeland };
+        // Replay automatic names without pinning the keys to preserve their selection reasons.
+        if (homes is null) return new(name.Trim(), schools, options, svg, drawing, grouped) { Lettering = lettering };
+        return new(name.Trim(), schools, options with { Schools = null }, svg, drawing, grouped)
+        {
+            Lettering = lettering,
+            Homelands = homes,
+        };
     }
 
     private static readonly System.Buffers.SearchValues<char> HexDigits = System.Buffers.SearchValues.Create("0123456789abcdefABCDEF");
@@ -130,12 +135,14 @@ public static class PatternGenerator
     {
         if (!Enum.IsDefined(options.Mix) || !Enum.IsDefined(options.Subject))
             throw new ArgumentOutOfRangeException(nameof(options));
-        if (options.Styles is not (null or 2 or 3))
-            throw new ArgumentOutOfRangeException(nameof(options), "Styles must be 2 or 3.");
+        if (options.Variation is < 0 or > 9999)
+            throw new ArgumentOutOfRangeException(nameof(options), "Variation must be between 0 and 9999.");
+        if (options.Styles is < 2 or > 5)
+            throw new ArgumentOutOfRangeException(nameof(options), "Styles must be between 2 and 5.");
         if (options.Grid is not (null or 1 or 2 or 3 or 4 or 6 or 8))
             throw new ArgumentOutOfRangeException(nameof(options), "Grid must be 1, 2, 3, 4, 6 or 8.");
-        if (options.Variety is < 1 or > 4)
-            throw new ArgumentOutOfRangeException(nameof(options), "Variety must be between 1 and 4.");
+        if (options.Variety is < 1 or > 5)
+            throw new ArgumentOutOfRangeException(nameof(options), "Variety must be between 1 and 5.");
         if (options.Scheme is { } scheme && !Enum.IsDefined(scheme) ||
             options.Arrangement is { } arrangement && !Enum.IsDefined(arrangement))
             throw new ArgumentOutOfRangeException(nameof(options));

@@ -21,10 +21,10 @@ Vizerunok turns a person’s name, a city or a project into a piece of folk art.
 ## How it works
 
 1. **Type a name.** Capitalization and spaces at either end make no difference.
-2. **See which historical school it picks.** You can also choose any school by key.
+2. **Read your pattern.** One to five historical ornaments share the cloth. The story names each one and shows where to find it.
 3. **Adjust the shapes and colors.** With a pinned version, the same name and settings always give you the same picture.
 
-**0.8.0 changes which pattern a name can get.** The catalogue now has 40 entries. We removed seven keys, added eleven and revised existing drawings and colours. Even a name with a fixed school can look different. Pin the earlier version to reproduce a saved picture. See the [evidence and changes](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#changes).
+**0.8.0 changes which pattern a name can get.** We removed seven keys, added eleven and revised existing drawings and colours. Even a name with a fixed school can look different. Pin the earlier version to reproduce a saved picture. See the [evidence and changes](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#changes).
 
 **0.7.0 changes the default composition.** In a comparison with 0.5.0, all 2,000 sample names got a new cover. Every name kept its school and its single tile, byte for byte. Before 1.0, pin the version as well as the school to reproduce an older cover.
 
@@ -84,12 +84,12 @@ vizerunok generate --shape cover --school plakhta --scheme repeat --grid 4 --var
 
 - **Scheme** sets the structure. Squares accept all five schemes above. Every shape accepts [`letters`](#how-a-name-becomes-a-pattern). Cards and strips also accept `bands` or `repeat`. Choose a school and leave all four settings unset for its original single tile or automatic composition.
 - **Grid** sets the number of main tiles across a repeat or the middle of a design (1, 2, 3, 4, 6 or 8). A cover with `--scheme repeat --grid 1` is one large tile. On a square, a grid alone selects a repeat. Grids 6 and 8 use just two or three colors.
-- **Variety** allows 1 to 4 motifs, limited by the school, figure and space. A mix uses at least one per school. Three schools need at least three rows in a square repeat or a checkerboard.
+- **Variety** allows 1 to 5 motifs, limited by the school, figure and space. A mix uses at least one per school. Give a square repeat one row per school or enough cells in a checkerboard.
 - **Arrangement** applies to repeats. Straight rows change motif as a group. Mirror flips every other column. Brick shifts every other row by half a tile. Checkerboard alternates motifs or flips alternate tiles when there is just one motif. Odd grids take only `straight`.
 
 In C#, add `Scheme = PatternScheme.Repeat, Grid = 4, Variety = 2, Arrangement = PatternArrangement.Checkerboard` to your `PatternOptions`. Batch items use `scheme`, `grid`, `variety` and `arrangement` with the same values as the command line.
 
-`Pattern.Motifs` lists the drawings used, starting with the main motif. Each entry gives the `School`, the file `Number` starting at 1, and the catalogue entry `Motif`. The extended WebAssembly reply gives the motif references (for example `boiko/3 kots/1~6,12`), then `seamless`, `letters`, `homeland` and the school keys. The suffix gives the origin of a mirrored window, also available as `DrawnMotif.Offset`. Check `Pattern.IsSeamless` before repeating an original single tile. All six schemes check the joins inside the picture and across its edges.
+`Pattern.Motifs` lists the drawings used, starting with the main motif. Each entry gives the `School`, the file `Number` starting at 1, and the catalogue entry `Motif`. The extended WebAssembly reply gives the motif references (for example `boiko/3 kots/1~6,12`), then `seamless`, `letters`, `homeland`, the optional summary and the school keys. The suffix gives the origin of a mirrored window, also available as `DrawnMotif.Offset`. Check `Pattern.IsSeamless` before repeating an original single tile. All six schemes check the joins inside the picture and across its edges.
 
 ## One school, a blend or a free fantasy
 
@@ -98,16 +98,16 @@ vizerunok surprise --mix blend --styles 2 --subject plants
 vizerunok generate '№ 48213' --shape cover --mix free --invent true
 ```
 
-- Use `--mix one` for the tile layouts of one historical school. A blend uses two or three historical schools. The first sets the layout and colors. Use `--styles 2` or `--styles 3` to fix the count.
-- `--mix free` can draw from modern schools too. It tries the five tile layouts and uses a participating school's palette or a checked theme. Explicit schools, themes and colors take priority.
+- Use `--mix one` for the tile layouts of one historical school. With `--mix blend`, two to five historical schools share the first school’s layout and colors. Set `--styles` to 2, 3, 4 or 5 to fix the count in Blend or Free.
+- `--mix free` chooses one to five schools and can include modern designs. It tries the five tile layouts and uses a participating school's palette or a checked theme. Explicit schools, themes and colors take priority.
 - `--subject` accepts `any`, `geometric`, `plants`, `animals` or `things`. The main motif matches both subject and figure when possible, then subject alone. A named school without a match keeps its own motifs.
 - `--invent true` tries mirrored fragments alongside whole motifs. Animals, objects and upright figures stay whole. Use `--invent false` for originals only. With no setting, Free tries invention about half the time.
 
-`PatternGenerator.Surprise(new() { Mix = PatternMix.Blend, Styles = 2, Subject = PatternSubject.Plants })` draws a numbered cover. Use the printed name and the same settings to draw it again. Batch JSON and WebAssembly settings accept `"mix":"free","subject":"plants","invent":true` and an optional numeric `styles` for blends.
+`PatternGenerator.Surprise(new() { Mix = PatternMix.Blend, Styles = 2, Subject = PatternSubject.Plants })` draws a numbered cover. Use the printed name and the same settings to draw it again. Batch JSON and WebAssembly settings accept `"mix":"free","subject":"plants","invent":true` and an optional numeric `styles` for Blend or Free.
 
 ## Style and color
 
-All four covers spell **Lviv** with the same border motif. Each cover after the first changes one setting.
+All four covers spell **Lviv**. Each cover after the first changes one setting.
 
 | Abstract · sharp and busy | Natural | Round | Calm |
 | --- | --- | --- | --- |
@@ -164,7 +164,7 @@ Use the same fields in a batch `[{"name":"Lviv","color":"#195bbb","harmony":"tri
 | [![Embroidery and ceramics](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-hutsul-kosiv.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-hutsul-kosiv.txt) | [![Painting and pysanka](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-petrykivka-hutsul-pysanka.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-petrykivka-hutsul-pysanka.txt) | [![Beads and wood carving](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-kryvulka-rizba.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-kryvulka-rizba.txt) | [![Block printing, pysanka and embroidery](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-vybiika-lemko-poltava.svg)](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/en/mix-vybiika-lemko-poltava.txt) |
 | `hutsul+kosiv` | `petrykivka+hutsul-pysanka` | `kryvulka+rizba` | `vybiika+lemko+poltava` |
 
-Since 0.5.0 you can mix two or three different schools. The first sets the composition, rhythm and traditional colors. Swap the other two and the picture stays the same. A theme or custom color applies to the whole pattern. Open a cover to read its story.
+Choose up to five different schools. The first sets the composition, rhythm and traditional colors. In `letters`, the other keys run from the centre outwards. Other schemes treat the partners as a set. A theme or custom color applies to the whole pattern. Open a cover to read its story.
 
 ```sh
 vizerunok generate Lviv --school hutsul+kosiv --shape cover
@@ -174,7 +174,7 @@ You can also repeat the option with `--school hutsul --school kosiv`. In C#, use
 
 ## Add a pattern
 
-1. Copy `patterns/_template` and give the copy a short lowercase key.
+1. Copy `patterns/_template` and give the copy a short lowercase key. In `pattern.json`, put `short` after `title`. Give a short noun phrase in both `en` and `uk`, up to 60 characters each, without a final full stop. Use the nominative in Ukrainian.
 2. Cite the place. For `documented`, show local use before 1950. For `recorded`, give the year of the later record or account. For `modern`, give the author, year, basis and publication rights. Cite two distinct pages besides Wikipedia, or one accessible page for `recorded`.
 3. Put at least five drawings in `motifs/`, one file per motif, each with a source and provenance.
 4. Run `vizerunok validate patterns/my-key` and `./eng/regenerate.sh`.
@@ -184,7 +184,7 @@ You can also repeat the option with `--school hutsul --school kosiv`. In C#, use
 
 ## Schools of ornament
 
-A name picks a historical pattern. Choose a new or modernised design by its key with `--school KEY`. Select a picture to read the story or a name to open the sources. The [guide](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md) gives the earliest evidence, the source of each drawing and its relationship to the original. Trypillia is listed separately as archaeological ornament.
+A name picks one to five historical ornaments. Choose a new or modernised design by its key with `--school KEY`. Select a picture to read the story or a name to open the sources. The [guide](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md) gives the earliest evidence, the source of each drawing and its relationship to the original. Trypillia is listed separately as archaeological ornament.
 
 <!-- patterns:start -->
 
@@ -370,15 +370,30 @@ A name picks a historical pattern. Choose a new or modernised design by its key 
 
 ## How a name becomes a pattern
 
-A name alone selects `Letters`. Try `vizerunok generate KS --scheme letters --shape cover`. K is the 15th letter of the Ukrainian alphabet and S is the 22nd. Find their two rosettes in a row of diamonds and read **KS, KS, KS**. The next row starts halfway through the name. We designed the 33 signs for Vizerunok. The border uses a whole motif from the catalogue.
+A name alone selects `Letters`. Try `vizerunok generate KS --shape cover`. Even these two letters bring five ornaments to the cloth.
 
-1. Read Latin letters by sound, starting with groups such as `shch` and `zh`. Ignore accents and apostrophes. A digit takes sign number one higher. A cross marks a space or hyphen. Without letters or digits, take three signs from the hash.
-2. Look for a [sourced spelling](https://github.com/managedcode/Vizerunok/blob/main/src/ManagedCode.Vizerunok/names.json). Use the first listed region with historical ornaments. Otherwise try each letter in order as the initial of a Ukrainian ornament title. If none matches, use all historical ornaments.
-3. Add the numbers. For KS, 15 + 22 = 37. Count to 37 through the schools in key order, returning to the start as needed. Count the same way through the school's row motifs. Its palette colours the border and the field. Vowels and consonants differ by ink or by their centres.
+**How many ornaments?** Add the Ukrainian alphabet positions of all the letters, multiply the sum by four and divide by 15 — remainders 0–2, 3–5, 6–9, 10–12 and 13–14 give one, two, three, four and five ornaments respectively.
 
-Start with the top left sign below the border. A square cover holds up to seven diamonds across. For a longer name, read the straight rows from left to right, skipping the staggered rows between them. For example, **Alexandra** reads **A · L · E · Kh · A** on the first line and **N · D · R · A · ✚** on the next. The final cross fills the empty diamond.
+Read Latin letters by sound, starting with groups such as `shch` and `zh`. A digit contributes its value plus one. Separators add nothing. Text without letters or digits gets three signs from a hash.
 
-Join two names with `+` or `&` to alternate rows. The first sets the border and colours. With a chosen school, add `--scheme letters` to sew a name. The first key leads. In C# use `PatternScheme.Letters`, read the signs in `Pattern.Letters` and check `Pattern.Homeland` for the selection and source. [Full rules and evidence](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#how-a-name-becomes-a-pattern).
+The first name leads. A [published association](https://github.com/managedcode/Vizerunok/blob/main/src/ManagedCode.Vizerunok/names.json) gives it a region. Otherwise a letter matches the start of a word of at least three letters in a Ukrainian title. For a full name or two names joined with `+` or `&`, the second part and first part then take turns. See the [selection rules](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.md#how-a-name-becomes-a-pattern).
+
+One ornament frames a field of signs. In a mix the lead fills the widest central band. Read the name from left to right just above or below it, with a gap between the two parts. The other ornaments appear in mirrored bands towards the edges.
+
+To edit a pattern, keep the keys in order and specify `Letters`. Change `Variation` from 0 to any number up to 9999 to try new motifs or arrangements within the same schools. Every scheme accepts `--variation` on the command line and `variation` in batch JSON. The story and its command include nonzero values.
+
+```csharp
+var original = PatternGenerator.Generate("Illia Kovalenko");
+var editor = original.Options with
+{
+    Schools = original.Schools.Select(s => s.Key).ToArray(),
+    Scheme = PatternScheme.Letters
+};
+var same = PatternGenerator.Generate(original.Name, editor);
+var another = PatternGenerator.Generate(original.Name, editor with { Variation = 7 });
+```
+
+`Pattern.Homelands` gives each automatic choice by key. `Pattern.Homeland` gives the lead. `Pattern.Summary(PatternLanguage.English)` returns a caption of up to 220 characters using `School.Short` or the lands. Distances are approximate straight lines between map markers. Years refer to evidence and may be the end of a date range.
 
 ## Color check
 
@@ -405,6 +420,10 @@ dotnet publish src/ManagedCode.Vizerunok.Site -c Release -warnaserror
 Serve `src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot` on localhost or HTTPS. Serve the module as `application/wasm` so the worker can compile it while downloading and verify its SHA-256 digest before use.
 
 Send `{"schools":true}` to the WebAssembly module for a single JSON string containing an array of `{key, en, uk, group}` entries. An empty request still returns `key, en, uk` triples for the editor.
+
+For a drawing, send `[name, schools, shape, style, figure, roundness, calm, theme, color, uk]`. Pass keys as an array or join them with `+`. Use an empty string for automatic selection, an unset theme or an unset color. Set `uk` to `true` for Ukrainian. Shape also accepts `badge`. An optional eleventh object accepts `scheme`, `grid`, `variety`, `arrangement`, `mix`, `styles`, `subject`, `invent`, `harmony`, `ground`, `variation` and `summary`.
+
+The reply is a list of strings, indexed from zero. Fields 0–2 hold the SVG, lead key and TXT. Fields 3–7 hold the five color checks. Sending the settings object adds scheme (8), grid (9), variety (10), arrangement (11), motif references (12), seamless flag (13), signs (14) and selection reasons (15). Parse field 15 as JSON keyed by school. Each value is `{"letter":"І"}`, `{"region":"UA-07","url":"…","why":"…"}` or `{"catalogue":true}`. The letter stays Ukrainian and the explanation follows the requested language. Assigned schools and other schemes return `{}`. The ordered keys start at 16. With `"summary":true`, field 16 holds the caption and the keys start at 17.
 
 ## Regenerate the examples
 

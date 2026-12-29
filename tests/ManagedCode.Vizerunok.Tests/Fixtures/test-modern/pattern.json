@@ -2,6 +2,7 @@
   "_comment": "Fictional test data only. The names, permissions and example URLs are placeholders.",
   "key": "test-modern",
   "title": { "en": "Test garden", "uk": "Пробний сад", "sources": ["design"] },
+  "short": { "en": "test garden", "uk": "пробний сад" },
   "label": { "en": "Garden", "uk": "Сад", "sources": ["design"] },
   "craft": { "en": "Painting", "uk": "Розпис", "sources": ["design"] },
   "region": { "en": "Sample region", "uk": "Умовний край", "sources": ["design"] },

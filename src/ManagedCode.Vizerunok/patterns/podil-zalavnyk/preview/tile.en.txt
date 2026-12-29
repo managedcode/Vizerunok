@@ -15,7 +15,7 @@ Lightness adjusted for visibility #7f7d44 → #949259.
 Traditional palette · The background is sandy or almost black. On it are red, olive, grey-blue and dark blue. The old carpets also have a faded lilac and a rosy tone, which we left out.
 Colour check in five views passed. Minimum contrast 3.66∶1, minimum OKLab distance 0.084.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school podil-zalavnyk --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

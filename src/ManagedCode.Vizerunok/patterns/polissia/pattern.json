@@ -6,6 +6,10 @@
     "uk": "Поліська вишивка",
     "sources": ["s6", "s1", "early"]
   },
+  "short": {
+    "en": "Polissia embroidery",
+    "uk": "поліська вишивка"
+  },
   "label": {
     "uk": "Полісся",
     "en": "Polissia",

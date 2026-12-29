@@ -13,7 +13,7 @@ On #33224f, the main colours are #fbf0d6 and #e4502f, with #e4502f for accents a
 Traditional palette · Most eggs have one colour of drops on onion brown. There are also red, violet and mustard ones. An egg from Drohobych county has white and red drops on violet.
 Colour check in five views passed. Minimum contrast 12.21∶1, minimum OKLab distance 0.292.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school boiko-shpylka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

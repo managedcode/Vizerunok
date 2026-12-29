@@ -20,11 +20,13 @@ const byName = options => !options.schools.length && Object.keys(defaults).every
 function read(params, schools) {
   const values = { ...defaults, schools: [] };
   const keys = (params.get("school") || "").split(/[ +]/);
-  values.schools = [...new Set(keys.filter(key => Object.hasOwn(schools, key)))].slice(0, 3);
+  values.schools = [...new Set(keys.filter(key => Object.hasOwn(schools, key)))].slice(0, 5);
   for (const key of groups) {
     if (radios(key).some(r => r.value === params.get(key))) values[key] = params.get(key);
   }
   if (params.get("style") === "natural") values.style = "natural";
+  const variation = Number(params.get("variation"));
+  if (Number.isInteger(variation) && variation > 0 && variation < 10000) values.variation = variation;
   for (const key of ["roundness", "calm"]) {
     const n = Number(params.get(key));
     if (n >= 0 && n <= 1) values[key] = n;
@@ -65,17 +67,54 @@ function picker(schools, select) {
     }
     $("picker").append(heading, shelf);
   }
-  $("auto").onclick = () => select([]);
+  let mix = [], slot = -1;
+  $("auto").onclick = () => { slot = -1; select([]); };
+  const button = (text, act) => Object.assign(document.createElement("button"), { type: "button", textContent: text, onclick: act });
+  /** The mix as it lies on the cloth. A chosen place takes the next ornament from the shelves below. */
+  function places() {
+    const { add, lead, remove } = $("mix-slots").dataset;
+    const tiles = mix.map((key, i) => {
+      const tile = button("", () => { slot = slot === i ? -1 : i; places(); }), picture = new Image(110, 110);
+      picture.src = home + "schools/" + key + ".svg";
+      picture.alt = "";
+      tile.append(picture, schools[key].title);
+      tile.setAttribute("aria-pressed", slot === i);
+      return tile;
+    });
+    if (mix.length < 5) {
+      const more = button("+", () => { slot = -1; places(); });
+      more.className = "more";
+      more.ariaLabel = more.title = add;
+      more.setAttribute("aria-pressed", slot < 0);
+      tiles.push(more);
+    }
+    const focused = [...$("mix-slots").children].indexOf(document.activeElement);
+    $("mix-slots").replaceChildren(...tiles);
+    tiles[Math.min(focused, tiles.length - 1)]?.focus({ preventScroll: true });
+    $("mix-tools").replaceChildren(...(slot < 0 ? [] : [
+      ...(slot > 0 ? [button(lead, () => { const key = mix[slot]; const rest = mix.filter(k => k !== key); slot = 0; select([key, ...rest]); })] : []),
+      ...(mix.length > 1 ? [button(remove, () => { const rest = mix.filter((_, i) => i !== slot); slot = -1; select(rest); })] : []),
+    ]));
+    $("mix-hint").textContent = $("mix-hint").dataset[slot < 0 ? mix.length < 5 ? "add" : "full" : "replace"];
+    for (const shelf of buttons) {
+      const order = mix.indexOf(shelf.value);
+      shelf.setAttribute("aria-pressed", order >= 0);
+      shelf.dataset.order = order + 1;
+      shelf.disabled = order < 0 && slot < 0 && mix.length >= 5;
+    }
+  }
+  for (const shelf of buttons) shelf.onclick = () => {
+    const order = mix.indexOf(shelf.value);
+    if (order >= 0) {
+      if (mix.length > 1) { slot = -1; select(mix.filter(k => k !== shelf.value)); }
+    } else select(slot < 0 ? [...mix, shelf.value] : mix.with(slot, shelf.value));
+  };
   return (selected, keys) => {
+    mix = selected.length ? selected : keys;
+    if (slot >= mix.length) slot = -1;
     $("auto").setAttribute("aria-pressed", !selected.length);
     $("ornaments").classList.toggle("chosen", selected.length > 0);
-    for (const button of buttons) {
-      const order = selected.indexOf(button.value);
-      button.setAttribute("aria-pressed", order >= 0);
-      button.dataset.order = order + 1;
-      button.disabled = order < 0 && selected.length >= 3;
-      button.onclick = () => select(order >= 0 ? selected.filter(k => k !== button.value) : [...selected, button.value]);
-    }
+    places();
     if (shown === keys.join()) return;
     shown = keys.join();
     $("chosen").replaceChildren(...keys.map(key => {
@@ -175,7 +214,7 @@ export async function start(lang, schools, syncLanguage, fail) {
     clearTimeout(timer);
     if (!last()) return;
     choose(o.schools, drawing.keys);
-    $("by-name").textContent = o.name + " → " + drawing.title;
+    $("by-name").textContent = drawing.summary;
     timer = setTimeout(settle, 160, drawing);
   });
 
@@ -223,8 +262,10 @@ export async function start(lang, schools, syncLanguage, fail) {
   $("settings").oninput = ({ target }) => {
     if (target.name === "way") {
       const { shape } = options;
-      if (target.value === "name") handmade = options;
-      options = normalize(target.value === "name" ? { ...defaults, schools: [], shape } : { ...options, ...handmade, shape });
+      if (target.value === "name") handmade = { ...options, of: field.value };
+      // Editing goes on from the mix that the name has just made.
+      const { of, ...before } = handmade?.of === field.value ? handmade : { ...options, schools: drawing?.keys ?? [], scheme: drawing?.scheme === "letters" ? "letters" : "" };
+      options = normalize(target.value === "name" ? { ...defaults, schools: [], shape } : { ...before, shape });
       decide(target.value);
       update();
     }
@@ -235,7 +276,8 @@ export async function start(lang, schools, syncLanguage, fail) {
     else if (Object.hasOwn(choices, target.name)) change({ [target.name]: target.value });
     else if (target.id === "natural") change({ style: target.checked ? "natural" : "abstract" });
   };
-  $("share-button").onclick = () => share({ name: drawing.options.name, title: drawing.title, picture: drawing.canvas });
+  $("remix").onclick = () => change({ variation: 1 + Math.floor(Math.random() * 9999) });
+  $("share-button").onclick = () => share({ name: drawing.options.name, summary: drawing.summary, picture: drawing.canvas });
   $("settings").onsubmit = event => event.preventDefault();
   for (const button of $("actions").querySelectorAll("[data-save]")) button.onclick = () => download(drawing, button.dataset.save).catch(error);
   $("link").onclick = async () => {

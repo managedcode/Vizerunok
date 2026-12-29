@@ -15,7 +15,7 @@ Lightness adjusted for visibility #93a0ad → #7b8894.
 Traditional palette · Silver, darkened silver and a little gilding. The background colours are our choice, so that the fine wire can be seen.
 Colour check in five views passed. Minimum contrast 11.40∶1, minimum OKLab distance 0.088.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school krymchak-poias --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -15,7 +15,7 @@ On #25343f, the main colours are #f6efdd and #dba65a, with #8fb3b5 for accents a
 Traditional palette · White limestone. The dark ground here stands for the shadow in the cut stone, and the honey colour for the sides of the stone.
 Colour check in five views passed. Minimum contrast 10.76∶1, minimum OKLab distance 0.099.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school borysohlib --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

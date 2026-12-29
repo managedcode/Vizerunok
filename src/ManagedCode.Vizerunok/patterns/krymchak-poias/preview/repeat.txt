@@ -16,7 +16,7 @@
 Традиційні барви · Срібло, потемніле срібло й трохи позолоти. Колір тла обрали ми, щоб було видно тонкий дріт.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 11,40∶1, найменша відстань в OKLab — 0,085.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school krymchak-poias --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

@@ -14,7 +14,7 @@ On #f8f3e6, the main colours are #c92c2a and #1b1a20, with #e0a022 for accents a
 Traditional palette · Red and black lead. Gold, blue and green mark the centres. The puckered band is usually one colour: blue-green or green in the album, red on a surviving shirt.
 Colour check in five views passed. Minimum contrast 4.14∶1, minimum OKLab distance 0.179.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school zastavna --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

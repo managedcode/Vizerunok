@@ -6,6 +6,10 @@
     "uk": "Бойківська вишивка",
     "sources": ["s1", "s2"]
   },
+  "short": {
+    "en": "Boiko embroidery",
+    "uk": "бойківська вишивка"
+  },
   "label": {
     "uk": "Бойки",
     "en": "Boiko",

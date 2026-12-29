@@ -35,6 +35,10 @@
     "uk": "Рукави з трояндами з Волновахи й околиць",
     "sources": ["item"]
   },
+  "short": {
+    "en": "rose sleeves of Volnovakha",
+    "uk": "рукави з трояндами з Волновахи"
+  },
   "label": {
     "en": "Volnovakha area",
     "uk": "Волноващина",

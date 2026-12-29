@@ -108,6 +108,25 @@ public sealed class ContributionTests : IDisposable
     }
 
     [Test]
+    [Arguments(null, "missing short")]
+    [Arguments("""{"en":"flowers"}""", "missing uk")]
+    [Arguments("""{"uk":"квіти"}""", "missing en")]
+    [Arguments("""{"uk":"квіти","en":"  "}""", "non-empty")]
+    [Arguments("""{"uk":"квіти.","en":"flowers"}""", "final full stop")]
+    [Arguments("""{"uk":"квіти","en":"flowers."}""", "final full stop")]
+    [Arguments("""{"uk":"квіти X","en":"flowers"}""", "without foreign letters")]
+    [Arguments("""{"uk":"квіти","en":"flowers Ж"}""", "without Cyrillic")]
+    [Arguments("""{"uk":"квіти","en":"a123456789a123456789a123456789a123456789a123456789a123456789x"}""", "at most 60")]
+    public async Task ShortPhrasesRequireBothLanguages(string? phrase, string error)
+    {
+        var folder = Example();
+        EditField(folder, "short", phrase);
+        var result = await RunAsync("validate", folder);
+        await Assert.That(result.Exit).IsEqualTo(1);
+        await Assert.That(result.Error).Contains(error);
+    }
+
+    [Test]
     public async Task PolissiaUsesSolidRedOnWhiteWithDarkAndBlueDetails()
     {
         foreach (var paint in Schools.Get("polissia").Art.Palettes)

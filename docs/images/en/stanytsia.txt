@@ -14,7 +14,7 @@ On #f4ecda, the main colours are #a2121c and #2b5730, with #a2121c for accents a
 Traditional palette · The tree is red, green and black on pale cloth.
 Colour check in five views passed. Minimum contrast 5.80∶1, minimum OKLab distance 0.155.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school stanytsia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

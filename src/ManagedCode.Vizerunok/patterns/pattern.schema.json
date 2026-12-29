@@ -5,7 +5,7 @@
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "key", "title", "label", "craft", "region", "oblast", "place", "lat", "lon",
+    "key", "title", "short", "label", "craft", "region", "oblast", "place", "lat", "lon",
     "description", "history", "technique", "usage", "colors", "pen", "palettes",
     "schemes", "schemeSources", "acceptance", "sources"
   ],
@@ -28,6 +28,14 @@
     },
     "key": { "$ref": "#/$defs/key" },
     "title": { "$ref": "#/$defs/cited" },
+    "short": {
+      "description": "Nominative noun phrases for a sentence, without a final full stop.",
+      "$ref": "#/$defs/bilingual",
+      "properties": {
+        "en": { "maxLength": 60, "pattern": "[^.\\s]$" },
+        "uk": { "maxLength": 60, "pattern": "[^.\\s]$" }
+      }
+    },
     "label": { "$ref": "#/$defs/cited" },
     "craft": { "$ref": "#/$defs/cited" },
     "region": { "$ref": "#/$defs/cited" },
@@ -192,8 +200,8 @@
         "calm": { "$ref": "#/$defs/indices" },
         "sharp": { "type": "integer", "minimum": 1 },
         "arrangement": { "enum": ["Straight", "Checkerboard", "Brick", "Mirror"] },
-        "repeatVariety": { "type": "integer", "minimum": 1, "maximum": 4 },
-        "bandVariety": { "type": "integer", "minimum": 1, "maximum": 4 },
+        "repeatVariety": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "bandVariety": { "type": "integer", "minimum": 1, "maximum": 5 },
         "band": { "enum": ["chevrons", "collar", "sea"] },
         "rays": { "enum": ["carved", "wedges"] },
         "close": { "type": "boolean" },

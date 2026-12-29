@@ -18,7 +18,7 @@ On #1d4a39, the main colours are #fcf5e2 and #8fc8e0, with #123026 for accents a
 Designer’s palette · Green, white and sky blue on one egg. Black, brown, white and beige on another. Yellow, green and red on the third.
 Colour check in five views passed. Minimum contrast 8.74∶1, minimum OKLab distance 0.090.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school huseva-trypillia-eggs --scheme repeat --grid 3 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

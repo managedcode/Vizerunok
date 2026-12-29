@@ -17,7 +17,7 @@ Lightness adjusted for visibility #bd3626 → #b62f1f.
 Traditional palette · The golden colour of straw comes first. The sources do not name the colours of the flowers and embroidery, so the red, the white and the dark ground are our choice.
 Colour check in five views passed. Minimum contrast 9.05∶1, minimum OKLab distance 0.085.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school krasnoilsk-bears --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

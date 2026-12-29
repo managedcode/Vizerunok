@@ -1,31 +1,23 @@
-“Lviv” · Lizhnyk wool weaving
-Historical pattern · Yavoriv, Kosiv raion, Ivano-Frankivsk oblast (Hutsul region)
+“Lviv” · Wedding loaf decorations of Lobna
 
-We made this alphabet of signs for Vizerunok. It is a modern invention.
-Each Ukrainian letter has a number in the alphabet and its own rosette.
-Start with the sign at the top left, just below the border. Read the straight rows line by line, from left to right.
-Every other row starts halfway through the name.
-L (16) · V (3) · I (12) · V (3)
-Try each letter in order until it matches the first letter of a Ukrainian design name.
-5 historical designs start with L.
-The numbers add up to 34. Counting round the list in key order gives number 4, Lizhnyk wool weaving.
-The same sum picks a border motif from those that form a row. Its catalogue number is 4.
-Consonants use #c9f26b, vowels use #ffffff and the lattice uses #ff8fb8.
-Pushkatyi. Double white lines cross into a net of diamonds. An upright line splits each heart, and the colours change places from quarter to quarter. A narrow border closes the net.
+One ornament holds the whole name “Lviv” together.
+L — “Wedding loaf decorations of Lobna”, Volyn. Braids, coils, a pair of little birds, a sun, a moon and stars made of dough.
+The signs of the name fill the space between the borders. The alphabet is modern.
+The earliest record here is for “Wedding loaf decorations of Lobna”. It dates to 2025 or earlier.
+Along the border, the motif “Misiats i sontse (moon and sun)”.
 
 The style is abstract, with roundness 0 and calm 0. The palette is Carpathian Forest.
 On #0a5c46, the main colours are #c9f26b and #ffffff, with #ff8fb8 for accents and #c9f26b for outlines.
-Traditional palette · Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours. The photos we drew from are black and white, so we chose the shades ourselves.
+Traditional palette · Brown crust, golden and pale dough. We chose these colours after the bread itself, because the reports do not describe them.
 Colour check in five views passed. Minimum contrast 3.05∶1, minimum OKLab distance 0.084.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --scheme letters --shape card --style abstract --roundness 0 --calm 0 --theme carpathian-forest --language english -- 'Lviv'
 
 Sources
-https://nz.lviv.ua/archiv/2018-5/6.pdf
-https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%B6%D0%BD%D0%B8%D0%BA
-https://www.ukrinform.ua/rubric-regions/3163608-guculski-lizniki-aki-pasuut-do-zimovih-svat.html
-https://honchar.org.ua/collections/detail/1289
-https://nz.lviv.ua/archiv/2018-5/6.pdf#page=2
-https://nz.lviv.ua/archiv/2018-5/6.pdf#page=3
-https://nz.lviv.ua/archiv/2018-5/6.pdf#page=5
+https://vsn.ua/news/day-bozhe-dizhdati-sche-y-sobi-korovay-vbirati-traditsiya-vipikannya-ta-prikrashannya-vesilnogo-hliba-na-volini-72773
+https://konkurent.ua/publication/167059/yak-na-volini-vipikaut-ta-prikrashaut-korovay-video/
+https://clio.lnu.edu.ua/wp-content/uploads/2016/01/10-9.pdf
+https://periodicals.karazin.ua/uahistory/article/download/9762/10773
+https://vcolnuft.volyn.ua/etnografichna-majsternya-tradytsiyi-vygotovlennya-volynskogo-korovayu/
+https://uk.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B1%D0%BD%D0%B0

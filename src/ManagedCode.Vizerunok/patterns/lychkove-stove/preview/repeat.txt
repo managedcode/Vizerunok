@@ -16,7 +16,7 @@
 Традиційні барви · Червоне, зелене й синє на білому. На одній із двох печей було ще й жовте.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4,77∶1, найменша відстань в OKLab — 0,081.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school lychkove-stove --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

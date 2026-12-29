@@ -13,7 +13,7 @@ On #fbf6ea, the main colours are #a62624 and #1a1616, with #a62624 for accents a
 Traditional palette · Red and black on linen, and black alone for mourning.
 Colour check in five views passed. Minimum contrast 5.76∶1, minimum OKLab distance 0.197.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school pistyn-sleeve --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

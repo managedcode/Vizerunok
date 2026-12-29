@@ -14,7 +14,7 @@ On #dcebf5, the main colours are #23479c and #5aa5d8, with #dc9f2e for accents a
 Traditional palette · White, misty blue and many blues up to a very dark one. Yellow and red from clay appear only as small touches. The blue came from laundry blue or from the blue stone used in vineyards.
 Colour check in five views passed. Minimum contrast 6.33∶1, minimum OKLab distance 0.195.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school tavriia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

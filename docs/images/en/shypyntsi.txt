@@ -13,7 +13,7 @@ On #b9562c, the main colours are #140c0b and #f1e0c2, with #ecca98 for accents a
 Traditional palette · Brick red, black and white, the three paints of these sherds. We chose the shades for the screen.
 Colour check in five views passed. Minimum contrast 3.35∶1, minimum OKLab distance 0.340.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school shypyntsi --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

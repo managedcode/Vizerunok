@@ -14,7 +14,7 @@ On #7d2219, the main colours are #fbf0d6 and #dfa02c, with #17100e for accents a
 Traditional palette · Dark red, black, golden yellow and white, as on the eggs from the Nemyriv area in the catalogue.
 Colour check in five views passed. Minimum contrast 7.93∶1, minimum OKLab distance 0.162.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school podillia-pysanka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

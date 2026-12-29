@@ -7,6 +7,10 @@
       "reserve"
     ]
   },
+  "short": {
+    "en": "the painted chest of Pereiaslav",
+    "uk": "переяславська мальована скриня"
+  },
   "label": {
     "en": "Pereiaslav chest",
     "uk": "Переяславська скриня",

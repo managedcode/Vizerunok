@@ -17,12 +17,12 @@ const keywords = t("Ukrainian pattern generator, seamless pattern generator, fol
 const schema = (url: string, image: string) => ({ "@type": "WebApplication", name, url, image, applicationCategory: "DesignApplication", operatingSystem: "Any",
   inLanguage: lang, author: { "@type": "Organization", name: "Managed Code", url: "https://managed-code.com" }, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } });
 const items = [
-  [t("How does a name become a pattern?", "Як ім’я стає візерунком?"), t("Every letter becomes a stitched sign, and a historical ornament makes the border and gives the colours. The same name always gives the same pattern.",
-    "Кожна літера стає вишитим знаком, а історичний орнамент дає кайму й барви. Те саме ім’я завжди дає той самий візерунок.")],
+  [t("How does a name become a pattern?", "Як ім’я стає візерунком?"), t("Its letters choose from one to five historical ornaments and weave them into one cloth, with a row of signs that spells the name.",
+    "Його літери обирають від одного до п’яти історичних орнаментів і складають їх в одне полотно, де рядок знаків пише ім’я.")],
   [t("How do I make a seamless pattern?", "Як зробити безшовний патерн?"), t("Choose the format “Tile”. This piece repeats on all sides without a seam, so it covers cloth, paper or the background of a page.",
     "Обери формат «Плитка». Такий шматок повторюється на всі боки без шва, тож ним можна вкрити тканину, папір чи тло сторінки.")],
-  [t("What can I change?", "Що можна змінити?"), t(`Press “Customise”. Take up to three of the ${schools.length} ornaments, a ready palette or your own colour, then choose how many motifs there are and how they lie.`,
-    `Натисни «Кастомізувати». Візьми до трьох із ${schools.length} орнаментів, готову палітру або свій колір, а тоді обери, скільки буде мотивів і як вони лежатимуть.`)],
+  [t("What can I change?", "Що можна змінити?"), t(`Press “Customise”. Take up to five of the ${schools.length} ornaments, a ready palette or your own colour, then choose how many motifs there are and how they lie.`,
+    `Натисни «Кастомізувати». Візьми до п’яти із ${schools.length} орнаментів, готову палітру або свій колір, а тоді обери, скільки буде мотивів і як вони лежатимуть.`)],
   [t("Is the generator free?", "Чи безплатний генератор?"), t("Yes, without registration. Use the SVG and PNG files for yourself or for business.", "Так, і без реєстрації. Файли SVG і PNG можна брати і для себе, і для бізнесу.")],
 ];
 ---
@@ -31,6 +31,7 @@ const items = [
   <Shirt {lang} />
   <Passport {lang} />
   <Answers title={t("About the generator", "Про генератор")} {items}>
+    <p><a href={home + "faq/"}>{t("How it works", "Як це працює")} →</a></p>
     <p><a href={home + "patterns/"}>{t("Ready seamless patterns", "Готові безшовні патерни")} →</a></p>
     <p><a href={home + "terms/"}>{t("Terms of use", "Умови користування")} →</a></p>
   </Answers>

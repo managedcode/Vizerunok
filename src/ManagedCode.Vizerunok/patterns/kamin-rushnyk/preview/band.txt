@@ -15,7 +15,7 @@
 Традиційні барви · Біле й сіре полотно з червоним і чорним. На багатьох рушниках другої половини ХХ століття є ще зелений, синій чи жовтий.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,37∶1, найменша відстань в OKLab — 0,155.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school kamin-rushnyk --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

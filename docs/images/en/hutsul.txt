@@ -14,7 +14,7 @@ Lightness adjusted for visibility #de1f33 → #e92e3c, #2f6be0 → #205bcf.
 Traditional palette · The Verkhovyna shirt sets red, green, white and yellow, with blue, violet and pink, on black. Kosmach keeps to orange, red and yellow with a little black, blue and green. Sokolivka joins green and dark cherry. We draw all three with the same five colours.
 Colour check in five views passed. Minimum contrast 3.05∶1, minimum OKLab distance 0.084.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school hutsul --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

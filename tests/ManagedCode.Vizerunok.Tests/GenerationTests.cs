@@ -7,15 +7,16 @@ namespace ManagedCode.Vizerunok.Tests;
 public sealed class GenerationTests
 {
     [Test]
-    public async Task AnAutomaticLetterBorderReplaysWithItsChosenSchool()
+    public async Task AutomaticLettersReplayWithTheirChosenSchools()
     {
         // The catalogue grows, so no test may depend on the school that a name happens to get.
-        foreach (var name in new[] { "Lviv", "Лада", "Київ" })
+        foreach (var name in new[] { "Lviv", "Лада", "Київ", "Ілля Коваленко", "Данило", "Тарас", "Ілля", "Марія + Тарас" })
         {
             var tile = PatternGenerator.Generate(name);
             await Assert.That(tile.School.Group).IsEqualTo(PatternGroup.Historical);
-            await Assert.That(tile.Motifs.Single().Invented).IsFalse();
-            await Assert.That(PatternGenerator.Generate(name, new() { School = tile.School.Key, Scheme = PatternScheme.Letters }).Svg).IsEqualTo(tile.Svg);
+            await Assert.That(tile.Motifs.Any(m => m.Invented)).IsFalse();
+            var keys = tile.Schools.Select(s => s.Key).ToArray();
+            await Assert.That(PatternGenerator.Generate(name, new() { Schools = keys, Scheme = PatternScheme.Letters }).Svg).IsEqualTo(tile.Svg);
         }
     }
 
@@ -92,7 +93,7 @@ public sealed class GenerationTests
             var pattern = PatternGenerator.Surprise(options);
             if (!pattern.IsSeamless || !pattern.Accessibility.Passes || !pattern.Name.StartsWith("№ ", StringComparison.Ordinal) ||
                 pattern.Motifs.All(m => m.Invented) || pattern.Schools.Any(s => !pattern.Motifs.Any(m => m.School == s)) ||
-                mix == PatternMix.Blend && pattern.Schools.Count is not (2 or 3) ||
+                mix == PatternMix.Blend && pattern.Schools.Count is < 2 or > 5 ||
                 mix != PatternMix.Free && pattern.Schools.Any(s => s.Group != PatternGroup.Historical))
                 throw new InvalidOperationException($"Invalid {mix} surprise {pattern.Name}");
             if (i < 10)

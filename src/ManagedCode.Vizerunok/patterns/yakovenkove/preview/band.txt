@@ -16,7 +16,7 @@
 Традиційні барви · Біла лляна або небілена конопляна нитка, часом сизувата. Опуклий узор змінюється разом зі світлом.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,03∶1, найменша відстань в OKLab — 0,091.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school yakovenkove --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

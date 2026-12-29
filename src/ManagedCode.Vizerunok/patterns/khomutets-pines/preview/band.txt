@@ -17,7 +17,7 @@
 Традиційні барви · Червона глина, біла побілка й жовтий край є на самому глечику. Темні й червоно-брунатні мазки взято з іншого посуду Полтавщини.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,50∶1, найменша відстань в OKLab — 0,100.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school khomutets-pines --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

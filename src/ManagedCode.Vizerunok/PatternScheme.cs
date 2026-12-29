@@ -13,7 +13,7 @@ public enum PatternScheme
     Radial,
     /// <summary>Mirrored columns between two side borders.</summary>
     Axis,
-    /// <summary>Stitched letter signs in diamonds between two rows of whole border motifs.</summary>
+    /// <summary>Stitched signs in a bordered field for one school or in two rows flanking the centre of a mix.</summary>
     Letters,
 }
 

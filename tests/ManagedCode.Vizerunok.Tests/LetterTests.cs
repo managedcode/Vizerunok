@@ -46,7 +46,7 @@ public sealed class LetterTests
         await Assert.That(ks.Svg).IsEqualTo(PatternGenerator.Generate("ks").Svg);
         await Assert.That(ks.Svg).IsNotEqualTo(PatternGenerator.Generate("СК").Svg);
         await Assert.That(ks.Svg).IsNotEqualTo(PatternGenerator.Generate("КТ").Svg);
-        await Assert.That(ks.Explain()).Contains("37");
+        await Assert.That(ks.Lettering!.Sum).IsEqualTo(37);
         await Assert.That(PatternGenerator.Generate("Óksana").Svg).IsEqualTo(PatternGenerator.Generate("Оксана").Svg);
         var sounds = PatternGenerator.Generate("Shch.zgh.zh.kh.ts.ch.sh.ya.ia.yu.iu.ye.ie.yi");
         await Assert.That(string.Concat(sounds.Letters.Select(l => l.Letter))).IsEqualTo("ЩЗГЖХЦЧШЯЯЮЮЄЄЇ");
@@ -66,15 +66,15 @@ public sealed class LetterTests
         var longName = PatternGenerator.Generate(Alphabet);
         await Assert.That(string.Concat(longName.Letters.Select(l => l.Letter))).IsEqualTo(Alphabet);
         await Assert.That(longName.Svg).IsNotEqualTo(PatternGenerator.Generate(Alphabet[..16]).Svg);
-        await Assert.That(longName.Explain()).Contains("Я (33)").And.Contains("рядок за рядком");
-        await Assert.That(longName.Explain(PatternLanguage.English)).Contains("Ya (33)").And.Contains("line by line");
+        await Assert.That(longName.Explain()).DoesNotContain("Я (33)");
+        await Assert.That(longName.Explain(PatternLanguage.English)).DoesNotContain("Ya (33)");
         var unsafeName = PatternGenerator.Generate("<script>alert('КС')</script>");
         await Assert.That(unsafeName.Svg).DoesNotContain("script");
         await Assert.That(XElement.Parse(unsafeName.Svg).Value).IsEmpty();
     }
 
     [Test]
-    public async Task TheFirstEligibleRegionOrLetterAndTheSumChooseTheBorder()
+    public async Task TheFirstEligibleRegionOrLetterChoosesTheLead()
     {
         var pool = Schools.All.Where(s => s.Group == PatternGroup.Historical).OrderBy(s => s.Key, StringComparer.Ordinal).ToArray();
         // Loading validates every spelling (including everywhere), source URL and ISO code.
@@ -95,33 +95,27 @@ public sealed class LetterTests
             await Assert.That(home.Source).IsEqualTo(entry.Source);
             foreach (var language in Enum.GetValues<PatternLanguage>())
                 await Assert.That(pattern.Explain(language)).Contains(entry.Why.In(language)).And.Contains(entry.Source.OriginalString);
-            CheckChoice(pattern, pool.Where(s => s.Oblasts.Contains(code)).ToArray());
+            await Assert.That(pattern.School.Oblasts).Contains(code);
+            await Assert.That(home.Candidates).IsEqualTo(pool.Count(s => s.Oblasts.Contains(code)));
         }
-        var initials = pool.Select(s => s.Title.Ukrainian[0]).Intersect(Alphabet).ToArray();
-        var missing = Alphabet.Except(initials).FirstOrDefault();
-        foreach (var initial in initials)
+
+        foreach (var initial in Alphabet)
         {
-            var prefix = missing == default ? "" : missing.ToString();
-            var pattern = PatternGenerator.Generate($"{prefix}{initial}-2");
+            var pattern = PatternGenerator.Generate($"Ь{initial}-2");
+            var matches = pool.Where(s => System.Text.RegularExpressions.Regex.IsMatch(s.Title.Ukrainian.ToUpperInvariant(),
+                $@"(?<!\p{{L}}){initial}\p{{L}}{{2}}")).ToArray();
+            if (matches.Length == 0) continue;
             await Assert.That(pattern.Homeland!.Letter).IsEqualTo(initial);
             await Assert.That(pattern.Homeland.Source).IsNull();
-            CheckChoice(pattern, pool.Where(s => s.Title.Ukrainian[0] == initial).ToArray());
+            await Assert.That(matches).Contains(pattern.School);
         }
-        CheckChoice(PatternGenerator.Generate("123"), pool);
-
-        static void CheckChoice(Pattern pattern, School[] candidates)
-        {
-            var sum = pattern.Letters.Sum(s => s.Number);
-            if (pattern.Homeland!.Candidates != candidates.Length || pattern.School != candidates[(sum - 1) % candidates.Length])
-                throw new InvalidOperationException($"Wrong school for {pattern.Name}");
-            var school = pattern.School;
-            var all = Enumerable.Range(1, school.Motifs.Count).ToArray();
-            var rows = all.Where(i => Scene.Mask(Abstract.Tile(school, i - 1, 0, 0)).Horizontal).ToArray();
-            if (rows.Length == 0) rows = all;
-            if (pattern.Motifs.Single().Number != rows[(sum - 1) % rows.Length])
-                throw new InvalidOperationException($"Wrong border for {pattern.Name}");
-        }
+        var digits = PatternGenerator.Generate("123");
+        await Assert.That(digits.Homeland!.Candidates).IsEqualTo(pool.Length);
+        await Assert.That(digits.Homelands.Values.All(h => h.Letter is null && h.Oblast is null)).IsTrue();
     }
+
+    private static Pattern Field(string name, PatternShape shape = PatternShape.Tile) =>
+        PatternGenerator.Generate(name, new() { School = "volyn", Scheme = PatternScheme.Letters, Shape = shape });
 
     [Test]
     public async Task WholeNamesAndWholeBordersCloseOnEveryShape()
@@ -130,21 +124,21 @@ public sealed class LetterTests
         {
             for (var length = 1; length <= 24; length++)
             {
-                var pattern = PatternGenerator.Generate(Alphabet[..length], new() { Shape = shape });
+                var pattern = Field(Alphabet[..length], shape);
                 await Assert.That(pattern.IsSeamless).IsTrue();
                 CheckField(pattern);
             }
         }
-        var pair = PatternGenerator.Generate("Оксана + Тарас");
-        await Assert.That(pair.Svg).IsEqualTo(PatternGenerator.Generate("Oksana & Taras + Lada").Svg);
+        var pair = Field("Оксана + Тарас");
+        await Assert.That(pair.Svg).IsEqualTo(Field("Oksana & Taras + Lada").Svg);
         await Assert.That(pair.Letters.Count(s => s.NameIndex == 1)).IsEqualTo(5);
-        var single = PatternGenerator.Generate("Оксана");
+        var single = Field("Оксана");
         await Assert.That(pair.Motifs.Single()).IsEqualTo(single.Motifs.Single());
         await Assert.That(pair.Drawing.Palettes.Single().Colors.SequenceEqual(single.Drawing.Palettes.Single().Colors)).IsTrue();
         CheckField(pair);
         foreach (var names in new[] { "Анастасія + Ія", "Ія & Анастасія", "Соломія Крушельницька", "КС + Ія", "Олександра + Володимир" })
             foreach (var shape in Enum.GetValues<PatternShape>())
-                CheckField(PatternGenerator.Generate(names, new() { Shape = shape }));
+                CheckField(Field(names, shape));
     }
 
     [Test]
@@ -163,24 +157,20 @@ public sealed class LetterTests
     [Arguments(22, 6)]
     public async Task SquareCoversPreferExactBlocksAndThenTheLeastPadding(int length, int columns)
     {
-        var pattern = PatternGenerator.Generate(Alphabet[..length], new() { Shape = PatternShape.Cover });
+        var pattern = Field(Alphabet[..length], PatternShape.Cover);
         await Assert.That(pattern.Drawing.LetterColumns).IsEqualTo(columns);
         await Assert.That(pattern.Letters.Count).IsEqualTo(length);
         await Assert.That(pattern.Lettering!.Sum).IsEqualTo(length * (length + 1) / 2);
     }
 
     [Test]
-    public async Task PairedNamesHaveIndependentLinesAndTheStoryShowsTheirPadding()
+    public async Task PairedNamesHaveIndependentLinesInTheSingleSchoolField()
     {
-        var pair = PatternGenerator.Generate("Анастасія + Ія", new() { Shape = PatternShape.Cover });
+        var pair = Field("Анастасія + Ія", PatternShape.Cover);
         await Assert.That(pair.Drawing.LetterColumns).IsEqualTo(5);
-        var uk = pair.Explain();
-        await Assert.That(uk).Contains("Т (23)\nА (1) · С (22) · І (12) · Я (33) · ✚");
-        await Assert.That(uk).Contains("І (12) · Я (33) · ✚ · ✚ · ✚");
-        var en = pair.Explain(PatternLanguage.English);
-        await Assert.That(en).Contains("top left").And.Contains("first staggered row").And.Contains("I (12) · Ya (33) · ✚ · ✚ · ✚");
+        CheckField(pair);
         await Assert.That(pair.Letters.Any(s => s.Letter is null)).IsFalse();
-        await Assert.That(PatternGenerator.Generate("Оксана + Тарас").Drawing.LetterColumns).IsEqualTo(6);
+        await Assert.That(Field("Оксана + Тарас").Drawing.LetterColumns).IsEqualTo(6);
     }
 
     [Test]
@@ -322,7 +312,7 @@ public sealed class LetterTests
         {
             var pattern = PatternGenerator.Generate("К А-7", chosen with { Theme = theme, Scheme = PatternScheme.Letters });
             await Assert.That(pattern.School.Key).IsEqualTo(schools[0]);
-            await Assert.That(pattern.Motifs.Single().School).IsEqualTo(pattern.School);
+            await Assert.That(pattern.Motifs.Select(m => m.School).SequenceEqual(pattern.Schools)).IsTrue();
             await Assert.That(pattern.Homeland).IsNull();
             await Assert.That(pattern.Accessibility.Passes).IsTrue();
             var colors = pattern.Drawing.Palettes.Single().Colors.Distinct(StringComparer.Ordinal).Select(c => new Swatch(c)).ToArray();

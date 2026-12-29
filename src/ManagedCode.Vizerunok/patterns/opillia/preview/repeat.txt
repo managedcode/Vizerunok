@@ -16,7 +16,7 @@
 Традиційні барви · У Дубівцях поєднували чорне, вишневе, зелене й жовте.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 7,89∶1, найменша відстань в OKLab — 0,085.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school opillia --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

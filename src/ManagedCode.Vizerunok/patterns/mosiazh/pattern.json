@@ -6,6 +6,10 @@
     "uk": "Гуцульське мосяжництво",
     "sources": ["s1", "s3"]
   },
+  "short": {
+    "en": "Hutsul brasswork",
+    "uk": "гуцульське мосяжництво"
+  },
   "label": {
     "uk": "Мосяж",
     "en": "Brasswork",

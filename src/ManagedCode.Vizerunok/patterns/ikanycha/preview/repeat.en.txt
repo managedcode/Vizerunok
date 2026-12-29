@@ -14,7 +14,7 @@ On #19131c, the main colours are #f6d391 and #c52d23, with #e5a026 for accents a
 Traditional palette · The cards show pale outlines, red and yellow against a dark ground.
 Colour check in five views passed. Minimum contrast 12.09∶1, minimum OKLab distance 0.132.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school ikanycha --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

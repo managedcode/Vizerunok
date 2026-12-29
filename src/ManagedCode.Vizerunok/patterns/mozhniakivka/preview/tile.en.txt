@@ -14,7 +14,7 @@ On #fbf8f1, the main colours are #b1142b and #2f6796, with #2f6796 for accents a
 Traditional palette · Red with a little blue on light homespun cloth.
 Colour check in five views passed. Minimum contrast 5.58∶1, minimum OKLab distance 0.465.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school mozhniakivka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

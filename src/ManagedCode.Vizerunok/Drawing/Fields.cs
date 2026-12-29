@@ -23,7 +23,11 @@ internal sealed partial class Composition
             var y = (row + 0.5) * step;
             for (var col = 0; col < columns; col++)
             {
-                var role = checker ? (row + col) % Count : Stripe(Grid == 1 ? col : row);
+                // Keep the original three diagonals of a 2 by 2 checker
+                // unless four distinct schools need a cell each.
+                var role = checker
+                    ? (_schools.Count > columns + Grid - 1 ? row * columns + col : row + col) % Count
+                    : Stripe(Grid == 1 ? col : row);
                 var flip = checker ? Count == 1 && (row + col) % 2 == 1 :
                     arrangement == PatternArrangement.Mirror && col % 2 == 1;
                 Place(role, (col + (shifted ? 0 : 0.5)) * step, y, step, flip);
@@ -71,8 +75,8 @@ internal sealed partial class Composition
                 Horizontal(top);
             for (var col = 0; col < Width / size; col++)
             {
-                var alternate = role == A && Count == 4 && col % 2 == 1;
-                Place(alternate ? 3 : role, (col + 0.5) * size, top + size / 2d, size);
+                var alternate = role + 3 < Count && col % 2 == 1;
+                Place(alternate ? role + 3 : role, (col + 0.5) * size, top + size / 2d, size);
             }
             top += size;
         }

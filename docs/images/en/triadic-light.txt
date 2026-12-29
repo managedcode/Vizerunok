@@ -16,7 +16,7 @@ On #f2f7ff, the main colours are #195bbb and #850021, with #7dd064 for accents a
 Traditional palette · The 1913 copies show red, yellow and blue flowers with olive leaves on a light ground. We made the greens cooler and replaced the pink with blue. The colour set led by blue is our choice.
 Colour check in five views passed. Minimum contrast 5.21∶1, minimum OKLab distance 0.112.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school petrykivka --scheme bands --grid 2 --variety 3 --shape card --style abstract --roundness 0 --calm 0 --theme traditional --color '#195bbb' --harmony triadic --ground light --language english -- 'Lviv'
 
 Sources

@@ -65,6 +65,24 @@ public sealed class CliTests : IDisposable
     }
 
     [Test]
+    public async Task VariationAndFiveKeysRoundTripInTheCliAndJson()
+    {
+        const string Keys = "kosiv+volyn+rizba+kylym+hutsul";
+        var command = await RunAsync(["generate", "Emma", "--school", Keys, "--scheme", "letters", "--variation", "9999", "--output", Output]);
+        await Assert.That(command.Code).IsEqualTo(0);
+        var expected = PatternGenerator.Generate("Emma", new() { Schools = Keys.Split('+'), Scheme = PatternScheme.Letters, Variation = 9999 });
+        await Assert.That(File.ReadAllText(Path.Combine(Output, "Emma.svg"))).IsEqualTo(expected.Svg);
+        await Assert.That(expected.Explain()).Contains("Drawing variation 9999.").And.Contains("--variation 9999");
+        var batch = await RunAsync(["batch", "-", "--json"], $$"""
+            [{"name":"Emma","school":"{{Keys}}","scheme":"letters","variation":9999}]
+            """);
+        await Assert.That(batch.Code).IsEqualTo(0);
+        using var data = JsonDocument.Parse(batch.Output);
+        await Assert.That(data.RootElement[0].GetProperty("svg").GetString()).IsEqualTo(expected.Svg);
+        await Assert.That(data.RootElement[0].GetProperty("variation").GetInt32()).IsEqualTo(9999);
+    }
+
+    [Test]
     public async Task NewThemeCommandsSelectTheSameColorsAsTheLibrary()
     {
         foreach (var theme in Enum.GetValues<PatternTheme>().Skip(8))
@@ -191,7 +209,7 @@ public sealed class CliTests : IDisposable
         var stem = Path.Combine(Output, "Release-strip");
         await Assert.That(File.ReadAllText(stem + ".svg")).IsEqualTo(PatternGenerator.GenerateBadge("Release", value, options));
         var story = File.ReadAllText(stem + ".txt");
-        await Assert.That(story).Contains("Read the straight rows line by line, from left to right.");
+        await Assert.That(story).Contains("signs of the name");
         await Assert.That(story).Contains("vizerunok badge --scheme letters --shape strip");
         await Assert.That(story).Contains(value is null ? "-- 'Release'\n" : "-- 'Release' 'v1 & v2'\n");
     }
@@ -477,12 +495,14 @@ public sealed class CliTests : IDisposable
     [Test]
     [Arguments("generate")]
     [Arguments("generate A --school kosiv+KOSIV")]
-    [Arguments("generate A --school kosiv --school volyn+rizba+kylym")]
+    [Arguments("generate A --school kosiv --school volyn+rizba+kylym+boiko+hutsul")]
     [Arguments("generate A --school kosiv+")]
     [Arguments("generate A --unknown")]
     [Arguments("generate A --scheme rows")]
     [Arguments("generate A --grid 5")]
     [Arguments("generate A --variety 0")]
+    [Arguments("generate A --variation 10000")]
+    [Arguments("generate A --variation -1")]
     [Arguments("generate A --grid 3 --arrangement brick")]
     [Arguments("generate A --shape circle")]
     [Arguments("badge A --color violet")]

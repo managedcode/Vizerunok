@@ -13,7 +13,7 @@ On #efe0bd, the main colours are #a34a26 and #cf8038, with #e9b545 for accents a
 Traditional palette · Terracotta, ochre and gold on beige, with dark brown in the middle.
 Colour check in five views passed. Minimum contrast 4.11∶1, minimum OKLab distance 0.112.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school hlyniany-sontse --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

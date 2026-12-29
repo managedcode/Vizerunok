@@ -14,7 +14,7 @@ Lightness adjusted for visibility #24457c → #1f3f76.
 Traditional palette · Red and blue on white. In the 19th century black with red or red alone was also used. Many colours came later.
 Colour check in five views passed. Minimum contrast 5.43∶1, minimum OKLab distance 0.090.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school volovets --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

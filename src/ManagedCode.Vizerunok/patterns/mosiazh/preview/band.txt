@@ -15,7 +15,7 @@
 Традиційні барви · Латунь, або мосяж, згодом також нейзильбер.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 11,05∶1, найменша відстань в OKLab — 0,093.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school mosiazh --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

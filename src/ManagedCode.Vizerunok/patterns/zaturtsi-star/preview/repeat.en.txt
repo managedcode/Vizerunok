@@ -17,7 +17,7 @@ On #453a73, the main colours are #f7edd4 and #c2522c, with #f3c33e for accents a
 Traditional palette · The Zaturtsi star has a brick-red centre and yellow, light green and violet rays. We took these colours, and the violet became the evening sky.
 Colour check in five views passed. Minimum contrast 8.24∶1, minimum OKLab distance 0.102.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school zaturtsi-star --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

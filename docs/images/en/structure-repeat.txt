@@ -15,7 +15,7 @@ Lightness adjusted for visibility #1c2a5e → #172558.
 Traditional palette · On I-122 white cotton, mustard silk and red wool stand out against blue.
 Colour check in five views passed. Minimum contrast 8.38∶1, minimum OKLab distance 0.088.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school plakhta --scheme repeat --grid 4 --variety 2 --arrangement checkerboard --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

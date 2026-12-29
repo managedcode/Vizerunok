@@ -16,7 +16,7 @@ Lightness adjusted for visibility #e6b04a → #edb651.
 Traditional palette · Painters in Vinnytsia villages often took a medium grey ground and used white as a colour. With it go black, red and ochre. Some of the tracings also have green, which we left out.
 Colour check in five views passed. Minimum contrast 6.29∶1, minimum OKLab distance 0.080.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school studena-wall --scheme repeat --grid 4 --variety 2 --arrangement checkerboard --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

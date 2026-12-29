@@ -3,7 +3,41 @@ using System.Text;
 
 namespace ManagedCode.Vizerunok.Drawing;
 
-internal sealed class LetterField
+internal abstract class LetterCloth
+{
+    internal abstract int Columns { get; }
+    internal abstract bool Closes { get; }
+    internal abstract void Write(StringBuilder defs, StringBuilder svg, string prefix, string[] colors, int width, int height);
+
+    protected static Dictionary<(int Number, bool Digit), string> Symbols(StringBuilder defs, string prefix,
+        IEnumerable<PatternLetter> signs, string main, string vowel, string accent, string detail)
+    {
+        var symbols = new Dictionary<(int Number, bool Digit), string>();
+        foreach (var sign in signs)
+        {
+            var key = (sign.Number, sign.IsDigit);
+            if (symbols.ContainsKey(key)) continue;
+            var id = prefix + "s" + symbols.Count.ToString(CultureInfo.InvariantCulture);
+            symbols.Add(key, id);
+            var body = sign.IsDigit ? accent : sign.IsVowel ? vowel : main;
+            var heart = sign.IsVowel || body != main ? main : detail;
+            var stamp = new Canvas();
+            for (var role = '1'; role <= '2'; role++)
+            {
+                var fill = role == '1' ? body : heart;
+                for (var i = 0; i < sign.Sign.Length; i++)
+                {
+                    if (sign.Sign[i] == role)
+                        stamp.Add($"fill=\"{fill}\"", FormattableString.Invariant($"M{i % 9} {i / 9}h1v1h-1z"));
+                }
+            }
+            defs.Append($"<g id=\"{id}\" transform=\"translate(-4 -4)\">").Append(stamp.Body()).Append("</g>");
+        }
+        return symbols;
+    }
+}
+
+internal sealed class LetterField : LetterCloth
 {
     internal const double Border = 24d / 5;
     private const int Period = 20;
@@ -16,7 +50,7 @@ internal sealed class LetterField
     private readonly int _across;
     private readonly int _rows;
 
-    internal int Columns => _straight[0].Length;
+    internal override int Columns => _straight[0].Length;
 
     internal LetterField(Lettering name, int aspect, bool tile)
     {
@@ -63,13 +97,13 @@ internal sealed class LetterField
         }
     }
 
-    internal bool Closes => _across % Columns == 0 && _rows >= _straight.Length &&
+    internal override bool Closes => _across % Columns == 0 && _rows >= _straight.Length &&
         _straight.Concat(_offset).All(row => row.Length == Columns);
 
     internal static string[] Inks(string[] colors) =>
         colors.Skip(1).Where(c => c != colors[0]).Distinct(StringComparer.Ordinal).ToArray();
 
-    internal void Write(StringBuilder defs, StringBuilder svg, string prefix, string[] colors, int width, int height)
+    internal override void Write(StringBuilder defs, StringBuilder svg, string prefix, string[] colors, int width, int height)
     {
         var ink = Inks(colors);
         var main = ink[0];
@@ -83,27 +117,7 @@ internal sealed class LetterField
         var dx = width / (double)across;
         var dy = (height - 2 * margin) / (down + Edge);
 
-        var symbols = new Dictionary<(int Number, bool Digit), string>();
-        foreach (var sign in _straight.Concat(_offset).SelectMany(row => row))
-        {
-            var key = (sign.Number, sign.IsDigit);
-            if (symbols.ContainsKey(key)) continue;
-            var id = prefix + "s" + symbols.Count.ToString(CultureInfo.InvariantCulture);
-            symbols.Add(key, id);
-            var body = sign.IsDigit ? accent : sign.IsVowel ? vowel : main;
-            var heart = sign.IsVowel || body != main ? main : detail;
-            var stamp = new Canvas();
-            for (var role = '1'; role <= '2'; role++)
-            {
-                var fill = role == '1' ? body : heart;
-                for (var i = 0; i < sign.Sign.Length; i++)
-                {
-                    if (sign.Sign[i] == role)
-                        stamp.Add($"fill=\"{fill}\"", FormattableString.Invariant($"M{i % 9} {i / 9}h1v1h-1z"));
-                }
-            }
-            defs.Append($"<g id=\"{id}\" transform=\"translate(-4 -4)\">").Append(stamp.Body()).Append("</g>");
-        }
+        var symbols = Symbols(defs, prefix, _straight.Concat(_offset).SelectMany(row => row), main, vowel, accent, detail);
 
         // Each cell has one complete straight diamond. Its staggered neighbours
         // share the diagonals. Wrap stitches across the sides, never at the rails.

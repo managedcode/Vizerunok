@@ -14,7 +14,7 @@
 Традиційні барви · На картках світлі контури, червоний і жовтий на темному тлі.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 12,09∶1, найменша відстань в OKLab — 0,132.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school ikanycha --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

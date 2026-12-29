@@ -17,7 +17,7 @@ Lightness adjusted for visibility #d02b22 → #e64336, #2b9a57 → #4db672.
 Traditional palette · In the 19th century the beads were mostly white with quiet green, red and blue. In the 20th century they became bright: red, yellow, green, blue, black and white.
 Colour check in five views passed. Minimum contrast 3.08∶1, minimum OKLab distance 0.084.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school bukovyna-beads --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

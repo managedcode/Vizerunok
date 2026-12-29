@@ -45,6 +45,10 @@
     "uk": "Черешня з Мелітополя",
     "sources": ["register"]
   },
+  "short": {
+    "en": "Melitopol cherries",
+    "uk": "мелітопольські черешні"
+  },
   "label": {
     "en": "Melitopol",
     "uk": "Мелітополь",

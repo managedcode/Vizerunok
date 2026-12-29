@@ -14,7 +14,7 @@ On #f8f2e4, the main colours are #a3140d and #1f1b20, with #a0721c for accents a
 Traditional palette · Shirts of the region most often join red with black or grey with black. The thread on the Tsvitne shirt was probably soaked in linseed oil and baked in a loaf to turn it yellow. The sources do not name the colour of the berries, so the red is our choice.
 Colour check in five views passed. Minimum contrast 6.04∶1, minimum OKLab distance 0.156.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school tsvitne --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

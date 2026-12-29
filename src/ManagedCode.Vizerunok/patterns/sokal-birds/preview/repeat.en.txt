@@ -15,7 +15,7 @@ On #1b1613, the main colours are #fbf0d3 and #f1b62e, with #cc3a23 for accents a
 Traditional palette · White, yellow and red on black. Some eggs also had softer colours, so we added a light green for stems.
 Colour check in five views passed. Minimum contrast 15.62∶1, minimum OKLab distance 0.080.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school sokal-birds --scheme repeat --grid 3 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

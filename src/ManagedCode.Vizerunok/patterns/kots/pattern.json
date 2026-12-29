@@ -6,6 +6,10 @@
     "uk": "Харківське коцарство",
     "sources": ["s1"]
   },
+  "short": {
+    "en": "Kharkiv kots, shaggy carpets",
+    "uk": "харківські коци, пухнасті килими"
+  },
   "label": {
     "uk": "Коци",
     "en": "Kots",

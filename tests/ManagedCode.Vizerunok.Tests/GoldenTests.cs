@@ -59,6 +59,17 @@ public sealed class GoldenTests
         yield return ("Соломія", new() { Schools = ["krolevets", "vytynanka"], Shape = PatternShape.Card, Theme = PatternTheme.Mono });
         yield return ("Solomiia", new() { Schools = ["petrykivka", "volyn", "rizba"], Shape = PatternShape.Cover, Style = PatternStyle.Natural });
         yield return ("Соломія", new() { Schools = ["kosiv", "hutsul", "ikanycha"], Shape = PatternShape.Strip, Style = PatternStyle.Natural, Theme = PatternTheme.KupalaNight, Calm = 0.6 });
+
+        foreach (var name in new[] { "Тарас", "Оксана", "Ілля", "Соломія", "КС", "Ілля Коваленко", "Оксана + Тарас" })
+            yield return (name, new() { Shape = PatternShape.Cover });
+        yield return ("Богдан", new()
+        {
+            Schools = ["sniatyn-white", "obukhiv", "hutsul", "volyn", "krolevets"],
+            Shape = PatternShape.Cover,
+            Scheme = PatternScheme.Letters,
+            Style = PatternStyle.Natural,
+            Variation = 97,
+        });
     }
 
     [Test]
@@ -71,7 +82,8 @@ public sealed class GoldenTests
             var hash = Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(pattern.Svg)));
             var selection = options.Schools is null ? options.School ?? "auto" : string.Join('+', options.Schools);
             var structure = options.Scheme is null ? "" : FormattableString.Invariant($" {options.Scheme} {options.Grid} {options.Variety} {options.Arrangement}").TrimEnd();
-            return FormattableString.Invariant($"{hash}  {name} | {selection} {options.Style} {options.Shape} {options.Theme} {options.Color ?? "-"} {options.Roundness} {options.Calm}{structure}");
+            var variation = options.Variation == 0 ? "" : FormattableString.Invariant($" variation {options.Variation}");
+            return FormattableString.Invariant($"{hash}  {name} | {selection} {options.Style} {options.Shape} {options.Theme} {options.Color ?? "-"} {options.Roundness} {options.Calm}{structure}{variation}");
         }).ToArray();
 
         var path = Path.Combine(AppContext.BaseDirectory, "golden-sha256.txt");

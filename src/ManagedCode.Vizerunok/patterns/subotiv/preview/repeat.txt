@@ -14,7 +14,7 @@
 Традиційні барви · Червоне й чорне на білому полотні та білий ажур. Теплі сірі цятки на наших рисунках позначають віконця вирізування.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,84∶1, найменша відстань в OKLab — 0,184.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school subotiv --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

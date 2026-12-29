@@ -6,15 +6,16 @@ internal static class TileJoints
 {
     private static readonly Cache<string, string> Joined = new(512);
 
-    internal static (string Body, double Calm) Tile(DrawnMotif motif, PatternOptions options, double size)
+    internal static (string Body, double Calm) Tile(DrawnMotif motif, PatternOptions options, double size, bool heavyThread = false)
     {
         if (motif.Invented) return (Kaleidoscope.Source(motif, options), options.Calm);
         var index = motif.Number - 1;
         var school = motif.School;
         var natural = options.Style == PatternStyle.Natural;
+        var heavy = heavyThread && natural && school.Art.Pen == "stitch";
         var round = options.EffectiveRoundness;
         var calm = Math.Max(options.Calm, size <= 3 ? 1 : size <= 4 ? 0.55 : 0);
-        var body = Abstract.Tile(school, index, round, calm, natural, size <= 3 ? "small" : "tile");
+        var body = Abstract.Tile(school, index, round, calm, natural, size <= 3 ? "small" : "tile", heavyThread: heavy);
         if (Scene.Mask(body).Seamless) return (body, calm);
 
         // A simplified version may have lost one end of a stroke. Go back to
@@ -22,14 +23,14 @@ internal static class TileJoints
         if (size <= 3 || calm > 0)
         {
             calm = 0;
-            body = Abstract.Tile(school, index, round, calm, natural);
+            body = Abstract.Tile(school, index, round, calm, natural, heavyThread: heavy);
             if (Scene.Mask(body).Seamless) return (body, calm);
         }
         if (school.Art.Draw[index].Pictures["tile"].Parts.Any(p => p.Cells is not null))
         {
             // The first and last stitches in a period are neighbours, not
             // duplicates. Cut through the first stitch and wrap its other half.
-            body = Abstract.Tile(school, index, round, calm, natural, split: true);
+            body = Abstract.Tile(school, index, round, calm, natural, split: true, heavyThread: heavy);
             if (Scene.Mask(body).Seamless) return (body, calm);
         }
         return (Joined.Get(body, Join), calm);

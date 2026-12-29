@@ -38,8 +38,13 @@ public sealed class Pattern
     /// <summary>Stitched signs in name order, first name followed by second. Empty for other layouts.</summary>
     public IReadOnlyList<PatternLetter> Letters => Lettering?.Signs ?? [];
 
-    /// <summary>How the name chose a historical border. Null for assigned schools and other layouts.</summary>
-    public PatternHomeland? Homeland { get; internal init; }
+    /// <summary>How the name chose each historical ornament, indexed by school key.
+    /// Empty for assigned schools and other layouts.</summary>
+    public IReadOnlyDictionary<string, PatternHomeland> Homelands { get; internal init; } =
+        System.Collections.ObjectModel.ReadOnlyDictionary<string, PatternHomeland>.Empty;
+
+    /// <summary>The lead ornament’s selection, or null when the name did not select it.</summary>
+    public PatternHomeland? Homeland => Homelands.GetValueOrDefault(School.Key);
 
     internal bool Grouped { get; }
 
@@ -51,7 +56,7 @@ public sealed class Pattern
     /// <summary>The school that leads the composition.</summary>
     public School School => Schools[0];
 
-    /// <summary>The lead followed by any partners in stable key order.</summary>
+    /// <summary>The lead followed by partners in band order for Letters, or ordinal key order for other layouts.</summary>
     public IReadOnlyList<School> Schools { get; }
 
     /// <summary>The motifs actually drawn, main motif first, followed by its companions in role order.</summary>
@@ -72,6 +77,9 @@ public sealed class Pattern
     /// <summary>Ukrainian if the name contains a Cyrillic letter, English otherwise.</summary>
     public PatternLanguage DefaultLanguage => Name.EnumerateRunes().Any(IsCyrillicLetter)
         ? PatternLanguage.Ukrainian : PatternLanguage.English;
+
+    /// <summary>A personal caption in the requested language, at most 220 characters long.</summary>
+    public string Summary(PatternLanguage language) => Story.Summary(this, language);
 
     /// <summary>Tells the story of this pattern in the language selected by its name.</summary>
     public string Explain() => Explain(DefaultLanguage);

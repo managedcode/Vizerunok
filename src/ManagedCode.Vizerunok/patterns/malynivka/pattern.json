@@ -27,6 +27,10 @@
     "uk": "Смуги із завитками на Запоріжжі",
     "sources": ["item", "context"]
   },
+  "short": {
+    "en": "stitched scrolls of Zaporizhzhia",
+    "uk": "вишиті завитки Запоріжжя"
+  },
   "label": {
     "en": "Malynivka group",
     "uk": "Малинівка та сусідні села",

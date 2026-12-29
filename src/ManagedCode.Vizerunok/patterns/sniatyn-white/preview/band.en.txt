@@ -16,7 +16,7 @@ On #7d6f5c, the main colours are #ffffff and #f6e2a4, with #433a30 for accents a
 Traditional palette · White, unbleached and pale yellow. Thread rubbed with beeswax turns yellower. Some shirts have a coloured frame round the white inset.
 Colour check in five views passed. Minimum contrast 4.80∶1, minimum OKLab distance 0.085.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school sniatyn-white --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

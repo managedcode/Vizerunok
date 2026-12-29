@@ -16,7 +16,7 @@ On #e9d6ae, the main colours are #46301f and #a83c22, with #fffaf0 for accents a
 Traditional palette · Yellowed ivory, dark cuts and red ochre. The second set is dark, with light lines, as if the bone lay in the earth.
 Colour check in five views passed. Minimum contrast 8.55∶1, minimum OKLab distance 0.123.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school mezin --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

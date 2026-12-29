@@ -35,6 +35,10 @@
     "uk": "Червоні ткані рушники Переяслава",
     "sources": ["item"]
   },
+  "short": {
+    "en": "red towels of Pereiaslav",
+    "uk": "червоні рушники Переяслава"
+  },
   "label": {
     "en": "Pereiaslav area",
     "uk": "Переяславщина",

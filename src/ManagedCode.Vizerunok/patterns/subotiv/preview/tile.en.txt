@@ -14,7 +14,7 @@ On #fffaf2, the main colours are #ae142f and #191621, with #a89a86 for accents a
 Traditional palette · Red and black on white linen, with white openwork. The warm grey dots in our drawings are the open windows of the cutwork.
 Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.184.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school subotiv --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

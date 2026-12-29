@@ -14,7 +14,7 @@ On #3b2a22, the main colours are #f2e8d5 and #bfa98f, with #c17f42 for accents a
 Traditional palette · Almost black ground, silvery white, grey and brown. That is one sheet of the 1930s. The sketch of 1924 is printed without colour, and other walls of the village may have been different.
 Colour check in five views passed. Minimum contrast 11.11∶1, minimum OKLab distance 0.089.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school sosnivka-wall --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

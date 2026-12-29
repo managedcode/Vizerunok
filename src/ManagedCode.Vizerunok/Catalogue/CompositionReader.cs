@@ -14,8 +14,8 @@ internal sealed partial class PatternReader
         // Older files still declare these fields. Validate them on input, but
         // the size and rhythm now come from the selected composition plan.
         settings.Optional("arrangement")?.EnumValue<PatternArrangement>();
-        settings.Optional("repeatVariety")?.Int(1, 4);
-        settings.Optional("bandVariety")?.Int(1, 4);
+        settings.Optional("repeatVariety")?.Int(1, 5);
+        settings.Optional("bandVariety")?.Int(1, 5);
         settings.Optional("band")?.OneOf("chevrons", "collar", "sea");
         settings.Optional("rays")?.OneOf("carved", "wedges");
         foreach (var flag in new[] { "close", "edgeToEdge", "checks", "pairs", "pairFirst" })

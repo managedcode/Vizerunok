@@ -13,7 +13,7 @@ On #cfc9b9, the main colours are #2a2725 and #a83320, with #fdfaf1 for accents a
 Traditional palette · Painters in Vinnytsia villages often took a medium grey ground and used white as a colour. With it go black, red and ochre. Some of the tracings also have green, which we left out.
 Colour check in five views passed. Minimum contrast 8.92∶1, minimum OKLab distance 0.148.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school studena-wall --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

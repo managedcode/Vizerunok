@@ -13,7 +13,7 @@ On #2b1813, the main colours are #f3e7c8 and #2e7a46, with #cf6a38 for accents a
 Traditional palette · Cream, green, orange-red and dark brown.
 Colour check in five views passed. Minimum contrast 13.68∶1, minimum OKLab distance 0.247.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school smotrych --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -6,6 +6,10 @@
     "uk": "Ліжник",
     "sources": ["s1", "s2"]
   },
+  "short": {
+    "en": "the Hutsul lizhnyk blanket",
+    "uk": "гуцульський ліжник"
+  },
   "label": {
     "uk": "Ліжник",
     "en": "Lizhnyk",

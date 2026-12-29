@@ -13,7 +13,7 @@ On #f8f2e4, the main colours are #ad1f2d and #1c1a1e, with #e3b32a for accents a
 Traditional palette · Red and orange cover most of the band. Black outlines them. Yellow and blue-green mark the centres.
 Colour check in five views passed. Minimum contrast 5.36∶1, minimum OKLab distance 0.082.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school putyla --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

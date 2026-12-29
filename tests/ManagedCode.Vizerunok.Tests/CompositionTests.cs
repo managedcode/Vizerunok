@@ -330,7 +330,8 @@ public sealed class CompositionTests
     {
         PatternOptions[] invalid =
         [
-            new() { Grid = 5 }, new() { Grid = 0 }, new() { Variety = 0 }, new() { Variety = 5 },
+            new() { Grid = 5 }, new() { Grid = 0 }, new() { Variety = 0 }, new() { Variety = 6 }, new() { Styles = 1 }, new() { Styles = 6 },
+            new() { Variation = -1 }, new() { Variation = 10000 },
             new() { Scheme = (PatternScheme)22 }, new() { Arrangement = (PatternArrangement)12 },
             new() { Grid = 1, Arrangement = PatternArrangement.Brick },
             new() { Grid = 3, Arrangement = PatternArrangement.Checkerboard },

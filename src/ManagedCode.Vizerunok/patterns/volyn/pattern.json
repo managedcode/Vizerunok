@@ -6,6 +6,10 @@
     "uk": "Волинська вишивка",
     "sources": ["s1"]
   },
+  "short": {
+    "en": "the stars of Volyn shirts",
+    "uk": "волинські зірки на сорочках"
+  },
   "label": {
     "uk": "Волинь",
     "en": "Volyn",

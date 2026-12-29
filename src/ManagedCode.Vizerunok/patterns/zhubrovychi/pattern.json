@@ -36,6 +36,10 @@
     "uk": "Сорочки з Жубровичів із тканими подолами",
     "sources": ["item", "other"]
   },
+  "short": {
+    "en": "Polissia shirts with woven hems",
+    "uk": "поліські сорочки з тканим подолом"
+  },
   "label": {
     "en": "Zhubrovychi",
     "uk": "Жубровичі",

@@ -10,7 +10,7 @@ internal sealed partial class Composition
     private readonly PatternOptions _options;
     private readonly IReadOnlyList<School> _schools;
     private readonly int _paint;
-    private readonly LetterField? _field;
+    private readonly LetterCloth? _field;
     private readonly List<DrawnMotif> _motifs = [];
     private readonly Canvas _rails = new();
     private School Lead => _schools[0];
@@ -25,15 +25,17 @@ internal sealed partial class Composition
         _schools = schools;
         _options = options;
         _scene = new Scene(Lead, name, options);
-        if (lettering is not null)
+        if (lettering is not null && schools.Count == 1)
         {
-            _field = new(lettering, Width / 24, options.Shape == PatternShape.Tile);
+            _field = new LetterField(lettering, Width / 24, options.Shape == PatternShape.Tile);
             var motifs = Enumerable.Range(1, Lead.Motifs.Count).Select(i => new DrawnMotif(Lead, i)).ToArray();
             var across = motifs.Where(RunsAcross).ToArray();
-            if (across.Length == 0) across = motifs;
-            _motifs.Add(across[lettering.Index(across.Length)]);
+            if (across.Length == 0 || options.Variation != 0 && across.Length == 1) across = motifs;
+            _motifs.Add(across[(lettering.BorderIndex(across.Length) + options.Variation) % across.Length]);
             return;
         }
+        if (lettering is not null)
+            _field = new LetterBands(lettering, schools.Count, options.Variation);
         var seed = new Seed(Lead.Key + "/" + name, separator: options.Style == PatternStyle.Natural ? ':' : '#');
         if (options.Style == PatternStyle.Abstract) seed.Skip(3);
         _paint = seed.Next(_scene.Paints.Length);
@@ -59,6 +61,26 @@ internal sealed partial class Composition
                 first = preferred.Find(m => focus.Contains(m.Number - 1))
                     ?? preferred.Find(m => art.Central.Contains(m.Number - 1)) ?? first;
             }
+            else if (_field is LetterBands bands)
+            {
+                // Judge the small silhouette on the lead's first traditional
+                // palette so changing colour or pen never swaps a motif.
+                var size = bands.Sizes[Count];
+                var sample = new PatternOptions { Calm = _options.Calm };
+                var paint = Lead.Art.Palettes[0];
+                var colors = paint.Colors;
+                bool Clear(DrawnMotif candidate)
+                {
+                    var area = Scene.Mask(Body(candidate, size, sample, paint)).Area;
+                    var ink = 0;
+                    for (var i = 1; i < area.Length; i++)
+                        if (colors[i] != colors[0]) ink += area[i];
+                    var coverage = (double)ink / area.Sum();
+                    return coverage is >= 0.22 and <= 0.7;
+                }
+                first = preferred.Find(m => (school == Lead || RunsAcross(m)) && Clear(m))
+                    ?? preferred.Find(Clear) ?? first;
+            }
             else if (_motifs.Count == 1)
             {
                 first = preferred.Find(RunsAcross) ?? first;
@@ -73,7 +95,7 @@ internal sealed partial class Composition
             _motifs.Add(border);
             rest.Remove(border);
         }
-        _motifs.AddRange(rest.OrderBy(Rank).Take(_options.Variety!.Value - Count));
+        if (_options.Variety is int variety) _motifs.AddRange(rest.OrderBy(Rank).Take(variety - Count));
 
         int Rank(DrawnMotif motif) => Alphabet.Rank(motif.Motif, _options);
     }
@@ -98,6 +120,7 @@ internal sealed partial class Composition
         var piece = new Composition(schools, name, options, lettering);
         switch (options.Scheme)
         {
+            case Letters when piece._field is LetterBands bands: piece.NameRows(bands); break;
             case Letters: piece.Borders(); break;
             case Repeat: piece.Field(); break;
             case Bands: piece.Rows(); break;
@@ -144,7 +167,7 @@ internal sealed partial class Composition
         foreach (var cell in _cells)
         {
             var key = (cell.Role, cell.Size);
-            if (!bodies.TryGetValue(key, out var body)) bodies.Add(key, body = Body(cell.Role, cell.Size));
+            if (!bodies.TryGetValue(key, out var body)) bodies.Add(key, body = Body(_motifs[cell.Role], cell.Size, _options, _scene.Paints[_paint]));
             var motif = _motifs[cell.Role];
             var contacts = _scene.Add(body, _paint, Unit * cell.X, Unit * cell.Y, Unit * cell.Size / 24,
                 cell.Mirror, cell.Turn, clip: true, window: Kaleidoscope.UsesWindow(motif) ? motif.Offset : null);
@@ -168,16 +191,14 @@ internal sealed partial class Composition
         return _scene.Finish(Story.Layout(_options, used.Length), _schools, used, seamless, _field);
     }
 
-    private string Body(int role, double size)
+    private string Body(DrawnMotif motif, double size, PatternOptions options, Paint paint)
     {
-        var motif = _motifs[role];
         var school = motif.School;
         var index = motif.Number - 1;
-        var paint = _scene.Paints[_paint];
-        var (body, calm) = TileJoints.Tile(motif, _options, size);
+        var (body, calm) = TileJoints.Tile(motif, options, size, heavyThread: _field is LetterBands);
         if (school.Art.Draw[index].Cut(calm) && paint.Main == paint.Line)
             body = body.Replace("@4", "@0", StringComparison.Ordinal);
-        return MixInk.Apply(body, school, Lead, paint);
+        return MixInk.Apply(body, school, Lead, paint, twoTone: _field is LetterBands && size <= 1.5);
     }
 
     private void Place(int role, double x, double y, double size, bool mirror = false, int turn = 0)

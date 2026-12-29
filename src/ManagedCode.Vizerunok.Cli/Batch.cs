@@ -33,7 +33,7 @@ internal static class Batch
 
                 var options = Program.Options(item.School, item.Shape, item.Theme, item.Color, item.CssClass,
                     item.Style, item.Roundness, item.Calm, item.Figure, item.Schools, item.Harmony, item.Ground,
-                    item.Scheme, item.Grid, item.Variety, item.Arrangement, item.Subject, item.Mix, item.Styles, item.Invent);
+                    item.Scheme, item.Grid, item.Variety, item.Arrangement, item.Subject, item.Mix, item.Styles, item.Invent, item.Variation);
                 // Only a group needs lookahead. Buffer requests from the first group onward,
                 // never rendered pictures, so interleaved groups keep the input order.
                 if (item.Group is null && pending.Count == 0)
@@ -116,7 +116,7 @@ internal static class Batch
                 explanation, new(pattern.Accessibility.Passes),
                 pattern.Options.Scheme?.ToString().ToLowerInvariant(), pattern.Options.Grid, pattern.Options.Variety,
                 pattern.Options.Arrangement?.ToString().ToLowerInvariant(),
-                Program.Key(pattern.Options.Subject), Program.Key(pattern.Options.Mix), pattern.Options.Styles, pattern.Options.Invent, pattern.IsSeamless,
+                Program.Key(pattern.Options.Subject), Program.Key(pattern.Options.Mix), pattern.Options.Styles, pattern.Options.Invent, pattern.IsSeamless, pattern.Options.Variation,
                 pattern.Schools.Count > 1 ? pattern.Schools.Select(s => s.Key).ToArray() : null);
             var json = JsonSerializer.Serialize(result, CliJson.Context.BatchResult);
             if (index > 0) output.Write(',');

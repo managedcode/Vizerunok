@@ -35,6 +35,10 @@
     "uk": "Сорочки й білий рушник із Миколаївщини",
     "sources": ["shirts", "rushnyk"]
   },
+  "short": {
+    "en": "embroidered shirts of the Mykolaiv region",
+    "uk": "вишиті сорочки Миколаївщини"
+  },
   "label": {
     "en": "Mykolaiv area",
     "uk": "Миколаївщина",

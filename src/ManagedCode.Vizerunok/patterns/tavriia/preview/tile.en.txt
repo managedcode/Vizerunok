@@ -15,7 +15,7 @@ On #fcfaf3, the main colours are #23479c and #6db3e0, with #dfa433 for accents a
 Traditional palette · White, misty blue and many blues up to a very dark one. Yellow and red from clay appear only as small touches. The blue came from laundry blue or from the blue stone used in vineyards.
 Colour check in five views passed. Minimum contrast 7.36∶1, minimum OKLab distance 0.232.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school tavriia --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

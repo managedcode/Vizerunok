@@ -13,7 +13,7 @@ On #f7ecd2, the main colours are #24346b and #9c2f1c, with #fffaf0 for accents a
 Traditional palette · Dark blue, dark red and grey-green on cream paper, as in the printed picture of the 1926 wallpaper.
 Colour check in five views passed. Minimum contrast 9.34∶1, minimum OKLab distance 0.434.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school kozyn-shpalera --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

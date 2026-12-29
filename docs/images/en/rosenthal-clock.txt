@@ -14,7 +14,7 @@ Lightness adjusted for visibility #e4582f → #e85b33, #f7f0df → #fef7e6.
 Traditional palette · Light yellow ground, red, green, yellow and blue, then a dark set after the painted borders. The third set follows the muted brown and blue of the clock of 1836. Its dark rose tone we left out.
 Colour check in five views passed. Minimum contrast 3.11∶1, minimum OKLab distance 0.091.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school rosenthal-clock --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

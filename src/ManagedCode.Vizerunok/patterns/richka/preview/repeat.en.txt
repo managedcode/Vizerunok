@@ -14,7 +14,7 @@ On #4a2414, the main colours are #f8f0dd and #5f9fd2, with #cb3420 for accents a
 Traditional palette · White, dark red and blue beads, less often green, on dark plum, pear or yew wood.
 Colour check in five views passed. Minimum contrast 11.48∶1, minimum OKLab distance 0.149.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school richka --scheme repeat --grid 3 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -6,6 +6,10 @@
     "uk": "Полтавська вишивка",
     "sources": ["s1", "s2"]
   },
+  "short": {
+    "en": "white embroidery of Poltava",
+    "uk": "біла полтавська вишивка"
+  },
   "label": {
     "uk": "Решетилівка",
     "en": "Reshetylivka",

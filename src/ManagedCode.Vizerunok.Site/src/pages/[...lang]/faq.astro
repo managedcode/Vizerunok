@@ -1,0 +1,54 @@
+---
+import { edition, languages } from "../../lib/site.js";
+import Page from "../../layouts/Page.astro";
+import Answers from "../../components/Answers.astro";
+
+export const getStaticPaths = languages;
+const { lang } = Astro.props;
+const { t, brand, social, home, schools } = edition(lang);
+const name = t("How a name becomes a pattern", "Як ім’я стає візерунком");
+const lead = t("The rules of the generator, and answers about ornaments, files and your name.",
+  "Правила генератора й відповіді про орнаменти, файли та твоє ім’я.");
+const rules = [
+  [t("How many ornaments does a name get?", "Скільки орнаментів дістане ім’я?"), t("From one to five. The letters of the name decide. Some names keep one pure ornament, others mix several.",
+    "Від одного до п’яти. Це вирішують літери імені. Одні імена мають один чистий орнамент, інші змішують кілька.")],
+  [t("Why these ornaments?", "Чому саме ці орнаменти?"), t("Each letter looks for an ornament whose Ukrainian title has a word beginning with it. When research links the name to a region, the main ornament comes from there.",
+    "Кожна літера шукає орнамент, у назві якого є слово на неї. Якщо дослідження пов’язують ім’я з певним краєм, головний орнамент беремо звідти.")],
+  [t("Where is the name itself?", "Де саме ім’я?"), t("In the row of small signs. Every Ukrainian letter has its own sign, so you can read the name from left to right. We invented this alphabet for Vizerunok; old embroidery did not have it.",
+    "У рядку маленьких знаків. Кожна українська літера має свій знак, тож ім’я можна прочитати зліва направо. Цю абетку ми придумали для Візерунка, у давніх вишивках її не було.")],
+  [t("Where do the colours come from?", "Звідки барви?"), t("From the main ornament. The others are repainted in its colours, so the mix looks like one cloth. We check that people with different colour vision can tell them apart.",
+    "Від головного орнаменту. Решту перефарбовано в його барви, щоб мікс виглядав одним полотном. Ми перевіряємо, чи розрізняють ці барви люди з різним зором.")],
+  [t("Will the same name give the same pattern?", "Чи дасть те саме ім’я той самий візерунок?"), t("Yes, as long as the version of the generator is the same. When new ornaments join the atlas, a name may get a new pattern, so download the one you like.",
+    "Так, поки версія генератора та сама. Коли в атласі з’являються нові орнаменти, ім’я може дістати новий візерунок, тому завантаж той, що сподобався.")],
+  [t("Is it a traditional pattern?", "Це традиційний візерунок?"), t("The ornaments in it are historical, but the mix is new. It says nothing about the roots or the character of a person.",
+    "Орнаменти в ньому історичні, а мікс новий. Про походження чи вдачу людини він нічого не каже.")],
+];
+const items = [
+  [t("Are these patterns authentic?", "Чи справжні ці орнаменти?"), t("The historical ones are. Museums, books and studies describe them, and each page lists the sources and the oldest evidence. The drawings are ours: some repeat an old object, others are our own take on it, and the page says which.",
+    "Історичні — так. Їх описують музеї, книжки й дослідження, а на кожній сторінці вказано джерела й найдавніший доказ. Малюнки наші: одні повторюють стару річ, інші намальовано вільно за джерелом, і на сторінці про це сказано.")],
+  [t("What is a modern ornament?", "Що таке сучасний орнамент?"), t("A new drawing that grew from a Ukrainian place, plant or painting school. It has an author, a year and an explanation, and we never pass it off as an old one.",
+    "Новий малюнок, що виріс з українського місця, рослини чи школи розпису. Має автора, рік і пояснення, і ми не видаємо його за старовинний.")],
+  [t("Can I embroider this pattern?", "Чи можна вишити цей візерунок?"), t("The SVG file is a vector picture, not a cross-stitch chart. Convert it to a chart first.",
+    "Файл SVG є векторним малюнком, а не схемою хрестиком. Для вишивання його треба спершу перевести у схему.")],
+  [t("Does the pattern have a secret meaning?", "Чи має візерунок таємне значення?"), t("No. We say where a motif comes from and what it is called, but we do not invent magic for it.",
+    "Ні. Ми розповідаємо, звідки мотив і як його називають, але не вигадуємо йому магічного змісту.")],
+  [t("Can I use the name of a project or a city?", "Чи можна ввести назву проєкту або міста?"), t("Yes. Any name works: a team, a city, a package or an event.", "Так. Підійде будь-яка назва: команда, місто, пакет чи подія.")],
+  [t("Where does my name go?", "Куди потрапляє моє ім’я?"), t("Nowhere. The pattern is drawn in your browser. We count visits, but the counter does not get the name.", "Нікуди. Візерунок малюється у твоєму браузері. Ми рахуємо відвідування, але імені лічильник не отримує.")],
+];
+const all = [...rules, ...items];
+const schema = (url: string, image: string) => ({ "@type": "FAQPage", name, url, inLanguage: lang, image,
+  mainEntity: all.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) });
+---
+<Page {lang} path="faq/" title={`${t("How a Name Becomes a Ukrainian Pattern: FAQ", "Як ім’я стає візерунком: запитання й відповіді")} | ${brand}`} description={t(
+  "How the generator turns a name into a Ukrainian pattern: from one to five ornaments, letter signs, colours. Plus answers about files, meaning and privacy.",
+  "Як генератор перетворює ім’я на візерунок: від одного до п’яти орнаментів, знаки літер, барви. І відповіді про файли, значення та приватність.")}
+  keywords={t("name pattern, how pattern generator works, pattern from a name, Ukrainian ornament FAQ", "візерунок за іменем, як працює генератор візерунків, орнамент за іменем, ім’я у вишивці, запитання про орнаменти")} social={social["faq/"]} {schema}>
+  <section class="page-top wrap"><h1>{name}</h1><p class="lead">{lead}</p></section>
+  <Answers title={t("From a name to a pattern", "Від імені до візерунка")} items={rules}>
+    <p><a href={home + "#studio"}>{t("Try your name", "Спробувати своє ім’я")} →</a></p>
+  </Answers>
+  <Answers title={t("Ornaments, files and privacy", "Орнаменти, файли й приватність")} {items}>
+    <p><a href={home + "about/"}>{t("How we check ornaments", "Як ми перевіряємо орнаменти")} →</a></p>
+    <p><a href={home + "terms/"}>{t("Terms of use", "Умови користування")} →</a></p>
+  </Answers>
+</Page>

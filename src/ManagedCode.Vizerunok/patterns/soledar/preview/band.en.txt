@@ -18,7 +18,7 @@ Lightness adjusted for visibility #ff9d1c → #f09100.
 Designer’s palette · White and ice blue stand for salt, black for the depth of the mine. Amber is the lamp. The choice is ours.
 Colour check in five views passed. Minimum contrast 18.56∶1, minimum OKLab distance 0.086.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school soledar --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -16,7 +16,7 @@ On #fbf5e4, the main colours are #1f5490 and #c23a1b, with #e8aa38 for accents a
 Traditional palette · A few plain colours: red-orange, light blue, green and yellow with gilding, and white and black strokes. We took a deep blue ground, and yellow stands in for gold. The second set has a white ground, which some works have too.
 Colour check in five views passed. Minimum contrast 6.37∶1, minimum OKLab distance 0.084.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school pokuttia-sklo --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

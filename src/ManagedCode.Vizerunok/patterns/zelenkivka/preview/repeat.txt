@@ -18,7 +18,7 @@
 Традиційні барви · Коричневе печене тісто й червона калина відомі з розповіді. Зелень листя додали ми.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,76∶1, найменша відстань в OKLab — 0,084.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school zelenkivka --scheme repeat --grid 3 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

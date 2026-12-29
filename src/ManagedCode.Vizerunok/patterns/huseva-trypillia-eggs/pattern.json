@@ -71,6 +71,10 @@
       "egg3"
     ]
   },
+  "short": {
+    "en": "Easter eggs with Trypillia signs",
+    "uk": "писанки з трипільськими знаками"
+  },
   "label": {
     "en": "Trypillia signs on eggs",
     "uk": "Трипільські знаки на писанках",

@@ -15,7 +15,7 @@ Lightness adjusted for visibility #ba3526 → #cb4636, #5c9a5c → #68a668, #4f8
 Traditional palette · The cloth is black, sometimes rusty brown. The bands are cherry, red, blue, yellow or green. Girls wore the brightest wraps, old women quiet dark ones. We took a warm red instead of cherry.
 Colour check in five views passed. Minimum contrast 3.05∶1, minimum OKLab distance 0.086.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school luzhany-horbatka --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

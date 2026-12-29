@@ -67,7 +67,8 @@ internal sealed partial class Composition
     private void Line(bool vertical, double at, double from, double to)
     {
         _lines.Add(new(vertical, Steps(at), Steps(from), Steps(to)));
-        if (vertical) Rail(Math.Max(0, at - 0.15), from, Math.Min(Width, at + 0.15), to);
-        else Rail(from, Math.Max(0, at - 0.15), to, Math.Min(24, at + 0.15));
+        var half = _field is LetterBands ? 0.055 : 0.15;
+        if (vertical) Rail(Math.Max(0, at - half), from, Math.Min(Width, at + half), to);
+        else Rail(from, Math.Max(0, at - half), to, Math.Min(24, at + half));
     }
 }

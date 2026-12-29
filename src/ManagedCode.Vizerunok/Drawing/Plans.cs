@@ -19,12 +19,19 @@ internal sealed partial class Composition
     private static readonly Plan[] Rings = [new(1, 2), new(1, 3), new(2, 2), new(2, 3), new(3, 2), new(3, 3)];
     private static readonly Plan[] Runners = [new(2, 2), new(2, 3), new(3, 2), new(3, 3), new(4, 2), new(4, 3)];
 
+    internal static int RepeatCapacity(PatternShape shape, int grid, PatternArrangement? arrangement)
+    {
+        var columns = grid * (shape switch { PatternShape.Card => 3, PatternShape.Strip => 18, _ => 1 });
+        if (grid == 1) return columns;
+        return arrangement is null or PatternArrangement.Checkerboard && grid % 2 == 0 ? grid * columns : grid;
+    }
+
     internal static PatternOptions Resolve(IReadOnlyList<School> schools, string name, PatternOptions options)
     {
         var compose = options.Mix != PatternMix.One || options.Invent == true;
         // A tile keeps its original drawing unless the caller names a mix. Then it is the square of the same name.
         var original = options.SelectedMix is null && options.Shape == PatternShape.Tile;
-        if (!compose && original && options.Scheme is null && options.Arrangement is null &&
+        if (schools.Count <= 3 && !compose && original && options.Scheme is null && options.Arrangement is null &&
             options.Grid is null && options.Variety is null)
         {
             if (options.Subject == PatternSubject.Any || schools.Count > 1) return options;
@@ -70,18 +77,13 @@ internal sealed partial class Composition
         if (scheme == Repeat)
         {
             // Staggered rows and alternating reflections need an even period.
-            if (requestedGrid is null && arrangement != PatternArrangement.Straight && grid % 2 == 1)
-                grid = schools.Count == 3 ? 4 : 2;
+            if (requestedGrid is null && (grid < schools.Count || arrangement != PatternArrangement.Straight && grid % 2 == 1))
+                grid = schools.Count switch { 5 => 6, 3 or 4 => 4, _ => 2 };
             if (grid % 2 == 1 && arrangement != PatternArrangement.Straight)
                 throw new ArgumentException("Use straight for an odd grid so the repeat closes.", nameof(options));
-            if (square && grid == 1 && schools.Count > 1)
-                throw new ArgumentException("A mixed repeat needs at least one cell per school.", nameof(options));
-            if (grid == 2 && schools.Count == 3)
-            {
-                if (options.Arrangement is not (null or PatternArrangement.Checkerboard))
-                    throw new ArgumentException("Three schools need three rows or a checkerboard.", nameof(options));
-                arrangement = PatternArrangement.Checkerboard;
-            }
+            if (schools.Count > RepeatCapacity(options.Shape, grid, options.Arrangement))
+                throw new ArgumentException("A mixed repeat needs one row per school or enough cells in a checkerboard.", nameof(options));
+            if (grid > 1 && grid < schools.Count) arrangement = PatternArrangement.Checkerboard;
         }
 
         return options with { Scheme = scheme, Grid = grid, Variety = variety, Arrangement = arrangement };

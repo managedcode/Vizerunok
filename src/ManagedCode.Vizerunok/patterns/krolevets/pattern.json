@@ -6,6 +6,10 @@
     "uk": "Кролевецьке ткацтво",
     "sources": ["book", "s3"]
   },
+  "short": {
+    "en": "ritual towels of Krolevets",
+    "uk": "обрядові рушники Кролевця"
+  },
   "label": {
     "en": "Krolevets",
     "uk": "Кролевець",

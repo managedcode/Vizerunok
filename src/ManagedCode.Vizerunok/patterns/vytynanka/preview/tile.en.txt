@@ -14,7 +14,7 @@ On #ffffff, the main colours are #c8102e and #c8102e, with #c8102e for accents a
 Traditional palette · Cutouts may be monochrome or combine several colours of paper.
 Colour check in five views passed. Minimum contrast 4.88∶1, minimum OKLab distance 0.463.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school vytynanka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

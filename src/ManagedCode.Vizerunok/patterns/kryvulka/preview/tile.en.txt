@@ -15,7 +15,7 @@ Lightness adjusted for visibility #40c7cc → #1bb0b6.
 Traditional palette · Red stands out among the multicoloured beads.
 Colour check in five views passed. Minimum contrast 3.44∶1, minimum OKLab distance 0.084.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school kryvulka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

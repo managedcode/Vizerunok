@@ -6,6 +6,10 @@
     "uk": "Березьке ткацтво і вишивка хрестиком",
     "sources": ["s1", "s3"]
   },
+  "short": {
+    "en": "Bereg weaving of Zakarpattia",
+    "uk": "березьке ткацтво Закарпаття"
+  },
   "label": {
     "uk": "Береги",
     "en": "Bereg",

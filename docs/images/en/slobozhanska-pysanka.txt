@@ -13,7 +13,7 @@ On #4e1a1a, the main colours are #f6ebc9 and #e7b43a, with #d2682c for accents a
 Traditional palette · Green is the main colour. There are also black and burgundy grounds, with white, yellow and red lines.
 Colour check in five views passed. Minimum contrast 11.35∶1, minimum OKLab distance 0.147.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school slobozhanska-pysanka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

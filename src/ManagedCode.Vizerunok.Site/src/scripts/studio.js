@@ -34,24 +34,14 @@ export function studio(section) {
     : surprise(number, chosen("mix"), chosen("subject"));
 
   /** Every ornament of the pattern leads to its page. */
-  function origins(keys, homeland) {
-    $("origins").previousSibling.textContent = $("origins").dataset[homeland ? "border" : "whole"] + ": ";
+  function origins({ keys, summary }) {
+    $("summary").textContent = summary;
     $("origins").replaceChildren(...keys.flatMap((key, i) => {
-      const link = document.createElement("a"), [title, land] = places[key];
+      const link = document.createElement("a");
       link.href = home + "schools/" + key + "/";
-      link.textContent = title;
-      return [...(i ? [" + "] : []), link, ...(keys.length === 1 ? [", " + land] : [])];
+      link.textContent = places[key][0];
+      return i ? [" + ", link] : [link];
     }));
-    const why = $("homeland");
-    why.hidden = !homeland;
-    if (!homeland) return;
-    why.textContent = homeland.why ?? why.dataset.letter.replace("*", homeland.letter);
-    if (homeland.url) {
-      const source = document.createElement("a");
-      source.href = homeland.url;
-      source.textContent = why.dataset.source;
-      why.append(" ", source);
-    }
   }
 
   function parts(motifs) {
@@ -68,7 +58,7 @@ export function studio(section) {
   }
 
   /** Why it is so, in plain words. The full text with the sources goes into the archive. */
-  function explain({ story, letters }) {
+  function explain({ story, letters, homelands }) {
     const [, about, layout] = story.split("\n\n");
     // The steps of a name go line by line.
     $("why").replaceChildren(...(letters.length ? about.split("\n") : [about, layout]).map(text => {
@@ -76,6 +66,15 @@ export function studio(section) {
       paragraph.textContent = text.replaceAll("\n", " ");
       return paragraph;
     }));
+    // When research links the name to a region, the reader can open it.
+    const source = Object.values(homelands).find(home => home.url);
+    if (!source) return;
+    const link = document.createElement("a");
+    link.href = source.url;
+    link.textContent = $("why").dataset.source;
+    const line = [...$("why").children].find(p => p.textContent.endsWith("*"));
+    if (line) line.textContent = line.textContent.slice(0, -1) + " ";
+    (line ?? $("why").lastElementChild).append(link);
   }
 
   function show({ canvas }) {
@@ -108,11 +107,11 @@ export function studio(section) {
     now.canvas = await render(now.svg, now.title + ", " + now.options.name);
     if (drawing !== now) return;
     show(now);
-    origins(now.keys, now.homeland);
+    origins(now);
     parts(now.motifs);
     explain(now);
     remember(now.options);
-    $("customise").href = home + "create/" + fragment(now.options);
+    $("customise").href = home + "create/" + fragment(chosen("way") === "name" && !now.options.schools.length ? { ...now.options, schools: now.keys, scheme: now.scheme === "letters" ? "letters" : "" } : now.options);
     section.dataset.ready = "";
     document.dispatchEvent(new CustomEvent("pattern", { detail: { name: now.options.name, key: now.key, land: places[now.key][2] } }));
   }
@@ -154,8 +153,8 @@ export function studio(section) {
   section.addEventListener("change", ({ target }) => { if (target.type === "radio") changed(); });
   for (const button of section.querySelectorAll("[data-save]")) button.onclick = async () => download(await finished(), button.dataset.save).catch(error);
   $("share-button").onclick = async () => {
-    const { options, title, canvas } = await finished();
-    share({ name: options.name, title, picture: canvas });
+    const { options, summary, canvas } = await finished();
+    share({ name: options.name, summary, picture: canvas });
   };
 
   // The first picture is ready-made and has no text yet, so opening a section draws it for real.

@@ -8,6 +8,10 @@
       "tile2"
     ]
   },
+  "short": {
+    "en": "hearts on Kosiv stove tiles",
+    "uk": "сердечка на косівських кахлях"
+  },
   "label": {
     "en": "Kosiv heart tiles",
     "uk": "Кахлі із сердечками",

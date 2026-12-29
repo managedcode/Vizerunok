@@ -14,9 +14,10 @@ internal static partial class Story
         var drawing = pattern.Drawing;
         var story = new StringBuilder();
         void Line(string text = "") => story.Append(text).Append('\n');
-        Line(uk ? $"«{pattern.Name}» · {school.Title.Ukrainian}" : $"“{pattern.Name}” · {school.Title.English}");
+        Line(uk ? $"«{OneLine(pattern.Name)}» · {school.Title.Ukrainian}" : $"“{OneLine(pattern.Name)}” · {school.Title.English}");
         foreach (var entry in pattern.Schools)
         {
+            if (pattern.Lettering is not null && entry.Group == PatternGroup.Historical) continue;
             var title = pattern.Schools.Count > 1 ? entry.Title.In(language) + " · " : "";
             var place = entry.Place.In(language);
             var evidence = entry.Evidence;
@@ -37,23 +38,23 @@ internal static partial class Story
             Line((uk ? "Основа — " : "Inspiration — ") + evidence.Basis!.In(language));
         }
         Line();
-        if (pattern.Lettering is { } lettering) Letters(pattern, lettering, language, Line);
+        if (pattern.Lettering is not null) Letters(pattern, language, Line);
         else
         {
             Line(school.Story.In(language));
             Line(school.Technique.In(language));
             Line();
             Describe(pattern, language, Line);
-        }
 
-        var details = new List<string>();
-        foreach (var note in drawing.Notes)
-        {
-            var text = note.In(language);
-            if (text.EndsWith('.')) Line(text);
-            else details.Add(text);
+            var details = new List<string>();
+            foreach (var note in drawing.Notes)
+            {
+                var text = note.In(language);
+                if (text.EndsWith('.')) Line(text);
+                else details.Add(text);
+            }
+            if (details.Count > 0) Line((uk ? "У візерунку є " : "Look for ") + Join(details, uk) + ".");
         }
-        if (details.Count > 0) Line((uk ? "У візерунку є " : "Look for ") + Join(details, uk) + ".");
 
         Line();
         var theme = options.Mix == PatternMix.Free && options.SelectedTheme is null ? "" : " --theme " + Key(options.Theme);
@@ -68,6 +69,8 @@ internal static partial class Story
         var natural = options.Style == PatternStyle.Natural;
         Line(uk ? $"Стиль {(natural ? "природний" : "абстрактний")}. Округлість — {Number(round)}, спокій — {Number(calm)}. Палітра {palette}."
                 : $"The style is {(natural ? "natural" : "abstract")}, with roundness {round} and calm {calm}. The palette is {palette}.");
+        if (options.Variation != 0)
+            Line(uk ? $"Варіант малюнка — {options.Variation}." : $"Drawing variation {options.Variation}.");
         if (options.Harmony is not null)
             Line(PaletteGenerator.Select(options).Describe(language));
         else if (options.Color is null && Color.NamedPalette.All.TryGetValue(options.Theme, out var named))
@@ -106,6 +109,7 @@ internal static partial class Story
         var selected = options.School is null && options.Schools is null
             ? "" : " --school " + string.Join('+', pattern.Schools.Select(s => s.Key));
         if (options.SelectedMix is { } mix) selected += " --mix " + Key(mix);
+        if (options.Variation != 0) selected += FormattableString.Invariant($" --variation {options.Variation}");
         if (options.Styles is { } styles) selected += FormattableString.Invariant($" --styles {styles}");
         if (options.Subject != PatternSubject.Any) selected += " --subject " + Key(options.Subject);
         if (options.Invent is { } invent) selected += invent ? " --invent true" : " --invent false";
@@ -122,6 +126,11 @@ internal static partial class Story
         Line($"vizerunok {command}{selected} --shape {shape.ToString().ToLowerInvariant()} --style {(natural ? "natural" : "abstract")} --roundness {round} --calm {calm}{theme}{color}{css} --language {language.ToString().ToLowerInvariant()} -- {Quote(pattern.Name)}{value}");
         Line();
         Line(uk ? "Джерела" : "Sources");
+        if (pattern.Homeland is { Source: { } reference, Title: { } titleText })
+        {
+            Line("* " + titleText.In(language));
+            Line(reference.OriginalString);
+        }
         foreach (var source in pattern.Schools.SelectMany(s => s.Sources).Select(s => s.OriginalString).Distinct(StringComparer.Ordinal))
             Line(source);
         return story.ToString();
@@ -239,9 +248,12 @@ internal static partial class Story
 
     internal static LocalizedText Layout(PatternOptions options, int count) => options.Scheme switch
     {
+        PatternScheme.Letters when count == 1 => new(
+            "The signs of the name fill the space between the borders. The alphabet is modern.",
+            "Усередині — поле зі знаків імені. Ця абетка сучасна."),
         PatternScheme.Letters => new(
-            "Start with the sign at the top left, just below the border. Read the straight rows line by line, from left to right.",
-            "Почни зі знака вгорі ліворуч, одразу під облямівкою. Читай прямі ряди зліва направо, рядок за рядком."),
+            "This is a modern mix. The signs of the name run above and below the central band.",
+            "Це сучасне поєднання. Знаки імені обрамляють центральну смугу згори й знизу."),
         PatternScheme.Bands when count == 1 => new(
             "The same motif repeats in bands across the cloth.",
             "Той самий мотив повторюється смугами впоперек полотна."),

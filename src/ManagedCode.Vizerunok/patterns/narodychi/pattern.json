@@ -36,6 +36,10 @@
     "uk": "Ткані завіски з Народичів",
     "sources": ["item"]
   },
+  "short": {
+    "en": "woven icon towels of Narodychi",
+    "uk": "ткані завіски Народичів"
+  },
   "label": {
     "en": "Narodychi",
     "uk": "Народичі",

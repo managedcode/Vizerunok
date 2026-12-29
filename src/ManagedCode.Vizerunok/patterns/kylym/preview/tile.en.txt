@@ -14,7 +14,7 @@ On #e0aa44, the main colours are #8f1f18 and #182c50, with #fff8e6 for accents a
 Traditional palette · Dark brown or black grounds go with red, golden ochre, blue, green and white. Golden yellow and pale blue grounds are known too, and Reshetylivka carpets are often soft and light. Some have pink, which we left out. The shades are our choice and stronger than on many carpets.
 Colour check in five views passed. Minimum contrast 3.89∶1, minimum OKLab distance 0.100.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school kylym --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

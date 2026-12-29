@@ -24,7 +24,7 @@ public sealed class MixTests
             }
         }
         var automatic = PatternGenerator.Generate("Лада");
-        await Assert.That(automatic.Schools.Single()).IsEqualTo(automatic.School);
+        await Assert.That(automatic.Schools[0]).IsEqualTo(automatic.School);
     }
 
     [Test]
@@ -46,10 +46,10 @@ public sealed class MixTests
     }
 
     [Test]
-    [Arguments("", null, "one to three")]
+    [Arguments("", null, "one to five")]
     [Arguments("volyn+absent", null, "absent")]
     [Arguments("volyn+kosiv+KOSIV", null, "Repeated school")]
-    [Arguments("kosiv+volyn+polissia+hutsul", null, "one to three")]
+    [Arguments("kosiv+volyn+polissia+hutsul+boiko+petrykivka", null, "one to five")]
     [Arguments("kosiv", "volyn", "disagree")]
     [Arguments("kosiv+volyn", "kosiv", "disagree")]
     public async Task RejectInvalidSelections(string keys, string? school, string message)

@@ -16,7 +16,7 @@ Lightness adjusted for visibility #1c4fa0 → #16499a.
 Traditional palette · Mostly red, often with blue or black. The two older photos are black and white, so there we chose the shades ourselves.
 Colour check in five views passed. Minimum contrast 4.71∶1, minimum OKLab distance 0.087.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school boiko --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -60,7 +60,7 @@ internal sealed record Part(string Shape, string Role, double[] Args, double[]? 
         switch (Shape)
         {
             case "grid":
-                if (natural && pen is "stitch" or "bead" or "weave") Counted(p, pen, Cells!, canvas.SplitStitches);
+                if (natural && pen is "stitch" or "bead" or "weave") Counted(p, pen, Cells!, canvas);
                 else tile.Cells(Cells!);
                 break;
             case "weave": new T(canvas, canvas.Roundness * 0.36, 0).Cells(Cells!); break;
@@ -124,13 +124,16 @@ internal sealed record Part(string Shape, string Role, double[] Args, double[]? 
         return points;
     }
 
-    private static void Counted(Pen p, string pen, string[] cells, bool split)
+    private static void Counted(Pen p, string pen, string[] cells, Canvas canvas)
     {
         var n = (int)Math.Sqrt(cells.Length);
         var step = 24d / n;
-        var r = step * 0.34;
-        var width = split ? n + 1 : n;
-        var offset = split ? 0 : 0.5;
+        // A square-ended diagonal reaches r + thickness / sqrt(2). Keep
+        // each cross inside its own stitch, even with the heavier thread.
+        var r = step * (canvas.HeavyThread ? 0.2 : 0.34);
+        var thickness = canvas.HeavyThread ? step * 0.42 : r * 0.64;
+        var width = canvas.SplitStitches ? n + 1 : n;
+        var offset = canvas.SplitStitches ? 0 : 0.5;
         for (var i = 0; i < width * width; i++)
         {
             var col = i % width;
@@ -143,8 +146,8 @@ internal sealed record Part(string Shape, string Role, double[] Args, double[]? 
             else if (pen == "weave") p.Line(color, step * 0.8, (x - step * 0.1, y), (x + step * 0.1, y));
             else
             {
-                p.Line(color, r * 0.64, (x - r, y - r), (x + r, y + r));
-                p.Line(color, r * 0.64, (x - r, y + r), (x + r, y - r));
+                p.Line(color, thickness, (x - r, y - r), (x + r, y + r));
+                p.Line(color, thickness, (x - r, y + r), (x + r, y - r));
             }
         }
     }

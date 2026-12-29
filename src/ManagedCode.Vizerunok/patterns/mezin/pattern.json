@@ -8,6 +8,10 @@
       "yasnovska"
     ]
   },
+  "short": {
+    "en": "the Mezyn bracelet of mammoth ivory",
+    "uk": "мезинський браслет із бивня мамонта"
+  },
   "label": {
     "en": "Mezyn",
     "uk": "Мезин",
@@ -143,9 +147,9 @@
     "singleAuthor": false,
     "recentInvention": false,
     "earliest": {
-      "year": 1912,
-      "en": "The bracelet was found in 1912, and this is the year given here. The bracelet itself is far older. The National Museum of the History of Ukraine dates it to 19,000–18,000 years ago.",
-      "uk": "Браслет знайшли 1912 року, цей рік тут і вказано. Сам браслет набагато давніший. Національний музей історії України датує його часом 19–18 тисяч років тому.",
+      "year": -16000,
+      "en": "The National Museum of the History of Ukraine dates the bracelet to 19,000–18,000 years ago. It was found in 1912.",
+      "uk": "Національний музей історії України датує браслет часом 19–18 тисяч років тому. Знайшли його 1912 року.",
       "sources": [
         "bracelet",
         "catalogue"

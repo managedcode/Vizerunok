@@ -10,7 +10,7 @@ Cite the place of manufacture and distinguish it from the place where someone co
 
 - **Historical, documented before 1950** (`documented`). A museum record, study or book must show that a local community used the ornament before 1950. Keep the date of the object separate from the publication year. A register entry alone is insufficient.
 - **Historical, recorded later** (`recorded`). Use this for a folk tradition when the earliest evidence you found dates from 1950 or later, or when a later account describes earlier use. A single article or interview can suffice. A name can select either kind of historical pattern.
-- **Modern** (`modern`). Credit a new or modernised design to its author. Document where and when it was made, what inspired it and why it may be published. Choose it by key with `--school my-key`. A name alone selects a historical school.
+- **Modern** (`modern`). Credit a new or modernised design to its author. Document where and when it was made, what inspired it and why it may be published. Choose it by key with `--school my-key`. A name alone selects one to five historical schools.
 
 Open a terminal in the folder containing `Vizerunok.slnx`. With the .NET 10 and 11 SDKs, build the local tool once **before editing**.
 
@@ -47,6 +47,7 @@ Write each fact in `en` and `uk` with its own `sources` list. Keep the English f
 | Field | What to write |
 | --- | --- |
 | `title`, `label`, `craft` | Full name, short map name and kind of work. |
+| `short` | After `title` add `"short": {"en": "ritual towels of Krolevets", "uk": "обрядові рушники Кролевця"}` with your own wording. Use a nominative noun phrase based on the cited facts. Both fields are required, each on one line, up to 60 characters without a final full stop. Use no Cyrillic in `en` or Latin letters in `uk`. The caption uses `School.Short` directly. Only `en` and `uk` go here. |
 | `region`, `oblast`, `place` | Ethnographic region, administrative area and the documented village or district. Give a representative point in `lat` and `lon` as decimal numbers with a dot. Cite the location in `place`. |
 | `description`, `history` | Explain what the ornament looks like. Give each historical fact a separate entry with `year` and sources. Use `null` for an undated account. |
 | `technique`, `usage` | Explain how a person made it, then name the object, the part decorated and how the design sits there. |
@@ -105,7 +106,7 @@ For `polygon` write pairs of horizontal and vertical positions around the edge. 
 
 **Replacing an older interpretation.** Keep the file position and any `term` index. Replace `drawing` and remove obsolete `versions`, `variants`, `choices`, `cutout` and `flatSmall` from that file. Update the description, sources and provenance. The exported versions preserve size, technique and calm settings. The choice lists select among the original natural variations. A simple grid or list of parts suffices for a new transcription. Three special parts calculate geometry as it changes. `spiral` takes width, centre, radius, turns, start angle and direction (1 or −1). `beads` takes an arc design number from 0 to 5. `wedges` takes an empty list and rounds adjoining wedges together.
 
-Try `vizerunok surprise --mix blend --styles 2 --subject plants`. One selects a single historical school and Blend selects two or three. Also try `vizerunok surprise --mix free --invent true`. Free allows modern schools, any scheme and checked palettes. Check that the story distinguishes mirrored fragments from whole motifs.
+Try `vizerunok surprise --mix blend --styles 2 --subject plants`. One selects a single historical school and Blend selects two to five. Also try `vizerunok surprise --mix free --invent true`. Free allows modern schools, any scheme and checked palettes. Check that the story distinguishes mirrored fragments from whole motifs.
 
 ## 4. Check the folder and generate the pictures
 

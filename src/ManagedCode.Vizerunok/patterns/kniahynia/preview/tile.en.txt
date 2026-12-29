@@ -14,7 +14,7 @@ On #24365c, the main colours are #f0dfb6 and #d9912f, with #fff6dd for accents a
 Traditional palette · Threads of up to seven colours cross on linen. Farther from the Dnipro the crosses are black, or black and red. The cloth was dyed with beetroot, elderberry and nightshade.
 Colour check in five views passed. Minimum contrast 8.43∶1, minimum OKLab distance 0.119.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school kniahynia --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

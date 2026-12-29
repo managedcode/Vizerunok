@@ -14,7 +14,7 @@ Lightness adjusted for visibility #27477f → #24447c, #3f7348 → #568b5f.
 Traditional palette · Red with blue, red with black, red with green and rose. We left the rose thread out. On a towel from Krasnokutsk someone later added blue, green and yellow silk to the red.
 Colour check in five views passed. Minimum contrast 4.99∶1, minimum OKLab distance 0.085.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school sloboda-wedding-tree --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

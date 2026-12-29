@@ -16,7 +16,7 @@
 Традиційні барви · Найчастіше шили лише чорним. У деяких селах додавали червоний, а після Першої світової війни прийшли й інші барви.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 16,50∶1, найменша відстань в OKLab — 0,122.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school sokal-shirt --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

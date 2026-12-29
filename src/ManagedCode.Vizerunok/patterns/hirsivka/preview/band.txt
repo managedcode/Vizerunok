@@ -16,7 +16,7 @@
 Традиційні барви · На Етн-460 шовк кремовий зі світло-коричневими кінцями, на Етн-461 білий із жовтим.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 12,99∶1, найменша відстань в OKLab — 0,166.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school hirsivka --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

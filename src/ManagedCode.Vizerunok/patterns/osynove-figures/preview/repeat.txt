@@ -16,7 +16,7 @@
 Традиційні барви · Світлини чорно-білі. Щоденник називає лише жовту й чорну фарбу на мальованих наличниках. Червоний і синій узято з описів того самого повіту 1898 року.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 13,30∶1, найменша відстань в OKLab — 0,087.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school osynove-figures --scheme repeat --grid 4 --variety 2 --arrangement checkerboard --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

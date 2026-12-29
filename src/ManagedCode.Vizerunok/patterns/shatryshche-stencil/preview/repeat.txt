@@ -16,7 +16,7 @@
 Традиційні барви · Прочитані джерела не називають барв цих мисок. Ми взяли коричневу випалену глину, світлий ангоб, зелений, медовий і темно-коричневий.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,35∶1, найменша відстань в OKLab — 0,129.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school shatryshche-stencil --scheme repeat --grid 3 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

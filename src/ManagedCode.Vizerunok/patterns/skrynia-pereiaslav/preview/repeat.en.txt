@@ -15,7 +15,7 @@ Lightness adjusted for visibility #b5301f → #a72110, #6f8f4a → #63833e.
 Traditional palette · Mostly a dark green ground with orange and red flowers touched with white. Some chests have a brown or blue ground.
 Colour check in five views passed. Minimum contrast 10.84∶1, minimum OKLab distance 0.086.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school skrynia-pereiaslav --scheme repeat --grid 3 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

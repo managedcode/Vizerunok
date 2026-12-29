@@ -6,6 +6,10 @@
     "uk": "Чернігівська вишивка",
     "sources": ["s1"]
   },
+  "short": {
+    "en": "Chernihiv embroidery",
+    "uk": "чернігівська вишивка"
+  },
   "label": {
     "uk": "Чернігів",
     "en": "Chernihiv",

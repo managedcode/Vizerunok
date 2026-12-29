@@ -35,6 +35,10 @@
     "uk": "Шовкові пішкірі болгар Надазов’я",
     "sources": ["item"]
   },
+  "short": {
+    "en": "silk towels of the Azov Bulgarians",
+    "uk": "шовкові рушники болгар Надазов’я"
+  },
   "label": {
     "en": "Hirsivka",
     "uk": "Гірсівка",

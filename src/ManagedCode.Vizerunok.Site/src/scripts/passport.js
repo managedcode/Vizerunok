@@ -20,7 +20,7 @@ export function passport(drawing, schools, uk) {
   $("traditions").replaceChildren(...keys.map(k => link(home + "schools/" + k + "/", schools[k].title)));
   $("reason").textContent = options.schools.length
     ? uk ? "Орнамент обрано вручну, а ім’я «" + options.name + "» розставляє його мотиви." : "You picked the ornament, and the name “" + options.name + "” arranges its motifs."
-    : uk ? "Ім’я «" + options.name + "» завжди дає цей візерунок: завтра, через рік і на іншому пристрої." : "The name “" + options.name + "” always gives this pattern: tomorrow, next year and on any device.";
+    : uk ? "Ім’я «" + options.name + "» дає цей візерунок на кожному пристрої." : "The name “" + options.name + "” gives this pattern on any device.";
   $("composition").textContent = composition.join(" ");
   $("contrast").textContent = style.at(-1);
   const sources = new Map(keys.flatMap(k => schools[k].sources.map(s => [s.url, s.name])));

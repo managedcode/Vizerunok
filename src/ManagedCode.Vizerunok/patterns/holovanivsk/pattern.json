@@ -35,6 +35,10 @@
     "uk": "Птахи на сорочці з Голованівського району",
     "sources": ["item"]
   },
+  "short": {
+    "en": "birds from a steppe shirt",
+    "uk": "птахи зі степової сорочки"
+  },
   "label": {
     "en": "Holovanivsk district",
     "uk": "Голованівщина",

@@ -15,7 +15,7 @@ Lightness adjusted for visibility #a5323a → #b64248, #3f6f54 → #629376.
 Traditional palette · Gold thread on dark velvet with small red beads, as on the museum pouch. The sets on cream and on blue are our choice.
 Colour check in five views passed. Minimum contrast 6.09∶1, minimum OKLab distance 0.080.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school ornek --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

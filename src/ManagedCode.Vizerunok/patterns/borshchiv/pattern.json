@@ -6,6 +6,10 @@
     "uk": "Борщівська вишивка",
     "sources": ["list", "object1", "s1", "s4"]
   },
+  "short": {
+    "en": "black embroidery of Borshchiv",
+    "uk": "чорна борщівська вишивка"
+  },
   "label": {
     "uk": "Борщів",
     "en": "Borshchiv",

@@ -15,7 +15,7 @@ Lightness adjusted for visibility #bf3119 → #d1432b, #c78a2c → #ecad54, #4b8
 Traditional palette · The ground is usually black, sometimes brown or light blue. We chose deep red, green, ochre and cream for the pattern.
 Colour check in five views passed. Minimum contrast 3.01∶1, minimum OKLab distance 0.081.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school gagauz --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

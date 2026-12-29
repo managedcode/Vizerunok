@@ -357,3 +357,11 @@ f8df1b173173937bf0dac481b101862fe59053c3643c634430e143afc3754ed7  Лада | kry
 092c7b4fc6717030bb27380a49078037d56afdaba3a2feec02b9010cfcc64dc2  Соломія | krolevets+vytynanka Abstract Card Mono -  0
 4316a09f7a3d22e972fd054efe3aebc2ef411f6057b178003e0f28b1c2cb50eb  Solomiia | petrykivka+volyn+rizba Natural Cover Traditional -  0
 bbfce0cc01089e65cd87919e4e8d9bcefd9197bef44073f58d84309c87179210  Соломія | kosiv+hutsul+ikanycha Natural Strip KupalaNight -  0.6
+e4c0e7048593e61cc47e929ee1b95e500c643374c2991bb9b8858555ffbd91f8  Тарас | auto Abstract Cover Traditional -  0
+2ed61806e10659af9e8c02c7dcbd9ca951982ec071b5bd886385437a4a0ace00  Оксана | auto Abstract Cover Traditional -  0
+dbc99097fe777b219ebf6e397fa06b4f5f662b0ed35dba18a5132f35ff9ed523  Ілля | auto Abstract Cover Traditional -  0
+57b3dfaacdeeca9df635368766b9adc4a2f49e47d9c5dacef2f71e4ce4d66274  Соломія | auto Abstract Cover Traditional -  0
+418508de97bb0a0f5031d8b692dbc5a078ada7e862428bf448dd1f4df9ce6a02  КС | auto Abstract Cover Traditional -  0
+113c7c267660652311d30d68dd09f3afa7687ff70738226293fbee011f235029  Ілля Коваленко | auto Abstract Cover Traditional -  0
+73697056b481a9f20488c331f6cd6b34f194060027b7c5d0175aeb6240c069c9  Оксана + Тарас | auto Abstract Cover Traditional -  0
+63167b8526229c84e15b0364eeeda3b5547c96711e2dbab270cac0d807955aef  Богдан | sniatyn-white+obukhiv+hutsul+volyn+krolevets Natural Cover Traditional -  0 Letters variation 97

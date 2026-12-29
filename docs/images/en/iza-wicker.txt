@@ -14,7 +14,7 @@ On #5a1e1c, the main colours are #efca7c and #c07a35, with #fff2cf for accents a
 Traditional palette · Rods cut in summer are pale yellow, boiled autumn rods are brown. Dyes add dark red, ginger and brown. The green ground is ours, like a willow bank.
 Colour check in five views passed. Minimum contrast 7.92∶1, minimum OKLab distance 0.101.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school iza-wicker --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

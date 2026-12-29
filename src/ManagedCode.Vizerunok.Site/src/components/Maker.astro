@@ -25,7 +25,7 @@ const shapes = [
 ];
 const figure = { label: t("Figures in the pattern", "Фігури у візерунку") }, format = t("Format of the picture", "Формат картинки");
 const steps = [
-  ["choose", t("Ornament", "Орнамент"), "chosen-name", "ornaments"], ["palette", t("Colours", "Барви"), "palette-name", "palettes"], ["design", t("Layout", "Розклад"), "design-name", "designer"],
+  ["choose", t("Mix", "Мікс"), "chosen-name", "ornaments"], ["palette", t("Colours", "Барви"), "palette-name", "palettes"], ["design", t("Layout", "Розклад"), "design-name", "designer"],
 ];
 // Where the colours lie on the wheel: the picture of each harmony.
 const harmonies = [
@@ -36,10 +36,10 @@ const spot = (angle: number) => ({ cx: 17 + 13 * Math.sin(angle * Math.PI / 180)
 const moods = [["light", t("Major", "Мажор")], ["dark", t("Minor", "Мінор")], ["primary", t("Loud", "Гучно")]];
 const usual = ["", t("As it is", "Як є")];
 const designs = [
-  ["scheme", t("How to build it", "Як його скласти"), [["letters", t("Letters of the name", "Літерами імені")], ["repeat", t("Same motif in a grid", "Однакові в сітці")], ["bands", t("In bands, like a towel", "Смугами, як на рушнику")],
+  ["scheme", t("How to build it", "Як його скласти"), [["letters", t("Bands with the signs of the name", "Смугами зі знаками імені")], ["repeat", t("Same motif in a grid", "Однакові в сітці")], ["bands", t("In bands, like a towel", "Смугами, як на рушнику")],
     ["medallion", t("One large in the middle", "Один великий посередині")], ["radial", t("Rays from the middle", "Променями від середини")], ["axis", t("Like a tree, in two halves", "Деревом, на дві половини")]]],
   ["grid", t("How many in a row", "Скільки в ряд"), ["1", "2", "3", "4", "6", "8"].map(n => [n, n])],
-  ["variety", t("How many different motifs", "Скільки різних мотивів"), [["1", t("one", "один")], ["2", t("two", "два")], ["3", t("three", "три")], ["4", t("four", "чотири")]]],
+  ["variety", t("How many different motifs", "Скільки різних мотивів"), [["1", t("one", "один")], ["2", t("two", "два")], ["3", t("three", "три")], ["4", t("four", "чотири")], ["5", t("five", "п’ять")]]],
   ["arrangement", t("How to place them", "Як їх розкласти"), [["straight", t("Evenly", "Рівно")], ["checkerboard", t("Like a chessboard", "Шахівницею")], ["brick", t("Like bricks", "Цеглою")], ["mirror", t("Face to face", "Обличчям одне до одного")]]],
 ];
 ---
@@ -48,7 +48,7 @@ const designs = [
     <div class="maker-top">
       <h1>{t("Ukrainian pattern generator", "Генератор візерунків")}</h1>
       <div class="field">
-        <label for="name">{t("Type a name", "Введи ім’я")}</label>
+        <label for="name">{t("A name, or a name and surname", "Ім’я або ім’я з прізвищем")}</label>
         <input id="name" type="text" dir="auto" placeholder={names[0]} autocomplete="off" spellcheck="false" aria-describedby="status">
         <button type="button" id="shuffle">{t("Another name", "Інше ім’я")}</button>
       </div>
@@ -61,7 +61,7 @@ const designs = [
         <label><input type="radio" name="way" value="name" checked><span>{t("Generate", "Згенерувати")}</span></label>
         <label><input type="radio" name="way" value="hand"><span>{t("Customise", "Кастомізувати")}</span></label>
       </div>
-      <p class="by-name">{t("Every letter becomes a stitched sign, and a real ornament makes the border. The same name always gives the same pattern:", "Кожна літера стає вишитим знаком, а кайму дає справжній орнамент. Те саме ім’я завжди дає той самий візерунок:")} <b id="by-name"></b></p>
+      <p class="by-name" id="by-name"></p>
       <div class="steps by-hand">{steps.map(([id, label, value, panel]) => (
         <button type="button" id={id} class="step" aria-expanded="false" aria-controls={panel}>
           {id === "choose" && <span id="chosen" class="face"></span>}
@@ -70,8 +70,15 @@ const designs = [
           <span>{label}</span><b id={value}></b>
         </button>
       ))}</div>
-      <Bench {lang} id="ornaments" title={t("Choose an ornament", "Обери орнамент")} lead={t("The name can choose, or take up to three yourself.", "Хай обере ім’я або візьми сам до трьох.")}>
-        <button type="button" id="auto" class="auto" aria-pressed="true"><b>{t("Let the name choose", "Нехай обере ім’я")}</b><span>{t("Every name leads to its own ornament", "Кожне ім’я веде до свого орнаменту")}</span></button>
+      <button type="button" id="remix" class="remix quiet by-hand"><i aria-hidden="true">↻</i> {t("Same ornaments, another pattern", "Ті самі орнаменти, інший візерунок")}</button>
+      <Bench {lang} id="ornaments" title={t("Your mix", "Твій мікс")}>
+        <div class="medley">
+          <div id="mix-slots" class="mix-slots" data-add={t("Add an ornament", "Додати орнамент")} data-lead={t("Make it the main one", "Зробити головним")} data-remove={t("Remove", "Прибрати")}></div>
+          <div id="mix-tools" class="mix-tools"></div>
+          <p id="mix-hint" aria-live="polite" data-add={t("Pick another one below. The first ornament is the main one and gives the colours.", "Обери ще один нижче. Перший орнамент головний, він дає барви.")}
+            data-replace={t("Now pick what to put in its place.", "Тепер обери, що поставити на його місце.")} data-full={t("Five is the limit. Tap one of them to replace it.", "П’ять — це межа. Торкнись одного з них, щоб замінити.")}></p>
+        </div>
+        <button type="button" id="auto" class="auto" aria-pressed="true"><b>{t("Let the name choose", "Нехай обере ім’я")}</b><span>{t("Bring back the mix that its letters chose", "Повернути мікс, який обрали його літери")}</span></button>
         <Chances {lang} usual={["one", "any"]} />
         <div id="picker" data-historical={t("Historical", "Історичні")} data-modern={t("Modern", "Сучасні")}></div>
       </Bench>

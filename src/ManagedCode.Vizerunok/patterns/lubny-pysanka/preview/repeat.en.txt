@@ -14,7 +14,7 @@ On #3a2015, the main colours are #fbf0d6 and #dfa236, with #b8371f for accents a
 Traditional palette · Dark brown with red, yellow and white, as on the magpie egg. Green is also common on Poltava pysanky.
 Colour check in five views passed. Minimum contrast 13.04∶1, minimum OKLab distance 0.109.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school lubny-pysanka --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

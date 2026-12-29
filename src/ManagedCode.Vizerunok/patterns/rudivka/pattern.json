@@ -35,6 +35,10 @@
     "uk": "Рукав із Рудівки, 1914 рік",
     "sources": ["item"]
   },
+  "short": {
+    "en": "an embroidered sleeve of Rudivka",
+    "uk": "вишитий рукав із Рудівки"
+  },
   "label": {
     "en": "Rudivka",
     "uk": "Рудівка",

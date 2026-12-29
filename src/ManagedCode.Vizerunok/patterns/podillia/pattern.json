@@ -6,6 +6,10 @@
     "uk": "Клембівська вишивка низзю",
     "sources": ["s3", "s1", "s2", "early"]
   },
+  "short": {
+    "en": "the nyz stitch of Klembivka",
+    "uk": "клембівська низь"
+  },
   "label": {
     "uk": "Поділля",
     "en": "Podillia",

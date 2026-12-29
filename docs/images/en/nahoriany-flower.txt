@@ -14,7 +14,7 @@ Lightness adjusted for visibility #c0392d → #d24a3c, #6f9454 → #81a766.
 Traditional palette · Red and rose-coloured flowers on black. Later weavers also took white, yellow, green and brown grounds. We left out the rose colour and put orange and cream in its place.
 Colour check in five views passed. Minimum contrast 3.06∶1, minimum OKLab distance 0.084.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school nahoriany-flower --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

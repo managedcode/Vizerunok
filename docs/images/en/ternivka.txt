@@ -14,7 +14,7 @@ On #96291b, the main colours are #f0dfb8 and #1d1715, with #d9982c for accents a
 Traditional palette · The embroidery of Ternivka is red and black, gold also appears in the costume. Old carpets from Chiprovtsi in Bulgaria are red, blue and green. We chose dark red, black, gold, cream and a bluish green.
 Colour check in five views passed. Minimum contrast 5.40∶1, minimum OKLab distance 0.117.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school ternivka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

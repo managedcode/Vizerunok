@@ -15,7 +15,7 @@
 Традиційні барви · Кремовий, зелений і темно-коричневий ангоб на червоно-коричневій глині. Вохру й відтінки для екрана добрали ми.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 6,92∶1, найменша відстань в OKLab — 0,206.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school bubnivka --scheme repeat --grid 3 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

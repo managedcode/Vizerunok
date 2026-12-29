@@ -14,7 +14,7 @@ On #d3c7a9, the main colours are #40372c and #94592c, with #f6f0de for accents a
 Traditional palette · The sources say nothing about paint, so we chose the colours of old stone. These are light grey, deep shadow, warm brown and lichen green. The second set is dark stone with light carving.
 Colour check in five views passed. Minimum contrast 6.93∶1, minimum OKLab distance 0.123.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school sataniv --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

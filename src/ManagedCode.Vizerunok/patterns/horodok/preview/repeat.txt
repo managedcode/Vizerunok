@@ -15,7 +15,7 @@
 Традиційні барви · Переважно червоний, із білими лініями та невеликою кількістю чорного або синього.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,87∶1, найменша відстань в OKLab — 0,198.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school horodok --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

@@ -14,7 +14,7 @@ On #234a7d, the main colours are #f8f1e1 and #c4572f, with #e6ad48 for accents a
 Traditional palette · Dark blue that looks like velvet, black soot, light blue, grey and brown grounds, with white, red and yellow clay on top. One shed also had a rose-coloured strip. We left that colour out and took red clay in its place.
 Colour check in five views passed. Minimum contrast 7.29∶1, minimum OKLab distance 0.166.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school kapulivka-frieze --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

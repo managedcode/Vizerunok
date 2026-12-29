@@ -31,10 +31,11 @@ internal sealed partial class Edition
                 "patterns/" => (T("Seamless Ukrainian patterns", "Безшовні українські патерни"), T("Free SVG and PNG", "SVG і PNG безплатно")),
                 "create/" => (T("Ukrainian pattern generator", "Генератор візерунків"), T("From a name or by hand", "З імені або власноруч")),
                 "about/" => (T("How we check ornaments", "Як ми перевіряємо орнаменти"), Brand),
+                "faq/" => (T("How a name becomes a pattern", "Як ім’я стає візерунком"), Brand),
                 "terms/" => (T("Terms of use", "Умови користування"), Brand),
                 _ => (T("Sources of the atlas", "Джерела атласу"), Count),
             };
-            var shift = Array.IndexOf(["", "schools/", "create/", "about/", "terms/", "sources/", "kinds/", "patterns/"], path) * 9;
+            var shift = Array.IndexOf(["", "schools/", "create/", "about/", "terms/", "sources/", "kinds/", "patterns/", "faq/"], path) * 9;
             Tradition Tile(int column, int row) => schools[(shift + column * 7 + row * 17) % schools.Count];
             card.Cover(3, (column, row) => Drawing($"schools/{Tile(column, row).Key}"));
             card.Words(path.Length == 0 ? null : Brand, title, caption);

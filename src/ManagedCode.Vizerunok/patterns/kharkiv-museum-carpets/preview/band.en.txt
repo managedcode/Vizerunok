@@ -16,7 +16,7 @@ On #8fb3c4, the main colours are #941f1a and #1e221c, with #f8f0dc for accents a
 Traditional palette · Carpet no. 558 is woven in black, green, red and blue. We took these four colours and added the snow white named for flowered carpets. The colours were few but very rich.
 Colour check in five views passed. Minimum contrast 3.22∶1, minimum OKLab distance 0.087.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school kharkiv-museum-carpets --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

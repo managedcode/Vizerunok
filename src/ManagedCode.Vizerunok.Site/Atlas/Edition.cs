@@ -24,11 +24,11 @@ internal sealed partial class Edition(string root, string data, string url, Patt
     private readonly List<Tradition> schools = [];
     private readonly Dictionary<string, string[]> palettes = new(StringComparer.Ordinal);
     private string[] names = [];
-    private readonly List<string> wearers = [];
+    private readonly List<object> wearers = [];
     private string Prefix => T("", "uk/");
     internal string Lang => T("en", "uk");
     internal string BaseUrl => url + Prefix;
-    internal IEnumerable<string> Paths => ["", "schools/", "kinds/", "patterns/", "create/", "about/", "sources/", "terms/", .. schools.Select(s => $"schools/{s.Key}/")];
+    internal IEnumerable<string> Paths => ["", "schools/", "kinds/", "patterns/", "create/", "about/", "faq/", "sources/", "terms/", .. schools.Select(s => $"schools/{s.Key}/")];
 
     /// <summary>The drawings that an image search should find with a page.</summary>
     internal IEnumerable<string> Pictures(string path) => path == "patterns/" ? schools.Select(s => $"patterns/{s.Key}.svg")
@@ -61,7 +61,10 @@ internal sealed partial class Edition(string root, string data, string url, Patt
         names = samples.RootElement.GetProperty(Lang).EnumerateArray().Select(n => n.GetString()!).ToArray();
         ReadSchools();
         for (var i = 0; i < names.Length; i++)
-            wearers.Add(Picture(i == 0 ? "cover" : $"names/{i}", names[i], PatternShape.Cover).Pattern.School.Key);
+        {
+            var pattern = Picture(i == 0 ? "cover" : $"names/{i}", names[i], PatternShape.Cover).Pattern;
+            wearers.Add(new { keys = pattern.Schools.Select(school => school.Key), summary = pattern.Summary(language) });
+        }
 
         foreach (var theme in Enum.GetValues<PatternTheme>())
         {

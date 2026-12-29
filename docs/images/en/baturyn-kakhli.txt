@@ -14,7 +14,7 @@ Lightness adjusted for visibility #2b8f9c → #3395a2.
 Traditional palette · Green glaze or bare clay. Dearer tiles and rosettes were white, yellow, green, turquoise and blue. The light and dark greens here show how glaze lies on relief.
 Colour check in five views passed. Minimum contrast 3.98∶1, minimum OKLab distance 0.082.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school baturyn-kakhli --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

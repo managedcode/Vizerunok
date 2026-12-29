@@ -13,7 +13,7 @@ On #17254f, the main colours are #f6ecd3 and #c8303a, with #eab33a for accents a
 Traditional palette · Blue, red, white and green were the usual colours. The motley rug also has yellow, orange, violet and black. We kept five colours and chose the shades ourselves.
 Colour check in five views passed. Minimum contrast 11.95∶1, minimum OKLab distance 0.139.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school kots --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

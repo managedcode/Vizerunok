@@ -10,13 +10,17 @@
 
 ## How a name becomes a pattern
 
-We designed the 33 rosettes in `Letters` for Vizerunok. Each number gives the letter’s position in the Ukrainian alphabet. Start at the top left below the border. Read the straight rows from left to right and from top to bottom. A short name repeats along a row. On a square, a longer name runs across four to seven diamonds. The staggered rows repeat whole lines starting halfway down the text. A cross inside the name marks a space or hyphen. Crosses after the name fill empty diamonds.
+The 33 rosettes in `Letters` form a modern alphabet designed for Vizerunok. Latin spellings are read by sound, starting with the longest groups. Accents and apostrophes add no signs. A digit contributes its value plus one, a separator zero. Without letters or digits the generator derives three signs from the text.
 
-Join two names with `+` or `&`. Start the first name on row one and the second on row two. Read every other row for each name. Both use the same line width and each takes as many lines as it needs.
+Add the Ukrainian alphabet positions of all the letters, multiply the sum by four and divide by 15 — remainders 0–2, 3–5, 6–9, 10–12 and 13–14 give one, two, three, four and five ornaments respectively.
 
 The [name list and sources](../src/ManagedCode.Vizerunok/names.json) link spellings to places through published records. Ukrainian spellings and their Ukrainian variants take priority. If names share a Latin spelling, the entry that lists it first in `en` wins. File order breaks ties. Repeating a spelling in one entry has no effect.
 
-The border comes from the first listed region with historical designs in the catalogue. When no such region is available, including for names listed under `everywhere`, try each letter of the name in order until one starts a Ukrainian design title. If none matches, use all historical designs. Add the sign numbers of the first name, then count that far around the eligible designs in key order. Count the same way through the border motifs. Crosses add nothing to the sum.
+The first word chooses the lead from the first listed region with historical ornaments. Without a regional match, including for `everywhere`, the first eligible letter leads. A letter matches the start of any word of three or more letters in the Ukrainian title. Keep each distinct letter in order of first appearance. In a full name, the surname goes next, then the first name, and so on. Two names joined with `+` or `&` take the same turns. Return to the start as needed, skipping schools already used. When no letters match, draw from the remaining historical catalogue.
+
+For reproducible choices, sort eligible keys in ordinal order. Each part has its own index, the sum of its sign numbers plus each number multiplied by its position starting at one. Ignore separators when counting positions. For a regional lead add twice the length of the first word. For a letter add 33 times its zero-based position and the number of completed rounds. Take the remainder modulo the number of available choices, counting from zero. For partners of a single word, allow at least twelve slots so a common letter with few matches does not dominate. On an empty slot try the next letter. If a whole pass is empty, repeat without the extra slots.
+
+With one school, start at the top left below the border. Follow the straight rows from left to right and top to bottom. A short name repeats. A cross marks a space, hyphen or empty diamond. For two names joined with `+` or `&`, read alternate rows. In a mix, read the signs above or below the broad central band. A gap separates the names. The ordered partners form pairs of bands from the signs to the outer edges. A nonzero `Variation` changes drawing choices after school selection.
 
 <a id="interpretation"></a>
 

@@ -14,7 +14,7 @@ On #8894a1, the main colours are #ffffff and #f0e0b4, with #36424f for accents a
 Traditional palette · White linen or unbleached hemp thread, sometimes bluish grey. The raised pattern changes with the light.
 Colour check in five views passed. Minimum contrast 3.03∶1, minimum OKLab distance 0.091.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school yakovenkove --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

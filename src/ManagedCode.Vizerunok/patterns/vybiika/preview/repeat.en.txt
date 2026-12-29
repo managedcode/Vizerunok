@@ -16,7 +16,7 @@ On #f6e8cd, the main colours are #143676 and #143676, with #f6e8cd for accents a
 Traditional palette · Dark blue or black paint on linen, sometimes both.
 Colour check in five views passed. Minimum contrast 8.64∶1, minimum OKLab distance 0.580.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school vybiika --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

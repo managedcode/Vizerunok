@@ -15,7 +15,7 @@ On #fffaf4, the main colours are #ac1b2f and #163971, with #ac1b2f for accents a
 Traditional palette · Blue and red on light cloth.
 Colour check in five views passed. Minimum contrast 5.86∶1, minimum OKLab distance 0.110.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school rudivka --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

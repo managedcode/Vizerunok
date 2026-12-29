@@ -16,7 +16,7 @@ On #f4ead0, the main colours are #7a2f1d and #2f7d52, with #e3b03a for accents a
 Traditional palette · Green, yellow and brown on white. Green glaze often ran down in the kiln.
 Colour check in five views passed. Minimum contrast 7.16∶1, minimum OKLab distance 0.117.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school kosiv-heart-tiles --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

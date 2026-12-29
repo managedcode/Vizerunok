@@ -33,6 +33,10 @@
     "uk": "Золотоніські рушники з червоним деревом",
     "sources": ["item"]
   },
+  "short": {
+    "en": "red trees of Zolotonosha towels",
+    "uk": "червоні дерева золотоніських рушників"
+  },
   "label": {
     "en": "Zolotonosha",
     "uk": "Золотоноша",

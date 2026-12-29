@@ -13,7 +13,7 @@ On #eef0dc, the main colours are #1f7550 and #7e3220, with #dda42e for accents a
 Traditional palette · Green, yellow and brown on white. Green glaze often ran down in the kiln.
 Colour check in five views passed. Minimum contrast 4.54∶1, minimum OKLab distance 0.168.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school kosiv-heart-tiles --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

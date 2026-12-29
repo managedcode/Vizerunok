@@ -14,7 +14,7 @@
 Традиційні барви · Зелений, жовтий і коричневий на білому. Зелена полива в печі часто стікала патьоками.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 7,16∶1, найменша відстань в OKLab — 0,117.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.8.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
 vizerunok generate --school kosiv-heart-tiles --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

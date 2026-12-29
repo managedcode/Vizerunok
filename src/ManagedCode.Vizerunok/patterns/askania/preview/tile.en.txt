@@ -16,7 +16,7 @@ On #e5b857, the main colours are #a81f1c and #3c7683, with #fffaf0 for accents a
 Designer’s palette · Red flowers, blue-grey leaves and white grass come from the plants. The ochre ground and dark blue are our choice.
 Colour check in five views passed. Minimum contrast 3.52∶1, minimum OKLab distance 0.083.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school askania --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

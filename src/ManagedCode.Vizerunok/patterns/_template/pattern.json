@@ -7,6 +7,10 @@
     "uk": "Волинська вишивка",
     "sources": ["s1"]
   },
+  "short": {
+    "en": "Volyn embroidery",
+    "uk": "волинська вишивка"
+  },
   "label": {
     "uk": "Волинь",
     "en": "Volyn",

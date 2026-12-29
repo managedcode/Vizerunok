@@ -17,7 +17,7 @@ Lightness adjusted for visibility #fff6dd → #fffdf7.
 Traditional palette · Threads of up to seven colours cross on linen. Farther from the Dnipro the crosses are black, or black and red. The cloth was dyed with beetroot, elderberry and nightshade.
 Colour check in five views passed. Minimum contrast 8.43∶1, minimum OKLab distance 0.087.
 
-To draw this again, use Vizerunok 0.8.0.
+To draw this again, use Vizerunok 0.9.0.
 vizerunok generate --school kniahynia --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -27,6 +27,10 @@
     "uk": "Килими з трояндами з Одещини",
     "sources": ["vypasne", "levadivka"]
   },
+  "short": {
+    "en": "rose carpets of the Odesa region",
+    "uk": "килими з трояндами з Одещини"
+  },
   "label": {
     "en": "Odesa carpets",
     "uk": "Килими Одещини",
