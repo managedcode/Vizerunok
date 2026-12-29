@@ -98,6 +98,7 @@ internal sealed partial class Edition(string root, string data, string url, Patt
             var motifs = Motifs(entry, label, inks);
             Write($"schools/{key}.svg", motifs[0].Svg);
             Write($"schools/{key}.txt", motifs[0].Text);
+            File.WriteAllBytes(Path.Combine(root, Prefix, $"schools/{key}.png"), ShareCard.Thumbnail(motifs[0].Svg, 200));
             var path = $"pictures/{key}/";
             for (var i = 0; i < motifs.Length; i++)
             {

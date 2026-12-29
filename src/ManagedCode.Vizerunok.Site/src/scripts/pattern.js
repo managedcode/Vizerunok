@@ -1,6 +1,6 @@
 /** What a pattern is made of when nobody has chosen anything. */
 export const defaults = { style: "abstract", shape: "cover", figure: "any", roundness: 0, calm: 0, theme: "traditional", color: "", harmony: "", ground: "",
-  scheme: "", grid: null, variety: null, arrangement: "", mix: "one", subject: "any", invent: null, variation: 0 };
+  scheme: "", grid: null, variety: null, arrangement: "", mix: "one", subject: "any", invent: null, variation: 0, size: 1 };
 
 export const choices = { mix: ["one", "blend", "free"], subject: ["any", "geometric", "plants", "animals", "things"] };
 

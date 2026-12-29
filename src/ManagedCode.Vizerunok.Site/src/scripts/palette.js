@@ -99,7 +99,7 @@ export function palettePicker(call, uk, change) {
 
   const mix = latest(async primary => {
     const best = await choose(primary, radio("count"), radio("mood"));
-    if (!best || panel.hidden) return;
+    if (!best || $("generate").hidden) return;
     inks = best.inks;
     stripes($("own-inks"), inks);
     $("adjustment").textContent = best.caption;
@@ -115,13 +115,11 @@ export function palettePicker(call, uk, change) {
 
   function tab(custom) {
     $("custom").setAttribute("aria-pressed", custom);
-    $("named").setAttribute("aria-pressed", !custom);
+    $("custom").setAttribute("aria-expanded", custom);
     $("generate").hidden = !custom;
-    $("themes").hidden = custom;
   }
-  $("custom").onclick = () => { tab(true); apply(); };
-  $("named").onclick = () => tab(false);
-  panel.addEventListener("open", () => {
+  $("custom").onclick = () => { if ($("generate").hidden) { tab(true); apply(); } else tab(false); };
+  function sync() {
     if (current?.color) {
       colour = fromHex(current.color);
       hex.value = current.color;
@@ -131,9 +129,9 @@ export function palettePicker(call, uk, change) {
       if (inks) stripes($("own-inks"), inks);
     }
     tab(!!current?.color);
-  });
+  }
   for (const button of buttons) {
-    button.onclick = () => { inks = null; change({ theme: button.value, color: "", harmony: "", ground: "" }); };
+    button.onclick = () => { inks = null; tab(false); change({ theme: button.value, color: "", harmony: "", ground: "" }); };
   }
 
   function drag(event) {
@@ -175,22 +173,19 @@ export function palettePicker(call, uk, change) {
       const active = !options.color && options.theme === button.value;
       button.setAttribute("aria-pressed", active);
       if (active) {
-        $("palette-name").textContent = button.textContent.trim();
-        stripes($("colors-row"), own);
+        $("palette-name").textContent = button.title;
       }
     }
-    if (options.color) {
-      $("palette-name").textContent = options.color;
-      stripes($("colors-row"), inks || [options.color]);
-    }
+    if (options.color) $("palette-name").textContent = options.color;
   }
 
   turn();
-  return { update, restore: async options => {
+  return { update, close: () => { inks = null; tab(false); }, restore: async options => {
     current = options;
     inks = null;
-    if (!options.harmony) return;
+    if (!options.harmony) return sync();
     const best = await choose(options.color, options.harmony, options.ground);
     if (best) inks = best.inks; else options.harmony = options.ground = "";
+    sync();
   } };
 }

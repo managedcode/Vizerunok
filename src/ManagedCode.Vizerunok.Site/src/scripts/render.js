@@ -22,12 +22,30 @@ export function svgUrl(svg) {
   return URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
 }
 
+/** The same picture laid several times across and down. It stays one drawing, so the file hardly grows. */
+export function repeated(svg, times) {
+  if (times === 1) return svg;
+  const [, width, height] = svg.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/).map(Number);
+  const copies = Array.from({ length: times * times - 1 }, (_, i) => `<use href="#piece" x="${(i + 1) % times * width}" y="${Math.floor((i + 1) / times) * height}"/>`);
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width * times} ${height * times}">${svg.replace("<svg ", `<svg id="piece" width="${width}" height="${height}" `)}${copies.join("")}</svg>\n`;
+}
+
+/** Lays a finished picture the same way, without drawing it anew. */
+export function laid(unit, times) {
+  if (times === 1) return unit;
+  const canvas = Object.assign(document.createElement("canvas"), { width: unit.width * times, height: unit.height * times });
+  const context = canvas.getContext("2d");
+  for (let i = 0; i < times * times; i++) context.drawImage(unit, i % times * unit.width, Math.floor(i / times) * unit.height);
+  canvas.setAttribute("aria-label", unit.getAttribute("aria-label"));
+  return canvas;
+}
+
 /** A strip is eighteen times as long as it is high, so it always takes the longest canvas that every phone allows. */
-export async function render(svg, title, across = 2160) {
+export async function render(svg, title, across = 2160, times = 1) {
   const src = svgUrl(svg);
   try {
     const [, width, height] = svg.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/);
-    return surface(await picture(src, title), width / height, width / height > 6 ? 4096 : across);
+    return surface(await picture(src, title), width / height, Math.round((width / height > 6 ? 4096 : across) / times));
   } finally {
     URL.revokeObjectURL(src);
   }

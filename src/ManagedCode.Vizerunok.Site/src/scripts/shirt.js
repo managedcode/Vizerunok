@@ -484,10 +484,13 @@ export function mount(section, ui) {
     run();
   });
   section.addEventListener("change", sew);
-  document.addEventListener("pattern", sew);
+  // Far from the shirt nothing is sewn: the newest pattern waits until somebody comes.
+  let waiting = false;
+  document.addEventListener("pattern", () => { if (drawn && !visible) waiting = true; else sew(); });
   new ResizeObserver(fit).observe(canvas);
   new IntersectionObserver(entries => {
     visible = entries.at(-1).isIntersecting;
+    if (visible && waiting) { waiting = false; sew(); }
     // Out of sight the shirt steps back again.
     if (!visible && goal.zoom > 1) approach(1, [0, 0], [0, 0], true);
     run();

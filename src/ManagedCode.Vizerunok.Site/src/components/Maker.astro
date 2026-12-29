@@ -1,7 +1,5 @@
 ---
 import { edition, json } from "../lib/site.js";
-import Bench from "./Bench.astro";
-import Chances from "./Chances.astro";
 import Save from "./Save.astro";
 import ShareCard from "./ShareCard.astro";
 const { lang } = Astro.props;
@@ -23,10 +21,6 @@ const shapes = [
   ["strip", t("Strip", "Смуга"), "M2 11H26V17H2Z", t("A long band for a towel, a ribbon or a hem. Swipe the picture to see all of it.", "Довга смуга на рушник, стрічку чи край тканини. Гортай картинку вбік, щоб побачити всю.")],
   ["tile", t("Tile", "Плитка"), "M4 4H24V24H4ZM14 4V24M4 14H24", t("A piece for cloth, paper or a background: it repeats on all sides without seams. You download the piece in the frame.", "Шматок на тканину, папір чи тло: повторюється на всі боки без швів. Завантажиш той, що в рамці.")],
 ];
-const figure = { label: t("Figures in the pattern", "Фігури у візерунку") }, format = t("Format of the picture", "Формат картинки");
-const steps = [
-  ["choose", t("Mix", "Мікс"), "chosen-name", "ornaments"], ["palette", t("Colours", "Барви"), "palette-name", "palettes"], ["design", t("Layout", "Розклад"), "design-name", "designer"],
-];
 // Where the colours lie on the wheel: the picture of each harmony.
 const harmonies = [
   ["monochrome", t("One", "Один"), [0]], ["analogous", t("Two alike", "Два схожі"), [0, 30]], ["complementary", t("Two opposite", "Два навпроти"), [0, 180]],
@@ -34,16 +28,27 @@ const harmonies = [
 ];
 const spot = (angle: number) => ({ cx: 17 + 13 * Math.sin(angle * Math.PI / 180), cy: 17 - 13 * Math.cos(angle * Math.PI / 180) });
 const moods = [["light", t("Major", "Мажор")], ["dark", t("Minor", "Мінор")], ["primary", t("Loud", "Гучно")]];
-const usual = ["", t("As it is", "Як є")];
-const designs = [
-  ["scheme", t("How to build it", "Як його скласти"), [["letters", t("Bands with the signs of the name", "Смугами зі знаками імені")], ["repeat", t("Same motif in a grid", "Однакові в сітці")], ["bands", t("In bands, like a towel", "Смугами, як на рушнику")],
-    ["medallion", t("One large in the middle", "Один великий посередині")], ["radial", t("Rays from the middle", "Променями від середини")], ["axis", t("Like a tree, in two halves", "Деревом, на дві половини")]]],
-  ["grid", t("How many in a row", "Скільки в ряд"), ["1", "2", "3", "4", "6", "8"].map(n => [n, n])],
-  ["variety", t("How many different motifs", "Скільки різних мотивів"), [["1", t("one", "один")], ["2", t("two", "два")], ["3", t("three", "три")], ["4", t("four", "чотири")], ["5", t("five", "п’ять")]]],
-  ["arrangement", t("How to place them", "Як їх розкласти"), [["straight", t("Evenly", "Рівно")], ["checkerboard", t("Like a chessboard", "Шахівницею")], ["brick", t("Like bricks", "Цеглою")], ["mirror", t("Face to face", "Обличчям одне до одного")]]],
+// Simple drawings of the layouts: they are there at once and say more than small copies of the pattern.
+const cell = (x: number, y: number, s: number) => `M${x} ${y}h${s}v${s}h${-s}z`;
+const grid = (skip: (c: number, r: number) => boolean, shift = 0) => [0, 1, 2].flatMap(r => [0, 1, 2].filter(c => !skip(c, r)).map(c => cell(3 + c * 11 + (r % 2 ? shift : 0), 3 + r * 11, 8))).join("");
+const layouts = [
+  ["letters", t("By name", "Ім’ям"), "M3 3h30v5H3zM3 28h30v5H3zM3 14h30v8H3zM5 10.5h2M11 10.5h2M17 10.5h2M23 10.5h2M29 10.5h2M5 25.5h2M11 25.5h2M17 25.5h2M23 25.5h2M29 25.5h2"],
+  ["repeat", t("Grid", "Сіткою"), grid(() => false)],
+  ["checkerboard", t("Chess", "Шахами"), grid((c, r) => (c + r) % 2 === 1)],
+  ["brick", t("Bricks", "Цеглою"), "M3 3h13v8H3zM19 3h14v8H19zM3 14h6v8H3zM12 14h13v8H12zM28 14h5v8h-5zM3 25h13v8H3zM19 25h14v8H19z"],
+  ["bands", t("Towel", "Рушником"), "M3 3h30v4H3zM3 10h30v2H3zM3 15h30v6H3zM3 24h30v2H3zM3 29h30v4H3z"],
+  ["medallion", t("Centre", "В центрі"), "M9 9h18v18H9zM3 3h3v3H3zM30 3h3v3h-3zM3 30h3v3H3zM30 30h3v3h-3zM3 16h3v4H3zM30 16h3v4h-3zM16 3h4v3h-4zM16 30h4v3h-4z"],
+  ["radial", t("Cross", "Хрестом"), "M13 13h10v10H13zM13 3h10v7H13zM13 26h10v7H13zM3 13h7v10H3zM26 13h7v10h-7z"],
+  ["axis", t("Tree", "Деревом"), "M16 3h4v30h-4zM5 6h8v7H5zM23 6h8v7h-8zM3 16h10v7H3zM23 16h10v7H23zM7 26h6v7H7zM23 26h6v7h-6z"],
 ];
+const sizes = [1, 2, 3, 4].map(n => {
+  const step = 30 / n;
+  return [n, t(["Large", "Medium", "Small", "Tiny"][n - 1], ["Великий", "Середній", "Малий", "Дрібний"][n - 1]),
+    Array.from({ length: n * n }, (_, i) => cell(+(3 + (i % n) * step).toFixed(2), +(3 + Math.floor(i / n) * step).toFixed(2), +(step - (n > 1 ? 2 : 0)).toFixed(2))).join("")];
+});
+const lines = [["sharp", t("Sharp", "Чіткі")], ["round", t("Round", "Округлі")], ["natural", t("Stitches", "Стібки й мазки")]];
 ---
-<section class="maker" id="editor" data-way="name">
+<section class="maker" id="editor">
   <div class="maker-side">
     <div class="maker-top">
       <h1>{t("Ukrainian pattern generator", "Генератор візерунків")}</h1>
@@ -56,39 +61,21 @@ const designs = [
         data-error={t("Please try again.", "Спробуй ще раз.")} data-copied={t("Link copied", "Посилання скопійовано")}></p>
       <noscript>{t("Enable JavaScript to draw your name.", "Увімкни JavaScript, щоб намалювати візерунок імені.")}</noscript>
     </div>
-    <form id="settings" autocomplete="off">
-      <div class="ways" role="radiogroup" aria-label={t("How to make the pattern", "Як створити візерунок")}>
-        <label><input type="radio" name="way" value="name" checked><span>{t("Generate", "Згенерувати")}</span></label>
-        <label><input type="radio" name="way" value="hand"><span>{t("Customise", "Кастомізувати")}</span></label>
-      </div>
-      <p class="by-name" id="by-name"></p>
-      <div class="steps by-hand">{steps.map(([id, label, value, panel]) => (
-        <button type="button" id={id} class="step" aria-expanded="false" aria-controls={panel}>
-          {id === "choose" && <span id="chosen" class="face"></span>}
-          {id === "palette" && <span id="colors-row" class="face inks"></span>}
-          {id === "design" && <canvas id="design-face" class="face" width="144" height="144"></canvas>}
-          <span>{label}</span><b id={value}></b>
-        </button>
-      ))}</div>
-      <button type="button" id="remix" class="remix quiet by-hand"><i aria-hidden="true">↻</i> {t("Same ornaments, another pattern", "Ті самі орнаменти, інший візерунок")}</button>
-      <Bench {lang} id="ornaments" title={t("Your mix", "Твій мікс")}>
-        <div class="medley">
-          <div id="mix-slots" class="mix-slots" data-add={t("Add an ornament", "Додати орнамент")} data-lead={t("Make it the main one", "Зробити головним")} data-remove={t("Remove", "Прибрати")}></div>
-          <div id="mix-tools" class="mix-tools"></div>
-          <p id="mix-hint" aria-live="polite" data-add={t("Pick another one below. The first ornament is the main one and gives the colours.", "Обери ще один нижче. Перший орнамент головний, він дає барви.")}
-            data-replace={t("Now pick what to put in its place.", "Тепер обери, що поставити на його місце.")} data-full={t("Five is the limit. Tap one of them to replace it.", "П’ять — це межа. Торкнись одного з них, щоб замінити.")}></p>
+    <div class="turns">
+      <button type="button" id="remix"><i aria-hidden="true">↻</i> {t("Another version", "Інший варіант")}</button>
+      <button type="button" id="reset" hidden>{t("As the name made it", "Як було з іменем")}</button>
+    </div>
+    <form id="settings" class="panel" autocomplete="off">
+      <section>
+        <h2>{t("Ornaments", "Орнаменти")} <small>{t("the first gives the colours", "перший дає барви")}</small></h2>
+        <div id="mix-slots" class="mix-slots" data-add={t("Add an ornament", "Додати орнамент")} data-change={t("Change", "Замінити")} data-remove={t("Remove", "Прибрати")}></div>
+      </section>
+      <section id="palettes">
+        <h2>{t("Colours", "Барви")} <small id="palette-name"></small></h2>
+        <div class="paints">
+          <div id="themes">{themes.map(p => <button type="button" value={p.key} title={p.name} aria-label={p.name} aria-pressed={String(p.key === "traditional")} data-inks={p.inks.join(" ")}><span class="inks"></span></button>)}</div>
+          <button type="button" aria-pressed="false" aria-expanded="false" aria-controls="generate" id="custom"><i aria-hidden="true"></i>{t("My own colour", "Свій колір")}</button>
         </div>
-        <button type="button" id="auto" class="auto" aria-pressed="true"><b>{t("Let the name choose", "Нехай обере ім’я")}</b><span>{t("Bring back the mix that its letters chose", "Повернути мікс, який обрали його літери")}</span></button>
-        <Chances {lang} usual={["one", "any"]} />
-        <div id="picker" data-historical={t("Historical", "Історичні")} data-modern={t("Modern", "Сучасні")}></div>
-      </Bench>
-
-      <Bench {lang} id="palettes" title={t("Choose the colours", "Обери барви")}>
-        <div class="tabs">
-          <button type="button" aria-pressed="true" id="named">{t("Ready palettes", "Готові палітри")}</button>
-          <button type="button" aria-pressed="false" id="custom">{t("My own colour", "Мій колір")}</button>
-        </div>
-        <div id="themes">{themes.map(p => <button type="button" value={p.key} aria-pressed={String(p.key === "traditional")} data-inks={p.inks.join(" ")}><span class="inks"></span>{p.name}</button>)}</div>
         <div id="generate" hidden>
           <div class="wheel">
             <div class="disc"><canvas id="wheel" width="560" height="560"></canvas><i class="knob side" hidden></i><i class="knob side" hidden></i>
@@ -108,39 +95,47 @@ const designs = [
           </fieldset>
           <p id="adjustment" role="status"></p>
         </div>
-      </Bench>
-
-      <Bench {lang} id="designer" title={t("Lay it out", "Розклади мотиви")}>
-        {designs.map(([key, heading, items]) => (
-          <fieldset id={key} class="samples-row"><legend>{heading}</legend>
-            <div class:list={[{ chips: key === "grid" || key === "variety" }]}>
-              {[usual, ...items].map(([value, label]) => <label><input name={key} value={value} type="radio" checked={!value}><span>{!["grid", "variety"].includes(key) && <canvas width="240" height="240" aria-hidden="true"></canvas>}{label}</span></label>)}
-            </div></fieldset>
-        ))}
-        <div class="sliders">
-          <label><span>{t("Sharper", "Гостріше")}</span><span>{t("Rounder", "Округліше")}</span><input id="roundness" type="range" min="0" max="100" value="0"></label>
-          <label><span>{t("Simpler", "Простіше")}</span><span>{t("Richer", "Багатше")}</span><input id="richness" type="range" min="0" max="100" value="100"></label>
-        </div>
-        <div role="radiogroup" aria-label={figure.label} class="icons"><b aria-hidden="true">{figure.label}</b>
-          {figures.map(([key, title, path]) => <label><input type="radio" name="figure" value={key} checked={key === "any"}><span><svg viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg>{title}</span></label>)}
-        </div>
-        <label class="natural"><input type="checkbox" id="natural">{t("Show stitches and brush strokes", "Показати стібки й мазки")}</label>
-      </Bench>
-      <div class="pickers">
-        <div role="radiogroup" aria-label={format} class="icons"><b aria-hidden="true">{format}</b>
-          {shapes.map(([key, title, path, use]) => <label><input type="radio" name="shape" value={key} data-use={use} checked={key === "cover"}><span><svg viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg>{title}</span></label>)}
-        </div>
-        <p id="use" aria-live="polite">{shapes[0][3]}</p>
-      </div>
-      <fieldset id="actions" disabled>
-        <Save {lang} />
-        <button type="button" id="share-button" class="quiet">{t("Card to share", "Картка для друзів")}</button>
-        <button type="button" id="link" class="quiet">{t("Share a link", "Дати посилання")}</button>
+      </section>
+      <fieldset class="picks four"><legend>{t("Layout", "Розклад")}</legend>
+        {layouts.map(([key, label, path]) => <label><input type="radio" name="layout" value={key}><span><svg viewBox="0 0 36 36" aria-hidden="true"><path d={path}/></svg>{label}</span></label>)}
+      </fieldset>
+      <fieldset class="picks four"><legend>{t("Size of the pattern", "Розмір малюнка")}</legend>
+        {sizes.map(([key, label, path]) => <label><input type="radio" name="size" value={key} checked={key === 1}><span><svg viewBox="0 0 36 36" aria-hidden="true"><path d={path}/></svg>{label}</span></label>)}
+      </fieldset>
+      <fieldset class="picks four"><legend>{t("Figures", "Фігури")}</legend>
+        {figures.map(([key, label, path]) => <label><input type="radio" name="figure" value={key} checked={key === "any"}><span><svg class="line" viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg>{label}</span></label>)}
+      </fieldset>
+      <fieldset class="picks three"><legend>{t("Lines", "Лінії")}</legend>
+        {lines.map(([key, label]) => <label><input type="radio" name="lines" value={key} checked={key === "sharp"}><span>{label}</span></label>)}
       </fieldset>
     </form>
   </div>
+  <div class="maker-right">
   <div class="maker-view"><div id="result"><img src={home + "cover.svg"} alt={names[0]}></div></div>
+  <div class="maker-out">
+    <div role="radiogroup" aria-label={t("Format of the picture", "Формат картинки")} class="icons">
+      {shapes.map(([key, title, path, use]) => <label title={use}><input type="radio" name="shape" value={key} data-use={use} checked={key === "cover"}><span><svg viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg>{title}</span></label>)}
+    </div>
+    <p id="use" aria-live="polite">{shapes[0][3]}</p>
+    <fieldset id="actions" disabled>
+      <Save {lang} />
+      <button type="button" id="share-button" class="quiet">{t("Card to share", "Картка для друзів")}</button>
+      <button type="button" id="link" class="quiet">{t("Share a link", "Дати посилання")}</button>
+    </fieldset>
+    <p id="by-name"></p>
+  </div>
+  </div>
 
+  <dialog id="ornaments" class="shelves" aria-labelledby="ornaments-title">
+    <div class="shelves-top">
+      <h2 id="ornaments-title" tabindex="-1">{t("Choose an ornament", "Обери орнамент")}</h2>
+      <form method="dialog"><button class="share-close" aria-label={t("Close", "Закрити")}>×</button></form>
+      <input id="seek" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-label={t("Find an ornament", "Знайти орнамент")} placeholder={t("Petrykivka, carpet, rooster", "Петриківка, килим, півень")}>
+      <button type="button" id="lead" class="quiet">{t("Make the current one the main one", "Зробити теперішній головним")}</button>
+    </div>
+    <div id="picker"></div>
+    <p id="nothing" hidden>{t("Nothing found. Try a village, an oblast or a thing.", "Нічого не знайшли. Спробуй село, область або річ.")}</p>
+  </dialog>
   <ShareCard {lang} />
   <script is:inline id="names" type="application/json" set:html={json(names)} />
   <script is:inline define:vars={{ home }}>

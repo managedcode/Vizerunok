@@ -108,5 +108,20 @@ internal sealed class ShareCard : IDisposable
         });
     }
 
+    /// <summary>A small picture of a square drawing, quick to show by the hundred.</summary>
+    internal static byte[] Thumbnail(string svg, int size)
+    {
+        var picture = XElement.Parse(svg);
+        picture.SetAttributeValue("width", size);
+        picture.SetAttributeValue("height", size);
+        using var document = ResvgDocument.Parse(picture.ToString(SaveOptions.DisableFormatting));
+        var image = document.Render(size, size, ResvgPixelFormat.Rgba8888);
+        return PngWriter.Encode(image.Pixels, size, size, new PngWriteOptions
+        {
+            DiscardAlpha = true,
+            Quantize = new PngQuantizeOptions { MaxColors = 48, Dither = false },
+        });
+    }
+
     public void Dispose() => fonts.Dispose();
 }

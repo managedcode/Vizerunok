@@ -1,5 +1,5 @@
 const plain = text => text.toLowerCase().replace(/[’'ʼ`´]/g, "").replaceAll("ґ", "г").normalize("NFC");
-const split = text => plain(text).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+export const split = text => plain(text).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
 /** Endings change in Ukrainian, so a word is also compared without its last vowels: килим and килими, писанок and писанка. */
 function stems(word) {
   const stem = word.length < 4 ? word : word.replace(/(ими|ого|ому|ий|ій|ою|ею|ах|ів|[аеиіїоуюяйьyes])$/u, "");
