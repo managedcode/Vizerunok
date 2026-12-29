@@ -15,6 +15,9 @@
 
   <PropertyGroup Condition="'$(PublishAot)' == 'true' and '$(Configuration)' == 'Release' and '$(RuntimeIdentifier)' != ''">
     <OptimizationPreference>Size</OptimizationPreference>
+    <!-- Native AOT selects ld_classic with Xcode 16. The current linker handles
+         the unaligned GSS descriptor in .NET 11's x64 security archive. -->
+    <UseLdClassicXCodeLinker Condition="'$(RuntimeIdentifier)' == 'osx-x64'">false</UseLdClassicXCodeLinker>
     <StripSymbols>true</StripSymbols>
     <CopyOutputSymbolsToPublishDirectory>false</CopyOutputSymbolsToPublishDirectory>
     <StackTraceSupport>false</StackTraceSupport>
