@@ -5,10 +5,10 @@
 @font-face{font-family:"Fixel Text";src:url(../fonts/FixelText-SemiBold.woff2) format("woff2");font-weight:600 900;font-display:swap}
 
 :root {
-  --ink:#15100e; --muted:#5f5f5f; --soft:var(--field-pale); --line:#e0e0e0;
+  --ink:#15100e; --muted:#5f5f5f; --soft:var(--sky); --line:#c6dff5;
   /* Black words on white, sky blue buttons. The map and every pattern lie on white, because a coloured ground shifts
      the colours beside it. Yellow is under the shirt and on the download, red is the thread of the logo and of the links. */
-  --field:#ffd93b; --field-pale:#f4f4f4; --field-ink:#4d3f14; --red:#e3001f; --yellow:#ffd21f; --blue:#0a74d1; --blue-deep:#075aa6; --edge:#15100e33;
+  --field:#ffd93b; --sky:#e2f0fc; --sun:#fff3c2; --field-ink:#4d3f14; --red:#e3001f; --yellow:#ffd21f; --blue:#0a74d1; --blue-deep:#075aa6; --edge:#15100e33;
   /* Every distance on the page is a step of 8 */
   --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:56px; --s6:88px;
   --t2:clamp(17px,1.4vw,21px); --t3:clamp(22px,1.9vw,30px); --t4:clamp(28px,2.8vw,41px); --t5:clamp(34px,4vw,64px);
@@ -777,7 +777,7 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
 @media (width < 350px) { .picks span { font-size:11.5px } }
 /* The field under the white shirt. Inside it the quiet tiles are white and the red is darker, so both stay clear. */
 #shirt,.worn-shirt { background:var(--field); --soft:white; --line:#e0b81f; --muted:var(--field-ink); --red:#c2001a }
-.swatch,dialog { --soft:var(--field-pale); --line:#e0e0e0; --muted:#5f5f5f; --red:#e3001f }
+.swatch,dialog { --soft:var(--sky); --line:#c6dff5; --muted:#5f5f5f; --red:#e3001f }
 :is(.maker,.studio) .switch input:checked+span { background:var(--blue) }
 .maker #themes .inks { box-shadow:0 0 0 1px #15100e2e }
 @media (hover:hover) { .maker #themes button:hover .inks { box-shadow:0 0 0 3px white,0 0 0 5px var(--line) } }
@@ -794,6 +794,9 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
 /* The site ends as a towel does, with a woven border: here the Kharkiv kots carpet */
 footer { position:relative; border-top:0; padding-top:calc(48px + var(--s4)) }
 footer::before { content:""; position:absolute; inset:0 0 auto; height:48px; background:url(/patterns/kots.svg) 50% 0/96px repeat-x }
+
+/* No grey: the quiet grounds are pastel blue and pastel yellow in turn */
+.panel>.picks:nth-of-type(odd),#custom,.regions a:nth-child(even),.take>:nth-child(even),.tabs label:nth-child(even),.tabs>button:nth-child(even),.chips label:nth-child(even),.choice label:nth-of-type(even),.rules { --soft:var(--sun) }
 
 /* Soft corners in one place */
 .card .cloth,#picker img,.choice span,#hex,.motifs img,#visions img,.library .to img { border-radius:var(--r1) }
