@@ -1,5 +1,5 @@
 const $ = id => document.getElementById(id);
-const ink = "#1b2a5e";
+const ink = "#15100e";
 const star = new Path2D("M0 0V4.3L-4.3 10.2V4.3ZM0 0V-4.3L-4.3-10.2V-4.3ZM0 0V4.3L4.3 10.2V4.3ZM0 0V-4.3L4.3-10.2V-4.3ZM0 0L-4.3 4.3H-10.2L-4.3 0ZM0 0L-4.3-4.3H-10.2L-4.3 0ZM0 0L4.3 4.3H10.2L4.3 0ZM0 0L4.3-4.3H10.2L4.3 0Z");
 const sizes = { wide: [1200, 630], post: [1080, 1350], story: [1080, 1920] };
 
@@ -69,7 +69,7 @@ export function shareCards() {
     ctx.save();
     ctx.translate(x + size / 2, h - edge - foot * .35);
     ctx.scale(size / 21, size / 21);
-    ctx.fillStyle = "#d6243a";
+    ctx.fillStyle = "#e3001f";
     ctx.fill(star);
     ctx.restore();
     text("vizerunok.managed-code.com", x + size + foot * .45, h - edge, measure - size - foot * .45, foot, true);
