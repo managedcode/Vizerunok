@@ -5,10 +5,10 @@
 @font-face{font-family:"Fixel Text";src:url(../fonts/FixelText-SemiBold.woff2) format("woff2");font-weight:600 900;font-display:swap}
 
 :root {
-  --ink:#15100e; --muted:#5f5f5f; --soft:var(--field-pale); --line:#cfe0f0;
+  --ink:#15100e; --muted:#5f5f5f; --soft:var(--field-pale); --line:#ecdca0;
   /* The map and every pattern lie on white, because a coloured ground shifts the colours beside it.
-     The sky is for the shirt, which is white itself, and yellow for the details. */
-  --field:#d2e7fb; --field-pale:#eaf3fc; --field-ink:#33475c; --red:#e3001f; --yellow:#ffd21f;
+     The rest is yellow and blue, as the flag: yellow for the grounds, blue for what is chosen or pressed. */
+  --field:#ffd93b; --field-pale:#fff3c4; --field-ink:#4d3f14; --red:#e3001f; --yellow:#ffd21f; --blue:#0057b7; --edge:#15100e33;
   /* Every distance on the page is a step of 8 */
   --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:56px; --s6:88px;
   --t2:clamp(17px,1.4vw,21px); --t3:clamp(22px,1.9vw,30px); --t4:clamp(28px,2.8vw,41px); --t5:clamp(34px,4vw,64px);
@@ -21,8 +21,6 @@
 }
 /* On a computer the margin holds the round music button, so it never lies on the page */
 @media (width >= 1200px) { :root { --gut:max(88px,50vw - 740px) } }
-@view-transition { navigation:auto }
-::view-transition-group(*) { animation-duration:.32s }
 * { box-sizing:border-box; min-width:0 }
 [hidden] { display:none!important }
 html { scroll-behavior:smooth; scroll-padding-top:var(--bar) }
@@ -36,7 +34,7 @@ button,summary,label,input[type=range],input[type=checkbox] { cursor:pointer }
 button:disabled { cursor:default }
 img,canvas,svg { display:block; max-width:100% }
 :focus-visible { outline:3px solid var(--ink); outline-offset:3px }
-.skip { position:fixed; top:8px; left:8px; z-index:20; padding:16px var(--s3); color:white; background:var(--ink); border-radius:99px; translate:0 -80px }
+.skip { position:fixed; top:8px; left:8px; z-index:20; padding:16px var(--s3); color:white; background:var(--blue); border-radius:99px; translate:0 -80px }
 .skip:focus { translate:none }
 main:focus { outline:none }
 h1,h2,h3 { font-family:var(--display); font-weight:900; letter-spacing:-.035em; line-height:.95; text-wrap:balance }
@@ -44,17 +42,14 @@ h2 { font-size:var(--t4) }
 h3 { font-size:var(--t2); line-height:1.05 }
 p { text-wrap:pretty }
 .wrap { padding-inline:var(--gut) }
-.solid,.quiet { display:inline-flex; align-items:center; justify-content:center; gap:.5em; min-height:56px; padding:0 var(--s4); font:700 17px/1 var(--display); letter-spacing:-.01em; text-decoration:none; color:white; background:var(--ink); border-radius:99px; transition:background .3s,color .3s,opacity .3s }
-@media (hover:hover) { .solid:hover { background:var(--red) } }
+.solid,.quiet { display:inline-flex; align-items:center; justify-content:center; gap:.5em; min-height:56px; padding:0 var(--s4); font:700 17px/1 var(--display); letter-spacing:-.01em; text-decoration:none; color:white; background:var(--blue); border-radius:99px; transition:background .3s,color .3s,opacity .3s }
+@media (hover:hover) { .solid:hover { background:var(--ink) } }
 .quiet { color:var(--ink); background:white; box-shadow:inset 0 0 0 2px var(--ink) }
-@media (hover:hover) { .quiet:hover { color:white; background:var(--ink) } }
+@media (hover:hover) { .quiet:hover { color:white; background:var(--blue) } }
 .solid:disabled,.quiet:disabled { opacity:.4 }
 
 /* One header for every page: the same height, the same links, always at the top */
-header { position:sticky; top:0; z-index:10; display:flex; align-items:center; justify-content:space-between; gap:var(--s3); height:var(--bar); padding-inline:var(--gut); background:repeating-linear-gradient(90deg,#ffffffcc 0,#ffffffa6 50%,#ffffffcc 100%) 0 0/16px 100%; -webkit-backdrop-filter:blur(8px) saturate(1.8); backdrop-filter:blur(8px) saturate(1.8); box-shadow:inset 0 -1px 0 #ffffffb0,0 1px 0 #15100e1a,0 13px 34px -13px #15100e2e; view-transition-name:header }
-/* The ribs bend what is under them where the browser can do it */
-@media (hover:hover) and (width >= 760px) { .lenses header { backdrop-filter:url(#reeds) saturate(1.6) } }
-.lens { position:absolute }
+header { position:sticky; top:0; z-index:10; display:flex; align-items:center; justify-content:space-between; gap:var(--s3); height:var(--bar); padding-inline:var(--gut); background:#ffffffc7; -webkit-backdrop-filter:blur(20px) saturate(1.6); backdrop-filter:blur(20px) saturate(1.6); box-shadow:inset 0 -1px 0 #ffffffb0,0 1px 0 #15100e1a,0 8px 24px #15100e14 }
 .brand { display:inline-flex; align-items:center; gap:8px; min-height:48px; font:900 27px/1 var(--display); letter-spacing:-.045em; text-decoration:none }
 .brand svg { width:32px; fill:var(--red); transition:rotate .6s var(--ease) }
 @media (hover:hover) { .brand:hover svg { rotate:90deg } }
@@ -117,8 +112,8 @@ footer .wordmark { font:900 27px/1 var(--display); letter-spacing:-.045em; margi
 .swatch .oblast b { font:700 17px/1.2 var(--display) }
 .swatch .oblast i { color:var(--red); font-style:normal }
 .shelf-of { display:flex; flex-wrap:wrap; gap:8px; margin:8px -48px 0 0 }
-.shelf-of button { width:40px; height:40px; border-radius:8px; background:center/cover; transition:transform .2s }
-@media (hover:hover) { .shelf-of button:hover { transform:scale(1.12) } }
+.shelf-of button { width:40px; height:40px; border-radius:8px; background:center/cover }
+@media (hover:hover) { .shelf-of button:hover { box-shadow:0 0 0 2px white,0 0 0 4px var(--ink) } }
 .shelf-of [aria-pressed="true"] { box-shadow:0 0 0 2px white,0 0 0 5px var(--ink) }
 .swatch .cloth { height:120px; border-radius:var(--r1); background:center/120px }
 @media (height < 760px) { .swatch .cloth { height:56px } .swatch .kind { margin:16px 8px } .swatch .text { padding-top:var(--s2) } .swatch .row { margin-top:8px } }
@@ -130,8 +125,8 @@ footer .wordmark { font:900 27px/1 var(--display); letter-spacing:-.045em; margi
 .swatch .row p { font-size:13px; line-height:1.3 }
 .swatch small { margin-bottom:8px }
 .swatch h3+p { margin-top:8px }
-.swatch .go { display:flex; align-items:center; justify-content:space-between; min-height:48px; margin-top:var(--s2); padding:0 var(--s3); color:white; background:var(--ink); font:700 15px/1 var(--display); text-decoration:none; transition:background .3s }
-@media (hover:hover) { .swatch .go:hover { background:var(--red) } }
+.swatch .go { display:flex; align-items:center; justify-content:space-between; min-height:48px; margin-top:var(--s2); padding:0 var(--s3); color:white; background:var(--blue); font:700 15px/1 var(--display); text-decoration:none; transition:background .3s }
+@media (hover:hover) { .swatch .go:hover { background:var(--ink) } }
 .swatch .close { display:none; place-items:center; position:absolute; top:8px; right:8px; width:48px; height:48px; background:white; font:700 26px/1 var(--display) }
 .swatch.pinned .close { display:grid }
 
@@ -166,9 +161,9 @@ input[type=range]::-moz-range-thumb { width:16px; height:16px; background:var(--
 .turns button { flex:1 1 200px; min-height:56px; padding:0 var(--s2); font:700 17px/1 var(--display); border-radius:99px; transition:background .2s,color .2s,scale .15s }
 .turns button:active { scale:.97 }
 .turns i { font-style:normal }
-#remix { color:white; background:var(--ink) }
+#remix { color:white; background:var(--blue) }
 #reset { box-shadow:inset 0 0 0 2px var(--ink) }
-@media (hover:hover) { .turns button:hover { color:white; background:var(--red); box-shadow:none } }
+@media (hover:hover) { .turns button:hover { color:white; background:var(--ink); box-shadow:none } }
 .panel { grid-area:panel; display:grid; gap:32px; align-content:start; margin-top:8px }
 .panel :focus-visible { outline-color:var(--ink) }
 .panel :is(h2,legend) { margin:0 0 16px; padding:0; font:700 17px/1.1 var(--display); letter-spacing:-.01em }
@@ -182,7 +177,7 @@ input[type=range]::-moz-range-thumb { width:16px; height:16px; background:var(--
 .picks svg { width:40px; height:40px; fill:currentColor }
 .picks svg.line { width:32px; height:32px; margin:2px 0; fill:none; stroke:currentColor; stroke-width:2.4 }
 @media (hover:hover) { .picks label:hover input:not(:checked,:disabled)+span { background:var(--line) } }
-.picks input:checked+span { color:white; background:var(--ink) }
+.picks input:checked+span { color:white; background:var(--blue) }
 .picks input:active+span { scale:.95 }
 .picks input:focus-visible+span { outline:3px solid var(--ink); outline-offset:3px }
 .picks label:has(:disabled) { display:none }
@@ -199,7 +194,7 @@ input[type=range]::-moz-range-thumb { width:16px; height:16px; background:var(--
 .icons span { display:flex; align-items:center; justify-content:center; gap:8px; height:48px; font:600 13px/1.1 var(--text); border-radius:16px; transition:background .3s,color .3s }
 .icons svg { width:24px; fill:none; stroke:currentColor; stroke-width:2.4 }
 @media (hover:hover) { .icons label:hover span { background:var(--line) } }
-.icons input:checked+span { color:white; background:var(--ink) }
+.icons input:checked+span { color:white; background:var(--blue) }
 .icons input:focus-visible+span { outline:3px solid var(--ink); outline-offset:2px }
 #tiling { display:flex; align-items:center; gap:8px; min-height:48px; font-weight:600; font-size:15px }
 input[type=checkbox] { width:24px; height:24px; accent-color:var(--ink) }
@@ -238,7 +233,7 @@ input[type=checkbox] { width:24px; height:24px; accent-color:var(--ink) }
 .switch input { position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer }
 .switch :is(span,a) { display:grid; place-items:center; min-height:48px; padding:0 var(--s2); font:700 15px/1 var(--display); letter-spacing:-.01em; text-decoration:none; border-radius:16px; transition:background .3s,color .3s }
 @media (hover:hover) { .switch :is(label:hover span,a:hover) { background:white } }
-.switch input:checked+span { color:white; background:var(--ink) }
+.switch input:checked+span { color:white; background:var(--blue) }
 .switch input:focus-visible+span { outline:3px solid var(--ink); outline-offset:3px }
 .studio .field { max-width:600px; scroll-margin-top:calc(var(--bar) + 24px) }
 .studio #name { font-size:clamp(28px,2.6vw,36px) }
@@ -252,7 +247,7 @@ input[type=checkbox] { width:24px; height:24px; accent-color:var(--ink) }
 .chips input { position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer }
 .chips span { display:grid; place-items:center; min-height:48px; padding:0 var(--s2); background:var(--soft); border-radius:99px; font:600 15px/1 var(--text); transition:background .3s,color .3s }
 @media (hover:hover) { .chips label:hover span { background:var(--line) } }
-.chips input:checked+span { color:white; background:var(--ink) }
+.chips input:checked+span { color:white; background:var(--blue) }
 .chips input:focus-visible+span { outline:3px solid var(--ink); outline-offset:3px }
 #cloth>* { width:100%; height:auto; aspect-ratio:1; border-radius:var(--r1); box-shadow:0 0 0 1px var(--line) }
 .summary { max-width:600px; font:600 20px/1.35 var(--text) }
@@ -262,7 +257,7 @@ input[type=checkbox] { width:24px; height:24px; accent-color:var(--ink) }
 .save { grid-column:1/-1; display:grid; grid-template-columns:auto 1fr 1fr 1.5fr; align-items:center; gap:8px; padding:8px 8px 8px var(--s3); background:var(--yellow); border-radius:99px }
 .save b { padding-right:var(--s1); font:700 15px/1 var(--display); letter-spacing:-.01em }
 .save button { min-height:48px; padding:0 8px; color:var(--ink); background:white; border-radius:99px; font:700 15px/1 var(--display); transition:background .3s,color .3s }
-@media (hover:hover) { .save button:hover { color:white; background:var(--ink) } }
+@media (hover:hover) { .save button:hover { color:white; background:var(--blue) } }
 .why p { max-width:36em; font-size:15px }
 .why p+p { margin-top:var(--s1) }
 .deeds .quiet { min-height:56px; padding:0 var(--s2); font-size:15px }
@@ -293,9 +288,9 @@ dialog[open]::backdrop { opacity:1 }
 :lang(en) .mix-slots span { -webkit-hyphens:auto; hyphens:auto; hyphenate-limit-chars:9 3 3 }
 .mix-slots img { width:100%; height:auto; aspect-ratio:1; margin-bottom:8px; border-radius:var(--r1); transition:box-shadow .15s }
 @media (hover:hover) { .mix-slots button:hover img { box-shadow:0 0 0 2px white,0 0 0 5px var(--ink) } }
-.mix-slots .drop { position:absolute; top:-8px; right:-8px; display:grid; place-items:center; width:32px; height:32px; color:white; background:var(--ink); border:2px solid white; border-radius:50%; font:700 17px/1 var(--display) }
+.mix-slots .drop { position:absolute; top:-8px; right:-8px; display:grid; place-items:center; width:32px; height:32px; color:white; background:var(--blue); border:2px solid white; border-radius:50%; font:700 17px/1 var(--display) }
 .mix-slots .drop::after { content:""; position:absolute; inset:-8px }
-@media (hover:hover) { .mix-slots .drop:hover { background:var(--red) } }
+@media (hover:hover) { .mix-slots .drop:hover { background:var(--ink) } }
 .mix-slots .add { display:grid; place-items:center; aspect-ratio:1; color:var(--ink); background:var(--soft); border-radius:var(--r1); font:500 32px/1 var(--display); transition:background .15s }
 @media (hover:hover) { .mix-slots .add:hover { background:var(--line) } }
 /* The window with all the ornaments */
@@ -315,7 +310,7 @@ dialog.shelves { width:min(960px,calc(100vw - 32px)); height:calc(100dvh - 56px)
 .tabs { display:flex; margin:var(--s2) 0 var(--s3) }
 .tabs>button,.tabs label span { display:grid; place-items:center; min-height:48px; padding:0 var(--s3); font:700 17px/1 var(--display); background:var(--soft); transition:background .3s,color .3s }
 @media (hover:hover) { .tabs>button:hover:not([aria-pressed=true]),.tabs label:hover input:not(:checked)+span { background:var(--line) } }
-.tabs>[aria-pressed=true],.tabs label input:checked+span { color:white; background:var(--ink) }
+.tabs>[aria-pressed=true],.tabs label input:checked+span { color:white; background:var(--blue) }
 .tabs label { position:relative }
 .tabs input { position:absolute; inset:0; opacity:0 }
 .tabs input:focus-visible+span,.tabs>button:focus-visible { outline:3px solid var(--yellow); outline-offset:-7px }
@@ -327,7 +322,7 @@ dialog h2:focus { outline:none }
 #themes [aria-pressed=true] .inks { box-shadow:0 0 0 3px white,0 0 0 6px var(--ink) }
 #custom { display:flex; align-items:center; gap:8px; min-height:48px; margin-top:16px; padding:0 var(--s2) 0 8px; background:var(--soft); border-radius:99px; font:600 15px/1 var(--text) }
 #custom i { width:32px; height:32px; border-radius:50%; background:conic-gradient(red,yellow,lime,cyan,blue,magenta,red) }
-#custom[aria-expanded=true] { color:white; background:var(--ink) }
+#custom[aria-expanded=true] { color:white; background:var(--blue) }
 #generate { margin-top:16px }
 .wheel { display:grid; grid-template-columns:170px 1fr; gap:var(--s3); align-items:center }
 .disc { position:relative; aspect-ratio:1; touch-action:none; cursor:grab }
@@ -357,12 +352,12 @@ legend { padding:0; margin:0 0 8px; font:700 17px/1.05 var(--display); letter-sp
 .choice .primary { background:conic-gradient(var(--red) 33%,var(--yellow) 0 66%,#1f6fc4 0); border-color:#0000 }
 .moods span { grid-template-columns:32px auto; align-items:center; align-content:center; justify-content:center; gap:8px; font-size:15px }
 @media (hover:hover) { .choice label:hover input:not(:checked)+span { background:var(--line) } }
-.choice input:checked+span { color:white; background:var(--ink) }
+.choice input:checked+span { color:white; background:var(--blue) }
 .choice input:focus-visible+span { outline:3px solid var(--ink); outline-offset:3px }
 .share { width:min(720px,calc(100vw - 32px)); max-height:calc(100dvh - 32px); padding:var(--s3) var(--s4) 0; overflow:auto }
 #card { box-shadow:0 0 0 1px var(--line); margin:1px auto var(--s3); max-height:52dvh; width:auto }
 #save-card { color:var(--ink); background:var(--yellow) }
-@media (hover:hover) { #save-card:hover { color:white; background:var(--ink) } }
+@media (hover:hover) { #save-card:hover { color:white; background:var(--blue) } }
 .share .bench-foot { position:sticky; bottom:0; margin-inline:calc(var(--s4)*-1) }
 
 /* The shirt */
@@ -372,7 +367,7 @@ legend { padding:0; margin:0 0 8px; font:700 17px/1.05 var(--display); letter-sp
 /* Two switches without words: the cut of the shirt, and white or black linen as day and night */
 .switches { display:flex; flex-wrap:wrap; align-items:center; gap:var(--s2); margin-top:var(--s4) }
 .cut { position:relative; display:flex; padding:8px; background:white; border-radius:99px }
-.cut::before { content:""; position:absolute; top:8px; left:8px; width:64px; height:48px; background:var(--ink); border-radius:99px; transition:translate .4s var(--ease) }
+.cut::before { content:""; position:absolute; top:8px; left:8px; width:64px; height:48px; background:var(--blue); border-radius:99px; transition:translate .4s var(--ease) }
 .cut:has([value=men]:checked)::before { translate:64px 0 }
 .cut label { position:relative; display:grid; place-items:center; width:64px; height:48px; border-radius:99px; cursor:pointer }
 .switches input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer }
@@ -383,7 +378,7 @@ legend { padding:0; margin:0 0 8px; font:700 17px/1.05 var(--display); letter-sp
 .linen-switch { position:relative; display:block; width:128px; height:64px; border-radius:99px; cursor:pointer }
 .linen-switch svg { display:block; width:100%; height:100%; overflow:visible }
 /* The sun rolls down behind the edge and comes up as the moon. Everything in the middle of the way happens out of sight. */
-.sky { fill:#8db4da; transition:fill .9s }
+.sky { fill:#3d8bd9; transition:fill .9s }
 .orb { transition:translate .95s cubic-bezier(.45,0,.55,1) }
 .arc { animation:sunrise .95s }
 .rays,.disc { fill:var(--yellow); transform-box:view-box; transform-origin:28px 28px }
@@ -419,7 +414,7 @@ legend { padding:0; margin:0 0 8px; font:700 17px/1.05 var(--display); letter-sp
 .zoom button { width:64px; height:48px; background:white; font:700 26px/1 var(--display); transition:background .3s,color .3s }
 .zoom button:first-child { border-radius:99px 0 0 99px }
 .zoom button:last-child { border-radius:0 99px 99px 0 }
-@media (hover:hover) { .zoom button:not(:disabled):hover { color:white; background:var(--ink) } }
+@media (hover:hover) { .zoom button:not(:disabled):hover { color:white; background:var(--blue) } }
 .zoom button:disabled { color:#b9b9b9; cursor:default }
 .fitting~canvas:active { cursor:grabbing }
 .worn { min-height:48px }
@@ -433,11 +428,11 @@ legend { padding:0; margin:0 0 8px; font:700 17px/1.05 var(--display); letter-sp
 .hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
 
 /* Music */
-#music { position:fixed; right:var(--s3); bottom:var(--s3); z-index:9; display:grid; place-items:center; width:56px; height:56px; color:white; background:var(--ink); border-radius:50%; transition:background .3s,translate .3s; view-transition-name:music }
+#music { position:fixed; right:var(--s3); bottom:var(--s3); z-index:9; display:grid; place-items:center; width:56px; height:56px; color:white; background:var(--blue); border-radius:50%; transition:background .3s,translate .3s }
 #music span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
 #music svg { width:40px; height:40px; fill:white; transform-origin:50% 60% }
-#music[aria-pressed=true] { background:var(--ink) }
-@media (hover:hover) { #music:hover { background:var(--red) } }
+#music[aria-pressed=true] { background:var(--blue) }
+@media (hover:hover) { #music:hover { background:var(--ink) } }
 #music[aria-pressed=true] svg { fill:var(--yellow); animation:sway 1.6s ease-in-out infinite alternate }
 @keyframes sway { from { rotate:-9deg } to { rotate:9deg } }
 
@@ -447,8 +442,8 @@ legend { padding:0; margin:0 0 8px; font:700 17px/1.05 var(--display); letter-sp
 #passport h2 { grid-row:1/6 }
 #passport .big { font:700 var(--t2)/1.25 var(--display); letter-spacing:-.015em }
 #traditions { display:flex; flex-wrap:wrap; gap:8px; margin-top:var(--s1) }
-#traditions a { display:inline-flex; align-items:center; min-height:48px; padding:0 var(--s3); color:white; background:var(--ink); font:700 17px/1.1 var(--display); text-decoration:none; transition:background .3s }
-@media (hover:hover) { #traditions a:hover { background:var(--ink) } }
+#traditions a { display:inline-flex; align-items:center; min-height:48px; padding:0 var(--s3); color:white; background:var(--blue); font:700 17px/1.1 var(--display); text-decoration:none; transition:background .3s }
+@media (hover:hover) { #traditions a:hover { background:var(--blue) } }
 summary { display:flex; align-items:center; gap:var(--s2); min-height:56px; font:700 20px/1.15 var(--display) }
 summary::before { content:"+"; font:900 27px/1 var(--display); width:24px }
 [open]>summary::before { content:"−" }
@@ -470,8 +465,7 @@ summary::-webkit-details-marker { display:none }
 .cards { display:grid; grid-template-columns:repeat(6,1fr); gap:var(--s4) var(--s3) }
 .card { display:grid; align-content:start }
 .card .cloth { overflow:hidden; aspect-ratio:1; background:var(--soft) }
-.card img { width:100%; height:100%; transition:scale .7s var(--ease) }
-@media (hover:hover) { .card:hover img { scale:1.06 } }
+.card img { width:100%; height:100% }
 .card strong { display:block; margin-top:var(--s2); font:700 clamp(15px,1.12vw,17px)/1.15 var(--display); letter-spacing:-.01em }
 @media (hover:hover) { .card:hover strong { text-decoration-line:underline; text-decoration-thickness:2px } }
 .card .where { display:block; margin-top:8px; font-size:13px; line-height:1.35; color:var(--muted) }
@@ -487,13 +481,13 @@ summary::-webkit-details-marker { display:none }
 .regions a { flex:none; min-height:40px; padding:0 16px; white-space:nowrap; background:var(--soft); border-radius:99px; transition:background .3s }
 @media (hover:hover) { .regions a:hover { background:var(--line); text-decoration-color:#0000 } }
 .regions b { color:var(--muted); font:600 13px/1 var(--text) }
-.sorting { gap:8px; width:max-content; max-width:100%; margin-top:var(--s3); padding:8px; background:var(--soft); border-radius:var(--r2) }
+/* The switch and the search are the first row of the three pages, so they stand still while the pages change */
+.sorting { align-self:end; gap:8px; width:max-content; max-width:100%; margin-bottom:var(--s3); padding:8px; background:var(--soft); border-radius:var(--r2) }
 .sorting a { margin:0; padding:0 var(--s3); border-radius:16px; font:700 15px/1 var(--display); text-decoration:none; transition:background .3s }
 @media (hover:hover) { .sorting a:hover { background:white } }
-.sorting [aria-current],.sorting [aria-current]:hover { color:white; background:var(--ink) }
-.search { max-width:620px; margin-top:var(--s3) }
+.sorting [aria-current],.sorting [aria-current]:hover { color:white; background:var(--blue) }
+.search { margin-bottom:var(--s3) }
 .search input { width:100%; min-height:40px; padding:0; color:var(--ink); background:none; border:0; outline:0; font:900 clamp(26px,2.4vw,34px)/1.2 var(--display); letter-spacing:-.03em }
-.search input::placeholder { color:var(--ink); opacity:.3 }
 .searching :is(.atlas-top>:not(.page-top),.regions,.shelves,.authors,.faq) { display:none }
 #found { min-height:50vh; padding-block:var(--s4) var(--gap) }
 #found h2 { margin-bottom:var(--s3); font-size:var(--t3); line-height:1.1 }
@@ -513,17 +507,15 @@ summary::-webkit-details-marker { display:none }
 .shelf .card .where { font-size:13px }
 .shelf:target h2 { color:#c9001b }
 
-/* Seamless tiles: the loaded tile covers its ground with copies, and under the pointer the cloth moves by one of them */
-:is(.swatches,.try) .cloth { display:block; position:relative; overflow:hidden; aspect-ratio:1; border-radius:var(--r1); background-size:50% 50%; transition:background-position 1.6s var(--ease) }
+/* Seamless tiles: the loaded tile covers its ground with copies */
+:is(.swatches,.try) .cloth { display:block; position:relative; overflow:hidden; aspect-ratio:1; border-radius:var(--r1); background-size:50% 50% }
 :is(.swatches,.try) .cloth img { display:block; width:100%; height:100% }
-:is(.swatches,.try) .cloth[style] img,.swatches .card:hover img { scale:1 }
 :is(.swatches,.try) .cloth[style] img { opacity:0 }
-@media (hover:hover) { .swatches .card:hover .cloth { background-position:100% 100% } }
 .shelf .swatches { grid-template-columns:repeat(auto-fill,minmax(178px,1fr)); gap:var(--s4) var(--s3) }
 .swatches>div { display:grid; grid-template-rows:1fr auto; gap:var(--s1) }
 .take { display:flex; gap:8px }
 .take>* { display:inline-flex; align-items:center; justify-content:center; min-width:68px; min-height:48px; padding:0 var(--s2); color:var(--ink); background:var(--soft); border-radius:99px; font:700 15px/1 var(--display); text-decoration:none; transition:background .3s,color .3s }
-@media (hover:hover) { .take>:hover { color:white; background:var(--ink) } }
+@media (hover:hover) { .take>:hover { color:white; background:var(--blue) } }
 .authors { margin-top:var(--gap) }
 .authors h3 { font-size:var(--t3) }
 .authors h3+p { margin-top:var(--s2); max-width:38em }
@@ -592,6 +584,8 @@ summary::-webkit-details-marker { display:none }
 .locator .shore { stroke-width:9 }
 .locator .plain { fill:white }
 .locator .here { fill:var(--red) }
+.colours { padding-bottom:var(--gap) }
+.colours .words { padding-bottom:var(--s4) }
 .colours .swatches { list-style:none; display:flex; gap:var(--s1) }
 .colours .swatches li { flex:1; font:500 13px/1 var(--text); color:var(--muted) }
 .colours .swatches i { display:block; height:56px; margin-bottom:var(--s1); border-radius:var(--r1); box-shadow:inset 0 0 0 1px #15100e1f }
@@ -611,15 +605,15 @@ summary::-webkit-details-marker { display:none }
 .origin a { display:block; text-decoration-thickness:1px; padding-block:4px; overflow-wrap:anywhere }
 sup { line-height:0; font-size:max(12.5px,.68em) }
 sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:700 }
-.try { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--s3) var(--s5); padding:var(--s5) var(--gut) }
+.try { border-block:1px solid var(--line); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--s3) var(--s5); padding:var(--s5) var(--gut) }
 .try .cloth { flex:none; width:clamp(150px,21vw,300px) }
 .try>div { flex:1 1 320px }
 .try p { max-width:34em; margin-top:var(--s2) }
 :is(.try,.page-top) .ways-out { display:flex; flex-wrap:wrap; gap:var(--s2); margin-top:var(--s3) }
-.try .take>* { min-width:84px; min-height:56px; background:white; font-size:17px }
-@media (hover:hover) { .try .take>:hover { color:white; background:var(--ink) } }
-.try .solid { color:white; background:var(--ink) }
-@media (hover:hover) { .try .solid:hover { color:white; background:var(--red) } }
+.try .take>* { min-width:84px; min-height:56px; background:var(--yellow); font-size:17px }
+@media (hover:hover) { .try .take>:hover { color:white; background:var(--blue) } }
+.try .solid { color:white; background:var(--blue) }
+@media (hover:hover) { .try .solid:hover { color:white; background:var(--ink) } }
 .proof { display:grid; grid-template-columns:var(--golden); gap:var(--s3) round(clamp(24px,4vw,56px),8px); padding-block:var(--gap) }
 .proof p { margin-top:var(--s2); max-width:30em }
 .proof p a { display:inline-flex; align-items:center; min-height:48px; margin-right:var(--s3); font-weight:600 }
@@ -670,7 +664,7 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
   .handy .solid { color:var(--ink); background:var(--yellow) }
   .cards,.near-by .cards { grid-template-columns:repeat(3,1fr) }
   .motifs ol,.motifs ol:has(li:nth-child(6)) { grid-template-columns:repeat(3,1fr) }
-  .hero,.atlas-top { grid-template-columns:1fr; padding-top:var(--s1) }
+  .hero { grid-template-columns:1fr; padding-top:var(--s1) }
   .hero h1 { font-size:clamp(38px,8vw,64px) }
   .hero h1 span { display:inline }
   .hero-text p { max-width:34em }
@@ -752,7 +746,7 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
   #found .cards { grid-template-columns:repeat(3,1fr); gap:var(--s2) }
   .shelf .card strong { font-size:13px; hyphens:auto; hyphenate-limit-chars:12 5 5; -webkit-hyphenate-limit-before:5; -webkit-hyphenate-limit-after:5 }
   .shelf .card .where { font-size:13px }
-  .sorting { gap:0; width:auto }
+  .sorting { gap:0; width:auto; margin-bottom:0 }
   .sorting a { flex:auto; justify-content:center; padding:0 var(--s1); font-size:clamp(13.5px,3.9vw,16px) }
   :is(.shelf,#found) .swatches { grid-template-columns:1fr 1fr; gap:var(--s4) var(--s2) }
   .wheel { grid-template-columns:140px 1fr }
@@ -782,16 +776,24 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
 }
 @media (width < 350px) { .picks span { font-size:11.5px } }
 /* The field under the white shirt. Inside it the quiet tiles are white and the red is darker, so both stay clear. */
-#shirt,.worn-shirt { background:var(--field); --soft:white; --line:#b4d0ea; --muted:var(--field-ink); --red:#c2001a }
-.try { background:var(--yellow); --line:#e2b600 }
-.swatch,dialog { --soft:var(--field-pale); --line:#cfe0f0; --muted:#5f5f5f; --red:#e3001f }
-:is(.maker,.studio) .switch input:checked+span { background:var(--ink) }
+#shirt,.worn-shirt { background:var(--field); --soft:white; --line:#e0b81f; --muted:var(--field-ink); --red:#c2001a }
+.swatch,dialog { --soft:var(--field-pale); --line:#ecdca0; --muted:#5f5f5f; --red:#e3001f }
+:is(.maker,.studio) .switch input:checked+span { background:var(--blue) }
 .maker #themes .inks { box-shadow:0 0 0 1px #15100e2e }
 @media (hover:hover) { .maker #themes button:hover .inks { box-shadow:0 0 0 3px white,0 0 0 5px var(--line) } }
 .maker #themes [aria-pressed=true] .inks { box-shadow:0 0 0 3px white,0 0 0 6px var(--ink) }
 .story-top sup a { color:var(--ink) }
-.page-top .search input::placeholder { color:var(--field-ink); opacity:.55 }
-@media (prefers-reduced-motion:reduce) { *,*::before,*::backdrop,::view-transition-group(*) { animation:none!important; transition:none!important } html { scroll-behavior:auto } .lift .piece { transform:translate(-6px,-9px) } }
+.search input::placeholder { color:var(--ink); opacity:.55 }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::backdrop { animation:none!important; transition:none!important } html { scroll-behavior:auto } .lift .piece { transform:translate(-6px,-9px) } }
+
+/* A thread of ink around every pattern: a quarter of the ornaments lie on cream or white and would melt into the page */
+#result,.card .cloth,.try .cloth,.groups .strip { position:relative }
+:is(#result:not([data-shape=strip]),.card .cloth,.try .cloth,.groups .strip:not(.round))::before { content:""; position:absolute; inset:0; z-index:2; border-radius:inherit; box-shadow:inset 0 0 0 1px var(--edge); pointer-events:none }
+:is(.big-cloth img,.motifs img,#cloth>*) { box-shadow:none }
+:is(.big-cloth img,.motifs img,#cloth>*,.mix-slots img,#picker img,.library .to img,.legend img) { outline:1px solid var(--edge); outline-offset:-1px }
+/* The site ends as a towel does, with a woven border: here the Kharkiv kots carpet */
+footer { position:relative; border-top:0; padding-top:calc(48px + var(--s4)) }
+footer::before { content:""; position:absolute; inset:0 0 auto; height:48px; background:url(/patterns/kots.svg) 50% 0/96px repeat-x }
 
 /* Soft corners in one place */
 .card .cloth,#picker img,.choice span,#hex,.motifs img,#visions img,.library .to img { border-radius:var(--r1) }

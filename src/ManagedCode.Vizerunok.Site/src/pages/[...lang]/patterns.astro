@@ -34,11 +34,11 @@ const schema = (url: string, image: string) => ({ "@type": "CollectionPage", nam
 ---
 <Page {lang} path="patterns/" title={`${name} | ${brand}`} {description} {keywords} social={social["patterns/"]} {schema}>
   <section class="page-top wrap">
+    <Sorting {lang} path="patterns/" />
+    <Search {lang} />
     <h1>{t("Ukrainian patterns", "Українські патерни")}</h1>
     <p class="lead">{t(`${n} seamless graphic patterns drawn after Ukrainian ornaments. Take SVG or PNG for free: for a website, packaging, cloth or wallpaper.`,
       `${n} безшовних графічних візерунків за українськими орнаментами. Бери SVG або PNG безплатно: на сайт, пакування, тканину чи шпалери.`)}</p>
-    <Sorting {lang} path="patterns/" />
-    <Search {lang} />
   </section>
   <section class="wrap" id="found" aria-live="polite" hidden><h2></h2><div class="cards swatches"></div></section>
   <nav class="regions wrap" aria-label={t("Patterns", "Патерни")}>{patterns.map(g => <a href={"#" + g.key}>{g.title} <b>{g.schools.length}</b></a>)}</nav>

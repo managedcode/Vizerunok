@@ -18,10 +18,10 @@ const schema = (url: string, image: string) => ({ "@type": "CollectionPage", nam
 <Page {lang} path="schools/" title={`${name} | ${brand}`} description={lead} keywords={t("Ukrainian ornaments by region, map of Ukrainian ornaments, Ukrainian folk ornaments, historical ornaments, regional embroidery of Ukraine, Hutsul ornament, Poltava embroidery", "орнаменти за областями, українські орнаменти, орнаменти регіонів України, мапа орнаментів, народні орнаменти, історичні орнаменти, вишивка за регіонами, гуцульський орнамент, полтавська вишивка")} social={social["schools/"]} {schema}>
   <div class="atlas-top wrap">
   <section class="page-top">
-    <h1>{t("Ornaments by region", "Орнаменти за областями")}</h1>
-    <p class="lead">{lead}</p>
     <Sorting {lang} path="schools/" />
     <Search {lang} />
+    <h1>{t("Ornaments by region", "Орнаменти за областями")}</h1>
+    <p class="lead">{lead}</p>
   </section>
   <Map {lang} />
   </div>
