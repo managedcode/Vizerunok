@@ -280,9 +280,9 @@ dialog[open]::backdrop { opacity:1 }
 /* Beside the generator the music is a small round button, so it covers nothing */
 @media (width >= 1000px) { body:has(.maker) #music { width:56px; padding:0; justify-content:center } body:has(.maker) #music span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) } }
 /* The window with all the ornaments */
-.shelves { width:min(960px,calc(100vw - 34px)); height:calc(100dvh - 55px); max-height:none; overflow:auto; border-radius:var(--r2) }
+dialog.shelves { width:min(960px,calc(100vw - 34px)); height:calc(100dvh - 55px); max-height:none; overflow:auto; border-radius:var(--r2) }
 .shelves-top { position:sticky; top:0; z-index:2; display:grid; gap:var(--s2); padding:var(--s3) var(--s4) var(--s2); background:white }
-.shelves h2 { padding-right:48px; font-size:clamp(24px,2.2vw,34px) }
+.shelves-top h2 { padding-right:48px; font-size:clamp(24px,2.2vw,34px) }
 #seek { width:100%; min-height:52px; padding:0 var(--s3); background:var(--soft); border-radius:99px; font:600 18px/1 var(--text) }
 #lead { min-height:44px; justify-self:start; font-size:16px }
 #nothing { padding:0 var(--s4) var(--s4) }
@@ -722,7 +722,7 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
   .years p { grid-column:1 }
   .turn { font-size:17px }
   .share { padding:var(--s3) var(--gut) 0 }
-  .shelves { width:100vw; height:92dvh; margin:auto 0 0; border-radius:var(--r2) var(--r2) 0 0 }
+  dialog.shelves { width:100vw; height:92dvh; margin:auto 0 0; border-radius:var(--r2) var(--r2) 0 0 }
   .shelves-top { padding-inline:var(--gut) }
   #picker { grid-template-columns:repeat(3,1fr); padding-inline:var(--gut) }
   .panel { padding:20px 16px }
