@@ -5,6 +5,7 @@ import { base, edition, json, repository } from "../lib/site.js";
 import Star from "../components/Star.astro";
 import GitHub from "../components/GitHub.astro";
 import Note from "../components/Note.astro";
+import Glass from "../components/Glass.astro";
 
 const { lang, path, title, description, keywords, social, schema, type = "website", school, lost = false } = Astro.props;
 const { t, home, brand } = edition(lang);
@@ -33,6 +34,8 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
       const first = (navigator.languages || [navigator.language]).map(l => l.slice(0, 2).toLowerCase()).find(l => l === "uk" || l === "en");
       if (chosen ? chosen !== lang : lang === "en" && first === "uk") location.replace(other + location.search + location.hash);
     } catch { /* Without storage every page keeps its own language. */ }
+    // Only this engine bends the page behind an element. The others get plain frosted glass.
+    if (navigator.userAgentData?.brands.some(b => b.brand === "Chromium")) document.documentElement.classList.add("lenses");
   </script>
   <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-58X9ZF8M"></script>
   <script is:inline>
@@ -58,6 +61,7 @@ const card = { "twitter:card": "summary_large_image", "twitter:title": title, "t
 </head>
 <body>
   <a class="skip" href="#content">{t("Skip to the content", "Перейти до змісту")}</a>
+  <Glass />
   <header>
     <a class="brand" href={home}><Star />{brand}</a>
     <nav>

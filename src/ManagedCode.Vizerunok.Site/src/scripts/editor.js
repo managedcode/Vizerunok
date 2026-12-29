@@ -8,9 +8,10 @@ import { passport } from "./passport.js";
 import { shareCards } from "./card.js";
 import { choices, defaults, fragment, generate as ask, remember } from "./pattern.js";
 import { home } from "./place.js";
+import { fitted, soft } from "./field.js";
 
 const $ = id => document.getElementById(id);
-const field = $("name");
+const field = $("name"), fit = fitted(field);
 const status = $("status");
 const radios = group => [...document.getElementsByName(group)];
 const error = () => { status.textContent = status.dataset.error; };
@@ -100,7 +101,7 @@ function picker(schools, select) {
     const { add, change, remove } = slots.dataset;
     slots.replaceChildren(...mix.map((key, i) => {
       const place = document.createElement("div"), button = Object.assign(document.createElement("button"), { type: "button", value: i, title: change + ": " + schools[key].title });
-      button.append(face(key, 200), schools[key].title);
+      button.append(face(key, 200), Object.assign(document.createElement("span"), { textContent: soft(schools[key].title) }));
       place.append(button);
       if (mix.length > 1) {
         const drop = Object.assign(document.createElement("button"), { type: "button", value: i, className: "drop", textContent: "×" });
@@ -114,10 +115,11 @@ function picker(schools, select) {
 
 /** How wide the picture on the page is, in real pixels. */
 const VIEW = 1200;
+const wide = shape => shape === "card" ? 2 * VIEW : VIEW;
 function show(drawing) {
   const { options } = drawing, canvas = laid(drawing.unit, options.size), tile = options.shape === "tile";
   let view = $("result").querySelector("canvas");
-  const long = canvas.width > 6 * canvas.height, width = long ? canvas.width : VIEW;
+  const long = canvas.width > 6 * canvas.height, width = long ? canvas.width : wide(options.shape);
   const height = Math.round(width * canvas.height / canvas.width);
   if (view?.height !== height || view.width !== width) {
     view = Object.assign(document.createElement("canvas"), { width, height });
@@ -155,10 +157,10 @@ export async function start(lang, schools, syncLanguage, fail) {
 
   const draw = latest(async (o, newest) => {
     try {
-      const result = await generate(o), across = VIEW / o.size, old = drawing;
+      const result = await generate(o), across = wide(o.shape) / o.size, old = drawing;
       const title = result.keys.map(key => schools[key].title).join(" + ");
       const same = old?.svg === result.svg && old.across === across;
-      drawing = { ...result, options: o, title, across, unit: same ? old.unit : await render(result.svg, title + ", " + o.name, VIEW, o.size) };
+      drawing = { ...result, options: o, title, across, unit: same ? old.unit : await render(result.svg, title + ", " + o.name, wide(o.shape), o.size) };
     } catch {
       return error();
     }
@@ -204,12 +206,13 @@ export async function start(lang, schools, syncLanguage, fail) {
   function update() {
     version++;
     const typed = field.value.trim();
+    fit();
     const name = typed || field.placeholder;
     syncLanguage(typed || touched ? fragment({ name, ...options }) : "");
     status.textContent = "";
     const lines = options.style === "natural" ? "natural" : options.roundness >= .5 ? "round" : "sharp";
-    for (const [key, value] of [["shape", options.shape], ["figure", options.figure], ["size", options.size], ["lines", lines]])
-      radios(key).find(r => r.value === String(value) && r.form?.id !== "share").checked = true;
+    for (const [key, value] of [["shape", options.shape], ["figure", options.figure], ["scale", options.size], ["lines", lines]])
+      radios(key).find(r => r.value === String(value)).checked = true;
     $("use").textContent = radios("shape").find(r => r.checked).dataset.use;
     $("reset").hidden = byName(options);
     draw({ ...options, name });
@@ -218,10 +221,14 @@ export async function start(lang, schools, syncLanguage, fail) {
   $("editor").addEventListener("change", ({ target: { name, value } }) => {
     if (name === "shape") change({ shape: value });
     else if (name === "layout") change({ ...pinned(), ...layouts[value], grid: null });
-    else if (name === "size") change({ size: Number(value) });
+    else if (name === "scale") change({ size: Number(value) });
     else if (name === "figure") change({ ...pinned(), figure: value });
     else if (name === "lines") change({ style: value === "natural" ? "natural" : "abstract", roundness: value === "round" ? 1 : 0 });
   });
+  // On a phone the music button stays away while the generator is on the screen, so it covers no choice.
+  new IntersectionObserver(([{ isIntersecting }]) => document.body.classList.toggle("making", isIntersecting), { rootMargin: "0px 0px -50% 0px" }).observe($("editor"));
+  // A mouse drags the strip along; a finger scrolls it by itself.
+  $("result").addEventListener("pointermove", event => { if (event.pointerType === "mouse" && event.buttons === 1) event.currentTarget.scrollLeft -= event.movementX; });
   $("remix").onclick = () => change({ variation: 1 + Math.floor(Math.random() * 9999) });
   $("reset").onclick = () => { palette.close(); options = { ...defaults, schools: [], shape: options.shape }; update(); $("remix").focus({ preventScroll: true }); };
   $("share-button").onclick = async () => { const { options: { name }, summary, canvas } = await finished(); share({ name, summary, picture: canvas }); };
@@ -256,7 +263,8 @@ export async function start(lang, schools, syncLanguage, fail) {
         const parsed = read(params, schools);
         const id = ++version;
         await palette.restore(parsed);
-        if (id !== version) return;
+        // Somebody has typed a name meanwhile: the wheel shuts unless they have opened it.
+        if (id !== version) { if (!options.color) palette.close(); return; }
         options = parsed;
         touched = true;
       }

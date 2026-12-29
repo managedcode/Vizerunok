@@ -46,12 +46,18 @@ const sizes = [1, 2, 3, 4].map(n => {
   return [n, t(["Large", "Medium", "Small", "Tiny"][n - 1], ["Великий", "Середній", "Малий", "Дрібний"][n - 1]),
     Array.from({ length: n * n }, (_, i) => cell(+(3 + (i % n) * step).toFixed(2), +(3 + Math.floor(i / n) * step).toFixed(2), +(step - (n > 1 ? 2 : 0)).toFixed(2))).join("")];
 });
-const lines = [["sharp", t("Sharp", "Чіткі")], ["round", t("Round", "Округлі")], ["natural", t("Stitches", "Стібки й мазки")]];
+const lines = [
+  ["sharp", t("Sharp", "Чіткі"), "M13 3h10v10h10v10H23v10H13V23H3V13h10z"],
+  ["round", t("Round", "Округлі"), [[18, 8], [8, 18], [18, 18], [28, 18], [18, 28]].map(([x, y]) => `M${x - 5} ${y}a5 5 0 1 0 10 0a5 5 0 1 0-10 0`).join("")],
+  ["natural", t("Stitches", "Стібки"), "M18 18C9 16 9 7 18 3C27 7 27 16 18 18ZM18 18C16 27 7 27 3 18C7 9 16 9 18 18ZM18 18C27 20 27 29 18 33C9 29 9 20 18 18ZM18 18C20 9 29 9 33 18C29 27 20 27 18 18Z"],
+];
 ---
 <section class="maker" id="editor">
-  <div class="maker-side">
-    <div class="maker-top">
-      <h1>{t("Ukrainian pattern generator", "Генератор візерунків")}</h1>
+  <h1>{t("Ukrainian pattern generator", "Генератор візерунків")}</h1>
+  <div role="radiogroup" aria-label={t("Format of the picture", "Формат картинки")} class="icons formats">
+    {shapes.map(([key, title, path, use]) => <label title={use}><input type="radio" name="shape" value={key} data-use={use} checked={key === "cover"}><span><svg viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg>{title}</span></label>)}
+  </div>
+  <div class="maker-top">
       <div class="field">
         <label for="name">{t("A name, or a name and surname", "Ім’я або ім’я з прізвищем")}</label>
         <input id="name" type="text" dir="auto" placeholder={names[0]} autocomplete="off" spellcheck="false" aria-describedby="status">
@@ -60,11 +66,11 @@ const lines = [["sharp", t("Sharp", "Чіткі")], ["round", t("Round", "Окр
       <p id="status" role="status" data-unavailable={t("The generator could not load. Refresh the page to try again.", "Не вдалося завантажити генератор. Онови сторінку.")}
         data-error={t("Please try again.", "Спробуй ще раз.")} data-copied={t("Link copied", "Посилання скопійовано")}></p>
       <noscript>{t("Enable JavaScript to draw your name.", "Увімкни JavaScript, щоб намалювати візерунок імені.")}</noscript>
-    </div>
     <div class="turns">
       <button type="button" id="remix"><i aria-hidden="true">↻</i> {t("Another version", "Інший варіант")}</button>
       <button type="button" id="reset" hidden>{t("As the name made it", "Як було з іменем")}</button>
     </div>
+  </div>
     <form id="settings" class="panel" autocomplete="off">
       <section>
         <h2>{t("Ornaments", "Орнаменти")} <small>{t("the first gives the colours", "перший дає барви")}</small></h2>
@@ -100,30 +106,26 @@ const lines = [["sharp", t("Sharp", "Чіткі")], ["round", t("Round", "Окр
         {layouts.map(([key, label, path]) => <label><input type="radio" name="layout" value={key}><span><svg viewBox="0 0 36 36" aria-hidden="true"><path d={path}/></svg>{label}</span></label>)}
       </fieldset>
       <fieldset class="picks four"><legend>{t("Size of the pattern", "Розмір малюнка")}</legend>
-        {sizes.map(([key, label, path]) => <label><input type="radio" name="size" value={key} checked={key === 1}><span><svg viewBox="0 0 36 36" aria-hidden="true"><path d={path}/></svg>{label}</span></label>)}
+        {sizes.map(([key, label, path]) => <label><input type="radio" name="scale" value={key} checked={key === 1}><span><svg viewBox="0 0 36 36" aria-hidden="true"><path d={path}/></svg>{label}</span></label>)}
       </fieldset>
       <fieldset class="picks four"><legend>{t("Figures", "Фігури")}</legend>
         {figures.map(([key, label, path]) => <label><input type="radio" name="figure" value={key} checked={key === "any"}><span><svg class="line" viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg>{label}</span></label>)}
       </fieldset>
       <fieldset class="picks three"><legend>{t("Lines", "Лінії")}</legend>
-        {lines.map(([key, label]) => <label><input type="radio" name="lines" value={key} checked={key === "sharp"}><span>{label}</span></label>)}
+        {lines.map(([key, label, path]) => <label><input type="radio" name="lines" value={key} checked={key === "sharp"}><span><svg viewBox="0 0 36 36" aria-hidden="true"><path d={path}/></svg>{label}</span></label>)}
       </fieldset>
     </form>
-  </div>
   <div class="maker-right">
   <div class="maker-view"><div id="result"><img src={home + "cover.svg"} alt={names[0]}></div></div>
   <div class="maker-out">
-    <div role="radiogroup" aria-label={t("Format of the picture", "Формат картинки")} class="icons">
-      {shapes.map(([key, title, path, use]) => <label title={use}><input type="radio" name="shape" value={key} data-use={use} checked={key === "cover"}><span><svg viewBox="0 0 28 28" aria-hidden="true"><path d={path}/></svg>{title}</span></label>)}
-    </div>
     <p id="use" aria-live="polite">{shapes[0][3]}</p>
     <fieldset id="actions" disabled>
       <Save {lang} />
       <button type="button" id="share-button" class="quiet">{t("Card to share", "Картка для друзів")}</button>
       <button type="button" id="link" class="quiet">{t("Share a link", "Дати посилання")}</button>
     </fieldset>
-    <p id="by-name"></p>
   </div>
+  <p id="by-name"></p>
   </div>
 
   <dialog id="ornaments" class="shelves" aria-labelledby="ornaments-title">

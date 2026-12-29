@@ -2,6 +2,7 @@ import { shareCards } from "./card.js";
 import { engine } from "./engine.js";
 import { download } from "./files.js";
 import { defaults, fragment, generate, lot, recall, remember, surprise } from "./pattern.js";
+import { fitted } from "./field.js";
 import { home } from "./place.js";
 import { latest, preview, render } from "./render.js";
 
@@ -11,7 +12,7 @@ const uk = document.documentElement.lang === "uk";
 /** The generator of the first page. The heavy module wakes up when the visitor comes to it. */
 export function studio(section) {
   const { names, places } = JSON.parse($("names").textContent);
-  const field = $("name"), status = $("status"), stage = $("cloth");
+  const field = $("name"), fit = fitted(field), status = $("status"), stage = $("cloth");
   const chosen = group => section.querySelector(`[name=${group}]:checked`).value;
   const folds = [...section.querySelectorAll(".about-it details")];
   /** What an open section says until its text is ready. */
@@ -118,6 +119,7 @@ export function studio(section) {
 
   function update() {
     status.textContent = "";
+    fit();
     section.dataset.way = chosen("way");
     $("number").textContent = "№ " + number;
     draw(request());

@@ -31,19 +31,16 @@ export function shareCards() {
       if (!small) ctx.letterSpacing = -fitted * .045 + "px";
       ctx.fillText(value, x, y);
     }
-    // The pattern fills one side of a wide card and the upper part of a tall one. A low one, such as a strip, is laid in several rows.
+    // The pattern fills one side of a wide card and the upper part of a tall one. A low one, a banner or a strip, is laid in three rows without gaps.
     const boxWidth = wide ? h : w, boxHeight = wide ? h : Math.min(w, Math.round(h * .56)), edge = wide ? 55 : 72;
-    const low = picture.height < picture.width * .6;
-    const scale = low ? boxWidth / picture.width : Math.max(boxWidth / picture.width, boxHeight / picture.height);
+    const rows = picture.height < picture.width * .6 ? 3 : 1;
+    const scale = Math.max(boxWidth / picture.width, boxHeight / rows / picture.height);
     const width = picture.width * scale, height = picture.height * scale;
-    const rows = low ? Math.max(1, Math.floor(boxHeight / height)) : 1, gap = (boxHeight - rows * height) / (rows + 1);
     ctx.save();
     ctx.beginPath();
     ctx.rect(0, 0, boxWidth, boxHeight);
     ctx.clip();
-    ctx.fillStyle = "#eff3f9";
-    ctx.fillRect(0, 0, boxWidth, boxHeight);
-    for (let i = 0; i < rows; i++) ctx.drawImage(picture, (boxWidth - width) / 2, gap + i * (height + gap), width, height);
+    for (let i = 0; i < rows; i++) ctx.drawImage(picture, (boxWidth - width) / 2, (boxHeight - rows * height) / 2 + i * height, width, height);
     ctx.restore();
     const x = wide ? boxWidth + edge : edge, measure = w - x - edge;
     // A name with a surname takes two lines, so both stay large.

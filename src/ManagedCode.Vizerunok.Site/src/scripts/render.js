@@ -40,12 +40,12 @@ export function laid(unit, times) {
   return canvas;
 }
 
-/** A strip is eighteen times as long as it is high, so it always takes the longest canvas that every phone allows. */
+/** A strip is eighteen times as long as it is high: 7200 dots keep it sharp and every border on a whole dot. */
 export async function render(svg, title, across = 2160, times = 1) {
   const src = svgUrl(svg);
   try {
     const [, width, height] = svg.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/);
-    return surface(await picture(src, title), width / height, Math.round((width / height > 6 ? 4096 : across) / times));
+    return surface(await picture(src, title), width / height, Math.round((width / height > 6 ? 7200 : across) / times));
   } finally {
     URL.revokeObjectURL(src);
   }

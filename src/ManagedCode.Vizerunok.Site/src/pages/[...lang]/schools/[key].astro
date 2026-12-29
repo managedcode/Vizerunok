@@ -83,8 +83,8 @@ const schema = (url: string, image: string) => ({ "@graph": [
       </ol>
     </section>
     <section class="colours wrap">
-      <ul class="swatches">{school.palette.map(c => <li><i style={`background:${c}`}></i>{c}</li>)}</ul>
       <div class="words"><h2>{school.modern ? t("Colours", "Барви") : t("Traditional colours", "Традиційні барви")}</h2><p>{school.colors.text}<Refs refs={school.colors.refs} /></p></div>
+      <ul class="swatches">{school.palette.map(c => <li><i style={`background:${c}`}></i>{c}</li>)}</ul>
     </section>
     <section class="motifs wrap">
       <h2>{t("What is in the pattern", "Що у візерунку")}</h2>
