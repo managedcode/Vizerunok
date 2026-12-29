@@ -13,7 +13,7 @@ On #895221, the main colours are #fff2ca and #fff2ca, with #fff2ca for accents a
 Traditional palette · On pin-drawn museum eggs of 1913–1928 the ground is usually onion-skin brown. Red, violet and mustard occur, black rarely.
 Colour check in five views passed. Minimum contrast 5.40∶1, minimum OKLab distance 0.466.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school lemko --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

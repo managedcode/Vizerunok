@@ -15,7 +15,7 @@ On #f4efe2, the main colours are #a52a2c and #8b7f6d, with #25211f for accents a
 Traditional palette · White and grey linen with red and black. Many towels woven after the 1950s also have green, blue or yellow.
 Colour check in five views passed. Minimum contrast 5.37∶1, minimum OKLab distance 0.155.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school kamin-rushnyk --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -14,7 +14,7 @@
 Традиційні барви · Переважно червоний, часто з чорним. Світлина манжета 1912 року вицвіла, тож його кольори тут дібрали ми.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4,88∶1, найменша відстань в OKLab — 0,463.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school volyn --scheme repeat --grid 3 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

@@ -15,7 +15,7 @@ Lightness adjusted for visibility #c0301f → #c73726.
 Traditional palette · Eggs from Holubiatyn are green with red, yellow and white. In Shuliavka and Vyrlook the ground was often black, and Shuliavka red has two tones.
 Colour check in five views passed. Minimum contrast 8.39∶1, minimum OKLab distance 0.084.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school kyiv-pysanka --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

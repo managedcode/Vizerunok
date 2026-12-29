@@ -18,7 +18,7 @@ Lightness adjusted for visibility #1d5b3a → #00331b.
 Designer’s palette · Red petals, yellow stamens and green leaves come from the plant. The cream ground is our choice.
 Colour check in five views passed. Minimum contrast 5.30∶1, minimum OKLab distance 0.089.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school pivoniia --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

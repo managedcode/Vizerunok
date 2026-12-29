@@ -105,17 +105,9 @@ public static class PatternGenerator
             PatternStyle.Abstract => Abstract.Draw(school, normalized, options),
             _ => Painted.Draw(school, normalized, options),
         };
-        var box = options.Shape switch
-        {
-            PatternShape.Card => "72 24",
-            PatternShape.Cover => "72 72",
-            PatternShape.Strip => "432 24",
-            _ => "24 24",
-        };
-        var svg = $"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 {box}\"{Class(options)}>{drawing.Body}</svg>";
         // Replay automatic names without pinning the keys to preserve their selection reasons.
-        if (homes is null) return new(name.Trim(), schools, options, svg, drawing, grouped) { Lettering = lettering };
-        return new(name.Trim(), schools, options with { Schools = null }, svg, drawing, grouped)
+        if (homes is null) return new(name.Trim(), schools, options, drawing, grouped) { Lettering = lettering };
+        return new(name.Trim(), schools, options with { Schools = null }, drawing, grouped)
         {
             Lettering = lettering,
             Homelands = homes,
@@ -157,6 +149,18 @@ public static class PatternGenerator
             throw new ArgumentException("A harmony requires a color.", nameof(options));
         if (options.Ground is not null && options.Harmony is null)
             throw new ArgumentException("A ground requires a harmony.", nameof(options));
+    }
+
+    internal static string OpenSvg(PatternOptions options)
+    {
+        var box = options.Shape switch
+        {
+            PatternShape.Card => "72 24",
+            PatternShape.Cover => "72 72",
+            PatternShape.Strip => "432 24",
+            _ => "24 24",
+        };
+        return $"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 {box}\"{Class(options)}>";
     }
 
     private static string Class(PatternOptions options) => options.CssClass is { } css ? $" class=\"{Escape(css)}\"" : "";

@@ -13,7 +13,7 @@ On #a3241a, the main colours are #fdf3da and #f4bd3a, with #f4bd3a for accents a
 Traditional palette · Older eggs stayed red, with a white and yellow drawing. By the 1890s black ground prevailed, with white, yellow and red. We show both.
 Colour check in five views passed. Minimum contrast 5.85∶1, minimum OKLab distance 0.142.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school zhovkva-korduba --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -15,7 +15,7 @@
 Традиційні барви · Один червоний колір на кремовому тлі. Де нитки лежать щільно, він здається темнішим.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,78∶1, найменша відстань в OKLab — 0,110.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school pereiaslav --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

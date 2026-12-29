@@ -17,7 +17,7 @@ Lightness adjusted for visibility #3f7a3a → #5d9857, #27508f → #244d8c.
 Traditional palette · Red often leads, with yellow, green and blue beside it. The shirt of about 1901–1915 is mostly black with small bright accents.
 Colour check in five views passed. Minimum contrast 4.47∶1, minimum OKLab distance 0.083.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school yavoriv-hapt --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

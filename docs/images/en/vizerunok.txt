@@ -13,7 +13,7 @@ On #fdfaf1, the main colours are #a3231b and #1a3c77, with #dd9430 for accents a
 Traditional palette · The copies of 1913 show red, blue, yellow-orange and olive green on light paper. Some also have a raspberry colour, which we left out. We took a calm brick red.
 Colour check in five views passed. Minimum contrast 6.17∶1, minimum OKLab distance 0.082.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school petrykivka-papir --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Vizerunok'
 
 Sources
@@ -39,7 +39,7 @@ On #17254f, the main colours are #f6ecd3 and #c8303a, with #eab33a for accents a
 Traditional palette · Blue, red, white and green were the usual colours. The motley rug also has yellow, orange, violet and black. We kept five colours and chose the shades ourselves.
 Colour check in five views passed. Minimum contrast 11.95∶1, minimum OKLab distance 0.139.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school kots --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Vizerunok'
 
 Sources
@@ -71,7 +71,7 @@ Lightness adjusted for visibility #1d5b3a → #00331b.
 Designer’s palette · Red petals, yellow stamens and green leaves come from the plant. The cream ground is our choice.
 Colour check in five views passed. Minimum contrast 5.30∶1, minimum OKLab distance 0.089.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school pivoniia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Світанок'
 
 Sources
@@ -94,7 +94,7 @@ On #1a4775, the main colours are #fbf3dd and #d2431f, with #f2b840 for accents a
 Traditional palette · A few plain colours: red-orange, light blue, green and yellow with gilding, and white and black strokes. We took a deep blue ground, and yellow stands in for gold. The second set has a white ground, which some works have too.
 Colour check in five views passed. Minimum contrast 7.87∶1, minimum OKLab distance 0.092.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school pokuttia-sklo --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Світанок'
 
 Sources
@@ -119,7 +119,7 @@ On #19171a, the main colours are #f8f0dd and #c02b22, with #ecb02f for accents a
 Traditional palette · The ground is black or red. The figures are red, yellow and green with white outlines.
 Colour check in five views passed. Minimum contrast 15.52∶1, minimum OKLab distance 0.123.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school kherson-pysanka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Vizerunok'
 
 Sources
@@ -145,7 +145,7 @@ On #8ab3d8, the main colours are #1b356b and #fbf8ee, with #c9542b for accents a
 Traditional palette · Bright blue ground and quiet, cool colours in which blue leads. We added white, dark blue, green and small touches of red clay.
 Colour check in five views passed. Minimum contrast 5.13∶1, minimum OKLab distance 0.102.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school horodetske-wall --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Світанок'
 
 Sources
@@ -170,7 +170,7 @@ On #f8f2e4, the main colours are #ad1f2d and #1c1a1e, with #e3b32a for accents a
 Traditional palette · Red and orange cover most of the band. Black outlines them. Yellow and blue-green mark the centres.
 Colour check in five views passed. Minimum contrast 5.36∶1, minimum OKLab distance 0.082.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school putyla --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Світанок'
 
 Sources
@@ -203,7 +203,7 @@ On #f6eedf, the main colours are #1c1614 and #d9102b, with #ff9d00 for accents a
 Traditional palette · Natural wool: white, grey, brown and black; patterned blankets add bright dyed colours. The photos we drew from are black and white, so we chose the shades ourselves.
 Colour check in five views passed. Minimum contrast 15.44∶1, minimum OKLab distance 0.182.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school lizhnyk --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Vizerunok'
 
 Sources

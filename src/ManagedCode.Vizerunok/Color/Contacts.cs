@@ -1,5 +1,6 @@
 using System.Globalization;
 using System.Runtime.InteropServices;
+using ManagedCode.Vizerunok.Drawing;
 using Point = (double X, double Y);
 
 namespace ManagedCode.Vizerunok.Color;
@@ -42,28 +43,95 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
 
     internal static int Bit(int i, int j) => i == j ? 0 : 1 << (5 * Math.Min(i, j) + Math.Max(i, j));
 
-    internal static Contacts Measure(string paths) => Rasterize(paths).Read();
+    // Retain a single scratch raster. Published contacts own only their small edge
+    // and area arrays. Concurrent readers and callers of Rasterize own separate masks.
+    private static Mask? _spare;
+
+    internal static Contacts Measure(string paths)
+    {
+        var mask = Interlocked.Exchange(ref _spare, null) ?? new Mask();
+        mask.Paint(paths);
+        return Finish(mask);
+    }
+
+    internal static Contacts MeasureGrid(string[] cells, bool split)
+    {
+        var mask = Interlocked.Exchange(ref _spare, null) ?? new Mask();
+        mask.PaintGrid(cells, split);
+        return Finish(mask);
+    }
+
+    private static Contacts Finish(Mask mask)
+    {
+        var contacts = mask.Read();
+        mask.Reset();
+        Interlocked.Exchange(ref _spare, mask);
+        return contacts;
+    }
 
     internal static Mask Rasterize(string paths)
     {
         var mask = new Mask();
-        var remaining = paths.AsSpan();
-        while (!remaining.IsEmpty)
-        {
-            var start = remaining.IndexOf(" d=\"".AsSpan(), StringComparison.Ordinal);
-            var style = remaining[..start];
-            remaining = remaining[(start + 4)..];
-            var end = remaining.IndexOf('"');
-            var parser = new PathReader(remaining[..end]);
-            parser.Draw(mask, style);
-            remaining = remaining[(end + 3)..];
-        }
-
+        mask.Paint(paths);
         return mask;
     }
 
     internal sealed class Mask
     {
+        internal void Reset()
+        {
+            // Fill consumes and clears each row of intersections.
+            _image.AsSpan().Clear();
+            _overflow = false;
+        }
+
+        // T.Cells traces the outline of each colour. For an unrounded grid
+        // fill the same pixel intervals directly, including split border cells.
+        internal void PaintGrid(string[] cells, bool split)
+        {
+            var period = (int)Math.Sqrt(cells.Length);
+            var count = split ? period + 1 : period;
+            var size = (double)Size / period;
+            var offset = split ? 0.5 : 0;
+            Span<int> edges = stackalloc int[count + 1];
+            for (var i = 0; i <= count; i++)
+            {
+                var value = Canvas.RoundCoordinate((i - offset) * size - Size / 2);
+                edges[i] = Pixel(N / 2 + value * N / Size);
+            }
+            _overflow = split;
+            for (var y = 0; y < count; y++)
+            {
+                var row = _image.AsSpan(edges[y] * N, N);
+                var start = y % period * period;
+                for (var x = 0; x < count; x++)
+                    row[edges[x]..edges[x + 1]].Fill((byte)(cells[start + x % period][1] - '0'));
+                for (var line = edges[y] + 1; line < edges[y + 1]; line++)
+                    row.CopyTo(_image.AsSpan(line * N));
+            }
+        }
+
+        internal void Paint(ReadOnlySpan<char> remaining)
+        {
+            while (!remaining.IsEmpty)
+            {
+                var start = remaining.IndexOf(" d=\"".AsSpan(), StringComparison.Ordinal);
+                var style = remaining[..start];
+                remaining = remaining[(start + 4)..];
+                var end = remaining.IndexOf('"');
+                var parser = new PathReader(this, remaining[..end]);
+                parser.Draw(style);
+                remaining = remaining[(end + 3)..];
+            }
+        }
+
+        internal bool Closes()
+        {
+            for (var i = 0; i < N; i++)
+                if (!Meets(i, vertical: true) || !Meets(i, vertical: false)) return false;
+            return true;
+        }
+
         private const int Size = 24;
         internal const int N = 192;
         internal byte this[int x, int y] => _image[y * N + x];
@@ -120,6 +188,7 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
             if (sign < 0) (a, b) = (b, a);
             var from = Pixel(a.Y);
             var to = Pixel(b.Y);
+            if (from == to) return;
             _top = Math.Min(_top, from);
             _bottom = Math.Max(_bottom, to);
             for (var y = from; y < to; y++)
@@ -179,13 +248,29 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
             var area = new int[5];
             for (var y = 0; y < N; y++)
             {
-                for (var x = 0; x < N; x++)
+                // Count a run of the same colour at once. The span search uses
+                // SIMD where available, including for the run on the row above.
+                var row = _image.AsSpan(y * N, N);
+                for (var x = 0; x < N;)
                 {
-                    var index = y * N + x;
-                    var role = _image[index];
-                    area[role]++;
-                    if (x != 0) pairs |= Bit(role, _image[index - 1]);
-                    if (y != 0) pairs |= Bit(role, _image[index - N]);
+                    var role = row[x];
+                    var length = row[x..].IndexOfAnyExcept(role);
+                    if (length < 0) length = N - x;
+                    area[role] += length;
+                    if (x != 0) pairs |= Bit(role, row[x - 1]);
+                    if (y != 0)
+                    {
+                        var above = _image.AsSpan((y - 1) * N + x, length);
+                        while (true)
+                        {
+                            var other = above[0];
+                            pairs |= Bit(role, other);
+                            var next = above.IndexOfAnyExcept(other);
+                            if (next < 0) break;
+                            above = above[next..];
+                        }
+                    }
+                    x += length;
                 }
             }
 
@@ -195,7 +280,6 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
             var top = false;
             var bottom = false;
             var seamless = true;
-            var closes = true;
             byte[][] edges = [new byte[N], new byte[N], new byte[N], new byte[N]];
             byte[][] straight = [new byte[N], new byte[N]];
             for (var i = 0; i < N; i++)
@@ -212,7 +296,6 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
                 top |= c != 0;
                 bottom |= d != 0;
                 seamless &= a == b && c == d;
-                closes &= Meets(i, vertical: true) && Meets(i, vertical: false);
                 for (var depth = 1; depth < 4; depth++)
                 {
                     if (this[depth, i] != a || this[N - 1 - depth, i] != a) a = Slanted;
@@ -226,7 +309,7 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
                 Horizontal = left && right,
                 Vertical = top && bottom,
                 Seamless = seamless,
-                Closes = closes,
+                Closes = seamless || Closes(),
                 Edges = edges,
                 Straight = straight,
             };
@@ -234,34 +317,67 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
     }
 
     // Only the SVG path commands emitted by the two pens are needed here.
-    private ref struct PathReader(ReadOnlySpan<char> source)
+    private ref struct PathReader(Mask mask, ReadOnlySpan<char> source)
     {
         private ReadOnlySpan<char> _data = source;
-        private readonly List<(Point A, Point B)> _edges = [];
+        private double _width;
+        private byte _stroke;
+        private bool _outline;
 
         private double Number()
         {
             _data = _data.TrimStart();
-            var n = _data[0] == '-' ? 1 : 0;
-            while (n < _data.Length && (char.IsAsciiDigit(_data[n]) || _data[n] == '.')) n++;
-            var result = double.Parse(_data[..n], CultureInfo.InvariantCulture);
+            // The pens emit short decimals. Divide exact integers once to
+            // get the same nearest double as the invariant parser.
+            var negative = _data[0] == '-';
+            var n = negative ? 1 : 0;
+            var digits = 0;
+            while (n < _data.Length && n < 9 && char.IsAsciiDigit(_data[n]))
+                digits = digits * 10 + (_data[n++] - '0');
+            var hasDigits = n > (negative ? 1 : 0);
+            var scale = 1;
+            if (n < _data.Length && _data[n] == '.')
+            {
+                n++;
+                while (n < _data.Length && n < 9 && char.IsAsciiDigit(_data[n]))
+                {
+                    digits = digits * 10 + (_data[n++] - '0');
+                    scale *= 10;
+                }
+            }
+            double result;
+            if (n >= 9 || n < _data.Length && _data[n] == '.' || !hasDigits && scale == 1)
+            {
+                while (n < _data.Length && (char.IsAsciiDigit(_data[n]) || _data[n] == '.')) n++;
+                result = double.Parse(_data[..n], CultureInfo.InvariantCulture);
+            }
+            else result = (negative ? -(double)digits : digits) / scale;
             _data = _data[n..];
             return result;
         }
 
         private Point Pair() => (Number(), Number());
 
-        private readonly void Line(Point from, Point to) => _edges.Add((from, to));
+        private readonly Point Map(Point point) => mask.Map(point, _width / 2);
+
+        private readonly void Line(Point from, Point to)
+        {
+            if (_outline) mask.Stroke(from, to, _stroke, _width);
+            else mask.Edge(from, to);
+        }
 
         private readonly void Curve(Point a, Point b, Point c, Point d)
         {
-            var last = a;
+            var last = Map(a);
             for (var i = 1; i <= 16; i++)
             {
                 var t = i / 16d;
                 var u = 1 - t;
-                double At(double w, double x, double y, double z) => u * u * u * w + 3 * t * u * u * x + 3 * t * t * u * y + t * t * t * z;
-                Point p = (At(a.X, b.X, c.X, d.X), At(a.Y, b.Y, c.Y, d.Y));
+                var w0 = u * u * u;
+                var w1 = 3 * t * u * u;
+                var w2 = 3 * t * t * u;
+                var w3 = t * t * t;
+                var p = Map((w0 * a.X + w1 * b.X + w2 * c.X + w3 * d.X, w0 * a.Y + w1 * b.Y + w2 * c.Y + w3 * d.Y));
                 Line(last, p);
                 last = p;
             }
@@ -287,20 +403,20 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
             var delta = Math.Atan2(to.Y - cy, to.X - cx) - a;
             if (sweep && delta < 0) delta += Math.Tau;
             if (!sweep && delta > 0) delta -= Math.Tau;
-            var last = from;
+            var last = Map(from);
             radius = Math.Max(radius, Math.Sqrt(dist));
             for (var i = 1; i < 32; i++)
             {
                 var (sin, cos) = Math.SinCos(a + i * delta / 32);
-                Point point = (cx + radius * cos, cy + radius * sin);
+                var point = Map((cx + radius * cos, cy + radius * sin));
                 Line(last, point);
                 last = point;
             }
-            Line(last, to);
+            Line(last, Map(to));
             return to;
         }
 
-        internal void Draw(Mask mask, ReadOnlySpan<char> style)
+        private void Trace()
         {
             Point current = default, first = default;
             var cmd = 'M';
@@ -338,21 +454,30 @@ internal sealed record Contacts(int Pairs, int[] Area, bool Overflow, int EdgePa
                         continue;
                     default: throw new InvalidOperationException($"Unexpected command {cmd}");
                 }
-                Line(prev, current);
+                Line(Map(prev), Map(current));
             }
+        }
 
+        // Send segments straight to the scan lines. A filled and stroked path
+        // needs a second pass so the entire outline stays on top of the fill.
+        internal void Draw(ReadOnlySpan<char> style)
+        {
+            var path = _data;
             var fill = style.IndexOf("fill=\"@", StringComparison.Ordinal);
             var stroke = style.IndexOf("stroke=\"@", StringComparison.Ordinal);
             if (fill >= 0)
             {
-                foreach (var (a, b) in _edges) mask.Edge(mask.Map(a), mask.Map(b));
+                Trace();
                 mask.Fill((byte)(style[fill + 7] - '0'), style.Contains("evenodd", StringComparison.Ordinal));
             }
             if (stroke >= 0)
             {
                 var value = style[(style.IndexOf("stroke-width=\"", StringComparison.Ordinal) + 14)..];
-                var width = double.Parse(value[..value.IndexOf('"')], CultureInfo.InvariantCulture);
-                foreach (var (a, b) in _edges) mask.Stroke(mask.Map(a, width / 2), mask.Map(b, width / 2), (byte)(style[stroke + 9] - '0'), width);
+                _width = double.Parse(value[..value.IndexOf('"')], CultureInfo.InvariantCulture);
+                _stroke = (byte)(style[stroke + 9] - '0');
+                _outline = true;
+                _data = path;
+                Trace();
             }
         }
     }

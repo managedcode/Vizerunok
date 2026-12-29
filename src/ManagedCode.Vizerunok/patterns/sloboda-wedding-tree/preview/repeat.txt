@@ -17,7 +17,7 @@
 Традиційні барви · Червоне із синім, червоне з чорним, червоне із зеленим і рожевим. Рожевої нитки ми не взяли. На рушнику з Краснокутська до червоного згодом додали синій, зелений і жовтий шовк.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4,99∶1, найменша відстань в OKLab — 0,085.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school sloboda-wedding-tree --scheme repeat --grid 3 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

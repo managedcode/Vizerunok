@@ -14,7 +14,7 @@ On #ffffff, the main colours are #c8102e and #17151a, with #c8102e for accents a
 Traditional palette · Mainly red, often with black. The photo of the 1912 cuff has faded, so its colours here are our choice.
 Colour check in five views passed. Minimum contrast 4.88∶1, minimum OKLab distance 0.463.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school volyn --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

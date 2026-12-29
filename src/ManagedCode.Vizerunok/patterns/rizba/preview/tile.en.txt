@@ -14,7 +14,7 @@ On #6e2f17, the main colours are #f4dcae and #260f07, with #e3a83a for accents a
 Traditional palette · The red-brown wood and dark cuts follow a chest in the Ivan Honchar Museum. Inlay contrasts woods of different colours. The yellow is our choice.
 Colour check in five views passed. Minimum contrast 7.11∶1, minimum OKLab distance 0.138.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school rizba --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

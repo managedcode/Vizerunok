@@ -42,6 +42,10 @@ internal sealed partial class Composition
         SelectMotifs(name);
     }
 
+    // The test uses the lead's first palette and the abstract pen, regardless
+    // of the name, requested ink and style. Keep only the decision.
+    private static readonly Cache<(Alphabet Lead, Alphabet Art, int Number, double Size, double Calm), bool> Silhouettes = new(4096);
+
     private void SelectMotifs(string name)
     {
         var rest = new List<DrawnMotif>();
@@ -66,18 +70,20 @@ internal sealed partial class Composition
                 // Judge the small silhouette on the lead's first traditional
                 // palette so changing colour or pen never swaps a motif.
                 var size = bands.Sizes[Count];
-                var sample = new PatternOptions { Calm = _options.Calm };
-                var paint = Lead.Art.Palettes[0];
-                var colors = paint.Colors;
-                bool Clear(DrawnMotif candidate)
-                {
-                    var area = Scene.Mask(Body(candidate, size, sample, paint)).Area;
-                    var ink = 0;
-                    for (var i = 1; i < area.Length; i++)
-                        if (colors[i] != colors[0]) ink += area[i];
-                    var coverage = (double)ink / area.Sum();
-                    return coverage is >= 0.22 and <= 0.7;
-                }
+                bool Clear(DrawnMotif candidate) =>
+                    Silhouettes.Get((Lead.Art, school.Art, candidate.Number, size, _options.Calm), (Lead, candidate), static (key, state) =>
+                    {
+                        var paint = key.Lead.Palettes[0];
+                        var colors = paint.Colors;
+                        var sample = new PatternOptions { Calm = key.Calm };
+                        var body = Body(state.candidate, key.Size, sample, paint, state.Lead, bands: true);
+                        var area = Scene.Mask(body).Area;
+                        var ink = 0;
+                        for (var i = 1; i < area.Length; i++)
+                            if (colors[i] != colors[0]) ink += area[i];
+                        var coverage = (double)ink / area.Sum();
+                        return coverage is >= 0.22 and <= 0.7;
+                    });
                 first = preferred.Find(m => (school == Lead || RunsAcross(m)) && Clear(m))
                     ?? preferred.Find(Clear) ?? first;
             }
@@ -103,8 +109,32 @@ internal sealed partial class Composition
     // Judge direction on the original tile, independently of colour and pen.
     private static bool RunsAcross(DrawnMotif motif) => TileEdges(motif).Horizontal;
 
-    private static Color.Contacts TileEdges(DrawnMotif motif) =>
-        Scene.Mask(Abstract.Tile(motif.School, motif.Number - 1, 0, 0));
+    private static readonly Cache<(Alphabet Art, int Index), (bool Horizontal, bool Vertical)> Directions = new(2048);
+
+    internal static (bool Horizontal, bool Vertical) TileEdges(DrawnMotif motif) =>
+        Directions.Get((motif.School.Art, motif.Number - 1), motif.School, static (key, school) =>
+        {
+            // On a sharp, unsplit grid each border stitch covers at least two
+            // mask samples. Direction needs only the four outer rows of cells.
+            if (key.Art.Draw[key.Index].Pictures["tile"].Parts is [{ Cells: { } cells }])
+            {
+                var n = (int)Math.Sqrt(cells.Length);
+                var left = false;
+                var right = false;
+                var top = false;
+                var bottom = false;
+                for (var i = 0; i < n; i++)
+                {
+                    left |= cells[i * n] != "@0";
+                    right |= cells[i * n + n - 1] != "@0";
+                    top |= cells[i] != "@0";
+                    bottom |= cells[^(i + 1)] != "@0";
+                }
+                return (left && right, top && bottom);
+            }
+            var mask = Scene.Mask(Abstract.Tile(school, key.Index, 0, 0));
+            return (mask.Horizontal, mask.Vertical);
+        });
 
     private bool TurnBorder
     {
@@ -167,7 +197,8 @@ internal sealed partial class Composition
         foreach (var cell in _cells)
         {
             var key = (cell.Role, cell.Size);
-            if (!bodies.TryGetValue(key, out var body)) bodies.Add(key, body = Body(_motifs[cell.Role], cell.Size, _options, _scene.Paints[_paint]));
+            if (!bodies.TryGetValue(key, out var body))
+                bodies.Add(key, body = Body(_motifs[cell.Role], cell.Size, _options, _scene.Paints[_paint], Lead, _field is LetterBands));
             var motif = _motifs[cell.Role];
             var contacts = _scene.Add(body, _paint, Unit * cell.X, Unit * cell.Y, Unit * cell.Size / 24,
                 cell.Mirror, cell.Turn, clip: true, window: Kaleidoscope.UsesWindow(motif) ? motif.Offset : null);
@@ -191,14 +222,14 @@ internal sealed partial class Composition
         return _scene.Finish(Story.Layout(_options, used.Length), _schools, used, seamless, _field);
     }
 
-    private string Body(DrawnMotif motif, double size, PatternOptions options, Paint paint)
+    private static string Body(DrawnMotif motif, double size, PatternOptions options, Paint paint, School lead, bool bands)
     {
         var school = motif.School;
         var index = motif.Number - 1;
-        var (body, calm) = TileJoints.Tile(motif, options, size, heavyThread: _field is LetterBands);
+        var (body, calm) = TileJoints.Tile(motif, options, size, heavyThread: bands);
         if (school.Art.Draw[index].Cut(calm) && paint.Main == paint.Line)
             body = body.Replace("@4", "@0", StringComparison.Ordinal);
-        return MixInk.Apply(body, school, Lead, paint, twoTone: _field is LetterBands && size <= 1.5);
+        return MixInk.Apply(body, school, lead, paint, twoTone: bands && size <= 1.5);
     }
 
     private void Place(int role, double x, double y, double size, bool mirror = false, int turn = 0)

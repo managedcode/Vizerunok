@@ -15,7 +15,7 @@ Lightness adjusted for visibility #fff4da → #fff8e6.
 Traditional palette · The natural colour of the wood. Pear runs from golden to dark brown, plum is brown and maple is white. The beads are white and light blue.
 Colour check in five views passed. Minimum contrast 3.01∶1, minimum OKLab distance 0.138.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school shkribliak --scheme repeat --grid 3 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

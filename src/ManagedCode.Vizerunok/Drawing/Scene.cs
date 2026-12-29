@@ -1,11 +1,15 @@
 using System.Globalization;
+using System.Runtime.InteropServices;
 using System.Text;
 using ManagedCode.Vizerunok.Color;
 using static ManagedCode.Vizerunok.Drawing.Canvas;
 
 namespace ManagedCode.Vizerunok.Drawing;
 
-internal sealed record DrawingResult(IReadOnlyList<DrawnMotif> Motifs, string Body, LocalizedText Layout, List<LocalizedText> Notes, Palette[] Palettes, AccessibilityReport Report, bool IsSeamless, int LetterColumns);
+internal sealed record DrawingResult(IReadOnlyList<DrawnMotif> Motifs, string Svg, LocalizedText Layout, List<LocalizedText> Notes, Palette[] Palettes, AccessibilityReport Report, bool IsSeamless, int LetterColumns)
+{
+    internal ReadOnlySpan<char> Body => Svg.AsSpan((Svg.IndexOf('>') + 1)..^"</svg>".Length);
+}
 
 internal sealed class Scene(School key, string normalized, PatternOptions options)
 {
@@ -32,13 +36,19 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
     private bool Mixed => options.Schools is { Count: > 1 };
     internal static bool Outlined(School school) => school.Art.Outlined;
     private readonly List<Placement> _placements = [];
-    private static readonly Cache<string, Contacts> Masks = new(2048);
+    private static readonly Cache<string, (string Body, Contacts Mask)> Masks = new(2048);
     private readonly List<Stamp> _stamps = [];
     private sealed record Stamp(string Body, Contacts Contacts, bool Trim, (int X, int Y)? Window);
     private static readonly Cache<(string Body, int X, int Y), Contacts> Windows = new(256);
     private readonly record struct Placement(int Stamp, string Transform, bool Clip, double Scale);
 
-    internal static Contacts Mask(string body) => Masks.Get(body, static b => Contacts.Measure(b));
+    internal static Contacts Mask(string body) => Masks.Get(body, static b => (b, Contacts.Measure(b))).Mask;
+
+    internal static string Reuse(string body) =>
+        Masks.Get(body, static b => (b, Contacts.Measure(b))).Body;
+
+    internal static string MeasureGrid(string body, string[] cells, bool split) =>
+        Masks.Get(body, (cells, split), static (b, grid) => (b, Contacts.MeasureGrid(grid.cells, grid.split))).Body;
 
     private bool _singleOrInset = true;
     private int _paint;
@@ -106,6 +116,7 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
             $"{identity}/{normalized}/{options.Shape}/{options.Style}/{options.Theme}/{options.ColorKey}/{options.Calm:R}/{options.EffectiveRoundness:R}/{options.CssClass}{figure}")).ToString("x16", CultureInfo.InvariantCulture);
         var svg = new StringBuilder();
         var defs = new StringBuilder();
+        var paths = new List<(int At, string Body)>(_stamps.Count);
         var joins = new StringBuilder();
         var strokes = new Dictionary<(int Stamp, double Scale), string>();
         var drawn = new string?[_stamps.Count];
@@ -122,7 +133,7 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
                 if (!repeated)
                 {
                     svg.Append($"<g transform=\"{item.Transform}\">");
-                    PaintBody(svg, stamp.Body, colors);
+                    paths.Add((svg.Length, stamp.Body));
                     svg.Append("</g>");
                     continue;
                 }
@@ -133,7 +144,7 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
                 if (stamp.Window is { } window)
                 {
                     defs.Append($"<svg id=\"{id}s\" width=\"24.12\" height=\"24.12\" viewBox=\"-12.06 -12.06 24.12 24.12\" overflow=\"hidden\">");
-                    PaintBody(defs, stamp.Body, colors);
+                    paths.Add((defs.Length, stamp.Body));
                     defs.Append("</svg>");
                     Kaleidoscope.Write(defs, id, window);
                 }
@@ -143,7 +154,7 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
                     // colours that lie below shine through the joint as a thin thread.
                     if (item.Clip && stamp.Contacts.HasSlantedEdge) kind = " opacity=\".999\"";
                     defs.Append($"<g{kind} id=\"{id}\">");
-                    PaintBody(defs, stamp.Body, colors);
+                    paths.Add((defs.Length, stamp.Body));
                     defs.Append("</g>");
                 }
             }
@@ -156,7 +167,7 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
                     strokes.Add((item.Stamp, item.Scale), edge);
                     var width = Height / (800 * item.Scale);
                     defs.Append($"<g id=\"{edge}\">");
-                    PaintBody(defs, TileJoints.Overlap(_stamps[item.Stamp].Contacts, width), colors);
+                    paths.Add((defs.Length, TileJoints.Overlap(_stamps[item.Stamp].Contacts, width)));
                     defs.Append("</g>");
                 }
                 joins.Append($"<use href=\"#{edge}\" transform=\"{item.Transform}\"/>");
@@ -183,18 +194,54 @@ internal sealed class Scene(School key, string normalized, PatternOptions option
         }
         FlushJoins();
         field?.Write(defs, svg, prefix, colors, Width, Height);
-        var content = defs.Length == 0 ? svg.ToString() : $"<defs>{defs}</defs>{svg}";
+        // Large drawings belong to the result only once. Copy both builders
+        // straight into the final SVG, including the wrapper and definitions.
+        var header = PatternGenerator.OpenSvg(options);
+        var length = header.Length + svg.Length + "</svg>".Length + (defs.Length == 0 ? 0 : "<defs></defs>".Length + defs.Length);
+        // Each two-character ink tag becomes a seven-character RGB colour.
+        // Leave the large paths out of the builders and paint them directly into the result.
+        foreach (var (_, body) in paths)
+            length = checked(length + body.Length + 5 * body.AsSpan().Count('@'));
+        var content = string.Create(length, (header, defs, svg, paths, colors, repeated), static (span, parts) =>
+        {
+            parts.header.CopyTo(span);
+            span = span[parts.header.Length..];
+            if (parts.defs.Length > 0)
+            {
+                "<defs>".CopyTo(span);
+                span = span["<defs>".Length..];
+                span = Write(span, parts.defs, parts.repeated ? CollectionsMarshal.AsSpan(parts.paths) : [], parts.colors);
+                "</defs>".CopyTo(span);
+                span = span["</defs>".Length..];
+            }
+            span = Write(span, parts.svg, parts.repeated ? [] : CollectionsMarshal.AsSpan(parts.paths), parts.colors);
+            "</svg>".CopyTo(span);
+        });
         return new(Array.AsReadOnly(motifs ?? [new(key, Design.Main + 1)]), content, layout, Notes, [palette], new(Array.AsReadOnly(palette.Results)),
             seamless ?? _singleOrInset, field?.Columns ?? 0);
     }
 
-    private static void PaintBody(StringBuilder output, ReadOnlySpan<char> body, string[] colors)
+    private static Span<char> Write(Span<char> output, StringBuilder markup, ReadOnlySpan<(int At, string Body)> paths, string[] colors)
     {
-        while (body.IndexOf('@') is >= 0 and var at)
+        var offset = 0;
+        foreach (var (at, path) in paths)
         {
-            output.Append(body[..at]).Append(colors[body[at + 1] - '0']);
-            body = body[(at + 2)..];
+            markup.CopyTo(offset, output, at - offset);
+            output = output[(at - offset)..];
+            offset = at;
+            var body = path.AsSpan();
+            while (body.IndexOf('@') is >= 0 and var tag)
+            {
+                body[..tag].CopyTo(output);
+                var color = colors[body[tag + 1] - '0'];
+                color.CopyTo(output[tag..]);
+                output = output[(tag + color.Length)..];
+                body = body[(tag + 2)..];
+            }
+            body.CopyTo(output);
+            output = output[body.Length..];
         }
-        output.Append(body);
+        markup.CopyTo(offset, output, markup.Length - offset);
+        return output[(markup.Length - offset)..];
     }
 }

@@ -15,7 +15,7 @@ On #ae142f, the main colours are #fffaf2 and #191621, with #fffaf2 for accents a
 Traditional palette · White and black on red.
 Colour check in five views passed. Minimum contrast 5.84∶1, minimum OKLab distance 0.184.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school narodychi --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -15,7 +15,7 @@
 Традиційні барви · Червоний і білий.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 3,38∶1, найменша відстань в OKLab — 0,087.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --scheme letters --shape card --style abstract --roundness 0 --calm 0 --theme managed-code --language ukrainian -- 'Київ'
 
 Джерела

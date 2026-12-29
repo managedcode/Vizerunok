@@ -16,7 +16,7 @@ On #1b1512, the main colours are #fdf3da and #f2c04a, with #fdf3da for accents a
 Traditional palette · White on onion brown or on black, as on museum eggs from the Dolyna area. A second colour is rare, yellow is one of them. Skoryk’s plates are line drawings without colour.
 Colour check in five views passed. Minimum contrast 16.16∶1, minimum OKLab distance 0.136.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school boiko-pysanka --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

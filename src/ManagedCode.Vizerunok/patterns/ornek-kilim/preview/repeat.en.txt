@@ -15,7 +15,7 @@ Lightness adjusted for visibility #b9512f → #c75d3b, #4d6aa3 → #48649d.
 Traditional palette · Dark blue, light blue, brown, yellow, orange and white, often on black. Madder gave the red. We kept five colours and left out the rare rosy tone.
 Colour check in five views passed. Minimum contrast 3.10∶1, minimum OKLab distance 0.082.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school ornek-kilim --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

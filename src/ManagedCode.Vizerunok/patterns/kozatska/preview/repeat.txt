@@ -15,7 +15,7 @@
 Традиційні барви · Червоне й чорне на білому. Частину вишито білим по білому. На наших рисунках її передано теплим сірим.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,84∶1, найменша відстань в OKLab — 0,292.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school kozatska --scheme repeat --grid 3 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

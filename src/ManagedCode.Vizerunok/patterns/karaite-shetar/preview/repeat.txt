@@ -15,7 +15,7 @@
 Традиційні барви · Перший набір узято з угоди 1843 року, зелений із жовтим, оранжевим і сріблясто-білим. Другий, з угоди 1831 року, кремовий папір із темно-синім, зеленим і червоним.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 8,74∶1, найменша відстань в OKLab — 0,107.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school karaite-shetar --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

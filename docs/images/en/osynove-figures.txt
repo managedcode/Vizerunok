@@ -14,7 +14,7 @@ Lightness adjusted for visibility #27447a → #223e74.
 Traditional palette · The photographs are black and white. The diary names only yellow and black, on painted window frames. Red and blue come from descriptions of the same county of 1898.
 Colour check in five views passed. Minimum contrast 12.67∶1, minimum OKLab distance 0.082.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school osynove-figures --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

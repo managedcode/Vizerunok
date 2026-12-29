@@ -14,7 +14,7 @@ On #e49a5f, the main colours are #2b1712 and #8a2c1a, with #fff1dc for accents a
 Traditional palette · The plate is monochrome. The screen colours are modern choices.
 Colour check in five views passed. Minimum contrast 6.71∶1, minimum OKLab distance 0.157.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school trypillia --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

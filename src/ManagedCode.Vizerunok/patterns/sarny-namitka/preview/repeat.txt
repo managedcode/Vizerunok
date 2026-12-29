@@ -14,7 +14,7 @@
 Традиційні барви · Червоне на суровому полотні, поруч синє й біле. На тканих кінцях 1920–1930-х років біля червоного є чорне.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4,42∶1, найменша відстань в OKLab — 0,112.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school sarny-namitka --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

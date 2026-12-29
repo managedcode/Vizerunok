@@ -13,7 +13,7 @@ On #b06f3e, the main colours are #fbf0d3 and #274a2c, with #f0bf62 for accents a
 Traditional palette · The sources we read do not name the colours of these bowls. We took brown fired clay, light slip, green, honey yellow and dark brown.
 Colour check in five views passed. Minimum contrast 3.35∶1, minimum OKLab distance 0.179.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school shatryshche-stencil --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

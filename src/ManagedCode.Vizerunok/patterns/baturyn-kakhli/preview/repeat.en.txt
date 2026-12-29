@@ -16,7 +16,7 @@ On #0f4a3a, the main colours are #7fbf7a and #3b9470, with #f3e6a8 for accents a
 Traditional palette · Green glaze or bare clay. Dearer tiles and rosettes were white, yellow, green, turquoise and blue. The light and dark greens here show how glaze lies on relief.
 Colour check in five views passed. Minimum contrast 4.58∶1, minimum OKLab distance 0.136.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school baturyn-kakhli --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

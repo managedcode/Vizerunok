@@ -15,7 +15,7 @@
 Традиційні барви · На плахті И-122 на синьому тлі видно білу бавовну, гірчичний шовк і червону вовну.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 11,39∶1, найменша відстань в OKLab — 0,182.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school plakhta --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

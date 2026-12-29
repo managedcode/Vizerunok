@@ -15,7 +15,7 @@ On #1b1613, the main colours are #f3d88f and #c5341f, with #e58f22 for accents a
 Traditional palette · The ground is mostly black, sometimes red. The figures are red, yellow and green.
 Colour check in five views passed. Minimum contrast 12.34∶1, minimum OKLab distance 0.166.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school kirovohrad-pysanka --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

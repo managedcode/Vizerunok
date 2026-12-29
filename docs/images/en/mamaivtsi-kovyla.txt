@@ -13,7 +13,7 @@ On #18454d, the main colours are #f5ecd4 and #c92a1e, with #f1b930 for accents a
 Traditional palette · Flowers repeated the bright colours of Bukovynian embroidery. Beadwork of the time loved red, yellow, green, blue and white. The feather grass kept its natural pale colour. We chose the dark blue-green ground ourselves.
 Colour check in five views passed. Minimum contrast 8.34∶1, minimum OKLab distance 0.085.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school mamaivtsi-kovyla --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

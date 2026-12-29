@@ -33,7 +33,7 @@ internal static class TileJoints
             body = Abstract.Tile(school, index, round, calm, natural, split: true, heavyThread: heavy);
             if (Scene.Mask(body).Seamless) return (body, calm);
         }
-        return (Joined.Get(body, Join), calm);
+        return (Scene.Mask(body).Closes ? body : Joined.Get(body, Join), calm);
     }
 
     // Ink that stops at the cut has nothing to continue. Paint it once more
@@ -77,24 +77,28 @@ internal static class TileJoints
     // Copy the whole edge only where the lines do not find each other.
     private static string Join(string body)
     {
+        var mask = Contacts.Rasterize(body);
         var joined = body;
         for (var i = 0; i < 4; i++)
         {
-            if (Contacts.Measure(joined).Closes) return joined;
-            joined = WrapInk(joined, exact: false);
+            // Each repair only appends paths. Paint the new bars over the
+            // previous mask and inspect the edges without recounting its area.
+            var bars = WrapInk(mask, exact: false);
+            joined += bars;
+            mask.Paint(bars);
+            if (mask.Closes()) return joined;
         }
-        return Contacts.Measure(joined).Closes ? joined : WrapInk(body, exact: true);
+        return body + WrapInk(Contacts.Rasterize(body), exact: true);
     }
 
     // Continue the ink of a cut curve on the opposite edge. Only the outer
     // sample of the indexed mask belongs to the join. Keep the interior paths
     // intact, and give the four copies of the shared corner the same colour.
-    private static string WrapInk(string body, bool exact)
+    private static string WrapInk(Contacts.Mask mask, bool exact)
     {
         const int N = Contacts.Mask.N;
         const int Last = N - 1;
         const double Step = 24d / N;
-        var mask = Contacts.Rasterize(body);
         var canvas = new Canvas();
         var tile = new T(canvas, 0, 0);
         var corner = First(First(mask[0, 0], mask[Last, 0]), First(mask[0, Last], mask[Last, Last]));
@@ -103,7 +107,7 @@ internal static class TileJoints
             Wrap(side, vertical: false);
             Wrap(side, vertical: true);
         }
-        return body + canvas.Body();
+        return canvas.Body();
 
         static byte First(byte a, byte b) => a == 0 ? b : a;
 

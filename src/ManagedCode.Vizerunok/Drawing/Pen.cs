@@ -1,3 +1,4 @@
+using System.Runtime.CompilerServices;
 using System.Text;
 using static ManagedCode.Vizerunok.Drawing.Canvas;
 
@@ -102,14 +103,19 @@ internal sealed class Pen(Canvas canvas, double x, double y, double scale = 1, d
 
     private string Points(params ReadOnlySpan<(double X, double Y)> points)
     {
-        var text = new StringBuilder();
+        var text = new DefaultInterpolatedStringHandler(0, points.Length * 2, null, stackalloc char[64]);
+        var separator = false;
         foreach (var point in points)
         {
             var (px, py) = Map(point);
-            text.Append(text.Length == 0 ? "" : " ").Append(Number(px)).Append(' ').Append(Number(py));
+            if (separator) text.AppendLiteral(" ");
+            text.AppendLiteral(Number(px));
+            text.AppendLiteral(" ");
+            text.AppendLiteral(Number(py));
+            separator = true;
         }
 
-        return text.ToString();
+        return text.ToStringAndClear();
     }
 
     private (double X, double Y) Map((double X, double Y) point)

@@ -8,12 +8,13 @@ internal readonly record struct Field(JsonElement Value, string Path)
 {
     internal InvalidDataException Error(string message) => new($"{Path}: {message}");
 
-    internal Field this[string key] => Has(key) ? new(Value.GetProperty(key), $"{Path}.{key}")
-        : throw Error($"missing {key}");
+    internal Field this[string key] => Value.ValueKind == JsonValueKind.Object && Value.TryGetProperty(key, out var item)
+        ? new(item, $"{Path}.{key}") : throw Error($"missing {key}");
 
     internal bool Has(string key) => Value.ValueKind == JsonValueKind.Object && Value.TryGetProperty(key, out _);
     internal bool IsNull => Value.ValueKind == JsonValueKind.Null;
-    internal Field? Optional(string key) => Has(key) && !this[key].IsNull ? this[key] : null;
+    internal Field? Optional(string key) => Value.ValueKind == JsonValueKind.Object &&
+        Value.TryGetProperty(key, out var item) && item.ValueKind != JsonValueKind.Null ? new(item, $"{Path}.{key}") : null;
 
     internal string Text() => Value.ValueKind == JsonValueKind.String && Value.GetString() is { } s && !string.IsNullOrWhiteSpace(s)
         ? s : throw Error("expected non-empty text");
@@ -44,6 +45,23 @@ internal readonly record struct Field(JsonElement Value, string Path)
 
     internal double Number(double min = -1000, double max = 1000) => Value.ValueKind == JsonValueKind.Number &&
         Value.TryGetDouble(out var n) && n >= min && n <= max ? n : throw Error($"expected a number from {min} to {max}");
+
+    // Drawing coordinates dominate the catalogue. Materialize the path of a
+    // coordinate only for an error, keeping diagnostics identical for folders.
+    internal double[] Numbers(int min = 0, int max = 10000, double limit = 1000)
+    {
+        if (Value.ValueKind != JsonValueKind.Array || Value.GetArrayLength() < min || Value.GetArrayLength() > max)
+            throw Error($"expected an array with {min} to {max} items");
+        var result = new double[Value.GetArrayLength()];
+        var index = 0;
+        foreach (var item in Value.EnumerateArray())
+        {
+            if (item.ValueKind != JsonValueKind.Number || !item.TryGetDouble(out var value) || value < -limit || value > limit)
+                throw new Field(item, $"{Path}[{index}]").Error($"expected a number from {-limit} to {limit}");
+            result[index++] = value;
+        }
+        return result;
+    }
 
     internal Uri Link() => Uri.TryCreate(Text(), UriKind.Absolute, out var uri) && uri.Scheme is "http" or "https" &&
         uri.Host.Length > 0 && uri.UserInfo.Length == 0 ? uri : throw Error("expected an absolute HTTP or HTTPS URL");

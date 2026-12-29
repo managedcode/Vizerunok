@@ -13,7 +13,7 @@ On #efdcb0, the main colours are #b5281c and #1b1a20, with #dba03a for accents a
 Traditional palette · Red, black, green, yellow and white. Older carpets have a light or green ground, newer ones a black or dark red one.
 Colour check in five views passed. Minimum contrast 4.10∶1, minimum OKLab distance 0.209.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school bekhy-kulaky --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

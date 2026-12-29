@@ -9,6 +9,9 @@ internal abstract class LetterCloth
     internal abstract bool Closes { get; }
     internal abstract void Write(StringBuilder defs, StringBuilder svg, string prefix, string[] colors, int width, int height);
 
+    private static readonly string[] Stitches = Enumerable.Range(0, 81)
+        .Select(i => FormattableString.Invariant($"M{i % 9} {i / 9}h1v1h-1z")).ToArray();
+
     protected static Dictionary<(int Number, bool Digit), string> Symbols(StringBuilder defs, string prefix,
         IEnumerable<PatternLetter> signs, string main, string vowel, string accent, string detail)
     {
@@ -24,11 +27,11 @@ internal abstract class LetterCloth
             var stamp = new Canvas();
             for (var role = '1'; role <= '2'; role++)
             {
-                var fill = role == '1' ? body : heart;
+                var paint = $"fill=\"{(role == '1' ? body : heart)}\"";
                 for (var i = 0; i < sign.Sign.Length; i++)
                 {
                     if (sign.Sign[i] == role)
-                        stamp.Add($"fill=\"{fill}\"", FormattableString.Invariant($"M{i % 9} {i / 9}h1v1h-1z"));
+                        stamp.Add(paint, Stitches[i]);
                 }
             }
             defs.Append($"<g id=\"{id}\" transform=\"translate(-4 -4)\">").Append(stamp.Body()).Append("</g>");

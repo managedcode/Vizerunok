@@ -15,7 +15,7 @@ On #ffc72e, the main colours are #15100f and #15100f, with #d9102b for accents a
 Traditional palette · Cutouts may be monochrome or combine several colours of paper.
 Colour check in five views passed. Minimum contrast 11.08∶1, minimum OKLab distance 0.271.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school vytynanka --scheme axis --grid 2 --variety 3 --shape cover --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

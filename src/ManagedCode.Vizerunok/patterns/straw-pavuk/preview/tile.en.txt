@@ -15,7 +15,7 @@ On #8a1b20, the main colours are #f5cf66 and #d08f35, with #fff0bf for accents a
 Traditional palette · Straw gold with darker straws inside and light thread knots. The deep red ground is our choice, for a festive mood.
 Colour check in five views passed. Minimum contrast 5.65∶1, minimum OKLab distance 0.090.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school straw-pavuk --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

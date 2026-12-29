@@ -15,7 +15,7 @@ On #ffffff, the main colours are #c8102e and #c8102e, with #c8102e for accents a
 Traditional palette · Red and white.
 Colour check in five views passed. Minimum contrast 4.88∶1, minimum OKLab distance 0.463.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school krolevets --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

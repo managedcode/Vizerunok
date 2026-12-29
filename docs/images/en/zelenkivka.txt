@@ -15,7 +15,7 @@ Lightness adjusted for visibility #a51d18 → #850004.
 Traditional palette · Brown baked dough and red viburnum come from the story. The green of the leaves is our addition.
 Colour check in five views passed. Minimum contrast 5.63∶1, minimum OKLab distance 0.086.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school zelenkivka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

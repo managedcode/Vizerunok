@@ -15,7 +15,7 @@ On #632c12, the main colours are #fcf0d4 and #ecae2c, with #180f0a for accents a
 Traditional palette · The pen drawings show no colours, and the artist of 2023 chose hers herself. Ours are a guess too, a brown like onion skin with white, yellow, green and a little black.
 Colour check in five views passed. Minimum contrast 9.22∶1, minimum OKLab distance 0.173.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school radyvyliv-notebooks --scheme repeat --grid 3 --variety 1 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

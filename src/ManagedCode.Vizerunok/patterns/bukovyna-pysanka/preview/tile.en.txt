@@ -14,7 +14,7 @@ On #1b1412, the main colours are #f8ebcb and #e2a033, with #6f9440 for accents a
 Traditional palette · The ground is mostly burgundy, brown, black or red. The lines are white, yellow, orange and green, with a little blue.
 Colour check in five views passed. Minimum contrast 15.15∶1, minimum OKLab distance 0.087.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school bukovyna-pysanka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

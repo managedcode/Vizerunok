@@ -17,7 +17,7 @@ Lightness adjusted for visibility #b3262b → #c53939, #43703a → #1c4813.
 Traditional palette · The 1913 copies show red, yellow and blue flowers with olive leaves on a light ground. We made the greens cooler and replaced the pink with blue. The colour set led by blue is our choice.
 Colour check in five views passed. Minimum contrast 6.83∶1, minimum OKLab distance 0.082.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school petrykivka+hutsul-pysanka --scheme medallion --grid 1 --variety 3 --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

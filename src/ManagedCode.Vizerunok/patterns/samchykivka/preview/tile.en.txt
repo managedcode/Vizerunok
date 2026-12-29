@@ -15,7 +15,7 @@ On #fdf8ec, the main colours are #bf2620 and #1d3f7d, with #e8ae30 for accents a
 Traditional palette · Yellow, green, blue and red are the main colours. Violet, brown and black are added sparingly. The ground is mostly white. We took slightly calmer shades.
 Colour check in five views passed. Minimum contrast 4.78∶1, minimum OKLab distance 0.090.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school samchykivka --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

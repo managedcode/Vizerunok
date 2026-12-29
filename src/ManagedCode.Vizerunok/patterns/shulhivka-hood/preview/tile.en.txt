@@ -15,7 +15,7 @@ Lightness adjusted for visibility #463d80 → #41377a.
 Traditional palette · The ground is nearly white. Researchers write about deep red, yellow, orange, yellow-green and red-brown. One sheet of the album has violet flowers as well. The other has only a red line and olive leaves. That red leans towards crimson, and we took a calmer one.
 Colour check in five views passed. Minimum contrast 5.19∶1, minimum OKLab distance 0.087.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school shulhivka-hood --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

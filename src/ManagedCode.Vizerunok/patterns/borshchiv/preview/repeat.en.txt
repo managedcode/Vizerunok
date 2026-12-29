@@ -14,7 +14,7 @@ On #f7efe0, the main colours are #17130f and #8a1538, with #f2b01e for accents a
 Traditional palette · Black predominates. Accents are red, cherry, blue, yellow, white, green, violet and brown. Our blue, yellow and white follow the beads.
 Colour check in five views passed. Minimum contrast 16.06∶1, minimum OKLab distance 0.152.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school borshchiv --scheme repeat --grid 4 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

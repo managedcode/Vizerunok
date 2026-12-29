@@ -17,7 +17,7 @@ Lightness adjusted for visibility #fff3cf → #d7cca9, #b8985c → #af8f53.
 Traditional palette · Silver, gilded silver and the dark red velvet of the fez.
 Colour check in five views passed. Minimum contrast 10.10∶1, minimum OKLab distance 0.086.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school topelik --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

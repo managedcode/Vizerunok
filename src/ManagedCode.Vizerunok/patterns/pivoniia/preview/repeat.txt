@@ -18,7 +18,7 @@
 Авторські барви · Червоні пелюстки, жовті тичинки й зелене листя взяті від рослини. Кремове тло ми вибрали самі.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,30∶1, найменша відстань в OKLab — 0,089.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school pivoniia --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

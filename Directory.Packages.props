@@ -4,6 +4,9 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageVersion Include="SkiaSharp" Version="4.159.0" />
+    <PackageVersion Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.159.0" />
+    <PackageVersion Include="Svg.Skia" Version="6.0.0" />
     <PackageVersion Include="System.CommandLine" Version="2.0.16" />
     <PackageVersion Include="TUnit" Version="1.76.28" />
   </ItemGroup>

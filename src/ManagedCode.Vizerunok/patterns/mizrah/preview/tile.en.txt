@@ -14,7 +14,7 @@ On #1b1714, the main colours are #efe0ba and #629aa9, with #cb4a2a for accents a
 Traditional palette · The papercut from Pidkamin is cream paper on black, painted blue-green, red, yellow and orange. Our second set follows a Galician work of 1875, light paper on bright red and black, in calmer shades.
 Colour check in five views passed. Minimum contrast 13.34∶1, minimum OKLab distance 0.097.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school mizrah --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

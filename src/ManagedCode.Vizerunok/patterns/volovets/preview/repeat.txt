@@ -16,7 +16,7 @@
 Традиційні барви · Червоний і синій на білому. У ХІХ столітті шили також чорним із червоним або самим червоним. Багатобарвність прийшла згодом.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 5,43∶1, найменша відстань в OKLab — 0,090.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school volovets --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

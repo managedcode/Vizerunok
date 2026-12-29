@@ -16,7 +16,7 @@
 Традиційні барви · Кремовий, зелений, помаранчево-червоний і темно-коричневий.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 13,68∶1, найменша відстань в OKLab — 0,081.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school smotrych --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

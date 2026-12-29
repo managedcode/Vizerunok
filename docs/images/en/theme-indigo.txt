@@ -13,7 +13,7 @@ Lightness adjusted for visibility #835dbe → #8f69cb.
 Traditional palette · Brown crust, golden and pale dough. We chose these colours after the bread itself, because the reports do not describe them.
 Colour check in five views passed. Minimum contrast 3.03∶1, minimum OKLab distance 0.091.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --scheme letters --shape card --style abstract --roundness 0 --calm 0 --theme indigo --language english -- 'Lviv'
 
 Sources

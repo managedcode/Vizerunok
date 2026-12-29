@@ -13,7 +13,7 @@ On #221513, the main colours are #f6ac2a and #ba6922, with #fff2ae for accents a
 Traditional palette · Brass, later also nickel silver.
 Colour check in five views passed. Minimum contrast 8.23∶1, minimum OKLab distance 0.166.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school mosiazh --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

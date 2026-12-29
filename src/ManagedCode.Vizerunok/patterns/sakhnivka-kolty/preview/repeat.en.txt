@@ -16,7 +16,7 @@ Lightness adjusted for visibility #94231f → #9b2a25.
 Traditional palette · Gold, blue, red, white and turquoise, with a little green, yellow and black. We also show silver with black niello.
 Colour check in five views passed. Minimum contrast 4.87∶1, minimum OKLab distance 0.085.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school sakhnivka-kolty --scheme repeat --grid 4 --variety 2 --arrangement brick --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

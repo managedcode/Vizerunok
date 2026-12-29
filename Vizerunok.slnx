@@ -8,5 +8,6 @@
   <Folder Name="/tests/">
     <Project Path="tests/ManagedCode.Vizerunok.Tests/ManagedCode.Vizerunok.Tests.csproj" />
     <Project Path="tests/Wasm/Parity.csproj" />
+    <Project Path="eng/Profile.csproj" />
   </Folder>
 </Solution>

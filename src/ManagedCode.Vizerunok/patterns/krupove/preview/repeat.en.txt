@@ -15,7 +15,7 @@ On #f8f5ec, the main colours are #b3211f and #2b2426, with #dfca93 for accents a
 Traditional palette · The cloth is white or the colour of raw linen. Red leads in the pattern, with a little black.
 Colour check in five views passed. Minimum contrast 5.19∶1, minimum OKLab distance 0.127.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school krupove --scheme repeat --grid 4 --variety 2 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

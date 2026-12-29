@@ -16,7 +16,7 @@ On #f7efdc, the main colours are #b82a30 and #1f2a55, with #3f86ba for accents a
 Traditional palette · Red, two blues and cream come from the woven towels, ochre stands for gold thread. The embroidered flowers were pink, yellow, violet and orange, and the houses were green. We recoloured them to match.
 Colour check in five views passed. Minimum contrast 4.62∶1, minimum OKLab distance 0.094.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school azov-greek --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

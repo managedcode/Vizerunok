@@ -14,7 +14,7 @@ On #fbf4e2, the main colours are #b4281d and #254487, with #e39a2d for accents a
 Traditional palette · The copies of 1913 show red, blue, yellow-orange and olive green on light paper. Some also have a raspberry colour, which we left out. We took a calm brick red.
 Colour check in five views passed. Minimum contrast 5.03∶1, minimum OKLab distance 0.085.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school petrykivka-papir --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

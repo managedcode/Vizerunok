@@ -15,7 +15,7 @@ On #ebe2cf, the main colours are #1c1a20 and #a8242c, with #5f8a58 for accents a
 Traditional palette · Black dominates. Red, pink, violet, blue and green appear only as small touches. Our drawings keep the red, violet and green.
 Colour check in five views passed. Minimum contrast 13.21∶1, minimum OKLab distance 0.100.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school kucha --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

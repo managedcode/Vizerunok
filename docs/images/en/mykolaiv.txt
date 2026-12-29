@@ -14,7 +14,7 @@ Lightness adjusted for visibility #8f8678 → #92897b.
 Traditional palette · Red and black on white, light brown on the man’s shirt. The rushnyk is white on white. We darkened its ground so that the thread can be seen.
 Colour check in five views passed. Minimum contrast 4.36∶1, minimum OKLab distance 0.085.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school mykolaiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

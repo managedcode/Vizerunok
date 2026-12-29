@@ -16,7 +16,7 @@ Lightness adjusted for visibility #27549b → #1e4b91, #44784a → #588d5e.
 Traditional palette · Red, green and blue, seldom yellow, with no more than three colours on one branch. The ground was whitewash, and a stove was sometimes made light blue with laundry blue. The hearth ledge itself was yellow or grey with a red clay edge.
 Colour check in five views passed. Minimum contrast 4.62∶1, minimum OKLab distance 0.081.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school khodorivtsi-prypichok --scheme repeat --grid 4 --variety 2 --arrangement brick --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

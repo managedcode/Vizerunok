@@ -107,7 +107,7 @@ internal static class GeometryReader
         }
         f.Only("shape", "role", "args", "at", "rounded", "stroke", "width", "path");
         var role = Role(f["role"]);
-        var args = f["args"].Items().Select(x => x.Number()).ToArray();
+        var args = f["args"].Numbers();
         var n = args.Length;
         var valid = shape switch
         {
@@ -127,9 +127,9 @@ internal static class GeometryReader
             _ => throw f["shape"].Error($"unknown vector part '{shape}'"),
         };
         if (!valid) throw f["args"].Error($"invalid arguments for {shape}");
-        var at = f.Optional("at")?.Items(5, 5).Select(x => x.Number(-3600, 3600)).ToArray() ?? [0, 0, 1, 0, 1];
+        var at = f.Optional("at")?.Numbers(5, 5, 3600) ?? [0, 0, 1, 0, 1];
         if (at[2] <= 0 || Math.Abs(at[4]) != 1) throw f.Error("invalid scale or reflection");
-        var rounded = f.Optional("rounded")?.Items(n, n).Select(x => x.Number()).ToArray();
+        var rounded = f.Optional("rounded")?.Numbers(n, n);
         var stroke = f.Optional("stroke") is { } ink ? Role(ink) : null;
         var path = shape == "path" ? f["path"].Text() : null;
         if (path is not null && (path[0] != 'M' || path.IndexOf('z', StringComparison.Ordinal) != path.Length - 1 || path.Any(c => !"MLCAhz0123456789. -".Contains(c))))

@@ -27,12 +27,15 @@ internal static class MixInk
             (roles[shape], roles[ink]) = (roles[ink], roles[shape]);
         }
 
-        var result = body.ToCharArray();
-        for (var i = 0; i < result.Length - 1; i++)
+        return string.Create(body.Length, (body, map: new string(roles)), static (result, state) =>
         {
-            if (result[i] == '@') result[i + 1] = roles[result[i + 1] - '0'];
-        }
-        return new string(result);
+            state.body.CopyTo(result);
+            while (result.IndexOf('@') is >= 0 and var at)
+            {
+                result[at + 1] = state.map[result[at + 1] - '0'];
+                result = result[(at + 2)..];
+            }
+        });
     }
 
     // With only one ink, use the cloth itself for cuts. Try the eight ways

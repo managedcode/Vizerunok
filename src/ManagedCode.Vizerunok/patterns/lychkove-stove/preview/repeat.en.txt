@@ -16,7 +16,7 @@ Lightness adjusted for visibility #3d7a4b → #559262, #2b528f → #264c89.
 Traditional palette · Red, green and blue on white. One of the two stoves had yellow too.
 Colour check in five views passed. Minimum contrast 4.77∶1, minimum OKLab distance 0.081.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school lychkove-stove --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

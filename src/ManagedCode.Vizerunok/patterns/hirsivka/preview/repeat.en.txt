@@ -16,7 +16,7 @@ On #fff9ef, the main colours are #38273c and #74468a, with #d49b1e for accents a
 Traditional palette · Cream silk and brownish ends on Etn-460, white and yellow silk on Etn-461.
 Colour check in five views passed. Minimum contrast 12.99∶1, minimum OKLab distance 0.166.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school hirsivka --scheme repeat --grid 3 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

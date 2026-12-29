@@ -8,10 +8,13 @@ internal sealed class Cache<TKey, TValue>(int capacity) where TKey : notnull
 {
     private readonly ConcurrentDictionary<TKey, TValue> _items = new();
 
-    internal TValue Get(TKey key, Func<TKey, TValue> create)
+    internal TValue Get(TKey key, Func<TKey, TValue> create) =>
+        Get(key, create, static (k, factory) => factory(k));
+
+    internal TValue Get<TState>(TKey key, TState state, Func<TKey, TState, TValue> create)
     {
         if (_items.TryGetValue(key, out var value)) return value;
         if (_items.Count >= capacity) _items.Clear();
-        return _items.GetOrAdd(key, create);
+        return _items.GetOrAdd(key, create, state);
     }
 }

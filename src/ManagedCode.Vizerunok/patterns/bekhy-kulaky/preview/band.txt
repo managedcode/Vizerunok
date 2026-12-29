@@ -17,7 +17,7 @@
 Традиційні барви · Червоний, чорний, зелений, жовтий і білий. У давніших килимів тло світле або зелене, у новіших чорне чи темно-червоне.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 4,10∶1, найменша відстань в OKLab — 0,088.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school bekhy-kulaky --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

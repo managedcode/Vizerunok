@@ -17,7 +17,7 @@ Lightness adjusted for visibility #2f7070 → #3f7f7f.
 Traditional palette · Dark blue, dark red and grey-green on cream paper, as in the printed picture of the 1926 wallpaper.
 Colour check in five views passed. Minimum contrast 6.89∶1, minimum OKLab distance 0.090.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school kozyn-shpalera --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -18,7 +18,7 @@
 Традиційні барви · Темно-синя чи чорна фарба на полотні, іноді обидві.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 12,58∶1, найменша відстань в OKLab — 0,671.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school vybiika+lemko+poltava --scheme repeat --grid 4 --variety 3 --arrangement brick --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Київ'
 
 Джерела

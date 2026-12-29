@@ -13,7 +13,7 @@ On #28503c, the main colours are #fbf0d6 and #ecb84c, with #e58a4a for accents a
 Traditional palette · Brown, green and yellow glazes, white and brick red clay. Here the ground is dark green. Older bowls were red or white, and we have such variants too. We chose the shades for the screen.
 Colour check in five views passed. Minimum contrast 7.60∶1, minimum OKLab distance 0.093.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school vasylkiv --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

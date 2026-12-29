@@ -13,7 +13,7 @@ On #4a1621, the main colours are #e07c2a and #f3dfb6, with #4d8b54 for accents a
 Traditional palette · Carpets from Kosiv and nearby join a flesh tone, orange, yellow, red, burgundy and green. In the factory years orange and yellow were loved most, next to white and black.
 Colour check in five views passed. Minimum contrast 4.49∶1, minimum OKLab distance 0.093.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school kosiv-hranychnyk --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -15,7 +15,7 @@ On #7a3422, the main colours are #f7e9ca and #86b268, with #e2b04a for accents a
 Traditional palette · Cream, green and dark brown slip on red-brown clay. The ochre and the exact screen shades are our choice.
 Colour check in five views passed. Minimum contrast 6.92∶1, minimum OKLab distance 0.206.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school bubnivka --scheme repeat --grid 3 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

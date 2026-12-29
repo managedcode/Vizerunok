@@ -12,18 +12,22 @@ Keep one-off instructions out of this guide. `CLAUDE.md` points here so both too
 
 ## Commands
 
-Install the .NET 10 and 11 SDKs. Run the checks in order from the repository root with SDK 11. The library and TUnit suite target both frameworks. SDK 11 packs the native tools and the single `net10.0` fallback, which rolls forward to .NET 11. Only site publishing needs Docker with Buildx and Linux x64 support, including on Apple silicon. The worker comparison uses Node.js 24.
+Install the .NET 10 and 11 SDKs. Run the checks in order from the repository root with SDK 11. The library, its tests and the profiling harness target both frameworks. Build and test the CLI, including its Native AOT packages and framework-dependent fallback, on .NET 11. Only site publishing needs Docker with Buildx and Linux x64 support, including on Apple silicon. The worker comparison uses Node.js 24.
 
 ```sh
 dotnet restore Vizerunok.slnx
 dotnet format Vizerunok.slnx --verify-no-changes --no-restore
 dotnet build Vizerunok.slnx -c Release --no-restore -warnaserror
 dotnet run --project src/ManagedCode.Vizerunok.Cli -c Release --no-build -- validate
-dotnet test --solution Vizerunok.slnx -c Release --no-build
+DOTNET_GCHeapHardLimit=C0000000 dotnet test --solution Vizerunok.slnx -c Release --no-build --max-parallel-test-modules 1 --maximum-parallel-tests 3
+dotnet run --project eng/Profile.csproj -c Release --no-build -f net10.0 -- one
+dotnet run --project eng/Profile.csproj -c Release --no-build -f net11.0 -- one
 dotnet run --project src/ManagedCode.Vizerunok.Cli -c Release --no-build -- check
 dotnet publish src/ManagedCode.Vizerunok.Site -c Release -warnaserror
 dotnet run --project tests/Wasm -c Release --no-build | node tests/Wasm/compare.mjs src/ManagedCode.Vizerunok.Site/bin/Release/net10.0/publish/wwwroot
 ```
+
+The local test command runs the two large test matrices in sequence, with a 3 GiB managed heap limit per process. Each profiling command draws 2,000 distinct inputs in a fresh process. Compare the SVG hashes, CPU time, bytes allocated per draw and managed heap change after collection.
 
 Build the pages with Astro from the data and pictures that `Atlas` exports, and keep one Native AOT WebAssembly generator. Keep the compiler, runtime and Emscripten pinned. Before deploying, run the published worker and compare SVG and TXT bytes with CoreCLR for both languages, every school, mixes and all settings.
 

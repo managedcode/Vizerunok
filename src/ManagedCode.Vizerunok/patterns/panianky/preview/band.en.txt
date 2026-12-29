@@ -17,7 +17,7 @@ On #a65e28, the main colours are #fffaf0 and #730d26, with #fbd25a for accents a
 Traditional palette · Beet juice colours the dough from pink to red, and the icing is white, yellow or green. We chose a dark beet red on the honey brown of baked dough.
 Colour check in five views passed. Minimum contrast 4.37∶1, minimum OKLab distance 0.110.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school panianky --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

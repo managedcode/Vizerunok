@@ -1,5 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
     <OutputType>Exe</OutputType>
     <PackAsTool>true</PackAsTool>
     <PublishAot Condition="'$(RuntimeIdentifier)' != 'any'">true</PublishAot>
@@ -8,8 +9,6 @@
     <CreateRidSpecificToolPackages Condition="'$(RuntimeIdentifier)' == ''">false</CreateRidSpecificToolPackages>
     <PackageId>Vizerunok</PackageId>
     <ToolCommandName>vizerunok</ToolCommandName>
-    <!-- A single net10.0 fallback also runs on machines with only .NET 11. -->
-    <RollForward>Major</RollForward>
     <Description>Draw Ukrainian folk patterns and badges from names, with a story for every SVG.</Description>
     <JsonSerializerIsReflectionEnabledByDefault>false</JsonSerializerIsReflectionEnabledByDefault>
   </PropertyGroup>
@@ -22,9 +21,19 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="SkiaSharp" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" />
+    <PackageReference Include="Svg.Skia" />
     <PackageReference Include="System.CommandLine" />
     <ProjectReference Include="../ManagedCode.Vizerunok/ManagedCode.Vizerunok.csproj" />
     <None Include="../../README.md" Pack="true" PackagePath="/" Visible="false" />
     <InternalsVisibleTo Include="ManagedCode.Vizerunok.Tests" />
   </ItemGroup>
+  <!-- The Windows graphics packages ship their debugging symbols as native assets. -->
+  <Target Name="ExcludeNativeSymbols" AfterTargets="ComputeFilesToPublish">
+    <ItemGroup>
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)"
+        Condition="'%(Filename)%(Extension)' == 'libSkiaSharp.pdb' Or '%(Filename)%(Extension)' == 'libHarfBuzzSharp.pdb'" />
+    </ItemGroup>
+  </Target>
 </Project>

@@ -14,7 +14,7 @@ On #2f3530, the main colours are #dfa556 and #c9442c, with #fbeccb for accents a
 Traditional palette · The old photographs are black and white. We chose the gold of a baked crust, light dough and a dark cloth like the one under the breads. The red comes from Easter eggs.
 Colour check in five views passed. Minimum contrast 5.21∶1, minimum OKLab distance 0.102.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school azov-psatyr --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

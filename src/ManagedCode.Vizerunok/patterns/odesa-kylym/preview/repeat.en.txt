@@ -15,7 +15,7 @@ Lightness adjusted for visibility #1f7071 → #166a6b.
 Traditional palette · The carpets are black, red, bright pink, olive and teal, with some orange and violet. We put straw in place of the pink and kept five colours.
 Colour check in five views passed. Minimum contrast 3.44∶1, minimum OKLab distance 0.081.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school odesa-kylym --scheme repeat --grid 2 --variety 1 --arrangement mirror --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

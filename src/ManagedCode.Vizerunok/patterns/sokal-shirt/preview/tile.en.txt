@@ -14,7 +14,7 @@ On #fffaf2, the main colours are #1d1a1c and #8f1322, with #d99a1e for accents a
 Traditional palette · Most often black alone. Some villages added red, and more colours came after the First World War.
 Colour check in five views passed. Minimum contrast 16.50∶1, minimum OKLab distance 0.122.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school sokal-shirt --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

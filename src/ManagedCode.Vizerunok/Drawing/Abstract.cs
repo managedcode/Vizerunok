@@ -7,13 +7,27 @@ internal static class Abstract
     internal static string Tile(string school, int index, double roundness, double calm, bool natural = false) =>
         Tile(Schools.Get(school), index, roundness, calm, natural);
 
-    internal static string Tile(School school, int index, double roundness, double calm, bool natural = false, string form = "tile", bool split = false, bool heavyThread = false) =>
-        Tiles.Get((school.Art, index, roundness, calm, natural, form, split, heavyThread), static key =>
+    internal static string Tile(School school, int index, double roundness, double calm, bool natural = false, string form = "tile", bool split = false, bool heavyThread = false)
+    {
+        // Counted cells in the same picture have identical paths for every
+        // calmness. Small and full tiles often select the same drawing.
+        var motif = school.Art.Draw[index];
+        if (!natural && motif.Pictures.Count == 1 && motif.Pictures["tile"].Parts is [{ Cells: not null }])
+        {
+            calm = 0;
+            form = "tile";
+        }
+        return Tiles.Get((school.Art, index, roundness, calm, natural, form, split, heavyThread), static key =>
         {
             var canvas = new Canvas(key.Round) { SplitStitches = key.Split, HeavyThread = key.HeavyThread };
             key.School.Draw[key.Motif].Render(canvas, key.Calm, key.Natural, key.School.Pen, key.Form);
-            return canvas.Body();
+            var body = canvas.Body();
+            if (!key.Natural && key.Round == 0 && key.School.Draw[key.Motif].Pictures is { Count: 1 } pictures &&
+                pictures["tile"].Parts is [{ Cells: { } cells }])
+                return Scene.MeasureGrid(body, cells, key.Split);
+            return Scene.Reuse(body);
         });
+    }
 
     internal static DrawingResult Draw(School school, string name, PatternOptions options)
     {

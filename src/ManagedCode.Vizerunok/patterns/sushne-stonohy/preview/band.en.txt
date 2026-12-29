@@ -17,7 +17,7 @@ Lightness adjusted for visibility #b87333 → #c27c3d.
 Traditional palette · Black ground, white and yellow lines, red bodies. The centipedes were now red, now yellow. The thin brown line stands for the bronze dye that was used now and then in Kamianka county. The colour of the storks is not described, so their white is our choice.
 Colour check in five views passed. Minimum contrast 16.06∶1, minimum OKLab distance 0.087.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school sushne-stonohy --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

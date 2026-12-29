@@ -4,7 +4,7 @@ cd "$(dirname "$0")/.."
 
 tests=tests/ManagedCode.Vizerunok.Tests
 catalogue=src/ManagedCode.Vizerunok/patterns
-cli=(dotnet src/ManagedCode.Vizerunok.Cli/bin/Release/net10.0/ManagedCode.Vizerunok.Cli.dll)
+cli=(dotnet src/ManagedCode.Vizerunok.Cli/bin/Release/net11.0/ManagedCode.Vizerunok.Cli.dll)
 
 # Rebuild the embedded catalogue before drawing any examples.
 dotnet build "$tests" -c Release -warnaserror

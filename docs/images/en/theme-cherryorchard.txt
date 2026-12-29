@@ -12,7 +12,7 @@ On #491731, the main colours are #fcbdd7 and #de566f, with #8bc169 for accents a
 Traditional palette · Brown crust, golden and pale dough. We chose these colours after the bread itself, because the reports do not describe them.
 Colour check in five views passed. Minimum contrast 3.30∶1, minimum OKLab distance 0.088.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --scheme letters --shape card --style abstract --roundness 0 --calm 0 --theme cherry-orchard --language english -- 'Lviv'
 
 Sources

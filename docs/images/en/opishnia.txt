@@ -13,7 +13,7 @@ On #2f5b3a, the main colours are #f8ebcb and #e6b85a, with #c9683f for accents a
 Traditional palette · Cream and green slip with dark strokes on red-brown clay, as on the museum bowls. White and green grounds are described on Wikipedia. The ochre and the screen shades are our choice.
 Colour check in five views passed. Minimum contrast 6.23∶1, minimum OKLab distance 0.139.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school opishnia --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

@@ -13,7 +13,7 @@ On #f2e3c9, the main colours are #201e2e and #201e2e, with #f2e3c9 for accents a
 Traditional palette · Dark blue or black paint on linen, sometimes both.
 Colour check in five views passed. Minimum contrast 12.58∶1, minimum OKLab distance 0.671.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school vybiika --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

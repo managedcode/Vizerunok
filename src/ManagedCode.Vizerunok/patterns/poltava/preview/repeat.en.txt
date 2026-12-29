@@ -16,7 +16,7 @@ On #fffdf4, the main colours are #596064 and #b08a4e, with #8b979d for accents a
 Traditional palette · White on white, sometimes with unbleached or ash-grey thread for contrast. We draw in grey and sand, because white on white would not be visible.
 Colour check in five views passed. Minimum contrast 6.18∶1, minimum OKLab distance 0.184.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school poltava --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

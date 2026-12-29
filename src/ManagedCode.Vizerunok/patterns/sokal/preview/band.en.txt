@@ -16,7 +16,7 @@ Lightness adjusted for visibility #86492a → #7a3e1e.
 Traditional palette · Green, yellow and brown on a white ground.
 Colour check in five views passed. Minimum contrast 4.72∶1, minimum OKLab distance 0.084.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school sokal --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

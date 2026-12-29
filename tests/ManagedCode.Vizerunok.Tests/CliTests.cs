@@ -1,4 +1,5 @@
 using System.Globalization;
+using System.IO.Pipelines;
 using System.Text;
 using System.Text.Json;
 
@@ -19,6 +20,73 @@ public sealed class CliTests : IDisposable
         using var stderr = new StringWriter(CultureInfo.InvariantCulture);
         var code = await Cli.Program.RunAsync(args, stdin, stdout, stderr);
         return (code, stdout.ToString(), stderr.ToString());
+    }
+
+    [Test]
+    public async Task ConvertTracesSolidRunsAndPreservesTransparencyAndSize()
+    {
+        var source = Path.Combine(Output, "original.svg");
+        var png = Path.Combine(Output, "pixels.png");
+        var traced = Path.Combine(Output, "traced.svg");
+        var copy = Path.Combine(Output, "copy.png");
+        await File.WriteAllTextAsync(source, """
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 2">
+              <rect width="1" height="2" fill="#cc2233"/>
+              <rect x="1" width="1" height="2" fill="#0000ff" fill-opacity="0.5"/>
+            </svg>
+            """);
+        foreach (var command in new[]
+        {
+            new[] { "convert", source, png, "--width", "30" },
+            new[] { "convert", png, traced },
+            new[] { "convert", traced, copy },
+        })
+        {
+            var result = await RunAsync(command);
+            await Assert.That(result.Code).IsEqualTo(0).Because(result.Error);
+        }
+        var svg = await File.ReadAllTextAsync(traced);
+        await Assert.That(svg).Contains("<path");
+        await Assert.That(svg).DoesNotContain("base64");
+        await Assert.That(svg).Contains("fill-opacity");
+        using var bitmap = SkiaSharp.SKBitmap.Decode(copy);
+        await Assert.That(bitmap.Width).IsEqualTo(30);
+        await Assert.That(bitmap.Height).IsEqualTo(20);
+        await Assert.That(bitmap.GetPixel(2, 2)).IsEqualTo(new SkiaSharp.SKColor(204, 34, 51));
+        await Assert.That(bitmap.GetPixel(12, 2).Alpha).IsEqualTo((byte)128);
+        await Assert.That(bitmap.GetPixel(22, 2).Alpha).IsEqualTo((byte)0);
+        var original = await File.ReadAllBytesAsync(png);
+        await Assert.That((await RunAsync(["convert", source, png])).Code).IsEqualTo(1);
+        await Assert.That((await File.ReadAllBytesAsync(png)).SequenceEqual(original)).IsTrue();
+    }
+
+    [Test]
+    public async Task ConvertPaintsTheGeneratedReferencesInsideACover()
+    {
+        var source = Path.Combine(Output, "cover.svg");
+        var png = Path.Combine(Output, "cover.png");
+        var pattern = PatternGenerator.Generate("Львів", new() { Shape = PatternShape.Cover });
+        await File.WriteAllTextAsync(source, pattern.Svg);
+        var result = await RunAsync(["convert", source, png, "--width", "256"]);
+        await Assert.That(result.Code).IsEqualTo(0).Because(result.Error);
+        using var bitmap = SkiaSharp.SKBitmap.Decode(png);
+        await Assert.That(bitmap.Pixels.Distinct().Count()).IsGreaterThan(1);
+        await Assert.That(bitmap.Pixels.All(pixel => pixel.Alpha == 255)).IsTrue();
+    }
+
+    [Test]
+    public async Task ConvertRejectsInvalidInputsWithoutLeavingAnOutput()
+    {
+        var source = Path.Combine(Output, "bad.svg");
+        var png = Path.Combine(Output, "bad.png");
+        await File.WriteAllTextAsync(source, "<svg");
+        await Assert.That((await RunAsync(["convert", source, png])).Code).IsEqualTo(1);
+        await Assert.That(File.Exists(png)).IsFalse();
+        await Assert.That((await RunAsync(["convert", source, source])).Code).IsEqualTo(2);
+        await Assert.That((await RunAsync(["convert", source, png, "--width", "0"])).Code).IsEqualTo(2);
+        await File.WriteAllTextAsync(png, "bad");
+        await Assert.That((await RunAsync(["convert", png, source + ".svg"])).Code).IsEqualTo(1);
+        await Assert.That(Directory.GetFiles(Output).Length).IsEqualTo(2);
     }
 
     [Test]
@@ -432,11 +500,25 @@ public sealed class CliTests : IDisposable
     public async Task BatchProcessesTwoThousandItemsInOrder()
     {
         var input = "[" + string.Join(',', Enumerable.Range(0, 2000).Select(i => $$"""{"name":"item-{{i}}"}""")) + "]";
-        var result = await RunAsync(["batch", "-", "--json"], input);
-        await Assert.That(result.Code).IsEqualTo(0);
-        using var json = JsonDocument.Parse(result.Output);
-        await Assert.That(json.RootElement.GetArrayLength()).IsEqualTo(2000);
-        await Assert.That(json.RootElement[1999].GetProperty("name").GetString()).IsEqualTo("item-1999");
+        // A whole batch can contain hundreds of megabytes of SVG. Drain the
+        // actual JSON stream as the CLI writes it, with backpressure between rows.
+        var pipe = new Pipe();
+        using var stdin = new MemoryStream(Encoding.UTF8.GetBytes(input));
+        using var errors = new StringWriter(CultureInfo.InvariantCulture);
+        var produce = Task.Run(async () =>
+        {
+            await using var output = new StreamWriter(pipe.Writer.AsStream());
+            return await Cli.Program.RunAsync(["batch", "-", "--json"], stdin, output, errors);
+        });
+        await using var stream = pipe.Reader.AsStream();
+        var index = 0;
+        await foreach (var row in JsonSerializer.DeserializeAsyncEnumerable<JsonElement>(stream))
+        {
+            await Assert.That(row.GetProperty("name").GetString()).IsEqualTo($"item-{index}");
+            index++;
+        }
+        await Assert.That(await produce).IsEqualTo(0).Because(errors.ToString());
+        await Assert.That(index).IsEqualTo(2000);
     }
 
     [Test]
@@ -476,9 +558,11 @@ public sealed class CliTests : IDisposable
     public async Task JsonErrorsAfterSeveralBuffersReportTheAbsoluteIndex()
     {
         var input = "[" + string.Concat(Enumerable.Repeat("""{"name":"test"},""", 2000)) + """{"name":2}]""";
-        var result = await RunAsync(["batch", "-", "--json"], input);
-        await Assert.That(result.Code).IsEqualTo(1);
-        await Assert.That(result.Error).Contains("index 2000");
+        using var stdin = new MemoryStream(Encoding.UTF8.GetBytes(input));
+        using var errors = new StringWriter(CultureInfo.InvariantCulture);
+        var code = await Cli.Program.RunAsync(["batch", "-", "--json"], stdin, TextWriter.Null, errors);
+        await Assert.That(code).IsEqualTo(1);
+        await Assert.That(errors.ToString()).Contains("index 2000");
     }
 
     [Test]

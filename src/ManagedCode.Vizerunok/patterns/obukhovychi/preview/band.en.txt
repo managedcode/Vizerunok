@@ -18,7 +18,7 @@ Lightness adjusted for visibility #2d5c86 → #184871.
 Traditional palette · Red leads, with black and white beside it. Yellow, blue and green appear now and then. We chose red, black, yellow and blue on a linen ground.
 Colour check in five views passed. Minimum contrast 4.77∶1, minimum OKLab distance 0.083.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school obukhovychi --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

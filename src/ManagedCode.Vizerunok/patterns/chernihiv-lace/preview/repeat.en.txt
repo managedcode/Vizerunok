@@ -17,7 +17,7 @@ Lightness adjusted for visibility #e9b24a → #f0b851.
 Traditional palette · Wood was often left bare at first. Later burgundy and green became the most common house colours. White lace on a burgundy wall is our choice of tones.
 Colour check in five views passed. Minimum contrast 11.14∶1, minimum OKLab distance 0.087.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school chernihiv-lace --scheme repeat --grid 4 --variety 3 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

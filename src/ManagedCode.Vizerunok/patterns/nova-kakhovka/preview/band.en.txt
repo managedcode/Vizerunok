@@ -18,7 +18,7 @@ On #8f1d30, the main colours are #ffffff and #ffffff, with #2f7a54 for accents a
 Designer’s palette · White on green with red centres, or white on red with green ones. The houses carry white relief on green, purple and lilac. The dark red is our choice.
 Colour check in five views passed. Minimum contrast 7.72∶1, minimum OKLab distance 0.086.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school nova-kakhovka --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

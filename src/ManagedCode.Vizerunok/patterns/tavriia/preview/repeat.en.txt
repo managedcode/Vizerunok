@@ -17,7 +17,7 @@ Lightness adjusted for visibility #dfa433 → #fabe52.
 Traditional palette · White, misty blue and many blues up to a very dark one. Yellow and red from clay appear only as small touches. The blue came from laundry blue or from the blue stone used in vineyards.
 Colour check in five views passed. Minimum contrast 7.36∶1, minimum OKLab distance 0.091.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school tavriia --scheme repeat --grid 2 --variety 2 --arrangement straight --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

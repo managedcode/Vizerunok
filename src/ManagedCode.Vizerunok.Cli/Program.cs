@@ -9,10 +9,16 @@ namespace ManagedCode.Vizerunok.Cli;
 
 internal static class Program
 {
-    private static Task<int> Main(string[] args)
+    private static async Task<int> Main(string[] args)
     {
         Console.OutputEncoding = new UTF8Encoding(false);
-        return RunAsync(args, Console.OpenStandardInput(), Console.Out, Console.Error);
+        using var input = Console.OpenStandardInput();
+        if (!Console.IsOutputRedirected) return await RunAsync(args, input, Console.Out, Console.Error);
+
+        // A single batch item can contain hundreds of kilobytes of SVG.
+        // Keep each item visible to the reader without hundreds of tiny writes.
+        await using var output = new StreamWriter(Console.OpenStandardOutput(), Console.OutputEncoding, 16 * 1024) { AutoFlush = true };
+        return await RunAsync(args, input, output, Console.Error);
     }
 
     internal static async Task<int> RunAsync(string[] args, Stream stdin, TextWriter stdout, TextWriter stderr)
@@ -89,7 +95,7 @@ internal static class Program
         preview.SetAction(result => Contributions.Run(preview.Name, result.GetRequiredValue(target), stdout, stderr));
         tables.SetAction(_ => Contributions.Run(tables.Name, null, stdout, stderr));
         var root = new Command("vizerunok", "Give a name its own Ukrainian folk pattern. Example: " + Example)
-            { new HelpOption { Recursive = true }, new VersionOption(), generate, surprise, badge, batch, schools, palettes, check, validate, preview, tables };
+            { new HelpOption { Recursive = true }, new VersionOption(), generate, surprise, badge, batch, PictureConverter.Command(), schools, palettes, check, validate, preview, tables };
 
         string? SchoolKeys(ParseResult result) =>
             result.GetValue(school) is { Length: > 0 } keys ? string.Join('+', keys) : null;

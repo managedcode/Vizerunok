@@ -17,7 +17,7 @@ Lightness adjusted for visibility #fff3cf → #928766, #f3e2c2 → #ffefd2.
 Traditional palette · The colour of ripe straw, from pale gold to amber. The blue ground and the red flowers are our choice, so that the straw shines.
 Colour check in five views passed. Minimum contrast 6.43∶1, minimum OKLab distance 0.083.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school turiisk-straw --scheme bands --grid 2 --variety 2 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

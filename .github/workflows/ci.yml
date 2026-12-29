@@ -36,7 +36,7 @@ jobs:
       - run: dotnet build Vizerunok.slnx -c Release --no-restore -warnaserror
       - name: Validate pattern folders and check generated files
         run: |
-          cli=(dotnet src/ManagedCode.Vizerunok.Cli/bin/Release/net10.0/ManagedCode.Vizerunok.Cli.dll)
+          cli=(dotnet src/ManagedCode.Vizerunok.Cli/bin/Release/net11.0/ManagedCode.Vizerunok.Cli.dll)
           catalogue=src/ManagedCode.Vizerunok/patterns
           "${cli[@]}" validate
           "${cli[@]}" validate "$catalogue/_template"
@@ -48,8 +48,16 @@ jobs:
           done
           git diff --exit-code -- README.md README.uk.md "$catalogue"
           test -z "$(git ls-files --others --exclude-standard -- "$catalogue")"
-      - name: Run the full suite on .NET 10 and 11
+      - name: Test the library on .NET 10 and 11 and the CLI on .NET 11
         run: dotnet test --solution Vizerunok.slnx -c Release --no-build
+      - name: Compare 2000 drawings and check the allocation budget on each runtime
+        run: |
+          temp=$(mktemp -d)
+          for tfm in net10.0 net11.0; do
+            dotnet run --project eng/Profile.csproj -c Release --no-build -f "$tfm" -- one | tee "$temp/$tfm.log"
+            grep '^SVG SHA-256' "$temp/$tfm.log" > "$temp/$tfm.svg-hash"
+          done
+          cmp "$temp/net10.0.svg-hash" "$temp/net11.0.svg-hash"
       - name: Pack library, tool pointer and framework-dependent fallback
         run: |
           for project in src/ManagedCode.Vizerunok{,.Cli}/*.csproj; do
@@ -64,8 +72,8 @@ jobs:
             unzip -p "artifacts/packages/ManagedCode.Vizerunok.$version.nupkg" "lib/$tfm/ManagedCode.Vizerunok.dll" |
               cmp - "src/ManagedCode.Vizerunok/bin/Release/$tfm/ManagedCode.Vizerunok.dll"
           done
-          unzip -p "artifacts/packages/Vizerunok.any.$version.nupkg" tools/net10.0/any/ManagedCode.Vizerunok.Cli.runtimeconfig.json |
-            jq -e '.runtimeOptions | .tfm == "net10.0" and .rollForward == "Major"'
+          unzip -p "artifacts/packages/Vizerunok.any.$version.nupkg" tools/net11.0/any/ManagedCode.Vizerunok.Cli.runtimeconfig.json |
+            jq -e '.runtimeOptions | .tfm == "net11.0"'
           unzip -p "artifacts/packages/Vizerunok.$version.nupkg" tools/any/any/DotnetToolSettings.xml > "$temp/pointer.xml"
           rids=$(dotnet msbuild src/ManagedCode.Vizerunok.Cli -getProperty:ToolPackageRuntimeIdentifiers)
           IFS=';' read -ra targets <<< "$rids"
@@ -77,9 +85,8 @@ jobs:
           "$temp/tools/vizerunok" generate Vizerunok --output "$temp/pictures"
           test -s "$temp/pictures/Vizerunok.svg"
           test -s "$temp/pictures/Vizerunok.txt"
-          # Both runtimes are installed. Exercise the newer one as well.
-          DOTNET_ROLL_FORWARD=LatestMajor "$temp/tools/vizerunok" generate Vizerunok --output "$temp/newer"
-          diff -rq "$temp/pictures" "$temp/newer"
+          dotnet run --project src/ManagedCode.Vizerunok.Cli -c Release --no-build -- generate Vizerunok --output "$temp/source"
+          diff -rq "$temp/pictures" "$temp/source"
           echo '[{"name":"Соломія"}]' | "$temp/tools/vizerunok" batch - --json > "$temp/batch.json"
           jq -e '.[0].name == "Соломія" and .[0].accessibility.passes' "$temp/batch.json"
       - uses: actions/upload-artifact@v7.0.1
@@ -150,7 +157,7 @@ jobs:
         run: |
           temp=$(mktemp -d)
           # Keep the fallback out of the native feed. Pin the framework for offline Arm64 installs.
-          dotnet tool install Vizerunok --source "$PWD/artifacts/packages" --framework net10.0 --tool-path "$temp/native"
+          dotnet tool install Vizerunok --source "$PWD/artifacts/packages" --framework net11.0 --tool-path "$temp/native"
           dotnet tool install Vizerunok.any --source "$PWD/artifacts/any" --tool-path "$temp/any"
           cd "$temp"
           native=native/vizerunok
@@ -172,6 +179,10 @@ jobs:
             "$tool" badge Україна Київ --output "$out"
             "$tool" batch names.json --json > "$out/batch.json"
             "$tool" batch names.json --output "$out"
+            "$tool" convert "$out/Соломія-cover.svg" "$out/cover.png" --width 128
+            "$tool" convert "$out/cover.png" "$out/trace.svg"
+            test -s "$out/cover.png"
+            grep -q '<path ' "$out/trace.svg"
             test -s "$out/Соломія-cover.svg"
             test -s "$out/Соломія-cover.txt"
             code=0

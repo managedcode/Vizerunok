@@ -18,7 +18,7 @@
 Авторські барви · Зелений, білий і блакитний на одній писанці. Чорний, коричневий, білий і бежевий на другій. Жовтий, зелений і червоний на третій.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 8,74∶1, найменша відстань в OKLab — 0,090.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school huseva-trypillia-eggs --scheme bands --grid 2 --variety 3 --shape card --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

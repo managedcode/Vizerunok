@@ -1,7 +1,7 @@
 <Project>
   <PropertyGroup>
-    <!-- The library and its tests declare their own TargetFrameworks. -->
-    <TargetFramework Condition="'$(MSBuildProjectName)' != 'ManagedCode.Vizerunok' and '$(MSBuildProjectName)' != 'ManagedCode.Vizerunok.Tests'">net10.0</TargetFramework>
+    <!-- The library, tests and profiler declare their own TargetFrameworks. -->
+    <TargetFramework Condition="'$(MSBuildProjectName)' != 'ManagedCode.Vizerunok' and '$(MSBuildProjectName)' != 'ManagedCode.Vizerunok.Tests' and '$(MSBuildProjectName)' != 'Profile'">net10.0</TargetFramework>
     <LangVersion>14</LangVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
@@ -14,7 +14,7 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <InvariantGlobalization>true</InvariantGlobalization>
     <NoWarn>$(NoWarn);CA1861</NoWarn>
-    <Version>0.9.0</Version>
+    <Version>0.9.1</Version>
     <PackageVersion>$(Version)</PackageVersion>
   </PropertyGroup>
 

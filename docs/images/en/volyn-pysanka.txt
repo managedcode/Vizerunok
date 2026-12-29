@@ -13,7 +13,7 @@ On #17130f, the main colours are #fbf0d2 and #e9a820, with #cf2a1e for accents a
 Traditional palette · Korduba writes that the ground is mostly black, with white, yellow and red lines. Red eggs carry only white and yellow. The photographs of 1930 are black and white, so the colours of those three motifs follow his plates.
 Colour check in five views passed. Minimum contrast 16.06∶1, minimum OKLab distance 0.188.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school volyn-pysanka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

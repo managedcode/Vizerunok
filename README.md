@@ -32,7 +32,7 @@ Vizerunok turns a person’s name, a city or a project into a piece of folk art.
 
 ### From the terminal
 
-Install with the .NET 10 or 11 SDK. On supported platforms the SDK selects a self-contained Native AOT executable. Elsewhere it selects the `net10.0` tool, which also runs on .NET 11 when .NET 10 is absent.
+Install with the .NET 11 SDK. The CLI targets .NET 11. On supported platforms the SDK selects a self-contained Native AOT executable. Elsewhere the tool uses the .NET 11 runtime.
 
 ```sh
 dotnet tool install --global Vizerunok
@@ -42,6 +42,15 @@ vizerunok generate Lviv --shape cover
 Look for `Lviv-cover.svg` and `Lviv-cover.txt` in the current folder. Run `vizerunok schools` to see the school keys. Filter with `vizerunok schools --group historical` or `vizerunok schools --group modern`. The JSON list includes `group`, also available as `School.Group` in C#.
 
 Both `documented` and `recorded` belong to the historical group. `School.Evidence.RecordedLater` identifies later accounts. `School.Evidence.ObjectType` gives the key of the decorated object and `School.Evidence.ObjectName` gives its name in both languages.
+
+### Convert a picture
+
+```sh
+vizerunok convert Lviv-cover.svg Lviv.png --width 1024
+vizerunok convert Lviv.png Lviv-pixels.svg
+```
+
+Choose a new destination file. The CLI uses SkiaSharp for these two commands. SVG input uses the document size by default. Set the PNG width in pixels to scale it proportionally. Keep all SVG resources in the document. PNG input becomes coloured horizontal runs in SVG paths, including partial transparency. This preserves the pixel grid. Flat colours produce smaller files than photos. The raster image may contain up to 16,777,216 pixels. Keep the original SVG and story for editing.
 
 ### C# · .NET 10 and 11
 

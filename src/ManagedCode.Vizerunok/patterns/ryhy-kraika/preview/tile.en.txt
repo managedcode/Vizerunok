@@ -15,7 +15,7 @@ Lightness adjusted for visibility #c63f22 → #d85033.
 Traditional palette · The belt from Ryhy has dark brown, yellow, white, blue, red, green and orange wool. We took five of these colours and left out the pink.
 Colour check in five views passed. Minimum contrast 3.07∶1, minimum OKLab distance 0.121.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school ryhy-kraika --shape tile --style natural --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

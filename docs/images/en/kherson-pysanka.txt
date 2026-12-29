@@ -13,7 +13,7 @@ On #19171a, the main colours are #f8f0dd and #c02b22, with #ecb02f for accents a
 Traditional palette · The ground is black or red. The figures are red, yellow and green with white outlines.
 Colour check in five views passed. Minimum contrast 15.52∶1, minimum OKLab distance 0.168.
 
-To draw this again, use Vizerunok 0.9.0.
+To draw this again, use Vizerunok 0.9.1.
 vizerunok generate --school kherson-pysanka --shape tile --style abstract --roundness 0 --calm 0 --theme traditional --language english -- 'Lviv'
 
 Sources

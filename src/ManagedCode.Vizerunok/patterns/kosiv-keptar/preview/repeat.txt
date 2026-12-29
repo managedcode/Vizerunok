@@ -15,7 +15,7 @@
 Традиційні барви · Бурачкова, брунатна й чорна шкіра на світлій овчині, зелена та жовтогаряча вовна, блискучі капелі й кучерявий смушок по краю.
 Перевірка кольорів для п’яти типів зору успішна. Найменший контраст 6,75∶1, найменша відстань в OKLab — 0,109.
 
-Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.0.
+Щоб відтворити малюнок, виконай цю команду у Vizerunok 0.9.1.
 vizerunok generate --school kosiv-keptar --scheme repeat --grid 4 --variety 2 --arrangement checkerboard --shape cover --style natural --roundness 0 --calm 0 --theme traditional --language ukrainian -- 'Lviv'
 
 Джерела

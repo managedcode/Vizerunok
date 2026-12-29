@@ -22,13 +22,12 @@ public sealed record DrawnMotif(School School, int Number)
 /// <summary>A generated pattern with its story.</summary>
 public sealed class Pattern
 {
-    internal Pattern(string name, IReadOnlyList<School> schools, PatternOptions options, string svg, Drawing.DrawingResult drawing, bool grouped)
+    internal Pattern(string name, IReadOnlyList<School> schools, PatternOptions options, Drawing.DrawingResult drawing, bool grouped)
     {
         Grouped = grouped;
         Name = name;
         Schools = schools;
         Options = options;
-        Svg = svg;
         Drawing = drawing;
         Accessibility = drawing.Report;
     }
@@ -66,7 +65,7 @@ public sealed class Pattern
     public PatternOptions Options { get; }
 
     /// <summary>The picture, a complete SVG document.</summary>
-    public string Svg { get; }
+    public string Svg => Drawing.Svg;
 
     /// <summary>Whether the edges of the drawing meet when repeated in both directions.</summary>
     public bool IsSeamless => Drawing.IsSeamless;

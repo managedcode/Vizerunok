@@ -207,19 +207,29 @@ internal sealed class T(Canvas canvas, double roundness, double calm)
         var size = 24d / period;
         var n = canvas.SplitStitches ? period + 1 : period;
         var offset = canvas.SplitStitches ? 0.5 : 0;
+        var stride = n + 1;
+        // A vertex has at most two exits (diagonally touching cells).
+        // Keep their insertion order, including the first vertex of each loop.
+        var edges = new (int First, int Second)[stride * stride];
+        var order = new int[edges.Length];
+        var loop = new List<int>();
+        var corners = new List<Point>();
+        var coordinates = new string[stride];
+        for (var i = 0; i < stride; i++) coordinates[i] = Number((i - offset) * size - 12);
         foreach (var paint in grid.Distinct(StringComparer.Ordinal))
         {
-            var edges = new Dictionary<int, List<int>>();
-            var stride = n + 1;
+            var count = 0;
             bool Same(int x, int y) => x >= 0 && x < n && y >= 0 && y < n && grid[y % period * period + x % period] == paint;
             void Edge(int from, int to)
             {
-                if (!edges.TryGetValue(from, out var next))
+                // Add one so zero means no exit, even for the top left vertex.
+                ref var edge = ref edges[from];
+                if (edge.First == 0)
                 {
-                    edges[from] = next = [];
+                    order[count++] = from;
+                    edge.First = to + 1;
                 }
-
-                next.Add(to);
+                else edge.Second = to + 1;
             }
 
             for (var j = 0; j < n; j++)
@@ -240,38 +250,47 @@ internal sealed class T(Canvas canvas, double roundness, double calm)
             }
 
             int Cross(int u, int v) => u % stride * (v / stride) - u / stride * (v % stride);
-            var path = new StringBuilder();
-            while (edges.Count > 0)
-            {
-                var start = edges.Keys.First();
-                var current = start;
-                var prev = start;
-                var loop = new List<int>();
-                do
-                {
-                    loop.Add(current);
-                    var next = edges[current];
-                    var end = next.Count == 1 || Cross(current - prev, next[0] - current) >= 0 ? next[0] : next[1];
-                    next.Remove(end);
-                    if (next.Count == 0) edges.Remove(current);
-                    (prev, current) = (current, end);
-                } while (current != start);
-
-                var corners = new List<Point>();
-                for (var i = 0; i < loop.Count; i++)
-                {
-                    var p = loop[i];
-                    if (loop[(i + loop.Count - 1) % loop.Count] + loop[(i + 1) % loop.Count] != 2 * p)
-                    {
-                        corners.Add(((p % stride - offset) * size - 12, (p / stride - offset) * size - 12));
-                    }
-                }
-
-                path.Append(SoftPath(CollectionsMarshal.AsSpan(corners), roundness));
-            }
-
             var stroke = roundness == 0 ? "shape-rendering=\"crispEdges\"" : $"stroke=\"{paint}\" stroke-width=\".12\"";
-            canvas.Add($"fill=\"{paint}\" fill-rule=\"evenodd\" {stroke}", path.ToString());
+            var path = canvas.BeginPath($"fill=\"{paint}\" fill-rule=\"evenodd\" {stroke}");
+            for (var entry = 0; entry < count; entry++)
+            {
+                var start = order[entry];
+                while (edges[start].First != 0)
+                {
+                    var current = start;
+                    var prev = start;
+                    loop.Clear();
+                    do
+                    {
+                        loop.Add(current);
+                        ref var next = ref edges[current];
+                        var end = next.First - 1;
+                        if (next.Second != 0 && Cross(current - prev, end - current) < 0)
+                            end = next.Second - 1;
+                        else
+                            next.First = next.Second;
+                        next.Second = 0;
+                        (prev, current) = (current, end);
+                    } while (current != start);
+
+                    corners.Clear();
+                    var command = 'M';
+                    for (var i = 0; i < loop.Count; i++)
+                    {
+                        var p = loop[i];
+                        if (loop[(i + loop.Count - 1) % loop.Count] + loop[(i + 1) % loop.Count] == 2 * p) continue;
+                        if (roundness == 0)
+                        {
+                            path.Append(command).Append(coordinates[p % stride]).Append(' ').Append(coordinates[p / stride]);
+                            command = 'L';
+                        }
+                        else corners.Add(((p % stride - offset) * size - 12, (p / stride - offset) * size - 12));
+                    }
+
+                    if (roundness == 0) path.Append('z');
+                    else path.Append(SoftPath(CollectionsMarshal.AsSpan(corners), roundness));
+                }
+            }
         }
     }
 }
