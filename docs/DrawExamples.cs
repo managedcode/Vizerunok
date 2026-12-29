@@ -28,13 +28,19 @@ void Draw(string folder, PatternLanguage language, string[] names)
     if (args.Contains("--palettes", StringComparer.Ordinal)) return;
 
     var cover = new PatternOptions { Shape = PatternShape.Cover };
-    var covers = names.Select(name => PatternGenerator.Generate(name, cover)).ToArray();
-    var banner = new StringBuilder("""<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400">""");
-    for (var i = 0; i < covers.Length; i++)
+    // The brightest ornaments of the atlas, one large motif each, for the top of the README.
+    (string School, string Name)[] bright =
+    [
+        ("petrykivka-papir", "Vizerunok"), ("kots", "Vizerunok"), ("pivoniia", "Світанок"), ("pokuttia-sklo", "Світанок"),
+        ("kherson-pysanka", "Vizerunok"), ("horodetske-wall", "Світанок"), ("putyla", "Світанок"), ("lizhnyk", "Vizerunok"),
+    ];
+    var tiles = bright.Select(b => PatternGenerator.Generate(b.Name, new() { School = b.School, Shape = PatternShape.Tile })).ToArray();
+    var banner = new StringBuilder("""<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800">""");
+    for (var i = 0; i < tiles.Length; i++)
     {
-        banner.Append(covers[i].Svg.Insert(4, $" x=\"{400 * i}\" width=\"400\" height=\"400\""));
+        banner.Append(tiles[i].Svg.Insert(4, $" x=\"{400 * (i % 4)}\" y=\"{400 * (i / 4)}\" width=\"400\" height=\"400\""));
     }
-    Save("vizerunok", banner.Append("</svg>\n").ToString(), string.Join('\n', covers.Select(p => p.Explain(language))));
+    Save("vizerunok", banner.Append("</svg>\n").ToString(), string.Join('\n', tiles.Select(p => p.Explain(language))));
 
     Example("abstract", cover);
     Example("natural", cover with { Style = PatternStyle.Natural });

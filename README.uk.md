@@ -10,7 +10,7 @@
 
 **Введи ім’я й отримай український візерунок разом з його історією.**
 
-[![Чотири назви — Київ, Львів, Одеса, Харків](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/vizerunok.svg)](https://vizerunok.managed-code.com/uk/)
+[![Вісім українських орнаментів, які намалював «Візерунок»: петриківські птахи, харківський коц, півонія, покутський розпис на склі, херсонська писанка, хатній розпис, путильська вишивка й гуцульський ліжник](https://raw.githubusercontent.com/managedcode/Vizerunok/main/docs/images/uk/vizerunok.svg)](https://vizerunok.managed-code.com/uk/)
 
 [Створити свій візерунок](https://vizerunok.managed-code.com/uk/) · [Генератор візерунків](https://vizerunok.managed-code.com/uk/create/) · [Готові безшовні патерни](https://vizerunok.managed-code.com/uk/patterns/) · [Усі школи і джерела](https://github.com/managedcode/Vizerunok/blob/main/docs/Schools.uk.md)
 
