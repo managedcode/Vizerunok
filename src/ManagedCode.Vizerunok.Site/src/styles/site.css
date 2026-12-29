@@ -263,20 +263,23 @@ dialog[open]::backdrop { opacity:1 }
 /* The last lines fade out: there is more below */
 .bench-body { max-height:max(420px,calc(100svh - var(--bar) - 466px)); overflow:auto; padding:var(--s3) var(--s3) var(--s4); overscroll-behavior:contain; -webkit-mask:linear-gradient(#000 calc(100% - 34px),#0000); mask:linear-gradient(#000 calc(100% - 34px),#0000) }
 .bench h2 { font-size:21px }
-.share h2 { font-size:clamp(24px,2.2vw,34px) }
+.share-close { position:absolute; top:var(--s2); right:var(--s2); width:48px; height:48px; font:500 34px/1 var(--display); border-radius:50% }
+@media (hover:hover) { .share-close:hover { background:var(--soft) } }
+.share h2 { padding-right:48px; font-size:clamp(24px,2.2vw,34px) }
 .bench-body>h2+p { margin-top:4px; font-size:15px; color:var(--muted) }
 .bench .chips { margin-top:var(--s1) }
 .bench .chips span { min-height:40px; font-size:14.5px }
 .bench.chosen .mix { display:none }
 .bench-foot { display:flex; justify-content:flex-end; gap:var(--s2); padding:var(--s2) var(--s4); background:white; border-top:1px solid var(--line) }
 .bench-foot .solid { flex:1; max-width:340px }
-.maker .bench-foot { display:none }
+.maker .bench .bench-foot { display:none }
 .medley { margin-top:var(--s2) }
-.mix-slots { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px }
+.mix-slots { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); align-items:start; gap:12px }
 .mix-slots button { display:block; min-width:0; font:600 12px/1.15 var(--text); text-align:left; overflow-wrap:break-word; hyphens:auto }
 .mix-slots img { width:100%; height:auto; aspect-ratio:1; margin-bottom:6px; border-radius:var(--r1) }
-.mix-slots [aria-pressed=true] img,.mix-slots .more[aria-pressed=true] { box-shadow:0 0 0 2px white,0 0 0 5px var(--blue) }
-.mix-slots .more { align-self:start; display:grid; place-items:center; aspect-ratio:1; font:500 32px/1 var(--display); color:var(--blue); background:var(--soft); border-radius:var(--r1) }
+.mix-slots [aria-pressed=true] img { box-shadow:0 0 0 2px white,0 0 0 5px var(--blue) }
+.mix-slots .add[aria-pressed=true] { box-shadow:inset 0 0 0 3px var(--blue) }
+.mix-slots .add { width:100%; padding:0; display:grid; place-items:center; aspect-ratio:1; font:500 32px/1 var(--display); color:var(--blue); background:var(--soft); border-radius:var(--r1) }
 .mix-tools { display:flex; flex-wrap:wrap; gap:0 var(--s3) }
 .mix-tools button { min-height:44px; font:600 15px/1 var(--text); color:var(--blue) }
 .medley p { margin-top:6px; font-size:15px }
@@ -365,16 +368,34 @@ legend { padding:0; margin:0 0 10px; font:700 18px/1.05 var(--display); letter-s
 .cut :checked+svg .thread { stroke:var(--red) }
 .linen-switch { position:relative; display:block; width:128px; height:64px; border-radius:99px; cursor:pointer }
 .linen-switch svg { display:block; width:100%; height:100%; overflow:visible }
-.linen-switch :is(.sky,.disc,.rays) { transition:fill .4s }
-.linen-switch :is(.stars,.orb,.rays,.bite) { transition:translate .5s var(--ease),rotate .5s var(--ease),scale .5s var(--ease),opacity .3s }
-.sky { fill:var(--blue) }
-.stars { stroke:white; stroke-width:2; stroke-linecap:round; opacity:0; translate:0 -14px }
-.rays,.disc { fill:var(--yellow) }
-.rays,.disc { transform-box:view-box; transform-origin:28px 28px }
-.rays { scale:.9 }
-.bite { fill:var(--ink); transform-box:fill-box; transform-origin:100% 0; scale:0 }
-.linen-switch :checked+svg { .sky { fill:var(--ink) } .stars { opacity:1; translate:0 0 } .orb { translate:56px 0 } .rays { rotate:135deg; scale:0 } .disc { fill:white; scale:1.35 } .bite { scale:1 } }
-@media (hover:hover) { .linen-switch:hover .rays { rotate:22.5deg } .linen-switch:hover :checked+svg .rays { rotate:135deg } }
+/* The sun rolls down behind the edge and comes up as the moon. Everything in the middle of the way happens out of sight. */
+.sky { fill:var(--blue); transition:fill .9s }
+.orb { transition:translate .95s cubic-bezier(.45,0,.55,1) }
+.arc { animation:sunrise .95s }
+.rays,.disc { fill:var(--yellow); transform-box:view-box; transform-origin:28px 28px }
+.rays { scale:.9; transition:rotate .95s cubic-bezier(.3,0,.3,1),scale .4s .5s }
+.disc { transition:fill 0s .47s,scale 0s .47s }
+.bite { fill:var(--ink); transform-box:fill-box; transform-origin:100% 0; scale:0; transition:scale .2s }
+.stars path { stroke:white; stroke-width:2; stroke-linecap:round; transform-box:fill-box; transform-origin:50% 50%; scale:0; rotate:-90deg; transition:scale .25s,rotate .25s }
+.comet { fill:none; stroke:white; stroke-width:1.8; stroke-linecap:round; stroke-dasharray:9 40; stroke-dashoffset:9; opacity:0 }
+.linen-switch :checked+svg {
+  .sky { fill:var(--ink) }
+  .orb { translate:56px 0 }
+  .arc { animation-name:moonrise }
+  .rays { rotate:200deg; scale:0; transition-delay:0s,.12s }
+  .disc { fill:white; scale:1.35 }
+  .bite { scale:1; transition:scale .5s .6s var(--ease) }
+  .stars path { scale:1; rotate:0deg; transition:scale .5s var(--ease),rotate .7s var(--ease); animation:twinkle 3.2s 2s infinite; &:nth-child(1) { transition-delay:.45s } &:nth-child(2) { transition-delay:.6s; animation-delay:2.8s } &:nth-child(3) { transition-delay:.72s; animation-delay:3.5s } &:nth-child(4) { transition-delay:.85s; animation-delay:4.1s } }
+  .comet { animation:comet .7s 1.15s ease-in }
+}
+@keyframes sunrise { 50% { transform:translateY(42px) } }
+@keyframes moonrise { 50% { transform:translateY(42px) } }
+@keyframes twinkle { 50% { opacity:.35 } }
+@keyframes comet { 0% { opacity:1; stroke-dashoffset:9 } 100% { opacity:0; stroke-dashoffset:-22 } }
+/* The chosen shirt turns round together with the big one */
+.cut :checked+svg { animation:whirl 1s cubic-bezier(.5,0,.3,1) }
+@keyframes whirl { from { transform:perspective(160px) rotateY(-360deg) } }
+@media (hover:hover) { .linen-switch:hover :not(:checked)+svg .rays { rotate:45deg } }
 .switches label:has(:focus-visible) { outline:3px solid var(--yellow); outline-offset:3px }
 .worn-shirt canvas,#shirt canvas { grid-area:1/2; width:100%; height:min(calc(100svh - var(--bar)),890px); max-width:none; cursor:grab; touch-action:pan-y; opacity:0; transition:opacity .8s }
 :is(#shirt,.worn-shirt)[data-ready] canvas { opacity:1 }
@@ -667,7 +688,7 @@ sup a { padding:.55em .22em; text-decoration:none; color:#c9001b; font-weight:70
   .bench:not([hidden]) { position:fixed; z-index:20; inset:auto 0 0; display:grid; grid-template-rows:minmax(0,1fr) auto; height:46dvh; border-radius:var(--r2) var(--r2) 0 0; box-shadow:0 -13px 34px #15100e40; animation:climb .32s var(--ease) }
   @keyframes climb { from { translate:0 100% } }
   .bench-body { max-height:none; padding:var(--s2) var(--gut) var(--s4) }
-  .maker .bench-foot { display:flex; padding:8px var(--gut) calc(8px + env(safe-area-inset-bottom)) }
+  .maker .bench .bench-foot { display:flex; padding:8px var(--gut) calc(8px + env(safe-area-inset-bottom)) }
   .maker .bench-foot :is(.solid,.quiet) { flex:1; max-width:none; min-height:48px; padding:0 18px }
   .bench .chips span { min-height:44px }
   .steps { grid-template-columns:repeat(3,minmax(0,1fr)) }

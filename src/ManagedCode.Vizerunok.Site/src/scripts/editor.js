@@ -83,7 +83,7 @@ function picker(schools, select) {
     });
     if (mix.length < 5) {
       const more = button("+", () => { slot = -1; places(); });
-      more.className = "more";
+      more.className = "add";
       more.ariaLabel = more.title = add;
       more.setAttribute("aria-pressed", slot < 0);
       tiles.push(more);
@@ -186,7 +186,7 @@ function show(drawing) {
 export async function start(lang, schools, syncLanguage, fail) {
   const uk = lang === "uk";
   let options = { ...defaults, schools: [] };
-  let call, drawing, version = 0, touched = false, timer, handmade;
+  let call, drawing, version = 0, touched = false, timer, told, handmade;
   const ready = await new Promise(resolve => {
     call = engine(() => resolve(true), () => { fail(); resolve(false); });
   });
@@ -283,8 +283,15 @@ export async function start(lang, schools, syncLanguage, fail) {
   $("link").onclick = async () => {
     const value = location.href.split("#")[0] + fragment({ name: drawing.options.name, ...options });
     try {
-      await navigator.clipboard.writeText(value);
-      status.textContent = status.dataset.copied;
+      // The address is copied first. Where the system can share, its window opens as well.
+      const copied = navigator.clipboard.writeText(value);
+      if (navigator.share) navigator.share({ url: value }).catch(() => {});
+      await copied;
+      const button = $("link");
+      button.dataset.label ??= button.textContent;
+      button.textContent = status.textContent = status.dataset.copied;
+      clearTimeout(told);
+      told = setTimeout(() => { button.textContent = button.dataset.label; status.textContent = ""; }, 2600);
     } catch {
       const box = document.createElement("textarea");
       box.readOnly = true;

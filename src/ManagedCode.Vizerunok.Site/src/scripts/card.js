@@ -5,13 +5,13 @@ const sizes = { wide: [1200, 630], post: [1080, 1350], story: [1080, 1920] };
 
 export function shareCards() {
   const dialog = $("share");
-  const save = $("save-card");
+  const save = $("save-card"), send = $("send-card");
   const canvas = $("card");
   const ctx = canvas.getContext("2d");
   let card, file, version = 0;
   async function draw() {
     const id = ++version;
-    save.disabled = true;
+    save.disabled = send.disabled = true;
     const { name, summary, picture } = card;
     const [w, h] = sizes[dialog.querySelector(":checked").value];
     const wide = w > h;
@@ -79,15 +79,11 @@ export function shareCards() {
     const blob = await new Promise(resolve => canvas.toBlob(resolve));
     if (version !== id || !blob) return;
     file = new File([blob], "vizerunok-" + w + "x" + h + ".png", { type: blob.type });
-    save.textContent = navigator.canShare?.({ files: [file] }) ? save.dataset.share : save.dataset.download;
-    save.disabled = false;
+    send.hidden = !navigator.canShare?.({ files: [file] });
+    save.disabled = send.disabled = false;
   }
-  save.dataset.download = save.textContent;
-  save.onclick = async () => {
-    if (navigator.canShare?.({ files: [file] })) {
-      try { await navigator.share({ files: [file] }); return; }
-      catch (error) { if (error.name === "AbortError") return; }
-    }
+  send.onclick = () => navigator.share({ files: [file] }).catch(error => { if (error.name !== "AbortError") save.click(); });
+  save.onclick = () => {
     const a = document.createElement("a");
     a.href = URL.createObjectURL(file);
     a.download = file.name;

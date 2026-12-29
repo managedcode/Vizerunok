@@ -5,11 +5,12 @@ const { t } = edition(lang);
 const sizes = [["wide", t("Post", "Допис")], ["post", t("Portrait", "Вертикальна")], ["story", t("Story", "Сторіс")]];
 ---
 <dialog id="share" class="share" aria-labelledby="share-title">
+  <form method="dialog"><button class="share-close" aria-label={t("Close", "Закрити")}>×</button></form>
   <h2 id="share-title" tabindex="-1">{t("A card to share", "Картка, щоб поділитися")}</h2>
   <div class="tabs">{sizes.map(([key, label]) => <label title={label}><input type="radio" name="size" value={key} aria-label={label} checked={key === "wide"}><span>{label}</span></label>)}</div>
   <canvas id="card"></canvas>
-  <form method="dialog" class="bench-foot">
-    <button class="quiet">{t("Close", "Закрити")}</button>
-    <button type="button" class="solid" id="save-card" data-share={t("Share", "Поділитися")}>{t("Download", "Завантажити")}</button>
-  </form>
+  <div class="bench-foot">
+    <button type="button" class="quiet" id="send-card" hidden>{t("Share", "Поділитися")}</button>
+    <button type="button" class="solid" id="save-card">{t("Download", "Завантажити")}</button>
+  </div>
 </dialog>

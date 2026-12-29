@@ -274,11 +274,13 @@ export function mount(section, ui) {
 
   const models = {}, still = matchMedia("(prefers-reduced-motion: reduce)");
   let kind, front = 0, drawn, version = 0, visible = false, frame = 0, last = 0;
+  // A full turn when somebody changes the cut or the linen. The change itself happens on the way.
+  let spin = null;
   let yaw = -2.4, speed = 0, lag = 0, pull = 0, drag = null, touched = false, clock = 0;
   // Where the eye is and where it goes: how near, and how far from the middle of the shirt.
   const eye = { zoom: 1, x: 0, y: 0 }, goal = { ...eye }, half = { w: 1, h: 1 };
 
-  async function sew() {
+  async function sew(event) {
     const id = ++version, drawing = ui.drawing();
     if (!drawing) return;
     const wear = section.querySelector("[name=garment]:checked").value, linen = section.querySelector("[name=linen]:checked")?.value ?? WHITE;
@@ -286,30 +288,37 @@ export function mount(section, ui) {
     const [{ geometry, scale }, art, [flax, relief]] = await Promise.all([models[wear], thread(drawing.svg, linen), scans]);
     if (id !== version) return;
     if (!uniforms.flax.value) { uniforms.flax.value = flax; cloth.normalMap = relief; cloth.needsUpdate = true; }
-    const other = kind !== wear;
-    if (other && drawn) {
-      // Another shirt comes in: the first one fades out, then the new one fades in.
-      delete section.dataset.ready;
-      await new Promise(done => setTimeout(done, still.matches ? 0 : 320));
-      if (id !== version) { section.dataset.ready = ""; return; }
-    }
+    settle();
+    const other = kind !== wear, back = drawn ? 1 - front : front;
     // The new embroidery goes on the sheet that is not seen at the moment.
-    const back = other ? front : 1 - front;
     embroider(sheets[back].image, CUTS[wear], art, linen);
     sheets[back].needsUpdate = true;
-    front = back;
-    if (other || still.matches) uniforms.turn.value = front;
-    if (other) {
+    const change = () => {
+      front = back;
+      if (other || still.matches) uniforms.turn.value = front;
+      if (!other) return;
       kind = wear;
       shirt.geometry = geometry;
       shirt.scale.setScalar(scale);
       uniforms.unit.value = scale;
       uniforms.tall.value = CUTS[wear].tall;
       fit();
-    }
+    };
+    if (drawn && visible && !still.matches && !drag && event?.type === "change") {
+      // One shirt gives way to the other while it stands sideways and is at its narrowest. The linen changes on the back.
+      const side = Math.PI / 2 + Math.PI * Math.ceil((yaw + 2.2 - Math.PI / 2) / Math.PI);
+      spin = { from: yaw, part: 0, at: other ? side - yaw : 1.6, change };
+    } else change();
     drawn = true;
     section.dataset.ready = "";
     run();
+  }
+
+  /** Whatever still waits for its place in the turn happens now. */
+  function settle() {
+    const change = spin?.change;
+    spin = null;
+    change?.();
   }
 
   function fit() {
@@ -353,7 +362,15 @@ export function mount(section, ui) {
     const dt = Math.min(.05, last ? (time - last) / 1000 : .016);
     last = time;
     const quiet = still.matches;
-    if (!drag) {
+    if (spin) {
+      spin.part = Math.min(1, spin.part + dt / 1.15);
+      // Slowly, quickly, slowly.
+      const p = spin.part, done = 2 * Math.PI * (p < .5 ? 4 * p ** 3 : 1 - (2 - 2 * p) ** 3 / 2), next = spin.from + done;
+      speed = Math.min(9, (next - yaw) / dt);
+      yaw = next;
+      if (done >= spin.at && spin.change) { spin.change(); spin.change = null; }
+      if (p === 1) { yaw -= 2 * Math.PI; speed = .5; spin = null; }
+    } else if (!drag) {
       if (!touched && !quiet) {
         // It turns to face the visitor, then sways slowly.
         clock += dt;
@@ -375,11 +392,11 @@ export function mount(section, ui) {
       look();
     }
     const step = front - uniforms.turn.value;
-    if (step) uniforms.turn.value += Math.sign(step) * Math.min(Math.abs(step), dt / .55);
+    if (step) uniforms.turn.value += Math.sign(step) * Math.min(Math.abs(step), dt / (spin ? .22 : .55));
     shirt.rotation.y = yaw;
     renderer.render(scene, camera);
     canvas.dataset.yaw = yaw.toFixed(3);
-    if (visible && (!quiet || drag || step || Math.abs(speed) > .01)) run(); else last = 0;
+    if (visible && (!quiet || drag || spin || step || Math.abs(speed) > .01)) run(); else last = 0;
   }
   function run() { if (visible && drawn && !frame) frame = requestAnimationFrame(render); }
 
@@ -401,6 +418,7 @@ export function mount(section, ui) {
     fingers.set(event.pointerId, event);
     canvas.setPointerCapture(event.pointerId);
     touched = true;
+    settle();
     speed = 0;
     pinch = fingers.size > 1 ? grip() : null;
     drag = pinch ? null : hold(event);

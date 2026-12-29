@@ -15,8 +15,10 @@ const petal = "M28 1.5L31.6 8.2 28 13 24.4 8.2Z";
   </fieldset>
   <label class="linen-switch" title={black}><input type="checkbox" role="switch" name="linen" value="#17130f" aria-label={black}>
     <svg viewBox="0 0 112 56" aria-hidden="true">
+      <clipPath id="sky-edge"><rect width="112" height="56" rx="28"/></clipPath>
       <rect class="sky" width="112" height="56" rx="28"/>
       <g class="stars"><path d="M22 14V22M18 18H26"/><path d="M42 31V41M37 36H47"/><path d="M50 12V18M47 15H53"/><path d="M20 38V44M17 41H23"/></g>
-      <g class="orb"><g class="rays">{Array.from({ length: 8 }, (_, i) => <path d={petal} transform={`rotate(${i * 45} 28 28)`}/>)}</g><circle class="disc" cx="28" cy="28" r="12"/><circle class="bite" cx="36" cy="22" r="15"/></g>
+      <path class="comet" d="M66 6L48 18"/>
+      <g clip-path="url(#sky-edge)"><g class="orb"><g class="arc"><g class="rays">{Array.from({ length: 8 }, (_, i) => <path d={petal} transform={`rotate(${i * 45} 28 28)`}/>)}</g><circle class="disc" cx="28" cy="28" r="12"/><circle class="bite" cx="36" cy="22" r="15"/></g></g></g>
     </svg></label>
 </div>
